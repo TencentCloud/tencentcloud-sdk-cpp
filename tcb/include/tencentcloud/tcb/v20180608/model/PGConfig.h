@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>规格</p>
-                     * @return PGSpec <p>规格</p>
+                     * 获取<p>规格</p><ul><li>pg.it.micro1：0.5核 1 GiB，磁盘 20～16000 GB </li><li>pg.it.small2：1 核 2 GiB，磁盘 20～32000 GB </li><li>pg.it.medium4：2 核 4 GiB，磁盘 20～32000 GB </li><li>pg.it.medium6：2 核 6 GiB，磁盘 20～32000 GB </li><li>pg.it.large8：4 核 8 GiB，磁盘 20～32000 GB </li><li>pg.it.2xlarge16：8 核 16 GiB，磁盘 20～32000 GB </li><li>pg.it.4xlarge32：16 核 32 GiB，磁盘 20～32000 GB </li><li>pg.it.8xlarge64：32 核 64 GiB，磁盘 20～32000 GB</li></ul>
+                     * @return PGSpec <p>规格</p><ul><li>pg.it.micro1：0.5核 1 GiB，磁盘 20～16000 GB </li><li>pg.it.small2：1 核 2 GiB，磁盘 20～32000 GB </li><li>pg.it.medium4：2 核 4 GiB，磁盘 20～32000 GB </li><li>pg.it.medium6：2 核 6 GiB，磁盘 20～32000 GB </li><li>pg.it.large8：4 核 8 GiB，磁盘 20～32000 GB </li><li>pg.it.2xlarge16：8 核 16 GiB，磁盘 20～32000 GB </li><li>pg.it.4xlarge32：16 核 32 GiB，磁盘 20～32000 GB </li><li>pg.it.8xlarge64：32 核 64 GiB，磁盘 20～32000 GB</li></ul>
                      * 
                      */
                     std::string GetPGSpec() const;
 
                     /**
-                     * 设置<p>规格</p>
-                     * @param _pGSpec <p>规格</p>
+                     * 设置<p>规格</p><ul><li>pg.it.micro1：0.5核 1 GiB，磁盘 20～16000 GB </li><li>pg.it.small2：1 核 2 GiB，磁盘 20～32000 GB </li><li>pg.it.medium4：2 核 4 GiB，磁盘 20～32000 GB </li><li>pg.it.medium6：2 核 6 GiB，磁盘 20～32000 GB </li><li>pg.it.large8：4 核 8 GiB，磁盘 20～32000 GB </li><li>pg.it.2xlarge16：8 核 16 GiB，磁盘 20～32000 GB </li><li>pg.it.4xlarge32：16 核 32 GiB，磁盘 20～32000 GB </li><li>pg.it.8xlarge64：32 核 64 GiB，磁盘 20～32000 GB</li></ul>
+                     * @param _pGSpec <p>规格</p><ul><li>pg.it.micro1：0.5核 1 GiB，磁盘 20～16000 GB </li><li>pg.it.small2：1 核 2 GiB，磁盘 20～32000 GB </li><li>pg.it.medium4：2 核 4 GiB，磁盘 20～32000 GB </li><li>pg.it.medium6：2 核 6 GiB，磁盘 20～32000 GB </li><li>pg.it.large8：4 核 8 GiB，磁盘 20～32000 GB </li><li>pg.it.2xlarge16：8 核 16 GiB，磁盘 20～32000 GB </li><li>pg.it.4xlarge32：16 核 32 GiB，磁盘 20～32000 GB </li><li>pg.it.8xlarge64：32 核 64 GiB，磁盘 20～32000 GB</li></ul>
                      * 
                      */
                     void SetPGSpec(const std::string& _pGSpec);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PGStorageHasBeenSet() const;
 
                     /**
-                     * 获取<p>实例类型（独享/共享）</p><p>参数格式：SHARED：共享，DEDICATED：独享； 仅满足要求的套餐支持独享；仅有独享pg支持指定pg参数（如规格、磁盘）</p>
-                     * @return TenantType <p>实例类型（独享/共享）</p><p>参数格式：SHARED：共享，DEDICATED：独享； 仅满足要求的套餐支持独享；仅有独享pg支持指定pg参数（如规格、磁盘）</p>
+                     * 获取<p>实例类型（微型/标准）</p><p>参数格式：SHARED：微型，DEDICATED：标准； 仅满足要求的套餐支持标准；仅有标准pg支持指定pg参数（如规格、磁盘）</p>
+                     * @return TenantType <p>实例类型（微型/标准）</p><p>参数格式：SHARED：微型，DEDICATED：标准； 仅满足要求的套餐支持标准；仅有标准pg支持指定pg参数（如规格、磁盘）</p>
                      * 
                      */
                     std::string GetTenantType() const;
 
                     /**
-                     * 设置<p>实例类型（独享/共享）</p><p>参数格式：SHARED：共享，DEDICATED：独享； 仅满足要求的套餐支持独享；仅有独享pg支持指定pg参数（如规格、磁盘）</p>
-                     * @param _tenantType <p>实例类型（独享/共享）</p><p>参数格式：SHARED：共享，DEDICATED：独享； 仅满足要求的套餐支持独享；仅有独享pg支持指定pg参数（如规格、磁盘）</p>
+                     * 设置<p>实例类型（微型/标准）</p><p>参数格式：SHARED：微型，DEDICATED：标准； 仅满足要求的套餐支持标准；仅有标准pg支持指定pg参数（如规格、磁盘）</p>
+                     * @param _tenantType <p>实例类型（微型/标准）</p><p>参数格式：SHARED：微型，DEDICATED：标准； 仅满足要求的套餐支持标准；仅有标准pg支持指定pg参数（如规格、磁盘）</p>
                      * 
                      */
                     void SetTenantType(const std::string& _tenantType);
@@ -112,7 +112,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>规格</p>
+                     * <p>规格</p><ul><li>pg.it.micro1：0.5核 1 GiB，磁盘 20～16000 GB </li><li>pg.it.small2：1 核 2 GiB，磁盘 20～32000 GB </li><li>pg.it.medium4：2 核 4 GiB，磁盘 20～32000 GB </li><li>pg.it.medium6：2 核 6 GiB，磁盘 20～32000 GB </li><li>pg.it.large8：4 核 8 GiB，磁盘 20～32000 GB </li><li>pg.it.2xlarge16：8 核 16 GiB，磁盘 20～32000 GB </li><li>pg.it.4xlarge32：16 核 32 GiB，磁盘 20～32000 GB </li><li>pg.it.8xlarge64：32 核 64 GiB，磁盘 20～32000 GB</li></ul>
                      */
                     std::string m_pGSpec;
                     bool m_pGSpecHasBeenSet;
@@ -124,7 +124,7 @@ namespace TencentCloud
                     bool m_pGStorageHasBeenSet;
 
                     /**
-                     * <p>实例类型（独享/共享）</p><p>参数格式：SHARED：共享，DEDICATED：独享； 仅满足要求的套餐支持独享；仅有独享pg支持指定pg参数（如规格、磁盘）</p>
+                     * <p>实例类型（微型/标准）</p><p>参数格式：SHARED：微型，DEDICATED：标准； 仅满足要求的套餐支持标准；仅有标准pg支持指定pg参数（如规格、磁盘）</p>
                      */
                     std::string m_tenantType;
                     bool m_tenantTypeHasBeenSet;

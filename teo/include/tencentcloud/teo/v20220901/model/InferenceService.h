@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/teo/v20220901/model/InferenceContainerConfig.h>
 #include <tencentcloud/teo/v20220901/model/InferenceResourceConfig.h>
+#include <tencentcloud/teo/v20220901/model/InferenceAffinityConfig.h>
 
 
 namespace TencentCloud
@@ -49,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取推理服务 ID。
-                     * @return ServiceId 推理服务 ID。
+                     * 获取<p>推理服务 ID。</p>
+                     * @return ServiceId <p>推理服务 ID。</p>
                      * 
                      */
                     std::string GetServiceId() const;
 
                     /**
-                     * 设置推理服务 ID。
-                     * @param _serviceId 推理服务 ID。
+                     * 设置<p>推理服务 ID。</p>
+                     * @param _serviceId <p>推理服务 ID。</p>
                      * 
                      */
                     void SetServiceId(const std::string& _serviceId);
@@ -70,15 +71,15 @@ namespace TencentCloud
                     bool ServiceIdHasBeenSet() const;
 
                     /**
-                     * 获取推理服务的名称。
-                     * @return Name 推理服务的名称。
+                     * 获取<p>推理服务的名称。</p>
+                     * @return Name <p>推理服务的名称。</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置推理服务的名称。
-                     * @param _name 推理服务的名称。
+                     * 设置<p>推理服务的名称。</p>
+                     * @param _name <p>推理服务的名称。</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -91,15 +92,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取描述信息。
-                     * @return Description 描述信息。
+                     * 获取<p>描述信息。</p>
+                     * @return Description <p>描述信息。</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置描述信息。
-                     * @param _description 描述信息。
+                     * 设置<p>描述信息。</p>
+                     * @param _description <p>描述信息。</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -112,15 +113,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取模型服务需要监听的端口。仅支持 1-65535 之间的整数。
-                     * @return ListenPort 模型服务需要监听的端口。仅支持 1-65535 之间的整数。
+                     * 获取<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+                     * @return ListenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
                      * 
                      */
                     int64_t GetListenPort() const;
 
                     /**
-                     * 设置模型服务需要监听的端口。仅支持 1-65535 之间的整数。
-                     * @param _listenPort 模型服务需要监听的端口。仅支持 1-65535 之间的整数。
+                     * 设置<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+                     * @param _listenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
                      * 
                      */
                     void SetListenPort(const int64_t& _listenPort);
@@ -133,15 +134,15 @@ namespace TencentCloud
                     bool ListenPortHasBeenSet() const;
 
                     /**
-                     * 获取推理服务的请求路径列表。最多支持 20 个路径。
-                     * @return RequestPaths 推理服务的请求路径列表。最多支持 20 个路径。
+                     * 获取<p>推理服务的请求路径列表。最多支持 20 个路径。</p>
+                     * @return RequestPaths <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
                      * 
                      */
                     std::vector<std::string> GetRequestPaths() const;
 
                     /**
-                     * 设置推理服务的请求路径列表。最多支持 20 个路径。
-                     * @param _requestPaths 推理服务的请求路径列表。最多支持 20 个路径。
+                     * 设置<p>推理服务的请求路径列表。最多支持 20 个路径。</p>
+                     * @param _requestPaths <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
                      * 
                      */
                     void SetRequestPaths(const std::vector<std::string>& _requestPaths);
@@ -154,15 +155,15 @@ namespace TencentCloud
                     bool RequestPathsHasBeenSet() const;
 
                     /**
-                     * 获取推理服务的容器配置。
-                     * @return Containers 推理服务的容器配置。
+                     * 获取<p>推理服务的容器配置。</p>
+                     * @return Containers <p>推理服务的容器配置。</p>
                      * 
                      */
                     std::vector<InferenceContainerConfig> GetContainers() const;
 
                     /**
-                     * 设置推理服务的容器配置。
-                     * @param _containers 推理服务的容器配置。
+                     * 设置<p>推理服务的容器配置。</p>
+                     * @param _containers <p>推理服务的容器配置。</p>
                      * 
                      */
                     void SetContainers(const std::vector<InferenceContainerConfig>& _containers);
@@ -175,15 +176,15 @@ namespace TencentCloud
                     bool ContainersHasBeenSet() const;
 
                     /**
-                     * 获取推理服务的资源配置。
-                     * @return ResourceConfig 推理服务的资源配置。
+                     * 获取<p>推理服务的资源配置。</p>
+                     * @return ResourceConfig <p>推理服务的资源配置。</p>
                      * 
                      */
                     InferenceResourceConfig GetResourceConfig() const;
 
                     /**
-                     * 设置推理服务的资源配置。
-                     * @param _resourceConfig 推理服务的资源配置。
+                     * 设置<p>推理服务的资源配置。</p>
+                     * @param _resourceConfig <p>推理服务的资源配置。</p>
                      * 
                      */
                     void SetResourceConfig(const InferenceResourceConfig& _resourceConfig);
@@ -196,15 +197,36 @@ namespace TencentCloud
                     bool ResourceConfigHasBeenSet() const;
 
                     /**
-                     * 获取推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
-                     * @return Status 推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
+                     * 获取<p>推理服务亲和性配置。</p>
+                     * @return AffinityConfig <p>推理服务亲和性配置。</p>
+                     * 
+                     */
+                    InferenceAffinityConfig GetAffinityConfig() const;
+
+                    /**
+                     * 设置<p>推理服务亲和性配置。</p>
+                     * @param _affinityConfig <p>推理服务亲和性配置。</p>
+                     * 
+                     */
+                    void SetAffinityConfig(const InferenceAffinityConfig& _affinityConfig);
+
+                    /**
+                     * 判断参数 AffinityConfig 是否已赋值
+                     * @return AffinityConfig 是否已赋值
+                     * 
+                     */
+                    bool AffinityConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
+                     * @return Status <p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
-                     * @param _status 推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
+                     * 设置<p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
+                     * @param _status <p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -217,15 +239,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
-                     * @return ScalingStatus 伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
+                     * 获取<p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
+                     * @return ScalingStatus <p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
                      * 
                      */
                     std::string GetScalingStatus() const;
 
                     /**
-                     * 设置伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
-                     * @param _scalingStatus 伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
+                     * 设置<p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
+                     * @param _scalingStatus <p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
                      * 
                      */
                     void SetScalingStatus(const std::string& _scalingStatus);
@@ -238,15 +260,15 @@ namespace TencentCloud
                     bool ScalingStatusHasBeenSet() const;
 
                     /**
-                     * 获取当前运行中的实例数量。
-                     * @return CurrentInstanceCount 当前运行中的实例数量。
+                     * 获取<p>当前运行中的实例数量。</p>
+                     * @return CurrentInstanceCount <p>当前运行中的实例数量。</p>
                      * 
                      */
                     int64_t GetCurrentInstanceCount() const;
 
                     /**
-                     * 设置当前运行中的实例数量。
-                     * @param _currentInstanceCount 当前运行中的实例数量。
+                     * 设置<p>当前运行中的实例数量。</p>
+                     * @param _currentInstanceCount <p>当前运行中的实例数量。</p>
                      * 
                      */
                     void SetCurrentInstanceCount(const int64_t& _currentInstanceCount);
@@ -259,15 +281,15 @@ namespace TencentCloud
                     bool CurrentInstanceCountHasBeenSet() const;
 
                     /**
-                     * 获取推理访问地址，可通过链接访问底层模型进行推理。
-                     * @return InferenceURL 推理访问地址，可通过链接访问底层模型进行推理。
+                     * 获取<p>推理访问地址，可通过链接访问底层模型进行推理。</p>
+                     * @return InferenceURL <p>推理访问地址，可通过链接访问底层模型进行推理。</p>
                      * 
                      */
                     std::string GetInferenceURL() const;
 
                     /**
-                     * 设置推理访问地址，可通过链接访问底层模型进行推理。
-                     * @param _inferenceURL 推理访问地址，可通过链接访问底层模型进行推理。
+                     * 设置<p>推理访问地址，可通过链接访问底层模型进行推理。</p>
+                     * @param _inferenceURL <p>推理访问地址，可通过链接访问底层模型进行推理。</p>
                      * 
                      */
                     void SetInferenceURL(const std::string& _inferenceURL);
@@ -280,15 +302,15 @@ namespace TencentCloud
                     bool InferenceURLHasBeenSet() const;
 
                     /**
-                     * 获取创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
-                     * @return CreateTime 创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+                     * 获取<p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+                     * @return CreateTime <p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
-                     * @param _createTime 创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+                     * 设置<p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+                     * @param _createTime <p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -301,15 +323,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
-                     * @return UpdateTime 最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+                     * 获取<p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+                     * @return UpdateTime <p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
-                     * @param _updateTime 最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+                     * 设置<p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+                     * @param _updateTime <p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -324,79 +346,85 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 推理服务 ID。
+                     * <p>推理服务 ID。</p>
                      */
                     std::string m_serviceId;
                     bool m_serviceIdHasBeenSet;
 
                     /**
-                     * 推理服务的名称。
+                     * <p>推理服务的名称。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 描述信息。
+                     * <p>描述信息。</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 模型服务需要监听的端口。仅支持 1-65535 之间的整数。
+                     * <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
                      */
                     int64_t m_listenPort;
                     bool m_listenPortHasBeenSet;
 
                     /**
-                     * 推理服务的请求路径列表。最多支持 20 个路径。
+                     * <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
                      */
                     std::vector<std::string> m_requestPaths;
                     bool m_requestPathsHasBeenSet;
 
                     /**
-                     * 推理服务的容器配置。
+                     * <p>推理服务的容器配置。</p>
                      */
                     std::vector<InferenceContainerConfig> m_containers;
                     bool m_containersHasBeenSet;
 
                     /**
-                     * 推理服务的资源配置。
+                     * <p>推理服务的资源配置。</p>
                      */
                     InferenceResourceConfig m_resourceConfig;
                     bool m_resourceConfigHasBeenSet;
 
                     /**
-                     * 推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
+                     * <p>推理服务亲和性配置。</p>
+                     */
+                    InferenceAffinityConfig m_affinityConfig;
+                    bool m_affinityConfigHasBeenSet;
+
+                    /**
+                     * <p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
+                     * <p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
                      */
                     std::string m_scalingStatus;
                     bool m_scalingStatusHasBeenSet;
 
                     /**
-                     * 当前运行中的实例数量。
+                     * <p>当前运行中的实例数量。</p>
                      */
                     int64_t m_currentInstanceCount;
                     bool m_currentInstanceCountHasBeenSet;
 
                     /**
-                     * 推理访问地址，可通过链接访问底层模型进行推理。
+                     * <p>推理访问地址，可通过链接访问底层模型进行推理。</p>
                      */
                     std::string m_inferenceURL;
                     bool m_inferenceURLHasBeenSet;
 
                     /**
-                     * 创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+                     * <p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+                     * <p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

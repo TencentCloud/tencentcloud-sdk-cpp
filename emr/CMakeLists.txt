@@ -51,6 +51,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/CFSVolume.h
   include/tencentcloud/emr/v20190103/model/DescribeInspectionTaskResultRequest.h
   include/tencentcloud/emr/v20190103/model/InquiryPriceCreateInstanceResponse.h
+  include/tencentcloud/emr/v20190103/model/PreScaleInScriptConfig.h
   include/tencentcloud/emr/v20190103/model/DescribeHDFSStorageInfoRequest.h
   include/tencentcloud/emr/v20190103/model/LoadAutoScaleStrategy.h
   include/tencentcloud/emr/v20190103/model/DescribeMetaDBInfoResponse.h
@@ -195,6 +196,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/DescribeNodeResourceConfigFastResponse.h
   include/tencentcloud/emr/v20190103/model/DescribeInsightListResponse.h
   include/tencentcloud/emr/v20190103/model/DescribeAutoScaleRecordsResponse.h
+  include/tencentcloud/emr/v20190103/model/AddShellScriptTaskResponse.h
   include/tencentcloud/emr/v20190103/model/TkeLabel.h
   include/tencentcloud/emr/v20190103/model/GroupGlobalConfs.h
   include/tencentcloud/emr/v20190103/model/DescribeInspectionTaskResultResponse.h
@@ -387,6 +389,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/DeleteNodeResourceConfigResponse.h
   include/tencentcloud/emr/v20190103/model/ConvertPreToPostClusterResponse.h
   include/tencentcloud/emr/v20190103/model/PodNewParameter.h
+  include/tencentcloud/emr/v20190103/model/AddShellScriptTaskRequest.h
   include/tencentcloud/emr/v20190103/model/ModifyResourcesTagsResponse.h
   include/tencentcloud/emr/v20190103/model/ScaleOutServiceConfGroupsInfo.h
   include/tencentcloud/emr/v20190103/model/SetNodeResourceConfigDefaultRequest.h
@@ -491,6 +494,7 @@ set(emr_src
   src/v20190103/model/CFSVolume.cpp
   src/v20190103/model/DescribeInspectionTaskResultRequest.cpp
   src/v20190103/model/InquiryPriceCreateInstanceResponse.cpp
+  src/v20190103/model/PreScaleInScriptConfig.cpp
   src/v20190103/model/DescribeHDFSStorageInfoRequest.cpp
   src/v20190103/model/LoadAutoScaleStrategy.cpp
   src/v20190103/model/DescribeMetaDBInfoResponse.cpp
@@ -635,6 +639,7 @@ set(emr_src
   src/v20190103/model/DescribeNodeResourceConfigFastResponse.cpp
   src/v20190103/model/DescribeInsightListResponse.cpp
   src/v20190103/model/DescribeAutoScaleRecordsResponse.cpp
+  src/v20190103/model/AddShellScriptTaskResponse.cpp
   src/v20190103/model/TkeLabel.cpp
   src/v20190103/model/GroupGlobalConfs.cpp
   src/v20190103/model/DescribeInspectionTaskResultResponse.cpp
@@ -827,6 +832,7 @@ set(emr_src
   src/v20190103/model/DeleteNodeResourceConfigResponse.cpp
   src/v20190103/model/ConvertPreToPostClusterResponse.cpp
   src/v20190103/model/PodNewParameter.cpp
+  src/v20190103/model/AddShellScriptTaskRequest.cpp
   src/v20190103/model/ModifyResourcesTagsResponse.cpp
   src/v20190103/model/ScaleOutServiceConfGroupsInfo.cpp
   src/v20190103/model/SetNodeResourceConfigDefaultRequest.cpp

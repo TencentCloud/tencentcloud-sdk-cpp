@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取脚本在COS上路径，已废弃
-                     * @return Path 脚本在COS上路径，已废弃
+                     * 获取<p>脚本在COS上路径，已废弃</p>
+                     * @return Path <p>脚本在COS上路径，已废弃</p>
                      * 
                      */
                     std::string GetPath() const;
 
                     /**
-                     * 设置脚本在COS上路径，已废弃
-                     * @param _path 脚本在COS上路径，已废弃
+                     * 设置<p>脚本在COS上路径，已废弃</p>
+                     * @param _path <p>脚本在COS上路径，已废弃</p>
                      * 
                      */
                     void SetPath(const std::string& _path);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PathHasBeenSet() const;
 
                     /**
-                     * 获取执行脚本参数
-                     * @return Args 执行脚本参数
+                     * 获取<p>执行脚本参数</p>
+                     * @return Args <p>执行脚本参数</p>
                      * 
                      */
                     std::vector<std::string> GetArgs() const;
 
                     /**
-                     * 设置执行脚本参数
-                     * @param _args 执行脚本参数
+                     * 设置<p>执行脚本参数</p>
+                     * @param _args <p>执行脚本参数</p>
                      * 
                      */
                     void SetArgs(const std::vector<std::string>& _args);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ArgsHasBeenSet() const;
 
                     /**
-                     * 获取COS的Bucket名称，已废弃
-                     * @return Bucket COS的Bucket名称，已废弃
+                     * 获取<p>COS的Bucket名称，已废弃</p>
+                     * @return Bucket <p>COS的Bucket名称，已废弃</p>
                      * 
                      */
                     std::string GetBucket() const;
 
                     /**
-                     * 设置COS的Bucket名称，已废弃
-                     * @param _bucket COS的Bucket名称，已废弃
+                     * 设置<p>COS的Bucket名称，已废弃</p>
+                     * @param _bucket <p>COS的Bucket名称，已废弃</p>
                      * 
                      */
                     void SetBucket(const std::string& _bucket);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool BucketHasBeenSet() const;
 
                     /**
-                     * 获取COS的Region名称，已废弃
-                     * @return Region COS的Region名称，已废弃
+                     * 获取<p>COS的Region名称，已废弃</p>
+                     * @return Region <p>COS的Region名称，已废弃</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置COS的Region名称，已废弃
-                     * @param _region COS的Region名称，已废弃
+                     * 设置<p>COS的Region名称，已废弃</p>
+                     * @param _region <p>COS的Region名称，已废弃</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取COS的Domain数据，已废弃
-                     * @return Domain COS的Domain数据，已废弃
+                     * 获取<p>COS的Domain数据，已废弃</p>
+                     * @return Domain <p>COS的Domain数据，已废弃</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置COS的Domain数据，已废弃
-                     * @param _domain COS的Domain数据，已废弃
+                     * 设置<p>COS的Domain数据，已废弃</p>
+                     * @param _domain <p>COS的Domain数据，已废弃</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取执行顺序
-                     * @return RunOrder 执行顺序
+                     * 获取<p>执行顺序</p>
+                     * @return RunOrder <p>执行顺序</p>
                      * 
                      */
                     int64_t GetRunOrder() const;
 
                     /**
-                     * 设置执行顺序
-                     * @param _runOrder 执行顺序
+                     * 设置<p>执行顺序</p>
+                     * @param _runOrder <p>执行顺序</p>
                      * 
                      */
                     void SetRunOrder(const int64_t& _runOrder);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool RunOrderHasBeenSet() const;
 
                     /**
-                     * 获取resourceAfter 或 clusterAfter
-                     * @return WhenRun resourceAfter 或 clusterAfter
+                     * 获取<p>resourceAfter 或 clusterAfter</p>
+                     * @return WhenRun <p>resourceAfter 或 clusterAfter</p>
                      * 
                      */
                     std::string GetWhenRun() const;
 
                     /**
-                     * 设置resourceAfter 或 clusterAfter
-                     * @param _whenRun resourceAfter 或 clusterAfter
+                     * 设置<p>resourceAfter 或 clusterAfter</p>
+                     * @param _whenRun <p>resourceAfter 或 clusterAfter</p>
                      * 
                      */
                     void SetWhenRun(const std::string& _whenRun);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool WhenRunHasBeenSet() const;
 
                     /**
-                     * 获取脚本文件名，已废弃
-                     * @return CosFileName 脚本文件名，已废弃
+                     * 获取<p>脚本文件名，已废弃</p>
+                     * @return CosFileName <p>脚本文件名，已废弃</p>
                      * 
                      */
                     std::string GetCosFileName() const;
 
                     /**
-                     * 设置脚本文件名，已废弃
-                     * @param _cosFileName 脚本文件名，已废弃
+                     * 设置<p>脚本文件名，已废弃</p>
+                     * @param _cosFileName <p>脚本文件名，已废弃</p>
                      * 
                      */
                     void SetCosFileName(const std::string& _cosFileName);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool CosFileNameHasBeenSet() const;
 
                     /**
-                     * 获取脚本的cos地址
-                     * @return CosFileURI 脚本的cos地址
+                     * 获取<p>脚本的cos地址</p>
+                     * @return CosFileURI <p>脚本的cos地址</p>
                      * 
                      */
                     std::string GetCosFileURI() const;
 
                     /**
-                     * 设置脚本的cos地址
-                     * @param _cosFileURI 脚本的cos地址
+                     * 设置<p>脚本的cos地址</p>
+                     * @param _cosFileURI <p>脚本的cos地址</p>
                      * 
                      */
                     void SetCosFileURI(const std::string& _cosFileURI);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool CosFileURIHasBeenSet() const;
 
                     /**
-                     * 获取cos的SecretId
-                     * @return CosSecretId cos的SecretId
+                     * 获取<p>cos的SecretId</p>
+                     * @return CosSecretId <p>cos的SecretId</p>
                      * 
                      */
                     std::string GetCosSecretId() const;
 
                     /**
-                     * 设置cos的SecretId
-                     * @param _cosSecretId cos的SecretId
+                     * 设置<p>cos的SecretId</p>
+                     * @param _cosSecretId <p>cos的SecretId</p>
                      * 
                      */
                     void SetCosSecretId(const std::string& _cosSecretId);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool CosSecretIdHasBeenSet() const;
 
                     /**
-                     * 获取Cos的SecretKey
-                     * @return CosSecretKey Cos的SecretKey
+                     * 获取<p>Cos的SecretKey</p>
+                     * @return CosSecretKey <p>Cos的SecretKey</p>
                      * 
                      */
                     std::string GetCosSecretKey() const;
 
                     /**
-                     * 设置Cos的SecretKey
-                     * @param _cosSecretKey Cos的SecretKey
+                     * 设置<p>Cos的SecretKey</p>
+                     * @param _cosSecretKey <p>Cos的SecretKey</p>
                      * 
                      */
                     void SetCosSecretKey(const std::string& _cosSecretKey);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool CosSecretKeyHasBeenSet() const;
 
                     /**
-                     * 获取cos的appid，已废弃
-                     * @return AppId cos的appid，已废弃
+                     * 获取<p>cos的appid，已废弃</p>
+                     * @return AppId <p>cos的appid，已废弃</p>
                      * 
                      */
                     std::string GetAppId() const;
 
                     /**
-                     * 设置cos的appid，已废弃
-                     * @param _appId cos的appid，已废弃
+                     * 设置<p>cos的appid，已废弃</p>
+                     * @param _appId <p>cos的appid，已废弃</p>
                      * 
                      */
                     void SetAppId(const std::string& _appId);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return Remark 备注
+                     * 获取<p>备注</p>
+                     * @return Remark <p>备注</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注
-                     * @param _remark 备注
+                     * 设置<p>备注</p>
+                     * @param _remark <p>备注</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -322,79 +322,79 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 脚本在COS上路径，已废弃
+                     * <p>脚本在COS上路径，已废弃</p>
                      */
                     std::string m_path;
                     bool m_pathHasBeenSet;
 
                     /**
-                     * 执行脚本参数
+                     * <p>执行脚本参数</p>
                      */
                     std::vector<std::string> m_args;
                     bool m_argsHasBeenSet;
 
                     /**
-                     * COS的Bucket名称，已废弃
+                     * <p>COS的Bucket名称，已废弃</p>
                      */
                     std::string m_bucket;
                     bool m_bucketHasBeenSet;
 
                     /**
-                     * COS的Region名称，已废弃
+                     * <p>COS的Region名称，已废弃</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * COS的Domain数据，已废弃
+                     * <p>COS的Domain数据，已废弃</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
 
                     /**
-                     * 执行顺序
+                     * <p>执行顺序</p>
                      */
                     int64_t m_runOrder;
                     bool m_runOrderHasBeenSet;
 
                     /**
-                     * resourceAfter 或 clusterAfter
+                     * <p>resourceAfter 或 clusterAfter</p>
                      */
                     std::string m_whenRun;
                     bool m_whenRunHasBeenSet;
 
                     /**
-                     * 脚本文件名，已废弃
+                     * <p>脚本文件名，已废弃</p>
                      */
                     std::string m_cosFileName;
                     bool m_cosFileNameHasBeenSet;
 
                     /**
-                     * 脚本的cos地址
+                     * <p>脚本的cos地址</p>
                      */
                     std::string m_cosFileURI;
                     bool m_cosFileURIHasBeenSet;
 
                     /**
-                     * cos的SecretId
+                     * <p>cos的SecretId</p>
                      */
                     std::string m_cosSecretId;
                     bool m_cosSecretIdHasBeenSet;
 
                     /**
-                     * Cos的SecretKey
+                     * <p>Cos的SecretKey</p>
                      */
                     std::string m_cosSecretKey;
                     bool m_cosSecretKeyHasBeenSet;
 
                     /**
-                     * cos的appid，已废弃
+                     * <p>cos的appid，已废弃</p>
                      */
                     std::string m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;

@@ -30,7 +30,8 @@ DescribeNodeSpecRequest::DescribeNodeSpecRequest() :
     m_productIdHasBeenSet(false),
     m_sceneNameHasBeenSet(false),
     m_resourceBaseTypeHasBeenSet(false),
-    m_computeResourceIdHasBeenSet(false)
+    m_computeResourceIdHasBeenSet(false),
+    m_nativeNodeTypeHasBeenSet(false)
 {
 }
 
@@ -103,6 +104,14 @@ string DescribeNodeSpecRequest::ToJsonString() const
         string key = "ComputeResourceId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_computeResourceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nativeNodeTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NativeNodeType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_nativeNodeType.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -239,6 +248,22 @@ void DescribeNodeSpecRequest::SetComputeResourceId(const string& _computeResourc
 bool DescribeNodeSpecRequest::ComputeResourceIdHasBeenSet() const
 {
     return m_computeResourceIdHasBeenSet;
+}
+
+string DescribeNodeSpecRequest::GetNativeNodeType() const
+{
+    return m_nativeNodeType;
+}
+
+void DescribeNodeSpecRequest::SetNativeNodeType(const string& _nativeNodeType)
+{
+    m_nativeNodeType = _nativeNodeType;
+    m_nativeNodeTypeHasBeenSet = true;
+}
+
+bool DescribeNodeSpecRequest::NativeNodeTypeHasBeenSet() const
+{
+    return m_nativeNodeTypeHasBeenSet;
 }
 
 

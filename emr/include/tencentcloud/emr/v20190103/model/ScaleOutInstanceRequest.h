@@ -720,6 +720,27 @@ namespace TencentCloud
                      */
                     bool PartitionNumberHasBeenSet() const;
 
+                    /**
+                     * 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @return NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    std::string GetNodeType() const;
+
+                    /**
+                     * 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @param _nodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    void SetNodeType(const std::string& _nodeType);
+
+                    /**
+                     * 判断参数 NodeType 是否已赋值
+                     * @return NodeType 是否已赋值
+                     * 
+                     */
+                    bool NodeTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -913,6 +934,12 @@ namespace TencentCloud
                      */
                     int64_t m_partitionNumber;
                     bool m_partitionNumberHasBeenSet;
+
+                    /**
+                     * <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     */
+                    std::string m_nodeType;
+                    bool m_nodeTypeHasBeenSet;
 
                 };
             }

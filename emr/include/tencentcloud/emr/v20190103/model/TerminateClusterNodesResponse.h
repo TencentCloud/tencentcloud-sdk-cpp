@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取缩容流程ID。
-                     * @return FlowId 缩容流程ID。
+                     * 获取<p>缩容流程ID。</p>
+                     * @return FlowId <p>缩容流程ID。</p>
                      * 
                      */
                     int64_t GetFlowId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 缩容流程ID。
+                     * <p>缩容流程ID。</p>
                      */
                     int64_t m_flowId;
                     bool m_flowIdHasBeenSet;

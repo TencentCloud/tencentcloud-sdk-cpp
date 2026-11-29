@@ -27,7 +27,8 @@ DescribeNodeDataDisksResponse::DescribeNodeDataDisksResponse() :
     m_totalCountHasBeenSet(false),
     m_cBSListHasBeenSet(false),
     m_maxSizeHasBeenSet(false),
-    m_maxThroughputPerformanceHasBeenSet(false)
+    m_maxThroughputPerformanceHasBeenSet(false),
+    m_extraPerformanceRangeHasBeenSet(false)
 {
 }
 
@@ -115,6 +116,19 @@ CoreInternalOutcome DescribeNodeDataDisksResponse::Deserialize(const string &pay
         m_maxThroughputPerformanceHasBeenSet = true;
     }
 
+    if (rsp.HasMember("ExtraPerformanceRange") && !rsp["ExtraPerformanceRange"].IsNull())
+    {
+        if (!rsp["ExtraPerformanceRange"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ExtraPerformanceRange` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["ExtraPerformanceRange"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_extraPerformanceRange.push_back((*itr).GetInt64());
+        }
+        m_extraPerformanceRangeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -162,6 +176,19 @@ string DescribeNodeDataDisksResponse::ToJsonString() const
         string key = "MaxThroughputPerformance";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_maxThroughputPerformance, allocator);
+    }
+
+    if (m_extraPerformanceRangeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExtraPerformanceRange";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_extraPerformanceRange.begin(); itr != m_extraPerformanceRange.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
+        }
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -214,6 +241,16 @@ int64_t DescribeNodeDataDisksResponse::GetMaxThroughputPerformance() const
 bool DescribeNodeDataDisksResponse::MaxThroughputPerformanceHasBeenSet() const
 {
     return m_maxThroughputPerformanceHasBeenSet;
+}
+
+vector<int64_t> DescribeNodeDataDisksResponse::GetExtraPerformanceRange() const
+{
+    return m_extraPerformanceRange;
+}
+
+bool DescribeNodeDataDisksResponse::ExtraPerformanceRangeHasBeenSet() const
+{
+    return m_extraPerformanceRangeHasBeenSet;
 }
 
 

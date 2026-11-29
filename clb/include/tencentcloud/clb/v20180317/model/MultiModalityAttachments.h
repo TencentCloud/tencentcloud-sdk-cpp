@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>base64 url编码的文件内容</p>
-                     * @return Data <p>base64 url编码的文件内容</p>
+                     * 获取<p>附件文件内容。image、pdf、video 使用完整 Base64 data URL；audio 使用 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>audio 仅用于 /v1/realtime；原始 WAV 文件不超过 5 MiB，音频时长大于 0 且不超过 10 秒。</p>
+                     * @return Data <p>附件文件内容。image、pdf、video 使用完整 Base64 data URL；audio 使用 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>audio 仅用于 /v1/realtime；原始 WAV 文件不超过 5 MiB，音频时长大于 0 且不超过 10 秒。</p>
                      * 
                      */
                     std::string GetData() const;
 
                     /**
-                     * 设置<p>base64 url编码的文件内容</p>
-                     * @param _data <p>base64 url编码的文件内容</p>
+                     * 设置<p>附件文件内容。image、pdf、video 使用完整 Base64 data URL；audio 使用 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>audio 仅用于 /v1/realtime；原始 WAV 文件不超过 5 MiB，音频时长大于 0 且不超过 10 秒。</p>
+                     * @param _data <p>附件文件内容。image、pdf、video 使用完整 Base64 data URL；audio 使用 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>audio 仅用于 /v1/realtime；原始 WAV 文件不超过 5 MiB，音频时长大于 0 且不超过 10 秒。</p>
                      * 
                      */
                     void SetData(const std::string& _data);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DataHasBeenSet() const;
 
                     /**
-                     * 获取<p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li></ul>
-                     * @return Type <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li></ul>
+                     * 获取<p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li><li>audio： 音频，仅用于 RequestPath=/v1/realtime，Data 为 PCM WAV 纯 Base64</li></ul>
+                     * @return Type <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li><li>audio： 音频，仅用于 RequestPath=/v1/realtime，Data 为 PCM WAV 纯 Base64</li></ul>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li></ul>
-                     * @param _type <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li></ul>
+                     * 设置<p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li><li>audio： 音频，仅用于 RequestPath=/v1/realtime，Data 为 PCM WAV 纯 Base64</li></ul>
+                     * @param _type <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li><li>audio： 音频，仅用于 RequestPath=/v1/realtime，Data 为 PCM WAV 纯 Base64</li></ul>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>base64 url编码的文件内容</p>
+                     * <p>附件文件内容。image、pdf、video 使用完整 Base64 data URL；audio 使用 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>audio 仅用于 /v1/realtime；原始 WAV 文件不超过 5 MiB，音频时长大于 0 且不超过 10 秒。</p>
                      */
                     std::string m_data;
                     bool m_dataHasBeenSet;
 
                     /**
-                     * <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li></ul>
+                     * <p>附件类型</p><p>枚举值：</p><ul><li>image： 图像</li><li>pdf： pdf（文件）</li><li>video： 视频</li><li>audio： 音频，仅用于 RequestPath=/v1/realtime，Data 为 PCM WAV 纯 Base64</li></ul>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;

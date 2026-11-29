@@ -471,6 +471,31 @@ namespace TencentCloud
                      */
                     bool AccountIdHasBeenSet() const;
 
+                    /**
+                     * 获取记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return MemoryEnabled 记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetMemoryEnabled() const;
+
+                    /**
+                     * 设置记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _memoryEnabled 记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetMemoryEnabled(const bool& _memoryEnabled);
+
+                    /**
+                     * 判断参数 MemoryEnabled 是否已赋值
+                     * @return MemoryEnabled 是否已赋值
+                     * 
+                     */
+                    bool MemoryEnabledHasBeenSet() const;
+
                 private:
 
                     /**
@@ -591,6 +616,13 @@ namespace TencentCloud
                      */
                     std::string m_accountId;
                     bool m_accountIdHasBeenSet;
+
+                    /**
+                     * 记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_memoryEnabled;
+                    bool m_memoryEnabledHasBeenSet;
 
                 };
             }

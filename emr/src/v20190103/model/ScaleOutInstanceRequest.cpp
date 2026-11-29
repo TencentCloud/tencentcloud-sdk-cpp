@@ -54,7 +54,8 @@ ScaleOutInstanceRequest::ScaleOutInstanceRequest() :
     m_computeResourceAdvanceParamsHasBeenSet(false),
     m_nodeMarksHasBeenSet(false),
     m_warehouseNameHasBeenSet(false),
-    m_partitionNumberHasBeenSet(false)
+    m_partitionNumberHasBeenSet(false),
+    m_nodeTypeHasBeenSet(false)
 {
 }
 
@@ -357,6 +358,14 @@ string ScaleOutInstanceRequest::ToJsonString() const
         string key = "PartitionNumber";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_partitionNumber, allocator);
+    }
+
+    if (m_nodeTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_nodeType.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -877,6 +886,22 @@ void ScaleOutInstanceRequest::SetPartitionNumber(const int64_t& _partitionNumber
 bool ScaleOutInstanceRequest::PartitionNumberHasBeenSet() const
 {
     return m_partitionNumberHasBeenSet;
+}
+
+string ScaleOutInstanceRequest::GetNodeType() const
+{
+    return m_nodeType;
+}
+
+void ScaleOutInstanceRequest::SetNodeType(const string& _nodeType)
+{
+    m_nodeType = _nodeType;
+    m_nodeTypeHasBeenSet = true;
+}
+
+bool ScaleOutInstanceRequest::NodeTypeHasBeenSet() const
+{
+    return m_nodeTypeHasBeenSet;
 }
 
 

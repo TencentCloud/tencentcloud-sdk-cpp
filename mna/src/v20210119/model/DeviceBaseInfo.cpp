@@ -34,7 +34,9 @@ DeviceBaseInfo::DeviceBaseInfo() :
     m_flowTruncHasBeenSet(false),
     m_snHasBeenSet(false),
     m_vendorHasBeenSet(false),
-    m_allowedRegionsHasBeenSet(false)
+    m_allowedRegionsHasBeenSet(false),
+    m_allowedClusterIdsHasBeenSet(false),
+    m_accessClustersSourceHasBeenSet(false)
 {
 }
 
@@ -186,6 +188,29 @@ CoreInternalOutcome DeviceBaseInfo::Deserialize(const rapidjson::Value &value)
         m_allowedRegionsHasBeenSet = true;
     }
 
+    if (value.HasMember("AllowedClusterIds") && !value["AllowedClusterIds"].IsNull())
+    {
+        if (!value["AllowedClusterIds"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `DeviceBaseInfo.AllowedClusterIds` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AllowedClusterIds"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_allowedClusterIds.push_back((*itr).GetString());
+        }
+        m_allowedClusterIdsHasBeenSet = true;
+    }
+
+    if (value.HasMember("AccessClustersSource") && !value["AccessClustersSource"].IsNull())
+    {
+        if (!value["AccessClustersSource"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `DeviceBaseInfo.AccessClustersSource` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_accessClustersSource = string(value["AccessClustersSource"].GetString());
+        m_accessClustersSourceHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -308,6 +333,27 @@ void DeviceBaseInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_allowedClusterIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AllowedClusterIds";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_allowedClusterIds.begin(); itr != m_allowedClusterIds.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_accessClustersSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccessClustersSource";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_accessClustersSource.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -535,5 +581,37 @@ void DeviceBaseInfo::SetAllowedRegions(const vector<string>& _allowedRegions)
 bool DeviceBaseInfo::AllowedRegionsHasBeenSet() const
 {
     return m_allowedRegionsHasBeenSet;
+}
+
+vector<string> DeviceBaseInfo::GetAllowedClusterIds() const
+{
+    return m_allowedClusterIds;
+}
+
+void DeviceBaseInfo::SetAllowedClusterIds(const vector<string>& _allowedClusterIds)
+{
+    m_allowedClusterIds = _allowedClusterIds;
+    m_allowedClusterIdsHasBeenSet = true;
+}
+
+bool DeviceBaseInfo::AllowedClusterIdsHasBeenSet() const
+{
+    return m_allowedClusterIdsHasBeenSet;
+}
+
+string DeviceBaseInfo::GetAccessClustersSource() const
+{
+    return m_accessClustersSource;
+}
+
+void DeviceBaseInfo::SetAccessClustersSource(const string& _accessClustersSource)
+{
+    m_accessClustersSource = _accessClustersSource;
+    m_accessClustersSourceHasBeenSet = true;
+}
+
+bool DeviceBaseInfo::AccessClustersSourceHasBeenSet() const
+{
+    return m_accessClustersSourceHasBeenSet;
 }
 

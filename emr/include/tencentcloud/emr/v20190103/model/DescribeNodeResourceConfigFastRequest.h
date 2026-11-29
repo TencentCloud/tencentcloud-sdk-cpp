@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群实例Id
-                     * @return InstanceId 集群实例Id
+                     * 获取<p>集群实例Id</p>
+                     * @return InstanceId <p>集群实例Id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置集群实例Id
-                     * @param _instanceId 集群实例Id
+                     * 设置<p>集群实例Id</p>
+                     * @param _instanceId <p>集群实例Id</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取节点类型 CORE TASK ROUTER ALL
-                     * @return ResourceType 节点类型 CORE TASK ROUTER ALL
+                     * 获取<p>节点类型 CORE TASK ROUTER ALL</p>
+                     * @return ResourceType <p>节点类型 CORE TASK ROUTER ALL</p>
                      * 
                      */
                     std::string GetResourceType() const;
 
                     /**
-                     * 设置节点类型 CORE TASK ROUTER ALL
-                     * @param _resourceType 节点类型 CORE TASK ROUTER ALL
+                     * 设置<p>节点类型 CORE TASK ROUTER ALL</p>
+                     * @param _resourceType <p>节点类型 CORE TASK ROUTER ALL</p>
                      * 
                      */
                     void SetResourceType(const std::string& _resourceType);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ResourceTypeHasBeenSet() const;
 
                     /**
-                     * 获取计费类型
-                     * @return PayMode 计费类型
+                     * 获取<p>计费类型</p>
+                     * @return PayMode <p>计费类型</p>
                      * 
                      */
                     int64_t GetPayMode() const;
 
                     /**
-                     * 设置计费类型
-                     * @param _payMode 计费类型
+                     * 设置<p>计费类型</p>
+                     * @param _payMode <p>计费类型</p>
                      * 
                      */
                     void SetPayMode(const int64_t& _payMode);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool PayModeHasBeenSet() const;
 
                     /**
-                     * 获取可用区ID
-                     * @return ZoneId 可用区ID
+                     * 获取<p>可用区ID</p>
+                     * @return ZoneId <p>可用区ID</p>
                      * 
                      */
                     int64_t GetZoneId() const;
 
                     /**
-                     * 设置可用区ID
-                     * @param _zoneId 可用区ID
+                     * 设置<p>可用区ID</p>
+                     * @param _zoneId <p>可用区ID</p>
                      * 
                      */
                     void SetZoneId(const int64_t& _zoneId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取类型为ComputeResource和EMR以及默认，默认为EMR
-                     * @return ResourceBaseType 类型为ComputeResource和EMR以及默认，默认为EMR
+                     * 获取<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+                     * @return ResourceBaseType <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
                      * 
                      */
                     std::string GetResourceBaseType() const;
 
                     /**
-                     * 设置类型为ComputeResource和EMR以及默认，默认为EMR
-                     * @param _resourceBaseType 类型为ComputeResource和EMR以及默认，默认为EMR
+                     * 设置<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+                     * @param _resourceBaseType <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
                      * 
                      */
                     void SetResourceBaseType(const std::string& _resourceBaseType);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool ResourceBaseTypeHasBeenSet() const;
 
                     /**
-                     * 获取计算资源id
-                     * @return ComputeResourceId 计算资源id
+                     * 获取<p>计算资源id</p>
+                     * @return ComputeResourceId <p>计算资源id</p>
                      * 
                      */
                     std::string GetComputeResourceId() const;
 
                     /**
-                     * 设置计算资源id
-                     * @param _computeResourceId 计算资源id
+                     * 设置<p>计算资源id</p>
+                     * @param _computeResourceId <p>计算资源id</p>
                      * 
                      */
                     void SetComputeResourceId(const std::string& _computeResourceId);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool ComputeResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取硬件类型
-                     * @return HardwareResourceType 硬件类型
+                     * 获取<p>硬件类型</p>
+                     * @return HardwareResourceType <p>硬件类型</p>
                      * 
                      */
                     std::string GetHardwareResourceType() const;
 
                     /**
-                     * 设置硬件类型
-                     * @param _hardwareResourceType 硬件类型
+                     * 设置<p>硬件类型</p>
+                     * @param _hardwareResourceType <p>硬件类型</p>
                      * 
                      */
                     void SetHardwareResourceType(const std::string& _hardwareResourceType);
@@ -189,49 +189,76 @@ namespace TencentCloud
                      */
                     bool HardwareResourceTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @return NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    std::string GetNodeType() const;
+
+                    /**
+                     * 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @param _nodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    void SetNodeType(const std::string& _nodeType);
+
+                    /**
+                     * 判断参数 NodeType 是否已赋值
+                     * @return NodeType 是否已赋值
+                     * 
+                     */
+                    bool NodeTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 集群实例Id
+                     * <p>集群实例Id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 节点类型 CORE TASK ROUTER ALL
+                     * <p>节点类型 CORE TASK ROUTER ALL</p>
                      */
                     std::string m_resourceType;
                     bool m_resourceTypeHasBeenSet;
 
                     /**
-                     * 计费类型
+                     * <p>计费类型</p>
                      */
                     int64_t m_payMode;
                     bool m_payModeHasBeenSet;
 
                     /**
-                     * 可用区ID
+                     * <p>可用区ID</p>
                      */
                     int64_t m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * 类型为ComputeResource和EMR以及默认，默认为EMR
+                     * <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
                      */
                     std::string m_resourceBaseType;
                     bool m_resourceBaseTypeHasBeenSet;
 
                     /**
-                     * 计算资源id
+                     * <p>计算资源id</p>
                      */
                     std::string m_computeResourceId;
                     bool m_computeResourceIdHasBeenSet;
 
                     /**
-                     * 硬件类型
+                     * <p>硬件类型</p>
                      */
                     std::string m_hardwareResourceType;
                     bool m_hardwareResourceTypeHasBeenSet;
+
+                    /**
+                     * <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     */
+                    std::string m_nodeType;
+                    bool m_nodeTypeHasBeenSet;
 
                 };
             }

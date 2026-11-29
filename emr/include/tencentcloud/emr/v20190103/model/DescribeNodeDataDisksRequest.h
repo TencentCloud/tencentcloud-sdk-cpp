@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取EMR集群实例ID
-                     * @return InstanceId EMR集群实例ID
+                     * 获取<p>EMR集群实例ID</p>
+                     * @return InstanceId <p>EMR集群实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置EMR集群实例ID
-                     * @param _instanceId EMR集群实例ID
+                     * 设置<p>EMR集群实例ID</p>
+                     * @param _instanceId <p>EMR集群实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取节点CVM实例Id列表
-                     * @return CvmInstanceIds 节点CVM实例Id列表
+                     * 获取<p>节点CVM实例Id列表</p>
+                     * @return CvmInstanceIds <p>节点CVM实例Id列表</p>
                      * 
                      */
                     std::vector<std::string> GetCvmInstanceIds() const;
 
                     /**
-                     * 设置节点CVM实例Id列表
-                     * @param _cvmInstanceIds 节点CVM实例Id列表
+                     * 设置<p>节点CVM实例Id列表</p>
+                     * @param _cvmInstanceIds <p>节点CVM实例Id列表</p>
                      * 
                      */
                     void SetCvmInstanceIds(const std::vector<std::string>& _cvmInstanceIds);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool CvmInstanceIdsHasBeenSet() const;
 
                     /**
-                     * 获取查询云盘的过滤条件
-                     * @return Filters 查询云盘的过滤条件
+                     * 获取<p>查询云盘的过滤条件</p>
+                     * @return Filters <p>查询云盘的过滤条件</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置查询云盘的过滤条件
-                     * @param _filters 查询云盘的过滤条件
+                     * 设置<p>查询云盘的过滤条件</p>
+                     * @param _filters <p>查询云盘的过滤条件</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取模糊搜索
-                     * @return InnerSearch 模糊搜索
+                     * 获取<p>模糊搜索</p>
+                     * @return InnerSearch <p>模糊搜索</p>
                      * 
                      */
                     std::string GetInnerSearch() const;
 
                     /**
-                     * 设置模糊搜索
-                     * @param _innerSearch 模糊搜索
+                     * 设置<p>模糊搜索</p>
+                     * @param _innerSearch <p>模糊搜索</p>
                      * 
                      */
                     void SetInnerSearch(const std::string& _innerSearch);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool InnerSearchHasBeenSet() const;
 
                     /**
-                     * 获取每页返回数量，默认值为100，最大值为100。
-                     * @return Limit 每页返回数量，默认值为100，最大值为100。
+                     * 获取<p>每页返回数量，默认值为100，最大值为100。</p>
+                     * @return Limit <p>每页返回数量，默认值为100，最大值为100。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页返回数量，默认值为100，最大值为100。
-                     * @param _limit 每页返回数量，默认值为100，最大值为100。
+                     * 设置<p>每页返回数量，默认值为100，最大值为100。</p>
+                     * @param _limit <p>每页返回数量，默认值为100，最大值为100。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取数据偏移值
-                     * @return Offset 数据偏移值
+                     * 获取<p>数据偏移值</p>
+                     * @return Offset <p>数据偏移值</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置数据偏移值
-                     * @param _offset 数据偏移值
+                     * 设置<p>数据偏移值</p>
+                     * @param _offset <p>数据偏移值</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -170,19 +170,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
-                     * @return Scene 场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
+                     * 获取<p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
+                     * @return Scene <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
                      * 
                      */
                     std::string GetScene() const;
 
                     /**
-                     * 设置场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
-                     * @param _scene 场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
+                     * 设置<p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
+                     * @param _scene <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
                      * 
                      */
                     void SetScene(const std::string& _scene);
@@ -197,44 +193,43 @@ ModifyDiskExtraPerformance ：调整数据盘额外性能
                 private:
 
                     /**
-                     * EMR集群实例ID
+                     * <p>EMR集群实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 节点CVM实例Id列表
+                     * <p>节点CVM实例Id列表</p>
                      */
                     std::vector<std::string> m_cvmInstanceIds;
                     bool m_cvmInstanceIdsHasBeenSet;
 
                     /**
-                     * 查询云盘的过滤条件
+                     * <p>查询云盘的过滤条件</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 模糊搜索
+                     * <p>模糊搜索</p>
                      */
                     std::string m_innerSearch;
                     bool m_innerSearchHasBeenSet;
 
                     /**
-                     * 每页返回数量，默认值为100，最大值为100。
+                     * <p>每页返回数量，默认值为100，最大值为100。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 数据偏移值
+                     * <p>数据偏移值</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
+                     * <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
                      */
                     std::string m_scene;
                     bool m_sceneHasBeenSet;

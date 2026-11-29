@@ -88,15 +88,15 @@ namespace TencentCloud
                     bool ServiceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
-                     * @return ListenPort <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+                     * 获取<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+                     * @return ListenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
                      * 
                      */
                     int64_t GetListenPort() const;
 
                     /**
-                     * 设置<p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
-                     * @param _listenPort <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+                     * 设置<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+                     * @param _listenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
                      * 
                      */
                     void SetListenPort(const int64_t& _listenPort);
@@ -228,7 +228,7 @@ namespace TencentCloud
                     bool m_serviceIdHasBeenSet;
 
                     /**
-                     * <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+                     * <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
                      */
                     int64_t m_listenPort;
                     bool m_listenPortHasBeenSet;

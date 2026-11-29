@@ -26,7 +26,9 @@ GatewayClusterInfo::GatewayClusterInfo() :
     m_createTimeHasBeenSet(false),
     m_publicIpHasBeenSet(false),
     m_instanceCountHasBeenSet(false),
-    m_gatewayListHasBeenSet(false)
+    m_gatewayListHasBeenSet(false),
+    m_manualIsolatedHasBeenSet(false),
+    m_availableHasBeenSet(false)
 {
 }
 
@@ -105,6 +107,26 @@ CoreInternalOutcome GatewayClusterInfo::Deserialize(const rapidjson::Value &valu
         m_gatewayListHasBeenSet = true;
     }
 
+    if (value.HasMember("ManualIsolated") && !value["ManualIsolated"].IsNull())
+    {
+        if (!value["ManualIsolated"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `GatewayClusterInfo.ManualIsolated` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_manualIsolated = value["ManualIsolated"].GetUint64();
+        m_manualIsolatedHasBeenSet = true;
+    }
+
+    if (value.HasMember("Available") && !value["Available"].IsNull())
+    {
+        if (!value["Available"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `GatewayClusterInfo.Available` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_available = value["Available"].GetUint64();
+        m_availableHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -165,6 +187,22 @@ void GatewayClusterInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_manualIsolatedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ManualIsolated";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_manualIsolated, allocator);
+    }
+
+    if (m_availableHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Available";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_available, allocator);
     }
 
 }
@@ -264,5 +302,37 @@ void GatewayClusterInfo::SetGatewayList(const vector<GatewayInfo>& _gatewayList)
 bool GatewayClusterInfo::GatewayListHasBeenSet() const
 {
     return m_gatewayListHasBeenSet;
+}
+
+uint64_t GatewayClusterInfo::GetManualIsolated() const
+{
+    return m_manualIsolated;
+}
+
+void GatewayClusterInfo::SetManualIsolated(const uint64_t& _manualIsolated)
+{
+    m_manualIsolated = _manualIsolated;
+    m_manualIsolatedHasBeenSet = true;
+}
+
+bool GatewayClusterInfo::ManualIsolatedHasBeenSet() const
+{
+    return m_manualIsolatedHasBeenSet;
+}
+
+uint64_t GatewayClusterInfo::GetAvailable() const
+{
+    return m_available;
+}
+
+void GatewayClusterInfo::SetAvailable(const uint64_t& _available)
+{
+    m_available = _available;
+    m_availableHasBeenSet = true;
+}
+
+bool GatewayClusterInfo::AvailableHasBeenSet() const
+{
+    return m_availableHasBeenSet;
 }
 

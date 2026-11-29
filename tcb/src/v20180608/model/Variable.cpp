@@ -22,7 +22,8 @@ using namespace std;
 
 Variable::Variable() :
     m_keyHasBeenSet(false),
-    m_valueHasBeenSet(false)
+    m_valueHasBeenSet(false),
+    m_valueFromHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,23 @@ CoreInternalOutcome Variable::Deserialize(const rapidjson::Value &value)
         m_valueHasBeenSet = true;
     }
 
+    if (value.HasMember("ValueFrom") && !value["ValueFrom"].IsNull())
+    {
+        if (!value["ValueFrom"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `Variable.ValueFrom` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_valueFrom.Deserialize(value["ValueFrom"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_valueFromHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +90,15 @@ void Variable::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "Value";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_value.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_valueFromHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ValueFrom";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_valueFrom.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -107,5 +134,21 @@ void Variable::SetValue(const string& _value)
 bool Variable::ValueHasBeenSet() const
 {
     return m_valueHasBeenSet;
+}
+
+VariableValueFrom Variable::GetValueFrom() const
+{
+    return m_valueFrom;
+}
+
+void Variable::SetValueFrom(const VariableValueFrom& _valueFrom)
+{
+    m_valueFrom = _valueFrom;
+    m_valueFromHasBeenSet = true;
+}
+
+bool Variable::ValueFromHasBeenSet() const
+{
+    return m_valueFromHasBeenSet;
 }
 

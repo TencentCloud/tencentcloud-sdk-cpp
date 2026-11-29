@@ -71,6 +71,20 @@ namespace TencentCloud
                      */
                     bool ErrorInChatHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Realtime 单轮调试返回的音频，内容为 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>仅 RequestPath=/v1/realtime 且产生音频时返回；无音频或普通聊天请求时省略此字段。文本或转写内容通过 ChatResponseMessage 返回。</p>
+                     * @return ChatResponseAudio <p>Realtime 单轮调试返回的音频，内容为 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>仅 RequestPath=/v1/realtime 且产生音频时返回；无音频或普通聊天请求时省略此字段。文本或转写内容通过 ChatResponseMessage 返回。</p>
+                     * 
+                     */
+                    std::string GetChatResponseAudio() const;
+
+                    /**
+                     * 判断参数 ChatResponseAudio 是否已赋值
+                     * @return ChatResponseAudio 是否已赋值
+                     * 
+                     */
+                    bool ChatResponseAudioHasBeenSet() const;
+
                 private:
 
                     /**
@@ -84,6 +98,12 @@ namespace TencentCloud
                      */
                     std::string m_errorInChat;
                     bool m_errorInChatHasBeenSet;
+
+                    /**
+                     * <p>Realtime 单轮调试返回的音频，内容为 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>仅 RequestPath=/v1/realtime 且产生音频时返回；无音频或普通聊天请求时省略此字段。文本或转写内容通过 ChatResponseMessage 返回。</p>
+                     */
+                    std::string m_chatResponseAudio;
+                    bool m_chatResponseAudioHasBeenSet;
 
                 };
             }

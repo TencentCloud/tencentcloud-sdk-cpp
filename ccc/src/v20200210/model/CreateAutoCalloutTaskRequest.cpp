@@ -44,7 +44,8 @@ CreateAutoCalloutTaskRequest::CreateAutoCalloutTaskRequest() :
     m_retryTagsHasBeenSet(false),
     m_availableWorkTimeConfigHasBeenSet(false),
     m_triggerStrategyHasBeenSet(false),
-    m_concurrencyLimitHasBeenSet(false)
+    m_concurrencyLimitHasBeenSet(false),
+    m_holidaySettingHasBeenSet(false)
 {
 }
 
@@ -286,6 +287,15 @@ string CreateAutoCalloutTaskRequest::ToJsonString() const
         string key = "ConcurrencyLimit";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_concurrencyLimit, allocator);
+    }
+
+    if (m_holidaySettingHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HolidaySetting";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_holidaySetting.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -646,6 +656,22 @@ void CreateAutoCalloutTaskRequest::SetConcurrencyLimit(const int64_t& _concurren
 bool CreateAutoCalloutTaskRequest::ConcurrencyLimitHasBeenSet() const
 {
     return m_concurrencyLimitHasBeenSet;
+}
+
+HolidaySetting CreateAutoCalloutTaskRequest::GetHolidaySetting() const
+{
+    return m_holidaySetting;
+}
+
+void CreateAutoCalloutTaskRequest::SetHolidaySetting(const HolidaySetting& _holidaySetting)
+{
+    m_holidaySetting = _holidaySetting;
+    m_holidaySettingHasBeenSet = true;
+}
+
+bool CreateAutoCalloutTaskRequest::HolidaySettingHasBeenSet() const
+{
+    return m_holidaySettingHasBeenSet;
 }
 
 

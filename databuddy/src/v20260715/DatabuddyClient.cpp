@@ -190,6 +190,106 @@ DatabuddyClient::AddWorkspaceUsersOutcomeCallable DatabuddyClient::AddWorkspaceU
     return prom->get_future();
 }
 
+DatabuddyClient::BatchAttachAssetTagOutcome DatabuddyClient::BatchAttachAssetTag(const BatchAttachAssetTagRequest &request)
+{
+    auto outcome = MakeRequest(request, "BatchAttachAssetTag");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BatchAttachAssetTagResponse rsp = BatchAttachAssetTagResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BatchAttachAssetTagOutcome(rsp);
+        else
+            return BatchAttachAssetTagOutcome(o.GetError());
+    }
+    else
+    {
+        return BatchAttachAssetTagOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::BatchAttachAssetTagAsync(const BatchAttachAssetTagRequest& request, const BatchAttachAssetTagAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BatchAttachAssetTagRequest&;
+    using Resp = BatchAttachAssetTagResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BatchAttachAssetTag", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::BatchAttachAssetTagOutcomeCallable DatabuddyClient::BatchAttachAssetTagCallable(const BatchAttachAssetTagRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BatchAttachAssetTagOutcome>>();
+    BatchAttachAssetTagAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const BatchAttachAssetTagRequest&,
+        BatchAttachAssetTagOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::CreateAnalysisSpaceOutcome DatabuddyClient::CreateAnalysisSpace(const CreateAnalysisSpaceRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAnalysisSpace");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAnalysisSpaceResponse rsp = CreateAnalysisSpaceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAnalysisSpaceOutcome(rsp);
+        else
+            return CreateAnalysisSpaceOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAnalysisSpaceOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::CreateAnalysisSpaceAsync(const CreateAnalysisSpaceRequest& request, const CreateAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAnalysisSpaceRequest&;
+    using Resp = CreateAnalysisSpaceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAnalysisSpace", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::CreateAnalysisSpaceOutcomeCallable DatabuddyClient::CreateAnalysisSpaceCallable(const CreateAnalysisSpaceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAnalysisSpaceOutcome>>();
+    CreateAnalysisSpaceAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const CreateAnalysisSpaceRequest&,
+        CreateAnalysisSpaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::CreateCatalogOutcome DatabuddyClient::CreateCatalog(const CreateCatalogRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateCatalog");
@@ -590,6 +690,106 @@ DatabuddyClient::CreateModelVersionOutcomeCallable DatabuddyClient::CreateModelV
     return prom->get_future();
 }
 
+DatabuddyClient::CreateQueryOutcome DatabuddyClient::CreateQuery(const CreateQueryRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateQuery");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateQueryResponse rsp = CreateQueryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateQueryOutcome(rsp);
+        else
+            return CreateQueryOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateQueryOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::CreateQueryAsync(const CreateQueryRequest& request, const CreateQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateQueryRequest&;
+    using Resp = CreateQueryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateQuery", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::CreateQueryOutcomeCallable DatabuddyClient::CreateQueryCallable(const CreateQueryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateQueryOutcome>>();
+    CreateQueryAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const CreateQueryRequest&,
+        CreateQueryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::CreateScheduledTaskOutcome DatabuddyClient::CreateScheduledTask(const CreateScheduledTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateScheduledTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateScheduledTaskResponse rsp = CreateScheduledTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateScheduledTaskOutcome(rsp);
+        else
+            return CreateScheduledTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateScheduledTaskOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::CreateScheduledTaskAsync(const CreateScheduledTaskRequest& request, const CreateScheduledTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateScheduledTaskRequest&;
+    using Resp = CreateScheduledTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateScheduledTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::CreateScheduledTaskOutcomeCallable DatabuddyClient::CreateScheduledTaskCallable(const CreateScheduledTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateScheduledTaskOutcome>>();
+    CreateScheduledTaskAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const CreateScheduledTaskRequest&,
+        CreateScheduledTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::CreateSchemaOutcome DatabuddyClient::CreateSchema(const CreateSchemaRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateSchema");
@@ -632,6 +832,56 @@ DatabuddyClient::CreateSchemaOutcomeCallable DatabuddyClient::CreateSchemaCallab
         const DatabuddyClient*,
         const CreateSchemaRequest&,
         CreateSchemaOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::CreateTagsOutcome DatabuddyClient::CreateTags(const CreateTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateTagsResponse rsp = CreateTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateTagsOutcome(rsp);
+        else
+            return CreateTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateTagsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::CreateTagsAsync(const CreateTagsRequest& request, const CreateTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateTagsRequest&;
+    using Resp = CreateTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::CreateTagsOutcomeCallable DatabuddyClient::CreateTagsCallable(const CreateTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateTagsOutcome>>();
+    CreateTagsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const CreateTagsRequest&,
+        CreateTagsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -840,6 +1090,56 @@ DatabuddyClient::CreateWorkspaceRoleOutcomeCallable DatabuddyClient::CreateWorks
     return prom->get_future();
 }
 
+DatabuddyClient::DeleteAnalysisSpaceOutcome DatabuddyClient::DeleteAnalysisSpace(const DeleteAnalysisSpaceRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteAnalysisSpace");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteAnalysisSpaceResponse rsp = DeleteAnalysisSpaceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteAnalysisSpaceOutcome(rsp);
+        else
+            return DeleteAnalysisSpaceOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteAnalysisSpaceOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DeleteAnalysisSpaceAsync(const DeleteAnalysisSpaceRequest& request, const DeleteAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteAnalysisSpaceRequest&;
+    using Resp = DeleteAnalysisSpaceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteAnalysisSpace", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DeleteAnalysisSpaceOutcomeCallable DatabuddyClient::DeleteAnalysisSpaceCallable(const DeleteAnalysisSpaceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteAnalysisSpaceOutcome>>();
+    DeleteAnalysisSpaceAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DeleteAnalysisSpaceRequest&,
+        DeleteAnalysisSpaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::DeleteCatalogOutcome DatabuddyClient::DeleteCatalog(const DeleteCatalogRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteCatalog");
@@ -882,6 +1182,56 @@ DatabuddyClient::DeleteCatalogOutcomeCallable DatabuddyClient::DeleteCatalogCall
         const DatabuddyClient*,
         const DeleteCatalogRequest&,
         DeleteCatalogOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::DeleteComputeOutcome DatabuddyClient::DeleteCompute(const DeleteComputeRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteCompute");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteComputeResponse rsp = DeleteComputeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteComputeOutcome(rsp);
+        else
+            return DeleteComputeOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteComputeOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DeleteComputeAsync(const DeleteComputeRequest& request, const DeleteComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteComputeRequest&;
+    using Resp = DeleteComputeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteCompute", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DeleteComputeOutcomeCallable DatabuddyClient::DeleteComputeCallable(const DeleteComputeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteComputeOutcome>>();
+    DeleteComputeAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DeleteComputeRequest&,
+        DeleteComputeOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1140,6 +1490,106 @@ DatabuddyClient::DeleteModelOutcomeCallable DatabuddyClient::DeleteModelCallable
     return prom->get_future();
 }
 
+DatabuddyClient::DeleteQueryOutcome DatabuddyClient::DeleteQuery(const DeleteQueryRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteQuery");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteQueryResponse rsp = DeleteQueryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteQueryOutcome(rsp);
+        else
+            return DeleteQueryOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteQueryOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DeleteQueryAsync(const DeleteQueryRequest& request, const DeleteQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteQueryRequest&;
+    using Resp = DeleteQueryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteQuery", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DeleteQueryOutcomeCallable DatabuddyClient::DeleteQueryCallable(const DeleteQueryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteQueryOutcome>>();
+    DeleteQueryAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DeleteQueryRequest&,
+        DeleteQueryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::DeleteScheduledTaskOutcome DatabuddyClient::DeleteScheduledTask(const DeleteScheduledTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteScheduledTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteScheduledTaskResponse rsp = DeleteScheduledTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteScheduledTaskOutcome(rsp);
+        else
+            return DeleteScheduledTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteScheduledTaskOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DeleteScheduledTaskAsync(const DeleteScheduledTaskRequest& request, const DeleteScheduledTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteScheduledTaskRequest&;
+    using Resp = DeleteScheduledTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteScheduledTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DeleteScheduledTaskOutcomeCallable DatabuddyClient::DeleteScheduledTaskCallable(const DeleteScheduledTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteScheduledTaskOutcome>>();
+    DeleteScheduledTaskAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DeleteScheduledTaskRequest&,
+        DeleteScheduledTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::DeleteSchemaOutcome DatabuddyClient::DeleteSchema(const DeleteSchemaRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteSchema");
@@ -1232,6 +1682,56 @@ DatabuddyClient::DeleteTableOutcomeCallable DatabuddyClient::DeleteTableCallable
         const DatabuddyClient*,
         const DeleteTableRequest&,
         DeleteTableOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::DeleteTagsOutcome DatabuddyClient::DeleteTags(const DeleteTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteTagsResponse rsp = DeleteTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteTagsOutcome(rsp);
+        else
+            return DeleteTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteTagsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DeleteTagsAsync(const DeleteTagsRequest& request, const DeleteTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteTagsRequest&;
+    using Resp = DeleteTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DeleteTagsOutcomeCallable DatabuddyClient::DeleteTagsCallable(const DeleteTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteTagsOutcome>>();
+    DeleteTagsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DeleteTagsRequest&,
+        DeleteTagsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1482,6 +1982,106 @@ DatabuddyClient::DeleteWorkspaceRoleOutcomeCallable DatabuddyClient::DeleteWorks
         const DatabuddyClient*,
         const DeleteWorkspaceRoleRequest&,
         DeleteWorkspaceRoleOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::GetAnalysisSpaceOutcome DatabuddyClient::GetAnalysisSpace(const GetAnalysisSpaceRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetAnalysisSpace");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetAnalysisSpaceResponse rsp = GetAnalysisSpaceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetAnalysisSpaceOutcome(rsp);
+        else
+            return GetAnalysisSpaceOutcome(o.GetError());
+    }
+    else
+    {
+        return GetAnalysisSpaceOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetAnalysisSpaceAsync(const GetAnalysisSpaceRequest& request, const GetAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetAnalysisSpaceRequest&;
+    using Resp = GetAnalysisSpaceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetAnalysisSpace", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetAnalysisSpaceOutcomeCallable DatabuddyClient::GetAnalysisSpaceCallable(const GetAnalysisSpaceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetAnalysisSpaceOutcome>>();
+    GetAnalysisSpaceAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetAnalysisSpaceRequest&,
+        GetAnalysisSpaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::GetAssetTagsOutcome DatabuddyClient::GetAssetTags(const GetAssetTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetAssetTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetAssetTagsResponse rsp = GetAssetTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetAssetTagsOutcome(rsp);
+        else
+            return GetAssetTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return GetAssetTagsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetAssetTagsAsync(const GetAssetTagsRequest& request, const GetAssetTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetAssetTagsRequest&;
+    using Resp = GetAssetTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetAssetTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetAssetTagsOutcomeCallable DatabuddyClient::GetAssetTagsCallable(const GetAssetTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetAssetTagsOutcome>>();
+    GetAssetTagsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetAssetTagsRequest&,
+        GetAssetTagsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1840,6 +2440,106 @@ DatabuddyClient::GetModelVersionOutcomeCallable DatabuddyClient::GetModelVersion
     return prom->get_future();
 }
 
+DatabuddyClient::GetQueryOutcome DatabuddyClient::GetQuery(const GetQueryRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetQuery");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetQueryResponse rsp = GetQueryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetQueryOutcome(rsp);
+        else
+            return GetQueryOutcome(o.GetError());
+    }
+    else
+    {
+        return GetQueryOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetQueryAsync(const GetQueryRequest& request, const GetQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetQueryRequest&;
+    using Resp = GetQueryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetQuery", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetQueryOutcomeCallable DatabuddyClient::GetQueryCallable(const GetQueryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetQueryOutcome>>();
+    GetQueryAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetQueryRequest&,
+        GetQueryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::GetQueryRunOutcome DatabuddyClient::GetQueryRun(const GetQueryRunRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetQueryRun");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetQueryRunResponse rsp = GetQueryRunResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetQueryRunOutcome(rsp);
+        else
+            return GetQueryRunOutcome(o.GetError());
+    }
+    else
+    {
+        return GetQueryRunOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetQueryRunAsync(const GetQueryRunRequest& request, const GetQueryRunAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetQueryRunRequest&;
+    using Resp = GetQueryRunResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetQueryRun", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetQueryRunOutcomeCallable DatabuddyClient::GetQueryRunCallable(const GetQueryRunRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetQueryRunOutcome>>();
+    GetQueryRunAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetQueryRunRequest&,
+        GetQueryRunOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::GetSchemaOutcome DatabuddyClient::GetSchema(const GetSchemaRequest &request)
 {
     auto outcome = MakeRequest(request, "GetSchema");
@@ -2032,6 +2732,56 @@ DatabuddyClient::GetTablesOutcomeCallable DatabuddyClient::GetTablesCallable(con
         const DatabuddyClient*,
         const GetTablesRequest&,
         GetTablesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::GetTagsOutcome DatabuddyClient::GetTags(const GetTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetTagsResponse rsp = GetTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetTagsOutcome(rsp);
+        else
+            return GetTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return GetTagsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetTagsAsync(const GetTagsRequest& request, const GetTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetTagsRequest&;
+    using Resp = GetTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetTagsOutcomeCallable DatabuddyClient::GetTagsCallable(const GetTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetTagsOutcome>>();
+    GetTagsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetTagsRequest&,
+        GetTagsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2340,6 +3090,56 @@ DatabuddyClient::GetWorkspaceOutcomeCallable DatabuddyClient::GetWorkspaceCallab
     return prom->get_future();
 }
 
+DatabuddyClient::GrantEntityPermissionOutcome DatabuddyClient::GrantEntityPermission(const GrantEntityPermissionRequest &request)
+{
+    auto outcome = MakeRequest(request, "GrantEntityPermission");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GrantEntityPermissionResponse rsp = GrantEntityPermissionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GrantEntityPermissionOutcome(rsp);
+        else
+            return GrantEntityPermissionOutcome(o.GetError());
+    }
+    else
+    {
+        return GrantEntityPermissionOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GrantEntityPermissionAsync(const GrantEntityPermissionRequest& request, const GrantEntityPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GrantEntityPermissionRequest&;
+    using Resp = GrantEntityPermissionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GrantEntityPermission", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GrantEntityPermissionOutcomeCallable DatabuddyClient::GrantEntityPermissionCallable(const GrantEntityPermissionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GrantEntityPermissionOutcome>>();
+    GrantEntityPermissionAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GrantEntityPermissionRequest&,
+        GrantEntityPermissionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::KillWorkflowRunOutcome DatabuddyClient::KillWorkflowRun(const KillWorkflowRunRequest &request)
 {
     auto outcome = MakeRequest(request, "KillWorkflowRun");
@@ -2382,6 +3182,56 @@ DatabuddyClient::KillWorkflowRunOutcomeCallable DatabuddyClient::KillWorkflowRun
         const DatabuddyClient*,
         const KillWorkflowRunRequest&,
         KillWorkflowRunOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListAnalysisSpacesOutcome DatabuddyClient::ListAnalysisSpaces(const ListAnalysisSpacesRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListAnalysisSpaces");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListAnalysisSpacesResponse rsp = ListAnalysisSpacesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListAnalysisSpacesOutcome(rsp);
+        else
+            return ListAnalysisSpacesOutcome(o.GetError());
+    }
+    else
+    {
+        return ListAnalysisSpacesOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListAnalysisSpacesAsync(const ListAnalysisSpacesRequest& request, const ListAnalysisSpacesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListAnalysisSpacesRequest&;
+    using Resp = ListAnalysisSpacesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListAnalysisSpaces", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListAnalysisSpacesOutcomeCallable DatabuddyClient::ListAnalysisSpacesCallable(const ListAnalysisSpacesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListAnalysisSpacesOutcome>>();
+    ListAnalysisSpacesAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListAnalysisSpacesRequest&,
+        ListAnalysisSpacesOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2690,6 +3540,156 @@ DatabuddyClient::ListConsoleUsersOutcomeCallable DatabuddyClient::ListConsoleUse
     return prom->get_future();
 }
 
+DatabuddyClient::ListEntityPermissionScopesOutcome DatabuddyClient::ListEntityPermissionScopes(const ListEntityPermissionScopesRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListEntityPermissionScopes");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListEntityPermissionScopesResponse rsp = ListEntityPermissionScopesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListEntityPermissionScopesOutcome(rsp);
+        else
+            return ListEntityPermissionScopesOutcome(o.GetError());
+    }
+    else
+    {
+        return ListEntityPermissionScopesOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListEntityPermissionScopesAsync(const ListEntityPermissionScopesRequest& request, const ListEntityPermissionScopesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListEntityPermissionScopesRequest&;
+    using Resp = ListEntityPermissionScopesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListEntityPermissionScopes", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListEntityPermissionScopesOutcomeCallable DatabuddyClient::ListEntityPermissionScopesCallable(const ListEntityPermissionScopesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListEntityPermissionScopesOutcome>>();
+    ListEntityPermissionScopesAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListEntityPermissionScopesRequest&,
+        ListEntityPermissionScopesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListEntityPermissionsOutcome DatabuddyClient::ListEntityPermissions(const ListEntityPermissionsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListEntityPermissions");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListEntityPermissionsResponse rsp = ListEntityPermissionsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListEntityPermissionsOutcome(rsp);
+        else
+            return ListEntityPermissionsOutcome(o.GetError());
+    }
+    else
+    {
+        return ListEntityPermissionsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListEntityPermissionsAsync(const ListEntityPermissionsRequest& request, const ListEntityPermissionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListEntityPermissionsRequest&;
+    using Resp = ListEntityPermissionsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListEntityPermissions", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListEntityPermissionsOutcomeCallable DatabuddyClient::ListEntityPermissionsCallable(const ListEntityPermissionsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListEntityPermissionsOutcome>>();
+    ListEntityPermissionsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListEntityPermissionsRequest&,
+        ListEntityPermissionsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListEntityTypeMetasOutcome DatabuddyClient::ListEntityTypeMetas(const ListEntityTypeMetasRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListEntityTypeMetas");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListEntityTypeMetasResponse rsp = ListEntityTypeMetasResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListEntityTypeMetasOutcome(rsp);
+        else
+            return ListEntityTypeMetasOutcome(o.GetError());
+    }
+    else
+    {
+        return ListEntityTypeMetasOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListEntityTypeMetasAsync(const ListEntityTypeMetasRequest& request, const ListEntityTypeMetasAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListEntityTypeMetasRequest&;
+    using Resp = ListEntityTypeMetasResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListEntityTypeMetas", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListEntityTypeMetasOutcomeCallable DatabuddyClient::ListEntityTypeMetasCallable(const ListEntityTypeMetasRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListEntityTypeMetasOutcome>>();
+    ListEntityTypeMetasAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListEntityTypeMetasRequest&,
+        ListEntityTypeMetasOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::ListFeatureTablesOutcome DatabuddyClient::ListFeatureTables(const ListFeatureTablesRequest &request)
 {
     auto outcome = MakeRequest(request, "ListFeatureTables");
@@ -2882,6 +3882,206 @@ DatabuddyClient::ListModelsOutcomeCallable DatabuddyClient::ListModelsCallable(c
         const DatabuddyClient*,
         const ListModelsRequest&,
         ListModelsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListQueriesOutcome DatabuddyClient::ListQueries(const ListQueriesRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListQueries");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListQueriesResponse rsp = ListQueriesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListQueriesOutcome(rsp);
+        else
+            return ListQueriesOutcome(o.GetError());
+    }
+    else
+    {
+        return ListQueriesOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListQueriesAsync(const ListQueriesRequest& request, const ListQueriesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListQueriesRequest&;
+    using Resp = ListQueriesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListQueries", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListQueriesOutcomeCallable DatabuddyClient::ListQueriesCallable(const ListQueriesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListQueriesOutcome>>();
+    ListQueriesAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListQueriesRequest&,
+        ListQueriesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListQueryRunsOutcome DatabuddyClient::ListQueryRuns(const ListQueryRunsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListQueryRuns");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListQueryRunsResponse rsp = ListQueryRunsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListQueryRunsOutcome(rsp);
+        else
+            return ListQueryRunsOutcome(o.GetError());
+    }
+    else
+    {
+        return ListQueryRunsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListQueryRunsAsync(const ListQueryRunsRequest& request, const ListQueryRunsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListQueryRunsRequest&;
+    using Resp = ListQueryRunsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListQueryRuns", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListQueryRunsOutcomeCallable DatabuddyClient::ListQueryRunsCallable(const ListQueryRunsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListQueryRunsOutcome>>();
+    ListQueryRunsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListQueryRunsRequest&,
+        ListQueryRunsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListReleasedQueriesOutcome DatabuddyClient::ListReleasedQueries(const ListReleasedQueriesRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListReleasedQueries");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListReleasedQueriesResponse rsp = ListReleasedQueriesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListReleasedQueriesOutcome(rsp);
+        else
+            return ListReleasedQueriesOutcome(o.GetError());
+    }
+    else
+    {
+        return ListReleasedQueriesOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListReleasedQueriesAsync(const ListReleasedQueriesRequest& request, const ListReleasedQueriesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListReleasedQueriesRequest&;
+    using Resp = ListReleasedQueriesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListReleasedQueries", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListReleasedQueriesOutcomeCallable DatabuddyClient::ListReleasedQueriesCallable(const ListReleasedQueriesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListReleasedQueriesOutcome>>();
+    ListReleasedQueriesAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListReleasedQueriesRequest&,
+        ListReleasedQueriesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListScheduledTaskLogsOutcome DatabuddyClient::ListScheduledTaskLogs(const ListScheduledTaskLogsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListScheduledTaskLogs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListScheduledTaskLogsResponse rsp = ListScheduledTaskLogsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListScheduledTaskLogsOutcome(rsp);
+        else
+            return ListScheduledTaskLogsOutcome(o.GetError());
+    }
+    else
+    {
+        return ListScheduledTaskLogsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListScheduledTaskLogsAsync(const ListScheduledTaskLogsRequest& request, const ListScheduledTaskLogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListScheduledTaskLogsRequest&;
+    using Resp = ListScheduledTaskLogsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListScheduledTaskLogs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListScheduledTaskLogsOutcomeCallable DatabuddyClient::ListScheduledTaskLogsCallable(const ListScheduledTaskLogsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListScheduledTaskLogsOutcome>>();
+    ListScheduledTaskLogsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListScheduledTaskLogsRequest&,
+        ListScheduledTaskLogsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3132,6 +4332,56 @@ DatabuddyClient::ListTablesOutcomeCallable DatabuddyClient::ListTablesCallable(c
         const DatabuddyClient*,
         const ListTablesRequest&,
         ListTablesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListTagsOutcome DatabuddyClient::ListTags(const ListTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListTagsResponse rsp = ListTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListTagsOutcome(rsp);
+        else
+            return ListTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return ListTagsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListTagsAsync(const ListTagsRequest& request, const ListTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListTagsRequest&;
+    using Resp = ListTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListTagsOutcomeCallable DatabuddyClient::ListTagsCallable(const ListTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListTagsOutcome>>();
+    ListTagsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListTagsRequest&,
+        ListTagsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3690,6 +4940,56 @@ DatabuddyClient::ListWorkspacesOutcomeCallable DatabuddyClient::ListWorkspacesCa
     return prom->get_future();
 }
 
+DatabuddyClient::PublishQueryOutcome DatabuddyClient::PublishQuery(const PublishQueryRequest &request)
+{
+    auto outcome = MakeRequest(request, "PublishQuery");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        PublishQueryResponse rsp = PublishQueryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return PublishQueryOutcome(rsp);
+        else
+            return PublishQueryOutcome(o.GetError());
+    }
+    else
+    {
+        return PublishQueryOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::PublishQueryAsync(const PublishQueryRequest& request, const PublishQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const PublishQueryRequest&;
+    using Resp = PublishQueryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "PublishQuery", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::PublishQueryOutcomeCallable DatabuddyClient::PublishQueryCallable(const PublishQueryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<PublishQueryOutcome>>();
+    PublishQueryAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const PublishQueryRequest&,
+        PublishQueryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::ReadProductJsonOutcome DatabuddyClient::ReadProductJson(const ReadProductJsonRequest &request)
 {
     auto outcome = MakeRequest(request, "ReadProductJson");
@@ -3932,6 +5232,56 @@ DatabuddyClient::RerunWorkflowRunOutcomeCallable DatabuddyClient::RerunWorkflowR
         const DatabuddyClient*,
         const RerunWorkflowRunRequest&,
         RerunWorkflowRunOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::RevokeEntityPermissionOutcome DatabuddyClient::RevokeEntityPermission(const RevokeEntityPermissionRequest &request)
+{
+    auto outcome = MakeRequest(request, "RevokeEntityPermission");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        RevokeEntityPermissionResponse rsp = RevokeEntityPermissionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return RevokeEntityPermissionOutcome(rsp);
+        else
+            return RevokeEntityPermissionOutcome(o.GetError());
+    }
+    else
+    {
+        return RevokeEntityPermissionOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::RevokeEntityPermissionAsync(const RevokeEntityPermissionRequest& request, const RevokeEntityPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const RevokeEntityPermissionRequest&;
+    using Resp = RevokeEntityPermissionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "RevokeEntityPermission", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::RevokeEntityPermissionOutcomeCallable DatabuddyClient::RevokeEntityPermissionCallable(const RevokeEntityPermissionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<RevokeEntityPermissionOutcome>>();
+    RevokeEntityPermissionAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const RevokeEntityPermissionRequest&,
+        RevokeEntityPermissionOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4190,6 +5540,56 @@ DatabuddyClient::UnbindWorkflowBundleOutcomeCallable DatabuddyClient::UnbindWork
     return prom->get_future();
 }
 
+DatabuddyClient::UpdateAnalysisSpaceOutcome DatabuddyClient::UpdateAnalysisSpace(const UpdateAnalysisSpaceRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateAnalysisSpace");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateAnalysisSpaceResponse rsp = UpdateAnalysisSpaceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateAnalysisSpaceOutcome(rsp);
+        else
+            return UpdateAnalysisSpaceOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateAnalysisSpaceOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateAnalysisSpaceAsync(const UpdateAnalysisSpaceRequest& request, const UpdateAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateAnalysisSpaceRequest&;
+    using Resp = UpdateAnalysisSpaceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateAnalysisSpace", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateAnalysisSpaceOutcomeCallable DatabuddyClient::UpdateAnalysisSpaceCallable(const UpdateAnalysisSpaceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateAnalysisSpaceOutcome>>();
+    UpdateAnalysisSpaceAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateAnalysisSpaceRequest&,
+        UpdateAnalysisSpaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::UpdateCatalogOutcome DatabuddyClient::UpdateCatalog(const UpdateCatalogRequest &request)
 {
     auto outcome = MakeRequest(request, "UpdateCatalog");
@@ -4332,6 +5732,56 @@ DatabuddyClient::UpdateConsoleUsersOutcomeCallable DatabuddyClient::UpdateConsol
         const DatabuddyClient*,
         const UpdateConsoleUsersRequest&,
         UpdateConsoleUsersOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::UpdateEntityPermissionOutcome DatabuddyClient::UpdateEntityPermission(const UpdateEntityPermissionRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateEntityPermission");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateEntityPermissionResponse rsp = UpdateEntityPermissionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateEntityPermissionOutcome(rsp);
+        else
+            return UpdateEntityPermissionOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateEntityPermissionOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateEntityPermissionAsync(const UpdateEntityPermissionRequest& request, const UpdateEntityPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateEntityPermissionRequest&;
+    using Resp = UpdateEntityPermissionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateEntityPermission", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateEntityPermissionOutcomeCallable DatabuddyClient::UpdateEntityPermissionCallable(const UpdateEntityPermissionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateEntityPermissionOutcome>>();
+    UpdateEntityPermissionAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateEntityPermissionRequest&,
+        UpdateEntityPermissionOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4640,6 +6090,106 @@ DatabuddyClient::UpdateModelVersionOutcomeCallable DatabuddyClient::UpdateModelV
     return prom->get_future();
 }
 
+DatabuddyClient::UpdateQueryOutcome DatabuddyClient::UpdateQuery(const UpdateQueryRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateQuery");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateQueryResponse rsp = UpdateQueryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateQueryOutcome(rsp);
+        else
+            return UpdateQueryOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateQueryOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateQueryAsync(const UpdateQueryRequest& request, const UpdateQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateQueryRequest&;
+    using Resp = UpdateQueryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateQuery", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateQueryOutcomeCallable DatabuddyClient::UpdateQueryCallable(const UpdateQueryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateQueryOutcome>>();
+    UpdateQueryAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateQueryRequest&,
+        UpdateQueryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::UpdateScheduledTaskOutcome DatabuddyClient::UpdateScheduledTask(const UpdateScheduledTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateScheduledTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateScheduledTaskResponse rsp = UpdateScheduledTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateScheduledTaskOutcome(rsp);
+        else
+            return UpdateScheduledTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateScheduledTaskOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateScheduledTaskAsync(const UpdateScheduledTaskRequest& request, const UpdateScheduledTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateScheduledTaskRequest&;
+    using Resp = UpdateScheduledTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateScheduledTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateScheduledTaskOutcomeCallable DatabuddyClient::UpdateScheduledTaskCallable(const UpdateScheduledTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateScheduledTaskOutcome>>();
+    UpdateScheduledTaskAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateScheduledTaskRequest&,
+        UpdateScheduledTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::UpdateSchemaOutcome DatabuddyClient::UpdateSchema(const UpdateSchemaRequest &request)
 {
     auto outcome = MakeRequest(request, "UpdateSchema");
@@ -4782,6 +6332,56 @@ DatabuddyClient::UpdateTableColumnOutcomeCallable DatabuddyClient::UpdateTableCo
         const DatabuddyClient*,
         const UpdateTableColumnRequest&,
         UpdateTableColumnOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::UpdateTagsOutcome DatabuddyClient::UpdateTags(const UpdateTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateTagsResponse rsp = UpdateTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateTagsOutcome(rsp);
+        else
+            return UpdateTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateTagsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateTagsAsync(const UpdateTagsRequest& request, const UpdateTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateTagsRequest&;
+    using Resp = UpdateTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateTagsOutcomeCallable DatabuddyClient::UpdateTagsCallable(const UpdateTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateTagsOutcome>>();
+    UpdateTagsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateTagsRequest&,
+        UpdateTagsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

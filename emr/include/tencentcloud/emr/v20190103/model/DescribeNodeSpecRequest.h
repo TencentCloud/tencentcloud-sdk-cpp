@@ -210,6 +210,27 @@ namespace TencentCloud
                      */
                     bool ComputeResourceIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @return NativeNodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    std::string GetNativeNodeType() const;
+
+                    /**
+                     * 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @param _nativeNodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    void SetNativeNodeType(const std::string& _nativeNodeType);
+
+                    /**
+                     * 判断参数 NativeNodeType 是否已赋值
+                     * @return NativeNodeType 是否已赋值
+                     * 
+                     */
+                    bool NativeNodeTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -259,6 +280,12 @@ namespace TencentCloud
                      */
                     std::string m_computeResourceId;
                     bool m_computeResourceIdHasBeenSet;
+
+                    /**
+                     * <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     */
+                    std::string m_nativeNodeType;
+                    bool m_nativeNodeTypeHasBeenSet;
 
                 };
             }

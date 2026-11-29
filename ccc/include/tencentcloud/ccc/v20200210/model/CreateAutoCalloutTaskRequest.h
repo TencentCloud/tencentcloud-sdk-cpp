@@ -27,6 +27,7 @@
 #include <tencentcloud/ccc/v20200210/model/RetryTagItem.h>
 #include <tencentcloud/ccc/v20200210/model/AvailableTimeConfig.h>
 #include <tencentcloud/ccc/v20200210/model/TriggerStrategyItem.h>
+#include <tencentcloud/ccc/v20200210/model/HolidaySetting.h>
 
 
 namespace TencentCloud
@@ -510,6 +511,27 @@ namespace TencentCloud
                      */
                     bool ConcurrencyLimitHasBeenSet() const;
 
+                    /**
+                     * 获取<p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+                     * @return HolidaySetting <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+                     * 
+                     */
+                    HolidaySetting GetHolidaySetting() const;
+
+                    /**
+                     * 设置<p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+                     * @param _holidaySetting <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+                     * 
+                     */
+                    void SetHolidaySetting(const HolidaySetting& _holidaySetting);
+
+                    /**
+                     * 判断参数 HolidaySetting 是否已赋值
+                     * @return HolidaySetting 是否已赋值
+                     * 
+                     */
+                    bool HolidaySettingHasBeenSet() const;
+
                 private:
 
                     /**
@@ -643,6 +665,12 @@ namespace TencentCloud
                      */
                     int64_t m_concurrencyLimit;
                     bool m_concurrencyLimitHasBeenSet;
+
+                    /**
+                     * <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+                     */
+                    HolidaySetting m_holidaySetting;
+                    bool m_holidaySettingHasBeenSet;
 
                 };
             }

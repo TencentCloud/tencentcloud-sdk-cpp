@@ -173,6 +173,48 @@ namespace TencentCloud
                      */
                     bool GatewayListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>集群是否被禁用0：正常，1:禁用</p>
+                     * @return ManualIsolated <p>集群是否被禁用0：正常，1:禁用</p>
+                     * 
+                     */
+                    uint64_t GetManualIsolated() const;
+
+                    /**
+                     * 设置<p>集群是否被禁用0：正常，1:禁用</p>
+                     * @param _manualIsolated <p>集群是否被禁用0：正常，1:禁用</p>
+                     * 
+                     */
+                    void SetManualIsolated(const uint64_t& _manualIsolated);
+
+                    /**
+                     * 判断参数 ManualIsolated 是否已赋值
+                     * @return ManualIsolated 是否已赋值
+                     * 
+                     */
+                    bool ManualIsolatedHasBeenSet() const;
+
+                    /**
+                     * 获取<p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+                     * @return Available <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+                     * 
+                     */
+                    uint64_t GetAvailable() const;
+
+                    /**
+                     * 设置<p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+                     * @param _available <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+                     * 
+                     */
+                    void SetAvailable(const uint64_t& _available);
+
+                    /**
+                     * 判断参数 Available 是否已赋值
+                     * @return Available 是否已赋值
+                     * 
+                     */
+                    bool AvailableHasBeenSet() const;
+
                 private:
 
                     /**
@@ -210,6 +252,18 @@ namespace TencentCloud
                      */
                     std::vector<GatewayInfo> m_gatewayList;
                     bool m_gatewayListHasBeenSet;
+
+                    /**
+                     * <p>集群是否被禁用0：正常，1:禁用</p>
+                     */
+                    uint64_t m_manualIsolated;
+                    bool m_manualIsolatedHasBeenSet;
+
+                    /**
+                     * <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+                     */
+                    uint64_t m_available;
+                    bool m_availableHasBeenSet;
 
                 };
             }

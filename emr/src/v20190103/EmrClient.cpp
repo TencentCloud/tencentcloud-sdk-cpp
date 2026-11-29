@@ -140,6 +140,56 @@ EmrClient::AddNodeResourceConfigOutcomeCallable EmrClient::AddNodeResourceConfig
     return prom->get_future();
 }
 
+EmrClient::AddShellScriptTaskOutcome EmrClient::AddShellScriptTask(const AddShellScriptTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "AddShellScriptTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        AddShellScriptTaskResponse rsp = AddShellScriptTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return AddShellScriptTaskOutcome(rsp);
+        else
+            return AddShellScriptTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return AddShellScriptTaskOutcome(outcome.GetError());
+    }
+}
+
+void EmrClient::AddShellScriptTaskAsync(const AddShellScriptTaskRequest& request, const AddShellScriptTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const AddShellScriptTaskRequest&;
+    using Resp = AddShellScriptTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "AddShellScriptTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+EmrClient::AddShellScriptTaskOutcomeCallable EmrClient::AddShellScriptTaskCallable(const AddShellScriptTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<AddShellScriptTaskOutcome>>();
+    AddShellScriptTaskAsync(
+    request,
+    [prom](
+        const EmrClient*,
+        const AddShellScriptTaskRequest&,
+        AddShellScriptTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 EmrClient::AddUsersForUserManagerOutcome EmrClient::AddUsersForUserManager(const AddUsersForUserManagerRequest &request)
 {
     auto outcome = MakeRequest(request, "AddUsersForUserManager");

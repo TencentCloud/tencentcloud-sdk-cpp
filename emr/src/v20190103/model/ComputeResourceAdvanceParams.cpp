@@ -26,7 +26,8 @@ ComputeResourceAdvanceParams::ComputeResourceAdvanceParams() :
     m_preStartUserScriptHasBeenSet(false),
     m_userScriptHasBeenSet(false),
     m_tkeClusterNodePoolHasBeenSet(false),
-    m_nodePoolJoinModeHasBeenSet(false)
+    m_nodePoolJoinModeHasBeenSet(false),
+    m_publicKeyIdHasBeenSet(false)
 {
 }
 
@@ -115,6 +116,16 @@ CoreInternalOutcome ComputeResourceAdvanceParams::Deserialize(const rapidjson::V
         m_nodePoolJoinModeHasBeenSet = true;
     }
 
+    if (value.HasMember("PublicKeyId") && !value["PublicKeyId"].IsNull())
+    {
+        if (!value["PublicKeyId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ComputeResourceAdvanceParams.PublicKeyId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_publicKeyId = string(value["PublicKeyId"].GetString());
+        m_publicKeyIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -182,6 +193,14 @@ void ComputeResourceAdvanceParams::ToJsonObject(rapidjson::Value &value, rapidjs
         string key = "NodePoolJoinMode";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_nodePoolJoinMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_publicKeyIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PublicKeyId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_publicKeyId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -281,5 +300,21 @@ void ComputeResourceAdvanceParams::SetNodePoolJoinMode(const string& _nodePoolJo
 bool ComputeResourceAdvanceParams::NodePoolJoinModeHasBeenSet() const
 {
     return m_nodePoolJoinModeHasBeenSet;
+}
+
+string ComputeResourceAdvanceParams::GetPublicKeyId() const
+{
+    return m_publicKeyId;
+}
+
+void ComputeResourceAdvanceParams::SetPublicKeyId(const string& _publicKeyId)
+{
+    m_publicKeyId = _publicKeyId;
+    m_publicKeyIdHasBeenSet = true;
+}
+
+bool ComputeResourceAdvanceParams::PublicKeyIdHasBeenSet() const
+{
+    return m_publicKeyIdHasBeenSet;
 }
 

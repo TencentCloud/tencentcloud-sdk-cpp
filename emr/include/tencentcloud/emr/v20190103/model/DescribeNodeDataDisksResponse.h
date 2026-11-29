@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取总数量
-                     * @return TotalCount 总数量
+                     * 获取<p>总数量</p>
+                     * @return TotalCount <p>总数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,9 +59,9 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取云盘列表
+                     * 获取<p>云盘列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CBSList 云盘列表
+                     * @return CBSList <p>云盘列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -75,8 +75,8 @@ namespace TencentCloud
                     bool CBSListHasBeenSet() const;
 
                     /**
-                     * 获取云盘最大容量
-                     * @return MaxSize 云盘最大容量
+                     * 获取<p>云盘最大容量</p>
+                     * @return MaxSize <p>云盘最大容量</p>
                      * 
                      */
                     uint64_t GetMaxSize() const;
@@ -89,8 +89,8 @@ namespace TencentCloud
                     bool MaxSizeHasBeenSet() const;
 
                     /**
-                     * 获取云硬盘最大额外性能值
-                     * @return MaxThroughputPerformance 云硬盘最大额外性能值
+                     * 获取<p>云硬盘最大额外性能值</p>
+                     * @return MaxThroughputPerformance <p>云硬盘最大额外性能值</p>
                      * 
                      */
                     int64_t GetMaxThroughputPerformance() const;
@@ -102,32 +102,52 @@ namespace TencentCloud
                      */
                     bool MaxThroughputPerformanceHasBeenSet() const;
 
+                    /**
+                     * 获取<p>云硬盘可调整额外性能的范围</p>
+                     * @return ExtraPerformanceRange <p>云硬盘可调整额外性能的范围</p>
+                     * 
+                     */
+                    std::vector<int64_t> GetExtraPerformanceRange() const;
+
+                    /**
+                     * 判断参数 ExtraPerformanceRange 是否已赋值
+                     * @return ExtraPerformanceRange 是否已赋值
+                     * 
+                     */
+                    bool ExtraPerformanceRangeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 总数量
+                     * <p>总数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 云盘列表
+                     * <p>云盘列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<CBSInstance> m_cBSList;
                     bool m_cBSListHasBeenSet;
 
                     /**
-                     * 云盘最大容量
+                     * <p>云盘最大容量</p>
                      */
                     uint64_t m_maxSize;
                     bool m_maxSizeHasBeenSet;
 
                     /**
-                     * 云硬盘最大额外性能值
+                     * <p>云硬盘最大额外性能值</p>
                      */
                     int64_t m_maxThroughputPerformance;
                     bool m_maxThroughputPerformanceHasBeenSet;
+
+                    /**
+                     * <p>云硬盘可调整额外性能的范围</p>
+                     */
+                    std::vector<int64_t> m_extraPerformanceRange;
+                    bool m_extraPerformanceRangeHasBeenSet;
 
                 };
             }

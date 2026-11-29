@@ -29,7 +29,8 @@ CreateCatalogRequest::CreateCatalogRequest() :
     m_commentHasBeenSet(false),
     m_connectionIdHasBeenSet(false),
     m_catalogSourceHasBeenSet(false),
-    m_connectionCatalogNameHasBeenSet(false)
+    m_connectionCatalogNameHasBeenSet(false),
+    m_autoCollectConfigHasBeenSet(false)
 {
 }
 
@@ -94,6 +95,15 @@ string CreateCatalogRequest::ToJsonString() const
         string key = "ConnectionCatalogName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_connectionCatalogName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_autoCollectConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AutoCollectConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_autoCollectConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -214,6 +224,22 @@ void CreateCatalogRequest::SetConnectionCatalogName(const string& _connectionCat
 bool CreateCatalogRequest::ConnectionCatalogNameHasBeenSet() const
 {
     return m_connectionCatalogNameHasBeenSet;
+}
+
+CatalogAutoCollectConfig CreateCatalogRequest::GetAutoCollectConfig() const
+{
+    return m_autoCollectConfig;
+}
+
+void CreateCatalogRequest::SetAutoCollectConfig(const CatalogAutoCollectConfig& _autoCollectConfig)
+{
+    m_autoCollectConfig = _autoCollectConfig;
+    m_autoCollectConfigHasBeenSet = true;
+}
+
+bool CreateCatalogRequest::AutoCollectConfigHasBeenSet() const
+{
+    return m_autoCollectConfigHasBeenSet;
 }
 
 

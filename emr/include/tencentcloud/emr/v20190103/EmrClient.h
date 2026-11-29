@@ -27,6 +27,8 @@
 #include <tencentcloud/emr/v20190103/model/AddMetricScaleStrategyResponse.h>
 #include <tencentcloud/emr/v20190103/model/AddNodeResourceConfigRequest.h>
 #include <tencentcloud/emr/v20190103/model/AddNodeResourceConfigResponse.h>
+#include <tencentcloud/emr/v20190103/model/AddShellScriptTaskRequest.h>
+#include <tencentcloud/emr/v20190103/model/AddShellScriptTaskResponse.h>
 #include <tencentcloud/emr/v20190103/model/AddUsersForUserManagerRequest.h>
 #include <tencentcloud/emr/v20190103/model/AddUsersForUserManagerResponse.h>
 #include <tencentcloud/emr/v20190103/model/AttachDisksRequest.h>
@@ -251,6 +253,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::AddNodeResourceConfigResponse> AddNodeResourceConfigOutcome;
                 typedef std::future<AddNodeResourceConfigOutcome> AddNodeResourceConfigOutcomeCallable;
                 typedef std::function<void(const EmrClient*, const Model::AddNodeResourceConfigRequest&, AddNodeResourceConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddNodeResourceConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::AddShellScriptTaskResponse> AddShellScriptTaskOutcome;
+                typedef std::future<AddShellScriptTaskOutcome> AddShellScriptTaskOutcomeCallable;
+                typedef std::function<void(const EmrClient*, const Model::AddShellScriptTaskRequest&, AddShellScriptTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddShellScriptTaskAsyncHandler;
                 typedef Outcome<Core::Error, Model::AddUsersForUserManagerResponse> AddUsersForUserManagerOutcome;
                 typedef std::future<AddUsersForUserManagerOutcome> AddUsersForUserManagerOutcomeCallable;
                 typedef std::function<void(const EmrClient*, const Model::AddUsersForUserManagerRequest&, AddUsersForUserManagerOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddUsersForUserManagerAsyncHandler;
@@ -577,6 +582,15 @@ namespace TencentCloud
                 AddNodeResourceConfigOutcome AddNodeResourceConfig(const Model::AddNodeResourceConfigRequest &request);
                 void AddNodeResourceConfigAsync(const Model::AddNodeResourceConfigRequest& request, const AddNodeResourceConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 AddNodeResourceConfigOutcomeCallable AddNodeResourceConfigCallable(const Model::AddNodeResourceConfigRequest& request);
+
+                /**
+                 *生成集群脚本任务
+                 * @param req AddShellScriptTaskRequest
+                 * @return AddShellScriptTaskOutcome
+                 */
+                AddShellScriptTaskOutcome AddShellScriptTask(const Model::AddShellScriptTaskRequest &request);
+                void AddShellScriptTaskAsync(const Model::AddShellScriptTaskRequest& request, const AddShellScriptTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                AddShellScriptTaskOutcomeCallable AddShellScriptTaskCallable(const Model::AddShellScriptTaskRequest& request);
 
                 /**
                  *该接口支持安装了OpenLdap组件的集群。

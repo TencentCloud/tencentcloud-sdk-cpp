@@ -25,7 +25,8 @@ using namespace std;
 
 ChatCompletionsResponse::ChatCompletionsResponse() :
     m_chatResponseMessageHasBeenSet(false),
-    m_errorInChatHasBeenSet(false)
+    m_errorInChatHasBeenSet(false),
+    m_chatResponseAudioHasBeenSet(false)
 {
 }
 
@@ -83,6 +84,16 @@ CoreInternalOutcome ChatCompletionsResponse::Deserialize(const string &payload)
         m_errorInChatHasBeenSet = true;
     }
 
+    if (rsp.HasMember("ChatResponseAudio") && !rsp["ChatResponseAudio"].IsNull())
+    {
+        if (!rsp["ChatResponseAudio"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ChatResponseAudio` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_chatResponseAudio = string(rsp["ChatResponseAudio"].GetString());
+        m_chatResponseAudioHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -107,6 +118,14 @@ string ChatCompletionsResponse::ToJsonString() const
         string key = "ErrorInChat";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_errorInChat.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_chatResponseAudioHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ChatResponseAudio";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_chatResponseAudio.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -139,6 +158,16 @@ string ChatCompletionsResponse::GetErrorInChat() const
 bool ChatCompletionsResponse::ErrorInChatHasBeenSet() const
 {
     return m_errorInChatHasBeenSet;
+}
+
+string ChatCompletionsResponse::GetChatResponseAudio() const
+{
+    return m_chatResponseAudio;
+}
+
+bool ChatCompletionsResponse::ChatResponseAudioHasBeenSet() const
+{
+    return m_chatResponseAudioHasBeenSet;
 }
 
 

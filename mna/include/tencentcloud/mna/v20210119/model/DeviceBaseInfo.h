@@ -340,6 +340,48 @@ namespace TencentCloud
                      */
                     bool AllowedRegionsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+                     * @return AllowedClusterIds <p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+                     * 
+                     */
+                    std::vector<std::string> GetAllowedClusterIds() const;
+
+                    /**
+                     * 设置<p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+                     * @param _allowedClusterIds <p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+                     * 
+                     */
+                    void SetAllowedClusterIds(const std::vector<std::string>& _allowedClusterIds);
+
+                    /**
+                     * 判断参数 AllowedClusterIds 是否已赋值
+                     * @return AllowedClusterIds 是否已赋值
+                     * 
+                     */
+                    bool AllowedClusterIdsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+                     * @return AccessClustersSource <p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+                     * 
+                     */
+                    std::string GetAccessClustersSource() const;
+
+                    /**
+                     * 设置<p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+                     * @param _accessClustersSource <p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+                     * 
+                     */
+                    void SetAccessClustersSource(const std::string& _accessClustersSource);
+
+                    /**
+                     * 判断参数 AccessClustersSource 是否已赋值
+                     * @return AccessClustersSource 是否已赋值
+                     * 
+                     */
+                    bool AccessClustersSourceHasBeenSet() const;
+
                 private:
 
                     /**
@@ -425,6 +467,18 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_allowedRegions;
                     bool m_allowedRegionsHasBeenSet;
+
+                    /**
+                     * <p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+                     */
+                    std::vector<std::string> m_allowedClusterIds;
+                    bool m_allowedClusterIdsHasBeenSet;
+
+                    /**
+                     * <p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+                     */
+                    std::string m_accessClustersSource;
+                    bool m_accessClustersSourceHasBeenSet;
 
                 };
             }

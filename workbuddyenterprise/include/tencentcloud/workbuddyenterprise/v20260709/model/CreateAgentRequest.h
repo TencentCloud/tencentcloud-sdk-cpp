@@ -190,6 +190,27 @@ namespace TencentCloud
                      */
                     bool AccountIdHasBeenSet() const;
 
+                    /**
+                     * 获取
+                     * @return MemoryEnabled 
+                     * 
+                     */
+                    bool GetMemoryEnabled() const;
+
+                    /**
+                     * 设置
+                     * @param _memoryEnabled 
+                     * 
+                     */
+                    void SetMemoryEnabled(const bool& _memoryEnabled);
+
+                    /**
+                     * 判断参数 MemoryEnabled 是否已赋值
+                     * @return MemoryEnabled 是否已赋值
+                     * 
+                     */
+                    bool MemoryEnabledHasBeenSet() const;
+
                 private:
 
                     /**
@@ -233,6 +254,12 @@ namespace TencentCloud
                      */
                     std::string m_accountId;
                     bool m_accountIdHasBeenSet;
+
+                    /**
+                     * 
+                     */
+                    bool m_memoryEnabled;
+                    bool m_memoryEnabledHasBeenSet;
 
                 };
             }

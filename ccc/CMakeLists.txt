@@ -60,6 +60,7 @@ set(ccc_public_header_model
   include/tencentcloud/ccc/v20200210/model/DescribeChatMessagesResponse.h
   include/tencentcloud/ccc/v20200210/model/DescribeSessionDetailResponse.h
   include/tencentcloud/ccc/v20200210/model/ServeParticipant.h
+  include/tencentcloud/ccc/v20200210/model/HolidaySetting.h
   include/tencentcloud/ccc/v20200210/model/PlaySoundCallResponse.h
   include/tencentcloud/ccc/v20200210/model/AICallExtractResultElement.h
   include/tencentcloud/ccc/v20200210/model/DescribeTelCallInfoResponse.h
@@ -222,6 +223,7 @@ set(ccc_public_header_model
   include/tencentcloud/ccc/v20200210/model/CreateAgentCruiseDialingCampaignResponse.h
   include/tencentcloud/ccc/v20200210/model/ModifyOwnNumberApplyResponse.h
   include/tencentcloud/ccc/v20200210/model/AvailableTimeConfig.h
+  include/tencentcloud/ccc/v20200210/model/DateRange.h
   include/tencentcloud/ccc/v20200210/model/DescribeCallInMetricsResponse.h
   include/tencentcloud/ccc/v20200210/model/ModifyCompanyApplyRequest.h
   include/tencentcloud/ccc/v20200210/model/DescribeAgentCruiseDialingCampaignResponse.h
@@ -319,6 +321,7 @@ set(ccc_src
   src/v20200210/model/DescribeChatMessagesResponse.cpp
   src/v20200210/model/DescribeSessionDetailResponse.cpp
   src/v20200210/model/ServeParticipant.cpp
+  src/v20200210/model/HolidaySetting.cpp
   src/v20200210/model/PlaySoundCallResponse.cpp
   src/v20200210/model/AICallExtractResultElement.cpp
   src/v20200210/model/DescribeTelCallInfoResponse.cpp
@@ -481,6 +484,7 @@ set(ccc_src
   src/v20200210/model/CreateAgentCruiseDialingCampaignResponse.cpp
   src/v20200210/model/ModifyOwnNumberApplyResponse.cpp
   src/v20200210/model/AvailableTimeConfig.cpp
+  src/v20200210/model/DateRange.cpp
   src/v20200210/model/DescribeCallInMetricsResponse.cpp
   src/v20200210/model/ModifyCompanyApplyRequest.cpp
   src/v20200210/model/DescribeAgentCruiseDialingCampaignResponse.cpp

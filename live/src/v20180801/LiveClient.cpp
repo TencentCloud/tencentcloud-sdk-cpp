@@ -1290,6 +1290,56 @@ LiveClient::CreateCommonMixStreamOutcomeCallable LiveClient::CreateCommonMixStre
     return prom->get_future();
 }
 
+LiveClient::CreateCustomDictTemplateOutcome LiveClient::CreateCustomDictTemplate(const CreateCustomDictTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateCustomDictTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateCustomDictTemplateResponse rsp = CreateCustomDictTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateCustomDictTemplateOutcome(rsp);
+        else
+            return CreateCustomDictTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateCustomDictTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::CreateCustomDictTemplateAsync(const CreateCustomDictTemplateRequest& request, const CreateCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateCustomDictTemplateRequest&;
+    using Resp = CreateCustomDictTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateCustomDictTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::CreateCustomDictTemplateOutcomeCallable LiveClient::CreateCustomDictTemplateCallable(const CreateCustomDictTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateCustomDictTemplateOutcome>>();
+    CreateCustomDictTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const CreateCustomDictTemplateRequest&,
+        CreateCustomDictTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::CreateLiveAvatarCloneFigureOutcome LiveClient::CreateLiveAvatarCloneFigure(const CreateLiveAvatarCloneFigureRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateLiveAvatarCloneFigure");
@@ -2582,6 +2632,56 @@ LiveClient::CreateScreenshotTaskOutcomeCallable LiveClient::CreateScreenshotTask
         const LiveClient*,
         const CreateScreenshotTaskRequest&,
         CreateScreenshotTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::CreateSubtitleTemplateOutcome LiveClient::CreateSubtitleTemplate(const CreateSubtitleTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateSubtitleTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateSubtitleTemplateResponse rsp = CreateSubtitleTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateSubtitleTemplateOutcome(rsp);
+        else
+            return CreateSubtitleTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateSubtitleTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::CreateSubtitleTemplateAsync(const CreateSubtitleTemplateRequest& request, const CreateSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateSubtitleTemplateRequest&;
+    using Resp = CreateSubtitleTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateSubtitleTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::CreateSubtitleTemplateOutcomeCallable LiveClient::CreateSubtitleTemplateCallable(const CreateSubtitleTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateSubtitleTemplateOutcome>>();
+    CreateSubtitleTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const CreateSubtitleTemplateRequest&,
+        CreateSubtitleTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -5832,6 +5932,106 @@ LiveClient::DescribeConcurrentRecordStreamNumOutcomeCallable LiveClient::Describ
         const LiveClient*,
         const DescribeConcurrentRecordStreamNumRequest&,
         DescribeConcurrentRecordStreamNumOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::DescribeCustomDictTemplateOutcome LiveClient::DescribeCustomDictTemplate(const DescribeCustomDictTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomDictTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomDictTemplateResponse rsp = DescribeCustomDictTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomDictTemplateOutcome(rsp);
+        else
+            return DescribeCustomDictTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomDictTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DescribeCustomDictTemplateAsync(const DescribeCustomDictTemplateRequest& request, const DescribeCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomDictTemplateRequest&;
+    using Resp = DescribeCustomDictTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomDictTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DescribeCustomDictTemplateOutcomeCallable LiveClient::DescribeCustomDictTemplateCallable(const DescribeCustomDictTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomDictTemplateOutcome>>();
+    DescribeCustomDictTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DescribeCustomDictTemplateRequest&,
+        DescribeCustomDictTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::DescribeCustomDictTemplatesOutcome LiveClient::DescribeCustomDictTemplates(const DescribeCustomDictTemplatesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomDictTemplates");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomDictTemplatesResponse rsp = DescribeCustomDictTemplatesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomDictTemplatesOutcome(rsp);
+        else
+            return DescribeCustomDictTemplatesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomDictTemplatesOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DescribeCustomDictTemplatesAsync(const DescribeCustomDictTemplatesRequest& request, const DescribeCustomDictTemplatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomDictTemplatesRequest&;
+    using Resp = DescribeCustomDictTemplatesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomDictTemplates", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DescribeCustomDictTemplatesOutcomeCallable LiveClient::DescribeCustomDictTemplatesCallable(const DescribeCustomDictTemplatesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomDictTemplatesOutcome>>();
+    DescribeCustomDictTemplatesAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DescribeCustomDictTemplatesRequest&,
+        DescribeCustomDictTemplatesOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -10140,6 +10340,106 @@ LiveClient::DescribeStreamPushInfoListOutcomeCallable LiveClient::DescribeStream
     return prom->get_future();
 }
 
+LiveClient::DescribeSubtitleTemplateOutcome LiveClient::DescribeSubtitleTemplate(const DescribeSubtitleTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSubtitleTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSubtitleTemplateResponse rsp = DescribeSubtitleTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSubtitleTemplateOutcome(rsp);
+        else
+            return DescribeSubtitleTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSubtitleTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DescribeSubtitleTemplateAsync(const DescribeSubtitleTemplateRequest& request, const DescribeSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSubtitleTemplateRequest&;
+    using Resp = DescribeSubtitleTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSubtitleTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DescribeSubtitleTemplateOutcomeCallable LiveClient::DescribeSubtitleTemplateCallable(const DescribeSubtitleTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSubtitleTemplateOutcome>>();
+    DescribeSubtitleTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DescribeSubtitleTemplateRequest&,
+        DescribeSubtitleTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::DescribeSubtitleTemplatesOutcome LiveClient::DescribeSubtitleTemplates(const DescribeSubtitleTemplatesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSubtitleTemplates");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSubtitleTemplatesResponse rsp = DescribeSubtitleTemplatesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSubtitleTemplatesOutcome(rsp);
+        else
+            return DescribeSubtitleTemplatesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSubtitleTemplatesOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DescribeSubtitleTemplatesAsync(const DescribeSubtitleTemplatesRequest& request, const DescribeSubtitleTemplatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSubtitleTemplatesRequest&;
+    using Resp = DescribeSubtitleTemplatesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSubtitleTemplates", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DescribeSubtitleTemplatesOutcomeCallable LiveClient::DescribeSubtitleTemplatesCallable(const DescribeSubtitleTemplatesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSubtitleTemplatesOutcome>>();
+    DescribeSubtitleTemplatesAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DescribeSubtitleTemplatesRequest&,
+        DescribeSubtitleTemplatesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::DescribeTimeShiftRecordDetailOutcome LiveClient::DescribeTimeShiftRecordDetail(const DescribeTimeShiftRecordDetailRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeTimeShiftRecordDetail");
@@ -11190,6 +11490,56 @@ LiveClient::ModifyCasterOutputInfoOutcomeCallable LiveClient::ModifyCasterOutput
     return prom->get_future();
 }
 
+LiveClient::ModifyCustomDictTemplateOutcome LiveClient::ModifyCustomDictTemplate(const ModifyCustomDictTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyCustomDictTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyCustomDictTemplateResponse rsp = ModifyCustomDictTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyCustomDictTemplateOutcome(rsp);
+        else
+            return ModifyCustomDictTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyCustomDictTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::ModifyCustomDictTemplateAsync(const ModifyCustomDictTemplateRequest& request, const ModifyCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyCustomDictTemplateRequest&;
+    using Resp = ModifyCustomDictTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyCustomDictTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::ModifyCustomDictTemplateOutcomeCallable LiveClient::ModifyCustomDictTemplateCallable(const ModifyCustomDictTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyCustomDictTemplateOutcome>>();
+    ModifyCustomDictTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const ModifyCustomDictTemplateRequest&,
+        ModifyCustomDictTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::ModifyLiveAvatarRoomOutcome LiveClient::ModifyLiveAvatarRoom(const ModifyLiveAvatarRoomRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyLiveAvatarRoom");
@@ -12132,6 +12482,56 @@ LiveClient::ModifyPullStreamStatusOutcomeCallable LiveClient::ModifyPullStreamSt
         const LiveClient*,
         const ModifyPullStreamStatusRequest&,
         ModifyPullStreamStatusOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::ModifySubtitleTemplateOutcome LiveClient::ModifySubtitleTemplate(const ModifySubtitleTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifySubtitleTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifySubtitleTemplateResponse rsp = ModifySubtitleTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifySubtitleTemplateOutcome(rsp);
+        else
+            return ModifySubtitleTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifySubtitleTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::ModifySubtitleTemplateAsync(const ModifySubtitleTemplateRequest& request, const ModifySubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifySubtitleTemplateRequest&;
+    using Resp = ModifySubtitleTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifySubtitleTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::ModifySubtitleTemplateOutcomeCallable LiveClient::ModifySubtitleTemplateCallable(const ModifySubtitleTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifySubtitleTemplateOutcome>>();
+    ModifySubtitleTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const ModifySubtitleTemplateRequest&,
+        ModifySubtitleTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

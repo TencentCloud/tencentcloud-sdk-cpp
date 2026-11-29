@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ReqKeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>postgresql可选参数配置，不传默认发货1c2g独享pg</p>
-                     * @return PGConfig <p>postgresql可选参数配置，不传默认发货1c2g独享pg</p>
+                     * 获取<p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
+                     * @return PGConfig <p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
                      * 
                      */
                     PGConfig GetPGConfig() const;
 
                     /**
-                     * 设置<p>postgresql可选参数配置，不传默认发货1c2g独享pg</p>
-                     * @param _pGConfig <p>postgresql可选参数配置，不传默认发货1c2g独享pg</p>
+                     * 设置<p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
+                     * @param _pGConfig <p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
                      * 
                      */
                     void SetPGConfig(const PGConfig& _pGConfig);
@@ -148,7 +148,7 @@ namespace TencentCloud
                     bool m_reqKeyHasBeenSet;
 
                     /**
-                     * <p>postgresql可选参数配置，不传默认发货1c2g独享pg</p>
+                     * <p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
                      */
                     PGConfig m_pGConfig;
                     bool m_pGConfigHasBeenSet;

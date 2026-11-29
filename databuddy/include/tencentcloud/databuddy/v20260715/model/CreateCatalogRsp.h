@@ -71,6 +71,27 @@ namespace TencentCloud
                      */
                     bool CatalogIdHasBeenSet() const;
 
+                    /**
+                     * 获取采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+                     * @return MetaCollectTaskConfigured 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+                     * 
+                     */
+                    bool GetMetaCollectTaskConfigured() const;
+
+                    /**
+                     * 设置采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+                     * @param _metaCollectTaskConfigured 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+                     * 
+                     */
+                    void SetMetaCollectTaskConfigured(const bool& _metaCollectTaskConfigured);
+
+                    /**
+                     * 判断参数 MetaCollectTaskConfigured 是否已赋值
+                     * @return MetaCollectTaskConfigured 是否已赋值
+                     * 
+                     */
+                    bool MetaCollectTaskConfiguredHasBeenSet() const;
+
                 private:
 
                     /**
@@ -79,6 +100,12 @@ namespace TencentCloud
                      */
                     std::string m_catalogId;
                     bool m_catalogIdHasBeenSet;
+
+                    /**
+                     * 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+                     */
+                    bool m_metaCollectTaskConfigured;
+                    bool m_metaCollectTaskConfiguredHasBeenSet;
 
                 };
             }

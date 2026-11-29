@@ -29,6 +29,10 @@
 #include <tencentcloud/databuddy/v20260715/model/AddWorkspaceGroupsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/AddWorkspaceUsersRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/AddWorkspaceUsersResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/BatchAttachAssetTagRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/BatchAttachAssetTagResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateAnalysisSpaceRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateAnalysisSpaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateCatalogResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateConsoleGroupRequest.h>
@@ -45,8 +49,14 @@
 #include <tencentcloud/databuddy/v20260715/model/CreateModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateModelVersionRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateModelVersionResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateQueryRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateQueryResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateScheduledTaskRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateScheduledTaskResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateSchemaRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateSchemaResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateTagsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateVolumeRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateVolumeResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateWorkflowRequest.h>
@@ -55,8 +65,12 @@
 #include <tencentcloud/databuddy/v20260715/model/CreateWorkspaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateWorkspaceRoleRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateWorkspaceRoleResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteAnalysisSpaceRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteAnalysisSpaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteCatalogResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteComputeRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteComputeResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteConsoleGroupsRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteConsoleGroupsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteFileRequest.h>
@@ -67,10 +81,16 @@
 #include <tencentcloud/databuddy/v20260715/model/DeleteLocationResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteModelRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteModelResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteQueryRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteQueryResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteScheduledTaskRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteScheduledTaskResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteSchemaRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteSchemaResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteTableRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteTableResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteTagsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteViewRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteViewResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteVolumeRequest.h>
@@ -81,6 +101,10 @@
 #include <tencentcloud/databuddy/v20260715/model/DeleteWorkspaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteWorkspaceRoleRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteWorkspaceRoleResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetAnalysisSpaceRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetAnalysisSpaceResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetAssetTagsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetAssetTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetCatalogResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetFileRequest.h>
@@ -95,6 +119,10 @@
 #include <tencentcloud/databuddy/v20260715/model/GetModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetModelVersionRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetModelVersionResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetQueryRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetQueryResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetQueryRunRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetQueryRunResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSchemaRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSchemaResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSessionStatusRequest.h>
@@ -103,6 +131,8 @@
 #include <tencentcloud/databuddy/v20260715/model/GetTableResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetTablesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetTablesResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetTagsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetViewRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetViewResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetVolumeRequest.h>
@@ -115,8 +145,12 @@
 #include <tencentcloud/databuddy/v20260715/model/GetWorkflowTaskRunResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetWorkspaceRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetWorkspaceResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GrantEntityPermissionRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GrantEntityPermissionResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/KillWorkflowRunRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/KillWorkflowRunResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListCatalogNamesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListCatalogNamesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListCatalogsRequest.h>
@@ -129,6 +163,12 @@
 #include <tencentcloud/databuddy/v20260715/model/ListConsoleRolesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListConsoleUsersRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListConsoleUsersResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListEntityPermissionScopesRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListEntityPermissionScopesResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListEntityPermissionsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListEntityPermissionsResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListEntityTypeMetasRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListEntityTypeMetasResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListFeatureTablesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListFeatureTablesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListFilesRequest.h>
@@ -137,6 +177,14 @@
 #include <tencentcloud/databuddy/v20260715/model/ListLocationsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListModelsRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListModelsResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListQueriesRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListQueriesResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListQueryRunsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListQueryRunsResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListReleasedQueriesRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListReleasedQueriesResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListScheduledTaskLogsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListScheduledTaskLogsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListScheduledTasksRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListScheduledTasksResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListSchemaNamesRequest.h>
@@ -147,6 +195,8 @@
 #include <tencentcloud/databuddy/v20260715/model/ListTableNamesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListTablesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListTablesResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListTagsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListViewNamesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListViewNamesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListViewsRequest.h>
@@ -169,6 +219,8 @@
 #include <tencentcloud/databuddy/v20260715/model/ListWorkspaceUsersResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListWorkspacesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListWorkspacesResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/PublishQueryRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/PublishQueryResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ReadProductJsonRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ReadProductJsonResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/RemoveConsoleUsersRequest.h>
@@ -179,6 +231,8 @@
 #include <tencentcloud/databuddy/v20260715/model/RemoveWorkspaceUsersResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/RerunWorkflowRunRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/RerunWorkflowRunResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/RevokeEntityPermissionRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/RevokeEntityPermissionResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/RunWorkflowRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/RunWorkflowResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/SearchAssetRequest.h>
@@ -189,12 +243,16 @@
 #include <tencentcloud/databuddy/v20260715/model/StopComputeResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UnbindWorkflowBundleRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UnbindWorkflowBundleResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateAnalysisSpaceRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateAnalysisSpaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateCatalogResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleGroupRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleGroupResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleUsersRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleUsersResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateEntityPermissionRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateEntityPermissionResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateFileRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateFileResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateFolderRequest.h>
@@ -207,12 +265,18 @@
 #include <tencentcloud/databuddy/v20260715/model/UpdateModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateModelVersionRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateModelVersionResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateQueryRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateQueryResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateScheduledTaskRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateScheduledTaskResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateSchemaRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateSchemaResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateTableRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateTableResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateTableColumnRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateTableColumnResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateTagsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateViewRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateViewResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateVolumeRequest.h>
@@ -254,6 +318,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::AddWorkspaceUsersResponse> AddWorkspaceUsersOutcome;
                 typedef std::future<AddWorkspaceUsersOutcome> AddWorkspaceUsersOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::AddWorkspaceUsersRequest&, AddWorkspaceUsersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddWorkspaceUsersAsyncHandler;
+                typedef Outcome<Core::Error, Model::BatchAttachAssetTagResponse> BatchAttachAssetTagOutcome;
+                typedef std::future<BatchAttachAssetTagOutcome> BatchAttachAssetTagOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::BatchAttachAssetTagRequest&, BatchAttachAssetTagOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchAttachAssetTagAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateAnalysisSpaceResponse> CreateAnalysisSpaceOutcome;
+                typedef std::future<CreateAnalysisSpaceOutcome> CreateAnalysisSpaceOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::CreateAnalysisSpaceRequest&, CreateAnalysisSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAnalysisSpaceAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateCatalogResponse> CreateCatalogOutcome;
                 typedef std::future<CreateCatalogOutcome> CreateCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateCatalogRequest&, CreateCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCatalogAsyncHandler;
@@ -278,9 +348,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateModelVersionResponse> CreateModelVersionOutcome;
                 typedef std::future<CreateModelVersionOutcome> CreateModelVersionOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateModelVersionRequest&, CreateModelVersionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateModelVersionAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateQueryResponse> CreateQueryOutcome;
+                typedef std::future<CreateQueryOutcome> CreateQueryOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::CreateQueryRequest&, CreateQueryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateQueryAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateScheduledTaskResponse> CreateScheduledTaskOutcome;
+                typedef std::future<CreateScheduledTaskOutcome> CreateScheduledTaskOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::CreateScheduledTaskRequest&, CreateScheduledTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateScheduledTaskAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateSchemaResponse> CreateSchemaOutcome;
                 typedef std::future<CreateSchemaOutcome> CreateSchemaOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateSchemaRequest&, CreateSchemaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSchemaAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateTagsResponse> CreateTagsOutcome;
+                typedef std::future<CreateTagsOutcome> CreateTagsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::CreateTagsRequest&, CreateTagsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateTagsAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateVolumeResponse> CreateVolumeOutcome;
                 typedef std::future<CreateVolumeOutcome> CreateVolumeOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateVolumeRequest&, CreateVolumeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateVolumeAsyncHandler;
@@ -293,9 +372,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateWorkspaceRoleResponse> CreateWorkspaceRoleOutcome;
                 typedef std::future<CreateWorkspaceRoleOutcome> CreateWorkspaceRoleOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateWorkspaceRoleRequest&, CreateWorkspaceRoleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateWorkspaceRoleAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteAnalysisSpaceResponse> DeleteAnalysisSpaceOutcome;
+                typedef std::future<DeleteAnalysisSpaceOutcome> DeleteAnalysisSpaceOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DeleteAnalysisSpaceRequest&, DeleteAnalysisSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAnalysisSpaceAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteCatalogResponse> DeleteCatalogOutcome;
                 typedef std::future<DeleteCatalogOutcome> DeleteCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteCatalogRequest&, DeleteCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCatalogAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteComputeResponse> DeleteComputeOutcome;
+                typedef std::future<DeleteComputeOutcome> DeleteComputeOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DeleteComputeRequest&, DeleteComputeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteComputeAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteConsoleGroupsResponse> DeleteConsoleGroupsOutcome;
                 typedef std::future<DeleteConsoleGroupsOutcome> DeleteConsoleGroupsOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteConsoleGroupsRequest&, DeleteConsoleGroupsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteConsoleGroupsAsyncHandler;
@@ -311,12 +396,21 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteModelResponse> DeleteModelOutcome;
                 typedef std::future<DeleteModelOutcome> DeleteModelOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteModelRequest&, DeleteModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteModelAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteQueryResponse> DeleteQueryOutcome;
+                typedef std::future<DeleteQueryOutcome> DeleteQueryOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DeleteQueryRequest&, DeleteQueryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteQueryAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteScheduledTaskResponse> DeleteScheduledTaskOutcome;
+                typedef std::future<DeleteScheduledTaskOutcome> DeleteScheduledTaskOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DeleteScheduledTaskRequest&, DeleteScheduledTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteScheduledTaskAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteSchemaResponse> DeleteSchemaOutcome;
                 typedef std::future<DeleteSchemaOutcome> DeleteSchemaOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteSchemaRequest&, DeleteSchemaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSchemaAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteTableResponse> DeleteTableOutcome;
                 typedef std::future<DeleteTableOutcome> DeleteTableOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteTableRequest&, DeleteTableOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteTableAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteTagsResponse> DeleteTagsOutcome;
+                typedef std::future<DeleteTagsOutcome> DeleteTagsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DeleteTagsRequest&, DeleteTagsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteTagsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteViewResponse> DeleteViewOutcome;
                 typedef std::future<DeleteViewOutcome> DeleteViewOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteViewRequest&, DeleteViewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteViewAsyncHandler;
@@ -332,6 +426,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteWorkspaceRoleResponse> DeleteWorkspaceRoleOutcome;
                 typedef std::future<DeleteWorkspaceRoleOutcome> DeleteWorkspaceRoleOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteWorkspaceRoleRequest&, DeleteWorkspaceRoleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteWorkspaceRoleAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetAnalysisSpaceResponse> GetAnalysisSpaceOutcome;
+                typedef std::future<GetAnalysisSpaceOutcome> GetAnalysisSpaceOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetAnalysisSpaceRequest&, GetAnalysisSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetAnalysisSpaceAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetAssetTagsResponse> GetAssetTagsOutcome;
+                typedef std::future<GetAssetTagsOutcome> GetAssetTagsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetAssetTagsRequest&, GetAssetTagsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetAssetTagsAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetCatalogResponse> GetCatalogOutcome;
                 typedef std::future<GetCatalogOutcome> GetCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetCatalogRequest&, GetCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetCatalogAsyncHandler;
@@ -353,6 +453,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::GetModelVersionResponse> GetModelVersionOutcome;
                 typedef std::future<GetModelVersionOutcome> GetModelVersionOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetModelVersionRequest&, GetModelVersionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetModelVersionAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetQueryResponse> GetQueryOutcome;
+                typedef std::future<GetQueryOutcome> GetQueryOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetQueryRequest&, GetQueryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetQueryAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetQueryRunResponse> GetQueryRunOutcome;
+                typedef std::future<GetQueryRunOutcome> GetQueryRunOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetQueryRunRequest&, GetQueryRunOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetQueryRunAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetSchemaResponse> GetSchemaOutcome;
                 typedef std::future<GetSchemaOutcome> GetSchemaOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetSchemaRequest&, GetSchemaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetSchemaAsyncHandler;
@@ -365,6 +471,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::GetTablesResponse> GetTablesOutcome;
                 typedef std::future<GetTablesOutcome> GetTablesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetTablesRequest&, GetTablesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetTablesAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetTagsResponse> GetTagsOutcome;
+                typedef std::future<GetTagsOutcome> GetTagsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetTagsRequest&, GetTagsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetTagsAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetViewResponse> GetViewOutcome;
                 typedef std::future<GetViewOutcome> GetViewOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetViewRequest&, GetViewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetViewAsyncHandler;
@@ -383,9 +492,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::GetWorkspaceResponse> GetWorkspaceOutcome;
                 typedef std::future<GetWorkspaceOutcome> GetWorkspaceOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetWorkspaceRequest&, GetWorkspaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetWorkspaceAsyncHandler;
+                typedef Outcome<Core::Error, Model::GrantEntityPermissionResponse> GrantEntityPermissionOutcome;
+                typedef std::future<GrantEntityPermissionOutcome> GrantEntityPermissionOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GrantEntityPermissionRequest&, GrantEntityPermissionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GrantEntityPermissionAsyncHandler;
                 typedef Outcome<Core::Error, Model::KillWorkflowRunResponse> KillWorkflowRunOutcome;
                 typedef std::future<KillWorkflowRunOutcome> KillWorkflowRunOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::KillWorkflowRunRequest&, KillWorkflowRunOutcome, const std::shared_ptr<const AsyncCallerContext>&)> KillWorkflowRunAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListAnalysisSpacesResponse> ListAnalysisSpacesOutcome;
+                typedef std::future<ListAnalysisSpacesOutcome> ListAnalysisSpacesOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListAnalysisSpacesRequest&, ListAnalysisSpacesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListAnalysisSpacesAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListCatalogNamesResponse> ListCatalogNamesOutcome;
                 typedef std::future<ListCatalogNamesOutcome> ListCatalogNamesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListCatalogNamesRequest&, ListCatalogNamesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListCatalogNamesAsyncHandler;
@@ -404,6 +519,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ListConsoleUsersResponse> ListConsoleUsersOutcome;
                 typedef std::future<ListConsoleUsersOutcome> ListConsoleUsersOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListConsoleUsersRequest&, ListConsoleUsersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListConsoleUsersAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListEntityPermissionScopesResponse> ListEntityPermissionScopesOutcome;
+                typedef std::future<ListEntityPermissionScopesOutcome> ListEntityPermissionScopesOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListEntityPermissionScopesRequest&, ListEntityPermissionScopesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListEntityPermissionScopesAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListEntityPermissionsResponse> ListEntityPermissionsOutcome;
+                typedef std::future<ListEntityPermissionsOutcome> ListEntityPermissionsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListEntityPermissionsRequest&, ListEntityPermissionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListEntityPermissionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListEntityTypeMetasResponse> ListEntityTypeMetasOutcome;
+                typedef std::future<ListEntityTypeMetasOutcome> ListEntityTypeMetasOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListEntityTypeMetasRequest&, ListEntityTypeMetasOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListEntityTypeMetasAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListFeatureTablesResponse> ListFeatureTablesOutcome;
                 typedef std::future<ListFeatureTablesOutcome> ListFeatureTablesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListFeatureTablesRequest&, ListFeatureTablesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListFeatureTablesAsyncHandler;
@@ -416,6 +540,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ListModelsResponse> ListModelsOutcome;
                 typedef std::future<ListModelsOutcome> ListModelsOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListModelsRequest&, ListModelsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListModelsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListQueriesResponse> ListQueriesOutcome;
+                typedef std::future<ListQueriesOutcome> ListQueriesOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListQueriesRequest&, ListQueriesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListQueriesAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListQueryRunsResponse> ListQueryRunsOutcome;
+                typedef std::future<ListQueryRunsOutcome> ListQueryRunsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListQueryRunsRequest&, ListQueryRunsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListQueryRunsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListReleasedQueriesResponse> ListReleasedQueriesOutcome;
+                typedef std::future<ListReleasedQueriesOutcome> ListReleasedQueriesOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListReleasedQueriesRequest&, ListReleasedQueriesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListReleasedQueriesAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListScheduledTaskLogsResponse> ListScheduledTaskLogsOutcome;
+                typedef std::future<ListScheduledTaskLogsOutcome> ListScheduledTaskLogsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListScheduledTaskLogsRequest&, ListScheduledTaskLogsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListScheduledTaskLogsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListScheduledTasksResponse> ListScheduledTasksOutcome;
                 typedef std::future<ListScheduledTasksOutcome> ListScheduledTasksOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListScheduledTasksRequest&, ListScheduledTasksOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListScheduledTasksAsyncHandler;
@@ -431,6 +567,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ListTablesResponse> ListTablesOutcome;
                 typedef std::future<ListTablesOutcome> ListTablesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListTablesRequest&, ListTablesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListTablesAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListTagsResponse> ListTagsOutcome;
+                typedef std::future<ListTagsOutcome> ListTagsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListTagsRequest&, ListTagsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListTagsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListViewNamesResponse> ListViewNamesOutcome;
                 typedef std::future<ListViewNamesOutcome> ListViewNamesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListViewNamesRequest&, ListViewNamesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListViewNamesAsyncHandler;
@@ -464,6 +603,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ListWorkspacesResponse> ListWorkspacesOutcome;
                 typedef std::future<ListWorkspacesOutcome> ListWorkspacesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListWorkspacesRequest&, ListWorkspacesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListWorkspacesAsyncHandler;
+                typedef Outcome<Core::Error, Model::PublishQueryResponse> PublishQueryOutcome;
+                typedef std::future<PublishQueryOutcome> PublishQueryOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::PublishQueryRequest&, PublishQueryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PublishQueryAsyncHandler;
                 typedef Outcome<Core::Error, Model::ReadProductJsonResponse> ReadProductJsonOutcome;
                 typedef std::future<ReadProductJsonOutcome> ReadProductJsonOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ReadProductJsonRequest&, ReadProductJsonOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ReadProductJsonAsyncHandler;
@@ -479,6 +621,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::RerunWorkflowRunResponse> RerunWorkflowRunOutcome;
                 typedef std::future<RerunWorkflowRunOutcome> RerunWorkflowRunOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::RerunWorkflowRunRequest&, RerunWorkflowRunOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RerunWorkflowRunAsyncHandler;
+                typedef Outcome<Core::Error, Model::RevokeEntityPermissionResponse> RevokeEntityPermissionOutcome;
+                typedef std::future<RevokeEntityPermissionOutcome> RevokeEntityPermissionOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::RevokeEntityPermissionRequest&, RevokeEntityPermissionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RevokeEntityPermissionAsyncHandler;
                 typedef Outcome<Core::Error, Model::RunWorkflowResponse> RunWorkflowOutcome;
                 typedef std::future<RunWorkflowOutcome> RunWorkflowOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::RunWorkflowRequest&, RunWorkflowOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RunWorkflowAsyncHandler;
@@ -494,6 +639,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UnbindWorkflowBundleResponse> UnbindWorkflowBundleOutcome;
                 typedef std::future<UnbindWorkflowBundleOutcome> UnbindWorkflowBundleOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UnbindWorkflowBundleRequest&, UnbindWorkflowBundleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindWorkflowBundleAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateAnalysisSpaceResponse> UpdateAnalysisSpaceOutcome;
+                typedef std::future<UpdateAnalysisSpaceOutcome> UpdateAnalysisSpaceOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateAnalysisSpaceRequest&, UpdateAnalysisSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateAnalysisSpaceAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateCatalogResponse> UpdateCatalogOutcome;
                 typedef std::future<UpdateCatalogOutcome> UpdateCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateCatalogRequest&, UpdateCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateCatalogAsyncHandler;
@@ -503,6 +651,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateConsoleUsersResponse> UpdateConsoleUsersOutcome;
                 typedef std::future<UpdateConsoleUsersOutcome> UpdateConsoleUsersOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateConsoleUsersRequest&, UpdateConsoleUsersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateConsoleUsersAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateEntityPermissionResponse> UpdateEntityPermissionOutcome;
+                typedef std::future<UpdateEntityPermissionOutcome> UpdateEntityPermissionOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateEntityPermissionRequest&, UpdateEntityPermissionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateEntityPermissionAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateFileResponse> UpdateFileOutcome;
                 typedef std::future<UpdateFileOutcome> UpdateFileOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateFileRequest&, UpdateFileOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateFileAsyncHandler;
@@ -521,6 +672,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateModelVersionResponse> UpdateModelVersionOutcome;
                 typedef std::future<UpdateModelVersionOutcome> UpdateModelVersionOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateModelVersionRequest&, UpdateModelVersionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateModelVersionAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateQueryResponse> UpdateQueryOutcome;
+                typedef std::future<UpdateQueryOutcome> UpdateQueryOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateQueryRequest&, UpdateQueryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateQueryAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateScheduledTaskResponse> UpdateScheduledTaskOutcome;
+                typedef std::future<UpdateScheduledTaskOutcome> UpdateScheduledTaskOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateScheduledTaskRequest&, UpdateScheduledTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateScheduledTaskAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateSchemaResponse> UpdateSchemaOutcome;
                 typedef std::future<UpdateSchemaOutcome> UpdateSchemaOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateSchemaRequest&, UpdateSchemaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateSchemaAsyncHandler;
@@ -530,6 +687,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateTableColumnResponse> UpdateTableColumnOutcome;
                 typedef std::future<UpdateTableColumnOutcome> UpdateTableColumnOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateTableColumnRequest&, UpdateTableColumnOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateTableColumnAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateTagsResponse> UpdateTagsOutcome;
+                typedef std::future<UpdateTagsOutcome> UpdateTagsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateTagsRequest&, UpdateTagsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateTagsAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateViewResponse> UpdateViewOutcome;
                 typedef std::future<UpdateViewOutcome> UpdateViewOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateViewRequest&, UpdateViewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateViewAsyncHandler;
@@ -586,6 +746,24 @@ namespace TencentCloud
                 AddWorkspaceUsersOutcome AddWorkspaceUsers(const Model::AddWorkspaceUsersRequest &request);
                 void AddWorkspaceUsersAsync(const Model::AddWorkspaceUsersRequest& request, const AddWorkspaceUsersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 AddWorkspaceUsersOutcomeCallable AddWorkspaceUsersCallable(const Model::AddWorkspaceUsersRequest& request);
+
+                /**
+                 *对多个资产批量打标，按资产维度独立处理，支持资产级标签和字段级标签同时更新。
+                 * @param req BatchAttachAssetTagRequest
+                 * @return BatchAttachAssetTagOutcome
+                 */
+                BatchAttachAssetTagOutcome BatchAttachAssetTag(const Model::BatchAttachAssetTagRequest &request);
+                void BatchAttachAssetTagAsync(const Model::BatchAttachAssetTagRequest& request, const BatchAttachAssetTagAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BatchAttachAssetTagOutcomeCallable BatchAttachAssetTagCallable(const Model::BatchAttachAssetTagRequest& request);
+
+                /**
+                 *创建分析空间，可同时绑定 TABLE、SEMANTIC_MODEL、ENTITY、LOGICAL_VIEW 四类资源。后端会按资源类型校验 ResourceId 格式及上游资源有效性；创建成功后返回 AnalysisSpaceId。
+                 * @param req CreateAnalysisSpaceRequest
+                 * @return CreateAnalysisSpaceOutcome
+                 */
+                CreateAnalysisSpaceOutcome CreateAnalysisSpace(const Model::CreateAnalysisSpaceRequest &request);
+                void CreateAnalysisSpaceAsync(const Model::CreateAnalysisSpaceRequest& request, const CreateAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateAnalysisSpaceOutcomeCallable CreateAnalysisSpaceCallable(const Model::CreateAnalysisSpaceRequest& request);
 
                 /**
                  *创建数据目录接口
@@ -668,6 +846,24 @@ namespace TencentCloud
                 CreateModelVersionOutcomeCallable CreateModelVersionCallable(const Model::CreateModelVersionRequest& request);
 
                 /**
+                 *创建SQL脚本
+                 * @param req CreateQueryRequest
+                 * @return CreateQueryOutcome
+                 */
+                CreateQueryOutcome CreateQuery(const Model::CreateQueryRequest &request);
+                void CreateQueryAsync(const Model::CreateQueryRequest& request, const CreateQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateQueryOutcomeCallable CreateQueryCallable(const Model::CreateQueryRequest& request);
+
+                /**
+                 *创建定时任务。
+                 * @param req CreateScheduledTaskRequest
+                 * @return CreateScheduledTaskOutcome
+                 */
+                CreateScheduledTaskOutcome CreateScheduledTask(const Model::CreateScheduledTaskRequest &request);
+                void CreateScheduledTaskAsync(const Model::CreateScheduledTaskRequest& request, const CreateScheduledTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateScheduledTaskOutcomeCallable CreateScheduledTaskCallable(const Model::CreateScheduledTaskRequest& request);
+
+                /**
                  *创建schema
                  * @param req CreateSchemaRequest
                  * @return CreateSchemaOutcome
@@ -675,6 +871,15 @@ namespace TencentCloud
                 CreateSchemaOutcome CreateSchema(const Model::CreateSchemaRequest &request);
                 void CreateSchemaAsync(const Model::CreateSchemaRequest& request, const CreateSchemaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateSchemaOutcomeCallable CreateSchemaCallable(const Model::CreateSchemaRequest& request);
+
+                /**
+                 *创建标签，支持批量创建标签及其标签值。
+                 * @param req CreateTagsRequest
+                 * @return CreateTagsOutcome
+                 */
+                CreateTagsOutcome CreateTags(const Model::CreateTagsRequest &request);
+                void CreateTagsAsync(const Model::CreateTagsRequest& request, const CreateTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateTagsOutcomeCallable CreateTagsCallable(const Model::CreateTagsRequest& request);
 
                 /**
                  *创建数据卷接口
@@ -713,6 +918,15 @@ namespace TencentCloud
                 CreateWorkspaceRoleOutcomeCallable CreateWorkspaceRoleCallable(const Model::CreateWorkspaceRoleRequest& request);
 
                 /**
+                 *删除分析空间（软删除）。AnalysisSpaceId 可通过 CreateAnalysisSpace、ListAnalysisSpaces 或 GetAnalysisSpace 获取。
+                 * @param req DeleteAnalysisSpaceRequest
+                 * @return DeleteAnalysisSpaceOutcome
+                 */
+                DeleteAnalysisSpaceOutcome DeleteAnalysisSpace(const Model::DeleteAnalysisSpaceRequest &request);
+                void DeleteAnalysisSpaceAsync(const Model::DeleteAnalysisSpaceRequest& request, const DeleteAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteAnalysisSpaceOutcomeCallable DeleteAnalysisSpaceCallable(const Model::DeleteAnalysisSpaceRequest& request);
+
+                /**
                  *删除catalog
                  * @param req DeleteCatalogRequest
                  * @return DeleteCatalogOutcome
@@ -720,6 +934,15 @@ namespace TencentCloud
                 DeleteCatalogOutcome DeleteCatalog(const Model::DeleteCatalogRequest &request);
                 void DeleteCatalogAsync(const Model::DeleteCatalogRequest& request, const DeleteCatalogAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteCatalogOutcomeCallable DeleteCatalogCallable(const Model::DeleteCatalogRequest& request);
+
+                /**
+                 *删除计算资源
+                 * @param req DeleteComputeRequest
+                 * @return DeleteComputeOutcome
+                 */
+                DeleteComputeOutcome DeleteCompute(const Model::DeleteComputeRequest &request);
+                void DeleteComputeAsync(const Model::DeleteComputeRequest& request, const DeleteComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteComputeOutcomeCallable DeleteComputeCallable(const Model::DeleteComputeRequest& request);
 
                 /**
                  *删除控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
@@ -787,6 +1010,24 @@ namespace TencentCloud
                 DeleteModelOutcomeCallable DeleteModelCallable(const Model::DeleteModelRequest& request);
 
                 /**
+                 *删除SQL脚本
+                 * @param req DeleteQueryRequest
+                 * @return DeleteQueryOutcome
+                 */
+                DeleteQueryOutcome DeleteQuery(const Model::DeleteQueryRequest &request);
+                void DeleteQueryAsync(const Model::DeleteQueryRequest& request, const DeleteQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteQueryOutcomeCallable DeleteQueryCallable(const Model::DeleteQueryRequest& request);
+
+                /**
+                 *删除定时任务。
+                 * @param req DeleteScheduledTaskRequest
+                 * @return DeleteScheduledTaskOutcome
+                 */
+                DeleteScheduledTaskOutcome DeleteScheduledTask(const Model::DeleteScheduledTaskRequest &request);
+                void DeleteScheduledTaskAsync(const Model::DeleteScheduledTaskRequest& request, const DeleteScheduledTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteScheduledTaskOutcomeCallable DeleteScheduledTaskCallable(const Model::DeleteScheduledTaskRequest& request);
+
+                /**
                  *删除schema
                  * @param req DeleteSchemaRequest
                  * @return DeleteSchemaOutcome
@@ -803,6 +1044,15 @@ namespace TencentCloud
                 DeleteTableOutcome DeleteTable(const Model::DeleteTableRequest &request);
                 void DeleteTableAsync(const Model::DeleteTableRequest& request, const DeleteTableAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteTableOutcomeCallable DeleteTableCallable(const Model::DeleteTableRequest& request);
+
+                /**
+                 *批量删除标签。治理标签会转换为自定义标签而非物理删除。
+                 * @param req DeleteTagsRequest
+                 * @return DeleteTagsOutcome
+                 */
+                DeleteTagsOutcome DeleteTags(const Model::DeleteTagsRequest &request);
+                void DeleteTagsAsync(const Model::DeleteTagsRequest& request, const DeleteTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteTagsOutcomeCallable DeleteTagsCallable(const Model::DeleteTagsRequest& request);
 
                 /**
                  *删除view
@@ -848,6 +1098,24 @@ namespace TencentCloud
                 DeleteWorkspaceRoleOutcome DeleteWorkspaceRole(const Model::DeleteWorkspaceRoleRequest &request);
                 void DeleteWorkspaceRoleAsync(const Model::DeleteWorkspaceRoleRequest& request, const DeleteWorkspaceRoleAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteWorkspaceRoleOutcomeCallable DeleteWorkspaceRoleCallable(const Model::DeleteWorkspaceRoleRequest& request);
+
+                /**
+                 *获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
+                 * @param req GetAnalysisSpaceRequest
+                 * @return GetAnalysisSpaceOutcome
+                 */
+                GetAnalysisSpaceOutcome GetAnalysisSpace(const Model::GetAnalysisSpaceRequest &request);
+                void GetAnalysisSpaceAsync(const Model::GetAnalysisSpaceRequest& request, const GetAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetAnalysisSpaceOutcomeCallable GetAnalysisSpaceCallable(const Model::GetAnalysisSpaceRequest& request);
+
+                /**
+                 *批量查询资产的标签信息。
+                 * @param req GetAssetTagsRequest
+                 * @return GetAssetTagsOutcome
+                 */
+                GetAssetTagsOutcome GetAssetTags(const Model::GetAssetTagsRequest &request);
+                void GetAssetTagsAsync(const Model::GetAssetTagsRequest& request, const GetAssetTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetAssetTagsOutcomeCallable GetAssetTagsCallable(const Model::GetAssetTagsRequest& request);
 
                 /**
                  *查询catalog详情
@@ -933,6 +1201,24 @@ namespace TencentCloud
                 GetModelVersionOutcomeCallable GetModelVersionCallable(const Model::GetModelVersionRequest& request);
 
                 /**
+                 *获取SQL脚本详情
+                 * @param req GetQueryRequest
+                 * @return GetQueryOutcome
+                 */
+                GetQueryOutcome GetQuery(const Model::GetQueryRequest &request);
+                void GetQueryAsync(const Model::GetQueryRequest& request, const GetQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetQueryOutcomeCallable GetQueryCallable(const Model::GetQueryRequest& request);
+
+                /**
+                 *获取SQL脚本运行记录的结果
+                 * @param req GetQueryRunRequest
+                 * @return GetQueryRunOutcome
+                 */
+                GetQueryRunOutcome GetQueryRun(const Model::GetQueryRunRequest &request);
+                void GetQueryRunAsync(const Model::GetQueryRunRequest& request, const GetQueryRunAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetQueryRunOutcomeCallable GetQueryRunCallable(const Model::GetQueryRunRequest& request);
+
+                /**
                  *查询schema详情
                  * @param req GetSchemaRequest
                  * @return GetSchemaOutcome
@@ -967,6 +1253,15 @@ namespace TencentCloud
                 GetTablesOutcome GetTables(const Model::GetTablesRequest &request);
                 void GetTablesAsync(const Model::GetTablesRequest& request, const GetTablesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 GetTablesOutcomeCallable GetTablesCallable(const Model::GetTablesRequest& request);
+
+                /**
+                 *根据标签ID和值ID批量查询标签名称和标签值，结果与请求QueryItems保持顺序对应。
+                 * @param req GetTagsRequest
+                 * @return GetTagsOutcome
+                 */
+                GetTagsOutcome GetTags(const Model::GetTagsRequest &request);
+                void GetTagsAsync(const Model::GetTagsRequest& request, const GetTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetTagsOutcomeCallable GetTagsCallable(const Model::GetTagsRequest& request);
 
                 /**
                  *查询view详情
@@ -1023,6 +1318,15 @@ namespace TencentCloud
                 GetWorkspaceOutcomeCallable GetWorkspaceCallable(const Model::GetWorkspaceRequest& request);
 
                 /**
+                 *批量授予实体操作权限
+                 * @param req GrantEntityPermissionRequest
+                 * @return GrantEntityPermissionOutcome
+                 */
+                GrantEntityPermissionOutcome GrantEntityPermission(const Model::GrantEntityPermissionRequest &request);
+                void GrantEntityPermissionAsync(const Model::GrantEntityPermissionRequest& request, const GrantEntityPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GrantEntityPermissionOutcomeCallable GrantEntityPermissionCallable(const Model::GrantEntityPermissionRequest& request);
+
+                /**
                  *终止工作流的运行
                  * @param req KillWorkflowRunRequest
                  * @return KillWorkflowRunOutcome
@@ -1030,6 +1334,15 @@ namespace TencentCloud
                 KillWorkflowRunOutcome KillWorkflowRun(const Model::KillWorkflowRunRequest &request);
                 void KillWorkflowRunAsync(const Model::KillWorkflowRunRequest& request, const KillWorkflowRunAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 KillWorkflowRunOutcomeCallable KillWorkflowRunCallable(const Model::KillWorkflowRunRequest& request);
+
+                /**
+                 *查询分析空间列表（页码分页）。企业级共享：同企业同工作空间下的成员均可见。按创建时间倒序固定排序。
+                 * @param req ListAnalysisSpacesRequest
+                 * @return ListAnalysisSpacesOutcome
+                 */
+                ListAnalysisSpacesOutcome ListAnalysisSpaces(const Model::ListAnalysisSpacesRequest &request);
+                void ListAnalysisSpacesAsync(const Model::ListAnalysisSpacesRequest& request, const ListAnalysisSpacesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListAnalysisSpacesOutcomeCallable ListAnalysisSpacesCallable(const Model::ListAnalysisSpacesRequest& request);
 
                 /**
                  *分页查询数据目录名称列表
@@ -1086,6 +1399,33 @@ namespace TencentCloud
                 ListConsoleUsersOutcomeCallable ListConsoleUsersCallable(const Model::ListConsoleUsersRequest& request);
 
                 /**
+                 *查询实体权限类型
+                 * @param req ListEntityPermissionScopesRequest
+                 * @return ListEntityPermissionScopesOutcome
+                 */
+                ListEntityPermissionScopesOutcome ListEntityPermissionScopes(const Model::ListEntityPermissionScopesRequest &request);
+                void ListEntityPermissionScopesAsync(const Model::ListEntityPermissionScopesRequest& request, const ListEntityPermissionScopesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListEntityPermissionScopesOutcomeCallable ListEntityPermissionScopesCallable(const Model::ListEntityPermissionScopesRequest& request);
+
+                /**
+                 *查询实体已授权列表
+                 * @param req ListEntityPermissionsRequest
+                 * @return ListEntityPermissionsOutcome
+                 */
+                ListEntityPermissionsOutcome ListEntityPermissions(const Model::ListEntityPermissionsRequest &request);
+                void ListEntityPermissionsAsync(const Model::ListEntityPermissionsRequest& request, const ListEntityPermissionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListEntityPermissionsOutcomeCallable ListEntityPermissionsCallable(const Model::ListEntityPermissionsRequest& request);
+
+                /**
+                 *查询所有支持的实体类型及显示名称
+                 * @param req ListEntityTypeMetasRequest
+                 * @return ListEntityTypeMetasOutcome
+                 */
+                ListEntityTypeMetasOutcome ListEntityTypeMetas(const Model::ListEntityTypeMetasRequest &request);
+                void ListEntityTypeMetasAsync(const Model::ListEntityTypeMetasRequest& request, const ListEntityTypeMetasAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListEntityTypeMetasOutcomeCallable ListEntityTypeMetasCallable(const Model::ListEntityTypeMetasRequest& request);
+
+                /**
                  *查询特征表列表
                  * @param req ListFeatureTablesRequest
                  * @return ListFeatureTablesOutcome
@@ -1121,6 +1461,42 @@ namespace TencentCloud
                 ListModelsOutcome ListModels(const Model::ListModelsRequest &request);
                 void ListModelsAsync(const Model::ListModelsRequest& request, const ListModelsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ListModelsOutcomeCallable ListModelsCallable(const Model::ListModelsRequest& request);
+
+                /**
+                 *获取SQL脚本列表
+                 * @param req ListQueriesRequest
+                 * @return ListQueriesOutcome
+                 */
+                ListQueriesOutcome ListQueries(const Model::ListQueriesRequest &request);
+                void ListQueriesAsync(const Model::ListQueriesRequest& request, const ListQueriesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListQueriesOutcomeCallable ListQueriesCallable(const Model::ListQueriesRequest& request);
+
+                /**
+                 *获取SQL脚本的所有运行记录
+                 * @param req ListQueryRunsRequest
+                 * @return ListQueryRunsOutcome
+                 */
+                ListQueryRunsOutcome ListQueryRuns(const Model::ListQueryRunsRequest &request);
+                void ListQueryRunsAsync(const Model::ListQueryRunsRequest& request, const ListQueryRunsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListQueryRunsOutcomeCallable ListQueryRunsCallable(const Model::ListQueryRunsRequest& request);
+
+                /**
+                 *获取已发布的SQL脚本列表
+                 * @param req ListReleasedQueriesRequest
+                 * @return ListReleasedQueriesOutcome
+                 */
+                ListReleasedQueriesOutcome ListReleasedQueries(const Model::ListReleasedQueriesRequest &request);
+                void ListReleasedQueriesAsync(const Model::ListReleasedQueriesRequest& request, const ListReleasedQueriesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListReleasedQueriesOutcomeCallable ListReleasedQueriesCallable(const Model::ListReleasedQueriesRequest& request);
+
+                /**
+                 *查询执行记录列表
+                 * @param req ListScheduledTaskLogsRequest
+                 * @return ListScheduledTaskLogsOutcome
+                 */
+                ListScheduledTaskLogsOutcome ListScheduledTaskLogs(const Model::ListScheduledTaskLogsRequest &request);
+                void ListScheduledTaskLogsAsync(const Model::ListScheduledTaskLogsRequest& request, const ListScheduledTaskLogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListScheduledTaskLogsOutcomeCallable ListScheduledTaskLogsCallable(const Model::ListScheduledTaskLogsRequest& request);
 
                 /**
                  *分页查询工作空间下的定时任务列表；支持按 SessionType、AnalysisSpaceId、TaskName 过滤。返回内容包含任务的完整详情，含 SkillIds 与 MCPIds。
@@ -1166,6 +1542,15 @@ namespace TencentCloud
                 ListTablesOutcome ListTables(const Model::ListTablesRequest &request);
                 void ListTablesAsync(const Model::ListTablesRequest& request, const ListTablesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ListTablesOutcomeCallable ListTablesCallable(const Model::ListTablesRequest& request);
+
+                /**
+                 *查询标签列表，支持按条件过滤，包含分页功能。
+                 * @param req ListTagsRequest
+                 * @return ListTagsOutcome
+                 */
+                ListTagsOutcome ListTags(const Model::ListTagsRequest &request);
+                void ListTagsAsync(const Model::ListTagsRequest& request, const ListTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListTagsOutcomeCallable ListTagsCallable(const Model::ListTagsRequest& request);
 
                 /**
                  *分页查询视图名称列表
@@ -1267,6 +1652,15 @@ namespace TencentCloud
                 ListWorkspacesOutcomeCallable ListWorkspacesCallable(const Model::ListWorkspacesRequest& request);
 
                 /**
+                 *发布SQL脚本
+                 * @param req PublishQueryRequest
+                 * @return PublishQueryOutcome
+                 */
+                PublishQueryOutcome PublishQuery(const Model::PublishQueryRequest &request);
+                void PublishQueryAsync(const Model::PublishQueryRequest& request, const PublishQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                PublishQueryOutcomeCallable PublishQueryCallable(const Model::PublishQueryRequest& request);
+
+                /**
                  *databuddy 产物获取接口
                  * @param req ReadProductJsonRequest
                  * @return ReadProductJsonOutcome
@@ -1310,6 +1704,15 @@ namespace TencentCloud
                 RerunWorkflowRunOutcome RerunWorkflowRun(const Model::RerunWorkflowRunRequest &request);
                 void RerunWorkflowRunAsync(const Model::RerunWorkflowRunRequest& request, const RerunWorkflowRunAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 RerunWorkflowRunOutcomeCallable RerunWorkflowRunCallable(const Model::RerunWorkflowRunRequest& request);
+
+                /**
+                 *批量回收实体操作权限
+                 * @param req RevokeEntityPermissionRequest
+                 * @return RevokeEntityPermissionOutcome
+                 */
+                RevokeEntityPermissionOutcome RevokeEntityPermission(const Model::RevokeEntityPermissionRequest &request);
+                void RevokeEntityPermissionAsync(const Model::RevokeEntityPermissionRequest& request, const RevokeEntityPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                RevokeEntityPermissionOutcomeCallable RevokeEntityPermissionCallable(const Model::RevokeEntityPermissionRequest& request);
 
                 /**
                  *运行工作流
@@ -1358,6 +1761,15 @@ namespace TencentCloud
                 UnbindWorkflowBundleOutcomeCallable UnbindWorkflowBundleCallable(const Model::UnbindWorkflowBundleRequest& request);
 
                 /**
+                 *更新分析空间基础信息（名称、描述、示例问题）。Name 和 Description 未传时保持不变；ExampleQuestions 为必填全量覆盖字段。资源绑定更新请调用 UpdateAnalysisSpaceResources。
+                 * @param req UpdateAnalysisSpaceRequest
+                 * @return UpdateAnalysisSpaceOutcome
+                 */
+                UpdateAnalysisSpaceOutcome UpdateAnalysisSpace(const Model::UpdateAnalysisSpaceRequest &request);
+                void UpdateAnalysisSpaceAsync(const Model::UpdateAnalysisSpaceRequest& request, const UpdateAnalysisSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateAnalysisSpaceOutcomeCallable UpdateAnalysisSpaceCallable(const Model::UpdateAnalysisSpaceRequest& request);
+
+                /**
                  *修改数据目录信息
 使用场景：修改数据目录的注释，按需传入NewComment字段
 前置条件：数据目录必须存在
@@ -1385,6 +1797,15 @@ namespace TencentCloud
                 UpdateConsoleUsersOutcome UpdateConsoleUsers(const Model::UpdateConsoleUsersRequest &request);
                 void UpdateConsoleUsersAsync(const Model::UpdateConsoleUsersRequest& request, const UpdateConsoleUsersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UpdateConsoleUsersOutcomeCallable UpdateConsoleUsersCallable(const Model::UpdateConsoleUsersRequest& request);
+
+                /**
+                 *批量更新实体操作权限
+                 * @param req UpdateEntityPermissionRequest
+                 * @return UpdateEntityPermissionOutcome
+                 */
+                UpdateEntityPermissionOutcome UpdateEntityPermission(const Model::UpdateEntityPermissionRequest &request);
+                void UpdateEntityPermissionAsync(const Model::UpdateEntityPermissionRequest& request, const UpdateEntityPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateEntityPermissionOutcomeCallable UpdateEntityPermissionCallable(const Model::UpdateEntityPermissionRequest& request);
 
                 /**
                  *更新文件内容与运行配置（计算资源、默认 catalog/schema、参数等），返回更新后的文件元信息。
@@ -1469,6 +1890,24 @@ namespace TencentCloud
                 UpdateModelVersionOutcomeCallable UpdateModelVersionCallable(const Model::UpdateModelVersionRequest& request);
 
                 /**
+                 *更新SQL脚本
+                 * @param req UpdateQueryRequest
+                 * @return UpdateQueryOutcome
+                 */
+                UpdateQueryOutcome UpdateQuery(const Model::UpdateQueryRequest &request);
+                void UpdateQueryAsync(const Model::UpdateQueryRequest& request, const UpdateQueryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateQueryOutcomeCallable UpdateQueryCallable(const Model::UpdateQueryRequest& request);
+
+                /**
+                 *更新定时任务（PATCH 语义，只传需要更新的字段）。SkillIds/ModelId 变化会在下次执行时重建沙箱 Runtime；MCPIds 变化仅刷新 prompt 软引导，不重建 Runtime。三态字段（SkillIds、MCPIds）：不传保持原值、传空串清空、传非空覆盖。
+                 * @param req UpdateScheduledTaskRequest
+                 * @return UpdateScheduledTaskOutcome
+                 */
+                UpdateScheduledTaskOutcome UpdateScheduledTask(const Model::UpdateScheduledTaskRequest &request);
+                void UpdateScheduledTaskAsync(const Model::UpdateScheduledTaskRequest& request, const UpdateScheduledTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateScheduledTaskOutcomeCallable UpdateScheduledTaskCallable(const Model::UpdateScheduledTaskRequest& request);
+
+                /**
                  *修改schema信息
 使用场景：修改schema的注释，按需传入NewComment字段
 前置条件：schema必须存在
@@ -1500,6 +1939,15 @@ namespace TencentCloud
                 UpdateTableColumnOutcome UpdateTableColumn(const Model::UpdateTableColumnRequest &request);
                 void UpdateTableColumnAsync(const Model::UpdateTableColumnRequest& request, const UpdateTableColumnAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UpdateTableColumnOutcomeCallable UpdateTableColumnCallable(const Model::UpdateTableColumnRequest& request);
+
+                /**
+                 *修改标签基本信息和标签值。
+                 * @param req UpdateTagsRequest
+                 * @return UpdateTagsOutcome
+                 */
+                UpdateTagsOutcome UpdateTags(const Model::UpdateTagsRequest &request);
+                void UpdateTagsAsync(const Model::UpdateTagsRequest& request, const UpdateTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateTagsOutcomeCallable UpdateTagsCallable(const Model::UpdateTagsRequest& request);
 
                 /**
                  *修改视图信息

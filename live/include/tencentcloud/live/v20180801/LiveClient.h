@@ -73,6 +73,8 @@
 #include <tencentcloud/live/v20180801/model/CreateCasterPvwResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateCommonMixStreamRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateCommonMixStreamResponse.h>
+#include <tencentcloud/live/v20180801/model/CreateCustomDictTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/CreateCustomDictTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateLiveAvatarCloneFigureRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateLiveAvatarCloneFigureResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateLiveAvatarRoomRequest.h>
@@ -125,6 +127,8 @@
 #include <tencentcloud/live/v20180801/model/CreateSceneVideoTaskResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateScreenshotTaskRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateScreenshotTaskResponse.h>
+#include <tencentcloud/live/v20180801/model/CreateSubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/CreateSubtitleTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateVideoRedrawTaskRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateVideoRedrawTaskResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteAuditImagesRequest.h>
@@ -255,6 +259,10 @@
 #include <tencentcloud/live/v20180801/model/DescribeCasterUserStatusResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeConcurrentRecordStreamNumRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeConcurrentRecordStreamNumResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeCustomDictTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeCustomDictTemplateResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverBandwidthListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverBandwidthListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverLogDownListRequest.h>
@@ -427,6 +435,10 @@
 #include <tencentcloud/live/v20180801/model/DescribeStreamPlayInfoListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeStreamPushInfoListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeStreamPushInfoListResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplateResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplatesRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplatesResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeTimeShiftStreamListRequest.h>
@@ -469,6 +481,8 @@
 #include <tencentcloud/live/v20180801/model/ModifyCasterMarkWordInfoResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyCasterOutputInfoRequest.h>
 #include <tencentcloud/live/v20180801/model/ModifyCasterOutputInfoResponse.h>
+#include <tencentcloud/live/v20180801/model/ModifyCustomDictTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/ModifyCustomDictTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveAvatarRoomRequest.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveAvatarRoomResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveAvatarScriptRequest.h>
@@ -507,6 +521,8 @@
 #include <tencentcloud/live/v20180801/model/ModifyPullStreamConfigResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyPullStreamStatusRequest.h>
 #include <tencentcloud/live/v20180801/model/ModifyPullStreamStatusResponse.h>
+#include <tencentcloud/live/v20180801/model/ModifySubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/ModifySubtitleTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/ReleaseCasterRequest.h>
 #include <tencentcloud/live/v20180801/model/ReleaseCasterResponse.h>
 #include <tencentcloud/live/v20180801/model/RestartLivePullStreamTaskRequest.h>
@@ -646,6 +662,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateCommonMixStreamResponse> CreateCommonMixStreamOutcome;
                 typedef std::future<CreateCommonMixStreamOutcome> CreateCommonMixStreamOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateCommonMixStreamRequest&, CreateCommonMixStreamOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCommonMixStreamAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateCustomDictTemplateResponse> CreateCustomDictTemplateOutcome;
+                typedef std::future<CreateCustomDictTemplateOutcome> CreateCustomDictTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::CreateCustomDictTemplateRequest&, CreateCustomDictTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCustomDictTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateLiveAvatarCloneFigureResponse> CreateLiveAvatarCloneFigureOutcome;
                 typedef std::future<CreateLiveAvatarCloneFigureOutcome> CreateLiveAvatarCloneFigureOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateLiveAvatarCloneFigureRequest&, CreateLiveAvatarCloneFigureOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLiveAvatarCloneFigureAsyncHandler;
@@ -724,6 +743,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateScreenshotTaskResponse> CreateScreenshotTaskOutcome;
                 typedef std::future<CreateScreenshotTaskOutcome> CreateScreenshotTaskOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateScreenshotTaskRequest&, CreateScreenshotTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateScreenshotTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateSubtitleTemplateResponse> CreateSubtitleTemplateOutcome;
+                typedef std::future<CreateSubtitleTemplateOutcome> CreateSubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::CreateSubtitleTemplateRequest&, CreateSubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSubtitleTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateVideoRedrawTaskResponse> CreateVideoRedrawTaskOutcome;
                 typedef std::future<CreateVideoRedrawTaskOutcome> CreateVideoRedrawTaskOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateVideoRedrawTaskRequest&, CreateVideoRedrawTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateVideoRedrawTaskAsyncHandler;
@@ -919,6 +941,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeConcurrentRecordStreamNumResponse> DescribeConcurrentRecordStreamNumOutcome;
                 typedef std::future<DescribeConcurrentRecordStreamNumOutcome> DescribeConcurrentRecordStreamNumOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeConcurrentRecordStreamNumRequest&, DescribeConcurrentRecordStreamNumOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeConcurrentRecordStreamNumAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomDictTemplateResponse> DescribeCustomDictTemplateOutcome;
+                typedef std::future<DescribeCustomDictTemplateOutcome> DescribeCustomDictTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeCustomDictTemplateRequest&, DescribeCustomDictTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomDictTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomDictTemplatesResponse> DescribeCustomDictTemplatesOutcome;
+                typedef std::future<DescribeCustomDictTemplatesOutcome> DescribeCustomDictTemplatesOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeCustomDictTemplatesRequest&, DescribeCustomDictTemplatesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomDictTemplatesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeDeliverBandwidthListResponse> DescribeDeliverBandwidthListOutcome;
                 typedef std::future<DescribeDeliverBandwidthListOutcome> DescribeDeliverBandwidthListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeDeliverBandwidthListRequest&, DescribeDeliverBandwidthListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDeliverBandwidthListAsyncHandler;
@@ -1177,6 +1205,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeStreamPushInfoListResponse> DescribeStreamPushInfoListOutcome;
                 typedef std::future<DescribeStreamPushInfoListOutcome> DescribeStreamPushInfoListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeStreamPushInfoListRequest&, DescribeStreamPushInfoListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeStreamPushInfoListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeSubtitleTemplateResponse> DescribeSubtitleTemplateOutcome;
+                typedef std::future<DescribeSubtitleTemplateOutcome> DescribeSubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeSubtitleTemplateRequest&, DescribeSubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSubtitleTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeSubtitleTemplatesResponse> DescribeSubtitleTemplatesOutcome;
+                typedef std::future<DescribeSubtitleTemplatesOutcome> DescribeSubtitleTemplatesOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeSubtitleTemplatesRequest&, DescribeSubtitleTemplatesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSubtitleTemplatesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeTimeShiftRecordDetailResponse> DescribeTimeShiftRecordDetailOutcome;
                 typedef std::future<DescribeTimeShiftRecordDetailOutcome> DescribeTimeShiftRecordDetailOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeTimeShiftRecordDetailRequest&, DescribeTimeShiftRecordDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimeShiftRecordDetailAsyncHandler;
@@ -1240,6 +1274,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyCasterOutputInfoResponse> ModifyCasterOutputInfoOutcome;
                 typedef std::future<ModifyCasterOutputInfoOutcome> ModifyCasterOutputInfoOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ModifyCasterOutputInfoRequest&, ModifyCasterOutputInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCasterOutputInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyCustomDictTemplateResponse> ModifyCustomDictTemplateOutcome;
+                typedef std::future<ModifyCustomDictTemplateOutcome> ModifyCustomDictTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::ModifyCustomDictTemplateRequest&, ModifyCustomDictTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCustomDictTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLiveAvatarRoomResponse> ModifyLiveAvatarRoomOutcome;
                 typedef std::future<ModifyLiveAvatarRoomOutcome> ModifyLiveAvatarRoomOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ModifyLiveAvatarRoomRequest&, ModifyLiveAvatarRoomOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLiveAvatarRoomAsyncHandler;
@@ -1297,6 +1334,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyPullStreamStatusResponse> ModifyPullStreamStatusOutcome;
                 typedef std::future<ModifyPullStreamStatusOutcome> ModifyPullStreamStatusOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ModifyPullStreamStatusRequest&, ModifyPullStreamStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPullStreamStatusAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifySubtitleTemplateResponse> ModifySubtitleTemplateOutcome;
+                typedef std::future<ModifySubtitleTemplateOutcome> ModifySubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::ModifySubtitleTemplateRequest&, ModifySubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySubtitleTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::ReleaseCasterResponse> ReleaseCasterOutcome;
                 typedef std::future<ReleaseCasterOutcome> ReleaseCasterOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ReleaseCasterRequest&, ReleaseCasterOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ReleaseCasterAsyncHandler;
@@ -1606,6 +1646,15 @@ namespace TencentCloud
                 CreateCommonMixStreamOutcomeCallable CreateCommonMixStreamCallable(const Model::CreateCommonMixStreamRequest& request);
 
                 /**
+                 *创建单个字幕模板。
+                 * @param req CreateCustomDictTemplateRequest
+                 * @return CreateCustomDictTemplateOutcome
+                 */
+                CreateCustomDictTemplateOutcome CreateCustomDictTemplate(const Model::CreateCustomDictTemplateRequest &request);
+                void CreateCustomDictTemplateAsync(const Model::CreateCustomDictTemplateRequest& request, const CreateCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateCustomDictTemplateOutcomeCallable CreateCustomDictTemplateCallable(const Model::CreateCustomDictTemplateRequest& request);
+
+                /**
                  *调用该接口，用于创建数字人直播间/AIGC直播间话术。
                  * @param req CreateLiveAvatarCloneFigureRequest
                  * @return CreateLiveAvatarCloneFigureOutcome
@@ -1893,6 +1942,15 @@ namespace TencentCloud
                 CreateScreenshotTaskOutcome CreateScreenshotTask(const Model::CreateScreenshotTaskRequest &request);
                 void CreateScreenshotTaskAsync(const Model::CreateScreenshotTaskRequest& request, const CreateScreenshotTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateScreenshotTaskOutcomeCallable CreateScreenshotTaskCallable(const Model::CreateScreenshotTaskRequest& request);
+
+                /**
+                 *创建单个字幕模板。
+                 * @param req CreateSubtitleTemplateRequest
+                 * @return CreateSubtitleTemplateOutcome
+                 */
+                CreateSubtitleTemplateOutcome CreateSubtitleTemplate(const Model::CreateSubtitleTemplateRequest &request);
+                void CreateSubtitleTemplateAsync(const Model::CreateSubtitleTemplateRequest& request, const CreateSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateSubtitleTemplateOutcomeCallable CreateSubtitleTemplateCallable(const Model::CreateSubtitleTemplateRequest& request);
 
                 /**
                  *创建AI转绘任务
@@ -2490,6 +2548,24 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 DescribeConcurrentRecordStreamNumOutcome DescribeConcurrentRecordStreamNum(const Model::DescribeConcurrentRecordStreamNumRequest &request);
                 void DescribeConcurrentRecordStreamNumAsync(const Model::DescribeConcurrentRecordStreamNumRequest& request, const DescribeConcurrentRecordStreamNumAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeConcurrentRecordStreamNumOutcomeCallable DescribeConcurrentRecordStreamNumCallable(const Model::DescribeConcurrentRecordStreamNumRequest& request);
+
+                /**
+                 *获取单个字幕热词模板。
+                 * @param req DescribeCustomDictTemplateRequest
+                 * @return DescribeCustomDictTemplateOutcome
+                 */
+                DescribeCustomDictTemplateOutcome DescribeCustomDictTemplate(const Model::DescribeCustomDictTemplateRequest &request);
+                void DescribeCustomDictTemplateAsync(const Model::DescribeCustomDictTemplateRequest& request, const DescribeCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomDictTemplateOutcomeCallable DescribeCustomDictTemplateCallable(const Model::DescribeCustomDictTemplateRequest& request);
+
+                /**
+                 *返回当前用户的字幕热词模板列表。
+                 * @param req DescribeCustomDictTemplatesRequest
+                 * @return DescribeCustomDictTemplatesOutcome
+                 */
+                DescribeCustomDictTemplatesOutcome DescribeCustomDictTemplates(const Model::DescribeCustomDictTemplatesRequest &request);
+                void DescribeCustomDictTemplatesAsync(const Model::DescribeCustomDictTemplatesRequest& request, const DescribeCustomDictTemplatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomDictTemplatesOutcomeCallable DescribeCustomDictTemplatesCallable(const Model::DescribeCustomDictTemplatesRequest& request);
 
                 /**
                  *查询直播转推计费带宽，查询时间范围最大支持3个月内的数据，时间跨度最长31天。
@@ -3310,6 +3386,24 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 DescribeStreamPushInfoListOutcomeCallable DescribeStreamPushInfoListCallable(const Model::DescribeStreamPushInfoListRequest& request);
 
                 /**
+                 *获取单个字幕模板。
+                 * @param req DescribeSubtitleTemplateRequest
+                 * @return DescribeSubtitleTemplateOutcome
+                 */
+                DescribeSubtitleTemplateOutcome DescribeSubtitleTemplate(const Model::DescribeSubtitleTemplateRequest &request);
+                void DescribeSubtitleTemplateAsync(const Model::DescribeSubtitleTemplateRequest& request, const DescribeSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeSubtitleTemplateOutcomeCallable DescribeSubtitleTemplateCallable(const Model::DescribeSubtitleTemplateRequest& request);
+
+                /**
+                 *返回当前用户的字幕模板列表。
+                 * @param req DescribeSubtitleTemplatesRequest
+                 * @return DescribeSubtitleTemplatesOutcome
+                 */
+                DescribeSubtitleTemplatesOutcome DescribeSubtitleTemplates(const Model::DescribeSubtitleTemplatesRequest &request);
+                void DescribeSubtitleTemplatesAsync(const Model::DescribeSubtitleTemplatesRequest& request, const DescribeSubtitleTemplatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeSubtitleTemplatesOutcomeCallable DescribeSubtitleTemplatesCallable(const Model::DescribeSubtitleTemplatesRequest& request);
+
+                /**
                  *前提调用 DescribeTimeShiftStreamList 获得请求必要参数。查询指定范围内的时移流录制详情，最大支持24小时范围查询。
                  * @param req DescribeTimeShiftRecordDetailRequest
                  * @return DescribeTimeShiftRecordDetailOutcome
@@ -3513,6 +3607,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 ModifyCasterOutputInfoOutcomeCallable ModifyCasterOutputInfoCallable(const Model::ModifyCasterOutputInfoRequest& request);
 
                 /**
+                 *新增自定义词库模板。
+                 * @param req ModifyCustomDictTemplateRequest
+                 * @return ModifyCustomDictTemplateOutcome
+                 */
+                ModifyCustomDictTemplateOutcome ModifyCustomDictTemplate(const Model::ModifyCustomDictTemplateRequest &request);
+                void ModifyCustomDictTemplateAsync(const Model::ModifyCustomDictTemplateRequest& request, const ModifyCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyCustomDictTemplateOutcomeCallable ModifyCustomDictTemplateCallable(const Model::ModifyCustomDictTemplateRequest& request);
+
+                /**
                  *调用该接口，用于修改数字人(包括AIGC数字人)直播间。
                  * @param req ModifyLiveAvatarRoomRequest
                  * @return ModifyLiveAvatarRoomOutcome
@@ -3685,6 +3788,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 ModifyPullStreamStatusOutcome ModifyPullStreamStatus(const Model::ModifyPullStreamStatusRequest &request);
                 void ModifyPullStreamStatusAsync(const Model::ModifyPullStreamStatusRequest& request, const ModifyPullStreamStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyPullStreamStatusOutcomeCallable ModifyPullStreamStatusCallable(const Model::ModifyPullStreamStatusRequest& request);
+
+                /**
+                 *修改字幕模板。
+                 * @param req ModifySubtitleTemplateRequest
+                 * @return ModifySubtitleTemplateOutcome
+                 */
+                ModifySubtitleTemplateOutcome ModifySubtitleTemplate(const Model::ModifySubtitleTemplateRequest &request);
+                void ModifySubtitleTemplateAsync(const Model::ModifySubtitleTemplateRequest& request, const ModifySubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifySubtitleTemplateOutcomeCallable ModifySubtitleTemplateCallable(const Model::ModifySubtitleTemplateRequest& request);
 
                 /**
                  *调用该接口，释放导播台实例，但保留所有的配置。

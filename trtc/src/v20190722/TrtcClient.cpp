@@ -4940,3 +4940,53 @@ TrtcClient::VoiceCloneOutcomeCallable TrtcClient::VoiceCloneCallable(const Voice
     return prom->get_future();
 }
 
+TrtcClient::VoiceDesignOutcome TrtcClient::VoiceDesign(const VoiceDesignRequest &request)
+{
+    auto outcome = MakeRequest(request, "VoiceDesign");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        VoiceDesignResponse rsp = VoiceDesignResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return VoiceDesignOutcome(rsp);
+        else
+            return VoiceDesignOutcome(o.GetError());
+    }
+    else
+    {
+        return VoiceDesignOutcome(outcome.GetError());
+    }
+}
+
+void TrtcClient::VoiceDesignAsync(const VoiceDesignRequest& request, const VoiceDesignAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const VoiceDesignRequest&;
+    using Resp = VoiceDesignResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "VoiceDesign", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TrtcClient::VoiceDesignOutcomeCallable TrtcClient::VoiceDesignCallable(const VoiceDesignRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<VoiceDesignOutcome>>();
+    VoiceDesignAsync(
+    request,
+    [prom](
+        const TrtcClient*,
+        const VoiceDesignRequest&,
+        VoiceDesignOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+

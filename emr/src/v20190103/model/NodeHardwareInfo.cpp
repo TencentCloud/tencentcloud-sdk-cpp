@@ -83,7 +83,15 @@ NodeHardwareInfo::NodeHardwareInfo() :
     m_gpuDescHasBeenSet(false),
     m_diskHealthIssuesHasBeenSet(false),
     m_nodeGroupIdHasBeenSet(false),
-    m_nodeGroupNameHasBeenSet(false)
+    m_nodeGroupNameHasBeenSet(false),
+    m_nodeTypeHasBeenSet(false),
+    m_imageIdHasBeenSet(false),
+    m_imageNameHasBeenSet(false),
+    m_gpuDriverVersionHasBeenSet(false),
+    m_cUDAVersionHasBeenSet(false),
+    m_cUDNNVersionHasBeenSet(false),
+    m_instanceTypeHasBeenSet(false),
+    m_agentInstalledHasBeenSet(false)
 {
 }
 
@@ -769,6 +777,86 @@ CoreInternalOutcome NodeHardwareInfo::Deserialize(const rapidjson::Value &value)
         m_nodeGroupNameHasBeenSet = true;
     }
 
+    if (value.HasMember("NodeType") && !value["NodeType"].IsNull())
+    {
+        if (!value["NodeType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.NodeType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nodeType = string(value["NodeType"].GetString());
+        m_nodeTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("ImageId") && !value["ImageId"].IsNull())
+    {
+        if (!value["ImageId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.ImageId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_imageId = string(value["ImageId"].GetString());
+        m_imageIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("ImageName") && !value["ImageName"].IsNull())
+    {
+        if (!value["ImageName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.ImageName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_imageName = string(value["ImageName"].GetString());
+        m_imageNameHasBeenSet = true;
+    }
+
+    if (value.HasMember("GpuDriverVersion") && !value["GpuDriverVersion"].IsNull())
+    {
+        if (!value["GpuDriverVersion"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.GpuDriverVersion` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_gpuDriverVersion = string(value["GpuDriverVersion"].GetString());
+        m_gpuDriverVersionHasBeenSet = true;
+    }
+
+    if (value.HasMember("CUDAVersion") && !value["CUDAVersion"].IsNull())
+    {
+        if (!value["CUDAVersion"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.CUDAVersion` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_cUDAVersion = string(value["CUDAVersion"].GetString());
+        m_cUDAVersionHasBeenSet = true;
+    }
+
+    if (value.HasMember("CUDNNVersion") && !value["CUDNNVersion"].IsNull())
+    {
+        if (!value["CUDNNVersion"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.CUDNNVersion` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_cUDNNVersion = string(value["CUDNNVersion"].GetString());
+        m_cUDNNVersionHasBeenSet = true;
+    }
+
+    if (value.HasMember("InstanceType") && !value["InstanceType"].IsNull())
+    {
+        if (!value["InstanceType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.InstanceType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_instanceType = string(value["InstanceType"].GetString());
+        m_instanceTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("AgentInstalled") && !value["AgentInstalled"].IsNull())
+    {
+        if (!value["AgentInstalled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.AgentInstalled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_agentInstalled = value["AgentInstalled"].GetBool();
+        m_agentInstalledHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1306,6 +1394,70 @@ void NodeHardwareInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "NodeGroupName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_nodeGroupName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nodeTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nodeType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_imageIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ImageId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_imageId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_imageNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ImageName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_imageName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_gpuDriverVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GpuDriverVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_gpuDriverVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_cUDAVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CUDAVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_cUDAVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_cUDNNVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CUDNNVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_cUDNNVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_instanceTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_instanceType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_agentInstalledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AgentInstalled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_agentInstalled, allocator);
     }
 
 }
@@ -2317,5 +2469,133 @@ void NodeHardwareInfo::SetNodeGroupName(const string& _nodeGroupName)
 bool NodeHardwareInfo::NodeGroupNameHasBeenSet() const
 {
     return m_nodeGroupNameHasBeenSet;
+}
+
+string NodeHardwareInfo::GetNodeType() const
+{
+    return m_nodeType;
+}
+
+void NodeHardwareInfo::SetNodeType(const string& _nodeType)
+{
+    m_nodeType = _nodeType;
+    m_nodeTypeHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::NodeTypeHasBeenSet() const
+{
+    return m_nodeTypeHasBeenSet;
+}
+
+string NodeHardwareInfo::GetImageId() const
+{
+    return m_imageId;
+}
+
+void NodeHardwareInfo::SetImageId(const string& _imageId)
+{
+    m_imageId = _imageId;
+    m_imageIdHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::ImageIdHasBeenSet() const
+{
+    return m_imageIdHasBeenSet;
+}
+
+string NodeHardwareInfo::GetImageName() const
+{
+    return m_imageName;
+}
+
+void NodeHardwareInfo::SetImageName(const string& _imageName)
+{
+    m_imageName = _imageName;
+    m_imageNameHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::ImageNameHasBeenSet() const
+{
+    return m_imageNameHasBeenSet;
+}
+
+string NodeHardwareInfo::GetGpuDriverVersion() const
+{
+    return m_gpuDriverVersion;
+}
+
+void NodeHardwareInfo::SetGpuDriverVersion(const string& _gpuDriverVersion)
+{
+    m_gpuDriverVersion = _gpuDriverVersion;
+    m_gpuDriverVersionHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::GpuDriverVersionHasBeenSet() const
+{
+    return m_gpuDriverVersionHasBeenSet;
+}
+
+string NodeHardwareInfo::GetCUDAVersion() const
+{
+    return m_cUDAVersion;
+}
+
+void NodeHardwareInfo::SetCUDAVersion(const string& _cUDAVersion)
+{
+    m_cUDAVersion = _cUDAVersion;
+    m_cUDAVersionHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::CUDAVersionHasBeenSet() const
+{
+    return m_cUDAVersionHasBeenSet;
+}
+
+string NodeHardwareInfo::GetCUDNNVersion() const
+{
+    return m_cUDNNVersion;
+}
+
+void NodeHardwareInfo::SetCUDNNVersion(const string& _cUDNNVersion)
+{
+    m_cUDNNVersion = _cUDNNVersion;
+    m_cUDNNVersionHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::CUDNNVersionHasBeenSet() const
+{
+    return m_cUDNNVersionHasBeenSet;
+}
+
+string NodeHardwareInfo::GetInstanceType() const
+{
+    return m_instanceType;
+}
+
+void NodeHardwareInfo::SetInstanceType(const string& _instanceType)
+{
+    m_instanceType = _instanceType;
+    m_instanceTypeHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::InstanceTypeHasBeenSet() const
+{
+    return m_instanceTypeHasBeenSet;
+}
+
+bool NodeHardwareInfo::GetAgentInstalled() const
+{
+    return m_agentInstalled;
+}
+
+void NodeHardwareInfo::SetAgentInstalled(const bool& _agentInstalled)
+{
+    m_agentInstalled = _agentInstalled;
+    m_agentInstalledHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::AgentInstalledHasBeenSet() const
+{
+    return m_agentInstalledHasBeenSet;
 }
 

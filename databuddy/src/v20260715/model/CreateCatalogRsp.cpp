@@ -21,7 +21,8 @@ using namespace TencentCloud::Databuddy::V20260715::Model;
 using namespace std;
 
 CreateCatalogRsp::CreateCatalogRsp() :
-    m_catalogIdHasBeenSet(false)
+    m_catalogIdHasBeenSet(false),
+    m_metaCollectTaskConfiguredHasBeenSet(false)
 {
 }
 
@@ -40,6 +41,16 @@ CoreInternalOutcome CreateCatalogRsp::Deserialize(const rapidjson::Value &value)
         m_catalogIdHasBeenSet = true;
     }
 
+    if (value.HasMember("MetaCollectTaskConfigured") && !value["MetaCollectTaskConfigured"].IsNull())
+    {
+        if (!value["MetaCollectTaskConfigured"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `CreateCatalogRsp.MetaCollectTaskConfigured` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_metaCollectTaskConfigured = value["MetaCollectTaskConfigured"].GetBool();
+        m_metaCollectTaskConfiguredHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -53,6 +64,14 @@ void CreateCatalogRsp::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "CatalogId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_catalogId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_metaCollectTaskConfiguredHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MetaCollectTaskConfigured";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_metaCollectTaskConfigured, allocator);
     }
 
 }
@@ -72,5 +91,21 @@ void CreateCatalogRsp::SetCatalogId(const string& _catalogId)
 bool CreateCatalogRsp::CatalogIdHasBeenSet() const
 {
     return m_catalogIdHasBeenSet;
+}
+
+bool CreateCatalogRsp::GetMetaCollectTaskConfigured() const
+{
+    return m_metaCollectTaskConfigured;
+}
+
+void CreateCatalogRsp::SetMetaCollectTaskConfigured(const bool& _metaCollectTaskConfigured)
+{
+    m_metaCollectTaskConfigured = _metaCollectTaskConfigured;
+    m_metaCollectTaskConfiguredHasBeenSet = true;
+}
+
+bool CreateCatalogRsp::MetaCollectTaskConfiguredHasBeenSet() const
+{
+    return m_metaCollectTaskConfiguredHasBeenSet;
 }
 

@@ -56,6 +56,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DescribeWebSecurityTemplatesRequest.h
   include/tencentcloud/teo/v20220901/model/SecurityAction.h
   include/tencentcloud/teo/v20220901/model/IPReputation.h
+  include/tencentcloud/teo/v20220901/model/InferenceProbe.h
   include/tencentcloud/teo/v20220901/model/CreateSecurityAPIServiceRequest.h
   include/tencentcloud/teo/v20220901/model/RateLimitingRules.h
   include/tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayLineRequest.h
@@ -112,6 +113,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/WebSocket.h
   include/tencentcloud/teo/v20220901/model/ModifyAccelerationDomainRequest.h
   include/tencentcloud/teo/v20220901/model/EdgeKVGetRequest.h
+  include/tencentcloud/teo/v20220901/model/InferenceProbeTCPSocketConfig.h
   include/tencentcloud/teo/v20220901/model/ModifyContentIdentifierResponse.h
   include/tencentcloud/teo/v20220901/model/DeleteEdgeKVNamespaceResponse.h
   include/tencentcloud/teo/v20220901/model/DeleteSecurityAPIServiceResponse.h
@@ -431,7 +433,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/FunctionReplica.h
   include/tencentcloud/teo/v20220901/model/TimingDataItem.h
   include/tencentcloud/teo/v20220901/model/DescribeZoneCustomVariablesRequest.h
-  include/tencentcloud/teo/v20220901/model/ModifyCustomErrorPageRequest.h
+  include/tencentcloud/teo/v20220901/model/InferenceProbeGRPCConfig.h
   include/tencentcloud/teo/v20220901/model/ModifyFunctionRuleResponse.h
   include/tencentcloud/teo/v20220901/model/ModifyFunctionReplicaResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeL7AccRulesRequest.h
@@ -453,6 +455,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DescribeIdentificationsRequest.h
   include/tencentcloud/teo/v20220901/model/ModifyHostsCertificateResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityAPIServiceResponse.h
+  include/tencentcloud/teo/v20220901/model/InferenceProbeHTTPGetConfig.h
   include/tencentcloud/teo/v20220901/model/CreateAccelerationDomainRequest.h
   include/tencentcloud/teo/v20220901/model/BotRatings.h
   include/tencentcloud/teo/v20220901/model/ReferenceHolder.h
@@ -511,6 +514,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/CustomEndpoint.h
   include/tencentcloud/teo/v20220901/model/WebSecurityTemplates.h
   include/tencentcloud/teo/v20220901/model/AccountProtectionSettings.h
+  include/tencentcloud/teo/v20220901/model/ModifyCustomErrorPageRequest.h
   include/tencentcloud/teo/v20220901/model/ModifyOriginACLResponse.h
   include/tencentcloud/teo/v20220901/model/VerifyOwnershipRequest.h
   include/tencentcloud/teo/v20220901/model/InferenceContainerConfigForModify.h
@@ -667,6 +671,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DropPageConfig.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityIPGroupInfoRequest.h
   include/tencentcloud/teo/v20220901/model/ExceptUserRuleScope.h
+  include/tencentcloud/teo/v20220901/model/InferenceHealthCheckConfig.h
   include/tencentcloud/teo/v20220901/model/CreateLogAnalysisDownloadTaskRequest.h
   include/tencentcloud/teo/v20220901/model/PartialModule.h
   include/tencentcloud/teo/v20220901/model/DescribeZoneConfigImportResultRequest.h
@@ -996,6 +1001,7 @@ set(teo_src
   src/v20220901/model/DescribeWebSecurityTemplatesRequest.cpp
   src/v20220901/model/SecurityAction.cpp
   src/v20220901/model/IPReputation.cpp
+  src/v20220901/model/InferenceProbe.cpp
   src/v20220901/model/CreateSecurityAPIServiceRequest.cpp
   src/v20220901/model/RateLimitingRules.cpp
   src/v20220901/model/DescribeMultiPathGatewayLineRequest.cpp
@@ -1052,6 +1058,7 @@ set(teo_src
   src/v20220901/model/WebSocket.cpp
   src/v20220901/model/ModifyAccelerationDomainRequest.cpp
   src/v20220901/model/EdgeKVGetRequest.cpp
+  src/v20220901/model/InferenceProbeTCPSocketConfig.cpp
   src/v20220901/model/ModifyContentIdentifierResponse.cpp
   src/v20220901/model/DeleteEdgeKVNamespaceResponse.cpp
   src/v20220901/model/DeleteSecurityAPIServiceResponse.cpp
@@ -1371,7 +1378,7 @@ set(teo_src
   src/v20220901/model/FunctionReplica.cpp
   src/v20220901/model/TimingDataItem.cpp
   src/v20220901/model/DescribeZoneCustomVariablesRequest.cpp
-  src/v20220901/model/ModifyCustomErrorPageRequest.cpp
+  src/v20220901/model/InferenceProbeGRPCConfig.cpp
   src/v20220901/model/ModifyFunctionRuleResponse.cpp
   src/v20220901/model/ModifyFunctionReplicaResponse.cpp
   src/v20220901/model/DescribeL7AccRulesRequest.cpp
@@ -1393,6 +1400,7 @@ set(teo_src
   src/v20220901/model/DescribeIdentificationsRequest.cpp
   src/v20220901/model/ModifyHostsCertificateResponse.cpp
   src/v20220901/model/DescribeSecurityAPIServiceResponse.cpp
+  src/v20220901/model/InferenceProbeHTTPGetConfig.cpp
   src/v20220901/model/CreateAccelerationDomainRequest.cpp
   src/v20220901/model/BotRatings.cpp
   src/v20220901/model/ReferenceHolder.cpp
@@ -1451,6 +1459,7 @@ set(teo_src
   src/v20220901/model/CustomEndpoint.cpp
   src/v20220901/model/WebSecurityTemplates.cpp
   src/v20220901/model/AccountProtectionSettings.cpp
+  src/v20220901/model/ModifyCustomErrorPageRequest.cpp
   src/v20220901/model/ModifyOriginACLResponse.cpp
   src/v20220901/model/VerifyOwnershipRequest.cpp
   src/v20220901/model/InferenceContainerConfigForModify.cpp
@@ -1607,6 +1616,7 @@ set(teo_src
   src/v20220901/model/DropPageConfig.cpp
   src/v20220901/model/DescribeSecurityIPGroupInfoRequest.cpp
   src/v20220901/model/ExceptUserRuleScope.cpp
+  src/v20220901/model/InferenceHealthCheckConfig.cpp
   src/v20220901/model/CreateLogAnalysisDownloadTaskRequest.cpp
   src/v20220901/model/PartialModule.cpp
   src/v20220901/model/DescribeZoneConfigImportResultRequest.cpp

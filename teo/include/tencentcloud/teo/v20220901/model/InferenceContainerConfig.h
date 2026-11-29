@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/teo/v20220901/model/InferenceTCRRepositoryConfig.h>
 #include <tencentcloud/teo/v20220901/model/InferenceEnvironmentVariable.h>
+#include <tencentcloud/teo/v20220901/model/InferenceHealthCheckConfig.h>
 
 
 namespace TencentCloud
@@ -136,6 +137,27 @@ namespace TencentCloud
                      */
                     bool EnvironmentVariablesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>容器健康检查配置。</p>
+                     * @return HealthCheckConfig <p>容器健康检查配置。</p>
+                     * 
+                     */
+                    InferenceHealthCheckConfig GetHealthCheckConfig() const;
+
+                    /**
+                     * 设置<p>容器健康检查配置。</p>
+                     * @param _healthCheckConfig <p>容器健康检查配置。</p>
+                     * 
+                     */
+                    void SetHealthCheckConfig(const InferenceHealthCheckConfig& _healthCheckConfig);
+
+                    /**
+                     * 判断参数 HealthCheckConfig 是否已赋值
+                     * @return HealthCheckConfig 是否已赋值
+                     * 
+                     */
+                    bool HealthCheckConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -162,6 +184,12 @@ namespace TencentCloud
                      */
                     std::vector<InferenceEnvironmentVariable> m_environmentVariables;
                     bool m_environmentVariablesHasBeenSet;
+
+                    /**
+                     * <p>容器健康检查配置。</p>
+                     */
+                    InferenceHealthCheckConfig m_healthCheckConfig;
+                    bool m_healthCheckConfigHasBeenSet;
 
                 };
             }

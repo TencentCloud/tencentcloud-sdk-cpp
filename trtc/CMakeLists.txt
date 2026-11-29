@@ -44,6 +44,7 @@ set(trtc_public_header_model
   include/tencentcloud/trtc/v20190722/model/VoiceCloneRequest.h
   include/tencentcloud/trtc/v20190722/model/VoiceConversationInvokeTTS.h
   include/tencentcloud/trtc/v20190722/model/StopPublishCdnStreamResponse.h
+  include/tencentcloud/trtc/v20190722/model/VoiceDesignResponse.h
   include/tencentcloud/trtc/v20190722/model/SliceParams.h
   include/tencentcloud/trtc/v20190722/model/DescribeUserEventRequest.h
   include/tencentcloud/trtc/v20190722/model/DeleteCloudModerationRequest.h
@@ -175,6 +176,7 @@ set(trtc_public_header_model
   include/tencentcloud/trtc/v20190722/model/TransparentData.h
   include/tencentcloud/trtc/v20190722/model/DescribeRelayUsageResponse.h
   include/tencentcloud/trtc/v20190722/model/StartStreamIngestRequest.h
+  include/tencentcloud/trtc/v20190722/model/VoiceDesignRequest.h
   include/tencentcloud/trtc/v20190722/model/TextToSpeechSSEResponse.h
   include/tencentcloud/trtc/v20190722/model/DescribeRecordingUsageResponse.h
   include/tencentcloud/trtc/v20190722/model/McuPassThrough.h
@@ -343,6 +345,7 @@ set(trtc_public_header_model
   include/tencentcloud/trtc/v20190722/model/DescribeCloudModerationRequest.h
   include/tencentcloud/trtc/v20190722/model/PublishCdnParams.h
   include/tencentcloud/trtc/v20190722/model/DescribeAITranscriptionResponse.h
+  include/tencentcloud/trtc/v20190722/model/PreviewVoiceItem.h
   include/tencentcloud/trtc/v20190722/model/ServerPushText.h
   include/tencentcloud/trtc/v20190722/model/McuWaterMarkParams.h
   include/tencentcloud/trtc/v20190722/model/AbnormalExperience.h
@@ -381,6 +384,7 @@ set(trtc_src
   src/v20190722/model/VoiceCloneRequest.cpp
   src/v20190722/model/VoiceConversationInvokeTTS.cpp
   src/v20190722/model/StopPublishCdnStreamResponse.cpp
+  src/v20190722/model/VoiceDesignResponse.cpp
   src/v20190722/model/SliceParams.cpp
   src/v20190722/model/DescribeUserEventRequest.cpp
   src/v20190722/model/DeleteCloudModerationRequest.cpp
@@ -512,6 +516,7 @@ set(trtc_src
   src/v20190722/model/TransparentData.cpp
   src/v20190722/model/DescribeRelayUsageResponse.cpp
   src/v20190722/model/StartStreamIngestRequest.cpp
+  src/v20190722/model/VoiceDesignRequest.cpp
   src/v20190722/model/TextToSpeechSSEResponse.cpp
   src/v20190722/model/DescribeRecordingUsageResponse.cpp
   src/v20190722/model/McuPassThrough.cpp
@@ -680,6 +685,7 @@ set(trtc_src
   src/v20190722/model/DescribeCloudModerationRequest.cpp
   src/v20190722/model/PublishCdnParams.cpp
   src/v20190722/model/DescribeAITranscriptionResponse.cpp
+  src/v20190722/model/PreviewVoiceItem.cpp
   src/v20190722/model/ServerPushText.cpp
   src/v20190722/model/McuWaterMarkParams.cpp
   src/v20190722/model/AbnormalExperience.cpp

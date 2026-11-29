@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/databuddy/v20260715/model/CatalogAutoCollectConfig.h>
 
 
 namespace TencentCloud
@@ -189,6 +190,27 @@ namespace TencentCloud
                      */
                     bool ConnectionCatalogNameHasBeenSet() const;
 
+                    /**
+                     * 获取自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+                     * @return AutoCollectConfig 自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+                     * 
+                     */
+                    CatalogAutoCollectConfig GetAutoCollectConfig() const;
+
+                    /**
+                     * 设置自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+                     * @param _autoCollectConfig 自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+                     * 
+                     */
+                    void SetAutoCollectConfig(const CatalogAutoCollectConfig& _autoCollectConfig);
+
+                    /**
+                     * 判断参数 AutoCollectConfig 是否已赋值
+                     * @return AutoCollectConfig 是否已赋值
+                     * 
+                     */
+                    bool AutoCollectConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -232,6 +254,12 @@ namespace TencentCloud
                      */
                     std::string m_connectionCatalogName;
                     bool m_connectionCatalogNameHasBeenSet;
+
+                    /**
+                     * 自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+                     */
+                    CatalogAutoCollectConfig m_autoCollectConfig;
+                    bool m_autoCollectConfigHasBeenSet;
 
                 };
             }

@@ -219,6 +219,8 @@
 #include <tencentcloud/trtc/v20190722/model/VerifyTRTCVoicePrintResponse.h>
 #include <tencentcloud/trtc/v20190722/model/VoiceCloneRequest.h>
 #include <tencentcloud/trtc/v20190722/model/VoiceCloneResponse.h>
+#include <tencentcloud/trtc/v20190722/model/VoiceDesignRequest.h>
+#include <tencentcloud/trtc/v20190722/model/VoiceDesignResponse.h>
 
 
 namespace TencentCloud
@@ -527,6 +529,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::VoiceCloneResponse> VoiceCloneOutcome;
                 typedef std::future<VoiceCloneOutcome> VoiceCloneOutcomeCallable;
                 typedef std::function<void(const TrtcClient*, const Model::VoiceCloneRequest&, VoiceCloneOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VoiceCloneAsyncHandler;
+                typedef Outcome<Core::Error, Model::VoiceDesignResponse> VoiceDesignOutcome;
+                typedef std::future<VoiceDesignOutcome> VoiceDesignOutcomeCallable;
+                typedef std::function<void(const TrtcClient*, const Model::VoiceDesignRequest&, VoiceDesignOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VoiceDesignAsyncHandler;
 
 
 
@@ -1627,6 +1632,15 @@ MCU 混流转码费用，请参考文档：[云端混流转码计费说明](http
                 VoiceCloneOutcome VoiceClone(const Model::VoiceCloneRequest &request);
                 void VoiceCloneAsync(const Model::VoiceCloneRequest& request, const VoiceCloneAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 VoiceCloneOutcomeCallable VoiceCloneCallable(const Model::VoiceCloneRequest& request);
+
+                /**
+                 *声音设计
+                 * @param req VoiceDesignRequest
+                 * @return VoiceDesignOutcome
+                 */
+                VoiceDesignOutcome VoiceDesign(const Model::VoiceDesignRequest &request);
+                void VoiceDesignAsync(const Model::VoiceDesignRequest& request, const VoiceDesignAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                VoiceDesignOutcomeCallable VoiceDesignCallable(const Model::VoiceDesignRequest& request);
 
             };
         }

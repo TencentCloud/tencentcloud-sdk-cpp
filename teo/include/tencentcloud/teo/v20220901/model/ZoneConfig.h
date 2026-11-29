@@ -70,18 +70,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取智能加速配置。
+                     * 获取<p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SmartRouting 智能加速配置。
+                     * @return SmartRouting <p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     SmartRoutingParameters GetSmartRouting() const;
 
                     /**
-                     * 设置智能加速配置。
+                     * 设置<p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _smartRouting 智能加速配置。
+                     * @param _smartRouting <p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -95,18 +95,18 @@ namespace TencentCloud
                     bool SmartRoutingHasBeenSet() const;
 
                     /**
-                     * 获取缓存过期时间配置。
+                     * 获取<p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Cache 缓存过期时间配置。
+                     * @return Cache <p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     CacheConfigParameters GetCache() const;
 
                     /**
-                     * 设置缓存过期时间配置。
+                     * 设置<p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _cache 缓存过期时间配置。
+                     * @param _cache <p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -120,18 +120,18 @@ namespace TencentCloud
                     bool CacheHasBeenSet() const;
 
                     /**
-                     * 获取浏览器缓存配置。
+                     * 获取<p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MaxAge 浏览器缓存配置。
+                     * @return MaxAge <p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     MaxAgeParameters GetMaxAge() const;
 
                     /**
-                     * 设置浏览器缓存配置。
+                     * 设置<p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _maxAge 浏览器缓存配置。
+                     * @param _maxAge <p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -145,18 +145,18 @@ namespace TencentCloud
                     bool MaxAgeHasBeenSet() const;
 
                     /**
-                     * 获取节点缓存键配置。
+                     * 获取<p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CacheKey 节点缓存键配置。
+                     * @return CacheKey <p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     CacheKeyConfigParameters GetCacheKey() const;
 
                     /**
-                     * 设置节点缓存键配置。
+                     * 设置<p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _cacheKey 节点缓存键配置。
+                     * @param _cacheKey <p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -170,18 +170,18 @@ namespace TencentCloud
                     bool CacheKeyHasBeenSet() const;
 
                     /**
-                     * 获取缓存预刷新配置。
+                     * 获取<p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CachePrefresh 缓存预刷新配置。
+                     * @return CachePrefresh <p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     CachePrefreshParameters GetCachePrefresh() const;
 
                     /**
-                     * 设置缓存预刷新配置。
+                     * 设置<p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _cachePrefresh 缓存预刷新配置。
+                     * @param _cachePrefresh <p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -195,18 +195,18 @@ namespace TencentCloud
                     bool CachePrefreshHasBeenSet() const;
 
                     /**
-                     * 获取离线缓存配置。
+                     * 获取<p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return OfflineCache 离线缓存配置。
+                     * @return OfflineCache <p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     OfflineCacheParameters GetOfflineCache() const;
 
                     /**
-                     * 设置离线缓存配置。
+                     * 设置<p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _offlineCache 离线缓存配置。
+                     * @param _offlineCache <p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -220,18 +220,18 @@ namespace TencentCloud
                     bool OfflineCacheHasBeenSet() const;
 
                     /**
-                     * 获取智能压缩配置。
+                     * 获取<p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Compression 智能压缩配置。
+                     * @return Compression <p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     CompressionParameters GetCompression() const;
 
                     /**
-                     * 设置智能压缩配置。
+                     * 设置<p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _compression 智能压缩配置。
+                     * @param _compression <p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -245,18 +245,18 @@ namespace TencentCloud
                     bool CompressionHasBeenSet() const;
 
                     /**
-                     * 获取访问协议强制 HTTPS 跳转配置。
+                     * 获取<p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ForceRedirectHTTPS 访问协议强制 HTTPS 跳转配置。
+                     * @return ForceRedirectHTTPS <p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     ForceRedirectHTTPSParameters GetForceRedirectHTTPS() const;
 
                     /**
-                     * 设置访问协议强制 HTTPS 跳转配置。
+                     * 设置<p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _forceRedirectHTTPS 访问协议强制 HTTPS 跳转配置。
+                     * @param _forceRedirectHTTPS <p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -270,18 +270,18 @@ namespace TencentCloud
                     bool ForceRedirectHTTPSHasBeenSet() const;
 
                     /**
-                     * 获取HSTS 相关配置。
+                     * 获取<p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return HSTS HSTS 相关配置。
+                     * @return HSTS <p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     HSTSParameters GetHSTS() const;
 
                     /**
-                     * 设置HSTS 相关配置。
+                     * 设置<p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _hSTS HSTS 相关配置。
+                     * @param _hSTS <p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -295,18 +295,18 @@ namespace TencentCloud
                     bool HSTSHasBeenSet() const;
 
                     /**
-                     * 获取TLS 相关配置。
+                     * 获取<p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TLSConfig TLS 相关配置。
+                     * @return TLSConfig <p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     TLSConfigParameters GetTLSConfig() const;
 
                     /**
-                     * 设置TLS 相关配置。
+                     * 设置<p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tLSConfig TLS 相关配置。
+                     * @param _tLSConfig <p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -320,18 +320,18 @@ namespace TencentCloud
                     bool TLSConfigHasBeenSet() const;
 
                     /**
-                     * 获取OCSP 装订配置。
+                     * 获取<p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return OCSPStapling OCSP 装订配置。
+                     * @return OCSPStapling <p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     OCSPStaplingParameters GetOCSPStapling() const;
 
                     /**
-                     * 设置OCSP 装订配置。
+                     * 设置<p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _oCSPStapling OCSP 装订配置。
+                     * @param _oCSPStapling <p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -345,18 +345,18 @@ namespace TencentCloud
                     bool OCSPStaplingHasBeenSet() const;
 
                     /**
-                     * 获取HTTP2 相关配置。
+                     * 获取<p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return HTTP2 HTTP2 相关配置。
+                     * @return HTTP2 <p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     HTTP2Parameters GetHTTP2() const;
 
                     /**
-                     * 设置HTTP2 相关配置。
+                     * 设置<p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _hTTP2 HTTP2 相关配置。
+                     * @param _hTTP2 <p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -370,18 +370,18 @@ namespace TencentCloud
                     bool HTTP2HasBeenSet() const;
 
                     /**
-                     * 获取QUIC 访问配置。
+                     * 获取<p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return QUIC QUIC 访问配置。
+                     * @return QUIC <p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     QUICParameters GetQUIC() const;
 
                     /**
-                     * 设置QUIC 访问配置。
+                     * 设置<p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _qUIC QUIC 访问配置。
+                     * @param _qUIC <p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -395,18 +395,18 @@ namespace TencentCloud
                     bool QUICHasBeenSet() const;
 
                     /**
-                     * 获取HTTP2 回源配置。
+                     * 获取<p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return UpstreamHTTP2 HTTP2 回源配置。
+                     * @return UpstreamHTTP2 <p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     UpstreamHTTP2Parameters GetUpstreamHTTP2() const;
 
                     /**
-                     * 设置HTTP2 回源配置。
+                     * 设置<p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _upstreamHTTP2 HTTP2 回源配置。
+                     * @param _upstreamHTTP2 <p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -420,18 +420,18 @@ namespace TencentCloud
                     bool UpstreamHTTP2HasBeenSet() const;
 
                     /**
-                     * 获取IPv6 访问配置。
+                     * 获取<p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IPv6 IPv6 访问配置。
+                     * @return IPv6 <p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     IPv6Parameters GetIPv6() const;
 
                     /**
-                     * 设置IPv6 访问配置。
+                     * 设置<p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _iPv6 IPv6 访问配置。
+                     * @param _iPv6 <p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -445,18 +445,18 @@ namespace TencentCloud
                     bool IPv6HasBeenSet() const;
 
                     /**
-                     * 获取WebSocket 配置。
+                     * 获取<p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return WebSocket WebSocket 配置。
+                     * @return WebSocket <p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     WebSocketParameters GetWebSocket() const;
 
                     /**
-                     * 设置WebSocket 配置。
+                     * 设置<p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _webSocket WebSocket 配置。
+                     * @param _webSocket <p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -470,18 +470,18 @@ namespace TencentCloud
                     bool WebSocketHasBeenSet() const;
 
                     /**
-                     * 获取POST 请求传输配置。
+                     * 获取<p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return PostMaxSize POST 请求传输配置。
+                     * @return PostMaxSize <p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     PostMaxSizeParameters GetPostMaxSize() const;
 
                     /**
-                     * 设置POST 请求传输配置。
+                     * 设置<p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _postMaxSize POST 请求传输配置。
+                     * @param _postMaxSize <p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -495,18 +495,18 @@ namespace TencentCloud
                     bool PostMaxSizeHasBeenSet() const;
 
                     /**
-                     * 获取客户端 IP 回源请求头配置。
+                     * 获取<p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ClientIPHeader 客户端 IP 回源请求头配置。
+                     * @return ClientIPHeader <p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     ClientIPHeaderParameters GetClientIPHeader() const;
 
                     /**
-                     * 设置客户端 IP 回源请求头配置。
+                     * 设置<p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _clientIPHeader 客户端 IP 回源请求头配置。
+                     * @param _clientIPHeader <p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -520,18 +520,18 @@ namespace TencentCloud
                     bool ClientIPHeaderHasBeenSet() const;
 
                     /**
-                     * 获取回源时是否携带客户端 IP 所属地域信息的配置。
+                     * 获取<p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ClientIPCountry 回源时是否携带客户端 IP 所属地域信息的配置。
+                     * @return ClientIPCountry <p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     ClientIPCountryParameters GetClientIPCountry() const;
 
                     /**
-                     * 设置回源时是否携带客户端 IP 所属地域信息的配置。
+                     * 设置<p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _clientIPCountry 回源时是否携带客户端 IP 所属地域信息的配置。
+                     * @param _clientIPCountry <p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -545,18 +545,18 @@ namespace TencentCloud
                     bool ClientIPCountryHasBeenSet() const;
 
                     /**
-                     * 获取gRPC 协议支持配置。
+                     * 获取<p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Grpc gRPC 协议支持配置。
+                     * @return Grpc <p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     GrpcParameters GetGrpc() const;
 
                     /**
-                     * 设置gRPC 协议支持配置。
+                     * 设置<p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _grpc gRPC 协议支持配置。
+                     * @param _grpc <p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -570,18 +570,18 @@ namespace TencentCloud
                     bool GrpcHasBeenSet() const;
 
                     /**
-                     * 获取网络错误日志记录配置。
+                     * 获取<p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return NetworkErrorLogging 网络错误日志记录配置。
+                     * @return NetworkErrorLogging <p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     NetworkErrorLoggingParameters GetNetworkErrorLogging() const;
 
                     /**
-                     * 设置网络错误日志记录配置。
+                     * 设置<p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _networkErrorLogging 网络错误日志记录配置。
+                     * @param _networkErrorLogging <p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -595,18 +595,18 @@ namespace TencentCloud
                     bool NetworkErrorLoggingHasBeenSet() const;
 
                     /**
-                     * 获取中国大陆加速优化配置。
+                     * 获取<p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AccelerateMainland 中国大陆加速优化配置。
+                     * @return AccelerateMainland <p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     AccelerateMainlandParameters GetAccelerateMainland() const;
 
                     /**
-                     * 设置中国大陆加速优化配置。
+                     * 设置<p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _accelerateMainland 中国大陆加速优化配置。
+                     * @param _accelerateMainland <p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -620,18 +620,18 @@ namespace TencentCloud
                     bool AccelerateMainlandHasBeenSet() const;
 
                     /**
-                     * 获取标准 Debug 配置。
+                     * 获取<p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return StandardDebug 标准 Debug 配置。
+                     * @return StandardDebug <p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     StandardDebugParameters GetStandardDebug() const;
 
                     /**
-                     * 设置标准 Debug 配置。
+                     * 设置<p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _standardDebug 标准 Debug 配置。
+                     * @param _standardDebug <p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -647,161 +647,161 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 智能加速配置。
+                     * <p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     SmartRoutingParameters m_smartRouting;
                     bool m_smartRoutingHasBeenSet;
 
                     /**
-                     * 缓存过期时间配置。
+                     * <p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     CacheConfigParameters m_cache;
                     bool m_cacheHasBeenSet;
 
                     /**
-                     * 浏览器缓存配置。
+                     * <p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     MaxAgeParameters m_maxAge;
                     bool m_maxAgeHasBeenSet;
 
                     /**
-                     * 节点缓存键配置。
+                     * <p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     CacheKeyConfigParameters m_cacheKey;
                     bool m_cacheKeyHasBeenSet;
 
                     /**
-                     * 缓存预刷新配置。
+                     * <p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     CachePrefreshParameters m_cachePrefresh;
                     bool m_cachePrefreshHasBeenSet;
 
                     /**
-                     * 离线缓存配置。
+                     * <p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     OfflineCacheParameters m_offlineCache;
                     bool m_offlineCacheHasBeenSet;
 
                     /**
-                     * 智能压缩配置。
+                     * <p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     CompressionParameters m_compression;
                     bool m_compressionHasBeenSet;
 
                     /**
-                     * 访问协议强制 HTTPS 跳转配置。
+                     * <p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     ForceRedirectHTTPSParameters m_forceRedirectHTTPS;
                     bool m_forceRedirectHTTPSHasBeenSet;
 
                     /**
-                     * HSTS 相关配置。
+                     * <p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     HSTSParameters m_hSTS;
                     bool m_hSTSHasBeenSet;
 
                     /**
-                     * TLS 相关配置。
+                     * <p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     TLSConfigParameters m_tLSConfig;
                     bool m_tLSConfigHasBeenSet;
 
                     /**
-                     * OCSP 装订配置。
+                     * <p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     OCSPStaplingParameters m_oCSPStapling;
                     bool m_oCSPStaplingHasBeenSet;
 
                     /**
-                     * HTTP2 相关配置。
+                     * <p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     HTTP2Parameters m_hTTP2;
                     bool m_hTTP2HasBeenSet;
 
                     /**
-                     * QUIC 访问配置。
+                     * <p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     QUICParameters m_qUIC;
                     bool m_qUICHasBeenSet;
 
                     /**
-                     * HTTP2 回源配置。
+                     * <p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     UpstreamHTTP2Parameters m_upstreamHTTP2;
                     bool m_upstreamHTTP2HasBeenSet;
 
                     /**
-                     * IPv6 访问配置。
+                     * <p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     IPv6Parameters m_iPv6;
                     bool m_iPv6HasBeenSet;
 
                     /**
-                     * WebSocket 配置。
+                     * <p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     WebSocketParameters m_webSocket;
                     bool m_webSocketHasBeenSet;
 
                     /**
-                     * POST 请求传输配置。
+                     * <p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     PostMaxSizeParameters m_postMaxSize;
                     bool m_postMaxSizeHasBeenSet;
 
                     /**
-                     * 客户端 IP 回源请求头配置。
+                     * <p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     ClientIPHeaderParameters m_clientIPHeader;
                     bool m_clientIPHeaderHasBeenSet;
 
                     /**
-                     * 回源时是否携带客户端 IP 所属地域信息的配置。
+                     * <p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     ClientIPCountryParameters m_clientIPCountry;
                     bool m_clientIPCountryHasBeenSet;
 
                     /**
-                     * gRPC 协议支持配置。
+                     * <p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     GrpcParameters m_grpc;
                     bool m_grpcHasBeenSet;
 
                     /**
-                     * 网络错误日志记录配置。
+                     * <p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     NetworkErrorLoggingParameters m_networkErrorLogging;
                     bool m_networkErrorLoggingHasBeenSet;
 
                     /**
-                     * 中国大陆加速优化配置。
+                     * <p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     AccelerateMainlandParameters m_accelerateMainland;
                     bool m_accelerateMainlandHasBeenSet;
 
                     /**
-                     * 标准 Debug 配置。
+                     * <p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     StandardDebugParameters m_standardDebug;

@@ -182,6 +182,27 @@ namespace TencentCloud
                      */
                     bool NodePoolJoinModeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>SSH密钥ID</p>
+                     * @return PublicKeyId <p>SSH密钥ID</p>
+                     * 
+                     */
+                    std::string GetPublicKeyId() const;
+
+                    /**
+                     * 设置<p>SSH密钥ID</p>
+                     * @param _publicKeyId <p>SSH密钥ID</p>
+                     * 
+                     */
+                    void SetPublicKeyId(const std::string& _publicKeyId);
+
+                    /**
+                     * 判断参数 PublicKeyId 是否已赋值
+                     * @return PublicKeyId 是否已赋值
+                     * 
+                     */
+                    bool PublicKeyIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -221,6 +242,12 @@ namespace TencentCloud
                      */
                     std::string m_nodePoolJoinMode;
                     bool m_nodePoolJoinModeHasBeenSet;
+
+                    /**
+                     * <p>SSH密钥ID</p>
+                     */
+                    std::string m_publicKeyId;
+                    bool m_publicKeyIdHasBeenSet;
 
                 };
             }

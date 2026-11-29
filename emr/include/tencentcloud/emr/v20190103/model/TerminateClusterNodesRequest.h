@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/emr/v20190103/model/PreScaleInScriptConfig.h>
 
 
 namespace TencentCloud
@@ -43,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -64,15 +65,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取销毁资源列表
-                     * @return CvmInstanceIds 销毁资源列表
+                     * 获取<p>销毁资源列表</p>
+                     * @return CvmInstanceIds <p>销毁资源列表</p>
                      * 
                      */
                     std::vector<std::string> GetCvmInstanceIds() const;
 
                     /**
-                     * 设置销毁资源列表
-                     * @param _cvmInstanceIds 销毁资源列表
+                     * 设置<p>销毁资源列表</p>
+                     * @param _cvmInstanceIds <p>销毁资源列表</p>
                      * 
                      */
                     void SetCvmInstanceIds(const std::vector<std::string>& _cvmInstanceIds);
@@ -85,31 +86,15 @@ namespace TencentCloud
                     bool CvmInstanceIdsHasBeenSet() const;
 
                     /**
-                     * 获取销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
-                     * @return NodeFlag 销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
+                     * 获取<p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
+                     * @return NodeFlag <p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
                      * 
                      */
                     std::string GetNodeFlag() const;
 
                     /**
-                     * 设置销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
-                     * @param _nodeFlag 销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
+                     * 设置<p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
+                     * @param _nodeFlag <p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
                      * 
                      */
                     void SetNodeFlag(const std::string& _nodeFlag);
@@ -122,23 +107,15 @@ namespace TencentCloud
                     bool NodeFlagHasBeenSet() const;
 
                     /**
-                     * 获取优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
-                     * @return GraceDownFlag 优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
+                     * 获取<p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
+                     * @return GraceDownFlag <p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
                      * 
                      */
                     bool GetGraceDownFlag() const;
 
                     /**
-                     * 设置优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
-                     * @param _graceDownFlag 优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
+                     * 设置<p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
+                     * @param _graceDownFlag <p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
                      * 
                      */
                     void SetGraceDownFlag(const bool& _graceDownFlag);
@@ -151,15 +128,15 @@ namespace TencentCloud
                     bool GraceDownFlagHasBeenSet() const;
 
                     /**
-                     * 获取优雅缩容等待时间,时间范围60到1800  单位秒
-                     * @return GraceDownTime 优雅缩容等待时间,时间范围60到1800  单位秒
+                     * 获取<p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
+                     * @return GraceDownTime <p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
                      * 
                      */
                     int64_t GetGraceDownTime() const;
 
                     /**
-                     * 设置优雅缩容等待时间,时间范围60到1800  单位秒
-                     * @param _graceDownTime 优雅缩容等待时间,时间范围60到1800  单位秒
+                     * 设置<p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
+                     * @param _graceDownTime <p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
                      * 
                      */
                     void SetGraceDownTime(const int64_t& _graceDownTime);
@@ -171,43 +148,64 @@ namespace TencentCloud
                      */
                     bool GraceDownTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>节点缩容前脚本</p>
+                     * @return PreScaleInScriptConfig <p>节点缩容前脚本</p>
+                     * 
+                     */
+                    PreScaleInScriptConfig GetPreScaleInScriptConfig() const;
+
+                    /**
+                     * 设置<p>节点缩容前脚本</p>
+                     * @param _preScaleInScriptConfig <p>节点缩容前脚本</p>
+                     * 
+                     */
+                    void SetPreScaleInScriptConfig(const PreScaleInScriptConfig& _preScaleInScriptConfig);
+
+                    /**
+                     * 判断参数 PreScaleInScriptConfig 是否已赋值
+                     * @return PreScaleInScriptConfig 是否已赋值
+                     * 
+                     */
+                    bool PreScaleInScriptConfigHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 销毁资源列表
+                     * <p>销毁资源列表</p>
                      */
                     std::vector<std::string> m_cvmInstanceIds;
                     bool m_cvmInstanceIdsHasBeenSet;
 
                     /**
-                     * 销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
+                     * <p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
                      */
                     std::string m_nodeFlag;
                     bool m_nodeFlagHasBeenSet;
 
                     /**
-                     * 优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
+                     * <p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
                      */
                     bool m_graceDownFlag;
                     bool m_graceDownFlagHasBeenSet;
 
                     /**
-                     * 优雅缩容等待时间,时间范围60到1800  单位秒
+                     * <p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
                      */
                     int64_t m_graceDownTime;
                     bool m_graceDownTimeHasBeenSet;
+
+                    /**
+                     * <p>节点缩容前脚本</p>
+                     */
+                    PreScaleInScriptConfig m_preScaleInScriptConfig;
+                    bool m_preScaleInScriptConfigHasBeenSet;
 
                 };
             }

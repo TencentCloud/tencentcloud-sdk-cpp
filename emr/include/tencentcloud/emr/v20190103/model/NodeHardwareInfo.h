@@ -1390,6 +1390,174 @@ namespace TencentCloud
                      */
                     bool NodeGroupNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @return NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    std::string GetNodeType() const;
+
+                    /**
+                     * 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * @param _nodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     * 
+                     */
+                    void SetNodeType(const std::string& _nodeType);
+
+                    /**
+                     * 判断参数 NodeType 是否已赋值
+                     * @return NodeType 是否已赋值
+                     * 
+                     */
+                    bool NodeTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>镜像ID</p>
+                     * @return ImageId <p>镜像ID</p>
+                     * 
+                     */
+                    std::string GetImageId() const;
+
+                    /**
+                     * 设置<p>镜像ID</p>
+                     * @param _imageId <p>镜像ID</p>
+                     * 
+                     */
+                    void SetImageId(const std::string& _imageId);
+
+                    /**
+                     * 判断参数 ImageId 是否已赋值
+                     * @return ImageId 是否已赋值
+                     * 
+                     */
+                    bool ImageIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>镜像名称</p>
+                     * @return ImageName <p>镜像名称</p>
+                     * 
+                     */
+                    std::string GetImageName() const;
+
+                    /**
+                     * 设置<p>镜像名称</p>
+                     * @param _imageName <p>镜像名称</p>
+                     * 
+                     */
+                    void SetImageName(const std::string& _imageName);
+
+                    /**
+                     * 判断参数 ImageName 是否已赋值
+                     * @return ImageName 是否已赋值
+                     * 
+                     */
+                    bool ImageNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>驱动版本</p>
+                     * @return GpuDriverVersion <p>驱动版本</p>
+                     * 
+                     */
+                    std::string GetGpuDriverVersion() const;
+
+                    /**
+                     * 设置<p>驱动版本</p>
+                     * @param _gpuDriverVersion <p>驱动版本</p>
+                     * 
+                     */
+                    void SetGpuDriverVersion(const std::string& _gpuDriverVersion);
+
+                    /**
+                     * 判断参数 GpuDriverVersion 是否已赋值
+                     * @return GpuDriverVersion 是否已赋值
+                     * 
+                     */
+                    bool GpuDriverVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>CUDA版本</p>
+                     * @return CUDAVersion <p>CUDA版本</p>
+                     * 
+                     */
+                    std::string GetCUDAVersion() const;
+
+                    /**
+                     * 设置<p>CUDA版本</p>
+                     * @param _cUDAVersion <p>CUDA版本</p>
+                     * 
+                     */
+                    void SetCUDAVersion(const std::string& _cUDAVersion);
+
+                    /**
+                     * 判断参数 CUDAVersion 是否已赋值
+                     * @return CUDAVersion 是否已赋值
+                     * 
+                     */
+                    bool CUDAVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>CUDNN版本</p>
+                     * @return CUDNNVersion <p>CUDNN版本</p>
+                     * 
+                     */
+                    std::string GetCUDNNVersion() const;
+
+                    /**
+                     * 设置<p>CUDNN版本</p>
+                     * @param _cUDNNVersion <p>CUDNN版本</p>
+                     * 
+                     */
+                    void SetCUDNNVersion(const std::string& _cUDNNVersion);
+
+                    /**
+                     * 判断参数 CUDNNVersion 是否已赋值
+                     * @return CUDNNVersion 是否已赋值
+                     * 
+                     */
+                    bool CUDNNVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>实例规格</p>
+                     * @return InstanceType <p>实例规格</p>
+                     * 
+                     */
+                    std::string GetInstanceType() const;
+
+                    /**
+                     * 设置<p>实例规格</p>
+                     * @param _instanceType <p>实例规格</p>
+                     * 
+                     */
+                    void SetInstanceType(const std::string& _instanceType);
+
+                    /**
+                     * 判断参数 InstanceType 是否已赋值
+                     * @return InstanceType 是否已赋值
+                     * 
+                     */
+                    bool InstanceTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否已安装EMR Agent</p>
+                     * @return AgentInstalled <p>是否已安装EMR Agent</p>
+                     * 
+                     */
+                    bool GetAgentInstalled() const;
+
+                    /**
+                     * 设置<p>是否已安装EMR Agent</p>
+                     * @param _agentInstalled <p>是否已安装EMR Agent</p>
+                     * 
+                     */
+                    void SetAgentInstalled(const bool& _agentInstalled);
+
+                    /**
+                     * 判断参数 AgentInstalled 是否已赋值
+                     * @return AgentInstalled 是否已赋值
+                     * 
+                     */
+                    bool AgentInstalledHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1773,6 +1941,54 @@ namespace TencentCloud
                      */
                     std::string m_nodeGroupName;
                     bool m_nodeGroupNameHasBeenSet;
+
+                    /**
+                     * <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+                     */
+                    std::string m_nodeType;
+                    bool m_nodeTypeHasBeenSet;
+
+                    /**
+                     * <p>镜像ID</p>
+                     */
+                    std::string m_imageId;
+                    bool m_imageIdHasBeenSet;
+
+                    /**
+                     * <p>镜像名称</p>
+                     */
+                    std::string m_imageName;
+                    bool m_imageNameHasBeenSet;
+
+                    /**
+                     * <p>驱动版本</p>
+                     */
+                    std::string m_gpuDriverVersion;
+                    bool m_gpuDriverVersionHasBeenSet;
+
+                    /**
+                     * <p>CUDA版本</p>
+                     */
+                    std::string m_cUDAVersion;
+                    bool m_cUDAVersionHasBeenSet;
+
+                    /**
+                     * <p>CUDNN版本</p>
+                     */
+                    std::string m_cUDNNVersion;
+                    bool m_cUDNNVersionHasBeenSet;
+
+                    /**
+                     * <p>实例规格</p>
+                     */
+                    std::string m_instanceType;
+                    bool m_instanceTypeHasBeenSet;
+
+                    /**
+                     * <p>是否已安装EMR Agent</p>
+                     */
+                    bool m_agentInstalled;
+                    bool m_agentInstalledHasBeenSet;
 
                 };
             }

@@ -27,7 +27,8 @@ TerminateClusterNodesRequest::TerminateClusterNodesRequest() :
     m_cvmInstanceIdsHasBeenSet(false),
     m_nodeFlagHasBeenSet(false),
     m_graceDownFlagHasBeenSet(false),
-    m_graceDownTimeHasBeenSet(false)
+    m_graceDownTimeHasBeenSet(false),
+    m_preScaleInScriptConfigHasBeenSet(false)
 {
 }
 
@@ -81,6 +82,15 @@ string TerminateClusterNodesRequest::ToJsonString() const
         string key = "GraceDownTime";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_graceDownTime, allocator);
+    }
+
+    if (m_preScaleInScriptConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PreScaleInScriptConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_preScaleInScriptConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -169,6 +179,22 @@ void TerminateClusterNodesRequest::SetGraceDownTime(const int64_t& _graceDownTim
 bool TerminateClusterNodesRequest::GraceDownTimeHasBeenSet() const
 {
     return m_graceDownTimeHasBeenSet;
+}
+
+PreScaleInScriptConfig TerminateClusterNodesRequest::GetPreScaleInScriptConfig() const
+{
+    return m_preScaleInScriptConfig;
+}
+
+void TerminateClusterNodesRequest::SetPreScaleInScriptConfig(const PreScaleInScriptConfig& _preScaleInScriptConfig)
+{
+    m_preScaleInScriptConfig = _preScaleInScriptConfig;
+    m_preScaleInScriptConfigHasBeenSet = true;
+}
+
+bool TerminateClusterNodesRequest::PreScaleInScriptConfigHasBeenSet() const
+{
+    return m_preScaleInScriptConfigHasBeenSet;
 }
 
 

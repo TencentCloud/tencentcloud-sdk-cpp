@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool ModelRouterIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>请求路径</p><p>默认值：/v1/chat/completions</p>
-                     * @return RequestPath <p>请求路径</p><p>默认值：/v1/chat/completions</p>
+                     * 获取<p>请求路径</p><p>默认值：/v1/chat/completions</p><p>新增 /v1/realtime：通过实例 HTTPS 端点建立 WSS 连接完成单轮调试。此时需要提供 ModelRouterId、Model 和与实例关联的 ApiKey；ChatContent 与音频附件不能同时为空。最多一个 Type=audio 附件，Data 为 PCM WAV 纯 Base64（非 data URL），原始文件不超过 5 MiB，时长大于 0 且不超过 10 秒。返回文本/转写及可选 ChatResponseAudio。</p>
+                     * @return RequestPath <p>请求路径</p><p>默认值：/v1/chat/completions</p><p>新增 /v1/realtime：通过实例 HTTPS 端点建立 WSS 连接完成单轮调试。此时需要提供 ModelRouterId、Model 和与实例关联的 ApiKey；ChatContent 与音频附件不能同时为空。最多一个 Type=audio 附件，Data 为 PCM WAV 纯 Base64（非 data URL），原始文件不超过 5 MiB，时长大于 0 且不超过 10 秒。返回文本/转写及可选 ChatResponseAudio。</p>
                      * 
                      */
                     std::string GetRequestPath() const;
 
                     /**
-                     * 设置<p>请求路径</p><p>默认值：/v1/chat/completions</p>
-                     * @param _requestPath <p>请求路径</p><p>默认值：/v1/chat/completions</p>
+                     * 设置<p>请求路径</p><p>默认值：/v1/chat/completions</p><p>新增 /v1/realtime：通过实例 HTTPS 端点建立 WSS 连接完成单轮调试。此时需要提供 ModelRouterId、Model 和与实例关联的 ApiKey；ChatContent 与音频附件不能同时为空。最多一个 Type=audio 附件，Data 为 PCM WAV 纯 Base64（非 data URL），原始文件不超过 5 MiB，时长大于 0 且不超过 10 秒。返回文本/转写及可选 ChatResponseAudio。</p>
+                     * @param _requestPath <p>请求路径</p><p>默认值：/v1/chat/completions</p><p>新增 /v1/realtime：通过实例 HTTPS 端点建立 WSS 连接完成单轮调试。此时需要提供 ModelRouterId、Model 和与实例关联的 ApiKey；ChatContent 与音频附件不能同时为空。最多一个 Type=audio 附件，Data 为 PCM WAV 纯 Base64（非 data URL），原始文件不超过 5 MiB，时长大于 0 且不超过 10 秒。返回文本/转写及可选 ChatResponseAudio。</p>
                      * 
                      */
                     void SetRequestPath(const std::string& _requestPath);
@@ -202,7 +202,7 @@ namespace TencentCloud
                     bool m_modelRouterIdHasBeenSet;
 
                     /**
-                     * <p>请求路径</p><p>默认值：/v1/chat/completions</p>
+                     * <p>请求路径</p><p>默认值：/v1/chat/completions</p><p>新增 /v1/realtime：通过实例 HTTPS 端点建立 WSS 连接完成单轮调试。此时需要提供 ModelRouterId、Model 和与实例关联的 ApiKey；ChatContent 与音频附件不能同时为空。最多一个 Type=audio 附件，Data 为 PCM WAV 纯 Base64（非 data URL），原始文件不超过 5 MiB，时长大于 0 且不超过 10 秒。返回文本/转写及可选 ChatResponseAudio。</p>
                      */
                     std::string m_requestPath;
                     bool m_requestPathHasBeenSet;

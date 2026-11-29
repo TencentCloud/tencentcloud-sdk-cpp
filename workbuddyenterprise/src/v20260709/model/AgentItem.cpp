@@ -37,7 +37,8 @@ AgentItem::AgentItem() :
     m_publicApiEnabledHasBeenSet(false),
     m_publicApiUrlHasBeenSet(false),
     m_creatorUinHasBeenSet(false),
-    m_accountIdHasBeenSet(false)
+    m_accountIdHasBeenSet(false),
+    m_memoryEnabledHasBeenSet(false)
 {
 }
 
@@ -216,6 +217,16 @@ CoreInternalOutcome AgentItem::Deserialize(const rapidjson::Value &value)
         m_accountIdHasBeenSet = true;
     }
 
+    if (value.HasMember("MemoryEnabled") && !value["MemoryEnabled"].IsNull())
+    {
+        if (!value["MemoryEnabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `AgentItem.MemoryEnabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_memoryEnabled = value["MemoryEnabled"].GetBool();
+        m_memoryEnabledHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -357,6 +368,14 @@ void AgentItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "AccountId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_accountId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_memoryEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemoryEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_memoryEnabled, allocator);
     }
 
 }
@@ -632,5 +651,21 @@ void AgentItem::SetAccountId(const string& _accountId)
 bool AgentItem::AccountIdHasBeenSet() const
 {
     return m_accountIdHasBeenSet;
+}
+
+bool AgentItem::GetMemoryEnabled() const
+{
+    return m_memoryEnabled;
+}
+
+void AgentItem::SetMemoryEnabled(const bool& _memoryEnabled)
+{
+    m_memoryEnabled = _memoryEnabled;
+    m_memoryEnabledHasBeenSet = true;
+}
+
+bool AgentItem::MemoryEnabledHasBeenSet() const
+{
+    return m_memoryEnabledHasBeenSet;
 }
 

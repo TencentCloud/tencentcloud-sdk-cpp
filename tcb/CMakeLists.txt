@@ -69,6 +69,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/CreateAuthDomainRequest.h
   include/tencentcloud/tcb/v20180608/model/CreateHostingDomainResponse.h
   include/tencentcloud/tcb/v20180608/model/CreateFunctionRequest.h
+  include/tencentcloud/tcb/v20180608/model/VariableFieldRef.h
   include/tencentcloud/tcb/v20180608/model/CreateStaticStoreResponse.h
   include/tencentcloud/tcb/v20180608/model/DeleteCloudAppRequest.h
   include/tencentcloud/tcb/v20180608/model/BuildStepStatus.h
@@ -330,6 +331,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/CloudAppRoute.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudAppVersionRequest.h
   include/tencentcloud/tcb/v20180608/model/DestroyPlatformEnvResponse.h
+  include/tencentcloud/tcb/v20180608/model/VariableValueFrom.h
   include/tencentcloud/tcb/v20180608/model/FunctionPublicNetConfig.h
   include/tencentcloud/tcb/v20180608/model/PrivateConfig.h
   include/tencentcloud/tcb/v20180608/model/AIModelSecret.h
@@ -487,6 +489,7 @@ set(tcb_src
   src/v20180608/model/CreateAuthDomainRequest.cpp
   src/v20180608/model/CreateHostingDomainResponse.cpp
   src/v20180608/model/CreateFunctionRequest.cpp
+  src/v20180608/model/VariableFieldRef.cpp
   src/v20180608/model/CreateStaticStoreResponse.cpp
   src/v20180608/model/DeleteCloudAppRequest.cpp
   src/v20180608/model/BuildStepStatus.cpp
@@ -748,6 +751,7 @@ set(tcb_src
   src/v20180608/model/CloudAppRoute.cpp
   src/v20180608/model/DescribeCloudAppVersionRequest.cpp
   src/v20180608/model/DestroyPlatformEnvResponse.cpp
+  src/v20180608/model/VariableValueFrom.cpp
   src/v20180608/model/FunctionPublicNetConfig.cpp
   src/v20180608/model/PrivateConfig.cpp
   src/v20180608/model/AIModelSecret.cpp

@@ -28,6 +28,7 @@ InferenceService::InferenceService() :
     m_requestPathsHasBeenSet(false),
     m_containersHasBeenSet(false),
     m_resourceConfigHasBeenSet(false),
+    m_affinityConfigHasBeenSet(false),
     m_statusHasBeenSet(false),
     m_scalingStatusHasBeenSet(false),
     m_currentInstanceCountHasBeenSet(false),
@@ -130,6 +131,23 @@ CoreInternalOutcome InferenceService::Deserialize(const rapidjson::Value &value)
         }
 
         m_resourceConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("AffinityConfig") && !value["AffinityConfig"].IsNull())
+    {
+        if (!value["AffinityConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `InferenceService.AffinityConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_affinityConfig.Deserialize(value["AffinityConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_affinityConfigHasBeenSet = true;
     }
 
     if (value.HasMember("Status") && !value["Status"].IsNull())
@@ -266,6 +284,15 @@ void InferenceService::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_resourceConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_affinityConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AffinityConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_affinityConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
     if (m_statusHasBeenSet)
@@ -429,6 +456,22 @@ void InferenceService::SetResourceConfig(const InferenceResourceConfig& _resourc
 bool InferenceService::ResourceConfigHasBeenSet() const
 {
     return m_resourceConfigHasBeenSet;
+}
+
+InferenceAffinityConfig InferenceService::GetAffinityConfig() const
+{
+    return m_affinityConfig;
+}
+
+void InferenceService::SetAffinityConfig(const InferenceAffinityConfig& _affinityConfig)
+{
+    m_affinityConfig = _affinityConfig;
+    m_affinityConfigHasBeenSet = true;
+}
+
+bool InferenceService::AffinityConfigHasBeenSet() const
+{
+    return m_affinityConfigHasBeenSet;
 }
 
 string InferenceService::GetStatus() const

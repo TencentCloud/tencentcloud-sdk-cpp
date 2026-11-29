@@ -24,7 +24,8 @@ InferenceContainerConfigForModify::InferenceContainerConfigForModify() :
     m_imageTypeHasBeenSet(false),
     m_tcrRepositoryConfigHasBeenSet(false),
     m_startupCommandHasBeenSet(false),
-    m_environmentVariablesHasBeenSet(false)
+    m_environmentVariablesHasBeenSet(false),
+    m_healthCheckConfigHasBeenSet(false)
 {
 }
 
@@ -90,6 +91,23 @@ CoreInternalOutcome InferenceContainerConfigForModify::Deserialize(const rapidjs
         m_environmentVariablesHasBeenSet = true;
     }
 
+    if (value.HasMember("HealthCheckConfig") && !value["HealthCheckConfig"].IsNull())
+    {
+        if (!value["HealthCheckConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `InferenceContainerConfigForModify.HealthCheckConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_healthCheckConfig.Deserialize(value["HealthCheckConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_healthCheckConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -135,6 +153,15 @@ void InferenceContainerConfigForModify::ToJsonObject(rapidjson::Value &value, ra
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_healthCheckConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthCheckConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_healthCheckConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -202,5 +229,21 @@ void InferenceContainerConfigForModify::SetEnvironmentVariables(const vector<Inf
 bool InferenceContainerConfigForModify::EnvironmentVariablesHasBeenSet() const
 {
     return m_environmentVariablesHasBeenSet;
+}
+
+InferenceHealthCheckConfig InferenceContainerConfigForModify::GetHealthCheckConfig() const
+{
+    return m_healthCheckConfig;
+}
+
+void InferenceContainerConfigForModify::SetHealthCheckConfig(const InferenceHealthCheckConfig& _healthCheckConfig)
+{
+    m_healthCheckConfig = _healthCheckConfig;
+    m_healthCheckConfigHasBeenSet = true;
+}
+
+bool InferenceContainerConfigForModify::HealthCheckConfigHasBeenSet() const
+{
+    return m_healthCheckConfigHasBeenSet;
 }
 

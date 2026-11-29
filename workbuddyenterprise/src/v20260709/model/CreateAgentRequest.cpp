@@ -29,7 +29,8 @@ CreateAgentRequest::CreateAgentRequest() :
     m_modelHasBeenSet(false),
     m_manifestHasBeenSet(false),
     m_connectorSetHasBeenSet(false),
-    m_accountIdHasBeenSet(false)
+    m_accountIdHasBeenSet(false),
+    m_memoryEnabledHasBeenSet(false)
 {
 }
 
@@ -101,6 +102,14 @@ string CreateAgentRequest::ToJsonString() const
         string key = "AccountId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_accountId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_memoryEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemoryEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_memoryEnabled, allocator);
     }
 
 
@@ -221,6 +230,22 @@ void CreateAgentRequest::SetAccountId(const string& _accountId)
 bool CreateAgentRequest::AccountIdHasBeenSet() const
 {
     return m_accountIdHasBeenSet;
+}
+
+bool CreateAgentRequest::GetMemoryEnabled() const
+{
+    return m_memoryEnabled;
+}
+
+void CreateAgentRequest::SetMemoryEnabled(const bool& _memoryEnabled)
+{
+    m_memoryEnabled = _memoryEnabled;
+    m_memoryEnabledHasBeenSet = true;
+}
+
+bool CreateAgentRequest::MemoryEnabledHasBeenSet() const
+{
+    return m_memoryEnabledHasBeenSet;
 }
 
 

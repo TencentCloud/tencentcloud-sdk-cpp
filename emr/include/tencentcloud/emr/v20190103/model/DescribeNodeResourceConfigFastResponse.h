@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取DescribeResourceConfig接口返回值
-                     * @return Data DescribeResourceConfig接口返回值
+                     * 获取<p>DescribeResourceConfig接口返回值</p>
+                     * @return Data <p>DescribeResourceConfig接口返回值</p>
                      * 
                      */
                     std::vector<DescribeResourceConfig> GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * DescribeResourceConfig接口返回值
+                     * <p>DescribeResourceConfig接口返回值</p>
                      */
                     std::vector<DescribeResourceConfig> m_data;
                     bool m_dataHasBeenSet;
