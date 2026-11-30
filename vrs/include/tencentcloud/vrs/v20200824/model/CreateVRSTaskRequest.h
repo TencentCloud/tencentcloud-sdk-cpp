@@ -295,15 +295,15 @@ namespace TencentCloud
                     bool EnableVoiceEnhanceHasBeenSet() const;
 
                     /**
-                     * 获取<p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
-                     * @return EngineType <p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+                     * 获取<p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
+                     * @return EngineType <p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
                      * 
                      */
                     std::string GetEngineType() const;
 
                     /**
-                     * 设置<p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
-                     * @param _engineType <p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+                     * 设置<p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
+                     * @param _engineType <p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
                      * 
                      */
                     void SetEngineType(const std::string& _engineType);
@@ -390,7 +390,7 @@ namespace TencentCloud
                     bool m_enableVoiceEnhanceHasBeenSet;
 
                     /**
-                     * <p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+                     * <p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
                      */
                     std::string m_engineType;
                     bool m_engineTypeHasBeenSet;

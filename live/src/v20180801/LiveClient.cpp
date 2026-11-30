@@ -990,6 +990,56 @@ LiveClient::CreateAvatarEditingLiveOutcomeCallable LiveClient::CreateAvatarEditi
     return prom->get_future();
 }
 
+LiveClient::CreateAvatarRealtimeSessionOutcome LiveClient::CreateAvatarRealtimeSession(const CreateAvatarRealtimeSessionRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAvatarRealtimeSession");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAvatarRealtimeSessionResponse rsp = CreateAvatarRealtimeSessionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAvatarRealtimeSessionOutcome(rsp);
+        else
+            return CreateAvatarRealtimeSessionOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAvatarRealtimeSessionOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::CreateAvatarRealtimeSessionAsync(const CreateAvatarRealtimeSessionRequest& request, const CreateAvatarRealtimeSessionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAvatarRealtimeSessionRequest&;
+    using Resp = CreateAvatarRealtimeSessionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAvatarRealtimeSession", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::CreateAvatarRealtimeSessionOutcomeCallable LiveClient::CreateAvatarRealtimeSessionCallable(const CreateAvatarRealtimeSessionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAvatarRealtimeSessionOutcome>>();
+    CreateAvatarRealtimeSessionAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const CreateAvatarRealtimeSessionRequest&,
+        CreateAvatarRealtimeSessionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::CreateCasterOutcome LiveClient::CreateCaster(const CreateCasterRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateCaster");
@@ -5132,6 +5182,56 @@ LiveClient::DescribeAvatarEditingLiveOutcomeCallable LiveClient::DescribeAvatarE
         const LiveClient*,
         const DescribeAvatarEditingLiveRequest&,
         DescribeAvatarEditingLiveOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::DescribeAvatarRealtimeSessionOutcome LiveClient::DescribeAvatarRealtimeSession(const DescribeAvatarRealtimeSessionRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAvatarRealtimeSession");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAvatarRealtimeSessionResponse rsp = DescribeAvatarRealtimeSessionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAvatarRealtimeSessionOutcome(rsp);
+        else
+            return DescribeAvatarRealtimeSessionOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAvatarRealtimeSessionOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DescribeAvatarRealtimeSessionAsync(const DescribeAvatarRealtimeSessionRequest& request, const DescribeAvatarRealtimeSessionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAvatarRealtimeSessionRequest&;
+    using Resp = DescribeAvatarRealtimeSessionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAvatarRealtimeSession", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DescribeAvatarRealtimeSessionOutcomeCallable LiveClient::DescribeAvatarRealtimeSessionCallable(const DescribeAvatarRealtimeSessionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAvatarRealtimeSessionOutcome>>();
+    DescribeAvatarRealtimeSessionAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DescribeAvatarRealtimeSessionRequest&,
+        DescribeAvatarRealtimeSessionOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -11090,6 +11190,56 @@ LiveClient::InsertTaskTemporaryFilesOutcomeCallable LiveClient::InsertTaskTempor
     return prom->get_future();
 }
 
+LiveClient::InterruptAvatarRealtimeOutcome LiveClient::InterruptAvatarRealtime(const InterruptAvatarRealtimeRequest &request)
+{
+    auto outcome = MakeRequest(request, "InterruptAvatarRealtime");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        InterruptAvatarRealtimeResponse rsp = InterruptAvatarRealtimeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return InterruptAvatarRealtimeOutcome(rsp);
+        else
+            return InterruptAvatarRealtimeOutcome(o.GetError());
+    }
+    else
+    {
+        return InterruptAvatarRealtimeOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::InterruptAvatarRealtimeAsync(const InterruptAvatarRealtimeRequest& request, const InterruptAvatarRealtimeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const InterruptAvatarRealtimeRequest&;
+    using Resp = InterruptAvatarRealtimeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "InterruptAvatarRealtime", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::InterruptAvatarRealtimeOutcomeCallable LiveClient::InterruptAvatarRealtimeCallable(const InterruptAvatarRealtimeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<InterruptAvatarRealtimeOutcome>>();
+    InterruptAvatarRealtimeAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const InterruptAvatarRealtimeRequest&,
+        InterruptAvatarRealtimeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::ModifyAuditKeywordLibOutcome LiveClient::ModifyAuditKeywordLib(const ModifyAuditKeywordLibRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyAuditKeywordLib");
@@ -12740,6 +12890,56 @@ LiveClient::ResumeLiveStreamOutcomeCallable LiveClient::ResumeLiveStreamCallable
     return prom->get_future();
 }
 
+LiveClient::SendAvatarRealtimeTextOutcome LiveClient::SendAvatarRealtimeText(const SendAvatarRealtimeTextRequest &request)
+{
+    auto outcome = MakeRequest(request, "SendAvatarRealtimeText");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        SendAvatarRealtimeTextResponse rsp = SendAvatarRealtimeTextResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return SendAvatarRealtimeTextOutcome(rsp);
+        else
+            return SendAvatarRealtimeTextOutcome(o.GetError());
+    }
+    else
+    {
+        return SendAvatarRealtimeTextOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::SendAvatarRealtimeTextAsync(const SendAvatarRealtimeTextRequest& request, const SendAvatarRealtimeTextAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const SendAvatarRealtimeTextRequest&;
+    using Resp = SendAvatarRealtimeTextResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "SendAvatarRealtimeText", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::SendAvatarRealtimeTextOutcomeCallable LiveClient::SendAvatarRealtimeTextCallable(const SendAvatarRealtimeTextRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<SendAvatarRealtimeTextOutcome>>();
+    SendAvatarRealtimeTextAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const SendAvatarRealtimeTextRequest&,
+        SendAvatarRealtimeTextOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::SendLiveCloudEffectOutcome LiveClient::SendLiveCloudEffect(const SendLiveCloudEffectRequest &request)
 {
     auto outcome = MakeRequest(request, "SendLiveCloudEffect");
@@ -13082,6 +13282,56 @@ LiveClient::StopAvatarEditingLiveOutcomeCallable LiveClient::StopAvatarEditingLi
         const LiveClient*,
         const StopAvatarEditingLiveRequest&,
         StopAvatarEditingLiveOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::StopAvatarRealtimeSessionOutcome LiveClient::StopAvatarRealtimeSession(const StopAvatarRealtimeSessionRequest &request)
+{
+    auto outcome = MakeRequest(request, "StopAvatarRealtimeSession");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        StopAvatarRealtimeSessionResponse rsp = StopAvatarRealtimeSessionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return StopAvatarRealtimeSessionOutcome(rsp);
+        else
+            return StopAvatarRealtimeSessionOutcome(o.GetError());
+    }
+    else
+    {
+        return StopAvatarRealtimeSessionOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::StopAvatarRealtimeSessionAsync(const StopAvatarRealtimeSessionRequest& request, const StopAvatarRealtimeSessionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const StopAvatarRealtimeSessionRequest&;
+    using Resp = StopAvatarRealtimeSessionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "StopAvatarRealtimeSession", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::StopAvatarRealtimeSessionOutcomeCallable LiveClient::StopAvatarRealtimeSessionCallable(const StopAvatarRealtimeSessionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<StopAvatarRealtimeSessionOutcome>>();
+    StopAvatarRealtimeSessionAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const StopAvatarRealtimeSessionRequest&,
+        StopAvatarRealtimeSessionOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -13582,6 +13832,56 @@ LiveClient::SwitchAvatarEditingSceneOutcomeCallable LiveClient::SwitchAvatarEdit
         const LiveClient*,
         const SwitchAvatarEditingSceneRequest&,
         SwitchAvatarEditingSceneOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::SwitchAvatarRealtimePromptOutcome LiveClient::SwitchAvatarRealtimePrompt(const SwitchAvatarRealtimePromptRequest &request)
+{
+    auto outcome = MakeRequest(request, "SwitchAvatarRealtimePrompt");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        SwitchAvatarRealtimePromptResponse rsp = SwitchAvatarRealtimePromptResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return SwitchAvatarRealtimePromptOutcome(rsp);
+        else
+            return SwitchAvatarRealtimePromptOutcome(o.GetError());
+    }
+    else
+    {
+        return SwitchAvatarRealtimePromptOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::SwitchAvatarRealtimePromptAsync(const SwitchAvatarRealtimePromptRequest& request, const SwitchAvatarRealtimePromptAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const SwitchAvatarRealtimePromptRequest&;
+    using Resp = SwitchAvatarRealtimePromptResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "SwitchAvatarRealtimePrompt", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::SwitchAvatarRealtimePromptOutcomeCallable LiveClient::SwitchAvatarRealtimePromptCallable(const SwitchAvatarRealtimePromptRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<SwitchAvatarRealtimePromptOutcome>>();
+    SwitchAvatarRealtimePromptAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const SwitchAvatarRealtimePromptRequest&,
+        SwitchAvatarRealtimePromptOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

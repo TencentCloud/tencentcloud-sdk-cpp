@@ -840,6 +840,56 @@ TokenhubClient::DescribeGlossaryEntriesOutcomeCallable TokenhubClient::DescribeG
     return prom->get_future();
 }
 
+TokenhubClient::DescribeModelCapabilityListOutcome TokenhubClient::DescribeModelCapabilityList(const DescribeModelCapabilityListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeModelCapabilityList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeModelCapabilityListResponse rsp = DescribeModelCapabilityListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeModelCapabilityListOutcome(rsp);
+        else
+            return DescribeModelCapabilityListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeModelCapabilityListOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeModelCapabilityListAsync(const DescribeModelCapabilityListRequest& request, const DescribeModelCapabilityListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeModelCapabilityListRequest&;
+    using Resp = DescribeModelCapabilityListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeModelCapabilityList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeModelCapabilityListOutcomeCallable TokenhubClient::DescribeModelCapabilityListCallable(const DescribeModelCapabilityListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeModelCapabilityListOutcome>>();
+    DescribeModelCapabilityListAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeModelCapabilityListRequest&,
+        DescribeModelCapabilityListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TokenhubClient::DescribeModelEndpointListOutcome TokenhubClient::DescribeModelEndpointList(const DescribeModelEndpointListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeModelEndpointList");

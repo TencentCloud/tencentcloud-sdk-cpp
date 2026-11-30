@@ -40,12 +40,14 @@ set(tokenhub_public_header_model
   include/tencentcloud/tokenhub/v20260322/model/DeleteEndpointResponse.h
   include/tencentcloud/tokenhub/v20260322/model/CreateTokenPlanTeamOrderAndBuyRequest.h
   include/tencentcloud/tokenhub/v20260322/model/CreateEndpointRequest.h
+  include/tencentcloud/tokenhub/v20260322/model/DescribeModelCapabilityListRequest.h
   include/tencentcloud/tokenhub/v20260322/model/DeleteTokenPlanApiKeyResponse.h
   include/tencentcloud/tokenhub/v20260322/model/EndpointCreateDetail.h
   include/tencentcloud/tokenhub/v20260322/model/GlossaryEntryItem.h
   include/tencentcloud/tokenhub/v20260322/model/QuotaCreateItem.h
   include/tencentcloud/tokenhub/v20260322/model/ModifyGlossaryEntriesResponse.h
   include/tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanResponse.h
+  include/tencentcloud/tokenhub/v20260322/model/DescribeModelCapabilityListResponse.h
   include/tencentcloud/tokenhub/v20260322/model/EndpointDetail.h
   include/tencentcloud/tokenhub/v20260322/model/DescribeModelListRequest.h
   include/tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanApiKeySecretResponse.h
@@ -120,6 +122,7 @@ set(tokenhub_public_header_model
   include/tencentcloud/tokenhub/v20260322/model/DeleteEndpointRequest.h
   include/tencentcloud/tokenhub/v20260322/model/RenewTokenPlanTeamOrderRequest.h
   include/tencentcloud/tokenhub/v20260322/model/ModelSiteRegion.h
+  include/tencentcloud/tokenhub/v20260322/model/ModelCapability.h
   include/tencentcloud/tokenhub/v20260322/model/DescribeApiKeyResponse.h
   include/tencentcloud/tokenhub/v20260322/model/ModifyApiKeyStatusResponse.h
   include/tencentcloud/tokenhub/v20260322/model/CreateTokenPlanTeamOrderAndBuyResponse.h
@@ -152,12 +155,14 @@ set(tokenhub_src
   src/v20260322/model/DeleteEndpointResponse.cpp
   src/v20260322/model/CreateTokenPlanTeamOrderAndBuyRequest.cpp
   src/v20260322/model/CreateEndpointRequest.cpp
+  src/v20260322/model/DescribeModelCapabilityListRequest.cpp
   src/v20260322/model/DeleteTokenPlanApiKeyResponse.cpp
   src/v20260322/model/EndpointCreateDetail.cpp
   src/v20260322/model/GlossaryEntryItem.cpp
   src/v20260322/model/QuotaCreateItem.cpp
   src/v20260322/model/ModifyGlossaryEntriesResponse.cpp
   src/v20260322/model/DescribeTokenPlanResponse.cpp
+  src/v20260322/model/DescribeModelCapabilityListResponse.cpp
   src/v20260322/model/EndpointDetail.cpp
   src/v20260322/model/DescribeModelListRequest.cpp
   src/v20260322/model/DescribeTokenPlanApiKeySecretResponse.cpp
@@ -232,6 +237,7 @@ set(tokenhub_src
   src/v20260322/model/DeleteEndpointRequest.cpp
   src/v20260322/model/RenewTokenPlanTeamOrderRequest.cpp
   src/v20260322/model/ModelSiteRegion.cpp
+  src/v20260322/model/ModelCapability.cpp
   src/v20260322/model/DescribeApiKeyResponse.cpp
   src/v20260322/model/ModifyApiKeyStatusResponse.cpp
   src/v20260322/model/CreateTokenPlanTeamOrderAndBuyResponse.cpp

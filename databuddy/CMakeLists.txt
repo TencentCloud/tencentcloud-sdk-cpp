@@ -489,6 +489,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/UpdateEntityPermissionRsp.h
   include/tencentcloud/databuddy/v20260715/model/AssetTagVote.h
   include/tencentcloud/databuddy/v20260715/model/Catalog.h
+  include/tencentcloud/databuddy/v20260715/model/AnalysisAgentHealth.h
   include/tencentcloud/databuddy/v20260715/model/GetTablesRsp.h
   include/tencentcloud/databuddy/v20260715/model/CreateModelResponse.h
   include/tencentcloud/databuddy/v20260715/model/CreateAnalysisSpaceResponse.h
@@ -1051,6 +1052,7 @@ set(databuddy_src
   src/v20260715/model/UpdateEntityPermissionRsp.cpp
   src/v20260715/model/AssetTagVote.cpp
   src/v20260715/model/Catalog.cpp
+  src/v20260715/model/AnalysisAgentHealth.cpp
   src/v20260715/model/GetTablesRsp.cpp
   src/v20260715/model/CreateModelResponse.cpp
   src/v20260715/model/CreateAnalysisSpaceResponse.cpp

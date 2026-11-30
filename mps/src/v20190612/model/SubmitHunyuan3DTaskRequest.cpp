@@ -23,6 +23,7 @@ using namespace TencentCloud::Mps::V20190612::Model;
 using namespace std;
 
 SubmitHunyuan3DTaskRequest::SubmitHunyuan3DTaskRequest() :
+    m_modelVersionHasBeenSet(false),
     m_promptHasBeenSet(false),
     m_imageUrlHasBeenSet(false),
     m_multiViewImagesHasBeenSet(false),
@@ -44,6 +45,14 @@ string SubmitHunyuan3DTaskRequest::ToJsonString() const
     d.SetObject();
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
+
+    if (m_modelVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ModelVersion";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_modelVersion.c_str(), allocator).Move(), allocator);
+    }
 
     if (m_promptHasBeenSet)
     {
@@ -156,6 +165,22 @@ string SubmitHunyuan3DTaskRequest::ToJsonString() const
     return buffer.GetString();
 }
 
+
+string SubmitHunyuan3DTaskRequest::GetModelVersion() const
+{
+    return m_modelVersion;
+}
+
+void SubmitHunyuan3DTaskRequest::SetModelVersion(const string& _modelVersion)
+{
+    m_modelVersion = _modelVersion;
+    m_modelVersionHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::ModelVersionHasBeenSet() const
+{
+    return m_modelVersionHasBeenSet;
+}
 
 string SubmitHunyuan3DTaskRequest::GetPrompt() const
 {

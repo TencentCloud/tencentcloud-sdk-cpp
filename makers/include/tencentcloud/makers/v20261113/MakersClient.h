@@ -25,10 +25,14 @@
 #include <tencentcloud/core/AsyncCallerContext.h>
 #include <tencentcloud/makers/v20261113/model/BlockProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/BlockProjectResponse.h>
+#include <tencentcloud/makers/v20261113/model/CancelDeploymentRequest.h>
+#include <tencentcloud/makers/v20261113/model/CancelDeploymentResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateDeploymentRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateDeploymentResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectResponse.h>
+#include <tencentcloud/makers/v20261113/model/CreateTenantTokenRequest.h>
+#include <tencentcloud/makers/v20261113/model/CreateTenantTokenResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateZoneCustomDomainRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateZoneCustomDomainResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectRequest.h>
@@ -37,6 +41,8 @@
 #include <tencentcloud/makers/v20261113/model/DeleteProjectCustomDomainsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectEnvsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectEnvsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeleteTokensRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeleteTokensResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeCosTempTokenRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeCosTempTokenResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeDeploymentLogRequest.h>
@@ -57,6 +63,8 @@
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvResponse.h>
+#include <tencentcloud/makers/v20261113/model/RevertDeploymentRequest.h>
+#include <tencentcloud/makers/v20261113/model/RevertDeploymentResponse.h>
 
 
 namespace TencentCloud
@@ -74,12 +82,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::BlockProjectResponse> BlockProjectOutcome;
                 typedef std::future<BlockProjectOutcome> BlockProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::BlockProjectRequest&, BlockProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BlockProjectAsyncHandler;
+                typedef Outcome<Core::Error, Model::CancelDeploymentResponse> CancelDeploymentOutcome;
+                typedef std::future<CancelDeploymentOutcome> CancelDeploymentOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::CancelDeploymentRequest&, CancelDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CancelDeploymentAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateDeploymentResponse> CreateDeploymentOutcome;
                 typedef std::future<CreateDeploymentOutcome> CreateDeploymentOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateDeploymentRequest&, CreateDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateDeploymentAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateProjectResponse> CreateProjectOutcome;
                 typedef std::future<CreateProjectOutcome> CreateProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateProjectRequest&, CreateProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateProjectAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateTenantTokenResponse> CreateTenantTokenOutcome;
+                typedef std::future<CreateTenantTokenOutcome> CreateTenantTokenOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::CreateTenantTokenRequest&, CreateTenantTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateTenantTokenAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateZoneCustomDomainResponse> CreateZoneCustomDomainOutcome;
                 typedef std::future<CreateZoneCustomDomainOutcome> CreateZoneCustomDomainOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateZoneCustomDomainRequest&, CreateZoneCustomDomainOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateZoneCustomDomainAsyncHandler;
@@ -92,6 +106,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteProjectEnvsResponse> DeleteProjectEnvsOutcome;
                 typedef std::future<DeleteProjectEnvsOutcome> DeleteProjectEnvsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteProjectEnvsRequest&, DeleteProjectEnvsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteProjectEnvsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteTokensResponse> DeleteTokensOutcome;
+                typedef std::future<DeleteTokensOutcome> DeleteTokensOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeleteTokensRequest&, DeleteTokensOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteTokensAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCosTempTokenResponse> DescribeCosTempTokenOutcome;
                 typedef std::future<DescribeCosTempTokenOutcome> DescribeCosTempTokenOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeCosTempTokenRequest&, DescribeCosTempTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCosTempTokenAsyncHandler;
@@ -122,6 +139,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyZoneCustomDomainEnvResponse> ModifyZoneCustomDomainEnvOutcome;
                 typedef std::future<ModifyZoneCustomDomainEnvOutcome> ModifyZoneCustomDomainEnvOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyZoneCustomDomainEnvRequest&, ModifyZoneCustomDomainEnvOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyZoneCustomDomainEnvAsyncHandler;
+                typedef Outcome<Core::Error, Model::RevertDeploymentResponse> RevertDeploymentOutcome;
+                typedef std::future<RevertDeploymentOutcome> RevertDeploymentOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::RevertDeploymentRequest&, RevertDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RevertDeploymentAsyncHandler;
 
 
 
@@ -133,6 +153,15 @@ namespace TencentCloud
                 BlockProjectOutcome BlockProject(const Model::BlockProjectRequest &request);
                 void BlockProjectAsync(const Model::BlockProjectRequest& request, const BlockProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 BlockProjectOutcomeCallable BlockProjectCallable(const Model::BlockProjectRequest& request);
+
+                /**
+                 *取消 Pending 或 Process 状态的部署。
+                 * @param req CancelDeploymentRequest
+                 * @return CancelDeploymentOutcome
+                 */
+                CancelDeploymentOutcome CancelDeployment(const Model::CancelDeploymentRequest &request);
+                void CancelDeploymentAsync(const Model::CancelDeploymentRequest& request, const CancelDeploymentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CancelDeploymentOutcomeCallable CancelDeploymentCallable(const Model::CancelDeploymentRequest& request);
 
                 /**
                  *创建部署。上传制品时 ViaMeta 和 Provider 传 Upload，TempBucketPath 传已上传对象的路径。
@@ -151,6 +180,15 @@ namespace TencentCloud
                 CreateProjectOutcome CreateProject(const Model::CreateProjectRequest &request);
                 void CreateProjectAsync(const Model::CreateProjectRequest& request, const CreateProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateProjectOutcomeCallable CreateProjectCallable(const Model::CreateProjectRequest& request);
+
+                /**
+                 *为租户签发子 API Token（Type 为 tenant）。子 Token 只能访问 TenantId 相同的项目。同一租户只有一个子 Token，再次签发会按新的 Expired 续期并返回同一个 Token。可用 DeleteTokens 接口按 TenantId 删除。
+                 * @param req CreateTenantTokenRequest
+                 * @return CreateTenantTokenOutcome
+                 */
+                CreateTenantTokenOutcome CreateTenantToken(const Model::CreateTenantTokenRequest &request);
+                void CreateTenantTokenAsync(const Model::CreateTenantTokenRequest& request, const CreateTenantTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateTenantTokenOutcomeCallable CreateTenantTokenCallable(const Model::CreateTenantTokenRequest& request);
 
                 /**
                  *把一个自定义域名绑到项目的指定环境。
@@ -187,6 +225,15 @@ namespace TencentCloud
                 DeleteProjectEnvsOutcome DeleteProjectEnvs(const Model::DeleteProjectEnvsRequest &request);
                 void DeleteProjectEnvsAsync(const Model::DeleteProjectEnvsRequest& request, const DeleteProjectEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteProjectEnvsOutcomeCallable DeleteProjectEnvsCallable(const Model::DeleteProjectEnvsRequest& request);
+
+                /**
+                 *按 TokenId 删除 API Token，或按 TenantId 作废该租户下的全部子 Token。TokenIds、TenantId 至少传一个。没有匹配的 Token 时返回 FailedOperation。
+                 * @param req DeleteTokensRequest
+                 * @return DeleteTokensOutcome
+                 */
+                DeleteTokensOutcome DeleteTokens(const Model::DeleteTokensRequest &request);
+                void DeleteTokensAsync(const Model::DeleteTokensRequest& request, const DeleteTokensAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteTokensOutcomeCallable DeleteTokensCallable(const Model::DeleteTokensRequest& request);
 
                 /**
                  *获取上传制品用的 COS 桶、地域、目标路径和临时密钥。
@@ -277,6 +324,15 @@ namespace TencentCloud
                 ModifyZoneCustomDomainEnvOutcome ModifyZoneCustomDomainEnv(const Model::ModifyZoneCustomDomainEnvRequest &request);
                 void ModifyZoneCustomDomainEnvAsync(const Model::ModifyZoneCustomDomainEnvRequest& request, const ModifyZoneCustomDomainEnvAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyZoneCustomDomainEnvOutcomeCallable ModifyZoneCustomDomainEnvCallable(const Model::ModifyZoneCustomDomainEnvRequest& request);
+
+                /**
+                 *把生产环境切到指定的历史部署：预设域名和 Production 自定义域名指向它，并设为当前生产版本。只能切到 Env 为 Production 且 Status 为 Success 的部署，否则返回 ResourceNotFound。
+                 * @param req RevertDeploymentRequest
+                 * @return RevertDeploymentOutcome
+                 */
+                RevertDeploymentOutcome RevertDeployment(const Model::RevertDeploymentRequest &request);
+                void RevertDeploymentAsync(const Model::RevertDeploymentRequest& request, const RevertDeploymentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                RevertDeploymentOutcomeCallable RevertDeploymentCallable(const Model::RevertDeploymentRequest& request);
 
             };
         }

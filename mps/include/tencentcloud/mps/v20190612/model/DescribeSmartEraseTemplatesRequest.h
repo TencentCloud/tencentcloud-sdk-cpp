@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取智能擦除模板唯一标识过滤条件，数组长度限制：100。
-                     * @return Definitions 智能擦除模板唯一标识过滤条件，数组长度限制：100。
+                     * 获取<p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
+                     * @return Definitions <p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
                      * 
                      */
                     std::vector<int64_t> GetDefinitions() const;
 
                     /**
-                     * 设置智能擦除模板唯一标识过滤条件，数组长度限制：100。
-                     * @param _definitions 智能擦除模板唯一标识过滤条件，数组长度限制：100。
+                     * 设置<p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
+                     * @param _definitions <p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
                      * 
                      */
                     void SetDefinitions(const std::vector<int64_t>& _definitions);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DefinitionsHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移量，默认值：0。
-                     * @return Offset 分页偏移量，默认值：0。
+                     * 获取<p>分页偏移量，默认值：0。</p>
+                     * @return Offset <p>分页偏移量，默认值：0。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移量，默认值：0。
-                     * @param _offset 分页偏移量，默认值：0。
+                     * 设置<p>分页偏移量，默认值：0。</p>
+                     * @param _offset <p>分页偏移量，默认值：0。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取返回记录条数，默认值：10，最大值：100。
-                     * @return Limit 返回记录条数，默认值：10，最大值：100。
+                     * 获取<p>返回记录条数，默认值：10，最大值：100。</p>
+                     * @return Limit <p>返回记录条数，默认值：10，最大值：100。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置返回记录条数，默认值：10，最大值：100。
-                     * @param _limit 返回记录条数，默认值：10，最大值：100。
+                     * 设置<p>返回记录条数，默认值：10，最大值：100。</p>
+                     * @param _limit <p>返回记录条数，默认值：10，最大值：100。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -106,23 +106,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
-                     * @return Type 模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
+                     * 获取<p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
+                     * @return Type <p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
-                     * @param _type 模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
+                     * 设置<p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
+                     * @param _type <p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -135,27 +127,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
-                     * @return EraseType 智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
+                     * 获取<p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
+                     * @return EraseType <p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
                      * 
                      */
                     std::string GetEraseType() const;
 
                     /**
-                     * 设置智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
-                     * @param _eraseType 智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
+                     * 设置<p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
+                     * @param _eraseType <p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
                      * 
                      */
                     void SetEraseType(const std::string& _eraseType);
@@ -168,15 +148,15 @@ namespace TencentCloud
                     bool EraseTypeHasBeenSet() const;
 
                     /**
-                     * 获取智能擦除模板名过滤条件，长度限制：64 个字符。
-                     * @return Name 智能擦除模板名过滤条件，长度限制：64 个字符。
+                     * 获取<p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
+                     * @return Name <p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置智能擦除模板名过滤条件，长度限制：64 个字符。
-                     * @param _name 智能擦除模板名过滤条件，长度限制：64 个字符。
+                     * 设置<p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
+                     * @param _name <p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -191,42 +171,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 智能擦除模板唯一标识过滤条件，数组长度限制：100。
+                     * <p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
                      */
                     std::vector<int64_t> m_definitions;
                     bool m_definitionsHasBeenSet;
 
                     /**
-                     * 分页偏移量，默认值：0。
+                     * <p>分页偏移量，默认值：0。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 返回记录条数，默认值：10，最大值：100。
+                     * <p>返回记录条数，默认值：10，最大值：100。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
+                     * <p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
+                     * <p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
                      */
                     std::string m_eraseType;
                     bool m_eraseTypeHasBeenSet;
 
                     /**
-                     * 智能擦除模板名过滤条件，长度限制：64 个字符。
+                     * <p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

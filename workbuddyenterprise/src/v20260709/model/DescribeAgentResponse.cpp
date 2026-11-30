@@ -34,7 +34,10 @@ DescribeAgentResponse::DescribeAgentResponse() :
     m_activeSessionCountHasBeenSet(false),
     m_routingSetHasBeenSet(false),
     m_a2AConfigHasBeenSet(false),
-    m_accountIdHasBeenSet(false)
+    m_accountIdHasBeenSet(false),
+    m_creatorUinHasBeenSet(false),
+    m_memoryEnabledHasBeenSet(false),
+    m_memoryEvolutionEnabledHasBeenSet(false)
 {
 }
 
@@ -199,6 +202,36 @@ CoreInternalOutcome DescribeAgentResponse::Deserialize(const string &payload)
         m_accountIdHasBeenSet = true;
     }
 
+    if (rsp.HasMember("CreatorUin") && !rsp["CreatorUin"].IsNull())
+    {
+        if (!rsp["CreatorUin"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CreatorUin` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_creatorUin = string(rsp["CreatorUin"].GetString());
+        m_creatorUinHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("MemoryEnabled") && !rsp["MemoryEnabled"].IsNull())
+    {
+        if (!rsp["MemoryEnabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `MemoryEnabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_memoryEnabled = rsp["MemoryEnabled"].GetBool();
+        m_memoryEnabledHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("MemoryEvolutionEnabled") && !rsp["MemoryEvolutionEnabled"].IsNull())
+    {
+        if (!rsp["MemoryEvolutionEnabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `MemoryEvolutionEnabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_memoryEvolutionEnabled = rsp["MemoryEvolutionEnabled"].GetBool();
+        m_memoryEvolutionEnabledHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -303,6 +336,30 @@ string DescribeAgentResponse::ToJsonString() const
         string key = "AccountId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_accountId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_creatorUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreatorUin";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_creatorUin.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_memoryEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemoryEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_memoryEnabled, allocator);
+    }
+
+    if (m_memoryEvolutionEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemoryEvolutionEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_memoryEvolutionEnabled, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -425,6 +482,36 @@ string DescribeAgentResponse::GetAccountId() const
 bool DescribeAgentResponse::AccountIdHasBeenSet() const
 {
     return m_accountIdHasBeenSet;
+}
+
+string DescribeAgentResponse::GetCreatorUin() const
+{
+    return m_creatorUin;
+}
+
+bool DescribeAgentResponse::CreatorUinHasBeenSet() const
+{
+    return m_creatorUinHasBeenSet;
+}
+
+bool DescribeAgentResponse::GetMemoryEnabled() const
+{
+    return m_memoryEnabled;
+}
+
+bool DescribeAgentResponse::MemoryEnabledHasBeenSet() const
+{
+    return m_memoryEnabledHasBeenSet;
+}
+
+bool DescribeAgentResponse::GetMemoryEvolutionEnabled() const
+{
+    return m_memoryEvolutionEnabled;
+}
+
+bool DescribeAgentResponse::MemoryEvolutionEnabledHasBeenSet() const
+{
+    return m_memoryEvolutionEnabledHasBeenSet;
 }
 
 

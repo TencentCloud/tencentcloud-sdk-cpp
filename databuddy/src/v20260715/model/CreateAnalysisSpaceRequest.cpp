@@ -33,7 +33,9 @@ CreateAnalysisSpaceRequest::CreateAnalysisSpaceRequest() :
     m_clusterTypeHasBeenSet(false),
     m_homepageImageHasBeenSet(false),
     m_welcomeMessageHasBeenSet(false),
-    m_avatarHasBeenSet(false)
+    m_avatarHasBeenSet(false),
+    m_asyncPrepareHasBeenSet(false),
+    m_reportStyleHasBeenSet(false)
 {
 }
 
@@ -142,6 +144,22 @@ string CreateAnalysisSpaceRequest::ToJsonString() const
         string key = "Avatar";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_avatar.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_asyncPrepareHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AsyncPrepare";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_asyncPrepare, allocator);
+    }
+
+    if (m_reportStyleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReportStyle";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_reportStyle.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -326,6 +344,38 @@ void CreateAnalysisSpaceRequest::SetAvatar(const string& _avatar)
 bool CreateAnalysisSpaceRequest::AvatarHasBeenSet() const
 {
     return m_avatarHasBeenSet;
+}
+
+bool CreateAnalysisSpaceRequest::GetAsyncPrepare() const
+{
+    return m_asyncPrepare;
+}
+
+void CreateAnalysisSpaceRequest::SetAsyncPrepare(const bool& _asyncPrepare)
+{
+    m_asyncPrepare = _asyncPrepare;
+    m_asyncPrepareHasBeenSet = true;
+}
+
+bool CreateAnalysisSpaceRequest::AsyncPrepareHasBeenSet() const
+{
+    return m_asyncPrepareHasBeenSet;
+}
+
+string CreateAnalysisSpaceRequest::GetReportStyle() const
+{
+    return m_reportStyle;
+}
+
+void CreateAnalysisSpaceRequest::SetReportStyle(const string& _reportStyle)
+{
+    m_reportStyle = _reportStyle;
+    m_reportStyleHasBeenSet = true;
+}
+
+bool CreateAnalysisSpaceRequest::ReportStyleHasBeenSet() const
+{
+    return m_reportStyleHasBeenSet;
 }
 
 

@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取查询数量限制
-                     * @return Limit 查询数量限制
+                     * 获取<p>查询数量限制</p>
+                     * @return Limit <p>查询数量限制</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置查询数量限制
-                     * @param _limit 查询数量限制
+                     * 设置<p>查询数量限制</p>
+                     * @param _limit <p>查询数量限制</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取查询偏移位置
-                     * @return Offset 查询偏移位置
+                     * 获取<p>查询偏移位置</p>
+                     * @return Offset <p>查询偏移位置</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置查询偏移位置
-                     * @param _offset 查询偏移位置
+                     * 设置<p>查询偏移位置</p>
+                     * @param _offset <p>查询偏移位置</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取排序采用升序还是降序 升:asc 降 desc
-                     * @return Order 排序采用升序还是降序 升:asc 降 desc
+                     * 获取<p>排序采用升序还是降序 升:asc 降 desc</p>
+                     * @return Order <p>排序采用升序还是降序 升:asc 降 desc</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置排序采用升序还是降序 升:asc 降 desc
-                     * @param _order 排序采用升序还是降序 升:asc 降 desc
+                     * 设置<p>排序采用升序还是降序 升:asc 降 desc</p>
+                     * @param _order <p>排序采用升序还是降序 升:asc 降 desc</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取需排序的字段
-                     * @return By 需排序的字段
+                     * 获取<p>需排序的字段</p>
+                     * @return By <p>需排序的字段</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置需排序的字段
-                     * @param _by 需排序的字段
+                     * 设置<p>需排序的字段</p>
+                     * @param _by <p>需排序的字段</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ByHasBeenSet() const;
 
                     /**
-                     * 获取过滤的列及内容
-                     * @return Filters 过滤的列及内容
+                     * 获取<p>过滤的列及内容</p>
+                     * @return Filters <p>过滤的列及内容</p>
                      * 
                      */
                     std::vector<WhereFilter> GetFilters() const;
 
                     /**
-                     * 设置过滤的列及内容
-                     * @param _filters 过滤的列及内容
+                     * 设置<p>过滤的列及内容</p>
+                     * @param _filters <p>过滤的列及内容</p>
                      * 
                      */
                     void SetFilters(const std::vector<WhereFilter>& _filters);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取可填无， 日志使用查询时间
-                     * @return StartTime 可填无， 日志使用查询时间
+                     * 获取<p>可填无， 日志使用查询时间</p>
+                     * @return StartTime <p>可填无， 日志使用查询时间</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置可填无， 日志使用查询时间
-                     * @param _startTime 可填无， 日志使用查询时间
+                     * 设置<p>可填无， 日志使用查询时间</p>
+                     * @param _startTime <p>可填无， 日志使用查询时间</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取可填无， 日志使用查询时间
-                     * @return EndTime 可填无， 日志使用查询时间
+                     * 获取<p>可填无， 日志使用查询时间</p>
+                     * @return EndTime <p>可填无， 日志使用查询时间</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置可填无， 日志使用查询时间
-                     * @param _endTime 可填无， 日志使用查询时间
+                     * 设置<p>可填无， 日志使用查询时间</p>
+                     * @param _endTime <p>可填无， 日志使用查询时间</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -197,43 +197,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 查询数量限制
+                     * <p>查询数量限制</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 查询偏移位置
+                     * <p>查询偏移位置</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 排序采用升序还是降序 升:asc 降 desc
+                     * <p>排序采用升序还是降序 升:asc 降 desc</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * 需排序的字段
+                     * <p>需排序的字段</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;
 
                     /**
-                     * 过滤的列及内容
+                     * <p>过滤的列及内容</p>
                      */
                     std::vector<WhereFilter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 可填无， 日志使用查询时间
+                     * <p>可填无， 日志使用查询时间</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * 可填无， 日志使用查询时间
+                     * <p>可填无， 日志使用查询时间</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;

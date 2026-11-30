@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取文字阴影配置开关，0关闭，1开启，默认0
-                     * @return SubtitleShadowConfigSwitch 文字阴影配置开关，0关闭，1开启，默认0
+                     * 获取<p>文字阴影配置开关，0关闭，1开启，默认0</p>
+                     * @return SubtitleShadowConfigSwitch <p>文字阴影配置开关，0关闭，1开启，默认0</p>
                      * 
                      */
                     int64_t GetSubtitleShadowConfigSwitch() const;
 
                     /**
-                     * 设置文字阴影配置开关，0关闭，1开启，默认0
-                     * @param _subtitleShadowConfigSwitch 文字阴影配置开关，0关闭，1开启，默认0
+                     * 设置<p>文字阴影配置开关，0关闭，1开启，默认0</p>
+                     * @param _subtitleShadowConfigSwitch <p>文字阴影配置开关，0关闭，1开启，默认0</p>
                      * 
                      */
                     void SetSubtitleShadowConfigSwitch(const int64_t& _subtitleShadowConfigSwitch);
@@ -68,19 +68,15 @@ namespace TencentCloud
                     bool SubtitleShadowConfigSwitchHasBeenSet() const;
 
                     /**
-                     * 获取阴影宽度，默认单位像素，底层默认值为0，无阴影
-
-                     * @return ShadowWidth 阴影宽度，默认单位像素，底层默认值为0，无阴影
-
+                     * 获取<p>阴影宽度，默认单位像素，底层默认值为0，无阴影</p>
+                     * @return ShadowWidth <p>阴影宽度，默认单位像素，底层默认值为0，无阴影</p>
                      * 
                      */
                     double GetShadowWidth() const;
 
                     /**
-                     * 设置阴影宽度，默认单位像素，底层默认值为0，无阴影
-
-                     * @param _shadowWidth 阴影宽度，默认单位像素，底层默认值为0，无阴影
-
+                     * 设置<p>阴影宽度，默认单位像素，底层默认值为0，无阴影</p>
+                     * @param _shadowWidth <p>阴影宽度，默认单位像素，底层默认值为0，无阴影</p>
                      * 
                      */
                     void SetShadowWidth(const double& _shadowWidth);
@@ -93,19 +89,15 @@ namespace TencentCloud
                     bool ShadowWidthHasBeenSet() const;
 
                     /**
-                     * 获取阴影宽度单位， 0 像素，1百分比，默认为0，像素
-
-                     * @return ShadowWidthUnit 阴影宽度单位， 0 像素，1百分比，默认为0，像素
-
+                     * 获取<p>阴影宽度单位， 0 像素，1百分比，默认为0，像素</p>
+                     * @return ShadowWidthUnit <p>阴影宽度单位， 0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     int64_t GetShadowWidthUnit() const;
 
                     /**
-                     * 设置阴影宽度单位， 0 像素，1百分比，默认为0，像素
-
-                     * @param _shadowWidthUnit 阴影宽度单位， 0 像素，1百分比，默认为0，像素
-
+                     * 设置<p>阴影宽度单位， 0 像素，1百分比，默认为0，像素</p>
+                     * @param _shadowWidthUnit <p>阴影宽度单位， 0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     void SetShadowWidthUnit(const int64_t& _shadowWidthUnit);
@@ -118,19 +110,15 @@ namespace TencentCloud
                     bool ShadowWidthUnitHasBeenSet() const;
 
                     /**
-                     * 获取阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）
-
-                     * @return ShadowColor 阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）
-
+                     * 获取<p>阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）</p>
+                     * @return ShadowColor <p>阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）</p>
                      * 
                      */
                     std::string GetShadowColor() const;
 
                     /**
-                     * 设置阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）
-
-                     * @param _shadowColor 阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）
-
+                     * 设置<p>阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）</p>
+                     * @param _shadowColor <p>阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）</p>
                      * 
                      */
                     void SetShadowColor(const std::string& _shadowColor);
@@ -143,19 +131,15 @@ namespace TencentCloud
                     bool ShadowColorHasBeenSet() const;
 
                     /**
-                     * 获取阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）
-
-                     * @return ShadowAlpha 阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）
-
+                     * 获取<p>阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）</p>
+                     * @return ShadowAlpha <p>阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）</p>
                      * 
                      */
                     double GetShadowAlpha() const;
 
                     /**
-                     * 设置阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）
-
-                     * @param _shadowAlpha 阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）
-
+                     * 设置<p>阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）</p>
+                     * @param _shadowAlpha <p>阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）</p>
                      * 
                      */
                     void SetShadowAlpha(const double& _shadowAlpha);
@@ -170,35 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 文字阴影配置开关，0关闭，1开启，默认0
+                     * <p>文字阴影配置开关，0关闭，1开启，默认0</p>
                      */
                     int64_t m_subtitleShadowConfigSwitch;
                     bool m_subtitleShadowConfigSwitchHasBeenSet;
 
                     /**
-                     * 阴影宽度，默认单位像素，底层默认值为0，无阴影
-
+                     * <p>阴影宽度，默认单位像素，底层默认值为0，无阴影</p>
                      */
                     double m_shadowWidth;
                     bool m_shadowWidthHasBeenSet;
 
                     /**
-                     * 阴影宽度单位， 0 像素，1百分比，默认为0，像素
-
+                     * <p>阴影宽度单位， 0 像素，1百分比，默认为0，像素</p>
                      */
                     int64_t m_shadowWidthUnit;
                     bool m_shadowWidthUnitHasBeenSet;
 
                     /**
-                     * 阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）
-
+                     * <p>阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）</p>
                      */
                     std::string m_shadowColor;
                     bool m_shadowColorHasBeenSet;
 
                     /**
-                     * 阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）
-
+                     * <p>阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）</p>
                      */
                     double m_shadowAlpha;
                     bool m_shadowAlphaHasBeenSet;

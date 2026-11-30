@@ -25,6 +25,8 @@
 #include <tencentcloud/core/AsyncCallerContext.h>
 #include <tencentcloud/cfs/v20190719/model/ApplyPathLifecyclePolicyRequest.h>
 #include <tencentcloud/cfs/v20190719/model/ApplyPathLifecyclePolicyResponse.h>
+#include <tencentcloud/cfs/v20190719/model/BindAccessCertRequest.h>
+#include <tencentcloud/cfs/v20190719/model/BindAccessCertResponse.h>
 #include <tencentcloud/cfs/v20190719/model/BindAutoSnapshotPolicyRequest.h>
 #include <tencentcloud/cfs/v20190719/model/BindAutoSnapshotPolicyResponse.h>
 #include <tencentcloud/cfs/v20190719/model/CreateAccessCertRequest.h>
@@ -53,6 +55,8 @@
 #include <tencentcloud/cfs/v20190719/model/CreateLifecyclePolicyDownloadTaskResponse.h>
 #include <tencentcloud/cfs/v20190719/model/CreateMigrationTaskRequest.h>
 #include <tencentcloud/cfs/v20190719/model/CreateMigrationTaskResponse.h>
+#include <tencentcloud/cfs/v20190719/model/DeleteAccessCertRequest.h>
+#include <tencentcloud/cfs/v20190719/model/DeleteAccessCertResponse.h>
 #include <tencentcloud/cfs/v20190719/model/DeleteAutoDeletePolicyRequest.h>
 #include <tencentcloud/cfs/v20190719/model/DeleteAutoDeletePolicyResponse.h>
 #include <tencentcloud/cfs/v20190719/model/DeleteAutoSnapshotPolicyRequest.h>
@@ -75,6 +79,8 @@
 #include <tencentcloud/cfs/v20190719/model/DeleteMigrationTaskResponse.h>
 #include <tencentcloud/cfs/v20190719/model/DeleteUserQuotaRequest.h>
 #include <tencentcloud/cfs/v20190719/model/DeleteUserQuotaResponse.h>
+#include <tencentcloud/cfs/v20190719/model/DescribeAccessCertsRequest.h>
+#include <tencentcloud/cfs/v20190719/model/DescribeAccessCertsResponse.h>
 #include <tencentcloud/cfs/v20190719/model/DescribeAutoDeletePoliciesRequest.h>
 #include <tencentcloud/cfs/v20190719/model/DescribeAutoDeletePoliciesResponse.h>
 #include <tencentcloud/cfs/v20190719/model/DescribeAutoSnapshotPoliciesRequest.h>
@@ -117,6 +123,8 @@
 #include <tencentcloud/cfs/v20190719/model/DescribeUserQuotaResponse.h>
 #include <tencentcloud/cfs/v20190719/model/DoDirectoryOperationRequest.h>
 #include <tencentcloud/cfs/v20190719/model/DoDirectoryOperationResponse.h>
+#include <tencentcloud/cfs/v20190719/model/DownloadAccessCertRequest.h>
+#include <tencentcloud/cfs/v20190719/model/DownloadAccessCertResponse.h>
 #include <tencentcloud/cfs/v20190719/model/ModifyAutoDeletePolicyRequest.h>
 #include <tencentcloud/cfs/v20190719/model/ModifyAutoDeletePolicyResponse.h>
 #include <tencentcloud/cfs/v20190719/model/ModifyDataFlowRequest.h>
@@ -141,8 +149,12 @@
 #include <tencentcloud/cfs/v20190719/model/StopLifecycleDataTaskResponse.h>
 #include <tencentcloud/cfs/v20190719/model/StopMigrationTaskRequest.h>
 #include <tencentcloud/cfs/v20190719/model/StopMigrationTaskResponse.h>
+#include <tencentcloud/cfs/v20190719/model/UnbindAccessCertRequest.h>
+#include <tencentcloud/cfs/v20190719/model/UnbindAccessCertResponse.h>
 #include <tencentcloud/cfs/v20190719/model/UnbindAutoSnapshotPolicyRequest.h>
 #include <tencentcloud/cfs/v20190719/model/UnbindAutoSnapshotPolicyResponse.h>
+#include <tencentcloud/cfs/v20190719/model/UpdateAccessCertRequest.h>
+#include <tencentcloud/cfs/v20190719/model/UpdateAccessCertResponse.h>
 #include <tencentcloud/cfs/v20190719/model/UpdateAutoSnapshotPolicyRequest.h>
 #include <tencentcloud/cfs/v20190719/model/UpdateAutoSnapshotPolicyResponse.h>
 #include <tencentcloud/cfs/v20190719/model/UpdateCfsFileSystemNameRequest.h>
@@ -176,6 +188,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ApplyPathLifecyclePolicyResponse> ApplyPathLifecyclePolicyOutcome;
                 typedef std::future<ApplyPathLifecyclePolicyOutcome> ApplyPathLifecyclePolicyOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::ApplyPathLifecyclePolicyRequest&, ApplyPathLifecyclePolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ApplyPathLifecyclePolicyAsyncHandler;
+                typedef Outcome<Core::Error, Model::BindAccessCertResponse> BindAccessCertOutcome;
+                typedef std::future<BindAccessCertOutcome> BindAccessCertOutcomeCallable;
+                typedef std::function<void(const CfsClient*, const Model::BindAccessCertRequest&, BindAccessCertOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BindAccessCertAsyncHandler;
                 typedef Outcome<Core::Error, Model::BindAutoSnapshotPolicyResponse> BindAutoSnapshotPolicyOutcome;
                 typedef std::future<BindAutoSnapshotPolicyOutcome> BindAutoSnapshotPolicyOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::BindAutoSnapshotPolicyRequest&, BindAutoSnapshotPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BindAutoSnapshotPolicyAsyncHandler;
@@ -218,6 +233,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateMigrationTaskResponse> CreateMigrationTaskOutcome;
                 typedef std::future<CreateMigrationTaskOutcome> CreateMigrationTaskOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::CreateMigrationTaskRequest&, CreateMigrationTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateMigrationTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteAccessCertResponse> DeleteAccessCertOutcome;
+                typedef std::future<DeleteAccessCertOutcome> DeleteAccessCertOutcomeCallable;
+                typedef std::function<void(const CfsClient*, const Model::DeleteAccessCertRequest&, DeleteAccessCertOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAccessCertAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteAutoDeletePolicyResponse> DeleteAutoDeletePolicyOutcome;
                 typedef std::future<DeleteAutoDeletePolicyOutcome> DeleteAutoDeletePolicyOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::DeleteAutoDeletePolicyRequest&, DeleteAutoDeletePolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAutoDeletePolicyAsyncHandler;
@@ -251,6 +269,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteUserQuotaResponse> DeleteUserQuotaOutcome;
                 typedef std::future<DeleteUserQuotaOutcome> DeleteUserQuotaOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::DeleteUserQuotaRequest&, DeleteUserQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteUserQuotaAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAccessCertsResponse> DescribeAccessCertsOutcome;
+                typedef std::future<DescribeAccessCertsOutcome> DescribeAccessCertsOutcomeCallable;
+                typedef std::function<void(const CfsClient*, const Model::DescribeAccessCertsRequest&, DescribeAccessCertsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAccessCertsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAutoDeletePoliciesResponse> DescribeAutoDeletePoliciesOutcome;
                 typedef std::future<DescribeAutoDeletePoliciesOutcome> DescribeAutoDeletePoliciesOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::DescribeAutoDeletePoliciesRequest&, DescribeAutoDeletePoliciesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAutoDeletePoliciesAsyncHandler;
@@ -314,6 +335,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DoDirectoryOperationResponse> DoDirectoryOperationOutcome;
                 typedef std::future<DoDirectoryOperationOutcome> DoDirectoryOperationOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::DoDirectoryOperationRequest&, DoDirectoryOperationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DoDirectoryOperationAsyncHandler;
+                typedef Outcome<Core::Error, Model::DownloadAccessCertResponse> DownloadAccessCertOutcome;
+                typedef std::future<DownloadAccessCertOutcome> DownloadAccessCertOutcomeCallable;
+                typedef std::function<void(const CfsClient*, const Model::DownloadAccessCertRequest&, DownloadAccessCertOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DownloadAccessCertAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAutoDeletePolicyResponse> ModifyAutoDeletePolicyOutcome;
                 typedef std::future<ModifyAutoDeletePolicyOutcome> ModifyAutoDeletePolicyOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::ModifyAutoDeletePolicyRequest&, ModifyAutoDeletePolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAutoDeletePolicyAsyncHandler;
@@ -350,9 +374,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::StopMigrationTaskResponse> StopMigrationTaskOutcome;
                 typedef std::future<StopMigrationTaskOutcome> StopMigrationTaskOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::StopMigrationTaskRequest&, StopMigrationTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StopMigrationTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::UnbindAccessCertResponse> UnbindAccessCertOutcome;
+                typedef std::future<UnbindAccessCertOutcome> UnbindAccessCertOutcomeCallable;
+                typedef std::function<void(const CfsClient*, const Model::UnbindAccessCertRequest&, UnbindAccessCertOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindAccessCertAsyncHandler;
                 typedef Outcome<Core::Error, Model::UnbindAutoSnapshotPolicyResponse> UnbindAutoSnapshotPolicyOutcome;
                 typedef std::future<UnbindAutoSnapshotPolicyOutcome> UnbindAutoSnapshotPolicyOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::UnbindAutoSnapshotPolicyRequest&, UnbindAutoSnapshotPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindAutoSnapshotPolicyAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateAccessCertResponse> UpdateAccessCertOutcome;
+                typedef std::future<UpdateAccessCertOutcome> UpdateAccessCertOutcomeCallable;
+                typedef std::function<void(const CfsClient*, const Model::UpdateAccessCertRequest&, UpdateAccessCertOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateAccessCertAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateAutoSnapshotPolicyResponse> UpdateAutoSnapshotPolicyOutcome;
                 typedef std::future<UpdateAutoSnapshotPolicyOutcome> UpdateAutoSnapshotPolicyOutcomeCallable;
                 typedef std::function<void(const CfsClient*, const Model::UpdateAutoSnapshotPolicyRequest&, UpdateAutoSnapshotPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateAutoSnapshotPolicyAsyncHandler;
@@ -388,6 +418,15 @@ namespace TencentCloud
                 ApplyPathLifecyclePolicyOutcome ApplyPathLifecyclePolicy(const Model::ApplyPathLifecyclePolicyRequest &request);
                 void ApplyPathLifecyclePolicyAsync(const Model::ApplyPathLifecyclePolicyRequest& request, const ApplyPathLifecyclePolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ApplyPathLifecyclePolicyOutcomeCallable ApplyPathLifecyclePolicyCallable(const Model::ApplyPathLifecyclePolicyRequest& request);
+
+                /**
+                 *绑定访问凭证
+                 * @param req BindAccessCertRequest
+                 * @return BindAccessCertOutcome
+                 */
+                BindAccessCertOutcome BindAccessCert(const Model::BindAccessCertRequest &request);
+                void BindAccessCertAsync(const Model::BindAccessCertRequest& request, const BindAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BindAccessCertOutcomeCallable BindAccessCertCallable(const Model::BindAccessCertRequest& request);
 
                 /**
                  *文件系统绑定快照策略，可以同时绑定多个fs，一个fs 只能跟一个策略绑定
@@ -516,6 +555,15 @@ namespace TencentCloud
                 CreateMigrationTaskOutcomeCallable CreateMigrationTaskCallable(const Model::CreateMigrationTaskRequest& request);
 
                 /**
+                 *删除访问凭证
+                 * @param req DeleteAccessCertRequest
+                 * @return DeleteAccessCertOutcome
+                 */
+                DeleteAccessCertOutcome DeleteAccessCert(const Model::DeleteAccessCertRequest &request);
+                void DeleteAccessCertAsync(const Model::DeleteAccessCertRequest& request, const DeleteAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteAccessCertOutcomeCallable DeleteAccessCertCallable(const Model::DeleteAccessCertRequest& request);
+
+                /**
                  *删除指定自动删除策略
                  * @param req DeleteAutoDeletePolicyRequest
                  * @return DeleteAutoDeletePolicyOutcome
@@ -615,6 +663,15 @@ namespace TencentCloud
                 DeleteUserQuotaOutcome DeleteUserQuota(const Model::DeleteUserQuotaRequest &request);
                 void DeleteUserQuotaAsync(const Model::DeleteUserQuotaRequest& request, const DeleteUserQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteUserQuotaOutcomeCallable DeleteUserQuotaCallable(const Model::DeleteUserQuotaRequest& request);
+
+                /**
+                 *查询访问凭证列表
+                 * @param req DescribeAccessCertsRequest
+                 * @return DescribeAccessCertsOutcome
+                 */
+                DescribeAccessCertsOutcome DescribeAccessCerts(const Model::DescribeAccessCertsRequest &request);
+                void DescribeAccessCertsAsync(const Model::DescribeAccessCertsRequest& request, const DescribeAccessCertsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAccessCertsOutcomeCallable DescribeAccessCertsCallable(const Model::DescribeAccessCertsRequest& request);
 
                 /**
                  *查询数据自动删除策略列表
@@ -809,6 +866,15 @@ namespace TencentCloud
                 DoDirectoryOperationOutcomeCallable DoDirectoryOperationCallable(const Model::DoDirectoryOperationRequest& request);
 
                 /**
+                 *下载访问凭证
+                 * @param req DownloadAccessCertRequest
+                 * @return DownloadAccessCertOutcome
+                 */
+                DownloadAccessCertOutcome DownloadAccessCert(const Model::DownloadAccessCertRequest &request);
+                void DownloadAccessCertAsync(const Model::DownloadAccessCertRequest& request, const DownloadAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DownloadAccessCertOutcomeCallable DownloadAccessCertCallable(const Model::DownloadAccessCertRequest& request);
+
+                /**
                  *修改自动删除策略名称或清理路径
                  * @param req ModifyAutoDeletePolicyRequest
                  * @return ModifyAutoDeletePolicyOutcome
@@ -919,6 +985,15 @@ namespace TencentCloud
                 StopMigrationTaskOutcomeCallable StopMigrationTaskCallable(const Model::StopMigrationTaskRequest& request);
 
                 /**
+                 *解绑访问凭证
+                 * @param req UnbindAccessCertRequest
+                 * @return UnbindAccessCertOutcome
+                 */
+                UnbindAccessCertOutcome UnbindAccessCert(const Model::UnbindAccessCertRequest &request);
+                void UnbindAccessCertAsync(const Model::UnbindAccessCertRequest& request, const UnbindAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UnbindAccessCertOutcomeCallable UnbindAccessCertCallable(const Model::UnbindAccessCertRequest& request);
+
+                /**
                  *解除文件系统绑定的快照策略
                  * @param req UnbindAutoSnapshotPolicyRequest
                  * @return UnbindAutoSnapshotPolicyOutcome
@@ -926,6 +1001,15 @@ namespace TencentCloud
                 UnbindAutoSnapshotPolicyOutcome UnbindAutoSnapshotPolicy(const Model::UnbindAutoSnapshotPolicyRequest &request);
                 void UnbindAutoSnapshotPolicyAsync(const Model::UnbindAutoSnapshotPolicyRequest& request, const UnbindAutoSnapshotPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UnbindAutoSnapshotPolicyOutcomeCallable UnbindAutoSnapshotPolicyCallable(const Model::UnbindAutoSnapshotPolicyRequest& request);
+
+                /**
+                 *更新访问凭证描述信息
+                 * @param req UpdateAccessCertRequest
+                 * @return UpdateAccessCertOutcome
+                 */
+                UpdateAccessCertOutcome UpdateAccessCert(const Model::UpdateAccessCertRequest &request);
+                void UpdateAccessCertAsync(const Model::UpdateAccessCertRequest& request, const UpdateAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateAccessCertOutcomeCallable UpdateAccessCertCallable(const Model::UpdateAccessCertRequest& request);
 
                 /**
                  *更新定期自动快照策略

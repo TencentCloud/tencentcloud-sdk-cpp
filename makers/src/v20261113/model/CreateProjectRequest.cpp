@@ -42,7 +42,8 @@ CreateProjectRequest::CreateProjectRequest() :
     m_repoBranchHasBeenSet(false),
     m_envVarsHasBeenSet(false),
     m_namespaceHasBeenSet(false),
-    m_codingProjectIdHasBeenSet(false)
+    m_codingProjectIdHasBeenSet(false),
+    m_buildMachineHasBeenSet(false)
 {
 }
 
@@ -218,6 +219,14 @@ string CreateProjectRequest::ToJsonString() const
         string key = "CodingProjectId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_codingProjectId, allocator);
+    }
+
+    if (m_buildMachineHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BuildMachine";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_buildMachine.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -546,6 +555,22 @@ void CreateProjectRequest::SetCodingProjectId(const int64_t& _codingProjectId)
 bool CreateProjectRequest::CodingProjectIdHasBeenSet() const
 {
     return m_codingProjectIdHasBeenSet;
+}
+
+string CreateProjectRequest::GetBuildMachine() const
+{
+    return m_buildMachine;
+}
+
+void CreateProjectRequest::SetBuildMachine(const string& _buildMachine)
+{
+    m_buildMachine = _buildMachine;
+    m_buildMachineHasBeenSet = true;
+}
+
+bool CreateProjectRequest::BuildMachineHasBeenSet() const
+{
+    return m_buildMachineHasBeenSet;
 }
 
 

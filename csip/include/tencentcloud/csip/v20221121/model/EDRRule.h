@@ -30,6 +30,9 @@
 #include <tencentcloud/csip/v20221121/model/EDRRuleTagItem.h>
 #include <tencentcloud/csip/v20221121/model/RuleContentFileOperation.h>
 #include <tencentcloud/csip/v20221121/model/RuleContentK8sAPI.h>
+#include <tencentcloud/csip/v20221121/model/RuleContentContainerEscape.h>
+#include <tencentcloud/csip/v20221121/model/RuleContentMemShellScan.h>
+#include <tencentcloud/csip/v20221121/model/RuleContentRaspAllow.h>
 
 
 namespace TencentCloud
@@ -871,6 +874,111 @@ namespace TencentCloud
                      */
                     bool K8sApiRuleHasBeenSet() const;
 
+                    /**
+                     * 获取<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * @return ContainerEscapeRules <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * 
+                     */
+                    RuleContentContainerEscape GetContainerEscapeRules() const;
+
+                    /**
+                     * 设置<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * @param _containerEscapeRules <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * 
+                     */
+                    void SetContainerEscapeRules(const RuleContentContainerEscape& _containerEscapeRules);
+
+                    /**
+                     * 判断参数 ContainerEscapeRules 是否已赋值
+                     * @return ContainerEscapeRules 是否已赋值
+                     * 
+                     */
+                    bool ContainerEscapeRulesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>内存马扫描白名单内容</p>
+                     * @return MemShellScanRule <p>内存马扫描白名单内容</p>
+                     * 
+                     */
+                    RuleContentMemShellScan GetMemShellScanRule() const;
+
+                    /**
+                     * 设置<p>内存马扫描白名单内容</p>
+                     * @param _memShellScanRule <p>内存马扫描白名单内容</p>
+                     * 
+                     */
+                    void SetMemShellScanRule(const RuleContentMemShellScan& _memShellScanRule);
+
+                    /**
+                     * 判断参数 MemShellScanRule 是否已赋值
+                     * @return MemShellScanRule 是否已赋值
+                     * 
+                     */
+                    bool MemShellScanRuleHasBeenSet() const;
+
+                    /**
+                     * 获取<p>漏洞防御和内存马注入白名单内容</p>
+                     * @return RaspAllowRule <p>漏洞防御和内存马注入白名单内容</p>
+                     * 
+                     */
+                    RuleContentRaspAllow GetRaspAllowRule() const;
+
+                    /**
+                     * 设置<p>漏洞防御和内存马注入白名单内容</p>
+                     * @param _raspAllowRule <p>漏洞防御和内存马注入白名单内容</p>
+                     * 
+                     */
+                    void SetRaspAllowRule(const RuleContentRaspAllow& _raspAllowRule);
+
+                    /**
+                     * 判断参数 RaspAllowRule 是否已赋值
+                     * @return RaspAllowRule 是否已赋值
+                     * 
+                     */
+                    bool RaspAllowRuleHasBeenSet() const;
+
+                    /**
+                     * 获取<p>直接选择的容器节点列表</p>
+                     * @return ContainerNodeInstanceIDs <p>直接选择的容器节点列表</p>
+                     * 
+                     */
+                    std::vector<std::string> GetContainerNodeInstanceIDs() const;
+
+                    /**
+                     * 设置<p>直接选择的容器节点列表</p>
+                     * @param _containerNodeInstanceIDs <p>直接选择的容器节点列表</p>
+                     * 
+                     */
+                    void SetContainerNodeInstanceIDs(const std::vector<std::string>& _containerNodeInstanceIDs);
+
+                    /**
+                     * 判断参数 ContainerNodeInstanceIDs 是否已赋值
+                     * @return ContainerNodeInstanceIDs 是否已赋值
+                     * 
+                     */
+                    bool ContainerNodeInstanceIDsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>直接选择的超级节点列表</p>
+                     * @return SuperNodeUniqueIDs <p>直接选择的超级节点列表</p>
+                     * 
+                     */
+                    std::vector<std::string> GetSuperNodeUniqueIDs() const;
+
+                    /**
+                     * 设置<p>直接选择的超级节点列表</p>
+                     * @param _superNodeUniqueIDs <p>直接选择的超级节点列表</p>
+                     * 
+                     */
+                    void SetSuperNodeUniqueIDs(const std::vector<std::string>& _superNodeUniqueIDs);
+
+                    /**
+                     * 判断参数 SuperNodeUniqueIDs 是否已赋值
+                     * @return SuperNodeUniqueIDs 是否已赋值
+                     * 
+                     */
+                    bool SuperNodeUniqueIDsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1106,6 +1214,36 @@ namespace TencentCloud
                      */
                     RuleContentK8sAPI m_k8sApiRule;
                     bool m_k8sApiRuleHasBeenSet;
+
+                    /**
+                     * <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     */
+                    RuleContentContainerEscape m_containerEscapeRules;
+                    bool m_containerEscapeRulesHasBeenSet;
+
+                    /**
+                     * <p>内存马扫描白名单内容</p>
+                     */
+                    RuleContentMemShellScan m_memShellScanRule;
+                    bool m_memShellScanRuleHasBeenSet;
+
+                    /**
+                     * <p>漏洞防御和内存马注入白名单内容</p>
+                     */
+                    RuleContentRaspAllow m_raspAllowRule;
+                    bool m_raspAllowRuleHasBeenSet;
+
+                    /**
+                     * <p>直接选择的容器节点列表</p>
+                     */
+                    std::vector<std::string> m_containerNodeInstanceIDs;
+                    bool m_containerNodeInstanceIDsHasBeenSet;
+
+                    /**
+                     * <p>直接选择的超级节点列表</p>
+                     */
+                    std::vector<std::string> m_superNodeUniqueIDs;
+                    bool m_superNodeUniqueIDsHasBeenSet;
 
                 };
             }

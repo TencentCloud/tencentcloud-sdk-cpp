@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/databuddy/v20260715/model/AnalysisAgentHealth.h>
 
 
 namespace TencentCloud
@@ -322,6 +323,69 @@ namespace TencentCloud
                      */
                     bool ModifyTimeHasBeenSet() const;
 
+                    /**
+                     * 获取健康度汇总（2026-11），用于列表页健康状态标签。
+                     * @return Health 健康度汇总（2026-11），用于列表页健康状态标签。
+                     * 
+                     */
+                    AnalysisAgentHealth GetHealth() const;
+
+                    /**
+                     * 设置健康度汇总（2026-11），用于列表页健康状态标签。
+                     * @param _health 健康度汇总（2026-11），用于列表页健康状态标签。
+                     * 
+                     */
+                    void SetHealth(const AnalysisAgentHealth& _health);
+
+                    /**
+                     * 判断参数 Health 是否已赋值
+                     * @return Health 是否已赋值
+                     * 
+                     */
+                    bool HealthHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
+                     * @return PrepareStatus <p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
+                     * 
+                     */
+                    std::string GetPrepareStatus() const;
+
+                    /**
+                     * 设置<p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
+                     * @param _prepareStatus <p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
+                     * 
+                     */
+                    void SetPrepareStatus(const std::string& _prepareStatus);
+
+                    /**
+                     * 判断参数 PrepareStatus 是否已赋值
+                     * @return PrepareStatus 是否已赋值
+                     * 
+                     */
+                    bool PrepareStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * @return PrepareError <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * 
+                     */
+                    std::string GetPrepareError() const;
+
+                    /**
+                     * 设置<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * @param _prepareError <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * 
+                     */
+                    void SetPrepareError(const std::string& _prepareError);
+
+                    /**
+                     * 判断参数 PrepareError 是否已赋值
+                     * @return PrepareError 是否已赋值
+                     * 
+                     */
+                    bool PrepareErrorHasBeenSet() const;
+
                 private:
 
                     /**
@@ -401,6 +465,24 @@ namespace TencentCloud
                      */
                     std::string m_modifyTime;
                     bool m_modifyTimeHasBeenSet;
+
+                    /**
+                     * 健康度汇总（2026-11），用于列表页健康状态标签。
+                     */
+                    AnalysisAgentHealth m_health;
+                    bool m_healthHasBeenSet;
+
+                    /**
+                     * <p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
+                     */
+                    std::string m_prepareStatus;
+                    bool m_prepareStatusHasBeenSet;
+
+                    /**
+                     * <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     */
+                    std::string m_prepareError;
+                    bool m_prepareErrorHasBeenSet;
 
                 };
             }

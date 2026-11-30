@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
-                     * @return EventList 监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
+                     * 获取<p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
+                     * @return EventList <p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
                      * 
                      */
                     std::vector<std::string> GetEventList() const;
 
                     /**
-                     * 设置监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
-                     * @param _eventList 监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
+                     * 设置<p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
+                     * @param _eventList <p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
                      * 
                      */
                     void SetEventList(const std::vector<std::string>& _eventList);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EventListHasBeenSet() const;
 
                     /**
-                     * 获取工蜂项目 ID 或项目路径，不能为空。
-                     * @return ProjectId 工蜂项目 ID 或项目路径，不能为空。
+                     * 获取<p>工蜂项目 ID 或项目路径，不能为空。</p>
+                     * @return ProjectId <p>工蜂项目 ID 或项目路径，不能为空。</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置工蜂项目 ID 或项目路径，不能为空。
-                     * @param _projectId 工蜂项目 ID 或项目路径，不能为空。
+                     * 设置<p>工蜂项目 ID 或项目路径，不能为空。</p>
+                     * @param _projectId <p>工蜂项目 ID 或项目路径，不能为空。</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取分支规则列表，最多 20 个；空表示全部分支。
-                     * @return BranchRuleList 分支规则列表，最多 20 个；空表示全部分支。
+                     * 获取<p>分支规则列表，最多 20 个；空表示全部分支。</p>
+                     * @return BranchRuleList <p>分支规则列表，最多 20 个；空表示全部分支。</p>
                      * 
                      */
                     std::vector<std::string> GetBranchRuleList() const;
 
                     /**
-                     * 设置分支规则列表，最多 20 个；空表示全部分支。
-                     * @param _branchRuleList 分支规则列表，最多 20 个；空表示全部分支。
+                     * 设置<p>分支规则列表，最多 20 个；空表示全部分支。</p>
+                     * @param _branchRuleList <p>分支规则列表，最多 20 个；空表示全部分支。</p>
                      * 
                      */
                     void SetBranchRuleList(const std::vector<std::string>& _branchRuleList);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool BranchRuleListHasBeenSet() const;
 
                     /**
-                     * 获取合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
-                     * @return MRActionList 合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+                     * 获取<p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
+                     * @return MRActionList <p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
                      * 
                      */
                     std::vector<std::string> GetMRActionList() const;
 
                     /**
-                     * 设置合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
-                     * @param _mRActionList 合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+                     * 设置<p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
+                     * @param _mRActionList <p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
                      * 
                      */
                     void SetMRActionList(const std::vector<std::string>& _mRActionList);
@@ -130,31 +130,58 @@ namespace TencentCloud
                      */
                     bool MRActionListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>项目名称</p>
+                     * @return ProjectName <p>项目名称</p>
+                     * 
+                     */
+                    std::string GetProjectName() const;
+
+                    /**
+                     * 设置<p>项目名称</p>
+                     * @param _projectName <p>项目名称</p>
+                     * 
+                     */
+                    void SetProjectName(const std::string& _projectName);
+
+                    /**
+                     * 判断参数 ProjectName 是否已赋值
+                     * @return ProjectName 是否已赋值
+                     * 
+                     */
+                    bool ProjectNameHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
+                     * <p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
                      */
                     std::vector<std::string> m_eventList;
                     bool m_eventListHasBeenSet;
 
                     /**
-                     * 工蜂项目 ID 或项目路径，不能为空。
+                     * <p>工蜂项目 ID 或项目路径，不能为空。</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * 分支规则列表，最多 20 个；空表示全部分支。
+                     * <p>分支规则列表，最多 20 个；空表示全部分支。</p>
                      */
                     std::vector<std::string> m_branchRuleList;
                     bool m_branchRuleListHasBeenSet;
 
                     /**
-                     * 合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+                     * <p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
                      */
                     std::vector<std::string> m_mRActionList;
                     bool m_mRActionListHasBeenSet;
+
+                    /**
+                     * <p>项目名称</p>
+                     */
+                    std::string m_projectName;
+                    bool m_projectNameHasBeenSet;
 
                 };
             }

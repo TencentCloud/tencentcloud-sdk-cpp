@@ -47,23 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
-                     * @return CanRemind 合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
+                     * 获取<p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
+                     * @return CanRemind <p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
                      * 
                      */
                     bool GetCanRemind() const;
 
                     /**
-                     * 设置合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
-                     * @param _canRemind 合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
+                     * 设置<p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
+                     * @param _canRemind <p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
                      * 
                      */
                     void SetCanRemind(const bool& _canRemind);
@@ -76,15 +68,15 @@ true - 可以，false - 不可以。
                     bool CanRemindHasBeenSet() const;
 
                     /**
-                     * 获取合同流程ID，为32位字符串。
-                     * @return FlowId 合同流程ID，为32位字符串。
+                     * 获取<p>合同流程ID，为32位字符串。</p>
+                     * @return FlowId <p>合同流程ID，为32位字符串。</p>
                      * 
                      */
                     std::string GetFlowId() const;
 
                     /**
-                     * 设置合同流程ID，为32位字符串。
-                     * @param _flowId 合同流程ID，为32位字符串。
+                     * 设置<p>合同流程ID，为32位字符串。</p>
+                     * @param _flowId <p>合同流程ID，为32位字符串。</p>
                      * 
                      */
                     void SetFlowId(const std::string& _flowId);
@@ -97,15 +89,15 @@ true - 可以，false - 不可以。
                     bool FlowIdHasBeenSet() const;
 
                     /**
-                     * 获取在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
-                     * @return RemindMessage 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+                     * 获取<p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
+                     * @return RemindMessage <p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
                      * 
                      */
                     std::string GetRemindMessage() const;
 
                     /**
-                     * 设置在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
-                     * @param _remindMessage 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+                     * 设置<p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
+                     * @param _remindMessage <p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
                      * 
                      */
                     void SetRemindMessage(const std::string& _remindMessage);
@@ -120,21 +112,19 @@ true - 可以，false - 不可以。
                 private:
 
                     /**
-                     * 合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
+                     * <p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
                      */
                     bool m_canRemind;
                     bool m_canRemindHasBeenSet;
 
                     /**
-                     * 合同流程ID，为32位字符串。
+                     * <p>合同流程ID，为32位字符串。</p>
                      */
                     std::string m_flowId;
                     bool m_flowIdHasBeenSet;
 
                     /**
-                     * 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+                     * <p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
                      */
                     std::string m_remindMessage;
                     bool m_remindMessageHasBeenSet;

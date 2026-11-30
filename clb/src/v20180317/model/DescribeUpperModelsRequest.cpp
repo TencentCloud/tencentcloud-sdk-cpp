@@ -32,7 +32,9 @@ DescribeUpperModelsRequest::DescribeUpperModelsRequest() :
     m_modelProtocolHasBeenSet(false),
     m_modelProviderHasBeenSet(false),
     m_serviceProviderIdHasBeenSet(false),
-    m_cMRPrivateNetworkTunnelIdHasBeenSet(false)
+    m_cMRPrivateNetworkTunnelIdHasBeenSet(false),
+    m_connectionTypeHasBeenSet(false),
+    m_intranetSiteHasBeenSet(false)
 {
 }
 
@@ -121,6 +123,22 @@ string DescribeUpperModelsRequest::ToJsonString() const
         string key = "CMRPrivateNetworkTunnelId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_cMRPrivateNetworkTunnelId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_connectionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConnectionType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_connectionType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_intranetSiteHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IntranetSite";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_intranetSite.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -289,6 +307,38 @@ void DescribeUpperModelsRequest::SetCMRPrivateNetworkTunnelId(const string& _cMR
 bool DescribeUpperModelsRequest::CMRPrivateNetworkTunnelIdHasBeenSet() const
 {
     return m_cMRPrivateNetworkTunnelIdHasBeenSet;
+}
+
+string DescribeUpperModelsRequest::GetConnectionType() const
+{
+    return m_connectionType;
+}
+
+void DescribeUpperModelsRequest::SetConnectionType(const string& _connectionType)
+{
+    m_connectionType = _connectionType;
+    m_connectionTypeHasBeenSet = true;
+}
+
+bool DescribeUpperModelsRequest::ConnectionTypeHasBeenSet() const
+{
+    return m_connectionTypeHasBeenSet;
+}
+
+string DescribeUpperModelsRequest::GetIntranetSite() const
+{
+    return m_intranetSite;
+}
+
+void DescribeUpperModelsRequest::SetIntranetSite(const string& _intranetSite)
+{
+    m_intranetSite = _intranetSite;
+    m_intranetSiteHasBeenSet = true;
+}
+
+bool DescribeUpperModelsRequest::IntranetSiteHasBeenSet() const
+{
+    return m_intranetSiteHasBeenSet;
 }
 
 

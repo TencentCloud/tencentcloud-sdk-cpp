@@ -24,7 +24,8 @@ using namespace std;
 
 GetTopicRuleListRequest::GetTopicRuleListRequest() :
     m_pageNumHasBeenSet(false),
-    m_pageSizeHasBeenSet(false)
+    m_pageSizeHasBeenSet(false),
+    m_instanceIdHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string GetTopicRuleListRequest::ToJsonString() const
         string key = "PageSize";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_pageSize, allocator);
+    }
+
+    if (m_instanceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +98,22 @@ void GetTopicRuleListRequest::SetPageSize(const int64_t& _pageSize)
 bool GetTopicRuleListRequest::PageSizeHasBeenSet() const
 {
     return m_pageSizeHasBeenSet;
+}
+
+string GetTopicRuleListRequest::GetInstanceId() const
+{
+    return m_instanceId;
+}
+
+void GetTopicRuleListRequest::SetInstanceId(const string& _instanceId)
+{
+    m_instanceId = _instanceId;
+    m_instanceIdHasBeenSet = true;
+}
+
+bool GetTopicRuleListRequest::InstanceIdHasBeenSet() const
+{
+    return m_instanceIdHasBeenSet;
 }
 
 

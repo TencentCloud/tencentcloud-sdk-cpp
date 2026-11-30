@@ -55,6 +55,8 @@
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossariesResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossaryEntriesRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossaryEntriesResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelCapabilityListRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelCapabilityListResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeModelEndpointListRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeModelEndpointListResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeModelListRequest.h>
@@ -157,6 +159,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeGlossaryEntriesResponse> DescribeGlossaryEntriesOutcome;
                 typedef std::future<DescribeGlossaryEntriesOutcome> DescribeGlossaryEntriesOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeGlossaryEntriesRequest&, DescribeGlossaryEntriesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeGlossaryEntriesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeModelCapabilityListResponse> DescribeModelCapabilityListOutcome;
+                typedef std::future<DescribeModelCapabilityListOutcome> DescribeModelCapabilityListOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeModelCapabilityListRequest&, DescribeModelCapabilityListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeModelCapabilityListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeModelEndpointListResponse> DescribeModelEndpointListOutcome;
                 typedef std::future<DescribeModelEndpointListOutcome> DescribeModelEndpointListOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeModelEndpointListRequest&, DescribeModelEndpointListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeModelEndpointListAsyncHandler;
@@ -390,6 +395,17 @@ namespace TencentCloud
                 DescribeGlossaryEntriesOutcome DescribeGlossaryEntries(const Model::DescribeGlossaryEntriesRequest &request);
                 void DescribeGlossaryEntriesAsync(const Model::DescribeGlossaryEntriesRequest& request, const DescribeGlossaryEntriesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeGlossaryEntriesOutcomeCallable DescribeGlossaryEntriesCallable(const Model::DescribeGlossaryEntriesRequest& request);
+
+                /**
+                 *查询模型能力列表。
+
+支持查询所有能力或指定模型的能力列表，支持分页。
+                 * @param req DescribeModelCapabilityListRequest
+                 * @return DescribeModelCapabilityListOutcome
+                 */
+                DescribeModelCapabilityListOutcome DescribeModelCapabilityList(const Model::DescribeModelCapabilityListRequest &request);
+                void DescribeModelCapabilityListAsync(const Model::DescribeModelCapabilityListRequest& request, const DescribeModelCapabilityListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeModelCapabilityListOutcomeCallable DescribeModelCapabilityListCallable(const Model::DescribeModelCapabilityListRequest& request);
 
                 /**
                  *查询模型接入点列表。

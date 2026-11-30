@@ -32,7 +32,8 @@ ModifyProjectRequest::ModifyProjectRequest() :
     m_installCmdHasBeenSet(false),
     m_frameworkHasBeenSet(false),
     m_coverUrlHasBeenSet(false),
-    m_nodeJsVersionHasBeenSet(false)
+    m_nodeJsVersionHasBeenSet(false),
+    m_buildMachineHasBeenSet(false)
 {
 }
 
@@ -121,6 +122,14 @@ string ModifyProjectRequest::ToJsonString() const
         string key = "NodeJsVersion";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_nodeJsVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_buildMachineHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BuildMachine";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_buildMachine.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -289,6 +298,22 @@ void ModifyProjectRequest::SetNodeJsVersion(const string& _nodeJsVersion)
 bool ModifyProjectRequest::NodeJsVersionHasBeenSet() const
 {
     return m_nodeJsVersionHasBeenSet;
+}
+
+string ModifyProjectRequest::GetBuildMachine() const
+{
+    return m_buildMachine;
+}
+
+void ModifyProjectRequest::SetBuildMachine(const string& _buildMachine)
+{
+    m_buildMachine = _buildMachine;
+    m_buildMachineHasBeenSet = true;
+}
+
+bool ModifyProjectRequest::BuildMachineHasBeenSet() const
+{
+    return m_buildMachineHasBeenSet;
 }
 
 

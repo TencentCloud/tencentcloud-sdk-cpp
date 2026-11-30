@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取热词库 id
-                     * @return HotwordsId 热词库 id
+                     * 获取<p>热词库 id</p>
+                     * @return HotwordsId <p>热词库 id</p>
                      * 
                      */
                     std::string GetHotwordsId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 热词库 id
+                     * <p>热词库 id</p>
                      */
                     std::string m_hotwordsId;
                     bool m_hotwordsIdHasBeenSet;

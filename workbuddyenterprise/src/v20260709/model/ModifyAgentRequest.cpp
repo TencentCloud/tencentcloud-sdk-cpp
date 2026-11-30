@@ -26,7 +26,9 @@ ModifyAgentRequest::ModifyAgentRequest() :
     m_agentIdHasBeenSet(false),
     m_agentNameHasBeenSet(false),
     m_descriptionHasBeenSet(false),
-    m_avatarUrlHasBeenSet(false)
+    m_avatarUrlHasBeenSet(false),
+    m_memoryEnabledHasBeenSet(false),
+    m_memoryEvolutionEnabledHasBeenSet(false)
 {
 }
 
@@ -67,6 +69,22 @@ string ModifyAgentRequest::ToJsonString() const
         string key = "AvatarUrl";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_avatarUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_memoryEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemoryEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_memoryEnabled, allocator);
+    }
+
+    if (m_memoryEvolutionEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemoryEvolutionEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_memoryEvolutionEnabled, allocator);
     }
 
 
@@ -139,6 +157,38 @@ void ModifyAgentRequest::SetAvatarUrl(const string& _avatarUrl)
 bool ModifyAgentRequest::AvatarUrlHasBeenSet() const
 {
     return m_avatarUrlHasBeenSet;
+}
+
+bool ModifyAgentRequest::GetMemoryEnabled() const
+{
+    return m_memoryEnabled;
+}
+
+void ModifyAgentRequest::SetMemoryEnabled(const bool& _memoryEnabled)
+{
+    m_memoryEnabled = _memoryEnabled;
+    m_memoryEnabledHasBeenSet = true;
+}
+
+bool ModifyAgentRequest::MemoryEnabledHasBeenSet() const
+{
+    return m_memoryEnabledHasBeenSet;
+}
+
+bool ModifyAgentRequest::GetMemoryEvolutionEnabled() const
+{
+    return m_memoryEvolutionEnabled;
+}
+
+void ModifyAgentRequest::SetMemoryEvolutionEnabled(const bool& _memoryEvolutionEnabled)
+{
+    m_memoryEvolutionEnabled = _memoryEvolutionEnabled;
+    m_memoryEvolutionEnabledHasBeenSet = true;
+}
+
+bool ModifyAgentRequest::MemoryEvolutionEnabledHasBeenSet() const
+{
+    return m_memoryEvolutionEnabledHasBeenSet;
 }
 
 

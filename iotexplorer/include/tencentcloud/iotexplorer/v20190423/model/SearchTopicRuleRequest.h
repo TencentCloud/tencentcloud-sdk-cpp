@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则名
-                     * @return RuleName 规则名
+                     * 获取<p>规则名</p>
+                     * @return RuleName <p>规则名</p>
                      * 
                      */
                     std::string GetRuleName() const;
 
                     /**
-                     * 设置规则名
-                     * @param _ruleName 规则名
+                     * 设置<p>规则名</p>
+                     * @param _ruleName <p>规则名</p>
                      * 
                      */
                     void SetRuleName(const std::string& _ruleName);
@@ -63,13 +63,40 @@ namespace TencentCloud
                      */
                     bool RuleNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return InstanceId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _instanceId <p>实例id</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 规则名
+                     * <p>规则名</p>
                      */
                     std::string m_ruleName;
                     bool m_ruleNameHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
 
                 };
             }

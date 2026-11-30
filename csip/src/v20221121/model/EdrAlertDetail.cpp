@@ -78,7 +78,9 @@ EdrAlertDetail::EdrAlertDetail() :
     m_namespaceHasBeenSet(false),
     m_podWorkloadTypeHasBeenSet(false),
     m_clusterCaMD5HasBeenSet(false),
-    m_podUniqueIdHasBeenSet(false)
+    m_podUniqueIdHasBeenSet(false),
+    m_raspAttackTypeHasBeenSet(false),
+    m_memshellTypeNameHasBeenSet(false)
 {
 }
 
@@ -687,6 +689,26 @@ CoreInternalOutcome EdrAlertDetail::Deserialize(const rapidjson::Value &value)
         m_podUniqueIdHasBeenSet = true;
     }
 
+    if (value.HasMember("RaspAttackType") && !value["RaspAttackType"].IsNull())
+    {
+        if (!value["RaspAttackType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `EdrAlertDetail.RaspAttackType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_raspAttackType = string(value["RaspAttackType"].GetString());
+        m_raspAttackTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("MemshellTypeName") && !value["MemshellTypeName"].IsNull())
+    {
+        if (!value["MemshellTypeName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `EdrAlertDetail.MemshellTypeName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_memshellTypeName = string(value["MemshellTypeName"].GetString());
+        m_memshellTypeNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1169,6 +1191,22 @@ void EdrAlertDetail::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "PodUniqueId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_podUniqueId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_raspAttackTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RaspAttackType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_raspAttackType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_memshellTypeNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemshellTypeName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_memshellTypeName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -2100,5 +2138,37 @@ void EdrAlertDetail::SetPodUniqueId(const string& _podUniqueId)
 bool EdrAlertDetail::PodUniqueIdHasBeenSet() const
 {
     return m_podUniqueIdHasBeenSet;
+}
+
+string EdrAlertDetail::GetRaspAttackType() const
+{
+    return m_raspAttackType;
+}
+
+void EdrAlertDetail::SetRaspAttackType(const string& _raspAttackType)
+{
+    m_raspAttackType = _raspAttackType;
+    m_raspAttackTypeHasBeenSet = true;
+}
+
+bool EdrAlertDetail::RaspAttackTypeHasBeenSet() const
+{
+    return m_raspAttackTypeHasBeenSet;
+}
+
+string EdrAlertDetail::GetMemshellTypeName() const
+{
+    return m_memshellTypeName;
+}
+
+void EdrAlertDetail::SetMemshellTypeName(const string& _memshellTypeName)
+{
+    m_memshellTypeName = _memshellTypeName;
+    m_memshellTypeNameHasBeenSet = true;
+}
+
+bool EdrAlertDetail::MemshellTypeNameHasBeenSet() const
+{
+    return m_memshellTypeNameHasBeenSet;
 }
 

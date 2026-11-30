@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取录制模板唯一标识。
-                     * @return Definition 录制模板唯一标识。
+                     * 获取<p>录制模板唯一标识。</p>
+                     * @return Definition <p>录制模板唯一标识。</p>
                      * 
                      */
                     int64_t GetDefinition() const;
 
                     /**
-                     * 设置录制模板唯一标识。
-                     * @param _definition 录制模板唯一标识。
+                     * 设置<p>录制模板唯一标识。</p>
+                     * @param _definition <p>录制模板唯一标识。</p>
                      * 
                      */
                     void SetDefinition(const int64_t& _definition);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool DefinitionHasBeenSet() const;
 
                     /**
-                     * 获取HLS 配置参数
-                     * @return HLSConfigure HLS 配置参数
+                     * 获取<p>HLS 配置参数</p>
+                     * @return HLSConfigure <p>HLS 配置参数</p>
                      * 
                      */
                     HLSConfigureInfo GetHLSConfigure() const;
 
                     /**
-                     * 设置HLS 配置参数
-                     * @param _hLSConfigure HLS 配置参数
+                     * 设置<p>HLS 配置参数</p>
+                     * @param _hLSConfigure <p>HLS 配置参数</p>
                      * 
                      */
                     void SetHLSConfigure(const HLSConfigureInfo& _hLSConfigure);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool HLSConfigureHasBeenSet() const;
 
                     /**
-                     * 获取MP4配置参数
-                     * @return MP4Configure MP4配置参数
+                     * 获取<p>MP4配置参数</p>
+                     * @return MP4Configure <p>MP4配置参数</p>
                      * 
                      */
                     MP4ConfigureInfo GetMP4Configure() const;
 
                     /**
-                     * 设置MP4配置参数
-                     * @param _mP4Configure MP4配置参数
+                     * 设置<p>MP4配置参数</p>
+                     * @param _mP4Configure <p>MP4配置参数</p>
                      * 
                      */
                     void SetMP4Configure(const MP4ConfigureInfo& _mP4Configure);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool MP4ConfigureHasBeenSet() const;
 
                     /**
-                     * 获取录制模板名称。
-                     * @return Name 录制模板名称。
+                     * 获取<p>录制模板名称。</p>
+                     * @return Name <p>录制模板名称。</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置录制模板名称。
-                     * @param _name 录制模板名称。
+                     * 设置<p>录制模板名称。</p>
+                     * @param _name <p>录制模板名称。</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取模板描述信息。
-                     * @return Comment 模板描述信息。
+                     * 获取<p>模板描述信息。</p>
+                     * @return Comment <p>模板描述信息。</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置模板描述信息。
-                     * @param _comment 模板描述信息。
+                     * 设置<p>模板描述信息。</p>
+                     * @param _comment <p>模板描述信息。</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -154,23 +154,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取模板类型，取值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
-                     * @return Type 模板类型，取值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+                     * 获取<p>模板类型，取值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+                     * @return Type <p>模板类型，取值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置模板类型，取值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
-                     * @param _type 模板类型，取值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+                     * 设置<p>模板类型，取值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+                     * @param _type <p>模板类型，取值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -183,15 +175,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @return CreateTime 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 获取<p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @return CreateTime <p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @param _createTime 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 设置<p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @param _createTime <p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -204,15 +196,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @return UpdateTime 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 获取<p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @return UpdateTime <p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @param _updateTime 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 设置<p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @param _updateTime <p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -225,15 +217,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。
-                     * @return RecordType 录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。
+                     * 获取<p>录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。</p>
+                     * @return RecordType <p>录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。</p>
                      * 
                      */
                     std::string GetRecordType() const;
 
                     /**
-                     * 设置录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。
-                     * @param _recordType 录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。
+                     * 设置<p>录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。</p>
+                     * @param _recordType <p>录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。</p>
                      * 
                      */
                     void SetRecordType(const std::string& _recordType);
@@ -248,57 +240,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 录制模板唯一标识。
+                     * <p>录制模板唯一标识。</p>
                      */
                     int64_t m_definition;
                     bool m_definitionHasBeenSet;
 
                     /**
-                     * HLS 配置参数
+                     * <p>HLS 配置参数</p>
                      */
                     HLSConfigureInfo m_hLSConfigure;
                     bool m_hLSConfigureHasBeenSet;
 
                     /**
-                     * MP4配置参数
+                     * <p>MP4配置参数</p>
                      */
                     MP4ConfigureInfo m_mP4Configure;
                     bool m_mP4ConfigureHasBeenSet;
 
                     /**
-                     * 录制模板名称。
+                     * <p>录制模板名称。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 模板描述信息。
+                     * <p>模板描述信息。</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;
 
                     /**
-                     * 模板类型，取值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+                     * <p>模板类型，取值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * <p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * <p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * 录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。
+                     * <p>录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。</p>
                      */
                     std::string m_recordType;
                     bool m_recordTypeHasBeenSet;

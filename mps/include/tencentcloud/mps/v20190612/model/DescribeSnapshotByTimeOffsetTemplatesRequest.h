@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
-                     * @return Definitions 指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
+                     * 获取<p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
+                     * @return Definitions <p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
                      * 
                      */
                     std::vector<uint64_t> GetDefinitions() const;
 
                     /**
-                     * 设置指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
-                     * @param _definitions 指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
+                     * 设置<p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
+                     * @param _definitions <p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
                      * 
                      */
                     void SetDefinitions(const std::vector<uint64_t>& _definitions);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DefinitionsHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移量，默认值：0。
-                     * @return Offset 分页偏移量，默认值：0。
+                     * 获取<p>分页偏移量，默认值：0。</p>
+                     * @return Offset <p>分页偏移量，默认值：0。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移量，默认值：0。
-                     * @param _offset 分页偏移量，默认值：0。
+                     * 设置<p>分页偏移量，默认值：0。</p>
+                     * @param _offset <p>分页偏移量，默认值：0。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取返回记录条数，默认值：10，最大值：100。
-                     * @return Limit 返回记录条数，默认值：10，最大值：100。
+                     * 获取<p>返回记录条数，默认值：10，最大值：100。</p>
+                     * @return Limit <p>返回记录条数，默认值：10，最大值：100。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置返回记录条数，默认值：10，最大值：100。
-                     * @param _limit 返回记录条数，默认值：10，最大值：100。
+                     * 设置<p>返回记录条数，默认值：10，最大值：100。</p>
+                     * @param _limit <p>返回记录条数，默认值：10，最大值：100。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -106,23 +106,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
-                     * @return Type 模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+                     * 获取<p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+                     * @return Type <p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
-                     * @param _type 模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+                     * 设置<p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+                     * @param _type <p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -135,15 +127,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取指定时间点截图模板标识过滤条件，长度限制：64 个字符。
-                     * @return Name 指定时间点截图模板标识过滤条件，长度限制：64 个字符。
+                     * 获取<p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
+                     * @return Name <p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置指定时间点截图模板标识过滤条件，长度限制：64 个字符。
-                     * @param _name 指定时间点截图模板标识过滤条件，长度限制：64 个字符。
+                     * 设置<p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
+                     * @param _name <p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -158,33 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
+                     * <p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
                      */
                     std::vector<uint64_t> m_definitions;
                     bool m_definitionsHasBeenSet;
 
                     /**
-                     * 分页偏移量，默认值：0。
+                     * <p>分页偏移量，默认值：0。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 返回记录条数，默认值：10，最大值：100。
+                     * <p>返回记录条数，默认值：10，最大值：100。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+                     * <p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 指定时间点截图模板标识过滤条件，长度限制：64 个字符。
+                     * <p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

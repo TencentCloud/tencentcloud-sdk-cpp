@@ -24,7 +24,8 @@ TopicRuleInfo::TopicRuleInfo() :
     m_ruleNameHasBeenSet(false),
     m_descriptionHasBeenSet(false),
     m_createdAtHasBeenSet(false),
-    m_ruleDisabledHasBeenSet(false)
+    m_ruleDisabledHasBeenSet(false),
+    m_instanceIdHasBeenSet(false)
 {
 }
 
@@ -73,6 +74,16 @@ CoreInternalOutcome TopicRuleInfo::Deserialize(const rapidjson::Value &value)
         m_ruleDisabledHasBeenSet = true;
     }
 
+    if (value.HasMember("InstanceId") && !value["InstanceId"].IsNull())
+    {
+        if (!value["InstanceId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TopicRuleInfo.InstanceId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_instanceId = string(value["InstanceId"].GetString());
+        m_instanceIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -110,6 +121,14 @@ void TopicRuleInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "RuleDisabled";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_ruleDisabled, allocator);
+    }
+
+    if (m_instanceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -177,5 +196,21 @@ void TopicRuleInfo::SetRuleDisabled(const bool& _ruleDisabled)
 bool TopicRuleInfo::RuleDisabledHasBeenSet() const
 {
     return m_ruleDisabledHasBeenSet;
+}
+
+string TopicRuleInfo::GetInstanceId() const
+{
+    return m_instanceId;
+}
+
+void TopicRuleInfo::SetInstanceId(const string& _instanceId)
+{
+    m_instanceId = _instanceId;
+    m_instanceIdHasBeenSet = true;
+}
+
+bool TopicRuleInfo::InstanceIdHasBeenSet() const
+{
+    return m_instanceIdHasBeenSet;
 }
 

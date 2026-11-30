@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取编排名称，最多128字符。同一个用户该名称唯一。
-                     * @return ScheduleName 编排名称，最多128字符。同一个用户该名称唯一。
+                     * 获取<p>编排名称，最多128字符。同一个用户该名称唯一。</p>
+                     * @return ScheduleName <p>编排名称，最多128字符。同一个用户该名称唯一。</p>
                      * 
                      */
                     std::string GetScheduleName() const;
 
                     /**
-                     * 设置编排名称，最多128字符。同一个用户该名称唯一。
-                     * @param _scheduleName 编排名称，最多128字符。同一个用户该名称唯一。
+                     * 设置<p>编排名称，最多128字符。同一个用户该名称唯一。</p>
+                     * @param _scheduleName <p>编排名称，最多128字符。同一个用户该名称唯一。</p>
                      * 
                      */
                     void SetScheduleName(const std::string& _scheduleName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ScheduleNameHasBeenSet() const;
 
                     /**
-                     * 获取编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。
-                     * @return Trigger 编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。
+                     * 获取<p>编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。</p>
+                     * @return Trigger <p>编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。</p>
                      * 
                      */
                     WorkflowTrigger GetTrigger() const;
 
                     /**
-                     * 设置编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。
-                     * @param _trigger 编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。
+                     * 设置<p>编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。</p>
+                     * @param _trigger <p>编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。</p>
                      * 
                      */
                     void SetTrigger(const WorkflowTrigger& _trigger);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取编排任务列表。
-                     * @return Activities 编排任务列表。
+                     * 获取<p>编排任务列表。</p>
+                     * @return Activities <p>编排任务列表。</p>
                      * 
                      */
                     std::vector<Activity> GetActivities() const;
 
                     /**
-                     * 设置编排任务列表。
-                     * @param _activities 编排任务列表。
+                     * 设置<p>编排任务列表。</p>
+                     * @param _activities <p>编排任务列表。</p>
                      * 
                      */
                     void SetActivities(const std::vector<Activity>& _activities);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ActivitiesHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。
-                     * @return OutputStorage 媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。
+                     * 获取<p>媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。</p>
+                     * @return OutputStorage <p>媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。</p>
                      * 
                      */
                     TaskOutputStorage GetOutputStorage() const;
 
                     /**
-                     * 设置媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。
-                     * @param _outputStorage 媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。
+                     * 设置<p>媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。</p>
+                     * @param _outputStorage <p>媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。</p>
                      * 
                      */
                     void SetOutputStorage(const TaskOutputStorage& _outputStorage);
@@ -131,19 +131,15 @@ namespace TencentCloud
                     bool OutputStorageHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致。
-                     * @return OutputDir 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致。
+                     * 获取<p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致。</p>
+                     * @return OutputDir <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致。</p>
                      * 
                      */
                     std::string GetOutputDir() const;
 
                     /**
-                     * 设置媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致。
-                     * @param _outputDir 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致。
+                     * 设置<p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致。</p>
+                     * @param _outputDir <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致。</p>
                      * 
                      */
                     void SetOutputDir(const std::string& _outputDir);
@@ -156,15 +152,15 @@ namespace TencentCloud
                     bool OutputDirHasBeenSet() const;
 
                     /**
-                     * 获取任务的事件通知配置，不填代表不获取事件通知。
-                     * @return TaskNotifyConfig 任务的事件通知配置，不填代表不获取事件通知。
+                     * 获取<p>任务的事件通知配置，不填代表不获取事件通知。</p>
+                     * @return TaskNotifyConfig <p>任务的事件通知配置，不填代表不获取事件通知。</p>
                      * 
                      */
                     TaskNotifyConfig GetTaskNotifyConfig() const;
 
                     /**
-                     * 设置任务的事件通知配置，不填代表不获取事件通知。
-                     * @param _taskNotifyConfig 任务的事件通知配置，不填代表不获取事件通知。
+                     * 设置<p>任务的事件通知配置，不填代表不获取事件通知。</p>
+                     * @param _taskNotifyConfig <p>任务的事件通知配置，不填代表不获取事件通知。</p>
                      * 
                      */
                     void SetTaskNotifyConfig(const TaskNotifyConfig& _taskNotifyConfig);
@@ -177,15 +173,15 @@ namespace TencentCloud
                     bool TaskNotifyConfigHasBeenSet() const;
 
                     /**
-                     * 获取资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
-                     * @return ResourceId 资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
+                     * 获取<p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
+                     * @return ResourceId <p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
-                     * @param _resourceId 资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
+                     * 设置<p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
+                     * @param _resourceId <p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -200,44 +196,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 编排名称，最多128字符。同一个用户该名称唯一。
+                     * <p>编排名称，最多128字符。同一个用户该名称唯一。</p>
                      */
                     std::string m_scheduleName;
                     bool m_scheduleNameHasBeenSet;
 
                     /**
-                     * 编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。
+                     * <p>编排绑定的触发规则，当上传视频命中该规则到该对象时即触发编排。</p>
                      */
                     WorkflowTrigger m_trigger;
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * 编排任务列表。
+                     * <p>编排任务列表。</p>
                      */
                     std::vector<Activity> m_activities;
                     bool m_activitiesHasBeenSet;
 
                     /**
-                     * 媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。
+                     * <p>媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。</p>
                      */
                     TaskOutputStorage m_outputStorage;
                     bool m_outputStorageHasBeenSet;
 
                     /**
-                     * 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致。
+                     * <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致。</p>
                      */
                     std::string m_outputDir;
                     bool m_outputDirHasBeenSet;
 
                     /**
-                     * 任务的事件通知配置，不填代表不获取事件通知。
+                     * <p>任务的事件通知配置，不填代表不获取事件通知。</p>
                      */
                     TaskNotifyConfig m_taskNotifyConfig;
                     bool m_taskNotifyConfigHasBeenSet;
 
                     /**
-                     * 资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
+                     * <p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;

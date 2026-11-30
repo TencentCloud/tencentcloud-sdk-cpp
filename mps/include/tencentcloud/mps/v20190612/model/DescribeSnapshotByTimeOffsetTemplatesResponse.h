@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取符合过滤条件的记录总数。
-                     * @return TotalCount 符合过滤条件的记录总数。
+                     * 获取<p>符合过滤条件的记录总数。</p>
+                     * @return TotalCount <p>符合过滤条件的记录总数。</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取指定时间点截图模板详情列表。
-                     * @return SnapshotByTimeOffsetTemplateSet 指定时间点截图模板详情列表。
+                     * 获取<p>指定时间点截图模板详情列表。</p>
+                     * @return SnapshotByTimeOffsetTemplateSet <p>指定时间点截图模板详情列表。</p>
                      * 
                      */
                     std::vector<SnapshotByTimeOffsetTemplate> GetSnapshotByTimeOffsetTemplateSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 符合过滤条件的记录总数。
+                     * <p>符合过滤条件的记录总数。</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 指定时间点截图模板详情列表。
+                     * <p>指定时间点截图模板详情列表。</p>
                      */
                     std::vector<SnapshotByTimeOffsetTemplate> m_snapshotByTimeOffsetTemplateSet;
                     bool m_snapshotByTimeOffsetTemplateSetHasBeenSet;

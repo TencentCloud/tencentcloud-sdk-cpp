@@ -299,6 +299,27 @@ namespace TencentCloud
                      */
                     bool AggregationCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>最近复测时间</p>
+                     * @return LastCheckTime <p>最近复测时间</p>
+                     * 
+                     */
+                    std::string GetLastCheckTime() const;
+
+                    /**
+                     * 设置<p>最近复测时间</p>
+                     * @param _lastCheckTime <p>最近复测时间</p>
+                     * 
+                     */
+                    void SetLastCheckTime(const std::string& _lastCheckTime);
+
+                    /**
+                     * 判断参数 LastCheckTime 是否已赋值
+                     * @return LastCheckTime 是否已赋值
+                     * 
+                     */
+                    bool LastCheckTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -372,6 +393,12 @@ namespace TencentCloud
                      */
                     int64_t m_aggregationCount;
                     bool m_aggregationCountHasBeenSet;
+
+                    /**
+                     * <p>最近复测时间</p>
+                     */
+                    std::string m_lastCheckTime;
+                    bool m_lastCheckTimeHasBeenSet;
 
                 };
             }

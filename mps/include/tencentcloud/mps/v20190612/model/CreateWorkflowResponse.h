@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取工作流 ID。
-                     * @return WorkflowId 工作流 ID。
+                     * 获取<p>工作流 ID。</p>
+                     * @return WorkflowId <p>工作流 ID。</p>
                      * 
                      */
                     int64_t GetWorkflowId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 工作流 ID。
+                     * <p>工作流 ID。</p>
                      */
                     int64_t m_workflowId;
                     bool m_workflowIdHasBeenSet;

@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool AlertIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API）</p>
-                     * @return AlertCategory <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API）</p>
+                     * 获取<p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/APP_PROTECTION）</p><p>枚举值：</p><ul><li>VIRUS_TROJAN： 病毒木马</li><li>ABNORMAL_LOGIN： 异常登录</li><li>HOST_BEHAVIOR： 主机行为</li><li>NETWORK_BEHAVIOR： 网络行为</li><li>AI_LINK_ENGINE： 多行为攻击</li><li>K8S_API： K8s API 异常请求</li><li>APP_PROTECTION： 应用防护</li></ul>
+                     * @return AlertCategory <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/APP_PROTECTION）</p><p>枚举值：</p><ul><li>VIRUS_TROJAN： 病毒木马</li><li>ABNORMAL_LOGIN： 异常登录</li><li>HOST_BEHAVIOR： 主机行为</li><li>NETWORK_BEHAVIOR： 网络行为</li><li>AI_LINK_ENGINE： 多行为攻击</li><li>K8S_API： K8s API 异常请求</li><li>APP_PROTECTION： 应用防护</li></ul>
                      * 
                      */
                     std::string GetAlertCategory() const;
 
                     /**
-                     * 设置<p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API）</p>
-                     * @param _alertCategory <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API）</p>
+                     * 设置<p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/APP_PROTECTION）</p><p>枚举值：</p><ul><li>VIRUS_TROJAN： 病毒木马</li><li>ABNORMAL_LOGIN： 异常登录</li><li>HOST_BEHAVIOR： 主机行为</li><li>NETWORK_BEHAVIOR： 网络行为</li><li>AI_LINK_ENGINE： 多行为攻击</li><li>K8S_API： K8s API 异常请求</li><li>APP_PROTECTION： 应用防护</li></ul>
+                     * @param _alertCategory <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/APP_PROTECTION）</p><p>枚举值：</p><ul><li>VIRUS_TROJAN： 病毒木马</li><li>ABNORMAL_LOGIN： 异常登录</li><li>HOST_BEHAVIOR： 主机行为</li><li>NETWORK_BEHAVIOR： 网络行为</li><li>AI_LINK_ENGINE： 多行为攻击</li><li>K8S_API： K8s API 异常请求</li><li>APP_PROTECTION： 应用防护</li></ul>
                      * 
                      */
                     void SetAlertCategory(const std::string& _alertCategory);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool AlertCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK）</p>
-                     * @return AlertSubType <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK）</p>
+                     * 获取<p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST）</p><p>枚举值：</p><ul><li>MALWARE_FILE： 恶意文件</li><li>MALWARE_PROCESS： 恶意进程</li><li>RISK_LOGIN： 异常登录</li><li>BRUTE_FORCE： 密码破解</li><li>MALICIOUS_REQUEST： 恶意请求</li><li>HIGH_RISK_COMMAND： 高危命令</li><li>PRIVILEGE_ESCALATION： 本地提权</li><li>REVERSE_SHELL： 反弹Shell</li><li>NETWORK_ATTACK： 网络攻击</li><li>VUL_DEFENSE： 漏洞防御</li><li>MEMORY_SHELL_INJECT： 内存马注入</li><li>MEMORY_SHELL_SCAN： 内存马扫描</li><li>MULTI_BEHAVIOR_ATTACK： 多行为攻击</li><li>ABNORMAL_K8S_API_REQUEST： K8s API 异常请求</li></ul>
+                     * @return AlertSubType <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST）</p><p>枚举值：</p><ul><li>MALWARE_FILE： 恶意文件</li><li>MALWARE_PROCESS： 恶意进程</li><li>RISK_LOGIN： 异常登录</li><li>BRUTE_FORCE： 密码破解</li><li>MALICIOUS_REQUEST： 恶意请求</li><li>HIGH_RISK_COMMAND： 高危命令</li><li>PRIVILEGE_ESCALATION： 本地提权</li><li>REVERSE_SHELL： 反弹Shell</li><li>NETWORK_ATTACK： 网络攻击</li><li>VUL_DEFENSE： 漏洞防御</li><li>MEMORY_SHELL_INJECT： 内存马注入</li><li>MEMORY_SHELL_SCAN： 内存马扫描</li><li>MULTI_BEHAVIOR_ATTACK： 多行为攻击</li><li>ABNORMAL_K8S_API_REQUEST： K8s API 异常请求</li></ul>
                      * 
                      */
                     std::string GetAlertSubType() const;
 
                     /**
-                     * 设置<p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK）</p>
-                     * @param _alertSubType <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK）</p>
+                     * 设置<p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST）</p><p>枚举值：</p><ul><li>MALWARE_FILE： 恶意文件</li><li>MALWARE_PROCESS： 恶意进程</li><li>RISK_LOGIN： 异常登录</li><li>BRUTE_FORCE： 密码破解</li><li>MALICIOUS_REQUEST： 恶意请求</li><li>HIGH_RISK_COMMAND： 高危命令</li><li>PRIVILEGE_ESCALATION： 本地提权</li><li>REVERSE_SHELL： 反弹Shell</li><li>NETWORK_ATTACK： 网络攻击</li><li>VUL_DEFENSE： 漏洞防御</li><li>MEMORY_SHELL_INJECT： 内存马注入</li><li>MEMORY_SHELL_SCAN： 内存马扫描</li><li>MULTI_BEHAVIOR_ATTACK： 多行为攻击</li><li>ABNORMAL_K8S_API_REQUEST： K8s API 异常请求</li></ul>
+                     * @param _alertSubType <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST）</p><p>枚举值：</p><ul><li>MALWARE_FILE： 恶意文件</li><li>MALWARE_PROCESS： 恶意进程</li><li>RISK_LOGIN： 异常登录</li><li>BRUTE_FORCE： 密码破解</li><li>MALICIOUS_REQUEST： 恶意请求</li><li>HIGH_RISK_COMMAND： 高危命令</li><li>PRIVILEGE_ESCALATION： 本地提权</li><li>REVERSE_SHELL： 反弹Shell</li><li>NETWORK_ATTACK： 网络攻击</li><li>VUL_DEFENSE： 漏洞防御</li><li>MEMORY_SHELL_INJECT： 内存马注入</li><li>MEMORY_SHELL_SCAN： 内存马扫描</li><li>MULTI_BEHAVIOR_ATTACK： 多行为攻击</li><li>ABNORMAL_K8S_API_REQUEST： K8s API 异常请求</li></ul>
                      * 
                      */
                     void SetAlertSubType(const std::string& _alertSubType);
@@ -1266,6 +1266,48 @@ namespace TencentCloud
                      */
                     bool PodUniqueIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>应用防护漏洞名称/攻击类型</p>
+                     * @return RaspAttackType <p>应用防护漏洞名称/攻击类型</p>
+                     * 
+                     */
+                    std::string GetRaspAttackType() const;
+
+                    /**
+                     * 设置<p>应用防护漏洞名称/攻击类型</p>
+                     * @param _raspAttackType <p>应用防护漏洞名称/攻击类型</p>
+                     * 
+                     */
+                    void SetRaspAttackType(const std::string& _raspAttackType);
+
+                    /**
+                     * 判断参数 RaspAttackType 是否已赋值
+                     * @return RaspAttackType 是否已赋值
+                     * 
+                     */
+                    bool RaspAttackTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Java 内存马类型展示名，仅 MEMORY_SHELL_SCAN返回</p>
+                     * @return MemshellTypeName <p>Java 内存马类型展示名，仅 MEMORY_SHELL_SCAN返回</p>
+                     * 
+                     */
+                    std::string GetMemshellTypeName() const;
+
+                    /**
+                     * 设置<p>Java 内存马类型展示名，仅 MEMORY_SHELL_SCAN返回</p>
+                     * @param _memshellTypeName <p>Java 内存马类型展示名，仅 MEMORY_SHELL_SCAN返回</p>
+                     * 
+                     */
+                    void SetMemshellTypeName(const std::string& _memshellTypeName);
+
+                    /**
+                     * 判断参数 MemshellTypeName 是否已赋值
+                     * @return MemshellTypeName 是否已赋值
+                     * 
+                     */
+                    bool MemshellTypeNameHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1287,13 +1329,13 @@ namespace TencentCloud
                     bool m_alertIdHasBeenSet;
 
                     /**
-                     * <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API）</p>
+                     * <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/APP_PROTECTION）</p><p>枚举值：</p><ul><li>VIRUS_TROJAN： 病毒木马</li><li>ABNORMAL_LOGIN： 异常登录</li><li>HOST_BEHAVIOR： 主机行为</li><li>NETWORK_BEHAVIOR： 网络行为</li><li>AI_LINK_ENGINE： 多行为攻击</li><li>K8S_API： K8s API 异常请求</li><li>APP_PROTECTION： 应用防护</li></ul>
                      */
                     std::string m_alertCategory;
                     bool m_alertCategoryHasBeenSet;
 
                     /**
-                     * <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK）</p>
+                     * <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST）</p><p>枚举值：</p><ul><li>MALWARE_FILE： 恶意文件</li><li>MALWARE_PROCESS： 恶意进程</li><li>RISK_LOGIN： 异常登录</li><li>BRUTE_FORCE： 密码破解</li><li>MALICIOUS_REQUEST： 恶意请求</li><li>HIGH_RISK_COMMAND： 高危命令</li><li>PRIVILEGE_ESCALATION： 本地提权</li><li>REVERSE_SHELL： 反弹Shell</li><li>NETWORK_ATTACK： 网络攻击</li><li>VUL_DEFENSE： 漏洞防御</li><li>MEMORY_SHELL_INJECT： 内存马注入</li><li>MEMORY_SHELL_SCAN： 内存马扫描</li><li>MULTI_BEHAVIOR_ATTACK： 多行为攻击</li><li>ABNORMAL_K8S_API_REQUEST： K8s API 异常请求</li></ul>
                      */
                     std::string m_alertSubType;
                     bool m_alertSubTypeHasBeenSet;
@@ -1615,6 +1657,18 @@ namespace TencentCloud
                      */
                     std::string m_podUniqueId;
                     bool m_podUniqueIdHasBeenSet;
+
+                    /**
+                     * <p>应用防护漏洞名称/攻击类型</p>
+                     */
+                    std::string m_raspAttackType;
+                    bool m_raspAttackTypeHasBeenSet;
+
+                    /**
+                     * <p>Java 内存马类型展示名，仅 MEMORY_SHELL_SCAN返回</p>
+                     */
+                    std::string m_memshellTypeName;
+                    bool m_memshellTypeNameHasBeenSet;
 
                 };
             }

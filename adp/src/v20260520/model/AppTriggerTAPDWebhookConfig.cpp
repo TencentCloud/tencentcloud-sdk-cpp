@@ -22,7 +22,8 @@ using namespace std;
 
 AppTriggerTAPDWebhookConfig::AppTriggerTAPDWebhookConfig() :
     m_eventListHasBeenSet(false),
-    m_projectIdHasBeenSet(false)
+    m_projectIdHasBeenSet(false),
+    m_projectNameHasBeenSet(false)
 {
 }
 
@@ -54,6 +55,16 @@ CoreInternalOutcome AppTriggerTAPDWebhookConfig::Deserialize(const rapidjson::Va
         m_projectIdHasBeenSet = true;
     }
 
+    if (value.HasMember("ProjectName") && !value["ProjectName"].IsNull())
+    {
+        if (!value["ProjectName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AppTriggerTAPDWebhookConfig.ProjectName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_projectName = string(value["ProjectName"].GetString());
+        m_projectNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -80,6 +91,14 @@ void AppTriggerTAPDWebhookConfig::ToJsonObject(rapidjson::Value &value, rapidjso
         string key = "ProjectId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_projectId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_projectNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProjectName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_projectName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -115,5 +134,21 @@ void AppTriggerTAPDWebhookConfig::SetProjectId(const string& _projectId)
 bool AppTriggerTAPDWebhookConfig::ProjectIdHasBeenSet() const
 {
     return m_projectIdHasBeenSet;
+}
+
+string AppTriggerTAPDWebhookConfig::GetProjectName() const
+{
+    return m_projectName;
+}
+
+void AppTriggerTAPDWebhookConfig::SetProjectName(const string& _projectName)
+{
+    m_projectName = _projectName;
+    m_projectNameHasBeenSet = true;
+}
+
+bool AppTriggerTAPDWebhookConfig::ProjectNameHasBeenSet() const
+{
+    return m_projectNameHasBeenSet;
 }
 

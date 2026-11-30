@@ -44,7 +44,9 @@ ModelKeyInfoItem::ModelKeyInfoItem() :
     m_cMRPrivateNetworkTunnelNameHasBeenSet(false),
     m_healthCheckConfigsHasBeenSet(false),
     m_capabilityHasBeenSet(false),
-    m_endpointPathHasBeenSet(false)
+    m_endpointPathHasBeenSet(false),
+    m_connectionTypeHasBeenSet(false),
+    m_intranetSiteHasBeenSet(false)
 {
 }
 
@@ -353,6 +355,26 @@ CoreInternalOutcome ModelKeyInfoItem::Deserialize(const rapidjson::Value &value)
         m_endpointPathHasBeenSet = true;
     }
 
+    if (value.HasMember("ConnectionType") && !value["ConnectionType"].IsNull())
+    {
+        if (!value["ConnectionType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ModelKeyInfoItem.ConnectionType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_connectionType = string(value["ConnectionType"].GetString());
+        m_connectionTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("IntranetSite") && !value["IntranetSite"].IsNull())
+    {
+        if (!value["IntranetSite"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ModelKeyInfoItem.IntranetSite` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_intranetSite = string(value["IntranetSite"].GetString());
+        m_intranetSiteHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -591,6 +613,22 @@ void ModelKeyInfoItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "EndpointPath";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_endpointPath.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_connectionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConnectionType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_connectionType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_intranetSiteHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IntranetSite";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_intranetSite.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -978,5 +1016,37 @@ void ModelKeyInfoItem::SetEndpointPath(const string& _endpointPath)
 bool ModelKeyInfoItem::EndpointPathHasBeenSet() const
 {
     return m_endpointPathHasBeenSet;
+}
+
+string ModelKeyInfoItem::GetConnectionType() const
+{
+    return m_connectionType;
+}
+
+void ModelKeyInfoItem::SetConnectionType(const string& _connectionType)
+{
+    m_connectionType = _connectionType;
+    m_connectionTypeHasBeenSet = true;
+}
+
+bool ModelKeyInfoItem::ConnectionTypeHasBeenSet() const
+{
+    return m_connectionTypeHasBeenSet;
+}
+
+string ModelKeyInfoItem::GetIntranetSite() const
+{
+    return m_intranetSite;
+}
+
+void ModelKeyInfoItem::SetIntranetSite(const string& _intranetSite)
+{
+    m_intranetSite = _intranetSite;
+    m_intranetSiteHasBeenSet = true;
+}
+
+bool ModelKeyInfoItem::IntranetSiteHasBeenSet() const
+{
+    return m_intranetSiteHasBeenSet;
 }
 

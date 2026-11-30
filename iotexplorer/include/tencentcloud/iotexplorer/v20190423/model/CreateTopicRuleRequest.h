@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则名称
-                     * @return RuleName 规则名称
+                     * 获取<p>规则名称</p>
+                     * @return RuleName <p>规则名称</p>
                      * 
                      */
                     std::string GetRuleName() const;
 
                     /**
-                     * 设置规则名称
-                     * @param _ruleName 规则名称
+                     * 设置<p>规则名称</p>
+                     * @param _ruleName <p>规则名称</p>
                      * 
                      */
                     void SetRuleName(const std::string& _ruleName);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool RuleNameHasBeenSet() const;
 
                     /**
-                     * 获取规则内容
-                     * @return TopicRulePayload 规则内容
+                     * 获取<p>规则内容</p>
+                     * @return TopicRulePayload <p>规则内容</p>
                      * 
                      */
                     TopicRulePayload GetTopicRulePayload() const;
 
                     /**
-                     * 设置规则内容
-                     * @param _topicRulePayload 规则内容
+                     * 设置<p>规则内容</p>
+                     * @param _topicRulePayload <p>规则内容</p>
                      * 
                      */
                     void SetTopicRulePayload(const TopicRulePayload& _topicRulePayload);
@@ -85,19 +85,46 @@ namespace TencentCloud
                      */
                     bool TopicRulePayloadHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return InstanceId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _instanceId <p>实例id</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 规则名称
+                     * <p>规则名称</p>
                      */
                     std::string m_ruleName;
                     bool m_ruleNameHasBeenSet;
 
                     /**
-                     * 规则内容
+                     * <p>规则内容</p>
                      */
                     TopicRulePayload m_topicRulePayload;
                     bool m_topicRulePayloadHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
 
                 };
             }

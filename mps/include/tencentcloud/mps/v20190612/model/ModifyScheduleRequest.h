@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取编排唯一标识。
-                     * @return ScheduleId 编排唯一标识。
+                     * 获取<p>编排唯一标识。</p>
+                     * @return ScheduleId <p>编排唯一标识。</p>
                      * 
                      */
                     int64_t GetScheduleId() const;
 
                     /**
-                     * 设置编排唯一标识。
-                     * @param _scheduleId 编排唯一标识。
+                     * 设置<p>编排唯一标识。</p>
+                     * @param _scheduleId <p>编排唯一标识。</p>
                      * 
                      */
                     void SetScheduleId(const int64_t& _scheduleId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ScheduleIdHasBeenSet() const;
 
                     /**
-                     * 获取编排名称。
-                     * @return ScheduleName 编排名称。
+                     * 获取<p>编排名称。</p>
+                     * @return ScheduleName <p>编排名称。</p>
                      * 
                      */
                     std::string GetScheduleName() const;
 
                     /**
-                     * 设置编排名称。
-                     * @param _scheduleName 编排名称。
+                     * 设置<p>编排名称。</p>
+                     * @param _scheduleName <p>编排名称。</p>
                      * 
                      */
                     void SetScheduleName(const std::string& _scheduleName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ScheduleNameHasBeenSet() const;
 
                     /**
-                     * 获取编排绑定的触发规则。
-                     * @return Trigger 编排绑定的触发规则。
+                     * 获取<p>编排绑定的触发规则。</p>
+                     * @return Trigger <p>编排绑定的触发规则。</p>
                      * 
                      */
                     WorkflowTrigger GetTrigger() const;
 
                     /**
-                     * 设置编排绑定的触发规则。
-                     * @param _trigger 编排绑定的触发规则。
+                     * 设置<p>编排绑定的触发规则。</p>
+                     * @param _trigger <p>编排绑定的触发规则。</p>
                      * 
                      */
                     void SetTrigger(const WorkflowTrigger& _trigger);
@@ -110,19 +110,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取编排任务列表。
-注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。
-                     * @return Activities 编排任务列表。
-注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。
+                     * 获取<p>编排任务列表。<br>注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。</p>
+                     * @return Activities <p>编排任务列表。<br>注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。</p>
                      * 
                      */
                     std::vector<Activity> GetActivities() const;
 
                     /**
-                     * 设置编排任务列表。
-注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。
-                     * @param _activities 编排任务列表。
-注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。
+                     * 设置<p>编排任务列表。<br>注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。</p>
+                     * @param _activities <p>编排任务列表。<br>注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。</p>
                      * 
                      */
                     void SetActivities(const std::vector<Activity>& _activities);
@@ -135,15 +131,15 @@ namespace TencentCloud
                     bool ActivitiesHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理的文件输出存储位置。
-                     * @return OutputStorage 媒体处理的文件输出存储位置。
+                     * 获取<p>媒体处理的文件输出存储位置。</p>
+                     * @return OutputStorage <p>媒体处理的文件输出存储位置。</p>
                      * 
                      */
                     TaskOutputStorage GetOutputStorage() const;
 
                     /**
-                     * 设置媒体处理的文件输出存储位置。
-                     * @param _outputStorage 媒体处理的文件输出存储位置。
+                     * 设置<p>媒体处理的文件输出存储位置。</p>
+                     * @param _outputStorage <p>媒体处理的文件输出存储位置。</p>
                      * 
                      */
                     void SetOutputStorage(const TaskOutputStorage& _outputStorage);
@@ -156,19 +152,15 @@ namespace TencentCloud
                     bool OutputStorageHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾。
-注意：如果设置为空，则表示取消老配置的OutputDir值。
-                     * @return OutputDir 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾。
-注意：如果设置为空，则表示取消老配置的OutputDir值。
+                     * 获取<p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。<br>注意：如果设置为空，则表示取消老配置的OutputDir值。</p>
+                     * @return OutputDir <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。<br>注意：如果设置为空，则表示取消老配置的OutputDir值。</p>
                      * 
                      */
                     std::string GetOutputDir() const;
 
                     /**
-                     * 设置媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾。
-注意：如果设置为空，则表示取消老配置的OutputDir值。
-                     * @param _outputDir 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾。
-注意：如果设置为空，则表示取消老配置的OutputDir值。
+                     * 设置<p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。<br>注意：如果设置为空，则表示取消老配置的OutputDir值。</p>
+                     * @param _outputDir <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。<br>注意：如果设置为空，则表示取消老配置的OutputDir值。</p>
                      * 
                      */
                     void SetOutputDir(const std::string& _outputDir);
@@ -181,15 +173,15 @@ namespace TencentCloud
                     bool OutputDirHasBeenSet() const;
 
                     /**
-                     * 获取任务的事件通知配置。
-                     * @return TaskNotifyConfig 任务的事件通知配置。
+                     * 获取<p>任务的事件通知配置。</p>
+                     * @return TaskNotifyConfig <p>任务的事件通知配置。</p>
                      * 
                      */
                     TaskNotifyConfig GetTaskNotifyConfig() const;
 
                     /**
-                     * 设置任务的事件通知配置。
-                     * @param _taskNotifyConfig 任务的事件通知配置。
+                     * 设置<p>任务的事件通知配置。</p>
+                     * @param _taskNotifyConfig <p>任务的事件通知配置。</p>
                      * 
                      */
                     void SetTaskNotifyConfig(const TaskNotifyConfig& _taskNotifyConfig);
@@ -202,15 +194,15 @@ namespace TencentCloud
                     bool TaskNotifyConfigHasBeenSet() const;
 
                     /**
-                     * 获取资源ID，需要保证对应资源是开启状态。
-                     * @return ResourceId 资源ID，需要保证对应资源是开启状态。
+                     * 获取<p>资源ID，需要保证对应资源是开启状态。</p>
+                     * @return ResourceId <p>资源ID，需要保证对应资源是开启状态。</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置资源ID，需要保证对应资源是开启状态。
-                     * @param _resourceId 资源ID，需要保证对应资源是开启状态。
+                     * 设置<p>资源ID，需要保证对应资源是开启状态。</p>
+                     * @param _resourceId <p>资源ID，需要保证对应资源是开启状态。</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -225,51 +217,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 编排唯一标识。
+                     * <p>编排唯一标识。</p>
                      */
                     int64_t m_scheduleId;
                     bool m_scheduleIdHasBeenSet;
 
                     /**
-                     * 编排名称。
+                     * <p>编排名称。</p>
                      */
                     std::string m_scheduleName;
                     bool m_scheduleNameHasBeenSet;
 
                     /**
-                     * 编排绑定的触发规则。
+                     * <p>编排绑定的触发规则。</p>
                      */
                     WorkflowTrigger m_trigger;
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * 编排任务列表。
-注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。
+                     * <p>编排任务列表。<br>注意：内部不允许部分更新，如果需要更新需全量提交编排任务列表。</p>
                      */
                     std::vector<Activity> m_activities;
                     bool m_activitiesHasBeenSet;
 
                     /**
-                     * 媒体处理的文件输出存储位置。
+                     * <p>媒体处理的文件输出存储位置。</p>
                      */
                     TaskOutputStorage m_outputStorage;
                     bool m_outputStorageHasBeenSet;
 
                     /**
-                     * 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾。
-注意：如果设置为空，则表示取消老配置的OutputDir值。
+                     * <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。<br>注意：如果设置为空，则表示取消老配置的OutputDir值。</p>
                      */
                     std::string m_outputDir;
                     bool m_outputDirHasBeenSet;
 
                     /**
-                     * 任务的事件通知配置。
+                     * <p>任务的事件通知配置。</p>
                      */
                     TaskNotifyConfig m_taskNotifyConfig;
                     bool m_taskNotifyConfigHasBeenSet;
 
                     /**
-                     * 资源ID，需要保证对应资源是开启状态。
+                     * <p>资源ID，需要保证对应资源是开启状态。</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;

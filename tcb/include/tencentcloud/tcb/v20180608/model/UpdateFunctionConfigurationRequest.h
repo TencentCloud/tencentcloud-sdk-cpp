@@ -25,7 +25,6 @@
 #include <tencentcloud/tcb/v20180608/model/FunctionVpcConfig.h>
 #include <tencentcloud/tcb/v20180608/model/FunctionPublicNetConfig.h>
 #include <tencentcloud/tcb/v20180608/model/FunctionLayer.h>
-#include <tencentcloud/tcb/v20180608/model/FunctionEipConfigFixed.h>
 
 
 namespace TencentCloud
@@ -446,27 +445,6 @@ namespace TencentCloud
                      */
                     bool IgnoreSysLogHasBeenSet() const;
 
-                    /**
-                     * 获取<p>固定IP配置</p>
-                     * @return EipConfig <p>固定IP配置</p>
-                     * 
-                     */
-                    std::vector<FunctionEipConfigFixed> GetEipConfig() const;
-
-                    /**
-                     * 设置<p>固定IP配置</p>
-                     * @param _eipConfig <p>固定IP配置</p>
-                     * 
-                     */
-                    void SetEipConfig(const std::vector<FunctionEipConfigFixed>& _eipConfig);
-
-                    /**
-                     * 判断参数 EipConfig 是否已赋值
-                     * @return EipConfig 是否已赋值
-                     * 
-                     */
-                    bool EipConfigHasBeenSet() const;
-
                 private:
 
                     /**
@@ -582,12 +560,6 @@ namespace TencentCloud
                      */
                     std::string m_ignoreSysLog;
                     bool m_ignoreSysLogHasBeenSet;
-
-                    /**
-                     * <p>固定IP配置</p>
-                     */
-                    std::vector<FunctionEipConfigFixed> m_eipConfig;
-                    bool m_eipConfigHasBeenSet;
 
                 };
             }

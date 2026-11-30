@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Agent 业务 ID
-                     * @return AgentId Agent 业务 ID
+                     * 获取<p>Agent 业务 ID</p>
+                     * @return AgentId <p>Agent 业务 ID</p>
                      * 
                      */
                     std::string GetAgentId() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool AgentIdHasBeenSet() const;
 
                     /**
-                     * 获取Agent 名称
-                     * @return AgentName Agent 名称
+                     * 获取<p>Agent 名称</p>
+                     * @return AgentName <p>Agent 名称</p>
                      * 
                      */
                     std::string GetAgentName() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool AgentNameHasBeenSet() const;
 
                     /**
-                     * 获取Agent 描述
-                     * @return Description Agent 描述
+                     * 获取<p>Agent 描述</p>
+                     * @return Description <p>Agent 描述</p>
                      * 
                      */
                     std::string GetDescription() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取头像 URL
-                     * @return AvatarUrl 头像 URL
+                     * 获取<p>头像 URL</p>
+                     * @return AvatarUrl <p>头像 URL</p>
                      * 
                      */
                     std::string GetAvatarUrl() const;
@@ -102,8 +102,8 @@ namespace TencentCloud
                     bool AvatarUrlHasBeenSet() const;
 
                     /**
-                     * 获取是否调试 Agent
-                     * @return IsDebug 是否调试 Agent
+                     * 获取<p>是否调试 Agent</p>
+                     * @return IsDebug <p>是否调试 Agent</p>
                      * 
                      */
                     bool GetIsDebug() const;
@@ -116,8 +116,8 @@ namespace TencentCloud
                     bool IsDebugHasBeenSet() const;
 
                     /**
-                     * 获取创建时间（RFC3339）
-                     * @return CreatedTime 创建时间（RFC3339）
+                     * 获取<p>创建时间（RFC3339）</p>
+                     * @return CreatedTime <p>创建时间（RFC3339）</p>
                      * 
                      */
                     std::string GetCreatedTime() const;
@@ -130,8 +130,8 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取更新时间（RFC3339）
-                     * @return ModifiedTime 更新时间（RFC3339）
+                     * 获取<p>更新时间（RFC3339）</p>
+                     * @return ModifiedTime <p>更新时间（RFC3339）</p>
                      * 
                      */
                     std::string GetModifiedTime() const;
@@ -144,8 +144,8 @@ namespace TencentCloud
                     bool ModifiedTimeHasBeenSet() const;
 
                     /**
-                     * 获取流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
-                     * @return RoutingSet 流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
+                     * 获取<p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
+                     * @return RoutingSet <p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
                      * 
                      */
                     std::vector<RoutingItem> GetRoutingSet() const;
@@ -158,8 +158,8 @@ namespace TencentCloud
                     bool RoutingSetHasBeenSet() const;
 
                     /**
-                     * 获取A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
-                     * @return A2AConfig A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
+                     * 获取<p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
+                     * @return A2AConfig <p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
                      * 
                      */
                     A2AConfig GetA2AConfig() const;
@@ -172,8 +172,8 @@ namespace TencentCloud
                     bool A2AConfigHasBeenSet() const;
 
                     /**
-                     * 获取绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
-                     * @return AccountId 绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+                     * 获取<p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
+                     * @return AccountId <p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
                      * 
                      */
                     std::string GetAccountId() const;
@@ -188,61 +188,61 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Agent 业务 ID
+                     * <p>Agent 业务 ID</p>
                      */
                     std::string m_agentId;
                     bool m_agentIdHasBeenSet;
 
                     /**
-                     * Agent 名称
+                     * <p>Agent 名称</p>
                      */
                     std::string m_agentName;
                     bool m_agentNameHasBeenSet;
 
                     /**
-                     * Agent 描述
+                     * <p>Agent 描述</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 头像 URL
+                     * <p>头像 URL</p>
                      */
                     std::string m_avatarUrl;
                     bool m_avatarUrlHasBeenSet;
 
                     /**
-                     * 是否调试 Agent
+                     * <p>是否调试 Agent</p>
                      */
                     bool m_isDebug;
                     bool m_isDebugHasBeenSet;
 
                     /**
-                     * 创建时间（RFC3339）
+                     * <p>创建时间（RFC3339）</p>
                      */
                     std::string m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 更新时间（RFC3339）
+                     * <p>更新时间（RFC3339）</p>
                      */
                     std::string m_modifiedTime;
                     bool m_modifiedTimeHasBeenSet;
 
                     /**
-                     * 流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
+                     * <p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
                      */
                     std::vector<RoutingItem> m_routingSet;
                     bool m_routingSetHasBeenSet;
 
                     /**
-                     * A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
+                     * <p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
                      */
                     A2AConfig m_a2AConfig;
                     bool m_a2AConfigHasBeenSet;
 
                     /**
-                     * 绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+                     * <p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
                      */
                     std::string m_accountId;
                     bool m_accountIdHasBeenSet;

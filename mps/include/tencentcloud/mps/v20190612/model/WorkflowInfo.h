@@ -54,15 +54,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取工作流 ID。
-                     * @return WorkflowId 工作流 ID。
+                     * 获取<p>工作流 ID。</p>
+                     * @return WorkflowId <p>工作流 ID。</p>
                      * 
                      */
                     int64_t GetWorkflowId() const;
 
                     /**
-                     * 设置工作流 ID。
-                     * @param _workflowId 工作流 ID。
+                     * 设置<p>工作流 ID。</p>
+                     * @param _workflowId <p>工作流 ID。</p>
                      * 
                      */
                     void SetWorkflowId(const int64_t& _workflowId);
@@ -75,15 +75,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取工作流名称。
-                     * @return WorkflowName 工作流名称。
+                     * 获取<p>工作流名称。</p>
+                     * @return WorkflowName <p>工作流名称。</p>
                      * 
                      */
                     std::string GetWorkflowName() const;
 
                     /**
-                     * 设置工作流名称。
-                     * @param _workflowName 工作流名称。
+                     * 设置<p>工作流名称。</p>
+                     * @param _workflowName <p>工作流名称。</p>
                      * 
                      */
                     void SetWorkflowName(const std::string& _workflowName);
@@ -96,23 +96,15 @@ namespace TencentCloud
                     bool WorkflowNameHasBeenSet() const;
 
                     /**
-                     * 获取工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
-                     * @return Status 工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
+                     * 获取<p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
+                     * @return Status <p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
-                     * @param _status 工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
+                     * 设置<p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
+                     * @param _status <p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -125,15 +117,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
-                     * @return Trigger 工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
+                     * 获取<p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+                     * @return Trigger <p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
                      * 
                      */
                     WorkflowTrigger GetTrigger() const;
 
                     /**
-                     * 设置工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
-                     * @param _trigger 工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
+                     * 设置<p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+                     * @param _trigger <p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
                      * 
                      */
                     void SetTrigger(const WorkflowTrigger& _trigger);
@@ -146,15 +138,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理的文件输出存储位置。
-                     * @return OutputStorage 媒体处理的文件输出存储位置。
+                     * 获取<p>媒体处理的文件输出存储位置。</p>
+                     * @return OutputStorage <p>媒体处理的文件输出存储位置。</p>
                      * 
                      */
                     TaskOutputStorage GetOutputStorage() const;
 
                     /**
-                     * 设置媒体处理的文件输出存储位置。
-                     * @param _outputStorage 媒体处理的文件输出存储位置。
+                     * 设置<p>媒体处理的文件输出存储位置。</p>
+                     * @param _outputStorage <p>媒体处理的文件输出存储位置。</p>
                      * 
                      */
                     void SetOutputStorage(const TaskOutputStorage& _outputStorage);
@@ -167,15 +159,15 @@ namespace TencentCloud
                     bool OutputStorageHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理类型任务参数。
-                     * @return MediaProcessTask 媒体处理类型任务参数。
+                     * 获取<p>媒体处理类型任务参数。</p>
+                     * @return MediaProcessTask <p>媒体处理类型任务参数。</p>
                      * 
                      */
                     MediaProcessTaskInput GetMediaProcessTask() const;
 
                     /**
-                     * 设置媒体处理类型任务参数。
-                     * @param _mediaProcessTask 媒体处理类型任务参数。
+                     * 设置<p>媒体处理类型任务参数。</p>
+                     * @param _mediaProcessTask <p>媒体处理类型任务参数。</p>
                      * 
                      */
                     void SetMediaProcessTask(const MediaProcessTaskInput& _mediaProcessTask);
@@ -188,18 +180,18 @@ namespace TencentCloud
                     bool MediaProcessTaskHasBeenSet() const;
 
                     /**
-                     * 获取视频内容审核类型任务参数。
+                     * 获取<p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AiContentReviewTask 视频内容审核类型任务参数。
+                     * @return AiContentReviewTask <p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     AiContentReviewTaskInput GetAiContentReviewTask() const;
 
                     /**
-                     * 设置视频内容审核类型任务参数。
+                     * 设置<p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _aiContentReviewTask 视频内容审核类型任务参数。
+                     * @param _aiContentReviewTask <p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -213,18 +205,18 @@ namespace TencentCloud
                     bool AiContentReviewTaskHasBeenSet() const;
 
                     /**
-                     * 获取视频内容分析类型任务参数。
+                     * 获取<p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AiAnalysisTask 视频内容分析类型任务参数。
+                     * @return AiAnalysisTask <p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     AiAnalysisTaskInput GetAiAnalysisTask() const;
 
                     /**
-                     * 设置视频内容分析类型任务参数。
+                     * 设置<p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _aiAnalysisTask 视频内容分析类型任务参数。
+                     * @param _aiAnalysisTask <p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -238,18 +230,18 @@ namespace TencentCloud
                     bool AiAnalysisTaskHasBeenSet() const;
 
                     /**
-                     * 获取视频内容识别类型任务参数。
+                     * 获取<p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AiRecognitionTask 视频内容识别类型任务参数。
+                     * @return AiRecognitionTask <p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     AiRecognitionTaskInput GetAiRecognitionTask() const;
 
                     /**
-                     * 设置视频内容识别类型任务参数。
+                     * 设置<p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _aiRecognitionTask 视频内容识别类型任务参数。
+                     * @param _aiRecognitionTask <p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -263,15 +255,15 @@ namespace TencentCloud
                     bool AiRecognitionTaskHasBeenSet() const;
 
                     /**
-                     * 获取任务的事件通知信息，不填代表不获取事件通知。
-                     * @return TaskNotifyConfig 任务的事件通知信息，不填代表不获取事件通知。
+                     * 获取<p>任务的事件通知信息，不填代表不获取事件通知。</p>
+                     * @return TaskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p>
                      * 
                      */
                     TaskNotifyConfig GetTaskNotifyConfig() const;
 
                     /**
-                     * 设置任务的事件通知信息，不填代表不获取事件通知。
-                     * @param _taskNotifyConfig 任务的事件通知信息，不填代表不获取事件通知。
+                     * 设置<p>任务的事件通知信息，不填代表不获取事件通知。</p>
+                     * @param _taskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p>
                      * 
                      */
                     void SetTaskNotifyConfig(const TaskNotifyConfig& _taskNotifyConfig);
@@ -284,15 +276,15 @@ namespace TencentCloud
                     bool TaskNotifyConfigHasBeenSet() const;
 
                     /**
-                     * 获取任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
-                     * @return TaskPriority 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+                     * 获取<p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+                     * @return TaskPriority <p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
                      * 
                      */
                     int64_t GetTaskPriority() const;
 
                     /**
-                     * 设置任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
-                     * @param _taskPriority 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+                     * 设置<p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+                     * @param _taskPriority <p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
                      * 
                      */
                     void SetTaskPriority(const int64_t& _taskPriority);
@@ -305,15 +297,15 @@ namespace TencentCloud
                     bool TaskPriorityHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
-                     * @return OutputDir 媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
+                     * 获取<p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
+                     * @return OutputDir <p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
                      * 
                      */
                     std::string GetOutputDir() const;
 
                     /**
-                     * 设置媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
-                     * @param _outputDir 媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
+                     * 设置<p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
+                     * @param _outputDir <p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
                      * 
                      */
                     void SetOutputDir(const std::string& _outputDir);
@@ -326,15 +318,15 @@ namespace TencentCloud
                     bool OutputDirHasBeenSet() const;
 
                     /**
-                     * 获取工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @return CreateTime 工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 获取<p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @return CreateTime <p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @param _createTime 工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 设置<p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @param _createTime <p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -347,15 +339,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @return UpdateTime 工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 获取<p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @return UpdateTime <p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-                     * @param _updateTime 工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * 设置<p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+                     * @param _updateTime <p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -370,90 +362,88 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 工作流 ID。
+                     * <p>工作流 ID。</p>
                      */
                     int64_t m_workflowId;
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * 工作流名称。
+                     * <p>工作流名称。</p>
                      */
                     std::string m_workflowName;
                     bool m_workflowNameHasBeenSet;
 
                     /**
-                     * 工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
+                     * <p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
+                     * <p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
                      */
                     WorkflowTrigger m_trigger;
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * 媒体处理的文件输出存储位置。
+                     * <p>媒体处理的文件输出存储位置。</p>
                      */
                     TaskOutputStorage m_outputStorage;
                     bool m_outputStorageHasBeenSet;
 
                     /**
-                     * 媒体处理类型任务参数。
+                     * <p>媒体处理类型任务参数。</p>
                      */
                     MediaProcessTaskInput m_mediaProcessTask;
                     bool m_mediaProcessTaskHasBeenSet;
 
                     /**
-                     * 视频内容审核类型任务参数。
+                     * <p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     AiContentReviewTaskInput m_aiContentReviewTask;
                     bool m_aiContentReviewTaskHasBeenSet;
 
                     /**
-                     * 视频内容分析类型任务参数。
+                     * <p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     AiAnalysisTaskInput m_aiAnalysisTask;
                     bool m_aiAnalysisTaskHasBeenSet;
 
                     /**
-                     * 视频内容识别类型任务参数。
+                     * <p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     AiRecognitionTaskInput m_aiRecognitionTask;
                     bool m_aiRecognitionTaskHasBeenSet;
 
                     /**
-                     * 任务的事件通知信息，不填代表不获取事件通知。
+                     * <p>任务的事件通知信息，不填代表不获取事件通知。</p>
                      */
                     TaskNotifyConfig m_taskNotifyConfig;
                     bool m_taskNotifyConfigHasBeenSet;
 
                     /**
-                     * 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+                     * <p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
                      */
                     int64_t m_taskPriority;
                     bool m_taskPriorityHasBeenSet;
 
                     /**
-                     * 媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
+                     * <p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
                      */
                     std::string m_outputDir;
                     bool m_outputDirHasBeenSet;
 
                     /**
-                     * 工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * <p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+                     * <p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

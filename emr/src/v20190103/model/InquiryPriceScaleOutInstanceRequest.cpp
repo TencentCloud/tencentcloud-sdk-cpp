@@ -36,7 +36,8 @@ InquiryPriceScaleOutInstanceRequest::InquiryPriceScaleOutInstanceRequest() :
     m_resourceBaseTypeHasBeenSet(false),
     m_computeResourceIdHasBeenSet(false),
     m_hardwareResourceTypeHasBeenSet(false),
-    m_nodeGroupIdHasBeenSet(false)
+    m_nodeGroupIdHasBeenSet(false),
+    m_nodeTypeHasBeenSet(false)
 {
 }
 
@@ -157,6 +158,14 @@ string InquiryPriceScaleOutInstanceRequest::ToJsonString() const
         string key = "NodeGroupId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_nodeGroupId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nodeTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_nodeType.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -389,6 +398,22 @@ void InquiryPriceScaleOutInstanceRequest::SetNodeGroupId(const string& _nodeGrou
 bool InquiryPriceScaleOutInstanceRequest::NodeGroupIdHasBeenSet() const
 {
     return m_nodeGroupIdHasBeenSet;
+}
+
+string InquiryPriceScaleOutInstanceRequest::GetNodeType() const
+{
+    return m_nodeType;
+}
+
+void InquiryPriceScaleOutInstanceRequest::SetNodeType(const string& _nodeType)
+{
+    m_nodeType = _nodeType;
+    m_nodeTypeHasBeenSet = true;
+}
+
+bool InquiryPriceScaleOutInstanceRequest::NodeTypeHasBeenSet() const
+{
+    return m_nodeTypeHasBeenSet;
 }
 
 

@@ -67,6 +67,27 @@ namespace TencentCloud
                      */
                     bool AnalysisSpaceIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+                     * @return PrepareStatus <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+                     * 
+                     */
+                    std::string GetPrepareStatus() const;
+
+                    /**
+                     * 设置<p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+                     * @param _prepareStatus <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+                     * 
+                     */
+                    void SetPrepareStatus(const std::string& _prepareStatus);
+
+                    /**
+                     * 判断参数 PrepareStatus 是否已赋值
+                     * @return PrepareStatus 是否已赋值
+                     * 
+                     */
+                    bool PrepareStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -74,6 +95,12 @@ namespace TencentCloud
                      */
                     std::string m_analysisSpaceId;
                     bool m_analysisSpaceIdHasBeenSet;
+
+                    /**
+                     * <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+                     */
+                    std::string m_prepareStatus;
+                    bool m_prepareStatusHasBeenSet;
 
                 };
             }

@@ -32,7 +32,10 @@ AnalysisSpaceListItem::AnalysisSpaceListItem() :
     m_ownerNameHasBeenSet(false),
     m_avatarHasBeenSet(false),
     m_updateUserUinHasBeenSet(false),
-    m_modifyTimeHasBeenSet(false)
+    m_modifyTimeHasBeenSet(false),
+    m_healthHasBeenSet(false),
+    m_prepareStatusHasBeenSet(false),
+    m_prepareErrorHasBeenSet(false)
 {
 }
 
@@ -161,6 +164,43 @@ CoreInternalOutcome AnalysisSpaceListItem::Deserialize(const rapidjson::Value &v
         m_modifyTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("Health") && !value["Health"].IsNull())
+    {
+        if (!value["Health"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AnalysisSpaceListItem.Health` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_health.Deserialize(value["Health"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_healthHasBeenSet = true;
+    }
+
+    if (value.HasMember("PrepareStatus") && !value["PrepareStatus"].IsNull())
+    {
+        if (!value["PrepareStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AnalysisSpaceListItem.PrepareStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_prepareStatus = string(value["PrepareStatus"].GetString());
+        m_prepareStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("PrepareError") && !value["PrepareError"].IsNull())
+    {
+        if (!value["PrepareError"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AnalysisSpaceListItem.PrepareError` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_prepareError = string(value["PrepareError"].GetString());
+        m_prepareErrorHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -262,6 +302,31 @@ void AnalysisSpaceListItem::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "ModifyTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_modifyTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_healthHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Health";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_health.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_prepareStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrepareStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_prepareStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_prepareErrorHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrepareError";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_prepareError.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -457,5 +522,53 @@ void AnalysisSpaceListItem::SetModifyTime(const string& _modifyTime)
 bool AnalysisSpaceListItem::ModifyTimeHasBeenSet() const
 {
     return m_modifyTimeHasBeenSet;
+}
+
+AnalysisAgentHealth AnalysisSpaceListItem::GetHealth() const
+{
+    return m_health;
+}
+
+void AnalysisSpaceListItem::SetHealth(const AnalysisAgentHealth& _health)
+{
+    m_health = _health;
+    m_healthHasBeenSet = true;
+}
+
+bool AnalysisSpaceListItem::HealthHasBeenSet() const
+{
+    return m_healthHasBeenSet;
+}
+
+string AnalysisSpaceListItem::GetPrepareStatus() const
+{
+    return m_prepareStatus;
+}
+
+void AnalysisSpaceListItem::SetPrepareStatus(const string& _prepareStatus)
+{
+    m_prepareStatus = _prepareStatus;
+    m_prepareStatusHasBeenSet = true;
+}
+
+bool AnalysisSpaceListItem::PrepareStatusHasBeenSet() const
+{
+    return m_prepareStatusHasBeenSet;
+}
+
+string AnalysisSpaceListItem::GetPrepareError() const
+{
+    return m_prepareError;
+}
+
+void AnalysisSpaceListItem::SetPrepareError(const string& _prepareError)
+{
+    m_prepareError = _prepareError;
+    m_prepareErrorHasBeenSet = true;
+}
+
+bool AnalysisSpaceListItem::PrepareErrorHasBeenSet() const
+{
+    return m_prepareErrorHasBeenSet;
 }
 

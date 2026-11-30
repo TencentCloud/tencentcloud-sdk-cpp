@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取S3 bucket。
+                     * 获取<p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return S3Bucket S3 bucket。
+                     * @return S3Bucket <p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetS3Bucket() const;
 
                     /**
-                     * 设置S3 bucket。
+                     * 设置<p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _s3Bucket S3 bucket。
+                     * @param _s3Bucket <p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,30 +72,18 @@ namespace TencentCloud
                     bool S3BucketHasBeenSet() const;
 
                     /**
-                     * 获取S3 bucket 对应的区域，目前支持：  
-us-east-1  
-eu-west-3
-
+                     * 获取<p>S3 bucket 对应的区域，目前支持：<br>us-east-1<br>eu-west-3</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return S3Region S3 bucket 对应的区域，目前支持：  
-us-east-1  
-eu-west-3
-
+                     * @return S3Region <p>S3 bucket 对应的区域，目前支持：<br>us-east-1<br>eu-west-3</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetS3Region() const;
 
                     /**
-                     * 设置S3 bucket 对应的区域，目前支持：  
-us-east-1  
-eu-west-3
-
+                     * 设置<p>S3 bucket 对应的区域，目前支持：<br>us-east-1<br>eu-west-3</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _s3Region S3 bucket 对应的区域，目前支持：  
-us-east-1  
-eu-west-3
-
+                     * @param _s3Region <p>S3 bucket 对应的区域，目前支持：<br>us-east-1<br>eu-west-3</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -109,18 +97,18 @@ eu-west-3
                     bool S3RegionHasBeenSet() const;
 
                     /**
-                     * 获取S3 bucket 中的媒体资源路径。
+                     * 获取<p>S3 bucket 中的媒体资源路径。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return S3Object S3 bucket 中的媒体资源路径。
+                     * @return S3Object <p>S3 bucket 中的媒体资源路径。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetS3Object() const;
 
                     /**
-                     * 设置S3 bucket 中的媒体资源路径。
+                     * 设置<p>S3 bucket 中的媒体资源路径。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _s3Object S3 bucket 中的媒体资源路径。
+                     * @param _s3Object <p>S3 bucket 中的媒体资源路径。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -134,18 +122,18 @@ eu-west-3
                     bool S3ObjectHasBeenSet() const;
 
                     /**
-                     * 获取AWS 内网访问 媒体资源的秘钥id。
+                     * 获取<p>AWS 内网访问 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return S3SecretId AWS 内网访问 媒体资源的秘钥id。
+                     * @return S3SecretId <p>AWS 内网访问 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetS3SecretId() const;
 
                     /**
-                     * 设置AWS 内网访问 媒体资源的秘钥id。
+                     * 设置<p>AWS 内网访问 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _s3SecretId AWS 内网访问 媒体资源的秘钥id。
+                     * @param _s3SecretId <p>AWS 内网访问 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -159,18 +147,18 @@ eu-west-3
                     bool S3SecretIdHasBeenSet() const;
 
                     /**
-                     * 获取AWS 内网访问 媒体资源的秘钥key。
+                     * 获取<p>AWS 内网访问 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return S3SecretKey AWS 内网访问 媒体资源的秘钥key。
+                     * @return S3SecretKey <p>AWS 内网访问 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetS3SecretKey() const;
 
                     /**
-                     * 设置AWS 内网访问 媒体资源的秘钥key。
+                     * 设置<p>AWS 内网访问 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _s3SecretKey AWS 内网访问 媒体资源的秘钥key。
+                     * @param _s3SecretKey <p>AWS 内网访问 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -186,38 +174,35 @@ eu-west-3
                 private:
 
                     /**
-                     * S3 bucket。
+                     * <p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_s3Bucket;
                     bool m_s3BucketHasBeenSet;
 
                     /**
-                     * S3 bucket 对应的区域，目前支持：  
-us-east-1  
-eu-west-3
-
+                     * <p>S3 bucket 对应的区域，目前支持：<br>us-east-1<br>eu-west-3</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_s3Region;
                     bool m_s3RegionHasBeenSet;
 
                     /**
-                     * S3 bucket 中的媒体资源路径。
+                     * <p>S3 bucket 中的媒体资源路径。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_s3Object;
                     bool m_s3ObjectHasBeenSet;
 
                     /**
-                     * AWS 内网访问 媒体资源的秘钥id。
+                     * <p>AWS 内网访问 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_s3SecretId;
                     bool m_s3SecretIdHasBeenSet;
 
                     /**
-                     * AWS 内网访问 媒体资源的秘钥key。
+                     * <p>AWS 内网访问 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_s3SecretKey;

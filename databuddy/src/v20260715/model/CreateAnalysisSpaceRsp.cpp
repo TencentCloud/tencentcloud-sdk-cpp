@@ -21,7 +21,8 @@ using namespace TencentCloud::Databuddy::V20260715::Model;
 using namespace std;
 
 CreateAnalysisSpaceRsp::CreateAnalysisSpaceRsp() :
-    m_analysisSpaceIdHasBeenSet(false)
+    m_analysisSpaceIdHasBeenSet(false),
+    m_prepareStatusHasBeenSet(false)
 {
 }
 
@@ -40,6 +41,16 @@ CoreInternalOutcome CreateAnalysisSpaceRsp::Deserialize(const rapidjson::Value &
         m_analysisSpaceIdHasBeenSet = true;
     }
 
+    if (value.HasMember("PrepareStatus") && !value["PrepareStatus"].IsNull())
+    {
+        if (!value["PrepareStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CreateAnalysisSpaceRsp.PrepareStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_prepareStatus = string(value["PrepareStatus"].GetString());
+        m_prepareStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -53,6 +64,14 @@ void CreateAnalysisSpaceRsp::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         string key = "AnalysisSpaceId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_analysisSpaceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_prepareStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrepareStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_prepareStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -72,5 +91,21 @@ void CreateAnalysisSpaceRsp::SetAnalysisSpaceId(const string& _analysisSpaceId)
 bool CreateAnalysisSpaceRsp::AnalysisSpaceIdHasBeenSet() const
 {
     return m_analysisSpaceIdHasBeenSet;
+}
+
+string CreateAnalysisSpaceRsp::GetPrepareStatus() const
+{
+    return m_prepareStatus;
+}
+
+void CreateAnalysisSpaceRsp::SetPrepareStatus(const string& _prepareStatus)
+{
+    m_prepareStatus = _prepareStatus;
+    m_prepareStatusHasBeenSet = true;
+}
+
+bool CreateAnalysisSpaceRsp::PrepareStatusHasBeenSet() const
+{
+    return m_prepareStatusHasBeenSet;
 }
 

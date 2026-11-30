@@ -34,7 +34,9 @@ TestModelInputModalitiesRequest::TestModelInputModalitiesRequest() :
     m_serviceProviderIdHasBeenSet(false),
     m_verifySSLHasBeenSet(false),
     m_healthCheckProtocolHasBeenSet(false),
-    m_cMRPrivateNetworkTunnelIdHasBeenSet(false)
+    m_cMRPrivateNetworkTunnelIdHasBeenSet(false),
+    m_connectionTypeHasBeenSet(false),
+    m_intranetSiteHasBeenSet(false)
 {
 }
 
@@ -139,6 +141,22 @@ string TestModelInputModalitiesRequest::ToJsonString() const
         string key = "CMRPrivateNetworkTunnelId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_cMRPrivateNetworkTunnelId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_connectionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConnectionType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_connectionType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_intranetSiteHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IntranetSite";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_intranetSite.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -339,6 +357,38 @@ void TestModelInputModalitiesRequest::SetCMRPrivateNetworkTunnelId(const string&
 bool TestModelInputModalitiesRequest::CMRPrivateNetworkTunnelIdHasBeenSet() const
 {
     return m_cMRPrivateNetworkTunnelIdHasBeenSet;
+}
+
+string TestModelInputModalitiesRequest::GetConnectionType() const
+{
+    return m_connectionType;
+}
+
+void TestModelInputModalitiesRequest::SetConnectionType(const string& _connectionType)
+{
+    m_connectionType = _connectionType;
+    m_connectionTypeHasBeenSet = true;
+}
+
+bool TestModelInputModalitiesRequest::ConnectionTypeHasBeenSet() const
+{
+    return m_connectionTypeHasBeenSet;
+}
+
+string TestModelInputModalitiesRequest::GetIntranetSite() const
+{
+    return m_intranetSite;
+}
+
+void TestModelInputModalitiesRequest::SetIntranetSite(const string& _intranetSite)
+{
+    m_intranetSite = _intranetSite;
+    m_intranetSiteHasBeenSet = true;
+}
+
+bool TestModelInputModalitiesRequest::IntranetSiteHasBeenSet() const
+{
+    return m_intranetSiteHasBeenSet;
 }
 
 

@@ -90,6 +90,56 @@ CfsClient::ApplyPathLifecyclePolicyOutcomeCallable CfsClient::ApplyPathLifecycle
     return prom->get_future();
 }
 
+CfsClient::BindAccessCertOutcome CfsClient::BindAccessCert(const BindAccessCertRequest &request)
+{
+    auto outcome = MakeRequest(request, "BindAccessCert");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BindAccessCertResponse rsp = BindAccessCertResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BindAccessCertOutcome(rsp);
+        else
+            return BindAccessCertOutcome(o.GetError());
+    }
+    else
+    {
+        return BindAccessCertOutcome(outcome.GetError());
+    }
+}
+
+void CfsClient::BindAccessCertAsync(const BindAccessCertRequest& request, const BindAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BindAccessCertRequest&;
+    using Resp = BindAccessCertResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BindAccessCert", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CfsClient::BindAccessCertOutcomeCallable CfsClient::BindAccessCertCallable(const BindAccessCertRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BindAccessCertOutcome>>();
+    BindAccessCertAsync(
+    request,
+    [prom](
+        const CfsClient*,
+        const BindAccessCertRequest&,
+        BindAccessCertOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CfsClient::BindAutoSnapshotPolicyOutcome CfsClient::BindAutoSnapshotPolicy(const BindAutoSnapshotPolicyRequest &request)
 {
     auto outcome = MakeRequest(request, "BindAutoSnapshotPolicy");
@@ -790,6 +840,56 @@ CfsClient::CreateMigrationTaskOutcomeCallable CfsClient::CreateMigrationTaskCall
     return prom->get_future();
 }
 
+CfsClient::DeleteAccessCertOutcome CfsClient::DeleteAccessCert(const DeleteAccessCertRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteAccessCert");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteAccessCertResponse rsp = DeleteAccessCertResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteAccessCertOutcome(rsp);
+        else
+            return DeleteAccessCertOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteAccessCertOutcome(outcome.GetError());
+    }
+}
+
+void CfsClient::DeleteAccessCertAsync(const DeleteAccessCertRequest& request, const DeleteAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteAccessCertRequest&;
+    using Resp = DeleteAccessCertResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteAccessCert", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CfsClient::DeleteAccessCertOutcomeCallable CfsClient::DeleteAccessCertCallable(const DeleteAccessCertRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteAccessCertOutcome>>();
+    DeleteAccessCertAsync(
+    request,
+    [prom](
+        const CfsClient*,
+        const DeleteAccessCertRequest&,
+        DeleteAccessCertOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CfsClient::DeleteAutoDeletePolicyOutcome CfsClient::DeleteAutoDeletePolicy(const DeleteAutoDeletePolicyRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteAutoDeletePolicy");
@@ -1332,6 +1432,56 @@ CfsClient::DeleteUserQuotaOutcomeCallable CfsClient::DeleteUserQuotaCallable(con
         const CfsClient*,
         const DeleteUserQuotaRequest&,
         DeleteUserQuotaOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CfsClient::DescribeAccessCertsOutcome CfsClient::DescribeAccessCerts(const DescribeAccessCertsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAccessCerts");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAccessCertsResponse rsp = DescribeAccessCertsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAccessCertsOutcome(rsp);
+        else
+            return DescribeAccessCertsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAccessCertsOutcome(outcome.GetError());
+    }
+}
+
+void CfsClient::DescribeAccessCertsAsync(const DescribeAccessCertsRequest& request, const DescribeAccessCertsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAccessCertsRequest&;
+    using Resp = DescribeAccessCertsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAccessCerts", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CfsClient::DescribeAccessCertsOutcomeCallable CfsClient::DescribeAccessCertsCallable(const DescribeAccessCertsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAccessCertsOutcome>>();
+    DescribeAccessCertsAsync(
+    request,
+    [prom](
+        const CfsClient*,
+        const DescribeAccessCertsRequest&,
+        DescribeAccessCertsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2390,6 +2540,56 @@ CfsClient::DoDirectoryOperationOutcomeCallable CfsClient::DoDirectoryOperationCa
     return prom->get_future();
 }
 
+CfsClient::DownloadAccessCertOutcome CfsClient::DownloadAccessCert(const DownloadAccessCertRequest &request)
+{
+    auto outcome = MakeRequest(request, "DownloadAccessCert");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DownloadAccessCertResponse rsp = DownloadAccessCertResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DownloadAccessCertOutcome(rsp);
+        else
+            return DownloadAccessCertOutcome(o.GetError());
+    }
+    else
+    {
+        return DownloadAccessCertOutcome(outcome.GetError());
+    }
+}
+
+void CfsClient::DownloadAccessCertAsync(const DownloadAccessCertRequest& request, const DownloadAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DownloadAccessCertRequest&;
+    using Resp = DownloadAccessCertResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DownloadAccessCert", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CfsClient::DownloadAccessCertOutcomeCallable CfsClient::DownloadAccessCertCallable(const DownloadAccessCertRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DownloadAccessCertOutcome>>();
+    DownloadAccessCertAsync(
+    request,
+    [prom](
+        const CfsClient*,
+        const DownloadAccessCertRequest&,
+        DownloadAccessCertOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CfsClient::ModifyAutoDeletePolicyOutcome CfsClient::ModifyAutoDeletePolicy(const ModifyAutoDeletePolicyRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyAutoDeletePolicy");
@@ -2990,6 +3190,56 @@ CfsClient::StopMigrationTaskOutcomeCallable CfsClient::StopMigrationTaskCallable
     return prom->get_future();
 }
 
+CfsClient::UnbindAccessCertOutcome CfsClient::UnbindAccessCert(const UnbindAccessCertRequest &request)
+{
+    auto outcome = MakeRequest(request, "UnbindAccessCert");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UnbindAccessCertResponse rsp = UnbindAccessCertResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UnbindAccessCertOutcome(rsp);
+        else
+            return UnbindAccessCertOutcome(o.GetError());
+    }
+    else
+    {
+        return UnbindAccessCertOutcome(outcome.GetError());
+    }
+}
+
+void CfsClient::UnbindAccessCertAsync(const UnbindAccessCertRequest& request, const UnbindAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UnbindAccessCertRequest&;
+    using Resp = UnbindAccessCertResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UnbindAccessCert", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CfsClient::UnbindAccessCertOutcomeCallable CfsClient::UnbindAccessCertCallable(const UnbindAccessCertRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UnbindAccessCertOutcome>>();
+    UnbindAccessCertAsync(
+    request,
+    [prom](
+        const CfsClient*,
+        const UnbindAccessCertRequest&,
+        UnbindAccessCertOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CfsClient::UnbindAutoSnapshotPolicyOutcome CfsClient::UnbindAutoSnapshotPolicy(const UnbindAutoSnapshotPolicyRequest &request)
 {
     auto outcome = MakeRequest(request, "UnbindAutoSnapshotPolicy");
@@ -3032,6 +3282,56 @@ CfsClient::UnbindAutoSnapshotPolicyOutcomeCallable CfsClient::UnbindAutoSnapshot
         const CfsClient*,
         const UnbindAutoSnapshotPolicyRequest&,
         UnbindAutoSnapshotPolicyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CfsClient::UpdateAccessCertOutcome CfsClient::UpdateAccessCert(const UpdateAccessCertRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateAccessCert");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateAccessCertResponse rsp = UpdateAccessCertResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateAccessCertOutcome(rsp);
+        else
+            return UpdateAccessCertOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateAccessCertOutcome(outcome.GetError());
+    }
+}
+
+void CfsClient::UpdateAccessCertAsync(const UpdateAccessCertRequest& request, const UpdateAccessCertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateAccessCertRequest&;
+    using Resp = UpdateAccessCertResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateAccessCert", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CfsClient::UpdateAccessCertOutcomeCallable CfsClient::UpdateAccessCertCallable(const UpdateAccessCertRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateAccessCertOutcome>>();
+    UpdateAccessCertAsync(
+    request,
+    [prom](
+        const CfsClient*,
+        const UpdateAccessCertRequest&,
+        UpdateAccessCertOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

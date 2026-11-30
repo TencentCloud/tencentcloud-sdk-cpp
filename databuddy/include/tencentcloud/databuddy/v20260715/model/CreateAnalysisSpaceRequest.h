@@ -274,6 +274,48 @@ namespace TencentCloud
                      */
                     bool AvatarHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+                     * @return AsyncPrepare <p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+                     * 
+                     */
+                    bool GetAsyncPrepare() const;
+
+                    /**
+                     * 设置<p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+                     * @param _asyncPrepare <p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+                     * 
+                     */
+                    void SetAsyncPrepare(const bool& _asyncPrepare);
+
+                    /**
+                     * 判断参数 AsyncPrepare 是否已赋值
+                     * @return AsyncPrepare 是否已赋值
+                     * 
+                     */
+                    bool AsyncPrepareHasBeenSet() const;
+
+                    /**
+                     * 获取<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+                     * @return ReportStyle <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+                     * 
+                     */
+                    std::string GetReportStyle() const;
+
+                    /**
+                     * 设置<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+                     * @param _reportStyle <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+                     * 
+                     */
+                    void SetReportStyle(const std::string& _reportStyle);
+
+                    /**
+                     * 判断参数 ReportStyle 是否已赋值
+                     * @return ReportStyle 是否已赋值
+                     * 
+                     */
+                    bool ReportStyleHasBeenSet() const;
+
                 private:
 
                     /**
@@ -341,6 +383,18 @@ namespace TencentCloud
                      */
                     std::string m_avatar;
                     bool m_avatarHasBeenSet;
+
+                    /**
+                     * <p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+                     */
+                    bool m_asyncPrepare;
+                    bool m_asyncPrepareHasBeenSet;
+
+                    /**
+                     * <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+                     */
+                    std::string m_reportStyle;
+                    bool m_reportStyleHasBeenSet;
 
                 };
             }

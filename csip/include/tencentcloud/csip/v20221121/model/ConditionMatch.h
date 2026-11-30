@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 高级镜像条件匹配（三个匹配串有且仅有一个非空）
+                * 高级镜像条件匹配（5个匹配串有且仅有一个非空）
                 */
                 class ConditionMatch : public AbstractModel
                 {
@@ -130,6 +130,48 @@ namespace TencentCloud
                      */
                     bool MatchTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>节点ID匹配字符串</p>
+                     * @return NodeIDMatchString <p>节点ID匹配字符串</p>
+                     * 
+                     */
+                    std::string GetNodeIDMatchString() const;
+
+                    /**
+                     * 设置<p>节点ID匹配字符串</p>
+                     * @param _nodeIDMatchString <p>节点ID匹配字符串</p>
+                     * 
+                     */
+                    void SetNodeIDMatchString(const std::string& _nodeIDMatchString);
+
+                    /**
+                     * 判断参数 NodeIDMatchString 是否已赋值
+                     * @return NodeIDMatchString 是否已赋值
+                     * 
+                     */
+                    bool NodeIDMatchStringHasBeenSet() const;
+
+                    /**
+                     * 获取<p>节点名称匹配字符串</p>
+                     * @return NodeNameMatchString <p>节点名称匹配字符串</p>
+                     * 
+                     */
+                    std::string GetNodeNameMatchString() const;
+
+                    /**
+                     * 设置<p>节点名称匹配字符串</p>
+                     * @param _nodeNameMatchString <p>节点名称匹配字符串</p>
+                     * 
+                     */
+                    void SetNodeNameMatchString(const std::string& _nodeNameMatchString);
+
+                    /**
+                     * 判断参数 NodeNameMatchString 是否已赋值
+                     * @return NodeNameMatchString 是否已赋值
+                     * 
+                     */
+                    bool NodeNameMatchStringHasBeenSet() const;
+
                 private:
 
                     /**
@@ -155,6 +197,18 @@ namespace TencentCloud
                      */
                     std::string m_matchType;
                     bool m_matchTypeHasBeenSet;
+
+                    /**
+                     * <p>节点ID匹配字符串</p>
+                     */
+                    std::string m_nodeIDMatchString;
+                    bool m_nodeIDMatchStringHasBeenSet;
+
+                    /**
+                     * <p>节点名称匹配字符串</p>
+                     */
+                    std::string m_nodeNameMatchString;
+                    bool m_nodeNameMatchStringHasBeenSet;
 
                 };
             }

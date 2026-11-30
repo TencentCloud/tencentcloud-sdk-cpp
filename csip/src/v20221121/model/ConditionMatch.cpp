@@ -24,7 +24,9 @@ ConditionMatch::ConditionMatch() :
     m_imageIDMatchStringHasBeenSet(false),
     m_imageNameMatchStringHasBeenSet(false),
     m_imageAddressMatchStringHasBeenSet(false),
-    m_matchTypeHasBeenSet(false)
+    m_matchTypeHasBeenSet(false),
+    m_nodeIDMatchStringHasBeenSet(false),
+    m_nodeNameMatchStringHasBeenSet(false)
 {
 }
 
@@ -73,6 +75,26 @@ CoreInternalOutcome ConditionMatch::Deserialize(const rapidjson::Value &value)
         m_matchTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("NodeIDMatchString") && !value["NodeIDMatchString"].IsNull())
+    {
+        if (!value["NodeIDMatchString"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConditionMatch.NodeIDMatchString` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nodeIDMatchString = string(value["NodeIDMatchString"].GetString());
+        m_nodeIDMatchStringHasBeenSet = true;
+    }
+
+    if (value.HasMember("NodeNameMatchString") && !value["NodeNameMatchString"].IsNull())
+    {
+        if (!value["NodeNameMatchString"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConditionMatch.NodeNameMatchString` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nodeNameMatchString = string(value["NodeNameMatchString"].GetString());
+        m_nodeNameMatchStringHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -110,6 +132,22 @@ void ConditionMatch::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "MatchType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_matchType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nodeIDMatchStringHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeIDMatchString";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nodeIDMatchString.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nodeNameMatchStringHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeNameMatchString";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nodeNameMatchString.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -177,5 +215,37 @@ void ConditionMatch::SetMatchType(const string& _matchType)
 bool ConditionMatch::MatchTypeHasBeenSet() const
 {
     return m_matchTypeHasBeenSet;
+}
+
+string ConditionMatch::GetNodeIDMatchString() const
+{
+    return m_nodeIDMatchString;
+}
+
+void ConditionMatch::SetNodeIDMatchString(const string& _nodeIDMatchString)
+{
+    m_nodeIDMatchString = _nodeIDMatchString;
+    m_nodeIDMatchStringHasBeenSet = true;
+}
+
+bool ConditionMatch::NodeIDMatchStringHasBeenSet() const
+{
+    return m_nodeIDMatchStringHasBeenSet;
+}
+
+string ConditionMatch::GetNodeNameMatchString() const
+{
+    return m_nodeNameMatchString;
+}
+
+void ConditionMatch::SetNodeNameMatchString(const string& _nodeNameMatchString)
+{
+    m_nodeNameMatchString = _nodeNameMatchString;
+    m_nodeNameMatchStringHasBeenSet = true;
+}
+
+bool ConditionMatch::NodeNameMatchStringHasBeenSet() const
+{
+    return m_nodeNameMatchStringHasBeenSet;
 }
 

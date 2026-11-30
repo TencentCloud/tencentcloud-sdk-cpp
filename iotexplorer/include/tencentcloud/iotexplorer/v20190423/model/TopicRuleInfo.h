@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则名称
-                     * @return RuleName 规则名称
+                     * 获取<p>规则名称</p>
+                     * @return RuleName <p>规则名称</p>
                      * 
                      */
                     std::string GetRuleName() const;
 
                     /**
-                     * 设置规则名称
-                     * @param _ruleName 规则名称
+                     * 设置<p>规则名称</p>
+                     * @param _ruleName <p>规则名称</p>
                      * 
                      */
                     void SetRuleName(const std::string& _ruleName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleNameHasBeenSet() const;
 
                     /**
-                     * 获取规则描述
-                     * @return Description 规则描述
+                     * 获取<p>规则描述</p>
+                     * @return Description <p>规则描述</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置规则描述
-                     * @param _description 规则描述
+                     * 设置<p>规则描述</p>
+                     * @param _description <p>规则描述</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
-                     * @return CreatedAt 创建时间
+                     * 获取<p>创建时间</p>
+                     * @return CreatedAt <p>创建时间</p>
                      * 
                      */
                     int64_t GetCreatedAt() const;
 
                     /**
-                     * 设置创建时间
-                     * @param _createdAt 创建时间
+                     * 设置<p>创建时间</p>
+                     * @param _createdAt <p>创建时间</p>
                      * 
                      */
                     void SetCreatedAt(const int64_t& _createdAt);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool CreatedAtHasBeenSet() const;
 
                     /**
-                     * 获取规则是否禁用
-                     * @return RuleDisabled 规则是否禁用
+                     * 获取<p>规则是否禁用</p>
+                     * @return RuleDisabled <p>规则是否禁用</p>
                      * 
                      */
                     bool GetRuleDisabled() const;
 
                     /**
-                     * 设置规则是否禁用
-                     * @param _ruleDisabled 规则是否禁用
+                     * 设置<p>规则是否禁用</p>
+                     * @param _ruleDisabled <p>规则是否禁用</p>
                      * 
                      */
                     void SetRuleDisabled(const bool& _ruleDisabled);
@@ -130,31 +130,58 @@ namespace TencentCloud
                      */
                     bool RuleDisabledHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return InstanceId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _instanceId <p>实例id</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 规则名称
+                     * <p>规则名称</p>
                      */
                     std::string m_ruleName;
                     bool m_ruleNameHasBeenSet;
 
                     /**
-                     * 规则描述
+                     * <p>规则描述</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
                      */
                     int64_t m_createdAt;
                     bool m_createdAtHasBeenSet;
 
                     /**
-                     * 规则是否禁用
+                     * <p>规则是否禁用</p>
                      */
                     bool m_ruleDisabled;
                     bool m_ruleDisabledHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
 
                 };
             }

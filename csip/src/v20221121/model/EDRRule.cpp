@@ -59,7 +59,12 @@ EDRRule::EDRRule() :
     m_conditionMatchesHasBeenSet(false),
     m_tagItemsHasBeenSet(false),
     m_fileOperationRulesHasBeenSet(false),
-    m_k8sApiRuleHasBeenSet(false)
+    m_k8sApiRuleHasBeenSet(false),
+    m_containerEscapeRulesHasBeenSet(false),
+    m_memShellScanRuleHasBeenSet(false),
+    m_raspAllowRuleHasBeenSet(false),
+    m_containerNodeInstanceIDsHasBeenSet(false),
+    m_superNodeUniqueIDsHasBeenSet(false)
 {
 }
 
@@ -548,6 +553,83 @@ CoreInternalOutcome EDRRule::Deserialize(const rapidjson::Value &value)
         m_k8sApiRuleHasBeenSet = true;
     }
 
+    if (value.HasMember("ContainerEscapeRules") && !value["ContainerEscapeRules"].IsNull())
+    {
+        if (!value["ContainerEscapeRules"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `EDRRule.ContainerEscapeRules` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_containerEscapeRules.Deserialize(value["ContainerEscapeRules"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_containerEscapeRulesHasBeenSet = true;
+    }
+
+    if (value.HasMember("MemShellScanRule") && !value["MemShellScanRule"].IsNull())
+    {
+        if (!value["MemShellScanRule"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `EDRRule.MemShellScanRule` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_memShellScanRule.Deserialize(value["MemShellScanRule"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_memShellScanRuleHasBeenSet = true;
+    }
+
+    if (value.HasMember("RaspAllowRule") && !value["RaspAllowRule"].IsNull())
+    {
+        if (!value["RaspAllowRule"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `EDRRule.RaspAllowRule` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_raspAllowRule.Deserialize(value["RaspAllowRule"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_raspAllowRuleHasBeenSet = true;
+    }
+
+    if (value.HasMember("ContainerNodeInstanceIDs") && !value["ContainerNodeInstanceIDs"].IsNull())
+    {
+        if (!value["ContainerNodeInstanceIDs"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `EDRRule.ContainerNodeInstanceIDs` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ContainerNodeInstanceIDs"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_containerNodeInstanceIDs.push_back((*itr).GetString());
+        }
+        m_containerNodeInstanceIDsHasBeenSet = true;
+    }
+
+    if (value.HasMember("SuperNodeUniqueIDs") && !value["SuperNodeUniqueIDs"].IsNull())
+    {
+        if (!value["SuperNodeUniqueIDs"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `EDRRule.SuperNodeUniqueIDs` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["SuperNodeUniqueIDs"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_superNodeUniqueIDs.push_back((*itr).GetString());
+        }
+        m_superNodeUniqueIDsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -953,6 +1035,59 @@ void EDRRule::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allocat
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_k8sApiRule.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_containerEscapeRulesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContainerEscapeRules";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_containerEscapeRules.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_memShellScanRuleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemShellScanRule";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_memShellScanRule.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_raspAllowRuleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RaspAllowRule";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_raspAllowRule.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_containerNodeInstanceIDsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContainerNodeInstanceIDs";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_containerNodeInstanceIDs.begin(); itr != m_containerNodeInstanceIDs.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_superNodeUniqueIDsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SuperNodeUniqueIDs";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_superNodeUniqueIDs.begin(); itr != m_superNodeUniqueIDs.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
     }
 
 }
@@ -1580,5 +1715,85 @@ void EDRRule::SetK8sApiRule(const RuleContentK8sAPI& _k8sApiRule)
 bool EDRRule::K8sApiRuleHasBeenSet() const
 {
     return m_k8sApiRuleHasBeenSet;
+}
+
+RuleContentContainerEscape EDRRule::GetContainerEscapeRules() const
+{
+    return m_containerEscapeRules;
+}
+
+void EDRRule::SetContainerEscapeRules(const RuleContentContainerEscape& _containerEscapeRules)
+{
+    m_containerEscapeRules = _containerEscapeRules;
+    m_containerEscapeRulesHasBeenSet = true;
+}
+
+bool EDRRule::ContainerEscapeRulesHasBeenSet() const
+{
+    return m_containerEscapeRulesHasBeenSet;
+}
+
+RuleContentMemShellScan EDRRule::GetMemShellScanRule() const
+{
+    return m_memShellScanRule;
+}
+
+void EDRRule::SetMemShellScanRule(const RuleContentMemShellScan& _memShellScanRule)
+{
+    m_memShellScanRule = _memShellScanRule;
+    m_memShellScanRuleHasBeenSet = true;
+}
+
+bool EDRRule::MemShellScanRuleHasBeenSet() const
+{
+    return m_memShellScanRuleHasBeenSet;
+}
+
+RuleContentRaspAllow EDRRule::GetRaspAllowRule() const
+{
+    return m_raspAllowRule;
+}
+
+void EDRRule::SetRaspAllowRule(const RuleContentRaspAllow& _raspAllowRule)
+{
+    m_raspAllowRule = _raspAllowRule;
+    m_raspAllowRuleHasBeenSet = true;
+}
+
+bool EDRRule::RaspAllowRuleHasBeenSet() const
+{
+    return m_raspAllowRuleHasBeenSet;
+}
+
+vector<string> EDRRule::GetContainerNodeInstanceIDs() const
+{
+    return m_containerNodeInstanceIDs;
+}
+
+void EDRRule::SetContainerNodeInstanceIDs(const vector<string>& _containerNodeInstanceIDs)
+{
+    m_containerNodeInstanceIDs = _containerNodeInstanceIDs;
+    m_containerNodeInstanceIDsHasBeenSet = true;
+}
+
+bool EDRRule::ContainerNodeInstanceIDsHasBeenSet() const
+{
+    return m_containerNodeInstanceIDsHasBeenSet;
+}
+
+vector<string> EDRRule::GetSuperNodeUniqueIDs() const
+{
+    return m_superNodeUniqueIDs;
+}
+
+void EDRRule::SetSuperNodeUniqueIDs(const vector<string>& _superNodeUniqueIDs)
+{
+    m_superNodeUniqueIDs = _superNodeUniqueIDs;
+    m_superNodeUniqueIDsHasBeenSet = true;
+}
+
+bool EDRRule::SuperNodeUniqueIDsHasBeenSet() const
+{
+    return m_superNodeUniqueIDsHasBeenSet;
 }
 

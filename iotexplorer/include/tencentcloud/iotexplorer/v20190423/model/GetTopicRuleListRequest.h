@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取请求的页数
-                     * @return PageNum 请求的页数
+                     * 获取<p>请求的页数</p>
+                     * @return PageNum <p>请求的页数</p>
                      * 
                      */
                     int64_t GetPageNum() const;
 
                     /**
-                     * 设置请求的页数
-                     * @param _pageNum 请求的页数
+                     * 设置<p>请求的页数</p>
+                     * @param _pageNum <p>请求的页数</p>
                      * 
                      */
                     void SetPageNum(const int64_t& _pageNum);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PageNumHasBeenSet() const;
 
                     /**
-                     * 获取分页的大小
-                     * @return PageSize 分页的大小
+                     * 获取<p>分页的大小</p>
+                     * @return PageSize <p>分页的大小</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置分页的大小
-                     * @param _pageSize 分页的大小
+                     * 设置<p>分页的大小</p>
+                     * @param _pageSize <p>分页的大小</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -84,19 +84,46 @@ namespace TencentCloud
                      */
                     bool PageSizeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return InstanceId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _instanceId <p>实例id</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 请求的页数
+                     * <p>请求的页数</p>
                      */
                     int64_t m_pageNum;
                     bool m_pageNumHasBeenSet;
 
                     /**
-                     * 分页的大小
+                     * <p>分页的大小</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
 
                 };
             }

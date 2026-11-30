@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取编排任务 ID。
-                     * @return TaskId 编排任务 ID。
+                     * 获取<p>编排任务 ID。</p>
+                     * @return TaskId <p>编排任务 ID。</p>
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置编排任务 ID。
-                     * @param _taskId 编排任务 ID。
+                     * 设置<p>编排任务 ID。</p>
+                     * @param _taskId <p>编排任务 ID。</p>
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -71,23 +71,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
-                     * @return Status 任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
+                     * 获取<p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
+                     * @return Status <p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
-                     * @param _status 任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
+                     * 设置<p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
+                     * @param _status <p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -100,15 +92,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
-                     * @return ErrCode 源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
+                     * 获取<p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
+                     * @return ErrCode <p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
                      * 
                      */
                     int64_t GetErrCode() const;
 
                     /**
-                     * 设置源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
-                     * @param _errCode 源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
+                     * 设置<p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
+                     * @param _errCode <p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
                      * 
                      */
                     void SetErrCode(const int64_t& _errCode);
@@ -121,15 +113,15 @@ namespace TencentCloud
                     bool ErrCodeHasBeenSet() const;
 
                     /**
-                     * 获取源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
-                     * @return Message 源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
+                     * 获取<p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
+                     * @return Message <p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
                      * 
                      */
                     std::string GetMessage() const;
 
                     /**
-                     * 设置源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
-                     * @param _message 源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
+                     * 设置<p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
+                     * @param _message <p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
                      * 
                      */
                     void SetMessage(const std::string& _message);
@@ -142,18 +134,18 @@ namespace TencentCloud
                     bool MessageHasBeenSet() const;
 
                     /**
-                     * 获取媒体处理的目标文件信息。
+                     * 获取<p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return InputInfo 媒体处理的目标文件信息。
+                     * @return InputInfo <p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     MediaInputInfo GetInputInfo() const;
 
                     /**
-                     * 设置媒体处理的目标文件信息。
+                     * 设置<p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _inputInfo 媒体处理的目标文件信息。
+                     * @param _inputInfo <p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -167,18 +159,18 @@ namespace TencentCloud
                     bool InputInfoHasBeenSet() const;
 
                     /**
-                     * 获取原始视频的元信息。
+                     * 获取<p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MetaData 原始视频的元信息。
+                     * @return MetaData <p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     MediaMetaData GetMetaData() const;
 
                     /**
-                     * 设置原始视频的元信息。
+                     * 设置<p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _metaData 原始视频的元信息。
+                     * @param _metaData <p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -192,18 +184,18 @@ namespace TencentCloud
                     bool MetaDataHasBeenSet() const;
 
                     /**
-                     * 获取编排任务输出。
+                     * 获取<p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ActivityResultSet 编排任务输出。
+                     * @return ActivityResultSet <p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<ActivityResult> GetActivityResultSet() const;
 
                     /**
-                     * 设置编排任务输出。
+                     * 设置<p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _activityResultSet 编排任务输出。
+                     * @param _activityResultSet <p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -219,47 +211,45 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 编排任务 ID。
+                     * <p>编排任务 ID。</p>
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * 任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
+                     * <p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
+                     * <p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
                      */
                     int64_t m_errCode;
                     bool m_errCodeHasBeenSet;
 
                     /**
-                     * 源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
+                     * <p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;
 
                     /**
-                     * 媒体处理的目标文件信息。
+                     * <p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     MediaInputInfo m_inputInfo;
                     bool m_inputInfoHasBeenSet;
 
                     /**
-                     * 原始视频的元信息。
+                     * <p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     MediaMetaData m_metaData;
                     bool m_metaDataHasBeenSet;
 
                     /**
-                     * 编排任务输出。
+                     * <p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<ActivityResult> m_activityResultSet;

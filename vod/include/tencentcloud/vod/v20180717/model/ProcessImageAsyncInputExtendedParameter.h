@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/vod/v20180717/model/ImageMaskInfo.h>
 
 
 namespace TencentCloud
@@ -47,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取输入模型的提示词。
-                     * @return Prompts 输入模型的提示词。
+                     * 获取<p>输入模型的提示词。</p>
+                     * @return Prompts <p>输入模型的提示词。</p>
                      * 
                      */
                     std::vector<std::string> GetPrompts() const;
 
                     /**
-                     * 设置输入模型的提示词。
-                     * @param _prompts 输入模型的提示词。
+                     * 设置<p>输入模型的提示词。</p>
+                     * @param _prompts <p>输入模型的提示词。</p>
                      * 
                      */
                     void SetPrompts(const std::vector<std::string>& _prompts);
@@ -67,13 +68,40 @@ namespace TencentCloud
                      */
                     bool PromptsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+                     * @return MaskInfo <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+                     * 
+                     */
+                    ImageMaskInfo GetMaskInfo() const;
+
+                    /**
+                     * 设置<p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+                     * @param _maskInfo <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+                     * 
+                     */
+                    void SetMaskInfo(const ImageMaskInfo& _maskInfo);
+
+                    /**
+                     * 判断参数 MaskInfo 是否已赋值
+                     * @return MaskInfo 是否已赋值
+                     * 
+                     */
+                    bool MaskInfoHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 输入模型的提示词。
+                     * <p>输入模型的提示词。</p>
                      */
                     std::vector<std::string> m_prompts;
                     bool m_promptsHasBeenSet;
+
+                    /**
+                     * <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+                     */
+                    ImageMaskInfo m_maskInfo;
+                    bool m_maskInfoHasBeenSet;
 
                 };
             }

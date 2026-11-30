@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
-                     * @return EventList 监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
+                     * 获取<p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
+                     * @return EventList <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
                      * 
                      */
                     std::vector<std::string> GetEventList() const;
 
                     /**
-                     * 设置监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
-                     * @param _eventList 监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
+                     * 设置<p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
+                     * @param _eventList <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
                      * 
                      */
                     void SetEventList(const std::vector<std::string>& _eventList);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EventListHasBeenSet() const;
 
                     /**
-                     * 获取TAPD 项目 ID，不能为空。
-                     * @return ProjectId TAPD 项目 ID，不能为空。
+                     * 获取<p>TAPD 项目 ID，不能为空。</p>
+                     * @return ProjectId <p>TAPD 项目 ID，不能为空。</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置TAPD 项目 ID，不能为空。
-                     * @param _projectId TAPD 项目 ID，不能为空。
+                     * 设置<p>TAPD 项目 ID，不能为空。</p>
+                     * @param _projectId <p>TAPD 项目 ID，不能为空。</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -88,19 +88,46 @@ namespace TencentCloud
                      */
                     bool ProjectIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>项目名称</p>
+                     * @return ProjectName <p>项目名称</p>
+                     * 
+                     */
+                    std::string GetProjectName() const;
+
+                    /**
+                     * 设置<p>项目名称</p>
+                     * @param _projectName <p>项目名称</p>
+                     * 
+                     */
+                    void SetProjectName(const std::string& _projectName);
+
+                    /**
+                     * 判断参数 ProjectName 是否已赋值
+                     * @return ProjectName 是否已赋值
+                     * 
+                     */
+                    bool ProjectNameHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
+                     * <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
                      */
                     std::vector<std::string> m_eventList;
                     bool m_eventListHasBeenSet;
 
                     /**
-                     * TAPD 项目 ID，不能为空。
+                     * <p>TAPD 项目 ID，不能为空。</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
+
+                    /**
+                     * <p>项目名称</p>
+                     */
+                    std::string m_projectName;
+                    bool m_projectNameHasBeenSet;
 
                 };
             }

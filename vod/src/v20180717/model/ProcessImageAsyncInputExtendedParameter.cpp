@@ -21,7 +21,8 @@ using namespace TencentCloud::Vod::V20180717::Model;
 using namespace std;
 
 ProcessImageAsyncInputExtendedParameter::ProcessImageAsyncInputExtendedParameter() :
-    m_promptsHasBeenSet(false)
+    m_promptsHasBeenSet(false),
+    m_maskInfoHasBeenSet(false)
 {
 }
 
@@ -41,6 +42,23 @@ CoreInternalOutcome ProcessImageAsyncInputExtendedParameter::Deserialize(const r
             m_prompts.push_back((*itr).GetString());
         }
         m_promptsHasBeenSet = true;
+    }
+
+    if (value.HasMember("MaskInfo") && !value["MaskInfo"].IsNull())
+    {
+        if (!value["MaskInfo"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ProcessImageAsyncInputExtendedParameter.MaskInfo` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_maskInfo.Deserialize(value["MaskInfo"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_maskInfoHasBeenSet = true;
     }
 
 
@@ -63,6 +81,15 @@ void ProcessImageAsyncInputExtendedParameter::ToJsonObject(rapidjson::Value &val
         }
     }
 
+    if (m_maskInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaskInfo";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_maskInfo.ToJsonObject(value[key.c_str()], allocator);
+    }
+
 }
 
 
@@ -80,5 +107,21 @@ void ProcessImageAsyncInputExtendedParameter::SetPrompts(const vector<string>& _
 bool ProcessImageAsyncInputExtendedParameter::PromptsHasBeenSet() const
 {
     return m_promptsHasBeenSet;
+}
+
+ImageMaskInfo ProcessImageAsyncInputExtendedParameter::GetMaskInfo() const
+{
+    return m_maskInfo;
+}
+
+void ProcessImageAsyncInputExtendedParameter::SetMaskInfo(const ImageMaskInfo& _maskInfo)
+{
+    m_maskInfo = _maskInfo;
+    m_maskInfoHasBeenSet = true;
+}
+
+bool ProcessImageAsyncInputExtendedParameter::MaskInfoHasBeenSet() const
+{
+    return m_maskInfoHasBeenSet;
 }
 

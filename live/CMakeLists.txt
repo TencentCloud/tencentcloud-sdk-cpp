@@ -71,6 +71,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeCasterPlayUrlResponse.h
   include/tencentcloud/live/v20180801/model/CancelCommonMixStreamResponse.h
   include/tencentcloud/live/v20180801/model/CreateAuditImagesResponse.h
+  include/tencentcloud/live/v20180801/model/StopAvatarRealtimeSessionResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveCertsResponse.h
   include/tencentcloud/live/v20180801/model/LiveEnhanceInfo.h
   include/tencentcloud/live/v20180801/model/ResumeDelayLiveStreamRequest.h
@@ -106,8 +107,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribePushBandwidthAndFluxListResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamOnlineListResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveSmartEraseTemplatesResponse.h
-  include/tencentcloud/live/v20180801/model/DescribeCasterMarkWordInfosResponse.h
-  include/tencentcloud/live/v20180801/model/TurnPushInfo.h
+  include/tencentcloud/live/v20180801/model/InterruptAvatarRealtimeResponse.h
   include/tencentcloud/live/v20180801/model/DescribeStreamPushInfoListResponse.h
   include/tencentcloud/live/v20180801/model/TimeShiftTemplate.h
   include/tencentcloud/live/v20180801/model/WatermarkInfo.h
@@ -353,6 +353,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesResponse.h
   include/tencentcloud/live/v20180801/model/ModifyLiveAvatarScriptRequest.h
   include/tencentcloud/live/v20180801/model/VideoRedrawInput.h
+  include/tencentcloud/live/v20180801/model/DescribeLiveDomainRequest.h
   include/tencentcloud/live/v20180801/model/DescribeCasterLayoutInfosResponse.h
   include/tencentcloud/live/v20180801/model/ModifyLiveCallbackTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveCallbackTemplatesResponse.h
@@ -370,6 +371,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamMonitorRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveSnapshotRulesRequest.h
   include/tencentcloud/live/v20180801/model/StopAvatarEditingLiveRequest.h
+  include/tencentcloud/live/v20180801/model/DescribeAvatarRealtimeSessionResponse.h
   include/tencentcloud/live/v20180801/model/HotWordsTemplate.h
   include/tencentcloud/live/v20180801/model/SwitchCasterToEmergencyRequest.h
   include/tencentcloud/live/v20180801/model/AvatarTemporaryScriptInfo.h
@@ -377,11 +379,13 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CreateSubtitleTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DeleteLiveRecordRuleRequest.h
   include/tencentcloud/live/v20180801/model/StopScreenshotTaskRequest.h
+  include/tencentcloud/live/v20180801/model/CreateAvatarRealtimeSessionResponse.h
   include/tencentcloud/live/v20180801/model/DescribePullTransformPushInfoRequest.h
   include/tencentcloud/live/v20180801/model/TermPhrase.h
   include/tencentcloud/live/v20180801/model/ModifyLiveSmartEraseTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeBillBandwidthAndFluxListRequest.h
   include/tencentcloud/live/v20180801/model/AddCasterLayoutInfoRequest.h
+  include/tencentcloud/live/v20180801/model/SendAvatarRealtimeTextResponse.h
   include/tencentcloud/live/v20180801/model/GenerateLiveAvatarScriptBroadcastResponse.h
   include/tencentcloud/live/v20180801/model/FlvSpecialParam.h
   include/tencentcloud/live/v20180801/model/InsertTaskTemporaryFilesRequest.h
@@ -413,7 +417,8 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DeleteLiveAvatarScriptResponse.h
   include/tencentcloud/live/v20180801/model/DescribeAvatarEditingLiveRequest.h
   include/tencentcloud/live/v20180801/model/SwitchCasterToEmergencyResponse.h
-  include/tencentcloud/live/v20180801/model/DescribeLiveDomainRequest.h
+  include/tencentcloud/live/v20180801/model/DescribeCasterMarkWordInfosResponse.h
+  include/tencentcloud/live/v20180801/model/LiveAvatarMaterials.h
   include/tencentcloud/live/v20180801/model/DescribePushBandwidthAndFluxListRequest.h
   include/tencentcloud/live/v20180801/model/CreateLiveRecordRuleRequest.h
   include/tencentcloud/live/v20180801/model/ModifyLiveStreamMonitorRequest.h
@@ -445,6 +450,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DeleteRecordTaskResponse.h
   include/tencentcloud/live/v20180801/model/ModifyCasterOutputInfoRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveSmartEraseTemplateResponse.h
+  include/tencentcloud/live/v20180801/model/SwitchAvatarRealtimePromptResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveTranscodeRuleRequest.h
   include/tencentcloud/live/v20180801/model/AvatarAnchorInfo.h
   include/tencentcloud/live/v20180801/model/DropLiveStreamRequest.h
@@ -486,6 +492,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/AvatarBackgroundInfo.h
   include/tencentcloud/live/v20180801/model/DescribeLiveAvatarBackgroundListResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveDomainsRequest.h
+  include/tencentcloud/live/v20180801/model/StopAvatarRealtimeSessionRequest.h
   include/tencentcloud/live/v20180801/model/SnapshotTemplateInfo.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTimeShiftBillInfoListResponse.h
   include/tencentcloud/live/v20180801/model/DescribeAvatarEditingLiveResponse.h
@@ -496,6 +503,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DeleteCasterInputInfoRequest.h
   include/tencentcloud/live/v20180801/model/DeleteScreenshotTaskResponse.h
   include/tencentcloud/live/v20180801/model/AvatarTimbreList.h
+  include/tencentcloud/live/v20180801/model/CreateAvatarRealtimeSessionRequest.h
   include/tencentcloud/live/v20180801/model/DescribePullTransformPushInfoResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveCloudEffectListRequest.h
   include/tencentcloud/live/v20180801/model/StartLiveSubtitleResponse.h
@@ -510,6 +518,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/ModifyLivePlayAuthKeyResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTimeShiftRulesResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveAvatarRoomRequest.h
+  include/tencentcloud/live/v20180801/model/SwitchAvatarRealtimePromptRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveCallbackRuleRequest.h
   include/tencentcloud/live/v20180801/model/DescribeCasterMarkPicInfosRequest.h
   include/tencentcloud/live/v20180801/model/DescribeAllStreamPlayInfoListResponse.h
@@ -544,6 +553,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CreateLiveTimeShiftTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DeleteCasterOutputInfoResponse.h
   include/tencentcloud/live/v20180801/model/DescribeAuditImagesRequest.h
+  include/tencentcloud/live/v20180801/model/TurnPushInfo.h
   include/tencentcloud/live/v20180801/model/DescribeLivePadRulesRequest.h
   include/tencentcloud/live/v20180801/model/CopyLiveAvatarRoomResponse.h
   include/tencentcloud/live/v20180801/model/DescribePullStreamConfigsResponse.h
@@ -614,6 +624,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/ModifyCasterRequest.h
   include/tencentcloud/live/v20180801/model/DescribeCasterEmergencyStatusRequest.h
   include/tencentcloud/live/v20180801/model/PushQualityData.h
+  include/tencentcloud/live/v20180801/model/InterruptAvatarRealtimeRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveCertRequest.h
   include/tencentcloud/live/v20180801/model/DeleteCasterLayoutInfoRequest.h
   include/tencentcloud/live/v20180801/model/ModifyCasterMarkPicInfoResponse.h
@@ -635,6 +646,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CdnPlayStatData.h
   include/tencentcloud/live/v20180801/model/AddLiveDomainResponse.h
   include/tencentcloud/live/v20180801/model/ModifyPullStreamConfigResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeAvatarRealtimeSessionRequest.h
   include/tencentcloud/live/v20180801/model/CreateLiveCloudEffectRequest.h
   include/tencentcloud/live/v20180801/model/DescribeProvinceIspPlayInfoListRequest.h
   include/tencentcloud/live/v20180801/model/ModifyLiveAvatarRoomResponse.h
@@ -707,6 +719,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTimeShiftBillInfoListRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveDomainResponse.h
+  include/tencentcloud/live/v20180801/model/SendAvatarRealtimeTextRequest.h
   include/tencentcloud/live/v20180801/model/AddCasterMarkPicInfoRequest.h
   include/tencentcloud/live/v20180801/model/CloseSourceStreamResponse.h
   include/tencentcloud/live/v20180801/model/PadStreamInfo.h
@@ -766,6 +779,7 @@ set(live_src
   src/v20180801/model/DescribeCasterPlayUrlResponse.cpp
   src/v20180801/model/CancelCommonMixStreamResponse.cpp
   src/v20180801/model/CreateAuditImagesResponse.cpp
+  src/v20180801/model/StopAvatarRealtimeSessionResponse.cpp
   src/v20180801/model/DescribeLiveCertsResponse.cpp
   src/v20180801/model/LiveEnhanceInfo.cpp
   src/v20180801/model/ResumeDelayLiveStreamRequest.cpp
@@ -801,8 +815,7 @@ set(live_src
   src/v20180801/model/DescribePushBandwidthAndFluxListResponse.cpp
   src/v20180801/model/DescribeLiveStreamOnlineListResponse.cpp
   src/v20180801/model/DescribeLiveSmartEraseTemplatesResponse.cpp
-  src/v20180801/model/DescribeCasterMarkWordInfosResponse.cpp
-  src/v20180801/model/TurnPushInfo.cpp
+  src/v20180801/model/InterruptAvatarRealtimeResponse.cpp
   src/v20180801/model/DescribeStreamPushInfoListResponse.cpp
   src/v20180801/model/TimeShiftTemplate.cpp
   src/v20180801/model/WatermarkInfo.cpp
@@ -1048,6 +1061,7 @@ set(live_src
   src/v20180801/model/DescribeCustomDictTemplatesResponse.cpp
   src/v20180801/model/ModifyLiveAvatarScriptRequest.cpp
   src/v20180801/model/VideoRedrawInput.cpp
+  src/v20180801/model/DescribeLiveDomainRequest.cpp
   src/v20180801/model/DescribeCasterLayoutInfosResponse.cpp
   src/v20180801/model/ModifyLiveCallbackTemplateResponse.cpp
   src/v20180801/model/DescribeLiveCallbackTemplatesResponse.cpp
@@ -1065,6 +1079,7 @@ set(live_src
   src/v20180801/model/DescribeLiveStreamMonitorRequest.cpp
   src/v20180801/model/DescribeLiveSnapshotRulesRequest.cpp
   src/v20180801/model/StopAvatarEditingLiveRequest.cpp
+  src/v20180801/model/DescribeAvatarRealtimeSessionResponse.cpp
   src/v20180801/model/HotWordsTemplate.cpp
   src/v20180801/model/SwitchCasterToEmergencyRequest.cpp
   src/v20180801/model/AvatarTemporaryScriptInfo.cpp
@@ -1072,11 +1087,13 @@ set(live_src
   src/v20180801/model/CreateSubtitleTemplateResponse.cpp
   src/v20180801/model/DeleteLiveRecordRuleRequest.cpp
   src/v20180801/model/StopScreenshotTaskRequest.cpp
+  src/v20180801/model/CreateAvatarRealtimeSessionResponse.cpp
   src/v20180801/model/DescribePullTransformPushInfoRequest.cpp
   src/v20180801/model/TermPhrase.cpp
   src/v20180801/model/ModifyLiveSmartEraseTemplateResponse.cpp
   src/v20180801/model/DescribeBillBandwidthAndFluxListRequest.cpp
   src/v20180801/model/AddCasterLayoutInfoRequest.cpp
+  src/v20180801/model/SendAvatarRealtimeTextResponse.cpp
   src/v20180801/model/GenerateLiveAvatarScriptBroadcastResponse.cpp
   src/v20180801/model/FlvSpecialParam.cpp
   src/v20180801/model/InsertTaskTemporaryFilesRequest.cpp
@@ -1108,7 +1125,8 @@ set(live_src
   src/v20180801/model/DeleteLiveAvatarScriptResponse.cpp
   src/v20180801/model/DescribeAvatarEditingLiveRequest.cpp
   src/v20180801/model/SwitchCasterToEmergencyResponse.cpp
-  src/v20180801/model/DescribeLiveDomainRequest.cpp
+  src/v20180801/model/DescribeCasterMarkWordInfosResponse.cpp
+  src/v20180801/model/LiveAvatarMaterials.cpp
   src/v20180801/model/DescribePushBandwidthAndFluxListRequest.cpp
   src/v20180801/model/CreateLiveRecordRuleRequest.cpp
   src/v20180801/model/ModifyLiveStreamMonitorRequest.cpp
@@ -1140,6 +1158,7 @@ set(live_src
   src/v20180801/model/DeleteRecordTaskResponse.cpp
   src/v20180801/model/ModifyCasterOutputInfoRequest.cpp
   src/v20180801/model/DeleteLiveSmartEraseTemplateResponse.cpp
+  src/v20180801/model/SwitchAvatarRealtimePromptResponse.cpp
   src/v20180801/model/CreateLiveTranscodeRuleRequest.cpp
   src/v20180801/model/AvatarAnchorInfo.cpp
   src/v20180801/model/DropLiveStreamRequest.cpp
@@ -1181,6 +1200,7 @@ set(live_src
   src/v20180801/model/AvatarBackgroundInfo.cpp
   src/v20180801/model/DescribeLiveAvatarBackgroundListResponse.cpp
   src/v20180801/model/DescribeLiveDomainsRequest.cpp
+  src/v20180801/model/StopAvatarRealtimeSessionRequest.cpp
   src/v20180801/model/SnapshotTemplateInfo.cpp
   src/v20180801/model/DescribeLiveTimeShiftBillInfoListResponse.cpp
   src/v20180801/model/DescribeAvatarEditingLiveResponse.cpp
@@ -1191,6 +1211,7 @@ set(live_src
   src/v20180801/model/DeleteCasterInputInfoRequest.cpp
   src/v20180801/model/DeleteScreenshotTaskResponse.cpp
   src/v20180801/model/AvatarTimbreList.cpp
+  src/v20180801/model/CreateAvatarRealtimeSessionRequest.cpp
   src/v20180801/model/DescribePullTransformPushInfoResponse.cpp
   src/v20180801/model/DescribeLiveCloudEffectListRequest.cpp
   src/v20180801/model/StartLiveSubtitleResponse.cpp
@@ -1205,6 +1226,7 @@ set(live_src
   src/v20180801/model/ModifyLivePlayAuthKeyResponse.cpp
   src/v20180801/model/DescribeLiveTimeShiftRulesResponse.cpp
   src/v20180801/model/CreateLiveAvatarRoomRequest.cpp
+  src/v20180801/model/SwitchAvatarRealtimePromptRequest.cpp
   src/v20180801/model/DeleteLiveCallbackRuleRequest.cpp
   src/v20180801/model/DescribeCasterMarkPicInfosRequest.cpp
   src/v20180801/model/DescribeAllStreamPlayInfoListResponse.cpp
@@ -1239,6 +1261,7 @@ set(live_src
   src/v20180801/model/CreateLiveTimeShiftTemplateResponse.cpp
   src/v20180801/model/DeleteCasterOutputInfoResponse.cpp
   src/v20180801/model/DescribeAuditImagesRequest.cpp
+  src/v20180801/model/TurnPushInfo.cpp
   src/v20180801/model/DescribeLivePadRulesRequest.cpp
   src/v20180801/model/CopyLiveAvatarRoomResponse.cpp
   src/v20180801/model/DescribePullStreamConfigsResponse.cpp
@@ -1309,6 +1332,7 @@ set(live_src
   src/v20180801/model/ModifyCasterRequest.cpp
   src/v20180801/model/DescribeCasterEmergencyStatusRequest.cpp
   src/v20180801/model/PushQualityData.cpp
+  src/v20180801/model/InterruptAvatarRealtimeRequest.cpp
   src/v20180801/model/DescribeLiveCertRequest.cpp
   src/v20180801/model/DeleteCasterLayoutInfoRequest.cpp
   src/v20180801/model/ModifyCasterMarkPicInfoResponse.cpp
@@ -1330,6 +1354,7 @@ set(live_src
   src/v20180801/model/CdnPlayStatData.cpp
   src/v20180801/model/AddLiveDomainResponse.cpp
   src/v20180801/model/ModifyPullStreamConfigResponse.cpp
+  src/v20180801/model/DescribeAvatarRealtimeSessionRequest.cpp
   src/v20180801/model/CreateLiveCloudEffectRequest.cpp
   src/v20180801/model/DescribeProvinceIspPlayInfoListRequest.cpp
   src/v20180801/model/ModifyLiveAvatarRoomResponse.cpp
@@ -1402,6 +1427,7 @@ set(live_src
   src/v20180801/model/DescribeTimeShiftRecordDetailResponse.cpp
   src/v20180801/model/DescribeLiveTimeShiftBillInfoListRequest.cpp
   src/v20180801/model/DeleteLiveDomainResponse.cpp
+  src/v20180801/model/SendAvatarRealtimeTextRequest.cpp
   src/v20180801/model/AddCasterMarkPicInfoRequest.cpp
   src/v20180801/model/CloseSourceStreamResponse.cpp
   src/v20180801/model/PadStreamInfo.cpp

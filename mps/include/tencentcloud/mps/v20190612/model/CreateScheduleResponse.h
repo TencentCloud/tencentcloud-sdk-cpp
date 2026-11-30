@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取编排 ID。
-                     * @return ScheduleId 编排 ID。
+                     * 获取<p>编排 ID。</p>
+                     * @return ScheduleId <p>编排 ID。</p>
                      * 
                      */
                     int64_t GetScheduleId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 编排 ID。
+                     * <p>编排 ID。</p>
                      */
                     int64_t m_scheduleId;
                     bool m_scheduleIdHasBeenSet;

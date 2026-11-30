@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则名称。
-                     * @return RuleName 规则名称。
+                     * 获取<p>规则名称。</p>
+                     * @return RuleName <p>规则名称。</p>
                      * 
                      */
                     std::string GetRuleName() const;
 
                     /**
-                     * 设置规则名称。
-                     * @param _ruleName 规则名称。
+                     * 设置<p>规则名称。</p>
+                     * @param _ruleName <p>规则名称。</p>
                      * 
                      */
                     void SetRuleName(const std::string& _ruleName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleNameHasBeenSet() const;
 
                     /**
-                     * 获取规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
-                     * @return Sql 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
+                     * 获取<p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
+                     * @return Sql <p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
                      * 
                      */
                     std::string GetSql() const;
 
                     /**
-                     * 设置规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
-                     * @param _sql 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
+                     * 设置<p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
+                     * @param _sql <p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
                      * 
                      */
                     void SetSql(const std::string& _sql);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SqlHasBeenSet() const;
 
                     /**
-                     * 获取规则描述。
-                     * @return Description 规则描述。
+                     * 获取<p>规则描述。</p>
+                     * @return Description <p>规则描述。</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置规则描述。
-                     * @param _description 规则描述。
+                     * 设置<p>规则描述。</p>
+                     * @param _description <p>规则描述。</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取行为的JSON字符串。
-                     * @return Actions 行为的JSON字符串。
+                     * 获取<p>行为的JSON字符串。</p>
+                     * @return Actions <p>行为的JSON字符串。</p>
                      * 
                      */
                     std::string GetActions() const;
 
                     /**
-                     * 设置行为的JSON字符串。
-                     * @param _actions 行为的JSON字符串。
+                     * 设置<p>行为的JSON字符串。</p>
+                     * @param _actions <p>行为的JSON字符串。</p>
                      * 
                      */
                     void SetActions(const std::string& _actions);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool ActionsHasBeenSet() const;
 
                     /**
-                     * 获取是否禁用规则
-                     * @return RuleDisabled 是否禁用规则
+                     * 获取<p>是否禁用规则</p>
+                     * @return RuleDisabled <p>是否禁用规则</p>
                      * 
                      */
                     bool GetRuleDisabled() const;
 
                     /**
-                     * 设置是否禁用规则
-                     * @param _ruleDisabled 是否禁用规则
+                     * 设置<p>是否禁用规则</p>
+                     * @param _ruleDisabled <p>是否禁用规则</p>
                      * 
                      */
                     void SetRuleDisabled(const bool& _ruleDisabled);
@@ -151,37 +151,64 @@ namespace TencentCloud
                      */
                     bool RuleDisabledHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return InstanceId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _instanceId <p>实例id</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 规则名称。
+                     * <p>规则名称。</p>
                      */
                     std::string m_ruleName;
                     bool m_ruleNameHasBeenSet;
 
                     /**
-                     * 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
+                     * <p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
                      */
                     std::string m_sql;
                     bool m_sqlHasBeenSet;
 
                     /**
-                     * 规则描述。
+                     * <p>规则描述。</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 行为的JSON字符串。
+                     * <p>行为的JSON字符串。</p>
                      */
                     std::string m_actions;
                     bool m_actionsHasBeenSet;
 
                     /**
-                     * 是否禁用规则
+                     * <p>是否禁用规则</p>
                      */
                     bool m_ruleDisabled;
                     bool m_ruleDisabledHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
 
                 };
             }

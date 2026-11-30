@@ -23,7 +23,8 @@ using namespace TencentCloud::Iotexplorer::V20190423::Model;
 using namespace std;
 
 SearchTopicRuleRequest::SearchTopicRuleRequest() :
-    m_ruleNameHasBeenSet(false)
+    m_ruleNameHasBeenSet(false),
+    m_instanceIdHasBeenSet(false)
 {
 }
 
@@ -40,6 +41,14 @@ string SearchTopicRuleRequest::ToJsonString() const
         string key = "RuleName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_ruleName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_instanceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -64,6 +73,22 @@ void SearchTopicRuleRequest::SetRuleName(const string& _ruleName)
 bool SearchTopicRuleRequest::RuleNameHasBeenSet() const
 {
     return m_ruleNameHasBeenSet;
+}
+
+string SearchTopicRuleRequest::GetInstanceId() const
+{
+    return m_instanceId;
+}
+
+void SearchTopicRuleRequest::SetInstanceId(const string& _instanceId)
+{
+    m_instanceId = _instanceId;
+    m_instanceIdHasBeenSet = true;
+}
+
+bool SearchTopicRuleRequest::InstanceIdHasBeenSet() const
+{
+    return m_instanceIdHasBeenSet;
 }
 
 

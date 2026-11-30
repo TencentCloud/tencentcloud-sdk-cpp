@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取0 临时热词 1 文件热词
-                     * @return Type 0 临时热词 1 文件热词
+                     * 获取<p>0 临时热词 1 文件热词</p>
+                     * @return Type <p>0 临时热词 1 文件热词</p>
                      * 
                      */
                     uint64_t GetType() const;
 
                     /**
-                     * 设置0 临时热词 1 文件热词
-                     * @param _type 0 临时热词 1 文件热词
+                     * 设置<p>0 临时热词 1 文件热词</p>
+                     * @param _type <p>0 临时热词 1 文件热词</p>
                      * 
                      */
                     void SetType(const uint64_t& _type);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取热词库名称
-                     * @return Name 热词库名称
+                     * 获取<p>热词库名称</p>
+                     * @return Name <p>热词库名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置热词库名称
-                     * @param _name 热词库名称
+                     * 设置<p>热词库名称</p>
+                     * @param _name <p>热词库名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取热词库文本，Type为 0 必选
-                     * @return Content 热词库文本，Type为 0 必选
+                     * 获取<p>热词库文本，Type为 0 必选</p>
+                     * @return Content <p>热词库文本，Type为 0 必选</p>
                      * 
                      */
                     std::string GetContent() const;
 
                     /**
-                     * 设置热词库文本，Type为 0 必选
-                     * @param _content 热词库文本，Type为 0 必选
+                     * 设置<p>热词库文本，Type为 0 必选</p>
+                     * @param _content <p>热词库文本，Type为 0 必选</p>
                      * 
                      */
                     void SetContent(const std::string& _content);
@@ -106,23 +106,15 @@ namespace TencentCloud
                     bool ContentHasBeenSet() const;
 
                     /**
-                     * 获取热词库文件的 base64 的内容，Type 为 1 必选
-
-
-                     * @return FileContent 热词库文件的 base64 的内容，Type 为 1 必选
-
-
+                     * 获取<p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
+                     * @return FileContent <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
                      * 
                      */
                     std::string GetFileContent() const;
 
                     /**
-                     * 设置热词库文件的 base64 的内容，Type 为 1 必选
-
-
-                     * @param _fileContent 热词库文件的 base64 的内容，Type 为 1 必选
-
-
+                     * 设置<p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
+                     * @param _fileContent <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
                      * 
                      */
                     void SetFileContent(const std::string& _fileContent);
@@ -135,15 +127,15 @@ namespace TencentCloud
                     bool FileContentHasBeenSet() const;
 
                     /**
-                     * 获取上传的文件名
-                     * @return FileName 上传的文件名
+                     * 获取<p>上传的文件名</p>
+                     * @return FileName <p>上传的文件名</p>
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
-                     * 设置上传的文件名
-                     * @param _fileName 上传的文件名
+                     * 设置<p>上传的文件名</p>
+                     * @param _fileName <p>上传的文件名</p>
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -158,33 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 0 临时热词 1 文件热词
+                     * <p>0 临时热词 1 文件热词</p>
                      */
                     uint64_t m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 热词库名称
+                     * <p>热词库名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 热词库文本，Type为 0 必选
+                     * <p>热词库文本，Type为 0 必选</p>
                      */
                     std::string m_content;
                     bool m_contentHasBeenSet;
 
                     /**
-                     * 热词库文件的 base64 的内容，Type 为 1 必选
-
-
+                     * <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
                      */
                     std::string m_fileContent;
                     bool m_fileContentHasBeenSet;
 
                     /**
-                     * 上传的文件名
+                     * <p>上传的文件名</p>
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;

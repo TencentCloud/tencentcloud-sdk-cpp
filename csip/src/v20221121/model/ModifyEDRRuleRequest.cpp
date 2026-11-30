@@ -56,7 +56,12 @@ ModifyEDRRuleRequest::ModifyEDRRuleRequest() :
     m_imageIDsWithAppIdHasBeenSet(false),
     m_conditionMatchesHasBeenSet(false),
     m_fileOperationRulesHasBeenSet(false),
-    m_k8sApiRuleHasBeenSet(false)
+    m_k8sApiRuleHasBeenSet(false),
+    m_containerEscapeRulesHasBeenSet(false),
+    m_memShellScanRuleHasBeenSet(false),
+    m_raspAllowRuleHasBeenSet(false),
+    m_containerNodeInstanceIDsWithAppIdHasBeenSet(false),
+    m_superNodeUniqueIDsWithAppIdHasBeenSet(false)
 {
 }
 
@@ -434,6 +439,63 @@ string ModifyEDRRuleRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_k8sApiRule.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_containerEscapeRulesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContainerEscapeRules";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_containerEscapeRules.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_memShellScanRuleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemShellScanRule";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_memShellScanRule.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_raspAllowRuleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RaspAllowRule";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_raspAllowRule.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_containerNodeInstanceIDsWithAppIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContainerNodeInstanceIDsWithAppId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_containerNodeInstanceIDsWithAppId.begin(); itr != m_containerNodeInstanceIDsWithAppId.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_superNodeUniqueIDsWithAppIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SuperNodeUniqueIDsWithAppId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_superNodeUniqueIDsWithAppId.begin(); itr != m_superNodeUniqueIDsWithAppId.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
     }
 
 
@@ -986,6 +1048,86 @@ void ModifyEDRRuleRequest::SetK8sApiRule(const RuleContentK8sAPI& _k8sApiRule)
 bool ModifyEDRRuleRequest::K8sApiRuleHasBeenSet() const
 {
     return m_k8sApiRuleHasBeenSet;
+}
+
+RuleContentContainerEscape ModifyEDRRuleRequest::GetContainerEscapeRules() const
+{
+    return m_containerEscapeRules;
+}
+
+void ModifyEDRRuleRequest::SetContainerEscapeRules(const RuleContentContainerEscape& _containerEscapeRules)
+{
+    m_containerEscapeRules = _containerEscapeRules;
+    m_containerEscapeRulesHasBeenSet = true;
+}
+
+bool ModifyEDRRuleRequest::ContainerEscapeRulesHasBeenSet() const
+{
+    return m_containerEscapeRulesHasBeenSet;
+}
+
+RuleContentMemShellScan ModifyEDRRuleRequest::GetMemShellScanRule() const
+{
+    return m_memShellScanRule;
+}
+
+void ModifyEDRRuleRequest::SetMemShellScanRule(const RuleContentMemShellScan& _memShellScanRule)
+{
+    m_memShellScanRule = _memShellScanRule;
+    m_memShellScanRuleHasBeenSet = true;
+}
+
+bool ModifyEDRRuleRequest::MemShellScanRuleHasBeenSet() const
+{
+    return m_memShellScanRuleHasBeenSet;
+}
+
+RuleContentRaspAllow ModifyEDRRuleRequest::GetRaspAllowRule() const
+{
+    return m_raspAllowRule;
+}
+
+void ModifyEDRRuleRequest::SetRaspAllowRule(const RuleContentRaspAllow& _raspAllowRule)
+{
+    m_raspAllowRule = _raspAllowRule;
+    m_raspAllowRuleHasBeenSet = true;
+}
+
+bool ModifyEDRRuleRequest::RaspAllowRuleHasBeenSet() const
+{
+    return m_raspAllowRuleHasBeenSet;
+}
+
+vector<InstanceIDWithAppIdItem> ModifyEDRRuleRequest::GetContainerNodeInstanceIDsWithAppId() const
+{
+    return m_containerNodeInstanceIDsWithAppId;
+}
+
+void ModifyEDRRuleRequest::SetContainerNodeInstanceIDsWithAppId(const vector<InstanceIDWithAppIdItem>& _containerNodeInstanceIDsWithAppId)
+{
+    m_containerNodeInstanceIDsWithAppId = _containerNodeInstanceIDsWithAppId;
+    m_containerNodeInstanceIDsWithAppIdHasBeenSet = true;
+}
+
+bool ModifyEDRRuleRequest::ContainerNodeInstanceIDsWithAppIdHasBeenSet() const
+{
+    return m_containerNodeInstanceIDsWithAppIdHasBeenSet;
+}
+
+vector<SuperNodeWithAppIdItem> ModifyEDRRuleRequest::GetSuperNodeUniqueIDsWithAppId() const
+{
+    return m_superNodeUniqueIDsWithAppId;
+}
+
+void ModifyEDRRuleRequest::SetSuperNodeUniqueIDsWithAppId(const vector<SuperNodeWithAppIdItem>& _superNodeUniqueIDsWithAppId)
+{
+    m_superNodeUniqueIDsWithAppId = _superNodeUniqueIDsWithAppId;
+    m_superNodeUniqueIDsWithAppIdHasBeenSet = true;
+}
+
+bool ModifyEDRRuleRequest::SuperNodeUniqueIDsWithAppIdHasBeenSet() const
+{
+    return m_superNodeUniqueIDsWithAppIdHasBeenSet;
 }
 
 

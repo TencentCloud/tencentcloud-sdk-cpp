@@ -53,39 +53,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
-                     * @return Type 元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
+                     * 获取<p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
+                     * @return Type <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
-                     * @param _type 元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
+                     * 设置<p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
+                     * @param _type <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -98,15 +74,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取视频元素，当 Type = Video 时有效。
-                     * @return Video 视频元素，当 Type = Video 时有效。
+                     * 获取<p>视频元素，当 Type = Video 时有效。</p>
+                     * @return Video <p>视频元素，当 Type = Video 时有效。</p>
                      * 
                      */
                     ComposeVideoItem GetVideo() const;
 
                     /**
-                     * 设置视频元素，当 Type = Video 时有效。
-                     * @param _video 视频元素，当 Type = Video 时有效。
+                     * 设置<p>视频元素，当 Type = Video 时有效。</p>
+                     * @param _video <p>视频元素，当 Type = Video 时有效。</p>
                      * 
                      */
                     void SetVideo(const ComposeVideoItem& _video);
@@ -119,15 +95,15 @@ namespace TencentCloud
                     bool VideoHasBeenSet() const;
 
                     /**
-                     * 获取音频元素，当 Type = Audio 时有效。
-                     * @return Audio 音频元素，当 Type = Audio 时有效。
+                     * 获取<p>音频元素，当 Type = Audio 时有效。</p>
+                     * @return Audio <p>音频元素，当 Type = Audio 时有效。</p>
                      * 
                      */
                     ComposeAudioItem GetAudio() const;
 
                     /**
-                     * 设置音频元素，当 Type = Audio 时有效。
-                     * @param _audio 音频元素，当 Type = Audio 时有效。
+                     * 设置<p>音频元素，当 Type = Audio 时有效。</p>
+                     * @param _audio <p>音频元素，当 Type = Audio 时有效。</p>
                      * 
                      */
                     void SetAudio(const ComposeAudioItem& _audio);
@@ -140,15 +116,15 @@ namespace TencentCloud
                     bool AudioHasBeenSet() const;
 
                     /**
-                     * 获取图片元素，当 Type = Image 时有效。
-                     * @return Image 图片元素，当 Type = Image 时有效。
+                     * 获取<p>图片元素，当 Type = Image 时有效。</p>
+                     * @return Image <p>图片元素，当 Type = Image 时有效。</p>
                      * 
                      */
                     ComposeImageItem GetImage() const;
 
                     /**
-                     * 设置图片元素，当 Type = Image 时有效。
-                     * @param _image 图片元素，当 Type = Image 时有效。
+                     * 设置<p>图片元素，当 Type = Image 时有效。</p>
+                     * @param _image <p>图片元素，当 Type = Image 时有效。</p>
                      * 
                      */
                     void SetImage(const ComposeImageItem& _image);
@@ -161,15 +137,15 @@ namespace TencentCloud
                     bool ImageHasBeenSet() const;
 
                     /**
-                     * 获取转场元素，当 Type = Transition 时有效。
-                     * @return Transition 转场元素，当 Type = Transition 时有效。
+                     * 获取<p>转场元素，当 Type = Transition 时有效。</p>
+                     * @return Transition <p>转场元素，当 Type = Transition 时有效。</p>
                      * 
                      */
                     ComposeTransitionItem GetTransition() const;
 
                     /**
-                     * 设置转场元素，当 Type = Transition 时有效。
-                     * @param _transition 转场元素，当 Type = Transition 时有效。
+                     * 设置<p>转场元素，当 Type = Transition 时有效。</p>
+                     * @param _transition <p>转场元素，当 Type = Transition 时有效。</p>
                      * 
                      */
                     void SetTransition(const ComposeTransitionItem& _transition);
@@ -182,15 +158,15 @@ namespace TencentCloud
                     bool TransitionHasBeenSet() const;
 
                     /**
-                     * 获取字幕元素，当 Type = Subtitle 是有效。
-                     * @return Subtitle 字幕元素，当 Type = Subtitle 是有效。
+                     * 获取<p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
+                     * @return Subtitle <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
                      * 
                      */
                     ComposeSubtitleItem GetSubtitle() const;
 
                     /**
-                     * 设置字幕元素，当 Type = Subtitle 是有效。
-                     * @param _subtitle 字幕元素，当 Type = Subtitle 是有效。
+                     * 设置<p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
+                     * @param _subtitle <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
                      * 
                      */
                     void SetSubtitle(const ComposeSubtitleItem& _subtitle);
@@ -203,15 +179,15 @@ namespace TencentCloud
                     bool SubtitleHasBeenSet() const;
 
                     /**
-                     * 获取空白元素，当 Type = Empty 时有效。用于时间轴的占位。
-                     * @return Empty 空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+                     * 获取<p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
+                     * @return Empty <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
                      * 
                      */
                     ComposeEmptyItem GetEmpty() const;
 
                     /**
-                     * 设置空白元素，当 Type = Empty 时有效。用于时间轴的占位。
-                     * @param _empty 空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+                     * 设置<p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
+                     * @param _empty <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
                      * 
                      */
                     void SetEmpty(const ComposeEmptyItem& _empty);
@@ -226,49 +202,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
+                     * <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 视频元素，当 Type = Video 时有效。
+                     * <p>视频元素，当 Type = Video 时有效。</p>
                      */
                     ComposeVideoItem m_video;
                     bool m_videoHasBeenSet;
 
                     /**
-                     * 音频元素，当 Type = Audio 时有效。
+                     * <p>音频元素，当 Type = Audio 时有效。</p>
                      */
                     ComposeAudioItem m_audio;
                     bool m_audioHasBeenSet;
 
                     /**
-                     * 图片元素，当 Type = Image 时有效。
+                     * <p>图片元素，当 Type = Image 时有效。</p>
                      */
                     ComposeImageItem m_image;
                     bool m_imageHasBeenSet;
 
                     /**
-                     * 转场元素，当 Type = Transition 时有效。
+                     * <p>转场元素，当 Type = Transition 时有效。</p>
                      */
                     ComposeTransitionItem m_transition;
                     bool m_transitionHasBeenSet;
 
                     /**
-                     * 字幕元素，当 Type = Subtitle 是有效。
+                     * <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
                      */
                     ComposeSubtitleItem m_subtitle;
                     bool m_subtitleHasBeenSet;
 
                     /**
-                     * 空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+                     * <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
                      */
                     ComposeEmptyItem m_empty;
                     bool m_emptyHasBeenSet;

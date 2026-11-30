@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取编排唯一表示。
-                     * @return ScheduleId 编排唯一表示。
+                     * 获取<p>编排唯一标识。</p>
+                     * @return ScheduleId <p>编排唯一标识。</p>
                      * 
                      */
                     int64_t GetScheduleId() const;
 
                     /**
-                     * 设置编排唯一表示。
-                     * @param _scheduleId 编排唯一表示。
+                     * 设置<p>编排唯一标识。</p>
+                     * @param _scheduleId <p>编排唯一标识。</p>
                      * 
                      */
                     void SetScheduleId(const int64_t& _scheduleId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 编排唯一表示。
+                     * <p>编排唯一标识。</p>
                      */
                     int64_t m_scheduleId;
                     bool m_scheduleIdHasBeenSet;

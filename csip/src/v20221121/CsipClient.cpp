@@ -12790,6 +12790,156 @@ CsipClient::DescribeCWPLicenseBindScheduleOutcomeCallable CsipClient::DescribeCW
     return prom->get_future();
 }
 
+CsipClient::DescribeCWPMachineAppsOutcome CsipClient::DescribeCWPMachineApps(const DescribeCWPMachineAppsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineApps");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineAppsResponse rsp = DescribeCWPMachineAppsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineAppsOutcome(rsp);
+        else
+            return DescribeCWPMachineAppsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineAppsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineAppsAsync(const DescribeCWPMachineAppsRequest& request, const DescribeCWPMachineAppsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineAppsRequest&;
+    using Resp = DescribeCWPMachineAppsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineApps", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineAppsOutcomeCallable CsipClient::DescribeCWPMachineAppsCallable(const DescribeCWPMachineAppsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineAppsOutcome>>();
+    DescribeCWPMachineAppsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineAppsRequest&,
+        DescribeCWPMachineAppsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineCoreModulesOutcome CsipClient::DescribeCWPMachineCoreModules(const DescribeCWPMachineCoreModulesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineCoreModules");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineCoreModulesResponse rsp = DescribeCWPMachineCoreModulesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineCoreModulesOutcome(rsp);
+        else
+            return DescribeCWPMachineCoreModulesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineCoreModulesOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineCoreModulesAsync(const DescribeCWPMachineCoreModulesRequest& request, const DescribeCWPMachineCoreModulesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineCoreModulesRequest&;
+    using Resp = DescribeCWPMachineCoreModulesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineCoreModules", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineCoreModulesOutcomeCallable CsipClient::DescribeCWPMachineCoreModulesCallable(const DescribeCWPMachineCoreModulesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineCoreModulesOutcome>>();
+    DescribeCWPMachineCoreModulesAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineCoreModulesRequest&,
+        DescribeCWPMachineCoreModulesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineDatabasesOutcome CsipClient::DescribeCWPMachineDatabases(const DescribeCWPMachineDatabasesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineDatabases");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineDatabasesResponse rsp = DescribeCWPMachineDatabasesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineDatabasesOutcome(rsp);
+        else
+            return DescribeCWPMachineDatabasesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineDatabasesOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineDatabasesAsync(const DescribeCWPMachineDatabasesRequest& request, const DescribeCWPMachineDatabasesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineDatabasesRequest&;
+    using Resp = DescribeCWPMachineDatabasesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineDatabases", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineDatabasesOutcomeCallable CsipClient::DescribeCWPMachineDatabasesCallable(const DescribeCWPMachineDatabasesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineDatabasesOutcome>>();
+    DescribeCWPMachineDatabasesAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineDatabasesRequest&,
+        DescribeCWPMachineDatabasesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeCWPMachineDetailOutcome CsipClient::DescribeCWPMachineDetail(const DescribeCWPMachineDetailRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCWPMachineDetail");
@@ -12840,6 +12990,156 @@ CsipClient::DescribeCWPMachineDetailOutcomeCallable CsipClient::DescribeCWPMachi
     return prom->get_future();
 }
 
+CsipClient::DescribeCWPMachineEnvsOutcome CsipClient::DescribeCWPMachineEnvs(const DescribeCWPMachineEnvsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineEnvs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineEnvsResponse rsp = DescribeCWPMachineEnvsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineEnvsOutcome(rsp);
+        else
+            return DescribeCWPMachineEnvsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineEnvsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineEnvsAsync(const DescribeCWPMachineEnvsRequest& request, const DescribeCWPMachineEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineEnvsRequest&;
+    using Resp = DescribeCWPMachineEnvsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineEnvs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineEnvsOutcomeCallable CsipClient::DescribeCWPMachineEnvsCallable(const DescribeCWPMachineEnvsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineEnvsOutcome>>();
+    DescribeCWPMachineEnvsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineEnvsRequest&,
+        DescribeCWPMachineEnvsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineInitServicesOutcome CsipClient::DescribeCWPMachineInitServices(const DescribeCWPMachineInitServicesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineInitServices");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineInitServicesResponse rsp = DescribeCWPMachineInitServicesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineInitServicesOutcome(rsp);
+        else
+            return DescribeCWPMachineInitServicesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineInitServicesOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineInitServicesAsync(const DescribeCWPMachineInitServicesRequest& request, const DescribeCWPMachineInitServicesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineInitServicesRequest&;
+    using Resp = DescribeCWPMachineInitServicesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineInitServices", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineInitServicesOutcomeCallable CsipClient::DescribeCWPMachineInitServicesCallable(const DescribeCWPMachineInitServicesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineInitServicesOutcome>>();
+    DescribeCWPMachineInitServicesAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineInitServicesRequest&,
+        DescribeCWPMachineInitServicesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineJarsOutcome CsipClient::DescribeCWPMachineJars(const DescribeCWPMachineJarsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineJars");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineJarsResponse rsp = DescribeCWPMachineJarsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineJarsOutcome(rsp);
+        else
+            return DescribeCWPMachineJarsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineJarsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineJarsAsync(const DescribeCWPMachineJarsRequest& request, const DescribeCWPMachineJarsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineJarsRequest&;
+    using Resp = DescribeCWPMachineJarsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineJars", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineJarsOutcomeCallable CsipClient::DescribeCWPMachineJarsCallable(const DescribeCWPMachineJarsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineJarsOutcome>>();
+    DescribeCWPMachineJarsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineJarsRequest&,
+        DescribeCWPMachineJarsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeCWPMachineOsListOutcome CsipClient::DescribeCWPMachineOsList(const DescribeCWPMachineOsListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCWPMachineOsList");
@@ -12882,6 +13182,556 @@ CsipClient::DescribeCWPMachineOsListOutcomeCallable CsipClient::DescribeCWPMachi
         const CsipClient*,
         const DescribeCWPMachineOsListRequest&,
         DescribeCWPMachineOsListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachinePlanTasksOutcome CsipClient::DescribeCWPMachinePlanTasks(const DescribeCWPMachinePlanTasksRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachinePlanTasks");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachinePlanTasksResponse rsp = DescribeCWPMachinePlanTasksResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachinePlanTasksOutcome(rsp);
+        else
+            return DescribeCWPMachinePlanTasksOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachinePlanTasksOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachinePlanTasksAsync(const DescribeCWPMachinePlanTasksRequest& request, const DescribeCWPMachinePlanTasksAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachinePlanTasksRequest&;
+    using Resp = DescribeCWPMachinePlanTasksResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachinePlanTasks", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachinePlanTasksOutcomeCallable CsipClient::DescribeCWPMachinePlanTasksCallable(const DescribeCWPMachinePlanTasksRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachinePlanTasksOutcome>>();
+    DescribeCWPMachinePlanTasksAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachinePlanTasksRequest&,
+        DescribeCWPMachinePlanTasksOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachinePortsOutcome CsipClient::DescribeCWPMachinePorts(const DescribeCWPMachinePortsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachinePorts");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachinePortsResponse rsp = DescribeCWPMachinePortsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachinePortsOutcome(rsp);
+        else
+            return DescribeCWPMachinePortsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachinePortsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachinePortsAsync(const DescribeCWPMachinePortsRequest& request, const DescribeCWPMachinePortsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachinePortsRequest&;
+    using Resp = DescribeCWPMachinePortsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachinePorts", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachinePortsOutcomeCallable CsipClient::DescribeCWPMachinePortsCallable(const DescribeCWPMachinePortsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachinePortsOutcome>>();
+    DescribeCWPMachinePortsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachinePortsRequest&,
+        DescribeCWPMachinePortsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineProcessOutcome CsipClient::DescribeCWPMachineProcess(const DescribeCWPMachineProcessRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineProcess");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineProcessResponse rsp = DescribeCWPMachineProcessResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineProcessOutcome(rsp);
+        else
+            return DescribeCWPMachineProcessOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineProcessOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineProcessAsync(const DescribeCWPMachineProcessRequest& request, const DescribeCWPMachineProcessAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineProcessRequest&;
+    using Resp = DescribeCWPMachineProcessResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineProcess", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineProcessOutcomeCallable CsipClient::DescribeCWPMachineProcessCallable(const DescribeCWPMachineProcessRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineProcessOutcome>>();
+    DescribeCWPMachineProcessAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineProcessRequest&,
+        DescribeCWPMachineProcessOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineSystemPkgsOutcome CsipClient::DescribeCWPMachineSystemPkgs(const DescribeCWPMachineSystemPkgsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineSystemPkgs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineSystemPkgsResponse rsp = DescribeCWPMachineSystemPkgsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineSystemPkgsOutcome(rsp);
+        else
+            return DescribeCWPMachineSystemPkgsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineSystemPkgsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineSystemPkgsAsync(const DescribeCWPMachineSystemPkgsRequest& request, const DescribeCWPMachineSystemPkgsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineSystemPkgsRequest&;
+    using Resp = DescribeCWPMachineSystemPkgsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineSystemPkgs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineSystemPkgsOutcomeCallable CsipClient::DescribeCWPMachineSystemPkgsCallable(const DescribeCWPMachineSystemPkgsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineSystemPkgsOutcome>>();
+    DescribeCWPMachineSystemPkgsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineSystemPkgsRequest&,
+        DescribeCWPMachineSystemPkgsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineSystemsOutcome CsipClient::DescribeCWPMachineSystems(const DescribeCWPMachineSystemsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineSystems");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineSystemsResponse rsp = DescribeCWPMachineSystemsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineSystemsOutcome(rsp);
+        else
+            return DescribeCWPMachineSystemsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineSystemsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineSystemsAsync(const DescribeCWPMachineSystemsRequest& request, const DescribeCWPMachineSystemsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineSystemsRequest&;
+    using Resp = DescribeCWPMachineSystemsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineSystems", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineSystemsOutcomeCallable CsipClient::DescribeCWPMachineSystemsCallable(const DescribeCWPMachineSystemsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineSystemsOutcome>>();
+    DescribeCWPMachineSystemsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineSystemsRequest&,
+        DescribeCWPMachineSystemsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineUsersOutcome CsipClient::DescribeCWPMachineUsers(const DescribeCWPMachineUsersRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineUsers");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineUsersResponse rsp = DescribeCWPMachineUsersResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineUsersOutcome(rsp);
+        else
+            return DescribeCWPMachineUsersOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineUsersOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineUsersAsync(const DescribeCWPMachineUsersRequest& request, const DescribeCWPMachineUsersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineUsersRequest&;
+    using Resp = DescribeCWPMachineUsersResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineUsers", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineUsersOutcomeCallable CsipClient::DescribeCWPMachineUsersCallable(const DescribeCWPMachineUsersRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineUsersOutcome>>();
+    DescribeCWPMachineUsersAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineUsersRequest&,
+        DescribeCWPMachineUsersOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineVersionStatisticsOutcome CsipClient::DescribeCWPMachineVersionStatistics(const DescribeCWPMachineVersionStatisticsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineVersionStatistics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineVersionStatisticsResponse rsp = DescribeCWPMachineVersionStatisticsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineVersionStatisticsOutcome(rsp);
+        else
+            return DescribeCWPMachineVersionStatisticsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineVersionStatisticsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineVersionStatisticsAsync(const DescribeCWPMachineVersionStatisticsRequest& request, const DescribeCWPMachineVersionStatisticsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineVersionStatisticsRequest&;
+    using Resp = DescribeCWPMachineVersionStatisticsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineVersionStatistics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineVersionStatisticsOutcomeCallable CsipClient::DescribeCWPMachineVersionStatisticsCallable(const DescribeCWPMachineVersionStatisticsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineVersionStatisticsOutcome>>();
+    DescribeCWPMachineVersionStatisticsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineVersionStatisticsRequest&,
+        DescribeCWPMachineVersionStatisticsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineWebAppsOutcome CsipClient::DescribeCWPMachineWebApps(const DescribeCWPMachineWebAppsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineWebApps");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineWebAppsResponse rsp = DescribeCWPMachineWebAppsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineWebAppsOutcome(rsp);
+        else
+            return DescribeCWPMachineWebAppsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineWebAppsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineWebAppsAsync(const DescribeCWPMachineWebAppsRequest& request, const DescribeCWPMachineWebAppsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineWebAppsRequest&;
+    using Resp = DescribeCWPMachineWebAppsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineWebApps", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineWebAppsOutcomeCallable CsipClient::DescribeCWPMachineWebAppsCallable(const DescribeCWPMachineWebAppsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineWebAppsOutcome>>();
+    DescribeCWPMachineWebAppsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineWebAppsRequest&,
+        DescribeCWPMachineWebAppsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineWebFramesOutcome CsipClient::DescribeCWPMachineWebFrames(const DescribeCWPMachineWebFramesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineWebFrames");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineWebFramesResponse rsp = DescribeCWPMachineWebFramesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineWebFramesOutcome(rsp);
+        else
+            return DescribeCWPMachineWebFramesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineWebFramesOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineWebFramesAsync(const DescribeCWPMachineWebFramesRequest& request, const DescribeCWPMachineWebFramesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineWebFramesRequest&;
+    using Resp = DescribeCWPMachineWebFramesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineWebFrames", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineWebFramesOutcomeCallable CsipClient::DescribeCWPMachineWebFramesCallable(const DescribeCWPMachineWebFramesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineWebFramesOutcome>>();
+    DescribeCWPMachineWebFramesAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineWebFramesRequest&,
+        DescribeCWPMachineWebFramesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineWebLocationsOutcome CsipClient::DescribeCWPMachineWebLocations(const DescribeCWPMachineWebLocationsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineWebLocations");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineWebLocationsResponse rsp = DescribeCWPMachineWebLocationsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineWebLocationsOutcome(rsp);
+        else
+            return DescribeCWPMachineWebLocationsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineWebLocationsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineWebLocationsAsync(const DescribeCWPMachineWebLocationsRequest& request, const DescribeCWPMachineWebLocationsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineWebLocationsRequest&;
+    using Resp = DescribeCWPMachineWebLocationsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineWebLocations", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineWebLocationsOutcomeCallable CsipClient::DescribeCWPMachineWebLocationsCallable(const DescribeCWPMachineWebLocationsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineWebLocationsOutcome>>();
+    DescribeCWPMachineWebLocationsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineWebLocationsRequest&,
+        DescribeCWPMachineWebLocationsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCWPMachineWebServicesOutcome CsipClient::DescribeCWPMachineWebServices(const DescribeCWPMachineWebServicesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachineWebServices");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachineWebServicesResponse rsp = DescribeCWPMachineWebServicesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachineWebServicesOutcome(rsp);
+        else
+            return DescribeCWPMachineWebServicesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachineWebServicesOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachineWebServicesAsync(const DescribeCWPMachineWebServicesRequest& request, const DescribeCWPMachineWebServicesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachineWebServicesRequest&;
+    using Resp = DescribeCWPMachineWebServicesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachineWebServices", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachineWebServicesOutcomeCallable CsipClient::DescribeCWPMachineWebServicesCallable(const DescribeCWPMachineWebServicesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachineWebServicesOutcome>>();
+    DescribeCWPMachineWebServicesAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachineWebServicesRequest&,
+        DescribeCWPMachineWebServicesOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -29082,6 +29932,56 @@ CsipClient::DescribeVulComponentRelateHostOutcomeCallable CsipClient::DescribeVu
         const CsipClient*,
         const DescribeVulComponentRelateHostRequest&,
         DescribeVulComponentRelateHostOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeVulFixRecommendListOutcome CsipClient::DescribeVulFixRecommendList(const DescribeVulFixRecommendListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeVulFixRecommendList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeVulFixRecommendListResponse rsp = DescribeVulFixRecommendListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeVulFixRecommendListOutcome(rsp);
+        else
+            return DescribeVulFixRecommendListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeVulFixRecommendListOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeVulFixRecommendListAsync(const DescribeVulFixRecommendListRequest& request, const DescribeVulFixRecommendListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeVulFixRecommendListRequest&;
+    using Resp = DescribeVulFixRecommendListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeVulFixRecommendList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeVulFixRecommendListOutcomeCallable CsipClient::DescribeVulFixRecommendListCallable(const DescribeVulFixRecommendListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeVulFixRecommendListOutcome>>();
+    DescribeVulFixRecommendListAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeVulFixRecommendListRequest&,
+        DescribeVulFixRecommendListOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

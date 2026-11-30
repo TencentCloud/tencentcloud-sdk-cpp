@@ -24,7 +24,8 @@ AppTriggerGongfengWebhookConfig::AppTriggerGongfengWebhookConfig() :
     m_eventListHasBeenSet(false),
     m_projectIdHasBeenSet(false),
     m_branchRuleListHasBeenSet(false),
-    m_mRActionListHasBeenSet(false)
+    m_mRActionListHasBeenSet(false),
+    m_projectNameHasBeenSet(false)
 {
 }
 
@@ -82,6 +83,16 @@ CoreInternalOutcome AppTriggerGongfengWebhookConfig::Deserialize(const rapidjson
         m_mRActionListHasBeenSet = true;
     }
 
+    if (value.HasMember("ProjectName") && !value["ProjectName"].IsNull())
+    {
+        if (!value["ProjectName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AppTriggerGongfengWebhookConfig.ProjectName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_projectName = string(value["ProjectName"].GetString());
+        m_projectNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -134,6 +145,14 @@ void AppTriggerGongfengWebhookConfig::ToJsonObject(rapidjson::Value &value, rapi
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_projectNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProjectName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_projectName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -201,5 +220,21 @@ void AppTriggerGongfengWebhookConfig::SetMRActionList(const vector<string>& _mRA
 bool AppTriggerGongfengWebhookConfig::MRActionListHasBeenSet() const
 {
     return m_mRActionListHasBeenSet;
+}
+
+string AppTriggerGongfengWebhookConfig::GetProjectName() const
+{
+    return m_projectName;
+}
+
+void AppTriggerGongfengWebhookConfig::SetProjectName(const string& _projectName)
+{
+    m_projectName = _projectName;
+    m_projectNameHasBeenSet = true;
+}
+
+bool AppTriggerGongfengWebhookConfig::ProjectNameHasBeenSet() const
+{
+    return m_projectNameHasBeenSet;
 }
 

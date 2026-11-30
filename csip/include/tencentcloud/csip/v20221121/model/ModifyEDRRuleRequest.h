@@ -30,6 +30,10 @@
 #include <tencentcloud/csip/v20221121/model/ConditionMatch.h>
 #include <tencentcloud/csip/v20221121/model/RuleContentFileOperation.h>
 #include <tencentcloud/csip/v20221121/model/RuleContentK8sAPI.h>
+#include <tencentcloud/csip/v20221121/model/RuleContentContainerEscape.h>
+#include <tencentcloud/csip/v20221121/model/RuleContentMemShellScan.h>
+#include <tencentcloud/csip/v20221121/model/RuleContentRaspAllow.h>
+#include <tencentcloud/csip/v20221121/model/SuperNodeWithAppIdItem.h>
 
 
 namespace TencentCloud
@@ -199,15 +203,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
-                     * @return ContentType <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+                     * 获取<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
+                     * @return ContentType <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
                      * 
                      */
                     std::string GetContentType() const;
 
                     /**
-                     * 设置<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
-                     * @param _contentType <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+                     * 设置<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
+                     * @param _contentType <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
                      * 
                      */
                     void SetContentType(const std::string& _contentType);
@@ -765,6 +769,111 @@ namespace TencentCloud
                      */
                     bool K8sApiRuleHasBeenSet() const;
 
+                    /**
+                     * 获取<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * @return ContainerEscapeRules <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * 
+                     */
+                    RuleContentContainerEscape GetContainerEscapeRules() const;
+
+                    /**
+                     * 设置<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * @param _containerEscapeRules <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     * 
+                     */
+                    void SetContainerEscapeRules(const RuleContentContainerEscape& _containerEscapeRules);
+
+                    /**
+                     * 判断参数 ContainerEscapeRules 是否已赋值
+                     * @return ContainerEscapeRules 是否已赋值
+                     * 
+                     */
+                    bool ContainerEscapeRulesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>内存马扫描白名单内容</p>
+                     * @return MemShellScanRule <p>内存马扫描白名单内容</p>
+                     * 
+                     */
+                    RuleContentMemShellScan GetMemShellScanRule() const;
+
+                    /**
+                     * 设置<p>内存马扫描白名单内容</p>
+                     * @param _memShellScanRule <p>内存马扫描白名单内容</p>
+                     * 
+                     */
+                    void SetMemShellScanRule(const RuleContentMemShellScan& _memShellScanRule);
+
+                    /**
+                     * 判断参数 MemShellScanRule 是否已赋值
+                     * @return MemShellScanRule 是否已赋值
+                     * 
+                     */
+                    bool MemShellScanRuleHasBeenSet() const;
+
+                    /**
+                     * 获取<p>漏洞防御和内存马注入白名单内容</p>
+                     * @return RaspAllowRule <p>漏洞防御和内存马注入白名单内容</p>
+                     * 
+                     */
+                    RuleContentRaspAllow GetRaspAllowRule() const;
+
+                    /**
+                     * 设置<p>漏洞防御和内存马注入白名单内容</p>
+                     * @param _raspAllowRule <p>漏洞防御和内存马注入白名单内容</p>
+                     * 
+                     */
+                    void SetRaspAllowRule(const RuleContentRaspAllow& _raspAllowRule);
+
+                    /**
+                     * 判断参数 RaspAllowRule 是否已赋值
+                     * @return RaspAllowRule 是否已赋值
+                     * 
+                     */
+                    bool RaspAllowRuleHasBeenSet() const;
+
+                    /**
+                     * 获取<p>容器高级配置-直接选择容器节点</p>
+                     * @return ContainerNodeInstanceIDsWithAppId <p>容器高级配置-直接选择容器节点</p>
+                     * 
+                     */
+                    std::vector<InstanceIDWithAppIdItem> GetContainerNodeInstanceIDsWithAppId() const;
+
+                    /**
+                     * 设置<p>容器高级配置-直接选择容器节点</p>
+                     * @param _containerNodeInstanceIDsWithAppId <p>容器高级配置-直接选择容器节点</p>
+                     * 
+                     */
+                    void SetContainerNodeInstanceIDsWithAppId(const std::vector<InstanceIDWithAppIdItem>& _containerNodeInstanceIDsWithAppId);
+
+                    /**
+                     * 判断参数 ContainerNodeInstanceIDsWithAppId 是否已赋值
+                     * @return ContainerNodeInstanceIDsWithAppId 是否已赋值
+                     * 
+                     */
+                    bool ContainerNodeInstanceIDsWithAppIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>容器高级配置-直接选择超级节点</p>
+                     * @return SuperNodeUniqueIDsWithAppId <p>容器高级配置-直接选择超级节点</p>
+                     * 
+                     */
+                    std::vector<SuperNodeWithAppIdItem> GetSuperNodeUniqueIDsWithAppId() const;
+
+                    /**
+                     * 设置<p>容器高级配置-直接选择超级节点</p>
+                     * @param _superNodeUniqueIDsWithAppId <p>容器高级配置-直接选择超级节点</p>
+                     * 
+                     */
+                    void SetSuperNodeUniqueIDsWithAppId(const std::vector<SuperNodeWithAppIdItem>& _superNodeUniqueIDsWithAppId);
+
+                    /**
+                     * 判断参数 SuperNodeUniqueIDsWithAppId 是否已赋值
+                     * @return SuperNodeUniqueIDsWithAppId 是否已赋值
+                     * 
+                     */
+                    bool SuperNodeUniqueIDsWithAppIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -810,7 +919,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+                     * <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
                      */
                     std::string m_contentType;
                     bool m_contentTypeHasBeenSet;
@@ -970,6 +1079,36 @@ namespace TencentCloud
                      */
                     RuleContentK8sAPI m_k8sApiRule;
                     bool m_k8sApiRuleHasBeenSet;
+
+                    /**
+                     * <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+                     */
+                    RuleContentContainerEscape m_containerEscapeRules;
+                    bool m_containerEscapeRulesHasBeenSet;
+
+                    /**
+                     * <p>内存马扫描白名单内容</p>
+                     */
+                    RuleContentMemShellScan m_memShellScanRule;
+                    bool m_memShellScanRuleHasBeenSet;
+
+                    /**
+                     * <p>漏洞防御和内存马注入白名单内容</p>
+                     */
+                    RuleContentRaspAllow m_raspAllowRule;
+                    bool m_raspAllowRuleHasBeenSet;
+
+                    /**
+                     * <p>容器高级配置-直接选择容器节点</p>
+                     */
+                    std::vector<InstanceIDWithAppIdItem> m_containerNodeInstanceIDsWithAppId;
+                    bool m_containerNodeInstanceIDsWithAppIdHasBeenSet;
+
+                    /**
+                     * <p>容器高级配置-直接选择超级节点</p>
+                     */
+                    std::vector<SuperNodeWithAppIdItem> m_superNodeUniqueIDsWithAppId;
+                    bool m_superNodeUniqueIDsWithAppIdHasBeenSet;
 
                 };
             }

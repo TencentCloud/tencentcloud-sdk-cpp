@@ -47,27 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
-                     * @return Switch 能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
+                     * 获取<p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
+                     * @return Switch <p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
-                     * @param _switch 能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
+                     * 设置<p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
+                     * @param _switch <p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -80,34 +68,18 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+                     * 获取<p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Type 类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+                     * @return Type <p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+                     * 设置<p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _type 类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+                     * @param _type <p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -121,30 +93,18 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+                     * 获取<p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Mode 输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+                     * @return Mode <p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetMode() const;
 
                     /**
-                     * 设置输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+                     * 设置<p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _mode 输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+                     * @param _mode <p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -158,22 +118,18 @@ namespace TencentCloud
                     bool ModeHasBeenSet() const;
 
                     /**
-                     * 获取超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+                     * 获取<p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Percent 超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+                     * @return Percent <p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetPercent() const;
 
                     /**
-                     * 设置超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+                     * 设置<p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _percent 超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+                     * @param _percent <p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -187,22 +143,18 @@ namespace TencentCloud
                     bool PercentHasBeenSet() const;
 
                     /**
-                     * 获取目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * 获取<p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Width 目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * @return Width <p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetWidth() const;
 
                     /**
-                     * 设置目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * 设置<p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _width 目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * @param _width <p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -216,22 +168,18 @@ namespace TencentCloud
                     bool WidthHasBeenSet() const;
 
                     /**
-                     * 获取目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * 获取<p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Height 目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * @return Height <p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetHeight() const;
 
                     /**
-                     * 设置目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * 设置<p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _height 目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * @param _height <p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -245,22 +193,18 @@ namespace TencentCloud
                     bool HeightHasBeenSet() const;
 
                     /**
-                     * 获取目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * 获取<p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return LongSide 目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * @return LongSide <p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetLongSide() const;
 
                     /**
-                     * 设置目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * 设置<p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _longSide 目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * @param _longSide <p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -274,22 +218,18 @@ namespace TencentCloud
                     bool LongSideHasBeenSet() const;
 
                     /**
-                     * 获取目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * 获取<p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ShortSide 目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * @return ShortSide <p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetShortSide() const;
 
                     /**
-                     * 设置目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * 设置<p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _shortSide 目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * @param _shortSide <p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -305,70 +245,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
+                     * <p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * 类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+                     * <p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+                     * <p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_mode;
                     bool m_modeHasBeenSet;
 
                     /**
-                     * 超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+                     * <p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_percent;
                     bool m_percentHasBeenSet;
 
                     /**
-                     * 目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * <p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_width;
                     bool m_widthHasBeenSet;
 
                     /**
-                     * 目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+                     * <p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_height;
                     bool m_heightHasBeenSet;
 
                     /**
-                     * 目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * <p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_longSide;
                     bool m_longSideHasBeenSet;
 
                     /**
-                     * 目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+                     * <p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_shortSide;

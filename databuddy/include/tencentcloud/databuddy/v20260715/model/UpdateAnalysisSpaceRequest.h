@@ -273,6 +273,27 @@ namespace TencentCloud
                      */
                     bool AvatarHasBeenSet() const;
 
+                    /**
+                     * 获取<p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+                     * @return ReportStyle <p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+                     * 
+                     */
+                    std::string GetReportStyle() const;
+
+                    /**
+                     * 设置<p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+                     * @param _reportStyle <p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+                     * 
+                     */
+                    void SetReportStyle(const std::string& _reportStyle);
+
+                    /**
+                     * 判断参数 ReportStyle 是否已赋值
+                     * @return ReportStyle 是否已赋值
+                     * 
+                     */
+                    bool ReportStyleHasBeenSet() const;
+
                 private:
 
                     /**
@@ -340,6 +361,12 @@ namespace TencentCloud
                      */
                     std::string m_avatar;
                     bool m_avatarHasBeenSet;
+
+                    /**
+                     * <p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+                     */
+                    std::string m_reportStyle;
+                    bool m_reportStyleHasBeenSet;
 
                 };
             }

@@ -25,6 +25,7 @@ using namespace std;
 CreateEndpointRequest::CreateEndpointRequest() :
     m_endpointNameHasBeenSet(false),
     m_modelIdHasBeenSet(false),
+    m_serviceTypeHasBeenSet(false),
     m_chargeTypeHasBeenSet(false),
     m_rPMHasBeenSet(false),
     m_tPMHasBeenSet(false),
@@ -54,6 +55,14 @@ string CreateEndpointRequest::ToJsonString() const
         string key = "ModelId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_modelId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_serviceTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServiceType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_serviceType.c_str(), allocator).Move(), allocator);
     }
 
     if (m_chargeTypeHasBeenSet)
@@ -134,6 +143,22 @@ void CreateEndpointRequest::SetModelId(const string& _modelId)
 bool CreateEndpointRequest::ModelIdHasBeenSet() const
 {
     return m_modelIdHasBeenSet;
+}
+
+string CreateEndpointRequest::GetServiceType() const
+{
+    return m_serviceType;
+}
+
+void CreateEndpointRequest::SetServiceType(const string& _serviceType)
+{
+    m_serviceType = _serviceType;
+    m_serviceTypeHasBeenSet = true;
+}
+
+bool CreateEndpointRequest::ServiceTypeHasBeenSet() const
+{
+    return m_serviceTypeHasBeenSet;
 }
 
 string CreateEndpointRequest::GetChargeType() const

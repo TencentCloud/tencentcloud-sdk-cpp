@@ -32,6 +32,7 @@ ProcessImageRequest::ProcessImageRequest() :
     m_imageTaskHasBeenSet(false),
     m_scheduleIdHasBeenSet(false),
     m_addOnParameterHasBeenSet(false),
+    m_taskNotifyConfigHasBeenSet(false),
     m_stdExtInfoHasBeenSet(false)
 {
 }
@@ -117,6 +118,15 @@ string ProcessImageRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_addOnParameter.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_taskNotifyConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TaskNotifyConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_taskNotifyConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
     if (m_stdExtInfoHasBeenSet)
@@ -277,6 +287,22 @@ void ProcessImageRequest::SetAddOnParameter(const AddOnParameter& _addOnParamete
 bool ProcessImageRequest::AddOnParameterHasBeenSet() const
 {
     return m_addOnParameterHasBeenSet;
+}
+
+TaskNotifyConfig ProcessImageRequest::GetTaskNotifyConfig() const
+{
+    return m_taskNotifyConfig;
+}
+
+void ProcessImageRequest::SetTaskNotifyConfig(const TaskNotifyConfig& _taskNotifyConfig)
+{
+    m_taskNotifyConfig = _taskNotifyConfig;
+    m_taskNotifyConfigHasBeenSet = true;
+}
+
+bool ProcessImageRequest::TaskNotifyConfigHasBeenSet() const
+{
+    return m_taskNotifyConfigHasBeenSet;
 }
 
 string ProcessImageRequest::GetStdExtInfo() const

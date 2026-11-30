@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取调用后端接口名称。
-                     * @return FunctionName 调用后端接口名称。
+                     * 获取<p>调用后端接口名称。</p>
+                     * @return FunctionName <p>调用后端接口名称。</p>
                      * 
                      */
                     std::string GetFunctionName() const;
 
                     /**
-                     * 设置调用后端接口名称。
-                     * @param _functionName 调用后端接口名称。
+                     * 设置<p>调用后端接口名称。</p>
+                     * @param _functionName <p>调用后端接口名称。</p>
                      * 
                      */
                     void SetFunctionName(const std::string& _functionName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FunctionNameHasBeenSet() const;
 
                     /**
-                     * 获取接口参数，具体参数格式调用时与后端协调。
-                     * @return FunctionArg 接口参数，具体参数格式调用时与后端协调。
+                     * 获取<p>接口参数，具体参数格式调用时与后端协调。</p>
+                     * @return FunctionArg <p>接口参数，具体参数格式调用时与后端协调。</p>
                      * 
                      */
                     std::string GetFunctionArg() const;
 
                     /**
-                     * 设置接口参数，具体参数格式调用时与后端协调。
-                     * @param _functionArg 接口参数，具体参数格式调用时与后端协调。
+                     * 设置<p>接口参数，具体参数格式调用时与后端协调。</p>
+                     * @param _functionArg <p>接口参数，具体参数格式调用时与后端协调。</p>
                      * 
                      */
                     void SetFunctionArg(const std::string& _functionArg);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 调用后端接口名称。
+                     * <p>调用后端接口名称。</p>
                      */
                     std::string m_functionName;
                     bool m_functionNameHasBeenSet;
 
                     /**
-                     * 接口参数，具体参数格式调用时与后端协调。
+                     * <p>接口参数，具体参数格式调用时与后端协调。</p>
                      */
                     std::string m_functionArg;
                     bool m_functionArgHasBeenSet;

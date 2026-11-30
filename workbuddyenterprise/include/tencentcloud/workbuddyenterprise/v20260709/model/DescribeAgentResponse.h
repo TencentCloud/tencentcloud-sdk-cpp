@@ -199,6 +199,48 @@ namespace TencentCloud
                      */
                     bool AccountIdHasBeenSet() const;
 
+                    /**
+                     * 获取创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+                     * @return CreatorUin 创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+                     * 
+                     */
+                    std::string GetCreatorUin() const;
+
+                    /**
+                     * 判断参数 CreatorUin 是否已赋值
+                     * @return CreatorUin 是否已赋值
+                     * 
+                     */
+                    bool CreatorUinHasBeenSet() const;
+
+                    /**
+                     * 获取记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+                     * @return MemoryEnabled 记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+                     * 
+                     */
+                    bool GetMemoryEnabled() const;
+
+                    /**
+                     * 判断参数 MemoryEnabled 是否已赋值
+                     * @return MemoryEnabled 是否已赋值
+                     * 
+                     */
+                    bool MemoryEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
+                     * @return MemoryEvolutionEnabled Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
+                     * 
+                     */
+                    bool GetMemoryEvolutionEnabled() const;
+
+                    /**
+                     * 判断参数 MemoryEvolutionEnabled 是否已赋值
+                     * @return MemoryEvolutionEnabled 是否已赋值
+                     * 
+                     */
+                    bool MemoryEvolutionEnabledHasBeenSet() const;
+
                 private:
 
                     /**
@@ -266,6 +308,24 @@ namespace TencentCloud
                      */
                     std::string m_accountId;
                     bool m_accountIdHasBeenSet;
+
+                    /**
+                     * 创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+                     */
+                    std::string m_creatorUin;
+                    bool m_creatorUinHasBeenSet;
+
+                    /**
+                     * 记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+                     */
+                    bool m_memoryEnabled;
+                    bool m_memoryEnabledHasBeenSet;
+
+                    /**
+                     * Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
+                     */
+                    bool m_memoryEvolutionEnabled;
+                    bool m_memoryEvolutionEnabledHasBeenSet;
 
                 };
             }

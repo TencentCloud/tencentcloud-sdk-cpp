@@ -33,6 +33,7 @@ CreateCfsFileSystemRequest::CreateCfsFileSystemRequest() :
     m_mountIPHasBeenSet(false),
     m_fsNameHasBeenSet(false),
     m_encryptedHasBeenSet(false),
+    m_kmsKeyIdHasBeenSet(false),
     m_resourceTagsHasBeenSet(false),
     m_clientTokenHasBeenSet(false),
     m_ccnIdHasBeenSet(false),
@@ -132,6 +133,14 @@ string CreateCfsFileSystemRequest::ToJsonString() const
         string key = "Encrypted";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_encrypted, allocator);
+    }
+
+    if (m_kmsKeyIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KmsKeyId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_kmsKeyId.c_str(), allocator).Move(), allocator);
     }
 
     if (m_resourceTagsHasBeenSet)
@@ -395,6 +404,22 @@ void CreateCfsFileSystemRequest::SetEncrypted(const bool& _encrypted)
 bool CreateCfsFileSystemRequest::EncryptedHasBeenSet() const
 {
     return m_encryptedHasBeenSet;
+}
+
+string CreateCfsFileSystemRequest::GetKmsKeyId() const
+{
+    return m_kmsKeyId;
+}
+
+void CreateCfsFileSystemRequest::SetKmsKeyId(const string& _kmsKeyId)
+{
+    m_kmsKeyId = _kmsKeyId;
+    m_kmsKeyIdHasBeenSet = true;
+}
+
+bool CreateCfsFileSystemRequest::KmsKeyIdHasBeenSet() const
+{
+    return m_kmsKeyIdHasBeenSet;
 }
 
 vector<TagInfo> CreateCfsFileSystemRequest::GetResourceTags() const

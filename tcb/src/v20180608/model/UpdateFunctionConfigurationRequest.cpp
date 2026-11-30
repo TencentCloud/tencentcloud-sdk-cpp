@@ -41,8 +41,7 @@ UpdateFunctionConfigurationRequest::UpdateFunctionConfigurationRequest() :
     m_layersHasBeenSet(false),
     m_initTimeoutHasBeenSet(false),
     m_dnsCacheHasBeenSet(false),
-    m_ignoreSysLogHasBeenSet(false),
-    m_eipConfigHasBeenSet(false)
+    m_ignoreSysLogHasBeenSet(false)
 {
 }
 
@@ -213,21 +212,6 @@ string UpdateFunctionConfigurationRequest::ToJsonString() const
         string key = "IgnoreSysLog";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_ignoreSysLog.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_eipConfigHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "EipConfig";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
-
-        int i=0;
-        for (auto itr = m_eipConfig.begin(); itr != m_eipConfig.end(); ++itr, ++i)
-        {
-            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
-            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
-        }
     }
 
 
@@ -540,22 +524,6 @@ void UpdateFunctionConfigurationRequest::SetIgnoreSysLog(const string& _ignoreSy
 bool UpdateFunctionConfigurationRequest::IgnoreSysLogHasBeenSet() const
 {
     return m_ignoreSysLogHasBeenSet;
-}
-
-vector<FunctionEipConfigFixed> UpdateFunctionConfigurationRequest::GetEipConfig() const
-{
-    return m_eipConfig;
-}
-
-void UpdateFunctionConfigurationRequest::SetEipConfig(const vector<FunctionEipConfigFixed>& _eipConfig)
-{
-    m_eipConfig = _eipConfig;
-    m_eipConfigHasBeenSet = true;
-}
-
-bool UpdateFunctionConfigurationRequest::EipConfigHasBeenSet() const
-{
-    return m_eipConfigHasBeenSet;
 }
 
 

@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取工作流 ID。
-                     * @return WorkflowId 工作流 ID。
+                     * 获取<p>工作流 ID。</p>
+                     * @return WorkflowId <p>工作流 ID。</p>
                      * 
                      */
                     int64_t GetWorkflowId() const;
 
                     /**
-                     * 设置工作流 ID。
-                     * @param _workflowId 工作流 ID。
+                     * 设置<p>工作流 ID。</p>
+                     * @param _workflowId <p>工作流 ID。</p>
                      * 
                      */
                     void SetWorkflowId(const int64_t& _workflowId);
@@ -71,15 +71,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取工作流名称，最多128字符。同一个用户该名称唯一。
-                     * @return WorkflowName 工作流名称，最多128字符。同一个用户该名称唯一。
+                     * 获取<p>工作流名称，最多128字符。同一个用户该名称唯一。</p>
+                     * @return WorkflowName <p>工作流名称，最多128字符。同一个用户该名称唯一。</p>
                      * 
                      */
                     std::string GetWorkflowName() const;
 
                     /**
-                     * 设置工作流名称，最多128字符。同一个用户该名称唯一。
-                     * @param _workflowName 工作流名称，最多128字符。同一个用户该名称唯一。
+                     * 设置<p>工作流名称，最多128字符。同一个用户该名称唯一。</p>
+                     * @param _workflowName <p>工作流名称，最多128字符。同一个用户该名称唯一。</p>
                      * 
                      */
                     void SetWorkflowName(const std::string& _workflowName);
@@ -92,15 +92,15 @@ namespace TencentCloud
                     bool WorkflowNameHasBeenSet() const;
 
                     /**
-                     * 获取工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。
-                     * @return Trigger 工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。
+                     * 获取<p>工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+                     * @return Trigger <p>工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。</p>
                      * 
                      */
                     WorkflowTrigger GetTrigger() const;
 
                     /**
-                     * 设置工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。
-                     * @param _trigger 工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。
+                     * 设置<p>工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+                     * @param _trigger <p>工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。</p>
                      * 
                      */
                     void SetTrigger(const WorkflowTrigger& _trigger);
@@ -113,15 +113,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。
-                     * @return OutputStorage 视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。
+                     * 获取<p>视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。</p>
+                     * @return OutputStorage <p>视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。</p>
                      * 
                      */
                     TaskOutputStorage GetOutputStorage() const;
 
                     /**
-                     * 设置视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。
-                     * @param _outputStorage 视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。
+                     * 设置<p>视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。</p>
+                     * @param _outputStorage <p>视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。</p>
                      * 
                      */
                     void SetOutputStorage(const TaskOutputStorage& _outputStorage);
@@ -134,19 +134,15 @@ namespace TencentCloud
                     bool OutputStorageHasBeenSet() const;
 
                     /**
-                     * 获取视频处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致，即`{inputDir}`。
-                     * @return OutputDir 视频处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致，即`{inputDir}`。
+                     * 获取<p>视频处理生成的文件输出的目标目录，必须以 / 开头和结尾，如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致，即<code>{inputDir}</code>。</p>
+                     * @return OutputDir <p>视频处理生成的文件输出的目标目录，必须以 / 开头和结尾，如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致，即<code>{inputDir}</code>。</p>
                      * 
                      */
                     std::string GetOutputDir() const;
 
                     /**
-                     * 设置视频处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致，即`{inputDir}`。
-                     * @param _outputDir 视频处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致，即`{inputDir}`。
+                     * 设置<p>视频处理生成的文件输出的目标目录，必须以 / 开头和结尾，如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致，即<code>{inputDir}</code>。</p>
+                     * @param _outputDir <p>视频处理生成的文件输出的目标目录，必须以 / 开头和结尾，如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致，即<code>{inputDir}</code>。</p>
                      * 
                      */
                     void SetOutputDir(const std::string& _outputDir);
@@ -159,15 +155,15 @@ namespace TencentCloud
                     bool OutputDirHasBeenSet() const;
 
                     /**
-                     * 获取视频处理类型任务参数。
-                     * @return MediaProcessTask 视频处理类型任务参数。
+                     * 获取<p>视频处理类型任务参数。</p>
+                     * @return MediaProcessTask <p>视频处理类型任务参数。</p>
                      * 
                      */
                     MediaProcessTaskInput GetMediaProcessTask() const;
 
                     /**
-                     * 设置视频处理类型任务参数。
-                     * @param _mediaProcessTask 视频处理类型任务参数。
+                     * 设置<p>视频处理类型任务参数。</p>
+                     * @param _mediaProcessTask <p>视频处理类型任务参数。</p>
                      * 
                      */
                     void SetMediaProcessTask(const MediaProcessTaskInput& _mediaProcessTask);
@@ -180,15 +176,15 @@ namespace TencentCloud
                     bool MediaProcessTaskHasBeenSet() const;
 
                     /**
-                     * 获取视频内容审核类型任务参数。
-                     * @return AiContentReviewTask 视频内容审核类型任务参数。
+                     * 获取<p>视频内容审核类型任务参数。</p>
+                     * @return AiContentReviewTask <p>视频内容审核类型任务参数。</p>
                      * 
                      */
                     AiContentReviewTaskInput GetAiContentReviewTask() const;
 
                     /**
-                     * 设置视频内容审核类型任务参数。
-                     * @param _aiContentReviewTask 视频内容审核类型任务参数。
+                     * 设置<p>视频内容审核类型任务参数。</p>
+                     * @param _aiContentReviewTask <p>视频内容审核类型任务参数。</p>
                      * 
                      */
                     void SetAiContentReviewTask(const AiContentReviewTaskInput& _aiContentReviewTask);
@@ -201,15 +197,15 @@ namespace TencentCloud
                     bool AiContentReviewTaskHasBeenSet() const;
 
                     /**
-                     * 获取视频内容分析类型任务参数。
-                     * @return AiAnalysisTask 视频内容分析类型任务参数。
+                     * 获取<p>视频内容分析类型任务参数。</p>
+                     * @return AiAnalysisTask <p>视频内容分析类型任务参数。</p>
                      * 
                      */
                     AiAnalysisTaskInput GetAiAnalysisTask() const;
 
                     /**
-                     * 设置视频内容分析类型任务参数。
-                     * @param _aiAnalysisTask 视频内容分析类型任务参数。
+                     * 设置<p>视频内容分析类型任务参数。</p>
+                     * @param _aiAnalysisTask <p>视频内容分析类型任务参数。</p>
                      * 
                      */
                     void SetAiAnalysisTask(const AiAnalysisTaskInput& _aiAnalysisTask);
@@ -222,15 +218,15 @@ namespace TencentCloud
                     bool AiAnalysisTaskHasBeenSet() const;
 
                     /**
-                     * 获取视频内容识别类型任务参数。
-                     * @return AiRecognitionTask 视频内容识别类型任务参数。
+                     * 获取<p>视频内容识别类型任务参数。</p>
+                     * @return AiRecognitionTask <p>视频内容识别类型任务参数。</p>
                      * 
                      */
                     AiRecognitionTaskInput GetAiRecognitionTask() const;
 
                     /**
-                     * 设置视频内容识别类型任务参数。
-                     * @param _aiRecognitionTask 视频内容识别类型任务参数。
+                     * 设置<p>视频内容识别类型任务参数。</p>
+                     * @param _aiRecognitionTask <p>视频内容识别类型任务参数。</p>
                      * 
                      */
                     void SetAiRecognitionTask(const AiRecognitionTaskInput& _aiRecognitionTask);
@@ -243,15 +239,15 @@ namespace TencentCloud
                     bool AiRecognitionTaskHasBeenSet() const;
 
                     /**
-                     * 获取工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
-                     * @return TaskPriority 工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+                     * 获取<p>工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+                     * @return TaskPriority <p>工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
                      * 
                      */
                     int64_t GetTaskPriority() const;
 
                     /**
-                     * 设置工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
-                     * @param _taskPriority 工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+                     * 设置<p>工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+                     * @param _taskPriority <p>工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
                      * 
                      */
                     void SetTaskPriority(const int64_t& _taskPriority);
@@ -264,15 +260,15 @@ namespace TencentCloud
                     bool TaskPriorityHasBeenSet() const;
 
                     /**
-                     * 获取任务的事件通知信息，不填代表不获取事件通知。
-                     * @return TaskNotifyConfig 任务的事件通知信息，不填代表不获取事件通知。
+                     * 获取<p>任务的事件通知信息，不填代表不获取事件通知。</p>
+                     * @return TaskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p>
                      * 
                      */
                     TaskNotifyConfig GetTaskNotifyConfig() const;
 
                     /**
-                     * 设置任务的事件通知信息，不填代表不获取事件通知。
-                     * @param _taskNotifyConfig 任务的事件通知信息，不填代表不获取事件通知。
+                     * 设置<p>任务的事件通知信息，不填代表不获取事件通知。</p>
+                     * @param _taskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p>
                      * 
                      */
                     void SetTaskNotifyConfig(const TaskNotifyConfig& _taskNotifyConfig);
@@ -287,68 +283,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 工作流 ID。
+                     * <p>工作流 ID。</p>
                      */
                     int64_t m_workflowId;
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * 工作流名称，最多128字符。同一个用户该名称唯一。
+                     * <p>工作流名称，最多128字符。同一个用户该名称唯一。</p>
                      */
                     std::string m_workflowName;
                     bool m_workflowNameHasBeenSet;
 
                     /**
-                     * 工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。
+                     * <p>工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。</p>
                      */
                     WorkflowTrigger m_trigger;
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * 视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。
+                     * <p>视频处理的文件输出配置。不填则继承 Trigger 中的存储位置。</p>
                      */
                     TaskOutputStorage m_outputStorage;
                     bool m_outputStorageHasBeenSet;
 
                     /**
-                     * 视频处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-如果不填，表示与触发文件所在的目录一致，即`{inputDir}`。
+                     * <p>视频处理生成的文件输出的目标目录，必须以 / 开头和结尾，如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致，即<code>{inputDir}</code>。</p>
                      */
                     std::string m_outputDir;
                     bool m_outputDirHasBeenSet;
 
                     /**
-                     * 视频处理类型任务参数。
+                     * <p>视频处理类型任务参数。</p>
                      */
                     MediaProcessTaskInput m_mediaProcessTask;
                     bool m_mediaProcessTaskHasBeenSet;
 
                     /**
-                     * 视频内容审核类型任务参数。
+                     * <p>视频内容审核类型任务参数。</p>
                      */
                     AiContentReviewTaskInput m_aiContentReviewTask;
                     bool m_aiContentReviewTaskHasBeenSet;
 
                     /**
-                     * 视频内容分析类型任务参数。
+                     * <p>视频内容分析类型任务参数。</p>
                      */
                     AiAnalysisTaskInput m_aiAnalysisTask;
                     bool m_aiAnalysisTaskHasBeenSet;
 
                     /**
-                     * 视频内容识别类型任务参数。
+                     * <p>视频内容识别类型任务参数。</p>
                      */
                     AiRecognitionTaskInput m_aiRecognitionTask;
                     bool m_aiRecognitionTaskHasBeenSet;
 
                     /**
-                     * 工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+                     * <p>工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
                      */
                     int64_t m_taskPriority;
                     bool m_taskPriorityHasBeenSet;
 
                     /**
-                     * 任务的事件通知信息，不填代表不获取事件通知。
+                     * <p>任务的事件通知信息，不填代表不获取事件通知。</p>
                      */
                     TaskNotifyConfig m_taskNotifyConfig;
                     bool m_taskNotifyConfigHasBeenSet;

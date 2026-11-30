@@ -90,6 +90,56 @@ MakersClient::BlockProjectOutcomeCallable MakersClient::BlockProjectCallable(con
     return prom->get_future();
 }
 
+MakersClient::CancelDeploymentOutcome MakersClient::CancelDeployment(const CancelDeploymentRequest &request)
+{
+    auto outcome = MakeRequest(request, "CancelDeployment");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CancelDeploymentResponse rsp = CancelDeploymentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CancelDeploymentOutcome(rsp);
+        else
+            return CancelDeploymentOutcome(o.GetError());
+    }
+    else
+    {
+        return CancelDeploymentOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::CancelDeploymentAsync(const CancelDeploymentRequest& request, const CancelDeploymentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CancelDeploymentRequest&;
+    using Resp = CancelDeploymentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CancelDeployment", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::CancelDeploymentOutcomeCallable MakersClient::CancelDeploymentCallable(const CancelDeploymentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CancelDeploymentOutcome>>();
+    CancelDeploymentAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const CancelDeploymentRequest&,
+        CancelDeploymentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::CreateDeploymentOutcome MakersClient::CreateDeployment(const CreateDeploymentRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateDeployment");
@@ -182,6 +232,56 @@ MakersClient::CreateProjectOutcomeCallable MakersClient::CreateProjectCallable(c
         const MakersClient*,
         const CreateProjectRequest&,
         CreateProjectOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::CreateTenantTokenOutcome MakersClient::CreateTenantToken(const CreateTenantTokenRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateTenantToken");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateTenantTokenResponse rsp = CreateTenantTokenResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateTenantTokenOutcome(rsp);
+        else
+            return CreateTenantTokenOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateTenantTokenOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::CreateTenantTokenAsync(const CreateTenantTokenRequest& request, const CreateTenantTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateTenantTokenRequest&;
+    using Resp = CreateTenantTokenResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateTenantToken", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::CreateTenantTokenOutcomeCallable MakersClient::CreateTenantTokenCallable(const CreateTenantTokenRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateTenantTokenOutcome>>();
+    CreateTenantTokenAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const CreateTenantTokenRequest&,
+        CreateTenantTokenOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -382,6 +482,56 @@ MakersClient::DeleteProjectEnvsOutcomeCallable MakersClient::DeleteProjectEnvsCa
         const MakersClient*,
         const DeleteProjectEnvsRequest&,
         DeleteProjectEnvsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DeleteTokensOutcome MakersClient::DeleteTokens(const DeleteTokensRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteTokens");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteTokensResponse rsp = DeleteTokensResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteTokensOutcome(rsp);
+        else
+            return DeleteTokensOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteTokensOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DeleteTokensAsync(const DeleteTokensRequest& request, const DeleteTokensAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteTokensRequest&;
+    using Resp = DeleteTokensResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteTokens", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DeleteTokensOutcomeCallable MakersClient::DeleteTokensCallable(const DeleteTokensRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteTokensOutcome>>();
+    DeleteTokensAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DeleteTokensRequest&,
+        DeleteTokensOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -882,6 +1032,56 @@ MakersClient::ModifyZoneCustomDomainEnvOutcomeCallable MakersClient::ModifyZoneC
         const MakersClient*,
         const ModifyZoneCustomDomainEnvRequest&,
         ModifyZoneCustomDomainEnvOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::RevertDeploymentOutcome MakersClient::RevertDeployment(const RevertDeploymentRequest &request)
+{
+    auto outcome = MakeRequest(request, "RevertDeployment");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        RevertDeploymentResponse rsp = RevertDeploymentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return RevertDeploymentOutcome(rsp);
+        else
+            return RevertDeploymentOutcome(o.GetError());
+    }
+    else
+    {
+        return RevertDeploymentOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::RevertDeploymentAsync(const RevertDeploymentRequest& request, const RevertDeploymentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const RevertDeploymentRequest&;
+    using Resp = RevertDeploymentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "RevertDeployment", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::RevertDeploymentOutcomeCallable MakersClient::RevertDeploymentCallable(const RevertDeploymentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<RevertDeploymentOutcome>>();
+    RevertDeploymentAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const RevertDeploymentRequest&,
+        RevertDeploymentOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

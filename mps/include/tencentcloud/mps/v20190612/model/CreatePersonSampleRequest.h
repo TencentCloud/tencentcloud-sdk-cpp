@@ -143,23 +143,15 @@ namespace TencentCloud
                     bool FaceContentsHasBeenSet() const;
 
                     /**
-                     * 获取素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
-                     * @return Tags 素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
+                     * 获取素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
+                     * @return Tags 素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
                      * 
                      */
                     std::vector<std::string> GetTags() const;
 
                     /**
-                     * 设置素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
-                     * @param _tags 素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
+                     * 设置素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
+                     * @param _tags 素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
                      * 
                      */
                     void SetTags(const std::vector<std::string>& _tags);
@@ -202,9 +194,7 @@ namespace TencentCloud
                     bool m_faceContentsHasBeenSet;
 
                     /**
-                     * 素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
+                     * 素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
                      */
                     std::vector<std::string> m_tags;
                     bool m_tagsHasBeenSet;

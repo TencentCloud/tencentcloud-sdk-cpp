@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
-                     * @return Gender <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+                     * 获取<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
+                     * @return Gender <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
                      * 
                      */
                     std::string GetGender() const;
 
                     /**
-                     * 设置<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
-                     * @param _gender <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+                     * 设置<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
+                     * @param _gender <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
                      * 
                      */
                     void SetGender(const std::string& _gender);
@@ -346,7 +346,7 @@ namespace TencentCloud
                     bool m_categoryHasBeenSet;
 
                     /**
-                     * <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+                     * <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
                      */
                     std::string m_gender;
                     bool m_genderHasBeenSet;

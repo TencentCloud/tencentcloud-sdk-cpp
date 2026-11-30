@@ -61,6 +61,8 @@
 #include <tencentcloud/live/v20180801/model/CreateAuditTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateAvatarEditingLiveRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateAvatarEditingLiveResponse.h>
+#include <tencentcloud/live/v20180801/model/CreateAvatarRealtimeSessionRequest.h>
+#include <tencentcloud/live/v20180801/model/CreateAvatarRealtimeSessionResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateCasterRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateCasterResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateCasterInputPushUrlRequest.h>
@@ -227,6 +229,8 @@
 #include <tencentcloud/live/v20180801/model/DescribeAuditTemplatesResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeAvatarEditingLiveRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeAvatarEditingLiveResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeAvatarRealtimeSessionRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeAvatarRealtimeSessionResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeBackupStreamListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeBackupStreamListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeBillBandwidthAndFluxListRequest.h>
@@ -465,6 +469,8 @@
 #include <tencentcloud/live/v20180801/model/GenerateLiveAvatarScriptBroadcastResponse.h>
 #include <tencentcloud/live/v20180801/model/InsertTaskTemporaryFilesRequest.h>
 #include <tencentcloud/live/v20180801/model/InsertTaskTemporaryFilesResponse.h>
+#include <tencentcloud/live/v20180801/model/InterruptAvatarRealtimeRequest.h>
+#include <tencentcloud/live/v20180801/model/InterruptAvatarRealtimeResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyAuditKeywordLibRequest.h>
 #include <tencentcloud/live/v20180801/model/ModifyAuditKeywordLibResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyAuditTemplateRequest.h>
@@ -531,6 +537,8 @@
 #include <tencentcloud/live/v20180801/model/ResumeDelayLiveStreamResponse.h>
 #include <tencentcloud/live/v20180801/model/ResumeLiveStreamRequest.h>
 #include <tencentcloud/live/v20180801/model/ResumeLiveStreamResponse.h>
+#include <tencentcloud/live/v20180801/model/SendAvatarRealtimeTextRequest.h>
+#include <tencentcloud/live/v20180801/model/SendAvatarRealtimeTextResponse.h>
 #include <tencentcloud/live/v20180801/model/SendLiveCloudEffectRequest.h>
 #include <tencentcloud/live/v20180801/model/SendLiveCloudEffectResponse.h>
 #include <tencentcloud/live/v20180801/model/SendTemporaryScriptToAvatarRoomRequest.h>
@@ -545,6 +553,8 @@
 #include <tencentcloud/live/v20180801/model/StartLiveSubtitleResponse.h>
 #include <tencentcloud/live/v20180801/model/StopAvatarEditingLiveRequest.h>
 #include <tencentcloud/live/v20180801/model/StopAvatarEditingLiveResponse.h>
+#include <tencentcloud/live/v20180801/model/StopAvatarRealtimeSessionRequest.h>
+#include <tencentcloud/live/v20180801/model/StopAvatarRealtimeSessionResponse.h>
 #include <tencentcloud/live/v20180801/model/StopCasterPgmRequest.h>
 #include <tencentcloud/live/v20180801/model/StopCasterPgmResponse.h>
 #include <tencentcloud/live/v20180801/model/StopCasterPvwRequest.h>
@@ -565,6 +575,8 @@
 #include <tencentcloud/live/v20180801/model/StopScreenshotTaskResponse.h>
 #include <tencentcloud/live/v20180801/model/SwitchAvatarEditingSceneRequest.h>
 #include <tencentcloud/live/v20180801/model/SwitchAvatarEditingSceneResponse.h>
+#include <tencentcloud/live/v20180801/model/SwitchAvatarRealtimePromptRequest.h>
+#include <tencentcloud/live/v20180801/model/SwitchAvatarRealtimePromptResponse.h>
 #include <tencentcloud/live/v20180801/model/SwitchBackupStreamRequest.h>
 #include <tencentcloud/live/v20180801/model/SwitchBackupStreamResponse.h>
 #include <tencentcloud/live/v20180801/model/SwitchCasterToEmergencyRequest.h>
@@ -644,6 +656,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateAvatarEditingLiveResponse> CreateAvatarEditingLiveOutcome;
                 typedef std::future<CreateAvatarEditingLiveOutcome> CreateAvatarEditingLiveOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateAvatarEditingLiveRequest&, CreateAvatarEditingLiveOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAvatarEditingLiveAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateAvatarRealtimeSessionResponse> CreateAvatarRealtimeSessionOutcome;
+                typedef std::future<CreateAvatarRealtimeSessionOutcome> CreateAvatarRealtimeSessionOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::CreateAvatarRealtimeSessionRequest&, CreateAvatarRealtimeSessionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAvatarRealtimeSessionAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateCasterResponse> CreateCasterOutcome;
                 typedef std::future<CreateCasterOutcome> CreateCasterOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateCasterRequest&, CreateCasterOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCasterAsyncHandler;
@@ -893,6 +908,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeAvatarEditingLiveResponse> DescribeAvatarEditingLiveOutcome;
                 typedef std::future<DescribeAvatarEditingLiveOutcome> DescribeAvatarEditingLiveOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeAvatarEditingLiveRequest&, DescribeAvatarEditingLiveOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAvatarEditingLiveAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAvatarRealtimeSessionResponse> DescribeAvatarRealtimeSessionOutcome;
+                typedef std::future<DescribeAvatarRealtimeSessionOutcome> DescribeAvatarRealtimeSessionOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeAvatarRealtimeSessionRequest&, DescribeAvatarRealtimeSessionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAvatarRealtimeSessionAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeBackupStreamListResponse> DescribeBackupStreamListOutcome;
                 typedef std::future<DescribeBackupStreamListOutcome> DescribeBackupStreamListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeBackupStreamListRequest&, DescribeBackupStreamListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBackupStreamListAsyncHandler;
@@ -1250,6 +1268,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::InsertTaskTemporaryFilesResponse> InsertTaskTemporaryFilesOutcome;
                 typedef std::future<InsertTaskTemporaryFilesOutcome> InsertTaskTemporaryFilesOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::InsertTaskTemporaryFilesRequest&, InsertTaskTemporaryFilesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> InsertTaskTemporaryFilesAsyncHandler;
+                typedef Outcome<Core::Error, Model::InterruptAvatarRealtimeResponse> InterruptAvatarRealtimeOutcome;
+                typedef std::future<InterruptAvatarRealtimeOutcome> InterruptAvatarRealtimeOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::InterruptAvatarRealtimeRequest&, InterruptAvatarRealtimeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> InterruptAvatarRealtimeAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAuditKeywordLibResponse> ModifyAuditKeywordLibOutcome;
                 typedef std::future<ModifyAuditKeywordLibOutcome> ModifyAuditKeywordLibOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ModifyAuditKeywordLibRequest&, ModifyAuditKeywordLibOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAuditKeywordLibAsyncHandler;
@@ -1349,6 +1370,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ResumeLiveStreamResponse> ResumeLiveStreamOutcome;
                 typedef std::future<ResumeLiveStreamOutcome> ResumeLiveStreamOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ResumeLiveStreamRequest&, ResumeLiveStreamOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ResumeLiveStreamAsyncHandler;
+                typedef Outcome<Core::Error, Model::SendAvatarRealtimeTextResponse> SendAvatarRealtimeTextOutcome;
+                typedef std::future<SendAvatarRealtimeTextOutcome> SendAvatarRealtimeTextOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::SendAvatarRealtimeTextRequest&, SendAvatarRealtimeTextOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SendAvatarRealtimeTextAsyncHandler;
                 typedef Outcome<Core::Error, Model::SendLiveCloudEffectResponse> SendLiveCloudEffectOutcome;
                 typedef std::future<SendLiveCloudEffectOutcome> SendLiveCloudEffectOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::SendLiveCloudEffectRequest&, SendLiveCloudEffectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SendLiveCloudEffectAsyncHandler;
@@ -1370,6 +1394,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::StopAvatarEditingLiveResponse> StopAvatarEditingLiveOutcome;
                 typedef std::future<StopAvatarEditingLiveOutcome> StopAvatarEditingLiveOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::StopAvatarEditingLiveRequest&, StopAvatarEditingLiveOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StopAvatarEditingLiveAsyncHandler;
+                typedef Outcome<Core::Error, Model::StopAvatarRealtimeSessionResponse> StopAvatarRealtimeSessionOutcome;
+                typedef std::future<StopAvatarRealtimeSessionOutcome> StopAvatarRealtimeSessionOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::StopAvatarRealtimeSessionRequest&, StopAvatarRealtimeSessionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StopAvatarRealtimeSessionAsyncHandler;
                 typedef Outcome<Core::Error, Model::StopCasterPgmResponse> StopCasterPgmOutcome;
                 typedef std::future<StopCasterPgmOutcome> StopCasterPgmOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::StopCasterPgmRequest&, StopCasterPgmOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StopCasterPgmAsyncHandler;
@@ -1400,6 +1427,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::SwitchAvatarEditingSceneResponse> SwitchAvatarEditingSceneOutcome;
                 typedef std::future<SwitchAvatarEditingSceneOutcome> SwitchAvatarEditingSceneOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::SwitchAvatarEditingSceneRequest&, SwitchAvatarEditingSceneOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SwitchAvatarEditingSceneAsyncHandler;
+                typedef Outcome<Core::Error, Model::SwitchAvatarRealtimePromptResponse> SwitchAvatarRealtimePromptOutcome;
+                typedef std::future<SwitchAvatarRealtimePromptOutcome> SwitchAvatarRealtimePromptOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::SwitchAvatarRealtimePromptRequest&, SwitchAvatarRealtimePromptOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SwitchAvatarRealtimePromptAsyncHandler;
                 typedef Outcome<Core::Error, Model::SwitchBackupStreamResponse> SwitchBackupStreamOutcome;
                 typedef std::future<SwitchBackupStreamOutcome> SwitchBackupStreamOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::SwitchBackupStreamRequest&, SwitchBackupStreamOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SwitchBackupStreamAsyncHandler;
@@ -1587,6 +1617,15 @@ namespace TencentCloud
                 CreateAvatarEditingLiveOutcome CreateAvatarEditingLive(const Model::CreateAvatarEditingLiveRequest &request);
                 void CreateAvatarEditingLiveAsync(const Model::CreateAvatarEditingLiveRequest& request, const CreateAvatarEditingLiveAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateAvatarEditingLiveOutcomeCallable CreateAvatarEditingLiveCallable(const Model::CreateAvatarEditingLiveRequest& request);
+
+                /**
+                 *调用该接口，用于创建数字人直播间。
+                 * @param req CreateAvatarRealtimeSessionRequest
+                 * @return CreateAvatarRealtimeSessionOutcome
+                 */
+                CreateAvatarRealtimeSessionOutcome CreateAvatarRealtimeSession(const Model::CreateAvatarRealtimeSessionRequest &request);
+                void CreateAvatarRealtimeSessionAsync(const Model::CreateAvatarRealtimeSessionRequest& request, const CreateAvatarRealtimeSessionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateAvatarRealtimeSessionOutcomeCallable CreateAvatarRealtimeSessionCallable(const Model::CreateAvatarRealtimeSessionRequest& request);
 
                 /**
                  *该接口用来创建新的导播台
@@ -2399,6 +2438,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 DescribeAvatarEditingLiveOutcome DescribeAvatarEditingLive(const Model::DescribeAvatarEditingLiveRequest &request);
                 void DescribeAvatarEditingLiveAsync(const Model::DescribeAvatarEditingLiveRequest& request, const DescribeAvatarEditingLiveAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeAvatarEditingLiveOutcomeCallable DescribeAvatarEditingLiveCallable(const Model::DescribeAvatarEditingLiveRequest& request);
+
+                /**
+                 *调用该接口，查询数字人直播间信息列表。
+                 * @param req DescribeAvatarRealtimeSessionRequest
+                 * @return DescribeAvatarRealtimeSessionOutcome
+                 */
+                DescribeAvatarRealtimeSessionOutcome DescribeAvatarRealtimeSession(const Model::DescribeAvatarRealtimeSessionRequest &request);
+                void DescribeAvatarRealtimeSessionAsync(const Model::DescribeAvatarRealtimeSessionRequest& request, const DescribeAvatarRealtimeSessionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAvatarRealtimeSessionOutcomeCallable DescribeAvatarRealtimeSessionCallable(const Model::DescribeAvatarRealtimeSessionRequest& request);
 
                 /**
                  *返回正在直播中的流列表。适用于推流成功后查询在线流信息。
@@ -3532,6 +3580,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 InsertTaskTemporaryFilesOutcomeCallable InsertTaskTemporaryFilesCallable(const Model::InsertTaskTemporaryFilesRequest& request);
 
                 /**
+                 *调用该接口，用于停止数字人直播间。
+                 * @param req InterruptAvatarRealtimeRequest
+                 * @return InterruptAvatarRealtimeOutcome
+                 */
+                InterruptAvatarRealtimeOutcome InterruptAvatarRealtime(const Model::InterruptAvatarRealtimeRequest &request);
+                void InterruptAvatarRealtimeAsync(const Model::InterruptAvatarRealtimeRequest& request, const InterruptAvatarRealtimeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                InterruptAvatarRealtimeOutcomeCallable InterruptAvatarRealtimeCallable(const Model::InterruptAvatarRealtimeRequest& request);
+
+                /**
                  *更新关键词库信息，直播审核功能使用。
                  * @param req ModifyAuditKeywordLibRequest
                  * @return ModifyAuditKeywordLibOutcome
@@ -3840,6 +3897,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 ResumeLiveStreamOutcomeCallable ResumeLiveStreamCallable(const Model::ResumeLiveStreamRequest& request);
 
                 /**
+                 *调用该接口，用于临时驱动数字人播报。
+                 * @param req SendAvatarRealtimeTextRequest
+                 * @return SendAvatarRealtimeTextOutcome
+                 */
+                SendAvatarRealtimeTextOutcome SendAvatarRealtimeText(const Model::SendAvatarRealtimeTextRequest &request);
+                void SendAvatarRealtimeTextAsync(const Model::SendAvatarRealtimeTextRequest& request, const SendAvatarRealtimeTextAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                SendAvatarRealtimeTextOutcomeCallable SendAvatarRealtimeTextCallable(const Model::SendAvatarRealtimeTextRequest& request);
+
+                /**
                  *使用该接口发送云端特效到线上正活跃的直播流，观众可在播放端看到特效从直播流画面中展示。
                  * @param req SendLiveCloudEffectRequest
                  * @return SendLiveCloudEffectOutcome
@@ -3901,6 +3967,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 StopAvatarEditingLiveOutcome StopAvatarEditingLive(const Model::StopAvatarEditingLiveRequest &request);
                 void StopAvatarEditingLiveAsync(const Model::StopAvatarEditingLiveRequest& request, const StopAvatarEditingLiveAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 StopAvatarEditingLiveOutcomeCallable StopAvatarEditingLiveCallable(const Model::StopAvatarEditingLiveRequest& request);
+
+                /**
+                 *调用该接口，用于停止数字人直播间。
+                 * @param req StopAvatarRealtimeSessionRequest
+                 * @return StopAvatarRealtimeSessionOutcome
+                 */
+                StopAvatarRealtimeSessionOutcome StopAvatarRealtimeSession(const Model::StopAvatarRealtimeSessionRequest &request);
+                void StopAvatarRealtimeSessionAsync(const Model::StopAvatarRealtimeSessionRequest& request, const StopAvatarRealtimeSessionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                StopAvatarRealtimeSessionOutcomeCallable StopAvatarRealtimeSessionCallable(const Model::StopAvatarRealtimeSessionRequest& request);
 
                 /**
                  *该接口用来停止导播台的主监输出。
@@ -3992,6 +4067,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 SwitchAvatarEditingSceneOutcome SwitchAvatarEditingScene(const Model::SwitchAvatarEditingSceneRequest &request);
                 void SwitchAvatarEditingSceneAsync(const Model::SwitchAvatarEditingSceneRequest& request, const SwitchAvatarEditingSceneAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 SwitchAvatarEditingSceneOutcomeCallable SwitchAvatarEditingSceneCallable(const Model::SwitchAvatarEditingSceneRequest& request);
+
+                /**
+                 *调用该接口，用于临时驱动数字人播报。
+                 * @param req SwitchAvatarRealtimePromptRequest
+                 * @return SwitchAvatarRealtimePromptOutcome
+                 */
+                SwitchAvatarRealtimePromptOutcome SwitchAvatarRealtimePrompt(const Model::SwitchAvatarRealtimePromptRequest &request);
+                void SwitchAvatarRealtimePromptAsync(const Model::SwitchAvatarRealtimePromptRequest& request, const SwitchAvatarRealtimePromptAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                SwitchAvatarRealtimePromptOutcomeCallable SwitchAvatarRealtimePromptCallable(const Model::SwitchAvatarRealtimePromptRequest& request);
 
                 /**
                  *调用该接口实现切换当前播放所使用的主备流。

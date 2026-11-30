@@ -526,6 +526,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ModifyProcessImageAsyncTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/MPSSubTaskResult.h
   include/tencentcloud/vod/v20180717/model/CloneVoiceSyncResponse.h
+  include/tencentcloud/vod/v20180717/model/SplitMediaTaskInput.h
   include/tencentcloud/vod/v20180717/model/ImportMediaKnowledgeResponse.h
   include/tencentcloud/vod/v20180717/model/RestoreMediaResponse.h
   include/tencentcloud/vod/v20180717/model/ImageUnderstandingItem.h
@@ -1088,7 +1089,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DescribePersonSamplesResponse.h
   include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkTaskOutput.h
   include/tencentcloud/vod/v20180717/model/AigcAudioReferenceVideoInfo.h
-  include/tencentcloud/vod/v20180717/model/SplitMediaTaskInput.h
+  include/tencentcloud/vod/v20180717/model/ImageMaskInfo.h
   include/tencentcloud/vod/v20180717/model/DescribeVodDomainsRequest.h
   include/tencentcloud/vod/v20180717/model/PornConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskObjectSeqmentItem.h
@@ -1722,6 +1723,7 @@ set(vod_src
   src/v20180717/model/ModifyProcessImageAsyncTemplateResponse.cpp
   src/v20180717/model/MPSSubTaskResult.cpp
   src/v20180717/model/CloneVoiceSyncResponse.cpp
+  src/v20180717/model/SplitMediaTaskInput.cpp
   src/v20180717/model/ImportMediaKnowledgeResponse.cpp
   src/v20180717/model/RestoreMediaResponse.cpp
   src/v20180717/model/ImageUnderstandingItem.cpp
@@ -2284,7 +2286,7 @@ set(vod_src
   src/v20180717/model/DescribePersonSamplesResponse.cpp
   src/v20180717/model/ExtractCopyRightWatermarkTaskOutput.cpp
   src/v20180717/model/AigcAudioReferenceVideoInfo.cpp
-  src/v20180717/model/SplitMediaTaskInput.cpp
+  src/v20180717/model/ImageMaskInfo.cpp
   src/v20180717/model/DescribeVodDomainsRequest.cpp
   src/v20180717/model/PornConfigureInfo.cpp
   src/v20180717/model/AiRecognitionTaskObjectSeqmentItem.cpp

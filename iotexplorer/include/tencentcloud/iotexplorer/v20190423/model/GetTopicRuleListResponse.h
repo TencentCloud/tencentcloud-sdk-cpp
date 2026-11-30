@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则总数量
-                     * @return TotalCnt 规则总数量
+                     * 获取<p>规则总数量</p>
+                     * @return TotalCnt <p>规则总数量</p>
                      * 
                      */
                     int64_t GetTotalCnt() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCntHasBeenSet() const;
 
                     /**
-                     * 获取规则列表
-                     * @return Rules 规则列表
+                     * 获取<p>规则列表</p>
+                     * @return Rules <p>规则列表</p>
                      * 
                      */
                     std::vector<TopicRuleInfo> GetRules() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 规则总数量
+                     * <p>规则总数量</p>
                      */
                     int64_t m_totalCnt;
                     bool m_totalCntHasBeenSet;
 
                     /**
-                     * 规则列表
+                     * <p>规则列表</p>
                      */
                     std::vector<TopicRuleInfo> m_rules;
                     bool m_rulesHasBeenSet;

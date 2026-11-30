@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取字幕压制模块背景配置开关，0关闭，1开启，默认0
-                     * @return SubtitleBoardConfigSwitch 字幕压制模块背景配置开关，0关闭，1开启，默认0
+                     * 获取<p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
+                     * @return SubtitleBoardConfigSwitch <p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
                      * 
                      */
                     int64_t GetSubtitleBoardConfigSwitch() const;
 
                     /**
-                     * 设置字幕压制模块背景配置开关，0关闭，1开启，默认0
-                     * @param _subtitleBoardConfigSwitch 字幕压制模块背景配置开关，0关闭，1开启，默认0
+                     * 设置<p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
+                     * @param _subtitleBoardConfigSwitch <p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
                      * 
                      */
                     void SetSubtitleBoardConfigSwitch(const int64_t& _subtitleBoardConfigSwitch);
@@ -68,47 +68,15 @@ namespace TencentCloud
                     bool SubtitleBoardConfigSwitchHasBeenSet() const;
 
                     /**
-                     * 获取字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
-                     * @return BoardX 字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+                     * 获取<p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+                     * @return BoardX <p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
                      * 
                      */
                     int64_t GetBoardX() const;
 
                     /**
-                     * 设置字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
-                     * @param _boardX 字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+                     * 设置<p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+                     * @param _boardX <p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
                      * 
                      */
                     void SetBoardX(const int64_t& _boardX);
@@ -121,15 +89,15 @@ namespace TencentCloud
                     bool BoardXHasBeenSet() const;
 
                     /**
-                     * 获取BoardX单位, 0 像素，1百分比，默认为0，像素
-                     * @return BoardXUnit BoardX单位, 0 像素，1百分比，默认为0，像素
+                     * 获取<p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
+                     * @return BoardXUnit <p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     int64_t GetBoardXUnit() const;
 
                     /**
-                     * 设置BoardX单位, 0 像素，1百分比，默认为0，像素
-                     * @param _boardXUnit BoardX单位, 0 像素，1百分比，默认为0，像素
+                     * 设置<p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
+                     * @param _boardXUnit <p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     void SetBoardXUnit(const int64_t& _boardXUnit);
@@ -142,47 +110,15 @@ namespace TencentCloud
                     bool BoardXUnitHasBeenSet() const;
 
                     /**
-                     * 获取字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
-                     * @return BoardY 字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+                     * 获取<p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+                     * @return BoardY <p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
                      * 
                      */
                     int64_t GetBoardY() const;
 
                     /**
-                     * 设置字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
-                     * @param _boardY 字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+                     * 设置<p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+                     * @param _boardY <p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
                      * 
                      */
                     void SetBoardY(const int64_t& _boardY);
@@ -195,15 +131,15 @@ namespace TencentCloud
                     bool BoardYHasBeenSet() const;
 
                     /**
-                     * 获取BoardY单位, 0 像素，1百分比，默认为0，像素
-                     * @return BoardYUnit BoardY单位, 0 像素，1百分比，默认为0，像素
+                     * 获取<p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
+                     * @return BoardYUnit <p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     int64_t GetBoardYUnit() const;
 
                     /**
-                     * 设置BoardY单位, 0 像素，1百分比，默认为0，像素
-                     * @param _boardYUnit BoardY单位, 0 像素，1百分比，默认为0，像素
+                     * 设置<p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
+                     * @param _boardYUnit <p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     void SetBoardYUnit(const int64_t& _boardYUnit);
@@ -216,31 +152,15 @@ namespace TencentCloud
                     bool BoardYUnitHasBeenSet() const;
 
                     /**
-                     * 获取底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
-                     * @return BoardWidth 底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
+                     * 获取<p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
+                     * @return BoardWidth <p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
                      * 
                      */
                     int64_t GetBoardWidth() const;
 
                     /**
-                     * 设置底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
-                     * @param _boardWidth 底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
+                     * 设置<p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
+                     * @param _boardWidth <p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
                      * 
                      */
                     void SetBoardWidth(const int64_t& _boardWidth);
@@ -253,19 +173,15 @@ namespace TencentCloud
                     bool BoardWidthHasBeenSet() const;
 
                     /**
-                     * 获取底板的宽度单位，0 像素，1百分比，默认为0，像素
-
-                     * @return BoardWidthUnit 底板的宽度单位，0 像素，1百分比，默认为0，像素
-
+                     * 获取<p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
+                     * @return BoardWidthUnit <p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     int64_t GetBoardWidthUnit() const;
 
                     /**
-                     * 设置底板的宽度单位，0 像素，1百分比，默认为0，像素
-
-                     * @param _boardWidthUnit 底板的宽度单位，0 像素，1百分比，默认为0，像素
-
+                     * 设置<p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
+                     * @param _boardWidthUnit <p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     void SetBoardWidthUnit(const int64_t& _boardWidthUnit);
@@ -278,31 +194,15 @@ namespace TencentCloud
                     bool BoardWidthUnitHasBeenSet() const;
 
                     /**
-                     * 获取底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
-                     * @return BoardHeight 底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
+                     * 获取<p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
+                     * @return BoardHeight <p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
                      * 
                      */
                     int64_t GetBoardHeight() const;
 
                     /**
-                     * 设置底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
-                     * @param _boardHeight 底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
+                     * 设置<p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
+                     * @param _boardHeight <p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
                      * 
                      */
                     void SetBoardHeight(const int64_t& _boardHeight);
@@ -315,19 +215,15 @@ namespace TencentCloud
                     bool BoardHeightHasBeenSet() const;
 
                     /**
-                     * 获取底板的高度单位，0 像素，1百分比，默认为0，像素
-
-                     * @return BoardHeightUnit 底板的高度单位，0 像素，1百分比，默认为0，像素
-
+                     * 获取<p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
+                     * @return BoardHeightUnit <p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     int64_t GetBoardHeightUnit() const;
 
                     /**
-                     * 设置底板的高度单位，0 像素，1百分比，默认为0，像素
-
-                     * @param _boardHeightUnit 底板的高度单位，0 像素，1百分比，默认为0，像素
-
+                     * 设置<p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
+                     * @param _boardHeightUnit <p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
                      * 
                      */
                     void SetBoardHeightUnit(const int64_t& _boardHeightUnit);
@@ -340,19 +236,15 @@ namespace TencentCloud
                     bool BoardHeightUnitHasBeenSet() const;
 
                     /**
-                     * 获取底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
-                     * @return BoardColor 底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
+                     * 获取<p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
+                     * @return BoardColor <p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
                      * 
                      */
                     std::string GetBoardColor() const;
 
                     /**
-                     * 设置底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
-                     * @param _boardColor 底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
+                     * 设置<p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
+                     * @param _boardColor <p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
                      * 
                      */
                     void SetBoardColor(const std::string& _boardColor);
@@ -365,27 +257,15 @@ namespace TencentCloud
                     bool BoardColorHasBeenSet() const;
 
                     /**
-                     * 获取字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
-                     * @return BoardAlpha 字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
+                     * 获取<p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
+                     * @return BoardAlpha <p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
                      * 
                      */
                     double GetBoardAlpha() const;
 
                     /**
-                     * 设置字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
-                     * @param _boardAlpha 字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
+                     * 设置<p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
+                     * @param _boardAlpha <p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
                      * 
                      */
                     void SetBoardAlpha(const double& _boardAlpha);
@@ -400,97 +280,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 字幕压制模块背景配置开关，0关闭，1开启，默认0
+                     * <p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
                      */
                     int64_t m_subtitleBoardConfigSwitch;
                     bool m_subtitleBoardConfigSwitchHasBeenSet;
 
                     /**
-                     * 字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+                     * <p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
                      */
                     int64_t m_boardX;
                     bool m_boardXHasBeenSet;
 
                     /**
-                     * BoardX单位, 0 像素，1百分比，默认为0，像素
+                     * <p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
                      */
                     int64_t m_boardXUnit;
                     bool m_boardXUnitHasBeenSet;
 
                     /**
-                     * 字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+                     * <p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
                      */
                     int64_t m_boardY;
                     bool m_boardYHasBeenSet;
 
                     /**
-                     * BoardY单位, 0 像素，1百分比，默认为0，像素
+                     * <p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
                      */
                     int64_t m_boardYUnit;
                     bool m_boardYUnitHasBeenSet;
 
                     /**
-                     * 底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
+                     * <p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
                      */
                     int64_t m_boardWidth;
                     bool m_boardWidthHasBeenSet;
 
                     /**
-                     * 底板的宽度单位，0 像素，1百分比，默认为0，像素
-
+                     * <p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
                      */
                     int64_t m_boardWidthUnit;
                     bool m_boardWidthUnitHasBeenSet;
 
                     /**
-                     * 底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
+                     * <p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
                      */
                     int64_t m_boardHeight;
                     bool m_boardHeightHasBeenSet;
 
                     /**
-                     * 底板的高度单位，0 像素，1百分比，默认为0，像素
-
+                     * <p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
                      */
                     int64_t m_boardHeightUnit;
                     bool m_boardHeightUnitHasBeenSet;
 
                     /**
-                     * 底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
+                     * <p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
                      */
                     std::string m_boardColor;
                     bool m_boardColorHasBeenSet;
 
                     /**
-                     * 字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
+                     * <p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
                      */
                     double m_boardAlpha;
                     bool m_boardAlphaHasBeenSet;

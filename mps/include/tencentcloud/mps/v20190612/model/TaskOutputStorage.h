@@ -50,27 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
-                     * @return Type 媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
+                     * 获取<p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
+                     * @return Type <p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
-                     * @param _type 媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
+                     * 设置<p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
+                     * @param _type <p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -83,18 +71,18 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+                     * 获取<p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CosOutputStorage 当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+                     * @return CosOutputStorage <p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     CosOutputStorage GetCosOutputStorage() const;
 
                     /**
-                     * 设置当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+                     * 设置<p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _cosOutputStorage 当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+                     * @param _cosOutputStorage <p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -108,18 +96,18 @@ namespace TencentCloud
                     bool CosOutputStorageHasBeenSet() const;
 
                     /**
-                     * 获取当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+                     * 获取<p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return S3OutputStorage 当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+                     * @return S3OutputStorage <p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     S3OutputStorage GetS3OutputStorage() const;
 
                     /**
-                     * 设置当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+                     * 设置<p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _s3OutputStorage 当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+                     * @param _s3OutputStorage <p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -133,18 +121,18 @@ namespace TencentCloud
                     bool S3OutputStorageHasBeenSet() const;
 
                     /**
-                     * 获取当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+                     * 获取<p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return VODOutputStorage 当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+                     * @return VODOutputStorage <p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     VODOutputStorage GetVODOutputStorage() const;
 
                     /**
-                     * 设置当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+                     * 设置<p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _vODOutputStorage 当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+                     * @param _vODOutputStorage <p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -160,30 +148,27 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
+                     * <p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+                     * <p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     CosOutputStorage m_cosOutputStorage;
                     bool m_cosOutputStorageHasBeenSet;
 
                     /**
-                     * 当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+                     * <p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     S3OutputStorage m_s3OutputStorage;
                     bool m_s3OutputStorageHasBeenSet;
 
                     /**
-                     * 当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+                     * <p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     VODOutputStorage m_vODOutputStorage;

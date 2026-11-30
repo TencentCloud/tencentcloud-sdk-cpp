@@ -33,7 +33,8 @@ UpdateAnalysisSpaceRequest::UpdateAnalysisSpaceRequest() :
     m_homepageImageHasBeenSet(false),
     m_welcomeMessageHasBeenSet(false),
     m_showSqlHasBeenSet(false),
-    m_avatarHasBeenSet(false)
+    m_avatarHasBeenSet(false),
+    m_reportStyleHasBeenSet(false)
 {
 }
 
@@ -135,6 +136,14 @@ string UpdateAnalysisSpaceRequest::ToJsonString() const
         string key = "Avatar";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_avatar.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_reportStyleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReportStyle";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_reportStyle.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -319,6 +328,22 @@ void UpdateAnalysisSpaceRequest::SetAvatar(const string& _avatar)
 bool UpdateAnalysisSpaceRequest::AvatarHasBeenSet() const
 {
     return m_avatarHasBeenSet;
+}
+
+string UpdateAnalysisSpaceRequest::GetReportStyle() const
+{
+    return m_reportStyle;
+}
+
+void UpdateAnalysisSpaceRequest::SetReportStyle(const string& _reportStyle)
+{
+    m_reportStyle = _reportStyle;
+    m_reportStyleHasBeenSet = true;
+}
+
+bool UpdateAnalysisSpaceRequest::ReportStyleHasBeenSet() const
+{
+    return m_reportStyleHasBeenSet;
 }
 
 

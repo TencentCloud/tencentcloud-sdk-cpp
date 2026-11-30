@@ -32,7 +32,8 @@ AddNodeResourceConfigRequest::AddNodeResourceConfigRequest() :
     m_multipleResourceConfigHasBeenSet(false),
     m_resourceBaseTypeHasBeenSet(false),
     m_computeResourceIdHasBeenSet(false),
-    m_hardwareResourceTypeHasBeenSet(false)
+    m_hardwareResourceTypeHasBeenSet(false),
+    m_nodeTypeHasBeenSet(false)
 {
 }
 
@@ -129,6 +130,14 @@ string AddNodeResourceConfigRequest::ToJsonString() const
         string key = "HardwareResourceType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_hardwareResourceType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nodeTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_nodeType.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -297,6 +306,22 @@ void AddNodeResourceConfigRequest::SetHardwareResourceType(const string& _hardwa
 bool AddNodeResourceConfigRequest::HardwareResourceTypeHasBeenSet() const
 {
     return m_hardwareResourceTypeHasBeenSet;
+}
+
+string AddNodeResourceConfigRequest::GetNodeType() const
+{
+    return m_nodeType;
+}
+
+void AddNodeResourceConfigRequest::SetNodeType(const string& _nodeType)
+{
+    m_nodeType = _nodeType;
+    m_nodeTypeHasBeenSet = true;
+}
+
+bool AddNodeResourceConfigRequest::NodeTypeHasBeenSet() const
+{
+    return m_nodeTypeHasBeenSet;
 }
 
 

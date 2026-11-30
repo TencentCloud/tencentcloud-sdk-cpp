@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取视频内容分析模板 ID。
-                     * @return Definition 视频内容分析模板 ID。
+                     * 获取<p>视频内容分析模板 ID。</p>
+                     * @return Definition <p>视频内容分析模板 ID。</p>
                      * 
                      */
                     uint64_t GetDefinition() const;
 
                     /**
-                     * 设置视频内容分析模板 ID。
-                     * @param _definition 视频内容分析模板 ID。
+                     * 设置<p>视频内容分析模板 ID。</p>
+                     * @param _definition <p>视频内容分析模板 ID。</p>
                      * 
                      */
                     void SetDefinition(const uint64_t& _definition);
@@ -68,38 +68,18 @@ namespace TencentCloud
                     bool DefinitionHasBeenSet() const;
 
                     /**
-                     * 获取扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+                     * 获取<p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ExtendedParameter 扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+                     * @return ExtendedParameter <p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetExtendedParameter() const;
 
                     /**
-                     * 设置扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+                     * 设置<p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _extendedParameter 扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+                     * @param _extendedParameter <p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -115,18 +95,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 视频内容分析模板 ID。
+                     * <p>视频内容分析模板 ID。</p>
                      */
                     uint64_t m_definition;
                     bool m_definitionHasBeenSet;
 
                     /**
-                     * 扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+                     * <p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_extendedParameter;

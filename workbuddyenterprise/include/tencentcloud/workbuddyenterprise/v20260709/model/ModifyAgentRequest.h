@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Agent 业务 ID
-                     * @return AgentId Agent 业务 ID
+                     * 获取<p>Agent 业务 ID</p>
+                     * @return AgentId <p>Agent 业务 ID</p>
                      * 
                      */
                     std::string GetAgentId() const;
 
                     /**
-                     * 设置Agent 业务 ID
-                     * @param _agentId Agent 业务 ID
+                     * 设置<p>Agent 业务 ID</p>
+                     * @param _agentId <p>Agent 业务 ID</p>
                      * 
                      */
                     void SetAgentId(const std::string& _agentId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool AgentIdHasBeenSet() const;
 
                     /**
-                     * 获取Agent 名称（可选，仅传递需要更新的字段）
-                     * @return AgentName Agent 名称（可选，仅传递需要更新的字段）
+                     * 获取<p>Agent 名称（可选，仅传递需要更新的字段）</p>
+                     * @return AgentName <p>Agent 名称（可选，仅传递需要更新的字段）</p>
                      * 
                      */
                     std::string GetAgentName() const;
 
                     /**
-                     * 设置Agent 名称（可选，仅传递需要更新的字段）
-                     * @param _agentName Agent 名称（可选，仅传递需要更新的字段）
+                     * 设置<p>Agent 名称（可选，仅传递需要更新的字段）</p>
+                     * @param _agentName <p>Agent 名称（可选，仅传递需要更新的字段）</p>
                      * 
                      */
                     void SetAgentName(const std::string& _agentName);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool AgentNameHasBeenSet() const;
 
                     /**
-                     * 获取Agent 描述（可选）
-                     * @return Description Agent 描述（可选）
+                     * 获取<p>Agent 描述（可选）</p>
+                     * @return Description <p>Agent 描述（可选）</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Agent 描述（可选）
-                     * @param _description Agent 描述（可选）
+                     * 设置<p>Agent 描述（可选）</p>
+                     * @param _description <p>Agent 描述（可选）</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取头像 URL（可选）
-                     * @return AvatarUrl 头像 URL（可选）
+                     * 获取<p>头像 URL（可选）</p>
+                     * @return AvatarUrl <p>头像 URL（可选）</p>
                      * 
                      */
                     std::string GetAvatarUrl() const;
 
                     /**
-                     * 设置头像 URL（可选）
-                     * @param _avatarUrl 头像 URL（可选）
+                     * 设置<p>头像 URL（可选）</p>
+                     * @param _avatarUrl <p>头像 URL（可选）</p>
                      * 
                      */
                     void SetAvatarUrl(const std::string& _avatarUrl);
@@ -126,31 +126,85 @@ namespace TencentCloud
                      */
                     bool AvatarUrlHasBeenSet() const;
 
+                    /**
+                     * 获取<p>agent记忆功能开关</p>
+                     * @return MemoryEnabled <p>agent记忆功能开关</p>
+                     * 
+                     */
+                    bool GetMemoryEnabled() const;
+
+                    /**
+                     * 设置<p>agent记忆功能开关</p>
+                     * @param _memoryEnabled <p>agent记忆功能开关</p>
+                     * 
+                     */
+                    void SetMemoryEnabled(const bool& _memoryEnabled);
+
+                    /**
+                     * 判断参数 MemoryEnabled 是否已赋值
+                     * @return MemoryEnabled 是否已赋值
+                     * 
+                     */
+                    bool MemoryEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>agent记忆进化开关</p>
+                     * @return MemoryEvolutionEnabled <p>agent记忆进化开关</p>
+                     * 
+                     */
+                    bool GetMemoryEvolutionEnabled() const;
+
+                    /**
+                     * 设置<p>agent记忆进化开关</p>
+                     * @param _memoryEvolutionEnabled <p>agent记忆进化开关</p>
+                     * 
+                     */
+                    void SetMemoryEvolutionEnabled(const bool& _memoryEvolutionEnabled);
+
+                    /**
+                     * 判断参数 MemoryEvolutionEnabled 是否已赋值
+                     * @return MemoryEvolutionEnabled 是否已赋值
+                     * 
+                     */
+                    bool MemoryEvolutionEnabledHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Agent 业务 ID
+                     * <p>Agent 业务 ID</p>
                      */
                     std::string m_agentId;
                     bool m_agentIdHasBeenSet;
 
                     /**
-                     * Agent 名称（可选，仅传递需要更新的字段）
+                     * <p>Agent 名称（可选，仅传递需要更新的字段）</p>
                      */
                     std::string m_agentName;
                     bool m_agentNameHasBeenSet;
 
                     /**
-                     * Agent 描述（可选）
+                     * <p>Agent 描述（可选）</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 头像 URL（可选）
+                     * <p>头像 URL（可选）</p>
                      */
                     std::string m_avatarUrl;
                     bool m_avatarUrlHasBeenSet;
+
+                    /**
+                     * <p>agent记忆功能开关</p>
+                     */
+                    bool m_memoryEnabled;
+                    bool m_memoryEnabledHasBeenSet;
+
+                    /**
+                     * <p>agent记忆进化开关</p>
+                     */
+                    bool m_memoryEvolutionEnabled;
+                    bool m_memoryEvolutionEnabledHasBeenSet;
 
                 };
             }

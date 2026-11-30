@@ -25,14 +25,14 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/CreateLifecycleDataTaskRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsPGroupsResponse.h
   include/tencentcloud/cfs/v20190719/model/ModifyDataFlowResponse.h
-  include/tencentcloud/cfs/v20190719/model/DescribeMountTargetsResponse.h
+  include/tencentcloud/cfs/v20190719/model/CreateLifecycleDataTaskResponse.h
   include/tencentcloud/cfs/v20190719/model/DescribeSnapshotOperationLogsRequest.h
   include/tencentcloud/cfs/v20190719/model/CreateLifecyclePolicyDownloadTaskRequest.h
   include/tencentcloud/cfs/v20190719/model/MigrationTaskInfo.h
   include/tencentcloud/cfs/v20190719/model/StopLifecycleDataTaskRequest.h
   include/tencentcloud/cfs/v20190719/model/FileSystemClient.h
   include/tencentcloud/cfs/v20190719/model/AutoDeletePolicy.h
-  include/tencentcloud/cfs/v20190719/model/CreateLifecycleDataTaskResponse.h
+  include/tencentcloud/cfs/v20190719/model/CreateCfsFileSystemResponse.h
   include/tencentcloud/cfs/v20190719/model/ApplyPathLifecyclePolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/CreateAutoDeletePolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/ModifyFileSystemAutoScaleUpRuleRequest.h
@@ -49,16 +49,21 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/DeleteDataRetrievalRequest.h
   include/tencentcloud/cfs/v20190719/model/SignUpCfsServiceResponse.h
   include/tencentcloud/cfs/v20190719/model/AutoSnapshotPolicyInfo.h
+  include/tencentcloud/cfs/v20190719/model/UpdateFileSystemBandwidthLimitResponse.h
+  include/tencentcloud/cfs/v20190719/model/DeleteAccessCertResponse.h
   include/tencentcloud/cfs/v20190719/model/InputPermissionGroupRules.h
   include/tencentcloud/cfs/v20190719/model/CreateLifecyclePolicyDownloadTaskResponse.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsRulesRequest.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsFileSystemNameRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteCfsPGroupRequest.h
+  include/tencentcloud/cfs/v20190719/model/DescribeAccessCertsRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeLifecycleDataTaskResponse.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsPGroupResponse.h
-  include/tencentcloud/cfs/v20190719/model/UpdateFileSystemBandwidthLimitResponse.h
+  include/tencentcloud/cfs/v20190719/model/DescribeCfsSnapshotsResponse.h
+  include/tencentcloud/cfs/v20190719/model/BindAutoSnapshotPolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/DataRetrievalInfo.h
   include/tencentcloud/cfs/v20190719/model/DescribeLifecyclePoliciesRequest.h
+  include/tencentcloud/cfs/v20190719/model/UnbindAccessCertRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteAutoSnapshotPolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/CreateLifecyclePolicyResponse.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsRuleRequest.h
@@ -67,6 +72,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/DeleteUserQuotaRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeAvailableZoneInfoResponse.h
   include/tencentcloud/cfs/v20190719/model/DeleteCfsSnapshotResponse.h
+  include/tencentcloud/cfs/v20190719/model/UpdateAccessCertResponse.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsFileSystemClientsResponse.h
   include/tencentcloud/cfs/v20190719/model/DoDirectoryOperationResponse.h
   include/tencentcloud/cfs/v20190719/model/ModifyDataRetrievalResponse.h
@@ -78,6 +84,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/DataRetrievalTaskInfo.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsRuleResponse.h
   include/tencentcloud/cfs/v20190719/model/DeleteMigrationTaskResponse.h
+  include/tencentcloud/cfs/v20190719/model/DescribeMountTargetsResponse.h
   include/tencentcloud/cfs/v20190719/model/DescribeLifecycleDataTaskRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeSnapshotOperationLogsResponse.h
   include/tencentcloud/cfs/v20190719/model/ModifyAutoDeletePolicyRequest.h
@@ -96,6 +103,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/PGroup.h
   include/tencentcloud/cfs/v20190719/model/SetUserQuotaRequest.h
   include/tencentcloud/cfs/v20190719/model/CreateAutoSnapshotPolicyResponse.h
+  include/tencentcloud/cfs/v20190719/model/DownloadAccessCertResponse.h
   include/tencentcloud/cfs/v20190719/model/ModifyFileSystemAutoScaleUpRuleResponse.h
   include/tencentcloud/cfs/v20190719/model/DataFlowInfo.h
   include/tencentcloud/cfs/v20190719/model/AvailableType.h
@@ -106,7 +114,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/DescribeCfsFileSystemsResponse.h
   include/tencentcloud/cfs/v20190719/model/CreateCfsRuleRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteCfsFileSystemResponse.h
-  include/tencentcloud/cfs/v20190719/model/CreateCfsFileSystemResponse.h
+  include/tencentcloud/cfs/v20190719/model/CFSCerts.h
   include/tencentcloud/cfs/v20190719/model/BucketInfo.h
   include/tencentcloud/cfs/v20190719/model/DeleteDataFlowResponse.h
   include/tencentcloud/cfs/v20190719/model/CreateAccessCertRequest.h
@@ -116,9 +124,9 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/OverrideCfsRulesResponse.h
   include/tencentcloud/cfs/v20190719/model/FileSystemInfo.h
   include/tencentcloud/cfs/v20190719/model/DescribeDataFlowRequest.h
-  include/tencentcloud/cfs/v20190719/model/BindAutoSnapshotPolicyRequest.h
+  include/tencentcloud/cfs/v20190719/model/BindAccessCertRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeBucketListResponse.h
-  include/tencentcloud/cfs/v20190719/model/MountInfo.h
+  include/tencentcloud/cfs/v20190719/model/CFSCertBindFileSystems.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsFileSystemNameResponse.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsSnapshotOverviewResponse.h
   include/tencentcloud/cfs/v20190719/model/AutoScaleUpRule.h
@@ -126,7 +134,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/DescribeCfsFileSystemClientsRequest.h
   include/tencentcloud/cfs/v20190719/model/OverrideCfsRulesRequest.h
   include/tencentcloud/cfs/v20190719/model/CreateDataRetrievalRequest.h
-  include/tencentcloud/cfs/v20190719/model/DescribeCfsSnapshotsResponse.h
+  include/tencentcloud/cfs/v20190719/model/AvailableProtoStatus.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsFileSystemsRequest.h
   include/tencentcloud/cfs/v20190719/model/AvailableRegion.h
   include/tencentcloud/cfs/v20190719/model/CreateCfsFileSystemRequest.h
@@ -148,16 +156,20 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/DeleteDataRetrievalResponse.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsRulesResponse.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsFileSystemPGroupResponse.h
+  include/tencentcloud/cfs/v20190719/model/BindAccessCertResponse.h
   include/tencentcloud/cfs/v20190719/model/UpdateAutoSnapshotPolicyResponse.h
   include/tencentcloud/cfs/v20190719/model/FileSystemByPolicy.h
   include/tencentcloud/cfs/v20190719/model/SnapshotOperateLog.h
   include/tencentcloud/cfs/v20190719/model/SnapshotInfo.h
-  include/tencentcloud/cfs/v20190719/model/AvailableProtoStatus.h
+  include/tencentcloud/cfs/v20190719/model/MountInfo.h
   include/tencentcloud/cfs/v20190719/model/BindAutoSnapshotPolicyResponse.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsFileSystemPGroupRequest.h
+  include/tencentcloud/cfs/v20190719/model/DescribeAccessCertsResponse.h
   include/tencentcloud/cfs/v20190719/model/CreateMigrationTaskResponse.h
   include/tencentcloud/cfs/v20190719/model/DeleteAutoSnapshotPolicyResponse.h
+  include/tencentcloud/cfs/v20190719/model/DownloadAccessCertRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteCfsRuleResponse.h
+  include/tencentcloud/cfs/v20190719/model/UpdateAccessCertRequest.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsSnapshotAttributeResponse.h
   include/tencentcloud/cfs/v20190719/model/UpdateCfsPGroupRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteDataFlowRequest.h
@@ -171,6 +183,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/ModifyLifecyclePolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteLifecyclePolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/TieringDetailInfo.h
+  include/tencentcloud/cfs/v20190719/model/UnbindAccessCertResponse.h
   include/tencentcloud/cfs/v20190719/model/CreateLifecyclePolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/PGroupInfo.h
   include/tencentcloud/cfs/v20190719/model/CreateCfsRuleResponse.h
@@ -179,6 +192,7 @@ set(cfs_public_header_model
   include/tencentcloud/cfs/v20190719/model/StopMigrationTaskRequest.h
   include/tencentcloud/cfs/v20190719/model/DeleteAutoDeletePolicyRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeAutoSnapshotPoliciesResponse.h
+  include/tencentcloud/cfs/v20190719/model/DeleteAccessCertRequest.h
   include/tencentcloud/cfs/v20190719/model/ModifyDataFlowRequest.h
   include/tencentcloud/cfs/v20190719/model/DescribeCfsSnapshotOverviewRequest.h
   include/tencentcloud/cfs/v20190719/model/UnbindAutoSnapshotPolicyResponse.h
@@ -198,14 +212,14 @@ set(cfs_src
   src/v20190719/model/CreateLifecycleDataTaskRequest.cpp
   src/v20190719/model/DescribeCfsPGroupsResponse.cpp
   src/v20190719/model/ModifyDataFlowResponse.cpp
-  src/v20190719/model/DescribeMountTargetsResponse.cpp
+  src/v20190719/model/CreateLifecycleDataTaskResponse.cpp
   src/v20190719/model/DescribeSnapshotOperationLogsRequest.cpp
   src/v20190719/model/CreateLifecyclePolicyDownloadTaskRequest.cpp
   src/v20190719/model/MigrationTaskInfo.cpp
   src/v20190719/model/StopLifecycleDataTaskRequest.cpp
   src/v20190719/model/FileSystemClient.cpp
   src/v20190719/model/AutoDeletePolicy.cpp
-  src/v20190719/model/CreateLifecycleDataTaskResponse.cpp
+  src/v20190719/model/CreateCfsFileSystemResponse.cpp
   src/v20190719/model/ApplyPathLifecyclePolicyRequest.cpp
   src/v20190719/model/CreateAutoDeletePolicyRequest.cpp
   src/v20190719/model/ModifyFileSystemAutoScaleUpRuleRequest.cpp
@@ -222,16 +236,21 @@ set(cfs_src
   src/v20190719/model/DeleteDataRetrievalRequest.cpp
   src/v20190719/model/SignUpCfsServiceResponse.cpp
   src/v20190719/model/AutoSnapshotPolicyInfo.cpp
+  src/v20190719/model/UpdateFileSystemBandwidthLimitResponse.cpp
+  src/v20190719/model/DeleteAccessCertResponse.cpp
   src/v20190719/model/InputPermissionGroupRules.cpp
   src/v20190719/model/CreateLifecyclePolicyDownloadTaskResponse.cpp
   src/v20190719/model/DescribeCfsRulesRequest.cpp
   src/v20190719/model/UpdateCfsFileSystemNameRequest.cpp
   src/v20190719/model/DeleteCfsPGroupRequest.cpp
+  src/v20190719/model/DescribeAccessCertsRequest.cpp
   src/v20190719/model/DescribeLifecycleDataTaskResponse.cpp
   src/v20190719/model/UpdateCfsPGroupResponse.cpp
-  src/v20190719/model/UpdateFileSystemBandwidthLimitResponse.cpp
+  src/v20190719/model/DescribeCfsSnapshotsResponse.cpp
+  src/v20190719/model/BindAutoSnapshotPolicyRequest.cpp
   src/v20190719/model/DataRetrievalInfo.cpp
   src/v20190719/model/DescribeLifecyclePoliciesRequest.cpp
+  src/v20190719/model/UnbindAccessCertRequest.cpp
   src/v20190719/model/DeleteAutoSnapshotPolicyRequest.cpp
   src/v20190719/model/CreateLifecyclePolicyResponse.cpp
   src/v20190719/model/UpdateCfsRuleRequest.cpp
@@ -240,6 +259,7 @@ set(cfs_src
   src/v20190719/model/DeleteUserQuotaRequest.cpp
   src/v20190719/model/DescribeAvailableZoneInfoResponse.cpp
   src/v20190719/model/DeleteCfsSnapshotResponse.cpp
+  src/v20190719/model/UpdateAccessCertResponse.cpp
   src/v20190719/model/DescribeCfsFileSystemClientsResponse.cpp
   src/v20190719/model/DoDirectoryOperationResponse.cpp
   src/v20190719/model/ModifyDataRetrievalResponse.cpp
@@ -251,6 +271,7 @@ set(cfs_src
   src/v20190719/model/DataRetrievalTaskInfo.cpp
   src/v20190719/model/UpdateCfsRuleResponse.cpp
   src/v20190719/model/DeleteMigrationTaskResponse.cpp
+  src/v20190719/model/DescribeMountTargetsResponse.cpp
   src/v20190719/model/DescribeLifecycleDataTaskRequest.cpp
   src/v20190719/model/DescribeSnapshotOperationLogsResponse.cpp
   src/v20190719/model/ModifyAutoDeletePolicyRequest.cpp
@@ -269,6 +290,7 @@ set(cfs_src
   src/v20190719/model/PGroup.cpp
   src/v20190719/model/SetUserQuotaRequest.cpp
   src/v20190719/model/CreateAutoSnapshotPolicyResponse.cpp
+  src/v20190719/model/DownloadAccessCertResponse.cpp
   src/v20190719/model/ModifyFileSystemAutoScaleUpRuleResponse.cpp
   src/v20190719/model/DataFlowInfo.cpp
   src/v20190719/model/AvailableType.cpp
@@ -279,7 +301,7 @@ set(cfs_src
   src/v20190719/model/DescribeCfsFileSystemsResponse.cpp
   src/v20190719/model/CreateCfsRuleRequest.cpp
   src/v20190719/model/DeleteCfsFileSystemResponse.cpp
-  src/v20190719/model/CreateCfsFileSystemResponse.cpp
+  src/v20190719/model/CFSCerts.cpp
   src/v20190719/model/BucketInfo.cpp
   src/v20190719/model/DeleteDataFlowResponse.cpp
   src/v20190719/model/CreateAccessCertRequest.cpp
@@ -289,9 +311,9 @@ set(cfs_src
   src/v20190719/model/OverrideCfsRulesResponse.cpp
   src/v20190719/model/FileSystemInfo.cpp
   src/v20190719/model/DescribeDataFlowRequest.cpp
-  src/v20190719/model/BindAutoSnapshotPolicyRequest.cpp
+  src/v20190719/model/BindAccessCertRequest.cpp
   src/v20190719/model/DescribeBucketListResponse.cpp
-  src/v20190719/model/MountInfo.cpp
+  src/v20190719/model/CFSCertBindFileSystems.cpp
   src/v20190719/model/UpdateCfsFileSystemNameResponse.cpp
   src/v20190719/model/DescribeCfsSnapshotOverviewResponse.cpp
   src/v20190719/model/AutoScaleUpRule.cpp
@@ -299,7 +321,7 @@ set(cfs_src
   src/v20190719/model/DescribeCfsFileSystemClientsRequest.cpp
   src/v20190719/model/OverrideCfsRulesRequest.cpp
   src/v20190719/model/CreateDataRetrievalRequest.cpp
-  src/v20190719/model/DescribeCfsSnapshotsResponse.cpp
+  src/v20190719/model/AvailableProtoStatus.cpp
   src/v20190719/model/DescribeCfsFileSystemsRequest.cpp
   src/v20190719/model/AvailableRegion.cpp
   src/v20190719/model/CreateCfsFileSystemRequest.cpp
@@ -321,16 +343,20 @@ set(cfs_src
   src/v20190719/model/DeleteDataRetrievalResponse.cpp
   src/v20190719/model/DescribeCfsRulesResponse.cpp
   src/v20190719/model/UpdateCfsFileSystemPGroupResponse.cpp
+  src/v20190719/model/BindAccessCertResponse.cpp
   src/v20190719/model/UpdateAutoSnapshotPolicyResponse.cpp
   src/v20190719/model/FileSystemByPolicy.cpp
   src/v20190719/model/SnapshotOperateLog.cpp
   src/v20190719/model/SnapshotInfo.cpp
-  src/v20190719/model/AvailableProtoStatus.cpp
+  src/v20190719/model/MountInfo.cpp
   src/v20190719/model/BindAutoSnapshotPolicyResponse.cpp
   src/v20190719/model/UpdateCfsFileSystemPGroupRequest.cpp
+  src/v20190719/model/DescribeAccessCertsResponse.cpp
   src/v20190719/model/CreateMigrationTaskResponse.cpp
   src/v20190719/model/DeleteAutoSnapshotPolicyResponse.cpp
+  src/v20190719/model/DownloadAccessCertRequest.cpp
   src/v20190719/model/DeleteCfsRuleResponse.cpp
+  src/v20190719/model/UpdateAccessCertRequest.cpp
   src/v20190719/model/UpdateCfsSnapshotAttributeResponse.cpp
   src/v20190719/model/UpdateCfsPGroupRequest.cpp
   src/v20190719/model/DeleteDataFlowRequest.cpp
@@ -344,6 +370,7 @@ set(cfs_src
   src/v20190719/model/ModifyLifecyclePolicyRequest.cpp
   src/v20190719/model/DeleteLifecyclePolicyRequest.cpp
   src/v20190719/model/TieringDetailInfo.cpp
+  src/v20190719/model/UnbindAccessCertResponse.cpp
   src/v20190719/model/CreateLifecyclePolicyRequest.cpp
   src/v20190719/model/PGroupInfo.cpp
   src/v20190719/model/CreateCfsRuleResponse.cpp
@@ -352,6 +379,7 @@ set(cfs_src
   src/v20190719/model/StopMigrationTaskRequest.cpp
   src/v20190719/model/DeleteAutoDeletePolicyRequest.cpp
   src/v20190719/model/DescribeAutoSnapshotPoliciesResponse.cpp
+  src/v20190719/model/DeleteAccessCertRequest.cpp
   src/v20190719/model/ModifyDataFlowRequest.cpp
   src/v20190719/model/DescribeCfsSnapshotOverviewRequest.cpp
   src/v20190719/model/UnbindAutoSnapshotPolicyResponse.cpp
