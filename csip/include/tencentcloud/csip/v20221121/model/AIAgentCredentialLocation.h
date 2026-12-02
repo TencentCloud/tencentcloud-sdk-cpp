@@ -68,6 +68,27 @@ namespace TencentCloud
                     bool InstanceIDHasBeenSet() const;
 
                     /**
+                     * 获取<p>实例名称</p>
+                     * @return InstanceName <p>实例名称</p>
+                     * 
+                     */
+                    std::string GetInstanceName() const;
+
+                    /**
+                     * 设置<p>实例名称</p>
+                     * @param _instanceName <p>实例名称</p>
+                     * 
+                     */
+                    void SetInstanceName(const std::string& _instanceName);
+
+                    /**
+                     * 判断参数 InstanceName 是否已赋值
+                     * @return InstanceName 是否已赋值
+                     * 
+                     */
+                    bool InstanceNameHasBeenSet() const;
+
+                    /**
                      * 获取<p>容器 ID</p>
                      * @return ContainerID <p>容器 ID</p>
                      * 
@@ -200,6 +221,12 @@ namespace TencentCloud
                      */
                     std::string m_instanceID;
                     bool m_instanceIDHasBeenSet;
+
+                    /**
+                     * <p>实例名称</p>
+                     */
+                    std::string m_instanceName;
+                    bool m_instanceNameHasBeenSet;
 
                     /**
                      * <p>容器 ID</p>

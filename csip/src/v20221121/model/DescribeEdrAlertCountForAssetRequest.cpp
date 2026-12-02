@@ -25,7 +25,8 @@ using namespace std;
 DescribeEdrAlertCountForAssetRequest::DescribeEdrAlertCountForAssetRequest() :
     m_memberIdHasBeenSet(false),
     m_instanceIdsHasBeenSet(false),
-    m_filtersHasBeenSet(false)
+    m_filtersHasBeenSet(false),
+    m_responseModeHasBeenSet(false)
 {
 }
 
@@ -75,6 +76,14 @@ string DescribeEdrAlertCountForAssetRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_responseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResponseMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_responseMode.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -131,6 +140,22 @@ void DescribeEdrAlertCountForAssetRequest::SetFilters(const vector<EDRFilters>& 
 bool DescribeEdrAlertCountForAssetRequest::FiltersHasBeenSet() const
 {
     return m_filtersHasBeenSet;
+}
+
+string DescribeEdrAlertCountForAssetRequest::GetResponseMode() const
+{
+    return m_responseMode;
+}
+
+void DescribeEdrAlertCountForAssetRequest::SetResponseMode(const string& _responseMode)
+{
+    m_responseMode = _responseMode;
+    m_responseModeHasBeenSet = true;
+}
+
+bool DescribeEdrAlertCountForAssetRequest::ResponseModeHasBeenSet() const
+{
+    return m_responseModeHasBeenSet;
 }
 
 

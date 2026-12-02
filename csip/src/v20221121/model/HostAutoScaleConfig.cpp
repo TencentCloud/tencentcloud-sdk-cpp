@@ -22,6 +22,7 @@ using namespace std;
 
 HostAutoScaleConfig::HostAutoScaleConfig() :
     m_switchHasBeenSet(false),
+    m_modeHasBeenSet(false),
     m_protectTypeHasBeenSet(false),
     m_assetRangeHasBeenSet(false),
     m_tagIdsHasBeenSet(false)
@@ -41,6 +42,16 @@ CoreInternalOutcome HostAutoScaleConfig::Deserialize(const rapidjson::Value &val
         }
         m_switch = string(value["Switch"].GetString());
         m_switchHasBeenSet = true;
+    }
+
+    if (value.HasMember("Mode") && !value["Mode"].IsNull())
+    {
+        if (!value["Mode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `HostAutoScaleConfig.Mode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_mode = string(value["Mode"].GetString());
+        m_modeHasBeenSet = true;
     }
 
     if (value.HasMember("ProtectType") && !value["ProtectType"].IsNull())
@@ -91,6 +102,14 @@ void HostAutoScaleConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         value.AddMember(iKey, rapidjson::Value(m_switch.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_modeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Mode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_mode.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_protectTypeHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -137,6 +156,22 @@ void HostAutoScaleConfig::SetSwitch(const string& _switch)
 bool HostAutoScaleConfig::SwitchHasBeenSet() const
 {
     return m_switchHasBeenSet;
+}
+
+string HostAutoScaleConfig::GetMode() const
+{
+    return m_mode;
+}
+
+void HostAutoScaleConfig::SetMode(const string& _mode)
+{
+    m_mode = _mode;
+    m_modeHasBeenSet = true;
+}
+
+bool HostAutoScaleConfig::ModeHasBeenSet() const
+{
+    return m_modeHasBeenSet;
 }
 
 string HostAutoScaleConfig::GetProtectType() const

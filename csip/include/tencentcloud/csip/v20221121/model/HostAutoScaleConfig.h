@@ -68,6 +68,27 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
+                     * 获取<p>主机自动扩容模式</p><p>枚举值：</p><ul><li>AUTO_REPURCHASE： 预付费自动加购</li><li>POSTPAY_ELASTIC： 后付费弹性</li></ul>
+                     * @return Mode <p>主机自动扩容模式</p><p>枚举值：</p><ul><li>AUTO_REPURCHASE： 预付费自动加购</li><li>POSTPAY_ELASTIC： 后付费弹性</li></ul>
+                     * 
+                     */
+                    std::string GetMode() const;
+
+                    /**
+                     * 设置<p>主机自动扩容模式</p><p>枚举值：</p><ul><li>AUTO_REPURCHASE： 预付费自动加购</li><li>POSTPAY_ELASTIC： 后付费弹性</li></ul>
+                     * @param _mode <p>主机自动扩容模式</p><p>枚举值：</p><ul><li>AUTO_REPURCHASE： 预付费自动加购</li><li>POSTPAY_ELASTIC： 后付费弹性</li></ul>
+                     * 
+                     */
+                    void SetMode(const std::string& _mode);
+
+                    /**
+                     * 判断参数 Mode 是否已赋值
+                     * @return Mode 是否已赋值
+                     * 
+                     */
+                    bool ModeHasBeenSet() const;
+
+                    /**
                      * 获取<p>扩容版本<br>枚举值：<br>PRO：专业版<br>ULTIMATE：旗舰版<br>补充说明：不传则不修改</p>
                      * @return ProtectType <p>扩容版本<br>枚举值：<br>PRO：专业版<br>ULTIMATE：旗舰版<br>补充说明：不传则不修改</p>
                      * 
@@ -137,6 +158,12 @@ namespace TencentCloud
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
+
+                    /**
+                     * <p>主机自动扩容模式</p><p>枚举值：</p><ul><li>AUTO_REPURCHASE： 预付费自动加购</li><li>POSTPAY_ELASTIC： 后付费弹性</li></ul>
+                     */
+                    std::string m_mode;
+                    bool m_modeHasBeenSet;
 
                     /**
                      * <p>扩容版本<br>枚举值：<br>PRO：专业版<br>ULTIMATE：旗舰版<br>补充说明：不传则不修改</p>

@@ -105,6 +105,27 @@ namespace TencentCloud
                      */
                     bool ProtectModeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>支持半同步自定义降级</p>
+                     * @return SemiSyncAutoDegrade <p>支持半同步自定义降级</p>
+                     * 
+                     */
+                    bool GetSemiSyncAutoDegrade() const;
+
+                    /**
+                     * 设置<p>支持半同步自定义降级</p>
+                     * @param _semiSyncAutoDegrade <p>支持半同步自定义降级</p>
+                     * 
+                     */
+                    void SetSemiSyncAutoDegrade(const bool& _semiSyncAutoDegrade);
+
+                    /**
+                     * 判断参数 SemiSyncAutoDegrade 是否已赋值
+                     * @return SemiSyncAutoDegrade 是否已赋值
+                     * 
+                     */
+                    bool SemiSyncAutoDegradeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -124,6 +145,12 @@ namespace TencentCloud
                      */
                     int64_t m_protectMode;
                     bool m_protectModeHasBeenSet;
+
+                    /**
+                     * <p>支持半同步自定义降级</p>
+                     */
+                    bool m_semiSyncAutoDegrade;
+                    bool m_semiSyncAutoDegradeHasBeenSet;
 
                 };
             }

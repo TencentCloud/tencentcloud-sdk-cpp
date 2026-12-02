@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取存储桶
+                     * 获取<p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Bucket 存储桶
+                     * @return Bucket <p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetBucket() const;
 
                     /**
-                     * 设置存储桶
+                     * 设置<p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _bucket 存储桶
+                     * @param _bucket <p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool BucketHasBeenSet() const;
 
                     /**
-                     * 获取所在地域
+                     * 获取<p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Region 所在地域
+                     * @return Region <p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置所在地域
+                     * 设置<p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _region 所在地域
+                     * @param _region <p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取路径列表，目前只支持单个
+                     * 获取<p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Paths 路径列表，目前只支持单个
+                     * @return Paths <p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<std::string> GetPaths() const;
 
                     /**
-                     * 设置路径列表，目前只支持单个
+                     * 设置<p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _paths 路径列表，目前只支持单个
+                     * @param _paths <p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -121,28 +121,55 @@ namespace TencentCloud
                      */
                     bool PathsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+                     * @return MountParams <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+                     * 
+                     */
+                    std::string GetMountParams() const;
+
+                    /**
+                     * 设置<p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+                     * @param _mountParams <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+                     * 
+                     */
+                    void SetMountParams(const std::string& _mountParams);
+
+                    /**
+                     * 判断参数 MountParams 是否已赋值
+                     * @return MountParams 是否已赋值
+                     * 
+                     */
+                    bool MountParamsHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 存储桶
+                     * <p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_bucket;
                     bool m_bucketHasBeenSet;
 
                     /**
-                     * 所在地域
+                     * <p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * 路径列表，目前只支持单个
+                     * <p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<std::string> m_paths;
                     bool m_pathsHasBeenSet;
+
+                    /**
+                     * <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+                     */
+                    std::string m_mountParams;
+                    bool m_mountParamsHasBeenSet;
 
                 };
             }

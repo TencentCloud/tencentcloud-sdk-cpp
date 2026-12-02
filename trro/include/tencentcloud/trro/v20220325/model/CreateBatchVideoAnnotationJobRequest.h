@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool InputStorageHasBeenSet() const;
 
                     /**
-                     * 获取<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
-                     * @return AnnotationType <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+                     * 获取<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
+                     * @return AnnotationType <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
                      * 
                      */
                     int64_t GetAnnotationType() const;
 
                     /**
-                     * 设置<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
-                     * @param _annotationType <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+                     * 设置<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
+                     * @param _annotationType <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
                      * 
                      */
                     void SetAnnotationType(const int64_t& _annotationType);
@@ -204,7 +204,7 @@ namespace TencentCloud
                     bool m_inputStorageHasBeenSet;
 
                     /**
-                     * <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+                     * <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
                      */
                     int64_t m_annotationType;
                     bool m_annotationTypeHasBeenSet;

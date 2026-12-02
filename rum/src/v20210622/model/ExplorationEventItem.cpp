@@ -32,6 +32,7 @@ ExplorationEventItem::ExplorationEventItem() :
     m_deviceIdHasBeenSet(false),
     m_pageUrlHasBeenSet(false),
     m_normalizedPageUrlHasBeenSet(false),
+    m_referrerHasBeenSet(false),
     m_pageTitleHasBeenSet(false),
     m_platformHasBeenSet(false),
     m_appVersionHasBeenSet(false),
@@ -171,6 +172,16 @@ CoreInternalOutcome ExplorationEventItem::Deserialize(const rapidjson::Value &va
         }
         m_normalizedPageUrl = string(value["NormalizedPageUrl"].GetString());
         m_normalizedPageUrlHasBeenSet = true;
+    }
+
+    if (value.HasMember("Referrer") && !value["Referrer"].IsNull())
+    {
+        if (!value["Referrer"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ExplorationEventItem.Referrer` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_referrer = string(value["Referrer"].GetString());
+        m_referrerHasBeenSet = true;
     }
 
     if (value.HasMember("PageTitle") && !value["PageTitle"].IsNull())
@@ -536,6 +547,14 @@ void ExplorationEventItem::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "NormalizedPageUrl";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_normalizedPageUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_referrerHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Referrer";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_referrer.c_str(), allocator).Move(), allocator);
     }
 
     if (m_pageTitleHasBeenSet)
@@ -927,6 +946,22 @@ void ExplorationEventItem::SetNormalizedPageUrl(const string& _normalizedPageUrl
 bool ExplorationEventItem::NormalizedPageUrlHasBeenSet() const
 {
     return m_normalizedPageUrlHasBeenSet;
+}
+
+string ExplorationEventItem::GetReferrer() const
+{
+    return m_referrer;
+}
+
+void ExplorationEventItem::SetReferrer(const string& _referrer)
+{
+    m_referrer = _referrer;
+    m_referrerHasBeenSet = true;
+}
+
+bool ExplorationEventItem::ReferrerHasBeenSet() const
+{
+    return m_referrerHasBeenSet;
 }
 
 string ExplorationEventItem::GetPageTitle() const

@@ -48,7 +48,8 @@ BruteAttackInfo::BruteAttackInfo() :
     m_dataFromHasBeenSet(false),
     m_attackStatusDescHasBeenSet(false),
     m_banExpiredTimeHasBeenSet(false),
-    m_iPAnalyseHasBeenSet(false)
+    m_iPAnalyseHasBeenSet(false),
+    m_machineTypeHasBeenSet(false)
 {
 }
 
@@ -351,6 +352,16 @@ CoreInternalOutcome BruteAttackInfo::Deserialize(const rapidjson::Value &value)
         m_iPAnalyseHasBeenSet = true;
     }
 
+    if (value.HasMember("MachineType") && !value["MachineType"].IsNull())
+    {
+        if (!value["MachineType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `BruteAttackInfo.MachineType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_machineType = string(value["MachineType"].GetString());
+        m_machineTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -582,6 +593,14 @@ void BruteAttackInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_iPAnalyse.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_machineTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MachineType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_machineType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1033,5 +1052,21 @@ void BruteAttackInfo::SetIPAnalyse(const IPAnalyse& _iPAnalyse)
 bool BruteAttackInfo::IPAnalyseHasBeenSet() const
 {
     return m_iPAnalyseHasBeenSet;
+}
+
+string BruteAttackInfo::GetMachineType() const
+{
+    return m_machineType;
+}
+
+void BruteAttackInfo::SetMachineType(const string& _machineType)
+{
+    m_machineType = _machineType;
+    m_machineTypeHasBeenSet = true;
+}
+
+bool BruteAttackInfo::MachineTypeHasBeenSet() const
+{
+    return m_machineTypeHasBeenSet;
 }
 

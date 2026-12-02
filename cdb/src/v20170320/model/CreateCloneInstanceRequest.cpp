@@ -52,7 +52,8 @@ CreateCloneInstanceRequest::CreateCloneInstanceRequest() :
     m_masterZoneHasBeenSet(false),
     m_zoneHasBeenSet(false),
     m_fourthZoneHasBeenSet(false),
-    m_useLatestMinorVersionHasBeenSet(false)
+    m_useLatestMinorVersionHasBeenSet(false),
+    m_semiSyncAutoDegradeHasBeenSet(false)
 {
 }
 
@@ -314,6 +315,14 @@ string CreateCloneInstanceRequest::ToJsonString() const
         string key = "UseLatestMinorVersion";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_useLatestMinorVersion, allocator);
+    }
+
+    if (m_semiSyncAutoDegradeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SemiSyncAutoDegrade";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_semiSyncAutoDegrade, allocator);
     }
 
 
@@ -802,6 +811,22 @@ void CreateCloneInstanceRequest::SetUseLatestMinorVersion(const int64_t& _useLat
 bool CreateCloneInstanceRequest::UseLatestMinorVersionHasBeenSet() const
 {
     return m_useLatestMinorVersionHasBeenSet;
+}
+
+bool CreateCloneInstanceRequest::GetSemiSyncAutoDegrade() const
+{
+    return m_semiSyncAutoDegrade;
+}
+
+void CreateCloneInstanceRequest::SetSemiSyncAutoDegrade(const bool& _semiSyncAutoDegrade)
+{
+    m_semiSyncAutoDegrade = _semiSyncAutoDegrade;
+    m_semiSyncAutoDegradeHasBeenSet = true;
+}
+
+bool CreateCloneInstanceRequest::SemiSyncAutoDegradeHasBeenSet() const
+{
+    return m_semiSyncAutoDegradeHasBeenSet;
 }
 
 

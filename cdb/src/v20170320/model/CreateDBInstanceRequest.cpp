@@ -67,7 +67,8 @@ CreateDBInstanceRequest::CreateDBInstanceRequest() :
     m_diskEncryptionHasBeenSet(false),
     m_destroyProtectHasBeenSet(false),
     m_fourthZoneHasBeenSet(false),
-    m_autoStrategyHasBeenSet(false)
+    m_autoStrategyHasBeenSet(false),
+    m_semiSyncAutoDegradeHasBeenSet(false)
 {
 }
 
@@ -473,6 +474,14 @@ string CreateDBInstanceRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_autoStrategy.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_semiSyncAutoDegradeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SemiSyncAutoDegrade";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_semiSyncAutoDegrade, allocator);
     }
 
 
@@ -1201,6 +1210,22 @@ void CreateDBInstanceRequest::SetAutoStrategy(const AutoStrategy& _autoStrategy)
 bool CreateDBInstanceRequest::AutoStrategyHasBeenSet() const
 {
     return m_autoStrategyHasBeenSet;
+}
+
+bool CreateDBInstanceRequest::GetSemiSyncAutoDegrade() const
+{
+    return m_semiSyncAutoDegrade;
+}
+
+void CreateDBInstanceRequest::SetSemiSyncAutoDegrade(const bool& _semiSyncAutoDegrade)
+{
+    m_semiSyncAutoDegrade = _semiSyncAutoDegrade;
+    m_semiSyncAutoDegradeHasBeenSet = true;
+}
+
+bool CreateDBInstanceRequest::SemiSyncAutoDegradeHasBeenSet() const
+{
+    return m_semiSyncAutoDegradeHasBeenSet;
 }
 
 

@@ -29,7 +29,8 @@ CreateSubdomainValidateTXTValueResponse::CreateSubdomainValidateTXTValueResponse
     m_recordTypeHasBeenSet(false),
     m_valueHasBeenSet(false),
     m_parentDomainHasBeenSet(false),
-    m_subDomainHasBeenSet(false)
+    m_subDomainHasBeenSet(false),
+    m_expireTimeHasBeenSet(false)
 {
 }
 
@@ -127,6 +128,16 @@ CoreInternalOutcome CreateSubdomainValidateTXTValueResponse::Deserialize(const s
         m_subDomainHasBeenSet = true;
     }
 
+    if (rsp.HasMember("ExpireTime") && !rsp["ExpireTime"].IsNull())
+    {
+        if (!rsp["ExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expireTime = string(rsp["ExpireTime"].GetString());
+        m_expireTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -183,6 +194,14 @@ string CreateSubdomainValidateTXTValueResponse::ToJsonString() const
         string key = "SubDomain";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_subDomain.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_expireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expireTime.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -255,6 +274,16 @@ string CreateSubdomainValidateTXTValueResponse::GetSubDomain() const
 bool CreateSubdomainValidateTXTValueResponse::SubDomainHasBeenSet() const
 {
     return m_subDomainHasBeenSet;
+}
+
+string CreateSubdomainValidateTXTValueResponse::GetExpireTime() const
+{
+    return m_expireTime;
+}
+
+bool CreateSubdomainValidateTXTValueResponse::ExpireTimeHasBeenSet() const
+{
+    return m_expireTimeHasBeenSet;
 }
 
 

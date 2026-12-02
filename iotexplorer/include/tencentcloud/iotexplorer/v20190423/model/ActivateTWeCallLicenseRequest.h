@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取TWecall类型：0-体验套餐；1-基础版；3-高级版；
-                     * @return PkgType TWecall类型：0-体验套餐；1-基础版；3-高级版；
+                     * 获取<p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
+                     * @return PkgType <p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
                      * 
                      */
                     int64_t GetPkgType() const;
 
                     /**
-                     * 设置TWecall类型：0-体验套餐；1-基础版；3-高级版；
-                     * @param _pkgType TWecall类型：0-体验套餐；1-基础版；3-高级版；
+                     * 设置<p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
+                     * @param _pkgType <p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
                      * 
                      */
                     void SetPkgType(const int64_t& _pkgType);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool PkgTypeHasBeenSet() const;
 
                     /**
-                     * 获取参数已弃用，不用传参
-                     * @return MiniProgramAppId 参数已弃用，不用传参
+                     * 获取<p>参数已弃用，不用传参</p>
+                     * @return MiniProgramAppId <p>参数已弃用，不用传参</p>
                      * @deprecated
                      */
                     std::string GetMiniProgramAppId() const;
 
                     /**
-                     * 设置参数已弃用，不用传参
-                     * @param _miniProgramAppId 参数已弃用，不用传参
+                     * 设置<p>参数已弃用，不用传参</p>
+                     * @param _miniProgramAppId <p>参数已弃用，不用传参</p>
                      * @deprecated
                      */
                     void SetMiniProgramAppId(const std::string& _miniProgramAppId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool MiniProgramAppIdHasBeenSet() const;
 
                     /**
-                     * 获取设备列表
-                     * @return DeviceList 设备列表
+                     * 获取<p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
+                     * @return DeviceList <p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
                      * 
                      */
                     std::vector<TWeCallInfo> GetDeviceList() const;
 
                     /**
-                     * 设置设备列表
-                     * @param _deviceList 设备列表
+                     * 设置<p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
+                     * @param _deviceList <p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
                      * 
                      */
                     void SetDeviceList(const std::vector<TWeCallInfo>& _deviceList);
@@ -109,19 +109,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * TWecall类型：0-体验套餐；1-基础版；3-高级版；
+                     * <p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
                      */
                     int64_t m_pkgType;
                     bool m_pkgTypeHasBeenSet;
 
                     /**
-                     * 参数已弃用，不用传参
+                     * <p>参数已弃用，不用传参</p>
                      */
                     std::string m_miniProgramAppId;
                     bool m_miniProgramAppIdHasBeenSet;
 
                     /**
-                     * 设备列表
+                     * <p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
                      */
                     std::vector<TWeCallInfo> m_deviceList;
                     bool m_deviceListHasBeenSet;

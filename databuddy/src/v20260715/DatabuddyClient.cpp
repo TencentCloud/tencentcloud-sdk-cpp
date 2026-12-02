@@ -1640,6 +1640,56 @@ DatabuddyClient::DeleteSchemaOutcomeCallable DatabuddyClient::DeleteSchemaCallab
     return prom->get_future();
 }
 
+DatabuddyClient::DeleteSemanticModelOutcome DatabuddyClient::DeleteSemanticModel(const DeleteSemanticModelRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteSemanticModel");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteSemanticModelResponse rsp = DeleteSemanticModelResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteSemanticModelOutcome(rsp);
+        else
+            return DeleteSemanticModelOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteSemanticModelOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DeleteSemanticModelAsync(const DeleteSemanticModelRequest& request, const DeleteSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteSemanticModelRequest&;
+    using Resp = DeleteSemanticModelResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteSemanticModel", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DeleteSemanticModelOutcomeCallable DatabuddyClient::DeleteSemanticModelCallable(const DeleteSemanticModelRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteSemanticModelOutcome>>();
+    DeleteSemanticModelAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DeleteSemanticModelRequest&,
+        DeleteSemanticModelOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::DeleteTableOutcome DatabuddyClient::DeleteTable(const DeleteTableRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteTable");
@@ -1982,6 +2032,156 @@ DatabuddyClient::DeleteWorkspaceRoleOutcomeCallable DatabuddyClient::DeleteWorks
         const DatabuddyClient*,
         const DeleteWorkspaceRoleRequest&,
         DeleteWorkspaceRoleOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::DisableSemanticModelOutcome DatabuddyClient::DisableSemanticModel(const DisableSemanticModelRequest &request)
+{
+    auto outcome = MakeRequest(request, "DisableSemanticModel");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DisableSemanticModelResponse rsp = DisableSemanticModelResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DisableSemanticModelOutcome(rsp);
+        else
+            return DisableSemanticModelOutcome(o.GetError());
+    }
+    else
+    {
+        return DisableSemanticModelOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::DisableSemanticModelAsync(const DisableSemanticModelRequest& request, const DisableSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DisableSemanticModelRequest&;
+    using Resp = DisableSemanticModelResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DisableSemanticModel", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::DisableSemanticModelOutcomeCallable DatabuddyClient::DisableSemanticModelCallable(const DisableSemanticModelRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DisableSemanticModelOutcome>>();
+    DisableSemanticModelAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const DisableSemanticModelRequest&,
+        DisableSemanticModelOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::EnableSemanticModelOutcome DatabuddyClient::EnableSemanticModel(const EnableSemanticModelRequest &request)
+{
+    auto outcome = MakeRequest(request, "EnableSemanticModel");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        EnableSemanticModelResponse rsp = EnableSemanticModelResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return EnableSemanticModelOutcome(rsp);
+        else
+            return EnableSemanticModelOutcome(o.GetError());
+    }
+    else
+    {
+        return EnableSemanticModelOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::EnableSemanticModelAsync(const EnableSemanticModelRequest& request, const EnableSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const EnableSemanticModelRequest&;
+    using Resp = EnableSemanticModelResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "EnableSemanticModel", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::EnableSemanticModelOutcomeCallable DatabuddyClient::EnableSemanticModelCallable(const EnableSemanticModelRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<EnableSemanticModelOutcome>>();
+    EnableSemanticModelAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const EnableSemanticModelRequest&,
+        EnableSemanticModelOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ExportSemanticModelOutcome DatabuddyClient::ExportSemanticModel(const ExportSemanticModelRequest &request)
+{
+    auto outcome = MakeRequest(request, "ExportSemanticModel");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ExportSemanticModelResponse rsp = ExportSemanticModelResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ExportSemanticModelOutcome(rsp);
+        else
+            return ExportSemanticModelOutcome(o.GetError());
+    }
+    else
+    {
+        return ExportSemanticModelOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ExportSemanticModelAsync(const ExportSemanticModelRequest& request, const ExportSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ExportSemanticModelRequest&;
+    using Resp = ExportSemanticModelResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ExportSemanticModel", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ExportSemanticModelOutcomeCallable DatabuddyClient::ExportSemanticModelCallable(const ExportSemanticModelRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ExportSemanticModelOutcome>>();
+    ExportSemanticModelAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ExportSemanticModelRequest&,
+        ExportSemanticModelOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2582,6 +2782,56 @@ DatabuddyClient::GetSchemaOutcomeCallable DatabuddyClient::GetSchemaCallable(con
         const DatabuddyClient*,
         const GetSchemaRequest&,
         GetSchemaOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::GetSemanticModelOutcome DatabuddyClient::GetSemanticModel(const GetSemanticModelRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetSemanticModel");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetSemanticModelResponse rsp = GetSemanticModelResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetSemanticModelOutcome(rsp);
+        else
+            return GetSemanticModelOutcome(o.GetError());
+    }
+    else
+    {
+        return GetSemanticModelOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetSemanticModelAsync(const GetSemanticModelRequest& request, const GetSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetSemanticModelRequest&;
+    using Resp = GetSemanticModelResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetSemanticModel", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetSemanticModelOutcomeCallable DatabuddyClient::GetSemanticModelCallable(const GetSemanticModelRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetSemanticModelOutcome>>();
+    GetSemanticModelAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetSemanticModelRequest&,
+        GetSemanticModelOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4232,6 +4482,56 @@ DatabuddyClient::ListSchemasOutcomeCallable DatabuddyClient::ListSchemasCallable
         const DatabuddyClient*,
         const ListSchemasRequest&,
         ListSchemasOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::ListSemanticModelsOutcome DatabuddyClient::ListSemanticModels(const ListSemanticModelsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListSemanticModels");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListSemanticModelsResponse rsp = ListSemanticModelsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListSemanticModelsOutcome(rsp);
+        else
+            return ListSemanticModelsOutcome(o.GetError());
+    }
+    else
+    {
+        return ListSemanticModelsOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListSemanticModelsAsync(const ListSemanticModelsRequest& request, const ListSemanticModelsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListSemanticModelsRequest&;
+    using Resp = ListSemanticModelsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListSemanticModels", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListSemanticModelsOutcomeCallable DatabuddyClient::ListSemanticModelsCallable(const ListSemanticModelsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListSemanticModelsOutcome>>();
+    ListSemanticModelsAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListSemanticModelsRequest&,
+        ListSemanticModelsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

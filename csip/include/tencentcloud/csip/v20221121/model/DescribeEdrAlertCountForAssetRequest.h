@@ -106,6 +106,27 @@ namespace TencentCloud
                      */
                     bool FiltersHasBeenSet() const;
 
+                    /**
+                     * 获取<p>返回内容模式，可选，不传等价于 FULL</p><p>枚举值：</p><ul><li>FULL： 返回 TotalCount 与四个大类计数，全局模式另含 InstancesCount</li><li>TOTAL_ONLY： 只有 InstanceId 与 TotalCount 有值，其余计数字段恒为 0</li></ul>
+                     * @return ResponseMode <p>返回内容模式，可选，不传等价于 FULL</p><p>枚举值：</p><ul><li>FULL： 返回 TotalCount 与四个大类计数，全局模式另含 InstancesCount</li><li>TOTAL_ONLY： 只有 InstanceId 与 TotalCount 有值，其余计数字段恒为 0</li></ul>
+                     * 
+                     */
+                    std::string GetResponseMode() const;
+
+                    /**
+                     * 设置<p>返回内容模式，可选，不传等价于 FULL</p><p>枚举值：</p><ul><li>FULL： 返回 TotalCount 与四个大类计数，全局模式另含 InstancesCount</li><li>TOTAL_ONLY： 只有 InstanceId 与 TotalCount 有值，其余计数字段恒为 0</li></ul>
+                     * @param _responseMode <p>返回内容模式，可选，不传等价于 FULL</p><p>枚举值：</p><ul><li>FULL： 返回 TotalCount 与四个大类计数，全局模式另含 InstancesCount</li><li>TOTAL_ONLY： 只有 InstanceId 与 TotalCount 有值，其余计数字段恒为 0</li></ul>
+                     * 
+                     */
+                    void SetResponseMode(const std::string& _responseMode);
+
+                    /**
+                     * 判断参数 ResponseMode 是否已赋值
+                     * @return ResponseMode 是否已赋值
+                     * 
+                     */
+                    bool ResponseModeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -125,6 +146,12 @@ namespace TencentCloud
                      */
                     std::vector<EDRFilters> m_filters;
                     bool m_filtersHasBeenSet;
+
+                    /**
+                     * <p>返回内容模式，可选，不传等价于 FULL</p><p>枚举值：</p><ul><li>FULL： 返回 TotalCount 与四个大类计数，全局模式另含 InstancesCount</li><li>TOTAL_ONLY： 只有 InstanceId 与 TotalCount 有值，其余计数字段恒为 0</li></ul>
+                     */
+                    std::string m_responseMode;
+                    bool m_responseModeHasBeenSet;
 
                 };
             }

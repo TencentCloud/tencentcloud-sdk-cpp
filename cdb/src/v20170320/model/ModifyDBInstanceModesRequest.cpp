@@ -25,7 +25,8 @@ using namespace std;
 ModifyDBInstanceModesRequest::ModifyDBInstanceModesRequest() :
     m_instanceIdHasBeenSet(false),
     m_modeHasBeenSet(false),
-    m_protectModeHasBeenSet(false)
+    m_protectModeHasBeenSet(false),
+    m_semiSyncAutoDegradeHasBeenSet(false)
 {
 }
 
@@ -58,6 +59,14 @@ string ModifyDBInstanceModesRequest::ToJsonString() const
         string key = "ProtectMode";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_protectMode, allocator);
+    }
+
+    if (m_semiSyncAutoDegradeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SemiSyncAutoDegrade";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_semiSyncAutoDegrade, allocator);
     }
 
 
@@ -114,6 +123,22 @@ void ModifyDBInstanceModesRequest::SetProtectMode(const int64_t& _protectMode)
 bool ModifyDBInstanceModesRequest::ProtectModeHasBeenSet() const
 {
     return m_protectModeHasBeenSet;
+}
+
+bool ModifyDBInstanceModesRequest::GetSemiSyncAutoDegrade() const
+{
+    return m_semiSyncAutoDegrade;
+}
+
+void ModifyDBInstanceModesRequest::SetSemiSyncAutoDegrade(const bool& _semiSyncAutoDegrade)
+{
+    m_semiSyncAutoDegrade = _semiSyncAutoDegrade;
+    m_semiSyncAutoDegradeHasBeenSet = true;
+}
+
+bool ModifyDBInstanceModesRequest::SemiSyncAutoDegradeHasBeenSet() const
+{
+    return m_semiSyncAutoDegradeHasBeenSet;
 }
 
 

@@ -44,6 +44,7 @@
 #include <tencentcloud/waf/v20180125/model/BotMonitorPkg.h>
 #include <tencentcloud/waf/v20180125/model/DedicatedIPPkg.h>
 #include <tencentcloud/waf/v20180125/model/TagInfo.h>
+#include <tencentcloud/waf/v20180125/model/RCEExtendPkg.h>
 
 
 namespace TencentCloud
@@ -1389,6 +1390,27 @@ namespace TencentCloud
                      */
                     bool TagInfosHasBeenSet() const;
 
+                    /**
+                     * 获取<p>RCE QPS扩展包</p>
+                     * @return RCEExtendPkg <p>RCE QPS扩展包</p>
+                     * 
+                     */
+                    RCEExtendPkg GetRCEExtendPkg() const;
+
+                    /**
+                     * 设置<p>RCE QPS扩展包</p>
+                     * @param _rCEExtendPkg <p>RCE QPS扩展包</p>
+                     * 
+                     */
+                    void SetRCEExtendPkg(const RCEExtendPkg& _rCEExtendPkg);
+
+                    /**
+                     * 判断参数 RCEExtendPkg 是否已赋值
+                     * @return RCEExtendPkg 是否已赋值
+                     * 
+                     */
+                    bool RCEExtendPkgHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1768,6 +1790,12 @@ namespace TencentCloud
                      */
                     std::vector<TagInfo> m_tagInfos;
                     bool m_tagInfosHasBeenSet;
+
+                    /**
+                     * <p>RCE QPS扩展包</p>
+                     */
+                    RCEExtendPkg m_rCEExtendPkg;
+                    bool m_rCEExtendPkgHasBeenSet;
 
                 };
             }

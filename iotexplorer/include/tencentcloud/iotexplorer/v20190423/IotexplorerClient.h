@@ -1341,7 +1341,7 @@ namespace TencentCloud
 
 
                 /**
-                 *激活
+                 *激活微信通话(TWeCall)一个或多个激活码，设备呼叫微信小程序前，必须先激活后才具备拨打微信小程序的权限。
                  * @param req ActivateTWeCallLicenseRequest
                  * @return ActivateTWeCallLicenseOutcome
                  */

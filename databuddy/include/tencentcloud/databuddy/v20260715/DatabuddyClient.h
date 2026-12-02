@@ -87,6 +87,8 @@
 #include <tencentcloud/databuddy/v20260715/model/DeleteScheduledTaskResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteSchemaRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteSchemaResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteSemanticModelRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DeleteSemanticModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteTableRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteTableResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteTagsRequest.h>
@@ -101,6 +103,12 @@
 #include <tencentcloud/databuddy/v20260715/model/DeleteWorkspaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteWorkspaceRoleRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/DeleteWorkspaceRoleResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/DisableSemanticModelRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/DisableSemanticModelResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/EnableSemanticModelRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/EnableSemanticModelResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ExportSemanticModelRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ExportSemanticModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetAnalysisSpaceRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetAnalysisSpaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetAssetTagsRequest.h>
@@ -125,6 +133,8 @@
 #include <tencentcloud/databuddy/v20260715/model/GetQueryRunResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSchemaRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSchemaResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetSemanticModelRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetSemanticModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSessionStatusRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetSessionStatusResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetTableRequest.h>
@@ -191,6 +201,8 @@
 #include <tencentcloud/databuddy/v20260715/model/ListSchemaNamesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListSchemasRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListSchemasResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListSemanticModelsRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListSemanticModelsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListTableNamesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListTableNamesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListTablesRequest.h>
@@ -405,6 +417,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteSchemaResponse> DeleteSchemaOutcome;
                 typedef std::future<DeleteSchemaOutcome> DeleteSchemaOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteSchemaRequest&, DeleteSchemaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSchemaAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteSemanticModelResponse> DeleteSemanticModelOutcome;
+                typedef std::future<DeleteSemanticModelOutcome> DeleteSemanticModelOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DeleteSemanticModelRequest&, DeleteSemanticModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSemanticModelAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteTableResponse> DeleteTableOutcome;
                 typedef std::future<DeleteTableOutcome> DeleteTableOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteTableRequest&, DeleteTableOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteTableAsyncHandler;
@@ -426,6 +441,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteWorkspaceRoleResponse> DeleteWorkspaceRoleOutcome;
                 typedef std::future<DeleteWorkspaceRoleOutcome> DeleteWorkspaceRoleOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::DeleteWorkspaceRoleRequest&, DeleteWorkspaceRoleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteWorkspaceRoleAsyncHandler;
+                typedef Outcome<Core::Error, Model::DisableSemanticModelResponse> DisableSemanticModelOutcome;
+                typedef std::future<DisableSemanticModelOutcome> DisableSemanticModelOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::DisableSemanticModelRequest&, DisableSemanticModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DisableSemanticModelAsyncHandler;
+                typedef Outcome<Core::Error, Model::EnableSemanticModelResponse> EnableSemanticModelOutcome;
+                typedef std::future<EnableSemanticModelOutcome> EnableSemanticModelOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::EnableSemanticModelRequest&, EnableSemanticModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> EnableSemanticModelAsyncHandler;
+                typedef Outcome<Core::Error, Model::ExportSemanticModelResponse> ExportSemanticModelOutcome;
+                typedef std::future<ExportSemanticModelOutcome> ExportSemanticModelOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ExportSemanticModelRequest&, ExportSemanticModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ExportSemanticModelAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetAnalysisSpaceResponse> GetAnalysisSpaceOutcome;
                 typedef std::future<GetAnalysisSpaceOutcome> GetAnalysisSpaceOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetAnalysisSpaceRequest&, GetAnalysisSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetAnalysisSpaceAsyncHandler;
@@ -462,6 +486,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::GetSchemaResponse> GetSchemaOutcome;
                 typedef std::future<GetSchemaOutcome> GetSchemaOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetSchemaRequest&, GetSchemaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetSchemaAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetSemanticModelResponse> GetSemanticModelOutcome;
+                typedef std::future<GetSemanticModelOutcome> GetSemanticModelOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetSemanticModelRequest&, GetSemanticModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetSemanticModelAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetSessionStatusResponse> GetSessionStatusOutcome;
                 typedef std::future<GetSessionStatusOutcome> GetSessionStatusOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetSessionStatusRequest&, GetSessionStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetSessionStatusAsyncHandler;
@@ -561,6 +588,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ListSchemasResponse> ListSchemasOutcome;
                 typedef std::future<ListSchemasOutcome> ListSchemasOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListSchemasRequest&, ListSchemasOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListSchemasAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListSemanticModelsResponse> ListSemanticModelsOutcome;
+                typedef std::future<ListSemanticModelsOutcome> ListSemanticModelsOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListSemanticModelsRequest&, ListSemanticModelsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListSemanticModelsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListTableNamesResponse> ListTableNamesOutcome;
                 typedef std::future<ListTableNamesOutcome> ListTableNamesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListTableNamesRequest&, ListTableNamesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListTableNamesAsyncHandler;
@@ -1037,6 +1067,15 @@ namespace TencentCloud
                 DeleteSchemaOutcomeCallable DeleteSchemaCallable(const Model::DeleteSchemaRequest& request);
 
                 /**
+                 *删除语义实体（YAML格式）
+                 * @param req DeleteSemanticModelRequest
+                 * @return DeleteSemanticModelOutcome
+                 */
+                DeleteSemanticModelOutcome DeleteSemanticModel(const Model::DeleteSemanticModelRequest &request);
+                void DeleteSemanticModelAsync(const Model::DeleteSemanticModelRequest& request, const DeleteSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteSemanticModelOutcomeCallable DeleteSemanticModelCallable(const Model::DeleteSemanticModelRequest& request);
+
+                /**
                  *删除table
                  * @param req DeleteTableRequest
                  * @return DeleteTableOutcome
@@ -1098,6 +1137,33 @@ namespace TencentCloud
                 DeleteWorkspaceRoleOutcome DeleteWorkspaceRole(const Model::DeleteWorkspaceRoleRequest &request);
                 void DeleteWorkspaceRoleAsync(const Model::DeleteWorkspaceRoleRequest& request, const DeleteWorkspaceRoleAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteWorkspaceRoleOutcomeCallable DeleteWorkspaceRoleCallable(const Model::DeleteWorkspaceRoleRequest& request);
+
+                /**
+                 *下线语义实体（YAML格式）
+                 * @param req DisableSemanticModelRequest
+                 * @return DisableSemanticModelOutcome
+                 */
+                DisableSemanticModelOutcome DisableSemanticModel(const Model::DisableSemanticModelRequest &request);
+                void DisableSemanticModelAsync(const Model::DisableSemanticModelRequest& request, const DisableSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DisableSemanticModelOutcomeCallable DisableSemanticModelCallable(const Model::DisableSemanticModelRequest& request);
+
+                /**
+                 *上线语义实体（YAML格式）
+                 * @param req EnableSemanticModelRequest
+                 * @return EnableSemanticModelOutcome
+                 */
+                EnableSemanticModelOutcome EnableSemanticModel(const Model::EnableSemanticModelRequest &request);
+                void EnableSemanticModelAsync(const Model::EnableSemanticModelRequest& request, const EnableSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                EnableSemanticModelOutcomeCallable EnableSemanticModelCallable(const Model::EnableSemanticModelRequest& request);
+
+                /**
+                 *导出语义资产（YAML格式）
+                 * @param req ExportSemanticModelRequest
+                 * @return ExportSemanticModelOutcome
+                 */
+                ExportSemanticModelOutcome ExportSemanticModel(const Model::ExportSemanticModelRequest &request);
+                void ExportSemanticModelAsync(const Model::ExportSemanticModelRequest& request, const ExportSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ExportSemanticModelOutcomeCallable ExportSemanticModelCallable(const Model::ExportSemanticModelRequest& request);
 
                 /**
                  *获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
@@ -1226,6 +1292,15 @@ namespace TencentCloud
                 GetSchemaOutcome GetSchema(const Model::GetSchemaRequest &request);
                 void GetSchemaAsync(const Model::GetSchemaRequest& request, const GetSchemaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 GetSchemaOutcomeCallable GetSchemaCallable(const Model::GetSchemaRequest& request);
+
+                /**
+                 *查询单个语义模型详情
+                 * @param req GetSemanticModelRequest
+                 * @return GetSemanticModelOutcome
+                 */
+                GetSemanticModelOutcome GetSemanticModel(const Model::GetSemanticModelRequest &request);
+                void GetSemanticModelAsync(const Model::GetSemanticModelRequest& request, const GetSemanticModelAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetSemanticModelOutcomeCallable GetSemanticModelCallable(const Model::GetSemanticModelRequest& request);
 
                 /**
                  *查询会话任务运行状态（支持批量）
@@ -1524,6 +1599,15 @@ namespace TencentCloud
                 ListSchemasOutcome ListSchemas(const Model::ListSchemasRequest &request);
                 void ListSchemasAsync(const Model::ListSchemasRequest& request, const ListSchemasAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ListSchemasOutcomeCallable ListSchemasCallable(const Model::ListSchemasRequest& request);
+
+                /**
+                 *查询语义模型列表
+                 * @param req ListSemanticModelsRequest
+                 * @return ListSemanticModelsOutcome
+                 */
+                ListSemanticModelsOutcome ListSemanticModels(const Model::ListSemanticModelsRequest &request);
+                void ListSemanticModelsAsync(const Model::ListSemanticModelsRequest& request, const ListSemanticModelsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListSemanticModelsOutcomeCallable ListSemanticModelsCallable(const Model::ListSemanticModelsRequest& request);
 
                 /**
                  *分页查询数据表名称列表

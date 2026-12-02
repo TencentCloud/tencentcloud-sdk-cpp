@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取开始时间
-                     * @return StartTime 开始时间
+                     * 获取<p>开始时间</p>
+                     * @return StartTime <p>开始时间</p>
                      * 
                      */
                     int64_t GetStartTime() const;
 
                     /**
-                     * 设置开始时间
-                     * @param _startTime 开始时间
+                     * 设置<p>开始时间</p>
+                     * @param _startTime <p>开始时间</p>
                      * 
                      */
                     void SetStartTime(const int64_t& _startTime);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取结束时间
-                     * @return EndTime 结束时间
+                     * 获取<p>结束时间</p>
+                     * @return EndTime <p>结束时间</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置结束时间
-                     * @param _endTime 结束时间
+                     * 设置<p>结束时间</p>
+                     * @param _endTime <p>结束时间</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取检索条件
-                     * @return LookupAttributes 检索条件
+                     * 获取<p>检索条件</p>
+                     * @return LookupAttributes <p>检索条件</p>
                      * 
                      */
                     std::vector<LookupAttribute> GetLookupAttributes() const;
 
                     /**
-                     * 设置检索条件
-                     * @param _lookupAttributes 检索条件
+                     * 设置<p>检索条件</p>
+                     * @param _lookupAttributes <p>检索条件</p>
                      * 
                      */
                     void SetLookupAttributes(const std::vector<LookupAttribute>& _lookupAttributes);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool LookupAttributesHasBeenSet() const;
 
                     /**
-                     * 获取查看更多日志的凭证
-                     * @return NextToken 查看更多日志的凭证
+                     * 获取<p>查看更多日志的凭证</p>
+                     * @return NextToken <p>查看更多日志的凭证</p>
                      * 
                      */
                     std::string GetNextToken() const;
 
                     /**
-                     * 设置查看更多日志的凭证
-                     * @param _nextToken 查看更多日志的凭证
+                     * 设置<p>查看更多日志的凭证</p>
+                     * @param _nextToken <p>查看更多日志的凭证</p>
                      * 
                      */
                     void SetNextToken(const std::string& _nextToken);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool NextTokenHasBeenSet() const;
 
                     /**
-                     * 获取返回日志的最大条数
-                     * @return MaxResults 返回日志的最大条数
+                     * 获取<p>返回日志的最大条数</p>
+                     * @return MaxResults <p>返回日志的最大条数</p>
                      * 
                      */
                     int64_t GetMaxResults() const;
 
                     /**
-                     * 设置返回日志的最大条数
-                     * @param _maxResults 返回日志的最大条数
+                     * 设置<p>返回日志的最大条数</p>
+                     * @param _maxResults <p>返回日志的最大条数</p>
                      * 
                      */
                     void SetMaxResults(const int64_t& _maxResults);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool MaxResultsHasBeenSet() const;
 
                     /**
-                     * 获取操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
-                     * @return Mode 操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+                     * 获取<p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
+                     * @return Mode <p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
                      * 
                      */
                     std::string GetMode() const;
 
                     /**
-                     * 设置操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
-                     * @param _mode 操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+                     * 设置<p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
+                     * @param _mode <p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
                      * 
                      */
                     void SetMode(const std::string& _mode);
@@ -172,37 +172,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 开始时间
+                     * <p>开始时间</p>
                      */
                     int64_t m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * 结束时间
+                     * <p>结束时间</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * 检索条件
+                     * <p>检索条件</p>
                      */
                     std::vector<LookupAttribute> m_lookupAttributes;
                     bool m_lookupAttributesHasBeenSet;
 
                     /**
-                     * 查看更多日志的凭证
+                     * <p>查看更多日志的凭证</p>
                      */
                     std::string m_nextToken;
                     bool m_nextTokenHasBeenSet;
 
                     /**
-                     * 返回日志的最大条数
+                     * <p>返回日志的最大条数</p>
                      */
                     int64_t m_maxResults;
                     bool m_maxResultsHasBeenSet;
 
                     /**
-                     * 操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+                     * <p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
                      */
                     std::string m_mode;
                     bool m_modeHasBeenSet;

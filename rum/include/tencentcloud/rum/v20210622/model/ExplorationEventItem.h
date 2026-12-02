@@ -281,6 +281,31 @@ namespace TencentCloud
                     bool NormalizedPageUrlHasBeenSet() const;
 
                     /**
+                     * 获取<p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return Referrer <p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetReferrer() const;
+
+                    /**
+                     * 设置<p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _referrer <p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetReferrer(const std::string& _referrer);
+
+                    /**
+                     * 判断参数 Referrer 是否已赋值
+                     * @return Referrer 是否已赋值
+                     * 
+                     */
+                    bool ReferrerHasBeenSet() const;
+
+                    /**
                      * 获取<p>页面标题</p>
                      * @return PageTitle <p>页面标题</p>
                      * 
@@ -842,6 +867,13 @@ namespace TencentCloud
                      */
                     std::string m_normalizedPageUrl;
                     bool m_normalizedPageUrlHasBeenSet;
+
+                    /**
+                     * <p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_referrer;
+                    bool m_referrerHasBeenSet;
 
                     /**
                      * <p>页面标题</p>

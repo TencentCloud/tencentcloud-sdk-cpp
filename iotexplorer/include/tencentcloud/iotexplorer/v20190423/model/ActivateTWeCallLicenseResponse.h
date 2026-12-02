@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取设备激活返回数据
-                     * @return DeviceList 设备激活返回数据
+                     * 获取<p>设备激活返回数据</p>
+                     * @return DeviceList <p>设备激活返回数据</p>
                      * @deprecated
                      */
                     std::vector<DeviceActiveResult> GetDeviceList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DeviceListHasBeenSet() const;
 
                     /**
-                     * 获取设备激活失败返回数据
-                     * @return FailureList 设备激活失败返回数据
+                     * 获取<p>设备激活失败返回数据</p>
+                     * @return FailureList <p>设备激活失败返回数据</p>
                      * 
                      */
                     std::vector<DeviceActiveResult> GetFailureList() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool FailureListHasBeenSet() const;
 
                     /**
-                     * 获取设备激活成功返回数据
-                     * @return SuccessList 设备激活成功返回数据
+                     * 获取<p>设备激活成功返回数据</p>
+                     * @return SuccessList <p>设备激活成功返回数据</p>
                      * 
                      */
                     std::vector<DeviceActiveResult> GetSuccessList() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 设备激活返回数据
+                     * <p>设备激活返回数据</p>
                      */
                     std::vector<DeviceActiveResult> m_deviceList;
                     bool m_deviceListHasBeenSet;
 
                     /**
-                     * 设备激活失败返回数据
+                     * <p>设备激活失败返回数据</p>
                      */
                     std::vector<DeviceActiveResult> m_failureList;
                     bool m_failureListHasBeenSet;
 
                     /**
-                     * 设备激活成功返回数据
+                     * <p>设备激活成功返回数据</p>
                      */
                     std::vector<DeviceActiveResult> m_successList;
                     bool m_successListHasBeenSet;

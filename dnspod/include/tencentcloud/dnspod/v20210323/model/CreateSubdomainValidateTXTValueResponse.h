@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>需要添加 TXT 记录的主机记录。</p>
-                     * @return Subdomain <p>需要添加 TXT 记录的主机记录。</p>
+                     * 获取<p>需要添加 TXT 记录的主机记录。</p><p>新增规范参数，建议优先使用SubDomain参数</p>
+                     * @return Subdomain <p>需要添加 TXT 记录的主机记录。</p><p>新增规范参数，建议优先使用SubDomain参数</p>
                      * @deprecated
                      */
                     std::string GetSubdomain() const;
@@ -127,6 +127,20 @@ namespace TencentCloud
                      */
                     bool SubDomainHasBeenSet() const;
 
+                    /**
+                     * 获取<p>TXT 记录到期时间</p><p>参数格式：时间格式：Y-m-d H:i</p>
+                     * @return ExpireTime <p>TXT 记录到期时间</p><p>参数格式：时间格式：Y-m-d H:i</p>
+                     * 
+                     */
+                    std::string GetExpireTime() const;
+
+                    /**
+                     * 判断参数 ExpireTime 是否已赋值
+                     * @return ExpireTime 是否已赋值
+                     * 
+                     */
+                    bool ExpireTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -136,7 +150,7 @@ namespace TencentCloud
                     bool m_domainHasBeenSet;
 
                     /**
-                     * <p>需要添加 TXT 记录的主机记录。</p>
+                     * <p>需要添加 TXT 记录的主机记录。</p><p>新增规范参数，建议优先使用SubDomain参数</p>
                      */
                     std::string m_subdomain;
                     bool m_subdomainHasBeenSet;
@@ -164,6 +178,12 @@ namespace TencentCloud
                      */
                     std::string m_subDomain;
                     bool m_subDomainHasBeenSet;
+
+                    /**
+                     * <p>TXT 记录到期时间</p><p>参数格式：时间格式：Y-m-d H:i</p>
+                     */
+                    std::string m_expireTime;
+                    bool m_expireTimeHasBeenSet;
 
                 };
             }

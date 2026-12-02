@@ -169,6 +169,20 @@ namespace TencentCloud
                      */
                     bool TargetSubVersionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>单点故障时是否自动从半同步降级成异步</p>
+                     * @return SemiSyncAuto <p>单点故障时是否自动从半同步降级成异步</p>
+                     * 
+                     */
+                    bool GetSemiSyncAuto() const;
+
+                    /**
+                     * 判断参数 SemiSyncAuto 是否已赋值
+                     * @return SemiSyncAuto 是否已赋值
+                     * 
+                     */
+                    bool SemiSyncAutoHasBeenSet() const;
+
                 private:
 
                     /**
@@ -224,6 +238,12 @@ namespace TencentCloud
                      */
                     std::string m_targetSubVersion;
                     bool m_targetSubVersionHasBeenSet;
+
+                    /**
+                     * <p>单点故障时是否自动从半同步降级成异步</p>
+                     */
+                    bool m_semiSyncAuto;
+                    bool m_semiSyncAutoHasBeenSet;
 
                 };
             }

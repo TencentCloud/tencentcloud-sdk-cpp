@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取查看更多日志的凭证
-                     * @return NextToken 查看更多日志的凭证
+                     * 获取<p>查看更多日志的凭证</p>
+                     * @return NextToken <p>查看更多日志的凭证</p>
                      * 
                      */
                     std::string GetNextToken() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool NextTokenHasBeenSet() const;
 
                     /**
-                     * 获取日志集合
-                     * @return Events 日志集合
+                     * 获取<p>日志集合</p>
+                     * @return Events <p>日志集合</p>
                      * 
                      */
                     std::vector<Event> GetEvents() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool EventsHasBeenSet() const;
 
                     /**
-                     * 获取日志集合是否结束
-                     * @return ListOver 日志集合是否结束
+                     * 获取<p>日志集合是否结束</p>
+                     * @return ListOver <p>日志集合是否结束</p>
                      * 
                      */
                     bool GetListOver() const;
@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool ListOverHasBeenSet() const;
 
                     /**
-                     * 获取数量
-                     * @return TotalCount 数量
+                     * 获取<p>数量</p>
+                     * @return TotalCount <p>数量</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -103,25 +103,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 查看更多日志的凭证
+                     * <p>查看更多日志的凭证</p>
                      */
                     std::string m_nextToken;
                     bool m_nextTokenHasBeenSet;
 
                     /**
-                     * 日志集合
+                     * <p>日志集合</p>
                      */
                     std::vector<Event> m_events;
                     bool m_eventsHasBeenSet;
 
                     /**
-                     * 日志集合是否结束
+                     * <p>日志集合是否结束</p>
                      */
                     bool m_listOver;
                     bool m_listOverHasBeenSet;
 
                     /**
-                     * 数量
+                     * <p>数量</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

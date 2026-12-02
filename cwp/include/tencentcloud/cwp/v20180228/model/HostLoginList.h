@@ -700,6 +700,27 @@ namespace TencentCloud
                      */
                     bool RecentLoginListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>机器类型</p>
+                     * @return MachineType <p>机器类型</p>
+                     * 
+                     */
+                    std::string GetMachineType() const;
+
+                    /**
+                     * 设置<p>机器类型</p>
+                     * @param _machineType <p>机器类型</p>
+                     * 
+                     */
+                    void SetMachineType(const std::string& _machineType);
+
+                    /**
+                     * 判断参数 MachineType 是否已赋值
+                     * @return MachineType 是否已赋值
+                     * 
+                     */
+                    bool MachineTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -887,6 +908,12 @@ namespace TencentCloud
                      */
                     std::vector<RecentLoginItem> m_recentLoginList;
                     bool m_recentLoginListHasBeenSet;
+
+                    /**
+                     * <p>机器类型</p>
+                     */
+                    std::string m_machineType;
+                    bool m_machineTypeHasBeenSet;
 
                 };
             }

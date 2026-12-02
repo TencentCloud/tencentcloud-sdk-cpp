@@ -23,8 +23,10 @@ using namespace std;
 NodeOverview::NodeOverview() :
     m_clusterIdHasBeenSet(false),
     m_instanceIdHasBeenSet(false),
+    m_privateIpHasBeenSet(false),
     m_zoneHasBeenSet(false),
     m_nodeStateHasBeenSet(false),
+    m_healthStatusHasBeenSet(false),
     m_imageIdHasBeenSet(false),
     m_queueNameHasBeenSet(false),
     m_nodeRoleHasBeenSet(false),
@@ -61,6 +63,16 @@ CoreInternalOutcome NodeOverview::Deserialize(const rapidjson::Value &value)
         m_instanceIdHasBeenSet = true;
     }
 
+    if (value.HasMember("PrivateIp") && !value["PrivateIp"].IsNull())
+    {
+        if (!value["PrivateIp"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeOverview.PrivateIp` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_privateIp = string(value["PrivateIp"].GetString());
+        m_privateIpHasBeenSet = true;
+    }
+
     if (value.HasMember("Zone") && !value["Zone"].IsNull())
     {
         if (!value["Zone"].IsString())
@@ -79,6 +91,16 @@ CoreInternalOutcome NodeOverview::Deserialize(const rapidjson::Value &value)
         }
         m_nodeState = string(value["NodeState"].GetString());
         m_nodeStateHasBeenSet = true;
+    }
+
+    if (value.HasMember("HealthStatus") && !value["HealthStatus"].IsNull())
+    {
+        if (!value["HealthStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeOverview.HealthStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_healthStatus = string(value["HealthStatus"].GetString());
+        m_healthStatusHasBeenSet = true;
     }
 
     if (value.HasMember("ImageId") && !value["ImageId"].IsNull())
@@ -184,6 +206,14 @@ void NodeOverview::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         value.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_privateIpHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrivateIp";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_privateIp.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_zoneHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -198,6 +228,14 @@ void NodeOverview::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         string key = "NodeState";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_nodeState.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_healthStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_healthStatus.c_str(), allocator).Move(), allocator);
     }
 
     if (m_imageIdHasBeenSet)
@@ -299,6 +337,22 @@ bool NodeOverview::InstanceIdHasBeenSet() const
     return m_instanceIdHasBeenSet;
 }
 
+string NodeOverview::GetPrivateIp() const
+{
+    return m_privateIp;
+}
+
+void NodeOverview::SetPrivateIp(const string& _privateIp)
+{
+    m_privateIp = _privateIp;
+    m_privateIpHasBeenSet = true;
+}
+
+bool NodeOverview::PrivateIpHasBeenSet() const
+{
+    return m_privateIpHasBeenSet;
+}
+
 string NodeOverview::GetZone() const
 {
     return m_zone;
@@ -329,6 +383,22 @@ void NodeOverview::SetNodeState(const string& _nodeState)
 bool NodeOverview::NodeStateHasBeenSet() const
 {
     return m_nodeStateHasBeenSet;
+}
+
+string NodeOverview::GetHealthStatus() const
+{
+    return m_healthStatus;
+}
+
+void NodeOverview::SetHealthStatus(const string& _healthStatus)
+{
+    m_healthStatus = _healthStatus;
+    m_healthStatusHasBeenSet = true;
+}
+
+bool NodeOverview::HealthStatusHasBeenSet() const
+{
+    return m_healthStatusHasBeenSet;
 }
 
 string NodeOverview::GetImageId() const

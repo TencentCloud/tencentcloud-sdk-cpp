@@ -29,7 +29,8 @@ QuestionSplitOCRRequest::QuestionSplitOCRRequest() :
     m_pdfPageNumberHasBeenSet(false),
     m_enableImageCropHasBeenSet(false),
     m_enableOnlyDetectBorderHasBeenSet(false),
-    m_useNewModelHasBeenSet(false)
+    m_useNewModelHasBeenSet(false),
+    m_allowCrossColumnHasBeenSet(false)
 {
 }
 
@@ -94,6 +95,14 @@ string QuestionSplitOCRRequest::ToJsonString() const
         string key = "UseNewModel";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_useNewModel, allocator);
+    }
+
+    if (m_allowCrossColumnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AllowCrossColumn";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_allowCrossColumn, allocator);
     }
 
 
@@ -214,6 +223,22 @@ void QuestionSplitOCRRequest::SetUseNewModel(const bool& _useNewModel)
 bool QuestionSplitOCRRequest::UseNewModelHasBeenSet() const
 {
     return m_useNewModelHasBeenSet;
+}
+
+bool QuestionSplitOCRRequest::GetAllowCrossColumn() const
+{
+    return m_allowCrossColumn;
+}
+
+void QuestionSplitOCRRequest::SetAllowCrossColumn(const bool& _allowCrossColumn)
+{
+    m_allowCrossColumn = _allowCrossColumn;
+    m_allowCrossColumnHasBeenSet = true;
+}
+
+bool QuestionSplitOCRRequest::AllowCrossColumnHasBeenSet() const
+{
+    return m_allowCrossColumnHasBeenSet;
 }
 
 

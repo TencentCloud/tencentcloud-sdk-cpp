@@ -32,7 +32,8 @@ DescribeDBFeaturesResponse::DescribeDBFeaturesResponse() :
     m_masterRegionHasBeenSet(false),
     m_isSupportUpdateSubVersionHasBeenSet(false),
     m_currentSubVersionHasBeenSet(false),
-    m_targetSubVersionHasBeenSet(false)
+    m_targetSubVersionHasBeenSet(false),
+    m_semiSyncAutoHasBeenSet(false)
 {
 }
 
@@ -160,6 +161,16 @@ CoreInternalOutcome DescribeDBFeaturesResponse::Deserialize(const string &payloa
         m_targetSubVersionHasBeenSet = true;
     }
 
+    if (rsp.HasMember("SemiSyncAuto") && !rsp["SemiSyncAuto"].IsNull())
+    {
+        if (!rsp["SemiSyncAuto"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SemiSyncAuto` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_semiSyncAuto = rsp["SemiSyncAuto"].GetBool();
+        m_semiSyncAutoHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -240,6 +251,14 @@ string DescribeDBFeaturesResponse::ToJsonString() const
         string key = "TargetSubVersion";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_targetSubVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_semiSyncAutoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SemiSyncAuto";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_semiSyncAuto, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -342,6 +361,16 @@ string DescribeDBFeaturesResponse::GetTargetSubVersion() const
 bool DescribeDBFeaturesResponse::TargetSubVersionHasBeenSet() const
 {
     return m_targetSubVersionHasBeenSet;
+}
+
+bool DescribeDBFeaturesResponse::GetSemiSyncAuto() const
+{
+    return m_semiSyncAuto;
+}
+
+bool DescribeDBFeaturesResponse::SemiSyncAutoHasBeenSet() const
+{
+    return m_semiSyncAutoHasBeenSet;
 }
 
 

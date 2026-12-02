@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取唯一Id
-                     * @return Id 唯一Id
+                     * 获取<p>唯一Id</p>
+                     * @return Id <p>唯一Id</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置唯一Id
-                     * @param _id 唯一Id
+                     * 设置<p>唯一Id</p>
+                     * @param _id <p>唯一Id</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取主机安全客户端唯一标识UUID
-                     * @return Uuid 主机安全客户端唯一标识UUID
+                     * 获取<p>主机安全客户端唯一标识UUID</p>
+                     * @return Uuid <p>主机安全客户端唯一标识UUID</p>
                      * 
                      */
                     std::string GetUuid() const;
 
                     /**
-                     * 设置主机安全客户端唯一标识UUID
-                     * @param _uuid 主机安全客户端唯一标识UUID
+                     * 设置<p>主机安全客户端唯一标识UUID</p>
+                     * @param _uuid <p>主机安全客户端唯一标识UUID</p>
                      * 
                      */
                     void SetUuid(const std::string& _uuid);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool UuidHasBeenSet() const;
 
                     /**
-                     * 获取主机ip
-                     * @return MachineIp 主机ip
+                     * 获取<p>主机ip</p>
+                     * @return MachineIp <p>主机ip</p>
                      * 
                      */
                     std::string GetMachineIp() const;
 
                     /**
-                     * 设置主机ip
-                     * @param _machineIp 主机ip
+                     * 设置<p>主机ip</p>
+                     * @param _machineIp <p>主机ip</p>
                      * 
                      */
                     void SetMachineIp(const std::string& _machineIp);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool MachineIpHasBeenSet() const;
 
                     /**
-                     * 获取主机名
-                     * @return MachineName 主机名
+                     * 获取<p>主机名</p>
+                     * @return MachineName <p>主机名</p>
                      * 
                      */
                     std::string GetMachineName() const;
 
                     /**
-                     * 设置主机名
-                     * @param _machineName 主机名
+                     * 设置<p>主机名</p>
+                     * @param _machineName <p>主机名</p>
                      * 
                      */
                     void SetMachineName(const std::string& _machineName);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool MachineNameHasBeenSet() const;
 
                     /**
-                     * 获取用户名
-                     * @return UserName 用户名
+                     * 获取<p>用户名</p>
+                     * @return UserName <p>用户名</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置用户名
-                     * @param _userName 用户名
+                     * 设置<p>用户名</p>
+                     * @param _userName <p>用户名</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取来源ip
-                     * @return SrcIp 来源ip
+                     * 获取<p>来源ip</p>
+                     * @return SrcIp <p>来源ip</p>
                      * 
                      */
                     std::string GetSrcIp() const;
 
                     /**
-                     * 设置来源ip
-                     * @param _srcIp 来源ip
+                     * 设置<p>来源ip</p>
+                     * @param _srcIp <p>来源ip</p>
                      * 
                      */
                     void SetSrcIp(const std::string& _srcIp);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool SrcIpHasBeenSet() const;
 
                     /**
-                     * 获取SUCCESS：破解成功；FAILED：破解失败
-                     * @return Status SUCCESS：破解成功；FAILED：破解失败
+                     * 获取<p>SUCCESS：破解成功；FAILED：破解失败</p>
+                     * @return Status <p>SUCCESS：破解成功；FAILED：破解失败</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置SUCCESS：破解成功；FAILED：破解失败
-                     * @param _status SUCCESS：破解成功；FAILED：破解失败
+                     * 设置<p>SUCCESS：破解成功；FAILED：破解失败</p>
+                     * @param _status <p>SUCCESS：破解成功；FAILED：破解失败</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -196,15 +196,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取国家id
-                     * @return Country 国家id
+                     * 获取<p>国家id</p>
+                     * @return Country <p>国家id</p>
                      * 
                      */
                     uint64_t GetCountry() const;
 
                     /**
-                     * 设置国家id
-                     * @param _country 国家id
+                     * 设置<p>国家id</p>
+                     * @param _country <p>国家id</p>
                      * 
                      */
                     void SetCountry(const uint64_t& _country);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool CountryHasBeenSet() const;
 
                     /**
-                     * 获取城市id
-                     * @return City 城市id
+                     * 获取<p>城市id</p>
+                     * @return City <p>城市id</p>
                      * 
                      */
                     uint64_t GetCity() const;
 
                     /**
-                     * 设置城市id
-                     * @param _city 城市id
+                     * 设置<p>城市id</p>
+                     * @param _city <p>城市id</p>
                      * 
                      */
                     void SetCity(const uint64_t& _city);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool CityHasBeenSet() const;
 
                     /**
-                     * 获取省份id
-                     * @return Province 省份id
+                     * 获取<p>省份id</p>
+                     * @return Province <p>省份id</p>
                      * 
                      */
                     uint64_t GetProvince() const;
 
                     /**
-                     * 设置省份id
-                     * @param _province 省份id
+                     * 设置<p>省份id</p>
+                     * @param _province <p>省份id</p>
                      * 
                      */
                     void SetProvince(const uint64_t& _province);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool ProvinceHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
-                     * @return CreateTime 创建时间
+                     * 获取<p>创建时间</p>
+                     * @return CreateTime <p>创建时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置创建时间
-                     * @param _createTime 创建时间
+                     * 设置<p>创建时间</p>
+                     * @param _createTime <p>创建时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -280,63 +280,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取0 -不阻断(客户端版本不支持)
-1 -已阻断
-2 -阻断失败(程序异常)
-3 -不阻断(内网不阻断)
-4 -可用区不支持阻断
-10-阻断中
-81-不阻断(未开启阻断)
-82-不阻断(非专业版)
-83-不阻断(已加白名单)
-86-不阻断(系统白名单)
-87-不阻断(客户端离线)
-88-不阻断(来源Ip归属相同客户)
-89-不阻断(ipv6不支持阻断)
-                     * @return BanStatus 0 -不阻断(客户端版本不支持)
-1 -已阻断
-2 -阻断失败(程序异常)
-3 -不阻断(内网不阻断)
-4 -可用区不支持阻断
-10-阻断中
-81-不阻断(未开启阻断)
-82-不阻断(非专业版)
-83-不阻断(已加白名单)
-86-不阻断(系统白名单)
-87-不阻断(客户端离线)
-88-不阻断(来源Ip归属相同客户)
-89-不阻断(ipv6不支持阻断)
+                     * 获取<p>0 -未阻断(客户端版本过低或阻断尝试下发中（10秒内会更新阻断状态）。)<br>1 -阻断(本次已完成。)<br>2 -阻断失败(服务暂不可用，本次未成功阻断。)<br>3 -不阻断(来源 IP 为内网 IP，为降低误拦本次未阻断。)<br>4 -不阻断(可用区不支持阻断)<br>10-阻断中<br>81-不阻断(未开启自动阻断。)<br>82-不阻断(主机防护版本不支持阻断。)<br>83-不阻断(来源 IP 命中用户白名单。)<br>86-不阻断(来源 IP 命中智能过白（威胁情报白名单），为降低误拦本次未阻断。)<br>87-不阻断(客户端离线，无法下发阻断。)<br>88-不阻断(来源 IP 命中智能过白（归属于本账号下的公网IP），为降低误拦本次未阻断。)<br>89-不阻断(来源 IP 为 IPv6，暂不支持阻断。)<br>90-不阻断(来源 IP 命中智能过白（影响客户广度较低），为降低误拦本次未阻断。)</p>
+                     * @return BanStatus <p>0 -未阻断(客户端版本过低或阻断尝试下发中（10秒内会更新阻断状态）。)<br>1 -阻断(本次已完成。)<br>2 -阻断失败(服务暂不可用，本次未成功阻断。)<br>3 -不阻断(来源 IP 为内网 IP，为降低误拦本次未阻断。)<br>4 -不阻断(可用区不支持阻断)<br>10-阻断中<br>81-不阻断(未开启自动阻断。)<br>82-不阻断(主机防护版本不支持阻断。)<br>83-不阻断(来源 IP 命中用户白名单。)<br>86-不阻断(来源 IP 命中智能过白（威胁情报白名单），为降低误拦本次未阻断。)<br>87-不阻断(客户端离线，无法下发阻断。)<br>88-不阻断(来源 IP 命中智能过白（归属于本账号下的公网IP），为降低误拦本次未阻断。)<br>89-不阻断(来源 IP 为 IPv6，暂不支持阻断。)<br>90-不阻断(来源 IP 命中智能过白（影响客户广度较低），为降低误拦本次未阻断。)</p>
                      * 
                      */
                     uint64_t GetBanStatus() const;
 
                     /**
-                     * 设置0 -不阻断(客户端版本不支持)
-1 -已阻断
-2 -阻断失败(程序异常)
-3 -不阻断(内网不阻断)
-4 -可用区不支持阻断
-10-阻断中
-81-不阻断(未开启阻断)
-82-不阻断(非专业版)
-83-不阻断(已加白名单)
-86-不阻断(系统白名单)
-87-不阻断(客户端离线)
-88-不阻断(来源Ip归属相同客户)
-89-不阻断(ipv6不支持阻断)
-                     * @param _banStatus 0 -不阻断(客户端版本不支持)
-1 -已阻断
-2 -阻断失败(程序异常)
-3 -不阻断(内网不阻断)
-4 -可用区不支持阻断
-10-阻断中
-81-不阻断(未开启阻断)
-82-不阻断(非专业版)
-83-不阻断(已加白名单)
-86-不阻断(系统白名单)
-87-不阻断(客户端离线)
-88-不阻断(来源Ip归属相同客户)
-89-不阻断(ipv6不支持阻断)
+                     * 设置<p>0 -未阻断(客户端版本过低或阻断尝试下发中（10秒内会更新阻断状态）。)<br>1 -阻断(本次已完成。)<br>2 -阻断失败(服务暂不可用，本次未成功阻断。)<br>3 -不阻断(来源 IP 为内网 IP，为降低误拦本次未阻断。)<br>4 -不阻断(可用区不支持阻断)<br>10-阻断中<br>81-不阻断(未开启自动阻断。)<br>82-不阻断(主机防护版本不支持阻断。)<br>83-不阻断(来源 IP 命中用户白名单。)<br>86-不阻断(来源 IP 命中智能过白（威胁情报白名单），为降低误拦本次未阻断。)<br>87-不阻断(客户端离线，无法下发阻断。)<br>88-不阻断(来源 IP 命中智能过白（归属于本账号下的公网IP），为降低误拦本次未阻断。)<br>89-不阻断(来源 IP 为 IPv6，暂不支持阻断。)<br>90-不阻断(来源 IP 命中智能过白（影响客户广度较低），为降低误拦本次未阻断。)</p>
+                     * @param _banStatus <p>0 -未阻断(客户端版本过低或阻断尝试下发中（10秒内会更新阻断状态）。)<br>1 -阻断(本次已完成。)<br>2 -阻断失败(服务暂不可用，本次未成功阻断。)<br>3 -不阻断(来源 IP 为内网 IP，为降低误拦本次未阻断。)<br>4 -不阻断(可用区不支持阻断)<br>10-阻断中<br>81-不阻断(未开启自动阻断。)<br>82-不阻断(主机防护版本不支持阻断。)<br>83-不阻断(来源 IP 命中用户白名单。)<br>86-不阻断(来源 IP 命中智能过白（威胁情报白名单），为降低误拦本次未阻断。)<br>87-不阻断(客户端离线，无法下发阻断。)<br>88-不阻断(来源 IP 命中智能过白（归属于本账号下的公网IP），为降低误拦本次未阻断。)<br>89-不阻断(来源 IP 为 IPv6，暂不支持阻断。)<br>90-不阻断(来源 IP 命中智能过白（影响客户广度较低），为降低误拦本次未阻断。)</p>
                      * 
                      */
                     void SetBanStatus(const uint64_t& _banStatus);
@@ -349,15 +301,15 @@ namespace TencentCloud
                     bool BanStatusHasBeenSet() const;
 
                     /**
-                     * 获取事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件
-                     * @return EventType 事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件
+                     * 获取<p>事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件</p>
+                     * @return EventType <p>事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件</p>
                      * 
                      */
                     uint64_t GetEventType() const;
 
                     /**
-                     * 设置事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件
-                     * @param _eventType 事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件
+                     * 设置<p>事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件</p>
+                     * @param _eventType <p>事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件</p>
                      * 
                      */
                     void SetEventType(const uint64_t& _eventType);
@@ -370,15 +322,15 @@ namespace TencentCloud
                     bool EventTypeHasBeenSet() const;
 
                     /**
-                     * 获取发生次数
-                     * @return Count 发生次数
+                     * 获取<p>发生次数</p>
+                     * @return Count <p>发生次数</p>
                      * 
                      */
                     uint64_t GetCount() const;
 
                     /**
-                     * 设置发生次数
-                     * @param _count 发生次数
+                     * 设置<p>发生次数</p>
+                     * @param _count <p>发生次数</p>
                      * 
                      */
                     void SetCount(const uint64_t& _count);
@@ -391,15 +343,15 @@ namespace TencentCloud
                     bool CountHasBeenSet() const;
 
                     /**
-                     * 获取机器UUID
-                     * @return Quuid 机器UUID
+                     * 获取<p>机器UUID</p>
+                     * @return Quuid <p>机器UUID</p>
                      * 
                      */
                     std::string GetQuuid() const;
 
                     /**
-                     * 设置机器UUID
-                     * @param _quuid 机器UUID
+                     * 设置<p>机器UUID</p>
+                     * @param _quuid <p>机器UUID</p>
                      * 
                      */
                     void SetQuuid(const std::string& _quuid);
@@ -412,15 +364,15 @@ namespace TencentCloud
                     bool QuuidHasBeenSet() const;
 
                     /**
-                     * 获取是否为专业版（true/false）
-                     * @return IsProVersion 是否为专业版（true/false）
+                     * 获取<p>是否为专业版（true/false）</p>
+                     * @return IsProVersion <p>是否为专业版（true/false）</p>
                      * 
                      */
                     bool GetIsProVersion() const;
 
                     /**
-                     * 设置是否为专业版（true/false）
-                     * @param _isProVersion 是否为专业版（true/false）
+                     * 设置<p>是否为专业版（true/false）</p>
+                     * @param _isProVersion <p>是否为专业版（true/false）</p>
                      * 
                      */
                     void SetIsProVersion(const bool& _isProVersion);
@@ -433,15 +385,15 @@ namespace TencentCloud
                     bool IsProVersionHasBeenSet() const;
 
                     /**
-                     * 获取被攻击的服务的用户名
-                     * @return Protocol 被攻击的服务的用户名
+                     * 获取<p>被攻击的服务的用户名</p>
+                     * @return Protocol <p>被攻击的服务的用户名</p>
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置被攻击的服务的用户名
-                     * @param _protocol 被攻击的服务的用户名
+                     * 设置<p>被攻击的服务的用户名</p>
+                     * @param _protocol <p>被攻击的服务的用户名</p>
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -454,15 +406,15 @@ namespace TencentCloud
                     bool ProtocolHasBeenSet() const;
 
                     /**
-                     * 获取端口
-                     * @return Port 端口
+                     * 获取<p>端口</p>
+                     * @return Port <p>端口</p>
                      * 
                      */
                     uint64_t GetPort() const;
 
                     /**
-                     * 设置端口
-                     * @param _port 端口
+                     * 设置<p>端口</p>
+                     * @param _port <p>端口</p>
                      * 
                      */
                     void SetPort(const uint64_t& _port);
@@ -475,15 +427,15 @@ namespace TencentCloud
                     bool PortHasBeenSet() const;
 
                     /**
-                     * 获取最近攻击时间
-                     * @return ModifyTime 最近攻击时间
+                     * 获取<p>最近攻击时间</p>
+                     * @return ModifyTime <p>最近攻击时间</p>
                      * 
                      */
                     std::string GetModifyTime() const;
 
                     /**
-                     * 设置最近攻击时间
-                     * @param _modifyTime 最近攻击时间
+                     * 设置<p>最近攻击时间</p>
+                     * @param _modifyTime <p>最近攻击时间</p>
                      * 
                      */
                     void SetModifyTime(const std::string& _modifyTime);
@@ -496,15 +448,15 @@ namespace TencentCloud
                     bool ModifyTimeHasBeenSet() const;
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -517,15 +469,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取0：待处理，1：忽略，5：已处理，6：加入白名单
-                     * @return DataStatus 0：待处理，1：忽略，5：已处理，6：加入白名单
+                     * 获取<p>0：待处理，1：忽略，5：已处理，6：加入白名单</p>
+                     * @return DataStatus <p>0：待处理，1：忽略，5：已处理，6：加入白名单</p>
                      * 
                      */
                     uint64_t GetDataStatus() const;
 
                     /**
-                     * 设置0：待处理，1：忽略，5：已处理，6：加入白名单
-                     * @param _dataStatus 0：待处理，1：忽略，5：已处理，6：加入白名单
+                     * 设置<p>0：待处理，1：忽略，5：已处理，6：加入白名单</p>
+                     * @param _dataStatus <p>0：待处理，1：忽略，5：已处理，6：加入白名单</p>
                      * 
                      */
                     void SetDataStatus(const uint64_t& _dataStatus);
@@ -538,15 +490,15 @@ namespace TencentCloud
                     bool DataStatusHasBeenSet() const;
 
                     /**
-                     * 获取附加信息
-                     * @return MachineExtraInfo 附加信息
+                     * 获取<p>附加信息</p>
+                     * @return MachineExtraInfo <p>附加信息</p>
                      * 
                      */
                     MachineExtraInfo GetMachineExtraInfo() const;
 
                     /**
-                     * 设置附加信息
-                     * @param _machineExtraInfo 附加信息
+                     * 设置<p>附加信息</p>
+                     * @param _machineExtraInfo <p>附加信息</p>
                      * 
                      */
                     void SetMachineExtraInfo(const MachineExtraInfo& _machineExtraInfo);
@@ -559,15 +511,15 @@ namespace TencentCloud
                     bool MachineExtraInfoHasBeenSet() const;
 
                     /**
-                     * 获取地理位置中文名
-                     * @return Location 地理位置中文名
+                     * 获取<p>地理位置中文名</p>
+                     * @return Location <p>地理位置中文名</p>
                      * 
                      */
                     std::string GetLocation() const;
 
                     /**
-                     * 设置地理位置中文名
-                     * @param _location 地理位置中文名
+                     * 设置<p>地理位置中文名</p>
+                     * @param _location <p>地理位置中文名</p>
                      * 
                      */
                     void SetLocation(const std::string& _location);
@@ -580,15 +532,15 @@ namespace TencentCloud
                     bool LocationHasBeenSet() const;
 
                     /**
-                     * 获取威胁等级：0低危，1中危，2高危
-                     * @return RiskLevel 威胁等级：0低危，1中危，2高危
+                     * 获取<p>威胁等级：0低危，1中危，2高危</p>
+                     * @return RiskLevel <p>威胁等级：0低危，1中危，2高危</p>
                      * 
                      */
                     uint64_t GetRiskLevel() const;
 
                     /**
-                     * 设置威胁等级：0低危，1中危，2高危
-                     * @param _riskLevel 威胁等级：0低危，1中危，2高危
+                     * 设置<p>威胁等级：0低危，1中危，2高危</p>
+                     * @param _riskLevel <p>威胁等级：0低危，1中危，2高危</p>
                      * 
                      */
                     void SetRiskLevel(const uint64_t& _riskLevel);
@@ -601,15 +553,15 @@ namespace TencentCloud
                     bool RiskLevelHasBeenSet() const;
 
                     /**
-                     * 获取事件来源：0--阻断规则，1--威胁情报
-                     * @return DataFrom 事件来源：0--阻断规则，1--威胁情报
+                     * 获取<p>事件来源：0--阻断规则，1--威胁情报</p>
+                     * @return DataFrom <p>事件来源：0--阻断规则，1--威胁情报</p>
                      * 
                      */
                     int64_t GetDataFrom() const;
 
                     /**
-                     * 设置事件来源：0--阻断规则，1--威胁情报
-                     * @param _dataFrom 事件来源：0--阻断规则，1--威胁情报
+                     * 设置<p>事件来源：0--阻断规则，1--威胁情报</p>
+                     * @param _dataFrom <p>事件来源：0--阻断规则，1--威胁情报</p>
                      * 
                      */
                     void SetDataFrom(const int64_t& _dataFrom);
@@ -622,15 +574,15 @@ namespace TencentCloud
                     bool DataFromHasBeenSet() const;
 
                     /**
-                     * 获取破解状态说明
-                     * @return AttackStatusDesc 破解状态说明
+                     * 获取<p>破解状态说明</p>
+                     * @return AttackStatusDesc <p>破解状态说明</p>
                      * 
                      */
                     std::string GetAttackStatusDesc() const;
 
                     /**
-                     * 设置破解状态说明
-                     * @param _attackStatusDesc 破解状态说明
+                     * 设置<p>破解状态说明</p>
+                     * @param _attackStatusDesc <p>破解状态说明</p>
                      * 
                      */
                     void SetAttackStatusDesc(const std::string& _attackStatusDesc);
@@ -643,15 +595,15 @@ namespace TencentCloud
                     bool AttackStatusDescHasBeenSet() const;
 
                     /**
-                     * 获取阻断过期时间（仅阻断中事件有效）
-                     * @return BanExpiredTime 阻断过期时间（仅阻断中事件有效）
+                     * 获取<p>阻断过期时间（仅阻断中事件有效）</p>
+                     * @return BanExpiredTime <p>阻断过期时间（仅阻断中事件有效）</p>
                      * 
                      */
                     std::string GetBanExpiredTime() const;
 
                     /**
-                     * 设置阻断过期时间（仅阻断中事件有效）
-                     * @param _banExpiredTime 阻断过期时间（仅阻断中事件有效）
+                     * 设置<p>阻断过期时间（仅阻断中事件有效）</p>
+                     * @param _banExpiredTime <p>阻断过期时间（仅阻断中事件有效）</p>
                      * 
                      */
                     void SetBanExpiredTime(const std::string& _banExpiredTime);
@@ -664,15 +616,15 @@ namespace TencentCloud
                     bool BanExpiredTimeHasBeenSet() const;
 
                     /**
-                     * 获取IP分析
-                     * @return IPAnalyse IP分析
+                     * 获取<p>IP分析</p>
+                     * @return IPAnalyse <p>IP分析</p>
                      * 
                      */
                     IPAnalyse GetIPAnalyse() const;
 
                     /**
-                     * 设置IP分析
-                     * @param _iPAnalyse IP分析
+                     * 设置<p>IP分析</p>
+                     * @param _iPAnalyse <p>IP分析</p>
                      * 
                      */
                     void SetIPAnalyse(const IPAnalyse& _iPAnalyse);
@@ -684,187 +636,202 @@ namespace TencentCloud
                      */
                     bool IPAnalyseHasBeenSet() const;
 
+                    /**
+                     * 获取<p>机器类型</p>
+                     * @return MachineType <p>机器类型</p>
+                     * 
+                     */
+                    std::string GetMachineType() const;
+
+                    /**
+                     * 设置<p>机器类型</p>
+                     * @param _machineType <p>机器类型</p>
+                     * 
+                     */
+                    void SetMachineType(const std::string& _machineType);
+
+                    /**
+                     * 判断参数 MachineType 是否已赋值
+                     * @return MachineType 是否已赋值
+                     * 
+                     */
+                    bool MachineTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 唯一Id
+                     * <p>唯一Id</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 主机安全客户端唯一标识UUID
+                     * <p>主机安全客户端唯一标识UUID</p>
                      */
                     std::string m_uuid;
                     bool m_uuidHasBeenSet;
 
                     /**
-                     * 主机ip
+                     * <p>主机ip</p>
                      */
                     std::string m_machineIp;
                     bool m_machineIpHasBeenSet;
 
                     /**
-                     * 主机名
+                     * <p>主机名</p>
                      */
                     std::string m_machineName;
                     bool m_machineNameHasBeenSet;
 
                     /**
-                     * 用户名
+                     * <p>用户名</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * 来源ip
+                     * <p>来源ip</p>
                      */
                     std::string m_srcIp;
                     bool m_srcIpHasBeenSet;
 
                     /**
-                     * SUCCESS：破解成功；FAILED：破解失败
+                     * <p>SUCCESS：破解成功；FAILED：破解失败</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 国家id
+                     * <p>国家id</p>
                      */
                     uint64_t m_country;
                     bool m_countryHasBeenSet;
 
                     /**
-                     * 城市id
+                     * <p>城市id</p>
                      */
                     uint64_t m_city;
                     bool m_cityHasBeenSet;
 
                     /**
-                     * 省份id
+                     * <p>省份id</p>
                      */
                     uint64_t m_province;
                     bool m_provinceHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 0 -不阻断(客户端版本不支持)
-1 -已阻断
-2 -阻断失败(程序异常)
-3 -不阻断(内网不阻断)
-4 -可用区不支持阻断
-10-阻断中
-81-不阻断(未开启阻断)
-82-不阻断(非专业版)
-83-不阻断(已加白名单)
-86-不阻断(系统白名单)
-87-不阻断(客户端离线)
-88-不阻断(来源Ip归属相同客户)
-89-不阻断(ipv6不支持阻断)
+                     * <p>0 -未阻断(客户端版本过低或阻断尝试下发中（10秒内会更新阻断状态）。)<br>1 -阻断(本次已完成。)<br>2 -阻断失败(服务暂不可用，本次未成功阻断。)<br>3 -不阻断(来源 IP 为内网 IP，为降低误拦本次未阻断。)<br>4 -不阻断(可用区不支持阻断)<br>10-阻断中<br>81-不阻断(未开启自动阻断。)<br>82-不阻断(主机防护版本不支持阻断。)<br>83-不阻断(来源 IP 命中用户白名单。)<br>86-不阻断(来源 IP 命中智能过白（威胁情报白名单），为降低误拦本次未阻断。)<br>87-不阻断(客户端离线，无法下发阻断。)<br>88-不阻断(来源 IP 命中智能过白（归属于本账号下的公网IP），为降低误拦本次未阻断。)<br>89-不阻断(来源 IP 为 IPv6，暂不支持阻断。)<br>90-不阻断(来源 IP 命中智能过白（影响客户广度较低），为降低误拦本次未阻断。)</p>
                      */
                     uint64_t m_banStatus;
                     bool m_banStatusHasBeenSet;
 
                     /**
-                     * 事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件
+                     * <p>事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件</p>
                      */
                     uint64_t m_eventType;
                     bool m_eventTypeHasBeenSet;
 
                     /**
-                     * 发生次数
+                     * <p>发生次数</p>
                      */
                     uint64_t m_count;
                     bool m_countHasBeenSet;
 
                     /**
-                     * 机器UUID
+                     * <p>机器UUID</p>
                      */
                     std::string m_quuid;
                     bool m_quuidHasBeenSet;
 
                     /**
-                     * 是否为专业版（true/false）
+                     * <p>是否为专业版（true/false）</p>
                      */
                     bool m_isProVersion;
                     bool m_isProVersionHasBeenSet;
 
                     /**
-                     * 被攻击的服务的用户名
+                     * <p>被攻击的服务的用户名</p>
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;
 
                     /**
-                     * 端口
+                     * <p>端口</p>
                      */
                     uint64_t m_port;
                     bool m_portHasBeenSet;
 
                     /**
-                     * 最近攻击时间
+                     * <p>最近攻击时间</p>
                      */
                     std::string m_modifyTime;
                     bool m_modifyTimeHasBeenSet;
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 0：待处理，1：忽略，5：已处理，6：加入白名单
+                     * <p>0：待处理，1：忽略，5：已处理，6：加入白名单</p>
                      */
                     uint64_t m_dataStatus;
                     bool m_dataStatusHasBeenSet;
 
                     /**
-                     * 附加信息
+                     * <p>附加信息</p>
                      */
                     MachineExtraInfo m_machineExtraInfo;
                     bool m_machineExtraInfoHasBeenSet;
 
                     /**
-                     * 地理位置中文名
+                     * <p>地理位置中文名</p>
                      */
                     std::string m_location;
                     bool m_locationHasBeenSet;
 
                     /**
-                     * 威胁等级：0低危，1中危，2高危
+                     * <p>威胁等级：0低危，1中危，2高危</p>
                      */
                     uint64_t m_riskLevel;
                     bool m_riskLevelHasBeenSet;
 
                     /**
-                     * 事件来源：0--阻断规则，1--威胁情报
+                     * <p>事件来源：0--阻断规则，1--威胁情报</p>
                      */
                     int64_t m_dataFrom;
                     bool m_dataFromHasBeenSet;
 
                     /**
-                     * 破解状态说明
+                     * <p>破解状态说明</p>
                      */
                     std::string m_attackStatusDesc;
                     bool m_attackStatusDescHasBeenSet;
 
                     /**
-                     * 阻断过期时间（仅阻断中事件有效）
+                     * <p>阻断过期时间（仅阻断中事件有效）</p>
                      */
                     std::string m_banExpiredTime;
                     bool m_banExpiredTimeHasBeenSet;
 
                     /**
-                     * IP分析
+                     * <p>IP分析</p>
                      */
                     IPAnalyse m_iPAnalyse;
                     bool m_iPAnalyseHasBeenSet;
+
+                    /**
+                     * <p>机器类型</p>
+                     */
+                    std::string m_machineType;
+                    bool m_machineTypeHasBeenSet;
 
                 };
             }

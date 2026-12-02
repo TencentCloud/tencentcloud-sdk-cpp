@@ -23,7 +23,8 @@ using namespace std;
 CosPathInfo::CosPathInfo() :
     m_bucketHasBeenSet(false),
     m_regionHasBeenSet(false),
-    m_pathsHasBeenSet(false)
+    m_pathsHasBeenSet(false),
+    m_mountParamsHasBeenSet(false)
 {
 }
 
@@ -65,6 +66,16 @@ CoreInternalOutcome CosPathInfo::Deserialize(const rapidjson::Value &value)
         m_pathsHasBeenSet = true;
     }
 
+    if (value.HasMember("MountParams") && !value["MountParams"].IsNull())
+    {
+        if (!value["MountParams"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CosPathInfo.MountParams` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_mountParams = string(value["MountParams"].GetString());
+        m_mountParamsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -99,6 +110,14 @@ void CosPathInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_mountParamsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MountParams";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_mountParams.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -150,5 +169,21 @@ void CosPathInfo::SetPaths(const vector<string>& _paths)
 bool CosPathInfo::PathsHasBeenSet() const
 {
     return m_pathsHasBeenSet;
+}
+
+string CosPathInfo::GetMountParams() const
+{
+    return m_mountParams;
+}
+
+void CosPathInfo::SetMountParams(const string& _mountParams)
+{
+    m_mountParams = _mountParams;
+    m_mountParamsHasBeenSet = true;
+}
+
+bool CosPathInfo::MountParamsHasBeenSet() const
+{
+    return m_mountParamsHasBeenSet;
 }
 

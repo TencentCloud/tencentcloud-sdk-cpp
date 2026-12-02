@@ -43,7 +43,8 @@ UpgradeDBInstanceRequest::UpgradeDBInstanceRequest() :
     m_clusterTopologyHasBeenSet(false),
     m_checkFastUpgradeRebootHasBeenSet(false),
     m_dataCheckSensitiveHasBeenSet(false),
-    m_fourthZoneHasBeenSet(false)
+    m_fourthZoneHasBeenSet(false),
+    m_semiSyncAutoDegradeHasBeenSet(false)
 {
 }
 
@@ -221,6 +222,14 @@ string UpgradeDBInstanceRequest::ToJsonString() const
         string key = "FourthZone";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_fourthZone.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_semiSyncAutoDegradeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SemiSyncAutoDegrade";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_semiSyncAutoDegrade, allocator);
     }
 
 
@@ -565,6 +574,22 @@ void UpgradeDBInstanceRequest::SetFourthZone(const string& _fourthZone)
 bool UpgradeDBInstanceRequest::FourthZoneHasBeenSet() const
 {
     return m_fourthZoneHasBeenSet;
+}
+
+bool UpgradeDBInstanceRequest::GetSemiSyncAutoDegrade() const
+{
+    return m_semiSyncAutoDegrade;
+}
+
+void UpgradeDBInstanceRequest::SetSemiSyncAutoDegrade(const bool& _semiSyncAutoDegrade)
+{
+    m_semiSyncAutoDegrade = _semiSyncAutoDegrade;
+    m_semiSyncAutoDegradeHasBeenSet = true;
+}
+
+bool UpgradeDBInstanceRequest::SemiSyncAutoDegradeHasBeenSet() const
+{
+    return m_semiSyncAutoDegradeHasBeenSet;
 }
 
 

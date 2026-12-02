@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取模板ID
+                     * 获取<p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ModelId 模板ID
+                     * @return ModelId <p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * @deprecated
                      */
                     std::string GetModelId() const;
 
                     /**
-                     * 设置模板ID
+                     * 设置<p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _modelId 模板ID
+                     * @param _modelId <p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * @deprecated
                      */
@@ -72,15 +72,15 @@ namespace TencentCloud
                     bool ModelIdHasBeenSet() const;
 
                     /**
-                     * 获取SN信息
-                     * @return Sn SN信息
+                     * 获取<p>SN信息</p>
+                     * @return Sn <p>SN信息</p>
                      * 
                      */
                     std::string GetSn() const;
 
                     /**
-                     * 设置SN信息
-                     * @param _sn SN信息
+                     * 设置<p>SN信息</p>
+                     * @param _sn <p>SN信息</p>
                      * 
                      */
                     void SetSn(const std::string& _sn);
@@ -93,15 +93,15 @@ namespace TencentCloud
                     bool SnHasBeenSet() const;
 
                     /**
-                     * 获取设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
-                     * @return ErrCode 设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
+                     * 获取<p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
+                     * @return ErrCode <p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
                      * 
                      */
                     uint64_t GetErrCode() const;
 
                     /**
-                     * 设置设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
-                     * @param _errCode 设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
+                     * 设置<p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
+                     * @param _errCode <p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
                      * 
                      */
                     void SetErrCode(const uint64_t& _errCode);
@@ -114,15 +114,15 @@ namespace TencentCloud
                     bool ErrCodeHasBeenSet() const;
 
                     /**
-                     * 获取错误信息
-                     * @return ErrMessage 错误信息
+                     * 获取<p>错误信息</p>
+                     * @return ErrMessage <p>错误信息</p>
                      * 
                      */
                     std::string GetErrMessage() const;
 
                     /**
-                     * 设置错误信息
-                     * @param _errMessage 错误信息
+                     * 设置<p>错误信息</p>
+                     * @param _errMessage <p>错误信息</p>
                      * 
                      */
                     void SetErrMessage(const std::string& _errMessage);
@@ -135,15 +135,15 @@ namespace TencentCloud
                     bool ErrMessageHasBeenSet() const;
 
                     /**
-                     * 获取过期时间
-                     * @return ExpireTime 过期时间
+                     * 获取<p>过期时间</p>
+                     * @return ExpireTime <p>过期时间</p>
                      * 
                      */
                     int64_t GetExpireTime() const;
 
                     /**
-                     * 设置过期时间
-                     * @param _expireTime 过期时间
+                     * 设置<p>过期时间</p>
+                     * @param _expireTime <p>过期时间</p>
                      * 
                      */
                     void SetExpireTime(const int64_t& _expireTime);
@@ -158,32 +158,32 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 模板ID
+                     * <p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_modelId;
                     bool m_modelIdHasBeenSet;
 
                     /**
-                     * SN信息
+                     * <p>SN信息</p>
                      */
                     std::string m_sn;
                     bool m_snHasBeenSet;
 
                     /**
-                     * 设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
+                     * <p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
                      */
                     uint64_t m_errCode;
                     bool m_errCodeHasBeenSet;
 
                     /**
-                     * 错误信息
+                     * <p>错误信息</p>
                      */
                     std::string m_errMessage;
                     bool m_errMessageHasBeenSet;
 
                     /**
-                     * 过期时间
+                     * <p>过期时间</p>
                      */
                     int64_t m_expireTime;
                     bool m_expireTimeHasBeenSet;

@@ -22,6 +22,7 @@ using namespace std;
 
 AIAgentCredentialLocation::AIAgentCredentialLocation() :
     m_instanceIDHasBeenSet(false),
+    m_instanceNameHasBeenSet(false),
     m_containerIDHasBeenSet(false),
     m_pathHasBeenSet(false),
     m_lineHasBeenSet(false),
@@ -44,6 +45,16 @@ CoreInternalOutcome AIAgentCredentialLocation::Deserialize(const rapidjson::Valu
         }
         m_instanceID = string(value["InstanceID"].GetString());
         m_instanceIDHasBeenSet = true;
+    }
+
+    if (value.HasMember("InstanceName") && !value["InstanceName"].IsNull())
+    {
+        if (!value["InstanceName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIAgentCredentialLocation.InstanceName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_instanceName = string(value["InstanceName"].GetString());
+        m_instanceNameHasBeenSet = true;
     }
 
     if (value.HasMember("ContainerID") && !value["ContainerID"].IsNull())
@@ -121,6 +132,14 @@ void AIAgentCredentialLocation::ToJsonObject(rapidjson::Value &value, rapidjson:
         value.AddMember(iKey, rapidjson::Value(m_instanceID.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_instanceNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_instanceName.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_containerIDHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -186,6 +205,22 @@ void AIAgentCredentialLocation::SetInstanceID(const string& _instanceID)
 bool AIAgentCredentialLocation::InstanceIDHasBeenSet() const
 {
     return m_instanceIDHasBeenSet;
+}
+
+string AIAgentCredentialLocation::GetInstanceName() const
+{
+    return m_instanceName;
+}
+
+void AIAgentCredentialLocation::SetInstanceName(const string& _instanceName)
+{
+    m_instanceName = _instanceName;
+    m_instanceNameHasBeenSet = true;
+}
+
+bool AIAgentCredentialLocation::InstanceNameHasBeenSet() const
+{
+    return m_instanceNameHasBeenSet;
 }
 
 string AIAgentCredentialLocation::GetContainerID() const

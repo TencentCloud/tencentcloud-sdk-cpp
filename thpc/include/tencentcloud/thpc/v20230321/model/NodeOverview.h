@@ -93,6 +93,31 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
+                     * 获取节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PrivateIp 节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPrivateIp() const;
+
+                    /**
+                     * 设置节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _privateIp 节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPrivateIp(const std::string& _privateIp);
+
+                    /**
+                     * 判断参数 PrivateIp 是否已赋值
+                     * @return PrivateIp 是否已赋值
+                     * 
+                     */
+                    bool PrivateIpHasBeenSet() const;
+
+                    /**
                      * 获取节点所在可用区信息。
 注意：此字段可能返回 null，表示取不到有效值。
                      * @return Zone 节点所在可用区信息。
@@ -141,6 +166,31 @@ namespace TencentCloud
                      * 
                      */
                     bool NodeStateHasBeenSet() const;
+
+                    /**
+                     * 获取节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return HealthStatus 节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetHealthStatus() const;
+
+                    /**
+                     * 设置节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _healthStatus 节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetHealthStatus(const std::string& _healthStatus);
+
+                    /**
+                     * 判断参数 HealthStatus 是否已赋值
+                     * @return HealthStatus 是否已赋值
+                     * 
+                     */
+                    bool HealthStatusHasBeenSet() const;
 
                     /**
                      * 获取镜像ID。
@@ -346,6 +396,13 @@ namespace TencentCloud
                     bool m_instanceIdHasBeenSet;
 
                     /**
+                     * 节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_privateIp;
+                    bool m_privateIpHasBeenSet;
+
+                    /**
                      * 节点所在可用区信息。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
@@ -358,6 +415,13 @@ namespace TencentCloud
                      */
                     std::string m_nodeState;
                     bool m_nodeStateHasBeenSet;
+
+                    /**
+                     * 节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_healthStatus;
+                    bool m_healthStatusHasBeenSet;
 
                     /**
                      * 镜像ID。

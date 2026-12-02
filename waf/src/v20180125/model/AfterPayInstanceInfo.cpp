@@ -83,7 +83,8 @@ AfterPayInstanceInfo::AfterPayInstanceInfo() :
     m_botMonitorPkgHasBeenSet(false),
     m_dedicatedIPPkgHasBeenSet(false),
     m_dedicatedIPCountHasBeenSet(false),
-    m_tagInfosHasBeenSet(false)
+    m_tagInfosHasBeenSet(false),
+    m_rCEExtendPkgHasBeenSet(false)
 {
 }
 
@@ -865,6 +866,23 @@ CoreInternalOutcome AfterPayInstanceInfo::Deserialize(const rapidjson::Value &va
         m_tagInfosHasBeenSet = true;
     }
 
+    if (value.HasMember("RCEExtendPkg") && !value["RCEExtendPkg"].IsNull())
+    {
+        if (!value["RCEExtendPkg"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AfterPayInstanceInfo.RCEExtendPkg` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_rCEExtendPkg.Deserialize(value["RCEExtendPkg"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_rCEExtendPkgHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1400,6 +1418,15 @@ void AfterPayInstanceInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_rCEExtendPkgHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RCEExtendPkg";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_rCEExtendPkg.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -2411,5 +2438,21 @@ void AfterPayInstanceInfo::SetTagInfos(const vector<TagInfo>& _tagInfos)
 bool AfterPayInstanceInfo::TagInfosHasBeenSet() const
 {
     return m_tagInfosHasBeenSet;
+}
+
+RCEExtendPkg AfterPayInstanceInfo::GetRCEExtendPkg() const
+{
+    return m_rCEExtendPkg;
+}
+
+void AfterPayInstanceInfo::SetRCEExtendPkg(const RCEExtendPkg& _rCEExtendPkg)
+{
+    m_rCEExtendPkg = _rCEExtendPkg;
+    m_rCEExtendPkgHasBeenSet = true;
+}
+
+bool AfterPayInstanceInfo::RCEExtendPkgHasBeenSet() const
+{
+    return m_rCEExtendPkgHasBeenSet;
 }
 
