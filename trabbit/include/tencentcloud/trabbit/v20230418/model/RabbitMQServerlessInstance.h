@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例Id
-                     * @return InstanceId 实例Id
+                     * 获取<p>实例Id</p>
+                     * @return InstanceId <p>实例Id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例Id
-                     * @param _instanceId 实例Id
+                     * 设置<p>实例Id</p>
+                     * @param _instanceId <p>实例Id</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取实例名称
-                     * @return InstanceName 实例名称
+                     * 获取<p>实例名称</p>
+                     * @return InstanceName <p>实例名称</p>
                      * 
                      */
                     std::string GetInstanceName() const;
 
                     /**
-                     * 设置实例名称
-                     * @param _instanceName 实例名称
+                     * 设置<p>实例名称</p>
+                     * @param _instanceName <p>实例名称</p>
                      * 
                      */
                     void SetInstanceName(const std::string& _instanceName);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool InstanceNameHasBeenSet() const;
 
                     /**
-                     * 获取实例版本号
-                     * @return InstanceVersion 实例版本号
+                     * 获取<p>实例版本号</p>
+                     * @return InstanceVersion <p>实例版本号</p>
                      * 
                      */
                     std::string GetInstanceVersion() const;
 
                     /**
-                     * 设置实例版本号
-                     * @param _instanceVersion 实例版本号
+                     * 设置<p>实例版本号</p>
+                     * @param _instanceVersion <p>实例版本号</p>
                      * 
                      */
                     void SetInstanceVersion(const std::string& _instanceVersion);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool InstanceVersionHasBeenSet() const;
 
                     /**
-                     * 获取实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-                     * @return Status 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+                     * 获取<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+                     * @return Status <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-                     * @param _status 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+                     * 设置<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+                     * @param _status <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取TPS
-                     * @return MaxTps TPS
+                     * 获取<p>TPS</p>
+                     * @return MaxTps <p>TPS</p>
                      * 
                      */
                     int64_t GetMaxTps() const;
 
                     /**
-                     * 设置TPS
-                     * @param _maxTps TPS
+                     * 设置<p>TPS</p>
+                     * @param _maxTps <p>TPS</p>
                      * 
                      */
                     void SetMaxTps(const int64_t& _maxTps);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool MaxTpsHasBeenSet() const;
 
                     /**
-                     * 获取带宽
-                     * @return MaxBandWidth 带宽
+                     * 获取<p>带宽</p>
+                     * @return MaxBandWidth <p>带宽</p>
                      * 
                      */
                     int64_t GetMaxBandWidth() const;
 
                     /**
-                     * 设置带宽
-                     * @param _maxBandWidth 带宽
+                     * 设置<p>带宽</p>
+                     * @param _maxBandWidth <p>带宽</p>
                      * 
                      */
                     void SetMaxBandWidth(const int64_t& _maxBandWidth);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool MaxBandWidthHasBeenSet() const;
 
                     /**
-                     * 获取集群过期时间
-                     * @return ExpireTime 集群过期时间
+                     * 获取<p>集群过期时间</p>
+                     * @return ExpireTime <p>集群过期时间</p>
                      * 
                      */
                     uint64_t GetExpireTime() const;
 
                     /**
-                     * 设置集群过期时间
-                     * @param _expireTime 集群过期时间
+                     * 设置<p>集群过期时间</p>
+                     * @param _expireTime <p>集群过期时间</p>
                      * 
                      */
                     void SetExpireTime(const uint64_t& _expireTime);
@@ -196,15 +196,15 @@ namespace TencentCloud
                     bool ExpireTimeHasBeenSet() const;
 
                     /**
-                     * 获取自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
-                     * @return AutoRenewFlag 自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
+                     * 获取<p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
+                     * @return AutoRenewFlag <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
                      * 
                      */
                     uint64_t GetAutoRenewFlag() const;
 
                     /**
-                     * 设置自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
-                     * @param _autoRenewFlag 自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
+                     * 设置<p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
+                     * @param _autoRenewFlag <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
                      * 
                      */
                     void SetAutoRenewFlag(const uint64_t& _autoRenewFlag);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool AutoRenewFlagHasBeenSet() const;
 
                     /**
-                     * 获取0-后付费，1-预付费
-                     * @return PayMode 0-后付费，1-预付费
+                     * 获取<p>0-后付费，1-预付费</p>
+                     * @return PayMode <p>0-后付费，1-预付费</p>
                      * 
                      */
                     uint64_t GetPayMode() const;
 
                     /**
-                     * 设置0-后付费，1-预付费
-                     * @param _payMode 0-后付费，1-预付费
+                     * 设置<p>0-后付费，1-预付费</p>
+                     * @param _payMode <p>0-后付费，1-预付费</p>
                      * 
                      */
                     void SetPayMode(const uint64_t& _payMode);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool PayModeHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return Remark 备注
+                     * 获取<p>备注</p>
+                     * @return Remark <p>备注</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注
-                     * @param _remark 备注
+                     * 设置<p>备注</p>
+                     * @param _remark <p>备注</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取集群规格
-                     * @return SpecName 集群规格
+                     * 获取<p>集群规格</p>
+                     * @return SpecName <p>集群规格</p>
                      * 
                      */
                     std::string GetSpecName() const;
 
                     /**
-                     * 设置集群规格
-                     * @param _specName 集群规格
+                     * 设置<p>集群规格</p>
+                     * @param _specName <p>集群规格</p>
                      * 
                      */
                     void SetSpecName(const std::string& _specName);
@@ -280,15 +280,15 @@ namespace TencentCloud
                     bool SpecNameHasBeenSet() const;
 
                     /**
-                     * 获取异常信息
-                     * @return ExceptionInformation 异常信息
+                     * 获取<p>异常信息</p>
+                     * @return ExceptionInformation <p>异常信息</p>
                      * 
                      */
                     std::string GetExceptionInformation() const;
 
                     /**
-                     * 设置异常信息
-                     * @param _exceptionInformation 异常信息
+                     * 设置<p>异常信息</p>
+                     * @param _exceptionInformation <p>异常信息</p>
                      * 
                      */
                     void SetExceptionInformation(const std::string& _exceptionInformation);
@@ -301,15 +301,15 @@ namespace TencentCloud
                     bool ExceptionInformationHasBeenSet() const;
 
                     /**
-                     * 获取公网接入点
-                     * @return PublicAccessEndpoint 公网接入点
+                     * 获取<p>公网接入点</p>
+                     * @return PublicAccessEndpoint <p>公网接入点</p>
                      * 
                      */
                     std::string GetPublicAccessEndpoint() const;
 
                     /**
-                     * 设置公网接入点
-                     * @param _publicAccessEndpoint 公网接入点
+                     * 设置<p>公网接入点</p>
+                     * @param _publicAccessEndpoint <p>公网接入点</p>
                      * 
                      */
                     void SetPublicAccessEndpoint(const std::string& _publicAccessEndpoint);
@@ -322,15 +322,15 @@ namespace TencentCloud
                     bool PublicAccessEndpointHasBeenSet() const;
 
                     /**
-                     * 获取私有网络接入点
-                     * @return Vpcs 私有网络接入点
+                     * 获取<p>私有网络接入点</p>
+                     * @return Vpcs <p>私有网络接入点</p>
                      * 
                      */
                     std::vector<RabbitMQServerlessEndpoint> GetVpcs() const;
 
                     /**
-                     * 设置私有网络接入点
-                     * @param _vpcs 私有网络接入点
+                     * 设置<p>私有网络接入点</p>
+                     * @param _vpcs <p>私有网络接入点</p>
                      * 
                      */
                     void SetVpcs(const std::vector<RabbitMQServerlessEndpoint>& _vpcs);
@@ -343,19 +343,15 @@ namespace TencentCloud
                     bool VpcsHasBeenSet() const;
 
                     /**
-                     * 获取实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
-                     * @return ClusterStatus 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
+                     * 获取<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+                     * @return ClusterStatus <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
                      * 
                      */
                     int64_t GetClusterStatus() const;
 
                     /**
-                     * 设置实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
-                     * @param _clusterStatus 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
+                     * 设置<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+                     * @param _clusterStatus <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
                      * 
                      */
                     void SetClusterStatus(const int64_t& _clusterStatus);
@@ -368,15 +364,15 @@ namespace TencentCloud
                     bool ClusterStatusHasBeenSet() const;
 
                     /**
-                     * 获取集群类型：1
-                     * @return InstanceType 集群类型：1
+                     * 获取<p>集群类型：1</p>
+                     * @return InstanceType <p>集群类型：1</p>
                      * 
                      */
                     uint64_t GetInstanceType() const;
 
                     /**
-                     * 设置集群类型：1
-                     * @param _instanceType 集群类型：1
+                     * 设置<p>集群类型：1</p>
+                     * @param _instanceType <p>集群类型：1</p>
                      * 
                      */
                     void SetInstanceType(const uint64_t& _instanceType);
@@ -389,15 +385,15 @@ namespace TencentCloud
                     bool InstanceTypeHasBeenSet() const;
 
                     /**
-                     * 获取过期时间
-                     * @return CreateTime 过期时间
+                     * 获取<p>过期时间</p>
+                     * @return CreateTime <p>过期时间</p>
                      * 
                      */
                     uint64_t GetCreateTime() const;
 
                     /**
-                     * 设置过期时间
-                     * @param _createTime 过期时间
+                     * 设置<p>过期时间</p>
+                     * @param _createTime <p>过期时间</p>
                      * 
                      */
                     void SetCreateTime(const uint64_t& _createTime);
@@ -410,15 +406,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取为了兼容托管版，固定值 0
-                     * @return NodeCount 为了兼容托管版，固定值 0
+                     * 获取<p>为了兼容托管版，固定值 0</p>
+                     * @return NodeCount <p>为了兼容托管版，固定值 0</p>
                      * 
                      */
                     int64_t GetNodeCount() const;
 
                     /**
-                     * 设置为了兼容托管版，固定值 0
-                     * @param _nodeCount 为了兼容托管版，固定值 0
+                     * 设置<p>为了兼容托管版，固定值 0</p>
+                     * @param _nodeCount <p>为了兼容托管版，固定值 0</p>
                      * 
                      */
                     void SetNodeCount(const int64_t& _nodeCount);
@@ -431,15 +427,15 @@ namespace TencentCloud
                     bool NodeCountHasBeenSet() const;
 
                     /**
-                     * 获取为了兼容托管版，固定值 0
-                     * @return MaxStorage 为了兼容托管版，固定值 0
+                     * 获取<p>为了兼容托管版，固定值 0</p>
+                     * @return MaxStorage <p>为了兼容托管版，固定值 0</p>
                      * 
                      */
                     int64_t GetMaxStorage() const;
 
                     /**
-                     * 设置为了兼容托管版，固定值 0
-                     * @param _maxStorage 为了兼容托管版，固定值 0
+                     * 设置<p>为了兼容托管版，固定值 0</p>
+                     * @param _maxStorage <p>为了兼容托管版，固定值 0</p>
                      * 
                      */
                     void SetMaxStorage(const int64_t& _maxStorage);
@@ -452,15 +448,15 @@ namespace TencentCloud
                     bool MaxStorageHasBeenSet() const;
 
                     /**
-                     * 获取隔离时间
-                     * @return IsolatedTime 隔离时间
+                     * 获取<p>隔离时间</p>
+                     * @return IsolatedTime <p>隔离时间</p>
                      * 
                      */
                     uint64_t GetIsolatedTime() const;
 
                     /**
-                     * 设置隔离时间
-                     * @param _isolatedTime 隔离时间
+                     * 设置<p>隔离时间</p>
+                     * @param _isolatedTime <p>隔离时间</p>
                      * 
                      */
                     void SetIsolatedTime(const uint64_t& _isolatedTime);
@@ -473,15 +469,15 @@ namespace TencentCloud
                     bool IsolatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取Serverless 扩展字段
-                     * @return ServerlessExt Serverless 扩展字段
+                     * 获取<p>Serverless 扩展字段</p>
+                     * @return ServerlessExt <p>Serverless 扩展字段</p>
                      * 
                      */
                     std::string GetServerlessExt() const;
 
                     /**
-                     * 设置Serverless 扩展字段
-                     * @param _serverlessExt Serverless 扩展字段
+                     * 设置<p>Serverless 扩展字段</p>
+                     * @param _serverlessExt <p>Serverless 扩展字段</p>
                      * 
                      */
                     void SetServerlessExt(const std::string& _serverlessExt);
@@ -494,15 +490,15 @@ namespace TencentCloud
                     bool ServerlessExtHasBeenSet() const;
 
                     /**
-                     * 获取实例标签列表
-                     * @return Tags 实例标签列表
+                     * 获取<p>实例标签列表</p>
+                     * @return Tags <p>实例标签列表</p>
                      * 
                      */
                     std::vector<RabbitMQServerlessTag> GetTags() const;
 
                     /**
-                     * 设置实例标签列表
-                     * @param _tags 实例标签列表
+                     * 设置<p>实例标签列表</p>
+                     * @param _tags <p>实例标签列表</p>
                      * 
                      */
                     void SetTags(const std::vector<RabbitMQServerlessTag>& _tags);
@@ -514,140 +510,166 @@ namespace TencentCloud
                      */
                     bool TagsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>公网TLS接入点</p>
+                     * @return TlsPublicAccessEndpoint <p>公网TLS接入点</p>
+                     * 
+                     */
+                    std::string GetTlsPublicAccessEndpoint() const;
+
+                    /**
+                     * 设置<p>公网TLS接入点</p>
+                     * @param _tlsPublicAccessEndpoint <p>公网TLS接入点</p>
+                     * 
+                     */
+                    void SetTlsPublicAccessEndpoint(const std::string& _tlsPublicAccessEndpoint);
+
+                    /**
+                     * 判断参数 TlsPublicAccessEndpoint 是否已赋值
+                     * @return TlsPublicAccessEndpoint 是否已赋值
+                     * 
+                     */
+                    bool TlsPublicAccessEndpointHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例Id
+                     * <p>实例Id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 实例名称
+                     * <p>实例名称</p>
                      */
                     std::string m_instanceName;
                     bool m_instanceNameHasBeenSet;
 
                     /**
-                     * 实例版本号
+                     * <p>实例版本号</p>
                      */
                     std::string m_instanceVersion;
                     bool m_instanceVersionHasBeenSet;
 
                     /**
-                     * 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+                     * <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * TPS
+                     * <p>TPS</p>
                      */
                     int64_t m_maxTps;
                     bool m_maxTpsHasBeenSet;
 
                     /**
-                     * 带宽
+                     * <p>带宽</p>
                      */
                     int64_t m_maxBandWidth;
                     bool m_maxBandWidthHasBeenSet;
 
                     /**
-                     * 集群过期时间
+                     * <p>集群过期时间</p>
                      */
                     uint64_t m_expireTime;
                     bool m_expireTimeHasBeenSet;
 
                     /**
-                     * 自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
+                     * <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
                      */
                     uint64_t m_autoRenewFlag;
                     bool m_autoRenewFlagHasBeenSet;
 
                     /**
-                     * 0-后付费，1-预付费
+                     * <p>0-后付费，1-预付费</p>
                      */
                     uint64_t m_payMode;
                     bool m_payModeHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 集群规格
+                     * <p>集群规格</p>
                      */
                     std::string m_specName;
                     bool m_specNameHasBeenSet;
 
                     /**
-                     * 异常信息
+                     * <p>异常信息</p>
                      */
                     std::string m_exceptionInformation;
                     bool m_exceptionInformationHasBeenSet;
 
                     /**
-                     * 公网接入点
+                     * <p>公网接入点</p>
                      */
                     std::string m_publicAccessEndpoint;
                     bool m_publicAccessEndpointHasBeenSet;
 
                     /**
-                     * 私有网络接入点
+                     * <p>私有网络接入点</p>
                      */
                     std::vector<RabbitMQServerlessEndpoint> m_vpcs;
                     bool m_vpcsHasBeenSet;
 
                     /**
-                     * 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
+                     * <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
                      */
                     int64_t m_clusterStatus;
                     bool m_clusterStatusHasBeenSet;
 
                     /**
-                     * 集群类型：1
+                     * <p>集群类型：1</p>
                      */
                     uint64_t m_instanceType;
                     bool m_instanceTypeHasBeenSet;
 
                     /**
-                     * 过期时间
+                     * <p>过期时间</p>
                      */
                     uint64_t m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 为了兼容托管版，固定值 0
+                     * <p>为了兼容托管版，固定值 0</p>
                      */
                     int64_t m_nodeCount;
                     bool m_nodeCountHasBeenSet;
 
                     /**
-                     * 为了兼容托管版，固定值 0
+                     * <p>为了兼容托管版，固定值 0</p>
                      */
                     int64_t m_maxStorage;
                     bool m_maxStorageHasBeenSet;
 
                     /**
-                     * 隔离时间
+                     * <p>隔离时间</p>
                      */
                     uint64_t m_isolatedTime;
                     bool m_isolatedTimeHasBeenSet;
 
                     /**
-                     * Serverless 扩展字段
+                     * <p>Serverless 扩展字段</p>
                      */
                     std::string m_serverlessExt;
                     bool m_serverlessExtHasBeenSet;
 
                     /**
-                     * 实例标签列表
+                     * <p>实例标签列表</p>
                      */
                     std::vector<RabbitMQServerlessTag> m_tags;
                     bool m_tagsHasBeenSet;
+
+                    /**
+                     * <p>公网TLS接入点</p>
+                     */
+                    std::string m_tlsPublicAccessEndpoint;
+                    bool m_tlsPublicAccessEndpointHasBeenSet;
 
                 };
             }

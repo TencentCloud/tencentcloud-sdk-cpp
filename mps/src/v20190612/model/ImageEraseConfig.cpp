@@ -21,7 +21,8 @@ using namespace TencentCloud::Mps::V20190612::Model;
 using namespace std;
 
 ImageEraseConfig::ImageEraseConfig() :
-    m_imageEraseLogoHasBeenSet(false)
+    m_imageEraseLogoHasBeenSet(false),
+    m_imageEraseObjectHasBeenSet(false)
 {
 }
 
@@ -47,6 +48,23 @@ CoreInternalOutcome ImageEraseConfig::Deserialize(const rapidjson::Value &value)
         m_imageEraseLogoHasBeenSet = true;
     }
 
+    if (value.HasMember("ImageEraseObject") && !value["ImageEraseObject"].IsNull())
+    {
+        if (!value["ImageEraseObject"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ImageEraseConfig.ImageEraseObject` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_imageEraseObject.Deserialize(value["ImageEraseObject"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_imageEraseObjectHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -61,6 +79,15 @@ void ImageEraseConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_imageEraseLogo.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_imageEraseObjectHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ImageEraseObject";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_imageEraseObject.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -80,5 +107,21 @@ void ImageEraseConfig::SetImageEraseLogo(const ImageEraseLogoConfig& _imageErase
 bool ImageEraseConfig::ImageEraseLogoHasBeenSet() const
 {
     return m_imageEraseLogoHasBeenSet;
+}
+
+ImageEraseObjectConfig ImageEraseConfig::GetImageEraseObject() const
+{
+    return m_imageEraseObject;
+}
+
+void ImageEraseConfig::SetImageEraseObject(const ImageEraseObjectConfig& _imageEraseObject)
+{
+    m_imageEraseObject = _imageEraseObject;
+    m_imageEraseObjectHasBeenSet = true;
+}
+
+bool ImageEraseConfig::ImageEraseObjectHasBeenSet() const
+{
+    return m_imageEraseObjectHasBeenSet;
 }
 

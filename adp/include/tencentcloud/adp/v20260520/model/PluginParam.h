@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/adp/v20260520/model/ParamValueConfig.h>
 
 
 namespace TencentCloud
@@ -47,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取参数配置是否隐藏不可见
-                     * @return IsGlobalHidden 参数配置是否隐藏不可见
+                     * 获取<p>参数配置是否隐藏不可见</p>
+                     * @return IsGlobalHidden <p>参数配置是否隐藏不可见</p>
                      * 
                      */
                     bool GetIsGlobalHidden() const;
 
                     /**
-                     * 设置参数配置是否隐藏不可见
-                     * @param _isGlobalHidden 参数配置是否隐藏不可见
+                     * 设置<p>参数配置是否隐藏不可见</p>
+                     * @param _isGlobalHidden <p>参数配置是否隐藏不可见</p>
                      * 
                      */
                     void SetIsGlobalHidden(const bool& _isGlobalHidden);
@@ -68,15 +69,15 @@ namespace TencentCloud
                     bool IsGlobalHiddenHasBeenSet() const;
 
                     /**
-                     * 获取参数是否必填
-                     * @return IsRequired 参数是否必填
+                     * 获取<p>参数是否必填</p>
+                     * @return IsRequired <p>参数是否必填</p>
                      * 
                      */
                     bool GetIsRequired() const;
 
                     /**
-                     * 设置参数是否必填
-                     * @param _isRequired 参数是否必填
+                     * 设置<p>参数是否必填</p>
+                     * @param _isRequired <p>参数是否必填</p>
                      * 
                      */
                     void SetIsRequired(const bool& _isRequired);
@@ -89,15 +90,15 @@ namespace TencentCloud
                     bool IsRequiredHasBeenSet() const;
 
                     /**
-                     * 获取参数名称
-                     * @return Name 参数名称
+                     * 获取<p>参数名称</p>
+                     * @return Name <p>参数名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置参数名称
-                     * @param _name 参数名称
+                     * 设置<p>参数名称</p>
+                     * @param _name <p>参数名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -110,15 +111,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取参数值
-                     * @return Value 参数值
+                     * 获取<p>参数值</p>
+                     * @return Value <p>参数值</p>
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置参数值
-                     * @param _value 参数值
+                     * 设置<p>参数值</p>
+                     * @param _value <p>参数值</p>
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -130,31 +131,63 @@ namespace TencentCloud
                      */
                     bool ValueHasBeenSet() const;
 
+                    /**
+                     * 获取<p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DefaultValueConfig <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ParamValueConfig GetDefaultValueConfig() const;
+
+                    /**
+                     * 设置<p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _defaultValueConfig <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetDefaultValueConfig(const ParamValueConfig& _defaultValueConfig);
+
+                    /**
+                     * 判断参数 DefaultValueConfig 是否已赋值
+                     * @return DefaultValueConfig 是否已赋值
+                     * 
+                     */
+                    bool DefaultValueConfigHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 参数配置是否隐藏不可见
+                     * <p>参数配置是否隐藏不可见</p>
                      */
                     bool m_isGlobalHidden;
                     bool m_isGlobalHiddenHasBeenSet;
 
                     /**
-                     * 参数是否必填
+                     * <p>参数是否必填</p>
                      */
                     bool m_isRequired;
                     bool m_isRequiredHasBeenSet;
 
                     /**
-                     * 参数名称
+                     * <p>参数名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 参数值
+                     * <p>参数值</p>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
+
+                    /**
+                     * <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ParamValueConfig m_defaultValueConfig;
+                    bool m_defaultValueConfigHasBeenSet;
 
                 };
             }

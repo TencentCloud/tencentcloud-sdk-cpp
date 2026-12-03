@@ -614,6 +614,27 @@ namespace TencentCloud
                      */
                     bool ServiceLevelModeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+                     * @return PostpaidBillingStatus <p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+                     * 
+                     */
+                    std::string GetPostpaidBillingStatus() const;
+
+                    /**
+                     * 设置<p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+                     * @param _postpaidBillingStatus <p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+                     * 
+                     */
+                    void SetPostpaidBillingStatus(const std::string& _postpaidBillingStatus);
+
+                    /**
+                     * 判断参数 PostpaidBillingStatus 是否已赋值
+                     * @return PostpaidBillingStatus 是否已赋值
+                     * 
+                     */
+                    bool PostpaidBillingStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -777,6 +798,12 @@ namespace TencentCloud
                      */
                     uint64_t m_serviceLevelMode;
                     bool m_serviceLevelModeHasBeenSet;
+
+                    /**
+                     * <p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+                     */
+                    std::string m_postpaidBillingStatus;
+                    bool m_postpaidBillingStatusHasBeenSet;
 
                 };
             }

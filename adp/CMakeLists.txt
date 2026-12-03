@@ -66,6 +66,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/DescribeMsgRecordListRequest.h
   include/tencentcloud/adp/v20260520/model/WeeklyTime.h
   include/tencentcloud/adp/v20260520/model/UsageSummary.h
+  include/tencentcloud/adp/v20260520/model/DescribeResourceUsageListResponse.h
   include/tencentcloud/adp/v20260520/model/FileVolumeMount.h
   include/tencentcloud/adp/v20260520/model/SkillReferenceSummary.h
   include/tencentcloud/adp/v20260520/model/BillingAttribute.h
@@ -74,6 +75,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/AgentSpec.h
   include/tencentcloud/adp/v20260520/model/ClawAgentConfig.h
   include/tencentcloud/adp/v20260520/model/ModelLimit.h
+  include/tencentcloud/adp/v20260520/model/ParamValueConfig.h
   include/tencentcloud/adp/v20260520/model/Distribution.h
   include/tencentcloud/adp/v20260520/model/CreatePluginRequest.h
   include/tencentcloud/adp/v20260520/model/ThinkModel.h
@@ -93,6 +95,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/MCPResourceContents.h
   include/tencentcloud/adp/v20260520/model/DescribeUsageDetailListResponse.h
   include/tencentcloud/adp/v20260520/model/DescribeAppTriggerResponse.h
+  include/tencentcloud/adp/v20260520/model/DescribeResourceUsageListRequest.h
   include/tencentcloud/adp/v20260520/model/CallMCPToolRequest.h
   include/tencentcloud/adp/v20260520/model/ModifyVariableResponse.h
   include/tencentcloud/adp/v20260520/model/DescribeKBSummaryListRequest.h
@@ -121,7 +124,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/DescribeConflictQASummaryListResponse.h
   include/tencentcloud/adp/v20260520/model/DescribeConversationListRequest.h
   include/tencentcloud/adp/v20260520/model/ModelDetailInfo.h
-  include/tencentcloud/adp/v20260520/model/ModifyVariableRequest.h
+  include/tencentcloud/adp/v20260520/model/ConversationSecureInput.h
   include/tencentcloud/adp/v20260520/model/DescribeConcurrencyLimitDetailListRequest.h
   include/tencentcloud/adp/v20260520/model/DescribeNodeRunDetailResponse.h
   include/tencentcloud/adp/v20260520/model/MCPPluginConfig.h
@@ -166,6 +169,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/CreateKBRequest.h
   include/tencentcloud/adp/v20260520/model/CreateWorkflowRunResponse.h
   include/tencentcloud/adp/v20260520/model/DeleteMsgRecordCategoryResponse.h
+  include/tencentcloud/adp/v20260520/model/CommandExecutionInfo.h
   include/tencentcloud/adp/v20260520/model/GenerateModel.h
   include/tencentcloud/adp/v20260520/model/FavoriteSkillResponse.h
   include/tencentcloud/adp/v20260520/model/SkillShare.h
@@ -182,7 +186,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/PauseAppTriggerRequest.h
   include/tencentcloud/adp/v20260520/model/UnfavoritePromptTemplateResponse.h
   include/tencentcloud/adp/v20260520/model/MetaValue.h
-  include/tencentcloud/adp/v20260520/model/LabelTermModifyItem.h
+  include/tencentcloud/adp/v20260520/model/ConversationSecureInputItem.h
   include/tencentcloud/adp/v20260520/model/DescribePluginResponse.h
   include/tencentcloud/adp/v20260520/model/QACreateSpec.h
   include/tencentcloud/adp/v20260520/model/ModelParameter.h
@@ -198,6 +202,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/Statistic.h
   include/tencentcloud/adp/v20260520/model/QASegmentHighlight.h
   include/tencentcloud/adp/v20260520/model/DescribeSkillCategoryListResponse.h
+  include/tencentcloud/adp/v20260520/model/ResourceUsage.h
   include/tencentcloud/adp/v20260520/model/LarkChannelConfig.h
   include/tencentcloud/adp/v20260520/model/TimeRange.h
   include/tencentcloud/adp/v20260520/model/DescribeConsumptionDetailListResponse.h
@@ -277,6 +282,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/PromptTemplateSummary.h
   include/tencentcloud/adp/v20260520/model/ExportQARequest.h
   include/tencentcloud/adp/v20260520/model/DescribeSystemVariableListRequest.h
+  include/tencentcloud/adp/v20260520/model/FixedValue.h
   include/tencentcloud/adp/v20260520/model/DescribeReleaseSummaryResponse.h
   include/tencentcloud/adp/v20260520/model/QASummary.h
   include/tencentcloud/adp/v20260520/model/MCPToolConfig.h
@@ -387,7 +393,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/AgentBuiltinTool.h
   include/tencentcloud/adp/v20260520/model/CreateAgentRequest.h
   include/tencentcloud/adp/v20260520/model/ConversationExperience.h
-  include/tencentcloud/adp/v20260520/model/DeletePluginResponse.h
+  include/tencentcloud/adp/v20260520/model/DescribeSkillReferenceListRequest.h
   include/tencentcloud/adp/v20260520/model/DeletePluginRequest.h
   include/tencentcloud/adp/v20260520/model/AIOptimizeModel.h
   include/tencentcloud/adp/v20260520/model/SearchFilterConfig.h
@@ -480,6 +486,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/DBRetrievalConfig.h
   include/tencentcloud/adp/v20260520/model/ModelBadge.h
   include/tencentcloud/adp/v20260520/model/KBModelConfig.h
+  include/tencentcloud/adp/v20260520/model/LabelTermModifyItem.h
   include/tencentcloud/adp/v20260520/model/TokenUsage.h
   include/tencentcloud/adp/v20260520/model/PlatformUsageSummary.h
   include/tencentcloud/adp/v20260520/model/DeleteLabelListResponse.h
@@ -621,7 +628,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/CreatePromptTemplateResponse.h
   include/tencentcloud/adp/v20260520/model/AccessKeyPassThroughConfig.h
   include/tencentcloud/adp/v20260520/model/FavoritePromptTemplateRequest.h
-  include/tencentcloud/adp/v20260520/model/DescribeSkillReferenceListRequest.h
+  include/tencentcloud/adp/v20260520/model/DeletePluginResponse.h
   include/tencentcloud/adp/v20260520/model/AppTriggerParamBindingConfig.h
   include/tencentcloud/adp/v20260520/model/CreateSkillResponse.h
   include/tencentcloud/adp/v20260520/model/DescribeAuditLogListRequest.h
@@ -667,6 +674,7 @@ set(adp_public_header_model
   include/tencentcloud/adp/v20260520/model/ConversationQuestionnaire.h
   include/tencentcloud/adp/v20260520/model/SimilarQuestionStat.h
   include/tencentcloud/adp/v20260520/model/DescribeSystemVariableListResponse.h
+  include/tencentcloud/adp/v20260520/model/ModifyVariableRequest.h
   include/tencentcloud/adp/v20260520/model/DeletePromptTemplateLabelResponse.h
   include/tencentcloud/adp/v20260520/model/AppAdvancedConf.h
   include/tencentcloud/adp/v20260520/model/KBSummary.h
@@ -725,6 +733,7 @@ set(adp_src
   src/v20260520/model/DescribeMsgRecordListRequest.cpp
   src/v20260520/model/WeeklyTime.cpp
   src/v20260520/model/UsageSummary.cpp
+  src/v20260520/model/DescribeResourceUsageListResponse.cpp
   src/v20260520/model/FileVolumeMount.cpp
   src/v20260520/model/SkillReferenceSummary.cpp
   src/v20260520/model/BillingAttribute.cpp
@@ -733,6 +742,7 @@ set(adp_src
   src/v20260520/model/AgentSpec.cpp
   src/v20260520/model/ClawAgentConfig.cpp
   src/v20260520/model/ModelLimit.cpp
+  src/v20260520/model/ParamValueConfig.cpp
   src/v20260520/model/Distribution.cpp
   src/v20260520/model/CreatePluginRequest.cpp
   src/v20260520/model/ThinkModel.cpp
@@ -752,6 +762,7 @@ set(adp_src
   src/v20260520/model/MCPResourceContents.cpp
   src/v20260520/model/DescribeUsageDetailListResponse.cpp
   src/v20260520/model/DescribeAppTriggerResponse.cpp
+  src/v20260520/model/DescribeResourceUsageListRequest.cpp
   src/v20260520/model/CallMCPToolRequest.cpp
   src/v20260520/model/ModifyVariableResponse.cpp
   src/v20260520/model/DescribeKBSummaryListRequest.cpp
@@ -780,7 +791,7 @@ set(adp_src
   src/v20260520/model/DescribeConflictQASummaryListResponse.cpp
   src/v20260520/model/DescribeConversationListRequest.cpp
   src/v20260520/model/ModelDetailInfo.cpp
-  src/v20260520/model/ModifyVariableRequest.cpp
+  src/v20260520/model/ConversationSecureInput.cpp
   src/v20260520/model/DescribeConcurrencyLimitDetailListRequest.cpp
   src/v20260520/model/DescribeNodeRunDetailResponse.cpp
   src/v20260520/model/MCPPluginConfig.cpp
@@ -825,6 +836,7 @@ set(adp_src
   src/v20260520/model/CreateKBRequest.cpp
   src/v20260520/model/CreateWorkflowRunResponse.cpp
   src/v20260520/model/DeleteMsgRecordCategoryResponse.cpp
+  src/v20260520/model/CommandExecutionInfo.cpp
   src/v20260520/model/GenerateModel.cpp
   src/v20260520/model/FavoriteSkillResponse.cpp
   src/v20260520/model/SkillShare.cpp
@@ -841,7 +853,7 @@ set(adp_src
   src/v20260520/model/PauseAppTriggerRequest.cpp
   src/v20260520/model/UnfavoritePromptTemplateResponse.cpp
   src/v20260520/model/MetaValue.cpp
-  src/v20260520/model/LabelTermModifyItem.cpp
+  src/v20260520/model/ConversationSecureInputItem.cpp
   src/v20260520/model/DescribePluginResponse.cpp
   src/v20260520/model/QACreateSpec.cpp
   src/v20260520/model/ModelParameter.cpp
@@ -857,6 +869,7 @@ set(adp_src
   src/v20260520/model/Statistic.cpp
   src/v20260520/model/QASegmentHighlight.cpp
   src/v20260520/model/DescribeSkillCategoryListResponse.cpp
+  src/v20260520/model/ResourceUsage.cpp
   src/v20260520/model/LarkChannelConfig.cpp
   src/v20260520/model/TimeRange.cpp
   src/v20260520/model/DescribeConsumptionDetailListResponse.cpp
@@ -936,6 +949,7 @@ set(adp_src
   src/v20260520/model/PromptTemplateSummary.cpp
   src/v20260520/model/ExportQARequest.cpp
   src/v20260520/model/DescribeSystemVariableListRequest.cpp
+  src/v20260520/model/FixedValue.cpp
   src/v20260520/model/DescribeReleaseSummaryResponse.cpp
   src/v20260520/model/QASummary.cpp
   src/v20260520/model/MCPToolConfig.cpp
@@ -1046,7 +1060,7 @@ set(adp_src
   src/v20260520/model/AgentBuiltinTool.cpp
   src/v20260520/model/CreateAgentRequest.cpp
   src/v20260520/model/ConversationExperience.cpp
-  src/v20260520/model/DeletePluginResponse.cpp
+  src/v20260520/model/DescribeSkillReferenceListRequest.cpp
   src/v20260520/model/DeletePluginRequest.cpp
   src/v20260520/model/AIOptimizeModel.cpp
   src/v20260520/model/SearchFilterConfig.cpp
@@ -1139,6 +1153,7 @@ set(adp_src
   src/v20260520/model/DBRetrievalConfig.cpp
   src/v20260520/model/ModelBadge.cpp
   src/v20260520/model/KBModelConfig.cpp
+  src/v20260520/model/LabelTermModifyItem.cpp
   src/v20260520/model/TokenUsage.cpp
   src/v20260520/model/PlatformUsageSummary.cpp
   src/v20260520/model/DeleteLabelListResponse.cpp
@@ -1280,7 +1295,7 @@ set(adp_src
   src/v20260520/model/CreatePromptTemplateResponse.cpp
   src/v20260520/model/AccessKeyPassThroughConfig.cpp
   src/v20260520/model/FavoritePromptTemplateRequest.cpp
-  src/v20260520/model/DescribeSkillReferenceListRequest.cpp
+  src/v20260520/model/DeletePluginResponse.cpp
   src/v20260520/model/AppTriggerParamBindingConfig.cpp
   src/v20260520/model/CreateSkillResponse.cpp
   src/v20260520/model/DescribeAuditLogListRequest.cpp
@@ -1326,6 +1341,7 @@ set(adp_src
   src/v20260520/model/ConversationQuestionnaire.cpp
   src/v20260520/model/SimilarQuestionStat.cpp
   src/v20260520/model/DescribeSystemVariableListResponse.cpp
+  src/v20260520/model/ModifyVariableRequest.cpp
   src/v20260520/model/DeletePromptTemplateLabelResponse.cpp
   src/v20260520/model/AppAdvancedConf.cpp
   src/v20260520/model/KBSummary.cpp

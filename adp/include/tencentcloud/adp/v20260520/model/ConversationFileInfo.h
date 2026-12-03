@@ -173,27 +173,6 @@ namespace TencentCloud
                     bool FileUrlHasBeenSet() const;
 
                     /**
-                     * 获取<p>文件在沙箱中的原始路径</p>
-                     * @return LocalPath <p>文件在沙箱中的原始路径</p>
-                     * 
-                     */
-                    std::string GetLocalPath() const;
-
-                    /**
-                     * 设置<p>文件在沙箱中的原始路径</p>
-                     * @param _localPath <p>文件在沙箱中的原始路径</p>
-                     * 
-                     */
-                    void SetLocalPath(const std::string& _localPath);
-
-                    /**
-                     * 判断参数 LocalPath 是否已赋值
-                     * @return LocalPath 是否已赋值
-                     * 
-                     */
-                    bool LocalPathHasBeenSet() const;
-
-                    /**
                      * 获取<p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
                      * @return AuditStatus <p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
                      * 
@@ -213,6 +192,27 @@ namespace TencentCloud
                      * 
                      */
                     bool AuditStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>文件在沙箱中的原始路径</p>
+                     * @return LocalPath <p>文件在沙箱中的原始路径</p>
+                     * 
+                     */
+                    std::string GetLocalPath() const;
+
+                    /**
+                     * 设置<p>文件在沙箱中的原始路径</p>
+                     * @param _localPath <p>文件在沙箱中的原始路径</p>
+                     * 
+                     */
+                    void SetLocalPath(const std::string& _localPath);
+
+                    /**
+                     * 判断参数 LocalPath 是否已赋值
+                     * @return LocalPath 是否已赋值
+                     * 
+                     */
+                    bool LocalPathHasBeenSet() const;
 
                 private:
 
@@ -253,16 +253,16 @@ namespace TencentCloud
                     bool m_fileUrlHasBeenSet;
 
                     /**
-                     * <p>文件在沙箱中的原始路径</p>
-                     */
-                    std::string m_localPath;
-                    bool m_localPathHasBeenSet;
-
-                    /**
                      * <p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
                      */
                     uint64_t m_auditStatus;
                     bool m_auditStatusHasBeenSet;
+
+                    /**
+                     * <p>文件在沙箱中的原始路径</p>
+                     */
+                    std::string m_localPath;
+                    bool m_localPathHasBeenSet;
 
                 };
             }

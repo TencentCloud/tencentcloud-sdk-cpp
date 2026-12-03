@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取时间片段开始时间，UTC秒数，例如：1662114146
-                     * @return Begin 时间片段开始时间，UTC秒数，例如：1662114146
+                     * 获取<p>时间片段开始时间，UTC秒数，例如：1662114146</p>
+                     * @return Begin <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
                      * 
                      */
                     uint64_t GetBegin() const;
 
                     /**
-                     * 设置时间片段开始时间，UTC秒数，例如：1662114146
-                     * @param _begin 时间片段开始时间，UTC秒数，例如：1662114146
+                     * 设置<p>时间片段开始时间，UTC秒数，例如：1662114146</p>
+                     * @param _begin <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
                      * 
                      */
                     void SetBegin(const uint64_t& _begin);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool BeginHasBeenSet() const;
 
                     /**
-                     * 获取时间片段结束时间，UTC秒数，例如：1662114146
-                     * @return End 时间片段结束时间，UTC秒数，例如：1662114146
+                     * 获取<p>时间片段结束时间，UTC秒数，例如：1662114146</p>
+                     * @return End <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
                      * 
                      */
                     uint64_t GetEnd() const;
 
                     /**
-                     * 设置时间片段结束时间，UTC秒数，例如：1662114146
-                     * @param _end 时间片段结束时间，UTC秒数，例如：1662114146
+                     * 设置<p>时间片段结束时间，UTC秒数，例如：1662114146</p>
+                     * @param _end <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
                      * 
                      */
                     void SetEnd(const uint64_t& _end);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool EndHasBeenSet() const;
 
                     /**
-                     * 获取对应时间片段的播放url
-                     * @return HlsUrl 对应时间片段的播放url
+                     * 获取<p>对应时间片段的hls播放url</p>
+                     * @return HlsUrl <p>对应时间片段的hls播放url</p>
                      * 
                      */
                     std::string GetHlsUrl() const;
 
                     /**
-                     * 设置对应时间片段的播放url
-                     * @param _hlsUrl 对应时间片段的播放url
+                     * 设置<p>对应时间片段的hls播放url</p>
+                     * @param _hlsUrl <p>对应时间片段的hls播放url</p>
                      * 
                      */
                     void SetHlsUrl(const std::string& _hlsUrl);
@@ -109,25 +109,52 @@ namespace TencentCloud
                      */
                     bool HlsUrlHasBeenSet() const;
 
+                    /**
+                     * 获取<p>对应时间片段的flv播放url</p>
+                     * @return FlvUrl <p>对应时间片段的flv播放url</p>
+                     * 
+                     */
+                    std::string GetFlvUrl() const;
+
+                    /**
+                     * 设置<p>对应时间片段的flv播放url</p>
+                     * @param _flvUrl <p>对应时间片段的flv播放url</p>
+                     * 
+                     */
+                    void SetFlvUrl(const std::string& _flvUrl);
+
+                    /**
+                     * 判断参数 FlvUrl 是否已赋值
+                     * @return FlvUrl 是否已赋值
+                     * 
+                     */
+                    bool FlvUrlHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 时间片段开始时间，UTC秒数，例如：1662114146
+                     * <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
                      */
                     uint64_t m_begin;
                     bool m_beginHasBeenSet;
 
                     /**
-                     * 时间片段结束时间，UTC秒数，例如：1662114146
+                     * <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
                      */
                     uint64_t m_end;
                     bool m_endHasBeenSet;
 
                     /**
-                     * 对应时间片段的播放url
+                     * <p>对应时间片段的hls播放url</p>
                      */
                     std::string m_hlsUrl;
                     bool m_hlsUrlHasBeenSet;
+
+                    /**
+                     * <p>对应时间片段的flv播放url</p>
+                     */
+                    std::string m_flvUrl;
+                    bool m_flvUrlHasBeenSet;
 
                 };
             }

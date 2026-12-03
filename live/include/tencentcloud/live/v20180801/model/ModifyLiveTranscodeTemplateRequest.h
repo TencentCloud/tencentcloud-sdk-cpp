@@ -527,6 +527,111 @@ namespace TencentCloud
                     bool AdaptiveChildrenHasBeenSet() const;
 
                     /**
+                     * 获取<p>HLS 分片类型。<br>可选值：ts、fmp4。<br>注：编码方式为 H.265 时生效。</p>
+                     * @return HlsContainerFormat <p>HLS 分片类型。<br>可选值：ts、fmp4。<br>注：编码方式为 H.265 时生效。</p>
+                     * 
+                     */
+                    std::string GetHlsContainerFormat() const;
+
+                    /**
+                     * 设置<p>HLS 分片类型。<br>可选值：ts、fmp4。<br>注：编码方式为 H.265 时生效。</p>
+                     * @param _hlsContainerFormat <p>HLS 分片类型。<br>可选值：ts、fmp4。<br>注：编码方式为 H.265 时生效。</p>
+                     * 
+                     */
+                    void SetHlsContainerFormat(const std::string& _hlsContainerFormat);
+
+                    /**
+                     * 判断参数 HlsContainerFormat 是否已赋值
+                     * @return HlsContainerFormat 是否已赋值
+                     * 
+                     */
+                    bool HlsContainerFormatHasBeenSet() const;
+
+                    /**
+                     * 获取<p>编码标签。<br>可选值：hvc1、hev1。<br>注：HLS 分片类型选择 fmp4 时生效。</p>
+                     * @return HlsMp4VideoCodecTag <p>编码标签。<br>可选值：hvc1、hev1。<br>注：HLS 分片类型选择 fmp4 时生效。</p>
+                     * 
+                     */
+                    std::string GetHlsMp4VideoCodecTag() const;
+
+                    /**
+                     * 设置<p>编码标签。<br>可选值：hvc1、hev1。<br>注：HLS 分片类型选择 fmp4 时生效。</p>
+                     * @param _hlsMp4VideoCodecTag <p>编码标签。<br>可选值：hvc1、hev1。<br>注：HLS 分片类型选择 fmp4 时生效。</p>
+                     * 
+                     */
+                    void SetHlsMp4VideoCodecTag(const std::string& _hlsMp4VideoCodecTag);
+
+                    /**
+                     * 判断参数 HlsMp4VideoCodecTag 是否已赋值
+                     * @return HlsMp4VideoCodecTag 是否已赋值
+                     * 
+                     */
+                    bool HlsMp4VideoCodecTagHasBeenSet() const;
+
+                    /**
+                     * 获取<p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+                     * @return OpenFaceBlur <p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+                     * 
+                     */
+                    int64_t GetOpenFaceBlur() const;
+
+                    /**
+                     * 设置<p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+                     * @param _openFaceBlur <p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+                     * 
+                     */
+                    void SetOpenFaceBlur(const int64_t& _openFaceBlur);
+
+                    /**
+                     * 判断参数 OpenFaceBlur 是否已赋值
+                     * @return OpenFaceBlur 是否已赋值
+                     * 
+                     */
+                    bool OpenFaceBlurHasBeenSet() const;
+
+                    /**
+                     * 获取<p>响度。</p>
+                     * @return Loudness <p>响度。</p>
+                     * 
+                     */
+                    double GetLoudness() const;
+
+                    /**
+                     * 设置<p>响度。</p>
+                     * @param _loudness <p>响度。</p>
+                     * 
+                     */
+                    void SetLoudness(const double& _loudness);
+
+                    /**
+                     * 判断参数 Loudness 是否已赋值
+                     * @return Loudness 是否已赋值
+                     * 
+                     */
+                    bool LoudnessHasBeenSet() const;
+
+                    /**
+                     * 获取<p>直播字幕模板 Id 。</p>
+                     * @return SubtitleTemplateId <p>直播字幕模板 Id 。</p>
+                     * 
+                     */
+                    int64_t GetSubtitleTemplateId() const;
+
+                    /**
+                     * 设置<p>直播字幕模板 Id 。</p>
+                     * @param _subtitleTemplateId <p>直播字幕模板 Id 。</p>
+                     * 
+                     */
+                    void SetSubtitleTemplateId(const int64_t& _subtitleTemplateId);
+
+                    /**
+                     * 判断参数 SubtitleTemplateId 是否已赋值
+                     * @return SubtitleTemplateId 是否已赋值
+                     * 
+                     */
+                    bool SubtitleTemplateIdHasBeenSet() const;
+
+                    /**
                      * 获取<p>是否智能降码，1 表示智能降码。</p>
                      * @return AudienceDrivenTranscode <p>是否智能降码，1 表示智能降码。</p>
                      * 
@@ -567,6 +672,111 @@ namespace TencentCloud
                      * 
                      */
                     bool AudienceThresholdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>音频采样率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+                     * @return AudioSampleRate <p>音频采样率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+                     * 
+                     */
+                    int64_t GetAudioSampleRate() const;
+
+                    /**
+                     * 设置<p>音频采样率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+                     * @param _audioSampleRate <p>音频采样率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+                     * 
+                     */
+                    void SetAudioSampleRate(const int64_t& _audioSampleRate);
+
+                    /**
+                     * 判断参数 AudioSampleRate 是否已赋值
+                     * @return AudioSampleRate 是否已赋值
+                     * 
+                     */
+                    bool AudioSampleRateHasBeenSet() const;
+
+                    /**
+                     * 获取<p>音频声道：1/2</p><p>单位：路</p>
+                     * @return AudioChannels <p>音频声道：1/2</p><p>单位：路</p>
+                     * 
+                     */
+                    int64_t GetAudioChannels() const;
+
+                    /**
+                     * 设置<p>音频声道：1/2</p><p>单位：路</p>
+                     * @param _audioChannels <p>音频声道：1/2</p><p>单位：路</p>
+                     * 
+                     */
+                    void SetAudioChannels(const int64_t& _audioChannels);
+
+                    /**
+                     * 判断参数 AudioChannels 是否已赋值
+                     * @return AudioChannels 是否已赋值
+                     * 
+                     */
+                    bool AudioChannelsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否透传 SEI 信息</p><p>0=否，1=是</p>
+                     * @return PassthroughSEI <p>是否透传 SEI 信息</p><p>0=否，1=是</p>
+                     * 
+                     */
+                    int64_t GetPassthroughSEI() const;
+
+                    /**
+                     * 设置<p>是否透传 SEI 信息</p><p>0=否，1=是</p>
+                     * @param _passthroughSEI <p>是否透传 SEI 信息</p><p>0=否，1=是</p>
+                     * 
+                     */
+                    void SetPassthroughSEI(const int64_t& _passthroughSEI);
+
+                    /**
+                     * 判断参数 PassthroughSEI 是否已赋值
+                     * @return PassthroughSEI 是否已赋值
+                     * 
+                     */
+                    bool PassthroughSEIHasBeenSet() const;
+
+                    /**
+                     * 获取<p>无人观看时停止时长阈值</p><p>单位：秒</p><p>范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+                     * @return IdleStopTime <p>无人观看时停止时长阈值</p><p>单位：秒</p><p>范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+                     * 
+                     */
+                    int64_t GetIdleStopTime() const;
+
+                    /**
+                     * 设置<p>无人观看时停止时长阈值</p><p>单位：秒</p><p>范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+                     * @param _idleStopTime <p>无人观看时停止时长阈值</p><p>单位：秒</p><p>范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+                     * 
+                     */
+                    void SetIdleStopTime(const int64_t& _idleStopTime);
+
+                    /**
+                     * 判断参数 IdleStopTime 是否已赋值
+                     * @return IdleStopTime 是否已赋值
+                     * 
+                     */
+                    bool IdleStopTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>视频码率上限：101 ~ 2000kbps，0表示不配置该项</p><p>单位：kbps</p>
+                     * @return MaxVideoBitrate <p>视频码率上限：101 ~ 2000kbps，0表示不配置该项</p><p>单位：kbps</p>
+                     * 
+                     */
+                    int64_t GetMaxVideoBitrate() const;
+
+                    /**
+                     * 设置<p>视频码率上限：101 ~ 2000kbps，0表示不配置该项</p><p>单位：kbps</p>
+                     * @param _maxVideoBitrate <p>视频码率上限：101 ~ 2000kbps，0表示不配置该项</p><p>单位：kbps</p>
+                     * 
+                     */
+                    void SetMaxVideoBitrate(const int64_t& _maxVideoBitrate);
+
+                    /**
+                     * 判断参数 MaxVideoBitrate 是否已赋值
+                     * @return MaxVideoBitrate 是否已赋值
+                     * 
+                     */
+                    bool MaxVideoBitrateHasBeenSet() const;
 
                 private:
 
@@ -709,6 +919,36 @@ namespace TencentCloud
                     bool m_adaptiveChildrenHasBeenSet;
 
                     /**
+                     * <p>HLS 分片类型。<br>可选值：ts、fmp4。<br>注：编码方式为 H.265 时生效。</p>
+                     */
+                    std::string m_hlsContainerFormat;
+                    bool m_hlsContainerFormatHasBeenSet;
+
+                    /**
+                     * <p>编码标签。<br>可选值：hvc1、hev1。<br>注：HLS 分片类型选择 fmp4 时生效。</p>
+                     */
+                    std::string m_hlsMp4VideoCodecTag;
+                    bool m_hlsMp4VideoCodecTagHasBeenSet;
+
+                    /**
+                     * <p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+                     */
+                    int64_t m_openFaceBlur;
+                    bool m_openFaceBlurHasBeenSet;
+
+                    /**
+                     * <p>响度。</p>
+                     */
+                    double m_loudness;
+                    bool m_loudnessHasBeenSet;
+
+                    /**
+                     * <p>直播字幕模板 Id 。</p>
+                     */
+                    int64_t m_subtitleTemplateId;
+                    bool m_subtitleTemplateIdHasBeenSet;
+
+                    /**
                      * <p>是否智能降码，1 表示智能降码。</p>
                      */
                     int64_t m_audienceDrivenTranscode;
@@ -719,6 +959,36 @@ namespace TencentCloud
                      */
                     int64_t m_audienceThreshold;
                     bool m_audienceThresholdHasBeenSet;
+
+                    /**
+                     * <p>音频采样率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+                     */
+                    int64_t m_audioSampleRate;
+                    bool m_audioSampleRateHasBeenSet;
+
+                    /**
+                     * <p>音频声道：1/2</p><p>单位：路</p>
+                     */
+                    int64_t m_audioChannels;
+                    bool m_audioChannelsHasBeenSet;
+
+                    /**
+                     * <p>是否透传 SEI 信息</p><p>0=否，1=是</p>
+                     */
+                    int64_t m_passthroughSEI;
+                    bool m_passthroughSEIHasBeenSet;
+
+                    /**
+                     * <p>无人观看时停止时长阈值</p><p>单位：秒</p><p>范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+                     */
+                    int64_t m_idleStopTime;
+                    bool m_idleStopTimeHasBeenSet;
+
+                    /**
+                     * <p>视频码率上限：101 ~ 2000kbps，0表示不配置该项</p><p>单位：kbps</p>
+                     */
+                    int64_t m_maxVideoBitrate;
+                    bool m_maxVideoBitrateHasBeenSet;
 
                 };
             }

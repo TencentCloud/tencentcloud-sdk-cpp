@@ -790,6 +790,106 @@ AgsClient::CreateSessionSpaceOutcomeCallable AgsClient::CreateSessionSpaceCallab
     return prom->get_future();
 }
 
+AgsClient::CreateVolumeOutcome AgsClient::CreateVolume(const CreateVolumeRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateVolume");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateVolumeResponse rsp = CreateVolumeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateVolumeOutcome(rsp);
+        else
+            return CreateVolumeOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateVolumeOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::CreateVolumeAsync(const CreateVolumeRequest& request, const CreateVolumeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateVolumeRequest&;
+    using Resp = CreateVolumeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateVolume", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::CreateVolumeOutcomeCallable AgsClient::CreateVolumeCallable(const CreateVolumeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateVolumeOutcome>>();
+    CreateVolumeAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const CreateVolumeRequest&,
+        CreateVolumeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AgsClient::CreateVolumeTemplateOutcome AgsClient::CreateVolumeTemplate(const CreateVolumeTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateVolumeTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateVolumeTemplateResponse rsp = CreateVolumeTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateVolumeTemplateOutcome(rsp);
+        else
+            return CreateVolumeTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateVolumeTemplateOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::CreateVolumeTemplateAsync(const CreateVolumeTemplateRequest& request, const CreateVolumeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateVolumeTemplateRequest&;
+    using Resp = CreateVolumeTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateVolumeTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::CreateVolumeTemplateOutcomeCallable AgsClient::CreateVolumeTemplateCallable(const CreateVolumeTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateVolumeTemplateOutcome>>();
+    CreateVolumeTemplateAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const CreateVolumeTemplateRequest&,
+        CreateVolumeTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 AgsClient::DeleteAPIKeyOutcome AgsClient::DeleteAPIKey(const DeleteAPIKeyRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteAPIKey");
@@ -1332,6 +1432,106 @@ AgsClient::DeleteSessionSpaceOutcomeCallable AgsClient::DeleteSessionSpaceCallab
         const AgsClient*,
         const DeleteSessionSpaceRequest&,
         DeleteSessionSpaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AgsClient::DeleteVolumeOutcome AgsClient::DeleteVolume(const DeleteVolumeRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteVolume");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteVolumeResponse rsp = DeleteVolumeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteVolumeOutcome(rsp);
+        else
+            return DeleteVolumeOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteVolumeOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::DeleteVolumeAsync(const DeleteVolumeRequest& request, const DeleteVolumeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteVolumeRequest&;
+    using Resp = DeleteVolumeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteVolume", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::DeleteVolumeOutcomeCallable AgsClient::DeleteVolumeCallable(const DeleteVolumeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteVolumeOutcome>>();
+    DeleteVolumeAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const DeleteVolumeRequest&,
+        DeleteVolumeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AgsClient::DeleteVolumeTemplateOutcome AgsClient::DeleteVolumeTemplate(const DeleteVolumeTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteVolumeTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteVolumeTemplateResponse rsp = DeleteVolumeTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteVolumeTemplateOutcome(rsp);
+        else
+            return DeleteVolumeTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteVolumeTemplateOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::DeleteVolumeTemplateAsync(const DeleteVolumeTemplateRequest& request, const DeleteVolumeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteVolumeTemplateRequest&;
+    using Resp = DeleteVolumeTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteVolumeTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::DeleteVolumeTemplateOutcomeCallable AgsClient::DeleteVolumeTemplateCallable(const DeleteVolumeTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteVolumeTemplateOutcome>>();
+    DeleteVolumeTemplateAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const DeleteVolumeTemplateRequest&,
+        DeleteVolumeTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2640,6 +2840,106 @@ AgsClient::DescribeSessionsOutcomeCallable AgsClient::DescribeSessionsCallable(c
     return prom->get_future();
 }
 
+AgsClient::DescribeVolumeListOutcome AgsClient::DescribeVolumeList(const DescribeVolumeListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeVolumeList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeVolumeListResponse rsp = DescribeVolumeListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeVolumeListOutcome(rsp);
+        else
+            return DescribeVolumeListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeVolumeListOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::DescribeVolumeListAsync(const DescribeVolumeListRequest& request, const DescribeVolumeListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeVolumeListRequest&;
+    using Resp = DescribeVolumeListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeVolumeList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::DescribeVolumeListOutcomeCallable AgsClient::DescribeVolumeListCallable(const DescribeVolumeListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeVolumeListOutcome>>();
+    DescribeVolumeListAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const DescribeVolumeListRequest&,
+        DescribeVolumeListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AgsClient::DescribeVolumeTemplateListOutcome AgsClient::DescribeVolumeTemplateList(const DescribeVolumeTemplateListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeVolumeTemplateList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeVolumeTemplateListResponse rsp = DescribeVolumeTemplateListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeVolumeTemplateListOutcome(rsp);
+        else
+            return DescribeVolumeTemplateListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeVolumeTemplateListOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::DescribeVolumeTemplateListAsync(const DescribeVolumeTemplateListRequest& request, const DescribeVolumeTemplateListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeVolumeTemplateListRequest&;
+    using Resp = DescribeVolumeTemplateListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeVolumeTemplateList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::DescribeVolumeTemplateListOutcomeCallable AgsClient::DescribeVolumeTemplateListCallable(const DescribeVolumeTemplateListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeVolumeTemplateListOutcome>>();
+    DescribeVolumeTemplateListAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const DescribeVolumeTemplateListRequest&,
+        DescribeVolumeTemplateListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 AgsClient::GetSkillPackageDownloadURLOutcome AgsClient::GetSkillPackageDownloadURL(const GetSkillPackageDownloadURLRequest &request)
 {
     auto outcome = MakeRequest(request, "GetSkillPackageDownloadURL");
@@ -3532,6 +3832,106 @@ AgsClient::UpdateSandboxToolOutcomeCallable AgsClient::UpdateSandboxToolCallable
         const AgsClient*,
         const UpdateSandboxToolRequest&,
         UpdateSandboxToolOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AgsClient::UpdateVolumeOutcome AgsClient::UpdateVolume(const UpdateVolumeRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateVolume");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateVolumeResponse rsp = UpdateVolumeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateVolumeOutcome(rsp);
+        else
+            return UpdateVolumeOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateVolumeOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::UpdateVolumeAsync(const UpdateVolumeRequest& request, const UpdateVolumeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateVolumeRequest&;
+    using Resp = UpdateVolumeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateVolume", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::UpdateVolumeOutcomeCallable AgsClient::UpdateVolumeCallable(const UpdateVolumeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateVolumeOutcome>>();
+    UpdateVolumeAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const UpdateVolumeRequest&,
+        UpdateVolumeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AgsClient::UpdateVolumeTemplateOutcome AgsClient::UpdateVolumeTemplate(const UpdateVolumeTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateVolumeTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateVolumeTemplateResponse rsp = UpdateVolumeTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateVolumeTemplateOutcome(rsp);
+        else
+            return UpdateVolumeTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateVolumeTemplateOutcome(outcome.GetError());
+    }
+}
+
+void AgsClient::UpdateVolumeTemplateAsync(const UpdateVolumeTemplateRequest& request, const UpdateVolumeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateVolumeTemplateRequest&;
+    using Resp = UpdateVolumeTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateVolumeTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AgsClient::UpdateVolumeTemplateOutcomeCallable AgsClient::UpdateVolumeTemplateCallable(const UpdateVolumeTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateVolumeTemplateOutcome>>();
+    UpdateVolumeTemplateAsync(
+    request,
+    [prom](
+        const AgsClient*,
+        const UpdateVolumeTemplateRequest&,
+        UpdateVolumeTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

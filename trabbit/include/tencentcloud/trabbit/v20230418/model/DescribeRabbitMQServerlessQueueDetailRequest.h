@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例Id
-                     * @return InstanceId 实例Id
+                     * 获取<p>实例Id</p>
+                     * @return InstanceId <p>实例Id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例Id
-                     * @param _instanceId 实例Id
+                     * 设置<p>实例Id</p>
+                     * @param _instanceId <p>实例Id</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取Vhost参数
-                     * @return VirtualHost Vhost参数
+                     * 获取<p>Vhost参数</p>
+                     * @return VirtualHost <p>Vhost参数</p>
                      * 
                      */
                     std::string GetVirtualHost() const;
 
                     /**
-                     * 设置Vhost参数
-                     * @param _virtualHost Vhost参数
+                     * 设置<p>Vhost参数</p>
+                     * @param _virtualHost <p>Vhost参数</p>
                      * 
                      */
                     void SetVirtualHost(const std::string& _virtualHost);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool VirtualHostHasBeenSet() const;
 
                     /**
-                     * 获取队列名称
-                     * @return QueueName 队列名称
+                     * 获取<p>队列名称</p>
+                     * @return QueueName <p>队列名称</p>
                      * 
                      */
                     std::string GetQueueName() const;
 
                     /**
-                     * 设置队列名称
-                     * @param _queueName 队列名称
+                     * 设置<p>队列名称</p>
+                     * @param _queueName <p>队列名称</p>
                      * 
                      */
                     void SetQueueName(const std::string& _queueName);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 实例Id
+                     * <p>实例Id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * Vhost参数
+                     * <p>Vhost参数</p>
                      */
                     std::string m_virtualHost;
                     bool m_virtualHostHasBeenSet;
 
                     /**
-                     * 队列名称
+                     * <p>队列名称</p>
                      */
                     std::string m_queueName;
                     bool m_queueNameHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取每页返回的最大项目数量，不填默认为10
-                     * @return PageSize 每页返回的最大项目数量，不填默认为10
+                     * 获取<p>每页返回的最大项目数量，不填默认为10</p>
+                     * @return PageSize <p>每页返回的最大项目数量，不填默认为10</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置每页返回的最大项目数量，不填默认为10
-                     * @param _pageSize 每页返回的最大项目数量，不填默认为10
+                     * 设置<p>每页返回的最大项目数量，不填默认为10</p>
+                     * @param _pageSize <p>每页返回的最大项目数量，不填默认为10</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取当前页码，不填默认为1（首页）
-                     * @return PageNumber 当前页码，不填默认为1（首页）
+                     * 获取<p>当前页码，不填默认为1（首页）</p>
+                     * @return PageNumber <p>当前页码，不填默认为1（首页）</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置当前页码，不填默认为1（首页）
-                     * @param _pageNumber 当前页码，不填默认为1（首页）
+                     * 设置<p>当前页码，不填默认为1（首页）</p>
+                     * @param _pageNumber <p>当前页码，不填默认为1（首页）</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 每页返回的最大项目数量，不填默认为10
+                     * <p>每页返回的最大项目数量，不填默认为10</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * 当前页码，不填默认为1（首页）
+                     * <p>当前页码，不填默认为1（首页）</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;

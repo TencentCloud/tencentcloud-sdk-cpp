@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群实例Id
-                     * @return InstanceId 集群实例Id
+                     * 获取<p>集群实例Id</p>
+                     * @return InstanceId <p>集群实例Id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置集群实例Id
-                     * @param _instanceId 集群实例Id
+                     * 设置<p>集群实例Id</p>
+                     * @param _instanceId <p>集群实例Id</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取vhost名,不传则查询全部
-                     * @return VirtualHost vhost名,不传则查询全部
+                     * 获取<p>vhost名,不传则查询全部</p>
+                     * @return VirtualHost <p>vhost名,不传则查询全部</p>
                      * 
                      */
                     std::string GetVirtualHost() const;
 
                     /**
-                     * 设置vhost名,不传则查询全部
-                     * @param _virtualHost vhost名,不传则查询全部
+                     * 设置<p>vhost名,不传则查询全部</p>
+                     * @param _virtualHost <p>vhost名,不传则查询全部</p>
                      * 
                      */
                     void SetVirtualHost(const std::string& _virtualHost);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool VirtualHostHasBeenSet() const;
 
                     /**
-                     * 获取分页Offset
-                     * @return Offset 分页Offset
+                     * 获取<p>分页Offset</p>
+                     * @return Offset <p>分页Offset</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置分页Offset
-                     * @param _offset 分页Offset
+                     * 设置<p>分页Offset</p>
+                     * @param _offset <p>分页Offset</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取分页Limit
-                     * @return Limit 分页Limit
+                     * 获取<p>分页Limit</p>
+                     * @return Limit <p>分页Limit</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置分页Limit
-                     * @param _limit 分页Limit
+                     * 设置<p>分页Limit</p>
+                     * @param _limit <p>分页Limit</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
-                     * @return Filters search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
+                     * 获取<p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
+                     * @return Filters <p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
                      * 
                      */
                     Filter GetFilters() const;
 
                     /**
-                     * 设置search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
-                     * @param _filters search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
+                     * 设置<p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
+                     * @param _filters <p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
                      * 
                      */
                     void SetFilters(const Filter& _filters);
@@ -149,31 +149,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
-                     * @return SortElement 排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
+                     * 获取<p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
+                     * @return SortElement <p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
                      * 
                      */
                     std::string GetSortElement() const;
 
                     /**
-                     * 设置排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
-                     * @param _sortElement 排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
+                     * 设置<p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
+                     * @param _sortElement <p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
                      * 
                      */
                     void SetSortElement(const std::string& _sortElement);
@@ -186,15 +170,15 @@ MessageRateOut - 消费速率；
                     bool SortElementHasBeenSet() const;
 
                     /**
-                     * 获取排序顺序，ascend 或 descend
-                     * @return SortOrder 排序顺序，ascend 或 descend
+                     * 获取<p>排序顺序，asc或 desc</p>
+                     * @return SortOrder <p>排序顺序，asc或 desc</p>
                      * 
                      */
                     std::string GetSortOrder() const;
 
                     /**
-                     * 设置排序顺序，ascend 或 descend
-                     * @param _sortOrder 排序顺序，ascend 或 descend
+                     * 设置<p>排序顺序，asc或 desc</p>
+                     * @param _sortOrder <p>排序顺序，asc或 desc</p>
                      * 
                      */
                     void SetSortOrder(const std::string& _sortOrder);
@@ -209,47 +193,43 @@ MessageRateOut - 消费速率；
                 private:
 
                     /**
-                     * 集群实例Id
+                     * <p>集群实例Id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * vhost名,不传则查询全部
+                     * <p>vhost名,不传则查询全部</p>
                      */
                     std::string m_virtualHost;
                     bool m_virtualHostHasBeenSet;
 
                     /**
-                     * 分页Offset
+                     * <p>分页Offset</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 分页Limit
+                     * <p>分页Limit</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
+                     * <p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
                      */
                     Filter m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
+                     * <p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
                      */
                     std::string m_sortElement;
                     bool m_sortElementHasBeenSet;
 
                     /**
-                     * 排序顺序，ascend 或 descend
+                     * <p>排序顺序，asc或 desc</p>
                      */
                     std::string m_sortOrder;
                     bool m_sortOrderHasBeenSet;

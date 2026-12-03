@@ -26,7 +26,8 @@ RecognizeTableAccurateOCRRequest::RecognizeTableAccurateOCRRequest() :
     m_imageBase64HasBeenSet(false),
     m_imageUrlHasBeenSet(false),
     m_pdfPageNumberHasBeenSet(false),
-    m_useNewModelHasBeenSet(false)
+    m_useNewModelHasBeenSet(false),
+    m_enableTableCellCoordHasBeenSet(false)
 {
 }
 
@@ -67,6 +68,14 @@ string RecognizeTableAccurateOCRRequest::ToJsonString() const
         string key = "UseNewModel";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_useNewModel, allocator);
+    }
+
+    if (m_enableTableCellCoordHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnableTableCellCoord";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_enableTableCellCoord, allocator);
     }
 
 
@@ -139,6 +148,22 @@ void RecognizeTableAccurateOCRRequest::SetUseNewModel(const bool& _useNewModel)
 bool RecognizeTableAccurateOCRRequest::UseNewModelHasBeenSet() const
 {
     return m_useNewModelHasBeenSet;
+}
+
+bool RecognizeTableAccurateOCRRequest::GetEnableTableCellCoord() const
+{
+    return m_enableTableCellCoord;
+}
+
+void RecognizeTableAccurateOCRRequest::SetEnableTableCellCoord(const bool& _enableTableCellCoord)
+{
+    m_enableTableCellCoord = _enableTableCellCoord;
+    m_enableTableCellCoordHasBeenSet = true;
+}
+
+bool RecognizeTableAccurateOCRRequest::EnableTableCellCoordHasBeenSet() const
+{
+    return m_enableTableCellCoordHasBeenSet;
 }
 
 

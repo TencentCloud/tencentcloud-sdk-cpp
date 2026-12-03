@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>模型名称</p>
-                     * @return ModelName <p>模型名称</p>
+                     * 获取模型名称
+                     * @return ModelName 模型名称
                      * 
                      */
                     std::string GetModelName() const;
 
                     /**
-                     * 设置<p>模型名称</p>
-                     * @param _modelName <p>模型名称</p>
+                     * 设置模型名称
+                     * @param _modelName 模型名称
                      * 
                      */
                     void SetModelName(const std::string& _modelName);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>模型名称</p>
+                     * 模型名称
                      */
                     std::string m_modelName;
                     bool m_modelNameHasBeenSet;

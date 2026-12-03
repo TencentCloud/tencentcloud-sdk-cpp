@@ -50,18 +50,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>时效性检索增强配置</p>
+                     * 获取时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ExpirationAwareness <p>时效性检索增强配置</p>
+                     * @return ExpirationAwareness 时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     ExpirationAwareness GetExpirationAwareness() const;
 
                     /**
-                     * 设置<p>时效性检索增强配置</p>
+                     * 设置时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _expirationAwareness <p>时效性检索增强配置</p>
+                     * @param _expirationAwareness 时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -75,18 +75,18 @@ namespace TencentCloud
                     bool ExpirationAwarenessHasBeenSet() const;
 
                     /**
-                     * 获取<p>GraphRAG配置</p>
+                     * 获取GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return GraphRag <p>GraphRAG配置</p>
+                     * @return GraphRag GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     GraphRAG GetGraphRag() const;
 
                     /**
-                     * 设置<p>GraphRAG配置</p>
+                     * 设置GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _graphRag <p>GraphRAG配置</p>
+                     * @param _graphRag GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -100,18 +100,18 @@ namespace TencentCloud
                     bool GraphRagHasBeenSet() const;
 
                     /**
-                     * 获取<p>表格增强配置</p>
+                     * 获取表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TableEnhancement <p>表格增强配置</p>
+                     * @return TableEnhancement 表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     TableEnhancement GetTableEnhancement() const;
 
                     /**
-                     * 设置<p>表格增强配置</p>
+                     * 设置表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tableEnhancement <p>表格增强配置</p>
+                     * @param _tableEnhancement 表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -127,21 +127,21 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>时效性检索增强配置</p>
+                     * 时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     ExpirationAwareness m_expirationAwareness;
                     bool m_expirationAwarenessHasBeenSet;
 
                     /**
-                     * <p>GraphRAG配置</p>
+                     * GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     GraphRAG m_graphRag;
                     bool m_graphRagHasBeenSet;
 
                     /**
-                     * <p>表格增强配置</p>
+                     * 表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     TableEnhancement m_tableEnhancement;

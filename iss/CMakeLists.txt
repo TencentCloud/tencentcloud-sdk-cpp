@@ -68,6 +68,7 @@ set(iss_public_header_model
   include/tencentcloud/iss/v20230517/model/DescribeVideoSnapshotTemplateRequest.h
   include/tencentcloud/iss/v20230517/model/CreateVLPlanResponse.h
   include/tencentcloud/iss/v20230517/model/AddRecordBackupTemplateRequest.h
+  include/tencentcloud/iss/v20230517/model/Timeline.h
   include/tencentcloud/iss/v20230517/model/DescribeVideoBitRateRequest.h
   include/tencentcloud/iss/v20230517/model/SetForbidplayChannelParam.h
   include/tencentcloud/iss/v20230517/model/DescribeUserDeviceListRequest.h
@@ -101,6 +102,7 @@ set(iss_public_header_model
   include/tencentcloud/iss/v20230517/model/DescribeVLPlanResponse.h
   include/tencentcloud/iss/v20230517/model/ListDeviceSnapshotsRequest.h
   include/tencentcloud/iss/v20230517/model/UpdateRecordPlanRequest.h
+  include/tencentcloud/iss/v20230517/model/ControlCloudRecordRequest.h
   include/tencentcloud/iss/v20230517/model/DescribeOrganizationRequest.h
   include/tencentcloud/iss/v20230517/model/DescribeVideoSnapshotConfigRequest.h
   include/tencentcloud/iss/v20230517/model/ControlRecordResponse.h
@@ -114,7 +116,7 @@ set(iss_public_header_model
   include/tencentcloud/iss/v20230517/model/RecordPlanOptData.h
   include/tencentcloud/iss/v20230517/model/EffectiveTime.h
   include/tencentcloud/iss/v20230517/model/DescribeUserDeviceListResponse.h
-  include/tencentcloud/iss/v20230517/model/Timeline.h
+  include/tencentcloud/iss/v20230517/model/ControlCloudRecordResponse.h
   include/tencentcloud/iss/v20230517/model/ListVideoSnapshotTemplateData.h
   include/tencentcloud/iss/v20230517/model/UpdateRecordBackupPlanModify.h
   include/tencentcloud/iss/v20230517/model/RecordRetrieveTaskChannelInfo.h
@@ -360,6 +362,7 @@ set(iss_src
   src/v20230517/model/DescribeVideoSnapshotTemplateRequest.cpp
   src/v20230517/model/CreateVLPlanResponse.cpp
   src/v20230517/model/AddRecordBackupTemplateRequest.cpp
+  src/v20230517/model/Timeline.cpp
   src/v20230517/model/DescribeVideoBitRateRequest.cpp
   src/v20230517/model/SetForbidplayChannelParam.cpp
   src/v20230517/model/DescribeUserDeviceListRequest.cpp
@@ -393,6 +396,7 @@ set(iss_src
   src/v20230517/model/DescribeVLPlanResponse.cpp
   src/v20230517/model/ListDeviceSnapshotsRequest.cpp
   src/v20230517/model/UpdateRecordPlanRequest.cpp
+  src/v20230517/model/ControlCloudRecordRequest.cpp
   src/v20230517/model/DescribeOrganizationRequest.cpp
   src/v20230517/model/DescribeVideoSnapshotConfigRequest.cpp
   src/v20230517/model/ControlRecordResponse.cpp
@@ -406,7 +410,7 @@ set(iss_src
   src/v20230517/model/RecordPlanOptData.cpp
   src/v20230517/model/EffectiveTime.cpp
   src/v20230517/model/DescribeUserDeviceListResponse.cpp
-  src/v20230517/model/Timeline.cpp
+  src/v20230517/model/ControlCloudRecordResponse.cpp
   src/v20230517/model/ListVideoSnapshotTemplateData.cpp
   src/v20230517/model/UpdateRecordBackupPlanModify.cpp
   src/v20230517/model/RecordRetrieveTaskChannelInfo.cpp

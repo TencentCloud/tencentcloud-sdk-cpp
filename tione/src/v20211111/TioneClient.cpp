@@ -90,6 +90,106 @@ TioneClient::ChatCompletionOutcomeCallable TioneClient::ChatCompletionCallable(c
     return prom->get_future();
 }
 
+TioneClient::CreateAggregatedMetricConfigOutcome TioneClient::CreateAggregatedMetricConfig(const CreateAggregatedMetricConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAggregatedMetricConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAggregatedMetricConfigResponse rsp = CreateAggregatedMetricConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAggregatedMetricConfigOutcome(rsp);
+        else
+            return CreateAggregatedMetricConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAggregatedMetricConfigOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateAggregatedMetricConfigAsync(const CreateAggregatedMetricConfigRequest& request, const CreateAggregatedMetricConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAggregatedMetricConfigRequest&;
+    using Resp = CreateAggregatedMetricConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAggregatedMetricConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateAggregatedMetricConfigOutcomeCallable TioneClient::CreateAggregatedMetricConfigCallable(const CreateAggregatedMetricConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAggregatedMetricConfigOutcome>>();
+    CreateAggregatedMetricConfigAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateAggregatedMetricConfigRequest&,
+        CreateAggregatedMetricConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateBaselineOutcome TioneClient::CreateBaseline(const CreateBaselineRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateBaseline");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateBaselineResponse rsp = CreateBaselineResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateBaselineOutcome(rsp);
+        else
+            return CreateBaselineOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateBaselineOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateBaselineAsync(const CreateBaselineRequest& request, const CreateBaselineAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateBaselineRequest&;
+    using Resp = CreateBaselineResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateBaseline", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateBaselineOutcomeCallable TioneClient::CreateBaselineCallable(const CreateBaselineRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateBaselineOutcome>>();
+    CreateBaselineAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateBaselineRequest&,
+        CreateBaselineOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::CreateDataSourceOutcome TioneClient::CreateDataSource(const CreateDataSourceRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateDataSource");
@@ -182,6 +282,306 @@ TioneClient::CreateDatasetOutcomeCallable TioneClient::CreateDatasetCallable(con
         const TioneClient*,
         const CreateDatasetRequest&,
         CreateDatasetOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateEvaluationCustomSpecOutcome TioneClient::CreateEvaluationCustomSpec(const CreateEvaluationCustomSpecRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEvaluationCustomSpec");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEvaluationCustomSpecResponse rsp = CreateEvaluationCustomSpecResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEvaluationCustomSpecOutcome(rsp);
+        else
+            return CreateEvaluationCustomSpecOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEvaluationCustomSpecOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateEvaluationCustomSpecAsync(const CreateEvaluationCustomSpecRequest& request, const CreateEvaluationCustomSpecAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEvaluationCustomSpecRequest&;
+    using Resp = CreateEvaluationCustomSpecResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEvaluationCustomSpec", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateEvaluationCustomSpecOutcomeCallable TioneClient::CreateEvaluationCustomSpecCallable(const CreateEvaluationCustomSpecRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEvaluationCustomSpecOutcome>>();
+    CreateEvaluationCustomSpecAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateEvaluationCustomSpecRequest&,
+        CreateEvaluationCustomSpecOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateEvaluationDatasetMetricsOutcome TioneClient::CreateEvaluationDatasetMetrics(const CreateEvaluationDatasetMetricsRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEvaluationDatasetMetrics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEvaluationDatasetMetricsResponse rsp = CreateEvaluationDatasetMetricsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEvaluationDatasetMetricsOutcome(rsp);
+        else
+            return CreateEvaluationDatasetMetricsOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEvaluationDatasetMetricsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateEvaluationDatasetMetricsAsync(const CreateEvaluationDatasetMetricsRequest& request, const CreateEvaluationDatasetMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEvaluationDatasetMetricsRequest&;
+    using Resp = CreateEvaluationDatasetMetricsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEvaluationDatasetMetrics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateEvaluationDatasetMetricsOutcomeCallable TioneClient::CreateEvaluationDatasetMetricsCallable(const CreateEvaluationDatasetMetricsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEvaluationDatasetMetricsOutcome>>();
+    CreateEvaluationDatasetMetricsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateEvaluationDatasetMetricsRequest&,
+        CreateEvaluationDatasetMetricsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateEvaluationJudgeTemplateOutcome TioneClient::CreateEvaluationJudgeTemplate(const CreateEvaluationJudgeTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEvaluationJudgeTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEvaluationJudgeTemplateResponse rsp = CreateEvaluationJudgeTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEvaluationJudgeTemplateOutcome(rsp);
+        else
+            return CreateEvaluationJudgeTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEvaluationJudgeTemplateOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateEvaluationJudgeTemplateAsync(const CreateEvaluationJudgeTemplateRequest& request, const CreateEvaluationJudgeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEvaluationJudgeTemplateRequest&;
+    using Resp = CreateEvaluationJudgeTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEvaluationJudgeTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateEvaluationJudgeTemplateOutcomeCallable TioneClient::CreateEvaluationJudgeTemplateCallable(const CreateEvaluationJudgeTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEvaluationJudgeTemplateOutcome>>();
+    CreateEvaluationJudgeTemplateAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateEvaluationJudgeTemplateRequest&,
+        CreateEvaluationJudgeTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateEvaluationModelInfoOutcome TioneClient::CreateEvaluationModelInfo(const CreateEvaluationModelInfoRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEvaluationModelInfo");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEvaluationModelInfoResponse rsp = CreateEvaluationModelInfoResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEvaluationModelInfoOutcome(rsp);
+        else
+            return CreateEvaluationModelInfoOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEvaluationModelInfoOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateEvaluationModelInfoAsync(const CreateEvaluationModelInfoRequest& request, const CreateEvaluationModelInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEvaluationModelInfoRequest&;
+    using Resp = CreateEvaluationModelInfoResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEvaluationModelInfo", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateEvaluationModelInfoOutcomeCallable TioneClient::CreateEvaluationModelInfoCallable(const CreateEvaluationModelInfoRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEvaluationModelInfoOutcome>>();
+    CreateEvaluationModelInfoAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateEvaluationModelInfoRequest&,
+        CreateEvaluationModelInfoOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateEvaluationSetOutcome TioneClient::CreateEvaluationSet(const CreateEvaluationSetRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEvaluationSet");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEvaluationSetResponse rsp = CreateEvaluationSetResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEvaluationSetOutcome(rsp);
+        else
+            return CreateEvaluationSetOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEvaluationSetOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateEvaluationSetAsync(const CreateEvaluationSetRequest& request, const CreateEvaluationSetAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEvaluationSetRequest&;
+    using Resp = CreateEvaluationSetResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEvaluationSet", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateEvaluationSetOutcomeCallable TioneClient::CreateEvaluationSetCallable(const CreateEvaluationSetRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEvaluationSetOutcome>>();
+    CreateEvaluationSetAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateEvaluationSetRequest&,
+        CreateEvaluationSetOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateEvaluationTemplateOutcome TioneClient::CreateEvaluationTemplate(const CreateEvaluationTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEvaluationTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEvaluationTemplateResponse rsp = CreateEvaluationTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEvaluationTemplateOutcome(rsp);
+        else
+            return CreateEvaluationTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEvaluationTemplateOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateEvaluationTemplateAsync(const CreateEvaluationTemplateRequest& request, const CreateEvaluationTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEvaluationTemplateRequest&;
+    using Resp = CreateEvaluationTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEvaluationTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateEvaluationTemplateOutcomeCallable TioneClient::CreateEvaluationTemplateCallable(const CreateEvaluationTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEvaluationTemplateOutcome>>();
+    CreateEvaluationTemplateAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateEvaluationTemplateRequest&,
+        CreateEvaluationTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -490,6 +890,156 @@ TioneClient::CreateNotebookImageOutcomeCallable TioneClient::CreateNotebookImage
     return prom->get_future();
 }
 
+TioneClient::CreateObjectiveEvaluationOutcome TioneClient::CreateObjectiveEvaluation(const CreateObjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateObjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateObjectiveEvaluationResponse rsp = CreateObjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateObjectiveEvaluationOutcome(rsp);
+        else
+            return CreateObjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateObjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateObjectiveEvaluationAsync(const CreateObjectiveEvaluationRequest& request, const CreateObjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateObjectiveEvaluationRequest&;
+    using Resp = CreateObjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateObjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateObjectiveEvaluationOutcomeCallable TioneClient::CreateObjectiveEvaluationCallable(const CreateObjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateObjectiveEvaluationOutcome>>();
+    CreateObjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateObjectiveEvaluationRequest&,
+        CreateObjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateObjectiveEvaluationDraftOutcome TioneClient::CreateObjectiveEvaluationDraft(const CreateObjectiveEvaluationDraftRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateObjectiveEvaluationDraft");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateObjectiveEvaluationDraftResponse rsp = CreateObjectiveEvaluationDraftResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateObjectiveEvaluationDraftOutcome(rsp);
+        else
+            return CreateObjectiveEvaluationDraftOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateObjectiveEvaluationDraftOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateObjectiveEvaluationDraftAsync(const CreateObjectiveEvaluationDraftRequest& request, const CreateObjectiveEvaluationDraftAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateObjectiveEvaluationDraftRequest&;
+    using Resp = CreateObjectiveEvaluationDraftResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateObjectiveEvaluationDraft", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateObjectiveEvaluationDraftOutcomeCallable TioneClient::CreateObjectiveEvaluationDraftCallable(const CreateObjectiveEvaluationDraftRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateObjectiveEvaluationDraftOutcome>>();
+    CreateObjectiveEvaluationDraftAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateObjectiveEvaluationDraftRequest&,
+        CreateObjectiveEvaluationDraftOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreatePerformanceEvaluationOutcome TioneClient::CreatePerformanceEvaluation(const CreatePerformanceEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreatePerformanceEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreatePerformanceEvaluationResponse rsp = CreatePerformanceEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreatePerformanceEvaluationOutcome(rsp);
+        else
+            return CreatePerformanceEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return CreatePerformanceEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreatePerformanceEvaluationAsync(const CreatePerformanceEvaluationRequest& request, const CreatePerformanceEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreatePerformanceEvaluationRequest&;
+    using Resp = CreatePerformanceEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreatePerformanceEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreatePerformanceEvaluationOutcomeCallable TioneClient::CreatePerformanceEvaluationCallable(const CreatePerformanceEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreatePerformanceEvaluationOutcome>>();
+    CreatePerformanceEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreatePerformanceEvaluationRequest&,
+        CreatePerformanceEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::CreatePresignedNotebookUrlOutcome TioneClient::CreatePresignedNotebookUrl(const CreatePresignedNotebookUrlRequest &request)
 {
     auto outcome = MakeRequest(request, "CreatePresignedNotebookUrl");
@@ -582,6 +1132,56 @@ TioneClient::CreateRoleOutcomeCallable TioneClient::CreateRoleCallable(const Cre
         const TioneClient*,
         const CreateRoleRequest&,
         CreateRoleOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::CreateSubjectiveEvaluationOutcome TioneClient::CreateSubjectiveEvaluation(const CreateSubjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateSubjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateSubjectiveEvaluationResponse rsp = CreateSubjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateSubjectiveEvaluationOutcome(rsp);
+        else
+            return CreateSubjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateSubjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::CreateSubjectiveEvaluationAsync(const CreateSubjectiveEvaluationRequest& request, const CreateSubjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateSubjectiveEvaluationRequest&;
+    using Resp = CreateSubjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateSubjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::CreateSubjectiveEvaluationOutcomeCallable TioneClient::CreateSubjectiveEvaluationCallable(const CreateSubjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateSubjectiveEvaluationOutcome>>();
+    CreateSubjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const CreateSubjectiveEvaluationRequest&,
+        CreateSubjectiveEvaluationOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -690,6 +1290,106 @@ TioneClient::CreateTrainingTaskOutcomeCallable TioneClient::CreateTrainingTaskCa
     return prom->get_future();
 }
 
+TioneClient::DeleteAggregatedMetricConfigOutcome TioneClient::DeleteAggregatedMetricConfig(const DeleteAggregatedMetricConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteAggregatedMetricConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteAggregatedMetricConfigResponse rsp = DeleteAggregatedMetricConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteAggregatedMetricConfigOutcome(rsp);
+        else
+            return DeleteAggregatedMetricConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteAggregatedMetricConfigOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteAggregatedMetricConfigAsync(const DeleteAggregatedMetricConfigRequest& request, const DeleteAggregatedMetricConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteAggregatedMetricConfigRequest&;
+    using Resp = DeleteAggregatedMetricConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteAggregatedMetricConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteAggregatedMetricConfigOutcomeCallable TioneClient::DeleteAggregatedMetricConfigCallable(const DeleteAggregatedMetricConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteAggregatedMetricConfigOutcome>>();
+    DeleteAggregatedMetricConfigAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteAggregatedMetricConfigRequest&,
+        DeleteAggregatedMetricConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteBaselineOutcome TioneClient::DeleteBaseline(const DeleteBaselineRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteBaseline");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteBaselineResponse rsp = DeleteBaselineResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteBaselineOutcome(rsp);
+        else
+            return DeleteBaselineOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteBaselineOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteBaselineAsync(const DeleteBaselineRequest& request, const DeleteBaselineAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteBaselineRequest&;
+    using Resp = DeleteBaselineResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteBaseline", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteBaselineOutcomeCallable TioneClient::DeleteBaselineCallable(const DeleteBaselineRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteBaselineOutcome>>();
+    DeleteBaselineAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteBaselineRequest&,
+        DeleteBaselineOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DeleteDataSourceOutcome TioneClient::DeleteDataSource(const DeleteDataSourceRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteDataSource");
@@ -782,6 +1482,256 @@ TioneClient::DeleteDatasetOutcomeCallable TioneClient::DeleteDatasetCallable(con
         const TioneClient*,
         const DeleteDatasetRequest&,
         DeleteDatasetOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteEvaluationCustomSpecOutcome TioneClient::DeleteEvaluationCustomSpec(const DeleteEvaluationCustomSpecRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEvaluationCustomSpec");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEvaluationCustomSpecResponse rsp = DeleteEvaluationCustomSpecResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEvaluationCustomSpecOutcome(rsp);
+        else
+            return DeleteEvaluationCustomSpecOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEvaluationCustomSpecOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteEvaluationCustomSpecAsync(const DeleteEvaluationCustomSpecRequest& request, const DeleteEvaluationCustomSpecAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEvaluationCustomSpecRequest&;
+    using Resp = DeleteEvaluationCustomSpecResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEvaluationCustomSpec", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteEvaluationCustomSpecOutcomeCallable TioneClient::DeleteEvaluationCustomSpecCallable(const DeleteEvaluationCustomSpecRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEvaluationCustomSpecOutcome>>();
+    DeleteEvaluationCustomSpecAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteEvaluationCustomSpecRequest&,
+        DeleteEvaluationCustomSpecOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteEvaluationJudgeTemplateOutcome TioneClient::DeleteEvaluationJudgeTemplate(const DeleteEvaluationJudgeTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEvaluationJudgeTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEvaluationJudgeTemplateResponse rsp = DeleteEvaluationJudgeTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEvaluationJudgeTemplateOutcome(rsp);
+        else
+            return DeleteEvaluationJudgeTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEvaluationJudgeTemplateOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteEvaluationJudgeTemplateAsync(const DeleteEvaluationJudgeTemplateRequest& request, const DeleteEvaluationJudgeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEvaluationJudgeTemplateRequest&;
+    using Resp = DeleteEvaluationJudgeTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEvaluationJudgeTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteEvaluationJudgeTemplateOutcomeCallable TioneClient::DeleteEvaluationJudgeTemplateCallable(const DeleteEvaluationJudgeTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEvaluationJudgeTemplateOutcome>>();
+    DeleteEvaluationJudgeTemplateAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteEvaluationJudgeTemplateRequest&,
+        DeleteEvaluationJudgeTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteEvaluationModelInfoOutcome TioneClient::DeleteEvaluationModelInfo(const DeleteEvaluationModelInfoRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEvaluationModelInfo");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEvaluationModelInfoResponse rsp = DeleteEvaluationModelInfoResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEvaluationModelInfoOutcome(rsp);
+        else
+            return DeleteEvaluationModelInfoOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEvaluationModelInfoOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteEvaluationModelInfoAsync(const DeleteEvaluationModelInfoRequest& request, const DeleteEvaluationModelInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEvaluationModelInfoRequest&;
+    using Resp = DeleteEvaluationModelInfoResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEvaluationModelInfo", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteEvaluationModelInfoOutcomeCallable TioneClient::DeleteEvaluationModelInfoCallable(const DeleteEvaluationModelInfoRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEvaluationModelInfoOutcome>>();
+    DeleteEvaluationModelInfoAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteEvaluationModelInfoRequest&,
+        DeleteEvaluationModelInfoOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteEvaluationSetOutcome TioneClient::DeleteEvaluationSet(const DeleteEvaluationSetRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEvaluationSet");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEvaluationSetResponse rsp = DeleteEvaluationSetResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEvaluationSetOutcome(rsp);
+        else
+            return DeleteEvaluationSetOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEvaluationSetOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteEvaluationSetAsync(const DeleteEvaluationSetRequest& request, const DeleteEvaluationSetAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEvaluationSetRequest&;
+    using Resp = DeleteEvaluationSetResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEvaluationSet", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteEvaluationSetOutcomeCallable TioneClient::DeleteEvaluationSetCallable(const DeleteEvaluationSetRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEvaluationSetOutcome>>();
+    DeleteEvaluationSetAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteEvaluationSetRequest&,
+        DeleteEvaluationSetOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteEvaluationTemplateOutcome TioneClient::DeleteEvaluationTemplate(const DeleteEvaluationTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEvaluationTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEvaluationTemplateResponse rsp = DeleteEvaluationTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEvaluationTemplateOutcome(rsp);
+        else
+            return DeleteEvaluationTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEvaluationTemplateOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteEvaluationTemplateAsync(const DeleteEvaluationTemplateRequest& request, const DeleteEvaluationTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEvaluationTemplateRequest&;
+    using Resp = DeleteEvaluationTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEvaluationTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteEvaluationTemplateOutcomeCallable TioneClient::DeleteEvaluationTemplateCallable(const DeleteEvaluationTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEvaluationTemplateOutcome>>();
+    DeleteEvaluationTemplateAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteEvaluationTemplateRequest&,
+        DeleteEvaluationTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1090,6 +2040,106 @@ TioneClient::DeleteNotebookOutcomeCallable TioneClient::DeleteNotebookCallable(c
     return prom->get_future();
 }
 
+TioneClient::DeleteObjectiveEvaluationOutcome TioneClient::DeleteObjectiveEvaluation(const DeleteObjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteObjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteObjectiveEvaluationResponse rsp = DeleteObjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteObjectiveEvaluationOutcome(rsp);
+        else
+            return DeleteObjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteObjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteObjectiveEvaluationAsync(const DeleteObjectiveEvaluationRequest& request, const DeleteObjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteObjectiveEvaluationRequest&;
+    using Resp = DeleteObjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteObjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteObjectiveEvaluationOutcomeCallable TioneClient::DeleteObjectiveEvaluationCallable(const DeleteObjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteObjectiveEvaluationOutcome>>();
+    DeleteObjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteObjectiveEvaluationRequest&,
+        DeleteObjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeletePerformanceEvaluationOutcome TioneClient::DeletePerformanceEvaluation(const DeletePerformanceEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeletePerformanceEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeletePerformanceEvaluationResponse rsp = DeletePerformanceEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeletePerformanceEvaluationOutcome(rsp);
+        else
+            return DeletePerformanceEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return DeletePerformanceEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeletePerformanceEvaluationAsync(const DeletePerformanceEvaluationRequest& request, const DeletePerformanceEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeletePerformanceEvaluationRequest&;
+    using Resp = DeletePerformanceEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeletePerformanceEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeletePerformanceEvaluationOutcomeCallable TioneClient::DeletePerformanceEvaluationCallable(const DeletePerformanceEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeletePerformanceEvaluationOutcome>>();
+    DeletePerformanceEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeletePerformanceEvaluationRequest&,
+        DeletePerformanceEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DeleteRoleOutcome TioneClient::DeleteRole(const DeleteRoleRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteRole");
@@ -1132,6 +2182,56 @@ TioneClient::DeleteRoleOutcomeCallable TioneClient::DeleteRoleCallable(const Del
         const TioneClient*,
         const DeleteRoleRequest&,
         DeleteRoleOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteSubjectiveEvaluationOutcome TioneClient::DeleteSubjectiveEvaluation(const DeleteSubjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteSubjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteSubjectiveEvaluationResponse rsp = DeleteSubjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteSubjectiveEvaluationOutcome(rsp);
+        else
+            return DeleteSubjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteSubjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteSubjectiveEvaluationAsync(const DeleteSubjectiveEvaluationRequest& request, const DeleteSubjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteSubjectiveEvaluationRequest&;
+    using Resp = DeleteSubjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteSubjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteSubjectiveEvaluationOutcomeCallable TioneClient::DeleteSubjectiveEvaluationCallable(const DeleteSubjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteSubjectiveEvaluationOutcome>>();
+    DeleteSubjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteSubjectiveEvaluationRequest&,
+        DeleteSubjectiveEvaluationOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1290,6 +2390,106 @@ TioneClient::DeleteTrainingTaskOutcomeCallable TioneClient::DeleteTrainingTaskCa
     return prom->get_future();
 }
 
+TioneClient::DeleteUploadedAggregatedMetricsFileOutcome TioneClient::DeleteUploadedAggregatedMetricsFile(const DeleteUploadedAggregatedMetricsFileRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteUploadedAggregatedMetricsFile");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteUploadedAggregatedMetricsFileResponse rsp = DeleteUploadedAggregatedMetricsFileResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteUploadedAggregatedMetricsFileOutcome(rsp);
+        else
+            return DeleteUploadedAggregatedMetricsFileOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteUploadedAggregatedMetricsFileOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteUploadedAggregatedMetricsFileAsync(const DeleteUploadedAggregatedMetricsFileRequest& request, const DeleteUploadedAggregatedMetricsFileAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteUploadedAggregatedMetricsFileRequest&;
+    using Resp = DeleteUploadedAggregatedMetricsFileResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteUploadedAggregatedMetricsFile", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteUploadedAggregatedMetricsFileOutcomeCallable TioneClient::DeleteUploadedAggregatedMetricsFileCallable(const DeleteUploadedAggregatedMetricsFileRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteUploadedAggregatedMetricsFileOutcome>>();
+    DeleteUploadedAggregatedMetricsFileAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteUploadedAggregatedMetricsFileRequest&,
+        DeleteUploadedAggregatedMetricsFileOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DeleteUploadedDatasetMetricsFileOutcome TioneClient::DeleteUploadedDatasetMetricsFile(const DeleteUploadedDatasetMetricsFileRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteUploadedDatasetMetricsFile");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteUploadedDatasetMetricsFileResponse rsp = DeleteUploadedDatasetMetricsFileResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteUploadedDatasetMetricsFileOutcome(rsp);
+        else
+            return DeleteUploadedDatasetMetricsFileOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteUploadedDatasetMetricsFileOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DeleteUploadedDatasetMetricsFileAsync(const DeleteUploadedDatasetMetricsFileRequest& request, const DeleteUploadedDatasetMetricsFileAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteUploadedDatasetMetricsFileRequest&;
+    using Resp = DeleteUploadedDatasetMetricsFileResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteUploadedDatasetMetricsFile", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DeleteUploadedDatasetMetricsFileOutcomeCallable TioneClient::DeleteUploadedDatasetMetricsFileCallable(const DeleteUploadedDatasetMetricsFileRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteUploadedDatasetMetricsFileOutcome>>();
+    DeleteUploadedDatasetMetricsFileAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DeleteUploadedDatasetMetricsFileRequest&,
+        DeleteUploadedDatasetMetricsFileOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribeAccessRulesOutcome TioneClient::DescribeAccessRules(const DescribeAccessRulesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeAccessRules");
@@ -1340,6 +2540,156 @@ TioneClient::DescribeAccessRulesOutcomeCallable TioneClient::DescribeAccessRules
     return prom->get_future();
 }
 
+TioneClient::DescribeAggregatedMetricConfigsOutcome TioneClient::DescribeAggregatedMetricConfigs(const DescribeAggregatedMetricConfigsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAggregatedMetricConfigs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAggregatedMetricConfigsResponse rsp = DescribeAggregatedMetricConfigsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAggregatedMetricConfigsOutcome(rsp);
+        else
+            return DescribeAggregatedMetricConfigsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAggregatedMetricConfigsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeAggregatedMetricConfigsAsync(const DescribeAggregatedMetricConfigsRequest& request, const DescribeAggregatedMetricConfigsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAggregatedMetricConfigsRequest&;
+    using Resp = DescribeAggregatedMetricConfigsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAggregatedMetricConfigs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeAggregatedMetricConfigsOutcomeCallable TioneClient::DescribeAggregatedMetricConfigsCallable(const DescribeAggregatedMetricConfigsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAggregatedMetricConfigsOutcome>>();
+    DescribeAggregatedMetricConfigsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeAggregatedMetricConfigsRequest&,
+        DescribeAggregatedMetricConfigsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeAggregatedMetricsFilesCredentialOutcome TioneClient::DescribeAggregatedMetricsFilesCredential(const DescribeAggregatedMetricsFilesCredentialRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAggregatedMetricsFilesCredential");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAggregatedMetricsFilesCredentialResponse rsp = DescribeAggregatedMetricsFilesCredentialResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAggregatedMetricsFilesCredentialOutcome(rsp);
+        else
+            return DescribeAggregatedMetricsFilesCredentialOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAggregatedMetricsFilesCredentialOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeAggregatedMetricsFilesCredentialAsync(const DescribeAggregatedMetricsFilesCredentialRequest& request, const DescribeAggregatedMetricsFilesCredentialAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAggregatedMetricsFilesCredentialRequest&;
+    using Resp = DescribeAggregatedMetricsFilesCredentialResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAggregatedMetricsFilesCredential", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeAggregatedMetricsFilesCredentialOutcomeCallable TioneClient::DescribeAggregatedMetricsFilesCredentialCallable(const DescribeAggregatedMetricsFilesCredentialRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAggregatedMetricsFilesCredentialOutcome>>();
+    DescribeAggregatedMetricsFilesCredentialAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeAggregatedMetricsFilesCredentialRequest&,
+        DescribeAggregatedMetricsFilesCredentialOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeAggregatedMetricsOutputFileOutcome TioneClient::DescribeAggregatedMetricsOutputFile(const DescribeAggregatedMetricsOutputFileRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAggregatedMetricsOutputFile");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAggregatedMetricsOutputFileResponse rsp = DescribeAggregatedMetricsOutputFileResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAggregatedMetricsOutputFileOutcome(rsp);
+        else
+            return DescribeAggregatedMetricsOutputFileOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAggregatedMetricsOutputFileOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeAggregatedMetricsOutputFileAsync(const DescribeAggregatedMetricsOutputFileRequest& request, const DescribeAggregatedMetricsOutputFileAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAggregatedMetricsOutputFileRequest&;
+    using Resp = DescribeAggregatedMetricsOutputFileResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAggregatedMetricsOutputFile", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeAggregatedMetricsOutputFileOutcomeCallable TioneClient::DescribeAggregatedMetricsOutputFileCallable(const DescribeAggregatedMetricsOutputFileRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAggregatedMetricsOutputFileOutcome>>();
+    DescribeAggregatedMetricsOutputFileAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeAggregatedMetricsOutputFileRequest&,
+        DescribeAggregatedMetricsOutputFileOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribeAnnotatedTaskListOutcome TioneClient::DescribeAnnotatedTaskList(const DescribeAnnotatedTaskListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeAnnotatedTaskList");
@@ -1382,6 +2732,156 @@ TioneClient::DescribeAnnotatedTaskListOutcomeCallable TioneClient::DescribeAnnot
         const TioneClient*,
         const DescribeAnnotatedTaskListRequest&,
         DescribeAnnotatedTaskListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeBaselineComparisonDataOutcome TioneClient::DescribeBaselineComparisonData(const DescribeBaselineComparisonDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeBaselineComparisonData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeBaselineComparisonDataResponse rsp = DescribeBaselineComparisonDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeBaselineComparisonDataOutcome(rsp);
+        else
+            return DescribeBaselineComparisonDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeBaselineComparisonDataOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeBaselineComparisonDataAsync(const DescribeBaselineComparisonDataRequest& request, const DescribeBaselineComparisonDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeBaselineComparisonDataRequest&;
+    using Resp = DescribeBaselineComparisonDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeBaselineComparisonData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeBaselineComparisonDataOutcomeCallable TioneClient::DescribeBaselineComparisonDataCallable(const DescribeBaselineComparisonDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeBaselineComparisonDataOutcome>>();
+    DescribeBaselineComparisonDataAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeBaselineComparisonDataRequest&,
+        DescribeBaselineComparisonDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeBaselineComparisonOverviewOutcome TioneClient::DescribeBaselineComparisonOverview(const DescribeBaselineComparisonOverviewRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeBaselineComparisonOverview");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeBaselineComparisonOverviewResponse rsp = DescribeBaselineComparisonOverviewResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeBaselineComparisonOverviewOutcome(rsp);
+        else
+            return DescribeBaselineComparisonOverviewOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeBaselineComparisonOverviewOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeBaselineComparisonOverviewAsync(const DescribeBaselineComparisonOverviewRequest& request, const DescribeBaselineComparisonOverviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeBaselineComparisonOverviewRequest&;
+    using Resp = DescribeBaselineComparisonOverviewResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeBaselineComparisonOverview", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeBaselineComparisonOverviewOutcomeCallable TioneClient::DescribeBaselineComparisonOverviewCallable(const DescribeBaselineComparisonOverviewRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeBaselineComparisonOverviewOutcome>>();
+    DescribeBaselineComparisonOverviewAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeBaselineComparisonOverviewRequest&,
+        DescribeBaselineComparisonOverviewOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeBaselineListOutcome TioneClient::DescribeBaselineList(const DescribeBaselineListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeBaselineList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeBaselineListResponse rsp = DescribeBaselineListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeBaselineListOutcome(rsp);
+        else
+            return DescribeBaselineListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeBaselineListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeBaselineListAsync(const DescribeBaselineListRequest& request, const DescribeBaselineListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeBaselineListRequest&;
+    using Resp = DescribeBaselineListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeBaselineList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeBaselineListOutcomeCallable TioneClient::DescribeBaselineListCallable(const DescribeBaselineListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeBaselineListOutcome>>();
+    DescribeBaselineListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeBaselineListRequest&,
+        DescribeBaselineListOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1740,6 +3240,306 @@ TioneClient::DescribeBuildInImagesOutcomeCallable TioneClient::DescribeBuildInIm
     return prom->get_future();
 }
 
+TioneClient::DescribeComparisonResultsOutcome TioneClient::DescribeComparisonResults(const DescribeComparisonResultsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeComparisonResults");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeComparisonResultsResponse rsp = DescribeComparisonResultsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeComparisonResultsOutcome(rsp);
+        else
+            return DescribeComparisonResultsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeComparisonResultsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeComparisonResultsAsync(const DescribeComparisonResultsRequest& request, const DescribeComparisonResultsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeComparisonResultsRequest&;
+    using Resp = DescribeComparisonResultsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeComparisonResults", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeComparisonResultsOutcomeCallable TioneClient::DescribeComparisonResultsCallable(const DescribeComparisonResultsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeComparisonResultsOutcome>>();
+    DescribeComparisonResultsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeComparisonResultsRequest&,
+        DescribeComparisonResultsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeComparisonsOutputsOutcome TioneClient::DescribeComparisonsOutputs(const DescribeComparisonsOutputsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeComparisonsOutputs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeComparisonsOutputsResponse rsp = DescribeComparisonsOutputsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeComparisonsOutputsOutcome(rsp);
+        else
+            return DescribeComparisonsOutputsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeComparisonsOutputsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeComparisonsOutputsAsync(const DescribeComparisonsOutputsRequest& request, const DescribeComparisonsOutputsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeComparisonsOutputsRequest&;
+    using Resp = DescribeComparisonsOutputsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeComparisonsOutputs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeComparisonsOutputsOutcomeCallable TioneClient::DescribeComparisonsOutputsCallable(const DescribeComparisonsOutputsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeComparisonsOutputsOutcome>>();
+    DescribeComparisonsOutputsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeComparisonsOutputsRequest&,
+        DescribeComparisonsOutputsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeCrossAccountLogHistogramOutcome TioneClient::DescribeCrossAccountLogHistogram(const DescribeCrossAccountLogHistogramRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCrossAccountLogHistogram");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCrossAccountLogHistogramResponse rsp = DescribeCrossAccountLogHistogramResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCrossAccountLogHistogramOutcome(rsp);
+        else
+            return DescribeCrossAccountLogHistogramOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCrossAccountLogHistogramOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeCrossAccountLogHistogramAsync(const DescribeCrossAccountLogHistogramRequest& request, const DescribeCrossAccountLogHistogramAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCrossAccountLogHistogramRequest&;
+    using Resp = DescribeCrossAccountLogHistogramResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCrossAccountLogHistogram", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeCrossAccountLogHistogramOutcomeCallable TioneClient::DescribeCrossAccountLogHistogramCallable(const DescribeCrossAccountLogHistogramRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCrossAccountLogHistogramOutcome>>();
+    DescribeCrossAccountLogHistogramAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeCrossAccountLogHistogramRequest&,
+        DescribeCrossAccountLogHistogramOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeCrossAccountLogsOutcome TioneClient::DescribeCrossAccountLogs(const DescribeCrossAccountLogsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCrossAccountLogs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCrossAccountLogsResponse rsp = DescribeCrossAccountLogsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCrossAccountLogsOutcome(rsp);
+        else
+            return DescribeCrossAccountLogsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCrossAccountLogsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeCrossAccountLogsAsync(const DescribeCrossAccountLogsRequest& request, const DescribeCrossAccountLogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCrossAccountLogsRequest&;
+    using Resp = DescribeCrossAccountLogsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCrossAccountLogs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeCrossAccountLogsOutcomeCallable TioneClient::DescribeCrossAccountLogsCallable(const DescribeCrossAccountLogsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCrossAccountLogsOutcome>>();
+    DescribeCrossAccountLogsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeCrossAccountLogsRequest&,
+        DescribeCrossAccountLogsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeCrossAccountLogsetsOutcome TioneClient::DescribeCrossAccountLogsets(const DescribeCrossAccountLogsetsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCrossAccountLogsets");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCrossAccountLogsetsResponse rsp = DescribeCrossAccountLogsetsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCrossAccountLogsetsOutcome(rsp);
+        else
+            return DescribeCrossAccountLogsetsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCrossAccountLogsetsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeCrossAccountLogsetsAsync(const DescribeCrossAccountLogsetsRequest& request, const DescribeCrossAccountLogsetsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCrossAccountLogsetsRequest&;
+    using Resp = DescribeCrossAccountLogsetsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCrossAccountLogsets", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeCrossAccountLogsetsOutcomeCallable TioneClient::DescribeCrossAccountLogsetsCallable(const DescribeCrossAccountLogsetsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCrossAccountLogsetsOutcome>>();
+    DescribeCrossAccountLogsetsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeCrossAccountLogsetsRequest&,
+        DescribeCrossAccountLogsetsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeCrossAccountTopicsOutcome TioneClient::DescribeCrossAccountTopics(const DescribeCrossAccountTopicsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCrossAccountTopics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCrossAccountTopicsResponse rsp = DescribeCrossAccountTopicsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCrossAccountTopicsOutcome(rsp);
+        else
+            return DescribeCrossAccountTopicsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCrossAccountTopicsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeCrossAccountTopicsAsync(const DescribeCrossAccountTopicsRequest& request, const DescribeCrossAccountTopicsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCrossAccountTopicsRequest&;
+    using Resp = DescribeCrossAccountTopicsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCrossAccountTopics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeCrossAccountTopicsOutcomeCallable TioneClient::DescribeCrossAccountTopicsCallable(const DescribeCrossAccountTopicsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCrossAccountTopicsOutcome>>();
+    DescribeCrossAccountTopicsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeCrossAccountTopicsRequest&,
+        DescribeCrossAccountTopicsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribeDataSourceOutcome TioneClient::DescribeDataSource(const DescribeDataSourceRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeDataSource");
@@ -1840,6 +3640,56 @@ TioneClient::DescribeDataSourcesOutcomeCallable TioneClient::DescribeDataSources
     return prom->get_future();
 }
 
+TioneClient::DescribeDatasetMetricsFilesCredentialOutcome TioneClient::DescribeDatasetMetricsFilesCredential(const DescribeDatasetMetricsFilesCredentialRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDatasetMetricsFilesCredential");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDatasetMetricsFilesCredentialResponse rsp = DescribeDatasetMetricsFilesCredentialResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDatasetMetricsFilesCredentialOutcome(rsp);
+        else
+            return DescribeDatasetMetricsFilesCredentialOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDatasetMetricsFilesCredentialOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeDatasetMetricsFilesCredentialAsync(const DescribeDatasetMetricsFilesCredentialRequest& request, const DescribeDatasetMetricsFilesCredentialAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDatasetMetricsFilesCredentialRequest&;
+    using Resp = DescribeDatasetMetricsFilesCredentialResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDatasetMetricsFilesCredential", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeDatasetMetricsFilesCredentialOutcomeCallable TioneClient::DescribeDatasetMetricsFilesCredentialCallable(const DescribeDatasetMetricsFilesCredentialRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDatasetMetricsFilesCredentialOutcome>>();
+    DescribeDatasetMetricsFilesCredentialAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeDatasetMetricsFilesCredentialRequest&,
+        DescribeDatasetMetricsFilesCredentialOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribeDatasetsOutcome TioneClient::DescribeDatasets(const DescribeDatasetsRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeDatasets");
@@ -1882,6 +3732,906 @@ TioneClient::DescribeDatasetsOutcomeCallable TioneClient::DescribeDatasetsCallab
         const TioneClient*,
         const DescribeDatasetsRequest&,
         DescribeDatasetsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationBuiltInDatasetsOutcome TioneClient::DescribeEvaluationBuiltInDatasets(const DescribeEvaluationBuiltInDatasetsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationBuiltInDatasets");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationBuiltInDatasetsResponse rsp = DescribeEvaluationBuiltInDatasetsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationBuiltInDatasetsOutcome(rsp);
+        else
+            return DescribeEvaluationBuiltInDatasetsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationBuiltInDatasetsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationBuiltInDatasetsAsync(const DescribeEvaluationBuiltInDatasetsRequest& request, const DescribeEvaluationBuiltInDatasetsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationBuiltInDatasetsRequest&;
+    using Resp = DescribeEvaluationBuiltInDatasetsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationBuiltInDatasets", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationBuiltInDatasetsOutcomeCallable TioneClient::DescribeEvaluationBuiltInDatasetsCallable(const DescribeEvaluationBuiltInDatasetsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationBuiltInDatasetsOutcome>>();
+    DescribeEvaluationBuiltInDatasetsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationBuiltInDatasetsRequest&,
+        DescribeEvaluationBuiltInDatasetsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationComparisonContextOutcome TioneClient::DescribeEvaluationComparisonContext(const DescribeEvaluationComparisonContextRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationComparisonContext");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationComparisonContextResponse rsp = DescribeEvaluationComparisonContextResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationComparisonContextOutcome(rsp);
+        else
+            return DescribeEvaluationComparisonContextOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationComparisonContextOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationComparisonContextAsync(const DescribeEvaluationComparisonContextRequest& request, const DescribeEvaluationComparisonContextAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationComparisonContextRequest&;
+    using Resp = DescribeEvaluationComparisonContextResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationComparisonContext", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationComparisonContextOutcomeCallable TioneClient::DescribeEvaluationComparisonContextCallable(const DescribeEvaluationComparisonContextRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationComparisonContextOutcome>>();
+    DescribeEvaluationComparisonContextAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationComparisonContextRequest&,
+        DescribeEvaluationComparisonContextOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationComparisonModelListOutcome TioneClient::DescribeEvaluationComparisonModelList(const DescribeEvaluationComparisonModelListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationComparisonModelList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationComparisonModelListResponse rsp = DescribeEvaluationComparisonModelListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationComparisonModelListOutcome(rsp);
+        else
+            return DescribeEvaluationComparisonModelListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationComparisonModelListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationComparisonModelListAsync(const DescribeEvaluationComparisonModelListRequest& request, const DescribeEvaluationComparisonModelListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationComparisonModelListRequest&;
+    using Resp = DescribeEvaluationComparisonModelListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationComparisonModelList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationComparisonModelListOutcomeCallable TioneClient::DescribeEvaluationComparisonModelListCallable(const DescribeEvaluationComparisonModelListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationComparisonModelListOutcome>>();
+    DescribeEvaluationComparisonModelListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationComparisonModelListRequest&,
+        DescribeEvaluationComparisonModelListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationComparisonResultsOutcome TioneClient::DescribeEvaluationComparisonResults(const DescribeEvaluationComparisonResultsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationComparisonResults");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationComparisonResultsResponse rsp = DescribeEvaluationComparisonResultsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationComparisonResultsOutcome(rsp);
+        else
+            return DescribeEvaluationComparisonResultsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationComparisonResultsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationComparisonResultsAsync(const DescribeEvaluationComparisonResultsRequest& request, const DescribeEvaluationComparisonResultsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationComparisonResultsRequest&;
+    using Resp = DescribeEvaluationComparisonResultsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationComparisonResults", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationComparisonResultsOutcomeCallable TioneClient::DescribeEvaluationComparisonResultsCallable(const DescribeEvaluationComparisonResultsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationComparisonResultsOutcome>>();
+    DescribeEvaluationComparisonResultsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationComparisonResultsRequest&,
+        DescribeEvaluationComparisonResultsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationCustomSpecListOutcome TioneClient::DescribeEvaluationCustomSpecList(const DescribeEvaluationCustomSpecListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationCustomSpecList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationCustomSpecListResponse rsp = DescribeEvaluationCustomSpecListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationCustomSpecListOutcome(rsp);
+        else
+            return DescribeEvaluationCustomSpecListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationCustomSpecListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationCustomSpecListAsync(const DescribeEvaluationCustomSpecListRequest& request, const DescribeEvaluationCustomSpecListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationCustomSpecListRequest&;
+    using Resp = DescribeEvaluationCustomSpecListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationCustomSpecList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationCustomSpecListOutcomeCallable TioneClient::DescribeEvaluationCustomSpecListCallable(const DescribeEvaluationCustomSpecListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationCustomSpecListOutcome>>();
+    DescribeEvaluationCustomSpecListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationCustomSpecListRequest&,
+        DescribeEvaluationCustomSpecListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationDatasetMetricsOutcome TioneClient::DescribeEvaluationDatasetMetrics(const DescribeEvaluationDatasetMetricsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationDatasetMetrics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationDatasetMetricsResponse rsp = DescribeEvaluationDatasetMetricsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationDatasetMetricsOutcome(rsp);
+        else
+            return DescribeEvaluationDatasetMetricsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationDatasetMetricsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationDatasetMetricsAsync(const DescribeEvaluationDatasetMetricsRequest& request, const DescribeEvaluationDatasetMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationDatasetMetricsRequest&;
+    using Resp = DescribeEvaluationDatasetMetricsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationDatasetMetrics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationDatasetMetricsOutcomeCallable TioneClient::DescribeEvaluationDatasetMetricsCallable(const DescribeEvaluationDatasetMetricsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationDatasetMetricsOutcome>>();
+    DescribeEvaluationDatasetMetricsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationDatasetMetricsRequest&,
+        DescribeEvaluationDatasetMetricsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentAsyncResponseOutcome TioneClient::DescribeEvaluationJudgeAdjustmentAsyncResponse(const DescribeEvaluationJudgeAdjustmentAsyncResponseRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationJudgeAdjustmentAsyncResponse");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationJudgeAdjustmentAsyncResponseResponse rsp = DescribeEvaluationJudgeAdjustmentAsyncResponseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationJudgeAdjustmentAsyncResponseOutcome(rsp);
+        else
+            return DescribeEvaluationJudgeAdjustmentAsyncResponseOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationJudgeAdjustmentAsyncResponseOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationJudgeAdjustmentAsyncResponseAsync(const DescribeEvaluationJudgeAdjustmentAsyncResponseRequest& request, const DescribeEvaluationJudgeAdjustmentAsyncResponseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationJudgeAdjustmentAsyncResponseRequest&;
+    using Resp = DescribeEvaluationJudgeAdjustmentAsyncResponseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationJudgeAdjustmentAsyncResponse", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentAsyncResponseOutcomeCallable TioneClient::DescribeEvaluationJudgeAdjustmentAsyncResponseCallable(const DescribeEvaluationJudgeAdjustmentAsyncResponseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationJudgeAdjustmentAsyncResponseOutcome>>();
+    DescribeEvaluationJudgeAdjustmentAsyncResponseAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationJudgeAdjustmentAsyncResponseRequest&,
+        DescribeEvaluationJudgeAdjustmentAsyncResponseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentAsyncScoreOutcome TioneClient::DescribeEvaluationJudgeAdjustmentAsyncScore(const DescribeEvaluationJudgeAdjustmentAsyncScoreRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationJudgeAdjustmentAsyncScore");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationJudgeAdjustmentAsyncScoreResponse rsp = DescribeEvaluationJudgeAdjustmentAsyncScoreResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationJudgeAdjustmentAsyncScoreOutcome(rsp);
+        else
+            return DescribeEvaluationJudgeAdjustmentAsyncScoreOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationJudgeAdjustmentAsyncScoreOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationJudgeAdjustmentAsyncScoreAsync(const DescribeEvaluationJudgeAdjustmentAsyncScoreRequest& request, const DescribeEvaluationJudgeAdjustmentAsyncScoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationJudgeAdjustmentAsyncScoreRequest&;
+    using Resp = DescribeEvaluationJudgeAdjustmentAsyncScoreResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationJudgeAdjustmentAsyncScore", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentAsyncScoreOutcomeCallable TioneClient::DescribeEvaluationJudgeAdjustmentAsyncScoreCallable(const DescribeEvaluationJudgeAdjustmentAsyncScoreRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationJudgeAdjustmentAsyncScoreOutcome>>();
+    DescribeEvaluationJudgeAdjustmentAsyncScoreAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationJudgeAdjustmentAsyncScoreRequest&,
+        DescribeEvaluationJudgeAdjustmentAsyncScoreOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentResponseOutcome TioneClient::DescribeEvaluationJudgeAdjustmentResponse(const DescribeEvaluationJudgeAdjustmentResponseRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationJudgeAdjustmentResponse");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationJudgeAdjustmentResponseResponse rsp = DescribeEvaluationJudgeAdjustmentResponseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationJudgeAdjustmentResponseOutcome(rsp);
+        else
+            return DescribeEvaluationJudgeAdjustmentResponseOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationJudgeAdjustmentResponseOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationJudgeAdjustmentResponseAsync(const DescribeEvaluationJudgeAdjustmentResponseRequest& request, const DescribeEvaluationJudgeAdjustmentResponseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationJudgeAdjustmentResponseRequest&;
+    using Resp = DescribeEvaluationJudgeAdjustmentResponseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationJudgeAdjustmentResponse", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentResponseOutcomeCallable TioneClient::DescribeEvaluationJudgeAdjustmentResponseCallable(const DescribeEvaluationJudgeAdjustmentResponseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationJudgeAdjustmentResponseOutcome>>();
+    DescribeEvaluationJudgeAdjustmentResponseAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationJudgeAdjustmentResponseRequest&,
+        DescribeEvaluationJudgeAdjustmentResponseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentScoreOutcome TioneClient::DescribeEvaluationJudgeAdjustmentScore(const DescribeEvaluationJudgeAdjustmentScoreRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationJudgeAdjustmentScore");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationJudgeAdjustmentScoreResponse rsp = DescribeEvaluationJudgeAdjustmentScoreResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationJudgeAdjustmentScoreOutcome(rsp);
+        else
+            return DescribeEvaluationJudgeAdjustmentScoreOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationJudgeAdjustmentScoreOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationJudgeAdjustmentScoreAsync(const DescribeEvaluationJudgeAdjustmentScoreRequest& request, const DescribeEvaluationJudgeAdjustmentScoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationJudgeAdjustmentScoreRequest&;
+    using Resp = DescribeEvaluationJudgeAdjustmentScoreResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationJudgeAdjustmentScore", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationJudgeAdjustmentScoreOutcomeCallable TioneClient::DescribeEvaluationJudgeAdjustmentScoreCallable(const DescribeEvaluationJudgeAdjustmentScoreRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationJudgeAdjustmentScoreOutcome>>();
+    DescribeEvaluationJudgeAdjustmentScoreAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationJudgeAdjustmentScoreRequest&,
+        DescribeEvaluationJudgeAdjustmentScoreOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationJudgeTemplateContentOutcome TioneClient::DescribeEvaluationJudgeTemplateContent(const DescribeEvaluationJudgeTemplateContentRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationJudgeTemplateContent");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationJudgeTemplateContentResponse rsp = DescribeEvaluationJudgeTemplateContentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationJudgeTemplateContentOutcome(rsp);
+        else
+            return DescribeEvaluationJudgeTemplateContentOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationJudgeTemplateContentOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationJudgeTemplateContentAsync(const DescribeEvaluationJudgeTemplateContentRequest& request, const DescribeEvaluationJudgeTemplateContentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationJudgeTemplateContentRequest&;
+    using Resp = DescribeEvaluationJudgeTemplateContentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationJudgeTemplateContent", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationJudgeTemplateContentOutcomeCallable TioneClient::DescribeEvaluationJudgeTemplateContentCallable(const DescribeEvaluationJudgeTemplateContentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationJudgeTemplateContentOutcome>>();
+    DescribeEvaluationJudgeTemplateContentAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationJudgeTemplateContentRequest&,
+        DescribeEvaluationJudgeTemplateContentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationJudgeTemplateListOutcome TioneClient::DescribeEvaluationJudgeTemplateList(const DescribeEvaluationJudgeTemplateListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationJudgeTemplateList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationJudgeTemplateListResponse rsp = DescribeEvaluationJudgeTemplateListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationJudgeTemplateListOutcome(rsp);
+        else
+            return DescribeEvaluationJudgeTemplateListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationJudgeTemplateListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationJudgeTemplateListAsync(const DescribeEvaluationJudgeTemplateListRequest& request, const DescribeEvaluationJudgeTemplateListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationJudgeTemplateListRequest&;
+    using Resp = DescribeEvaluationJudgeTemplateListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationJudgeTemplateList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationJudgeTemplateListOutcomeCallable TioneClient::DescribeEvaluationJudgeTemplateListCallable(const DescribeEvaluationJudgeTemplateListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationJudgeTemplateListOutcome>>();
+    DescribeEvaluationJudgeTemplateListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationJudgeTemplateListRequest&,
+        DescribeEvaluationJudgeTemplateListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationModelInfoListOutcome TioneClient::DescribeEvaluationModelInfoList(const DescribeEvaluationModelInfoListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationModelInfoList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationModelInfoListResponse rsp = DescribeEvaluationModelInfoListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationModelInfoListOutcome(rsp);
+        else
+            return DescribeEvaluationModelInfoListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationModelInfoListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationModelInfoListAsync(const DescribeEvaluationModelInfoListRequest& request, const DescribeEvaluationModelInfoListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationModelInfoListRequest&;
+    using Resp = DescribeEvaluationModelInfoListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationModelInfoList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationModelInfoListOutcomeCallable TioneClient::DescribeEvaluationModelInfoListCallable(const DescribeEvaluationModelInfoListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationModelInfoListOutcome>>();
+    DescribeEvaluationModelInfoListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationModelInfoListRequest&,
+        DescribeEvaluationModelInfoListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationPathNameOutcome TioneClient::DescribeEvaluationPathName(const DescribeEvaluationPathNameRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationPathName");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationPathNameResponse rsp = DescribeEvaluationPathNameResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationPathNameOutcome(rsp);
+        else
+            return DescribeEvaluationPathNameOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationPathNameOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationPathNameAsync(const DescribeEvaluationPathNameRequest& request, const DescribeEvaluationPathNameAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationPathNameRequest&;
+    using Resp = DescribeEvaluationPathNameResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationPathName", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationPathNameOutcomeCallable TioneClient::DescribeEvaluationPathNameCallable(const DescribeEvaluationPathNameRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationPathNameOutcome>>();
+    DescribeEvaluationPathNameAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationPathNameRequest&,
+        DescribeEvaluationPathNameOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationSetListOutcome TioneClient::DescribeEvaluationSetList(const DescribeEvaluationSetListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationSetList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationSetListResponse rsp = DescribeEvaluationSetListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationSetListOutcome(rsp);
+        else
+            return DescribeEvaluationSetListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationSetListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationSetListAsync(const DescribeEvaluationSetListRequest& request, const DescribeEvaluationSetListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationSetListRequest&;
+    using Resp = DescribeEvaluationSetListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationSetList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationSetListOutcomeCallable TioneClient::DescribeEvaluationSetListCallable(const DescribeEvaluationSetListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationSetListOutcome>>();
+    DescribeEvaluationSetListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationSetListRequest&,
+        DescribeEvaluationSetListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationSummariesOutcome TioneClient::DescribeEvaluationSummaries(const DescribeEvaluationSummariesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationSummaries");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationSummariesResponse rsp = DescribeEvaluationSummariesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationSummariesOutcome(rsp);
+        else
+            return DescribeEvaluationSummariesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationSummariesOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationSummariesAsync(const DescribeEvaluationSummariesRequest& request, const DescribeEvaluationSummariesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationSummariesRequest&;
+    using Resp = DescribeEvaluationSummariesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationSummaries", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationSummariesOutcomeCallable TioneClient::DescribeEvaluationSummariesCallable(const DescribeEvaluationSummariesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationSummariesOutcome>>();
+    DescribeEvaluationSummariesAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationSummariesRequest&,
+        DescribeEvaluationSummariesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationTemplateListOutcome TioneClient::DescribeEvaluationTemplateList(const DescribeEvaluationTemplateListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationTemplateList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationTemplateListResponse rsp = DescribeEvaluationTemplateListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationTemplateListOutcome(rsp);
+        else
+            return DescribeEvaluationTemplateListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationTemplateListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationTemplateListAsync(const DescribeEvaluationTemplateListRequest& request, const DescribeEvaluationTemplateListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationTemplateListRequest&;
+    using Resp = DescribeEvaluationTemplateListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationTemplateList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationTemplateListOutcomeCallable TioneClient::DescribeEvaluationTemplateListCallable(const DescribeEvaluationTemplateListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationTemplateListOutcome>>();
+    DescribeEvaluationTemplateListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationTemplateListRequest&,
+        DescribeEvaluationTemplateListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeEvaluationsMetricsOutcome TioneClient::DescribeEvaluationsMetrics(const DescribeEvaluationsMetricsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEvaluationsMetrics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEvaluationsMetricsResponse rsp = DescribeEvaluationsMetricsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEvaluationsMetricsOutcome(rsp);
+        else
+            return DescribeEvaluationsMetricsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEvaluationsMetricsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeEvaluationsMetricsAsync(const DescribeEvaluationsMetricsRequest& request, const DescribeEvaluationsMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEvaluationsMetricsRequest&;
+    using Resp = DescribeEvaluationsMetricsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEvaluationsMetrics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeEvaluationsMetricsOutcomeCallable TioneClient::DescribeEvaluationsMetricsCallable(const DescribeEvaluationsMetricsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEvaluationsMetricsOutcome>>();
+    DescribeEvaluationsMetricsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeEvaluationsMetricsRequest&,
+        DescribeEvaluationsMetricsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2032,6 +4782,256 @@ TioneClient::DescribeInferTemplatesOutcomeCallable TioneClient::DescribeInferTem
         const TioneClient*,
         const DescribeInferTemplatesRequest&,
         DescribeInferTemplatesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeJudgeTemplateHintsOutcome TioneClient::DescribeJudgeTemplateHints(const DescribeJudgeTemplateHintsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeJudgeTemplateHints");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeJudgeTemplateHintsResponse rsp = DescribeJudgeTemplateHintsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeJudgeTemplateHintsOutcome(rsp);
+        else
+            return DescribeJudgeTemplateHintsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeJudgeTemplateHintsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeJudgeTemplateHintsAsync(const DescribeJudgeTemplateHintsRequest& request, const DescribeJudgeTemplateHintsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeJudgeTemplateHintsRequest&;
+    using Resp = DescribeJudgeTemplateHintsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeJudgeTemplateHints", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeJudgeTemplateHintsOutcomeCallable TioneClient::DescribeJudgeTemplateHintsCallable(const DescribeJudgeTemplateHintsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeJudgeTemplateHintsOutcome>>();
+    DescribeJudgeTemplateHintsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeJudgeTemplateHintsRequest&,
+        DescribeJudgeTemplateHintsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeJudgedDatumOutcome TioneClient::DescribeJudgedDatum(const DescribeJudgedDatumRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeJudgedDatum");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeJudgedDatumResponse rsp = DescribeJudgedDatumResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeJudgedDatumOutcome(rsp);
+        else
+            return DescribeJudgedDatumOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeJudgedDatumOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeJudgedDatumAsync(const DescribeJudgedDatumRequest& request, const DescribeJudgedDatumAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeJudgedDatumRequest&;
+    using Resp = DescribeJudgedDatumResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeJudgedDatum", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeJudgedDatumOutcomeCallable TioneClient::DescribeJudgedDatumCallable(const DescribeJudgedDatumRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeJudgedDatumOutcome>>();
+    DescribeJudgedDatumAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeJudgedDatumRequest&,
+        DescribeJudgedDatumOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeJudgedDatumScoringDetailOutcome TioneClient::DescribeJudgedDatumScoringDetail(const DescribeJudgedDatumScoringDetailRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeJudgedDatumScoringDetail");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeJudgedDatumScoringDetailResponse rsp = DescribeJudgedDatumScoringDetailResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeJudgedDatumScoringDetailOutcome(rsp);
+        else
+            return DescribeJudgedDatumScoringDetailOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeJudgedDatumScoringDetailOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeJudgedDatumScoringDetailAsync(const DescribeJudgedDatumScoringDetailRequest& request, const DescribeJudgedDatumScoringDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeJudgedDatumScoringDetailRequest&;
+    using Resp = DescribeJudgedDatumScoringDetailResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeJudgedDatumScoringDetail", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeJudgedDatumScoringDetailOutcomeCallable TioneClient::DescribeJudgedDatumScoringDetailCallable(const DescribeJudgedDatumScoringDetailRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeJudgedDatumScoringDetailOutcome>>();
+    DescribeJudgedDatumScoringDetailAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeJudgedDatumScoringDetailRequest&,
+        DescribeJudgedDatumScoringDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeLLMAPIConnectivityOutcome TioneClient::DescribeLLMAPIConnectivity(const DescribeLLMAPIConnectivityRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLLMAPIConnectivity");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLLMAPIConnectivityResponse rsp = DescribeLLMAPIConnectivityResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLLMAPIConnectivityOutcome(rsp);
+        else
+            return DescribeLLMAPIConnectivityOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLLMAPIConnectivityOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeLLMAPIConnectivityAsync(const DescribeLLMAPIConnectivityRequest& request, const DescribeLLMAPIConnectivityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLLMAPIConnectivityRequest&;
+    using Resp = DescribeLLMAPIConnectivityResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLLMAPIConnectivity", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeLLMAPIConnectivityOutcomeCallable TioneClient::DescribeLLMAPIConnectivityCallable(const DescribeLLMAPIConnectivityRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLLMAPIConnectivityOutcome>>();
+    DescribeLLMAPIConnectivityAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeLLMAPIConnectivityRequest&,
+        DescribeLLMAPIConnectivityOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeLatestComparisonEvaluationsOutcome TioneClient::DescribeLatestComparisonEvaluations(const DescribeLatestComparisonEvaluationsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLatestComparisonEvaluations");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLatestComparisonEvaluationsResponse rsp = DescribeLatestComparisonEvaluationsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLatestComparisonEvaluationsOutcome(rsp);
+        else
+            return DescribeLatestComparisonEvaluationsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLatestComparisonEvaluationsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeLatestComparisonEvaluationsAsync(const DescribeLatestComparisonEvaluationsRequest& request, const DescribeLatestComparisonEvaluationsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLatestComparisonEvaluationsRequest&;
+    using Resp = DescribeLatestComparisonEvaluationsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLatestComparisonEvaluations", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeLatestComparisonEvaluationsOutcomeCallable TioneClient::DescribeLatestComparisonEvaluationsCallable(const DescribeLatestComparisonEvaluationsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLatestComparisonEvaluationsOutcome>>();
+    DescribeLatestComparisonEvaluationsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeLatestComparisonEvaluationsRequest&,
+        DescribeLatestComparisonEvaluationsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2690,6 +5690,606 @@ TioneClient::DescribeNotebooksOutcomeCallable TioneClient::DescribeNotebooksCall
     return prom->get_future();
 }
 
+TioneClient::DescribeObjectiveEvaluationOutcome TioneClient::DescribeObjectiveEvaluation(const DescribeObjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationResponse rsp = DescribeObjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationAsync(const DescribeObjectiveEvaluationRequest& request, const DescribeObjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationRequest&;
+    using Resp = DescribeObjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationOutcomeCallable TioneClient::DescribeObjectiveEvaluationCallable(const DescribeObjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationOutcome>>();
+    DescribeObjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationRequest&,
+        DescribeObjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeObjectiveEvaluationDraftOutcome TioneClient::DescribeObjectiveEvaluationDraft(const DescribeObjectiveEvaluationDraftRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluationDraft");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationDraftResponse rsp = DescribeObjectiveEvaluationDraftResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationDraftOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationDraftOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationDraftOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationDraftAsync(const DescribeObjectiveEvaluationDraftRequest& request, const DescribeObjectiveEvaluationDraftAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationDraftRequest&;
+    using Resp = DescribeObjectiveEvaluationDraftResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluationDraft", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationDraftOutcomeCallable TioneClient::DescribeObjectiveEvaluationDraftCallable(const DescribeObjectiveEvaluationDraftRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationDraftOutcome>>();
+    DescribeObjectiveEvaluationDraftAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationDraftRequest&,
+        DescribeObjectiveEvaluationDraftOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeObjectiveEvaluationMetricsOutcome TioneClient::DescribeObjectiveEvaluationMetrics(const DescribeObjectiveEvaluationMetricsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluationMetrics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationMetricsResponse rsp = DescribeObjectiveEvaluationMetricsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationMetricsOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationMetricsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationMetricsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationMetricsAsync(const DescribeObjectiveEvaluationMetricsRequest& request, const DescribeObjectiveEvaluationMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationMetricsRequest&;
+    using Resp = DescribeObjectiveEvaluationMetricsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluationMetrics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationMetricsOutcomeCallable TioneClient::DescribeObjectiveEvaluationMetricsCallable(const DescribeObjectiveEvaluationMetricsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationMetricsOutcome>>();
+    DescribeObjectiveEvaluationMetricsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationMetricsRequest&,
+        DescribeObjectiveEvaluationMetricsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeObjectiveEvaluationOutputsOutcome TioneClient::DescribeObjectiveEvaluationOutputs(const DescribeObjectiveEvaluationOutputsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluationOutputs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationOutputsResponse rsp = DescribeObjectiveEvaluationOutputsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationOutputsOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationOutputsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationOutputsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationOutputsAsync(const DescribeObjectiveEvaluationOutputsRequest& request, const DescribeObjectiveEvaluationOutputsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationOutputsRequest&;
+    using Resp = DescribeObjectiveEvaluationOutputsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluationOutputs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationOutputsOutcomeCallable TioneClient::DescribeObjectiveEvaluationOutputsCallable(const DescribeObjectiveEvaluationOutputsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationOutputsOutcome>>();
+    DescribeObjectiveEvaluationOutputsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationOutputsRequest&,
+        DescribeObjectiveEvaluationOutputsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeObjectiveEvaluationProgressOutcome TioneClient::DescribeObjectiveEvaluationProgress(const DescribeObjectiveEvaluationProgressRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluationProgress");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationProgressResponse rsp = DescribeObjectiveEvaluationProgressResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationProgressOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationProgressOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationProgressOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationProgressAsync(const DescribeObjectiveEvaluationProgressRequest& request, const DescribeObjectiveEvaluationProgressAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationProgressRequest&;
+    using Resp = DescribeObjectiveEvaluationProgressResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluationProgress", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationProgressOutcomeCallable TioneClient::DescribeObjectiveEvaluationProgressCallable(const DescribeObjectiveEvaluationProgressRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationProgressOutcome>>();
+    DescribeObjectiveEvaluationProgressAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationProgressRequest&,
+        DescribeObjectiveEvaluationProgressOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeObjectiveEvaluationReuseCandidatesOutcome TioneClient::DescribeObjectiveEvaluationReuseCandidates(const DescribeObjectiveEvaluationReuseCandidatesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluationReuseCandidates");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationReuseCandidatesResponse rsp = DescribeObjectiveEvaluationReuseCandidatesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationReuseCandidatesOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationReuseCandidatesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationReuseCandidatesOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationReuseCandidatesAsync(const DescribeObjectiveEvaluationReuseCandidatesRequest& request, const DescribeObjectiveEvaluationReuseCandidatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationReuseCandidatesRequest&;
+    using Resp = DescribeObjectiveEvaluationReuseCandidatesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluationReuseCandidates", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationReuseCandidatesOutcomeCallable TioneClient::DescribeObjectiveEvaluationReuseCandidatesCallable(const DescribeObjectiveEvaluationReuseCandidatesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationReuseCandidatesOutcome>>();
+    DescribeObjectiveEvaluationReuseCandidatesAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationReuseCandidatesRequest&,
+        DescribeObjectiveEvaluationReuseCandidatesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeObjectiveEvaluationsOutcome TioneClient::DescribeObjectiveEvaluations(const DescribeObjectiveEvaluationsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeObjectiveEvaluations");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeObjectiveEvaluationsResponse rsp = DescribeObjectiveEvaluationsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeObjectiveEvaluationsOutcome(rsp);
+        else
+            return DescribeObjectiveEvaluationsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeObjectiveEvaluationsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeObjectiveEvaluationsAsync(const DescribeObjectiveEvaluationsRequest& request, const DescribeObjectiveEvaluationsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeObjectiveEvaluationsRequest&;
+    using Resp = DescribeObjectiveEvaluationsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeObjectiveEvaluations", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeObjectiveEvaluationsOutcomeCallable TioneClient::DescribeObjectiveEvaluationsCallable(const DescribeObjectiveEvaluationsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeObjectiveEvaluationsOutcome>>();
+    DescribeObjectiveEvaluationsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeObjectiveEvaluationsRequest&,
+        DescribeObjectiveEvaluationsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribePerformanceEvaluationOutcome TioneClient::DescribePerformanceEvaluation(const DescribePerformanceEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePerformanceEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePerformanceEvaluationResponse rsp = DescribePerformanceEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePerformanceEvaluationOutcome(rsp);
+        else
+            return DescribePerformanceEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePerformanceEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribePerformanceEvaluationAsync(const DescribePerformanceEvaluationRequest& request, const DescribePerformanceEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePerformanceEvaluationRequest&;
+    using Resp = DescribePerformanceEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePerformanceEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribePerformanceEvaluationOutcomeCallable TioneClient::DescribePerformanceEvaluationCallable(const DescribePerformanceEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePerformanceEvaluationOutcome>>();
+    DescribePerformanceEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribePerformanceEvaluationRequest&,
+        DescribePerformanceEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribePerformanceEvaluationListOutcome TioneClient::DescribePerformanceEvaluationList(const DescribePerformanceEvaluationListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePerformanceEvaluationList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePerformanceEvaluationListResponse rsp = DescribePerformanceEvaluationListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePerformanceEvaluationListOutcome(rsp);
+        else
+            return DescribePerformanceEvaluationListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePerformanceEvaluationListOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribePerformanceEvaluationListAsync(const DescribePerformanceEvaluationListRequest& request, const DescribePerformanceEvaluationListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePerformanceEvaluationListRequest&;
+    using Resp = DescribePerformanceEvaluationListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePerformanceEvaluationList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribePerformanceEvaluationListOutcomeCallable TioneClient::DescribePerformanceEvaluationListCallable(const DescribePerformanceEvaluationListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePerformanceEvaluationListOutcome>>();
+    DescribePerformanceEvaluationListAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribePerformanceEvaluationListRequest&,
+        DescribePerformanceEvaluationListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribePerformanceEvaluationMetricsOutcome TioneClient::DescribePerformanceEvaluationMetrics(const DescribePerformanceEvaluationMetricsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePerformanceEvaluationMetrics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePerformanceEvaluationMetricsResponse rsp = DescribePerformanceEvaluationMetricsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePerformanceEvaluationMetricsOutcome(rsp);
+        else
+            return DescribePerformanceEvaluationMetricsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePerformanceEvaluationMetricsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribePerformanceEvaluationMetricsAsync(const DescribePerformanceEvaluationMetricsRequest& request, const DescribePerformanceEvaluationMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePerformanceEvaluationMetricsRequest&;
+    using Resp = DescribePerformanceEvaluationMetricsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePerformanceEvaluationMetrics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribePerformanceEvaluationMetricsOutcomeCallable TioneClient::DescribePerformanceEvaluationMetricsCallable(const DescribePerformanceEvaluationMetricsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePerformanceEvaluationMetricsOutcome>>();
+    DescribePerformanceEvaluationMetricsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribePerformanceEvaluationMetricsRequest&,
+        DescribePerformanceEvaluationMetricsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribePerformanceEvaluationOutputsOutcome TioneClient::DescribePerformanceEvaluationOutputs(const DescribePerformanceEvaluationOutputsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePerformanceEvaluationOutputs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePerformanceEvaluationOutputsResponse rsp = DescribePerformanceEvaluationOutputsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePerformanceEvaluationOutputsOutcome(rsp);
+        else
+            return DescribePerformanceEvaluationOutputsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePerformanceEvaluationOutputsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribePerformanceEvaluationOutputsAsync(const DescribePerformanceEvaluationOutputsRequest& request, const DescribePerformanceEvaluationOutputsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePerformanceEvaluationOutputsRequest&;
+    using Resp = DescribePerformanceEvaluationOutputsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePerformanceEvaluationOutputs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribePerformanceEvaluationOutputsOutcomeCallable TioneClient::DescribePerformanceEvaluationOutputsCallable(const DescribePerformanceEvaluationOutputsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePerformanceEvaluationOutputsOutcome>>();
+    DescribePerformanceEvaluationOutputsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribePerformanceEvaluationOutputsRequest&,
+        DescribePerformanceEvaluationOutputsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribePerformanceEvaluationReuseCandidatesOutcome TioneClient::DescribePerformanceEvaluationReuseCandidates(const DescribePerformanceEvaluationReuseCandidatesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePerformanceEvaluationReuseCandidates");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePerformanceEvaluationReuseCandidatesResponse rsp = DescribePerformanceEvaluationReuseCandidatesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePerformanceEvaluationReuseCandidatesOutcome(rsp);
+        else
+            return DescribePerformanceEvaluationReuseCandidatesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePerformanceEvaluationReuseCandidatesOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribePerformanceEvaluationReuseCandidatesAsync(const DescribePerformanceEvaluationReuseCandidatesRequest& request, const DescribePerformanceEvaluationReuseCandidatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePerformanceEvaluationReuseCandidatesRequest&;
+    using Resp = DescribePerformanceEvaluationReuseCandidatesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePerformanceEvaluationReuseCandidates", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribePerformanceEvaluationReuseCandidatesOutcomeCallable TioneClient::DescribePerformanceEvaluationReuseCandidatesCallable(const DescribePerformanceEvaluationReuseCandidatesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePerformanceEvaluationReuseCandidatesOutcome>>();
+    DescribePerformanceEvaluationReuseCandidatesAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribePerformanceEvaluationReuseCandidatesRequest&,
+        DescribePerformanceEvaluationReuseCandidatesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribePlatformImagesOutcome TioneClient::DescribePlatformImages(const DescribePlatformImagesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribePlatformImages");
@@ -2990,6 +6590,56 @@ TioneClient::DescribeRolesOutcomeCallable TioneClient::DescribeRolesCallable(con
     return prom->get_future();
 }
 
+TioneClient::DescribeScoringDetailOutcome TioneClient::DescribeScoringDetail(const DescribeScoringDetailRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeScoringDetail");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeScoringDetailResponse rsp = DescribeScoringDetailResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeScoringDetailOutcome(rsp);
+        else
+            return DescribeScoringDetailOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeScoringDetailOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeScoringDetailAsync(const DescribeScoringDetailRequest& request, const DescribeScoringDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeScoringDetailRequest&;
+    using Resp = DescribeScoringDetailResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeScoringDetail", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeScoringDetailOutcomeCallable TioneClient::DescribeScoringDetailCallable(const DescribeScoringDetailRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeScoringDetailOutcome>>();
+    DescribeScoringDetailAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeScoringDetailRequest&,
+        DescribeScoringDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribeSubAccountLinuxUserInfosOutcome TioneClient::DescribeSubAccountLinuxUserInfos(const DescribeSubAccountLinuxUserInfosRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeSubAccountLinuxUserInfos");
@@ -3032,6 +6682,206 @@ TioneClient::DescribeSubAccountLinuxUserInfosOutcomeCallable TioneClient::Descri
         const TioneClient*,
         const DescribeSubAccountLinuxUserInfosRequest&,
         DescribeSubAccountLinuxUserInfosOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeSubjectiveEvaluationOutcome TioneClient::DescribeSubjectiveEvaluation(const DescribeSubjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSubjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSubjectiveEvaluationResponse rsp = DescribeSubjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSubjectiveEvaluationOutcome(rsp);
+        else
+            return DescribeSubjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSubjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeSubjectiveEvaluationAsync(const DescribeSubjectiveEvaluationRequest& request, const DescribeSubjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSubjectiveEvaluationRequest&;
+    using Resp = DescribeSubjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSubjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeSubjectiveEvaluationOutcomeCallable TioneClient::DescribeSubjectiveEvaluationCallable(const DescribeSubjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSubjectiveEvaluationOutcome>>();
+    DescribeSubjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeSubjectiveEvaluationRequest&,
+        DescribeSubjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeSubjectiveEvaluationOutputsOutcome TioneClient::DescribeSubjectiveEvaluationOutputs(const DescribeSubjectiveEvaluationOutputsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSubjectiveEvaluationOutputs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSubjectiveEvaluationOutputsResponse rsp = DescribeSubjectiveEvaluationOutputsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSubjectiveEvaluationOutputsOutcome(rsp);
+        else
+            return DescribeSubjectiveEvaluationOutputsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSubjectiveEvaluationOutputsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeSubjectiveEvaluationOutputsAsync(const DescribeSubjectiveEvaluationOutputsRequest& request, const DescribeSubjectiveEvaluationOutputsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSubjectiveEvaluationOutputsRequest&;
+    using Resp = DescribeSubjectiveEvaluationOutputsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSubjectiveEvaluationOutputs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeSubjectiveEvaluationOutputsOutcomeCallable TioneClient::DescribeSubjectiveEvaluationOutputsCallable(const DescribeSubjectiveEvaluationOutputsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSubjectiveEvaluationOutputsOutcome>>();
+    DescribeSubjectiveEvaluationOutputsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeSubjectiveEvaluationOutputsRequest&,
+        DescribeSubjectiveEvaluationOutputsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeSubjectiveEvaluationProgressOutcome TioneClient::DescribeSubjectiveEvaluationProgress(const DescribeSubjectiveEvaluationProgressRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSubjectiveEvaluationProgress");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSubjectiveEvaluationProgressResponse rsp = DescribeSubjectiveEvaluationProgressResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSubjectiveEvaluationProgressOutcome(rsp);
+        else
+            return DescribeSubjectiveEvaluationProgressOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSubjectiveEvaluationProgressOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeSubjectiveEvaluationProgressAsync(const DescribeSubjectiveEvaluationProgressRequest& request, const DescribeSubjectiveEvaluationProgressAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSubjectiveEvaluationProgressRequest&;
+    using Resp = DescribeSubjectiveEvaluationProgressResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSubjectiveEvaluationProgress", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeSubjectiveEvaluationProgressOutcomeCallable TioneClient::DescribeSubjectiveEvaluationProgressCallable(const DescribeSubjectiveEvaluationProgressRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSubjectiveEvaluationProgressOutcome>>();
+    DescribeSubjectiveEvaluationProgressAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeSubjectiveEvaluationProgressRequest&,
+        DescribeSubjectiveEvaluationProgressOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeSubjectiveEvaluationsOutcome TioneClient::DescribeSubjectiveEvaluations(const DescribeSubjectiveEvaluationsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSubjectiveEvaluations");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSubjectiveEvaluationsResponse rsp = DescribeSubjectiveEvaluationsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSubjectiveEvaluationsOutcome(rsp);
+        else
+            return DescribeSubjectiveEvaluationsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSubjectiveEvaluationsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeSubjectiveEvaluationsAsync(const DescribeSubjectiveEvaluationsRequest& request, const DescribeSubjectiveEvaluationsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSubjectiveEvaluationsRequest&;
+    using Resp = DescribeSubjectiveEvaluationsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSubjectiveEvaluations", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeSubjectiveEvaluationsOutcomeCallable TioneClient::DescribeSubjectiveEvaluationsCallable(const DescribeSubjectiveEvaluationsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSubjectiveEvaluationsOutcome>>();
+    DescribeSubjectiveEvaluationsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeSubjectiveEvaluationsRequest&,
+        DescribeSubjectiveEvaluationsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3340,6 +7190,206 @@ TioneClient::DescribeTrainingTasksOutcomeCallable TioneClient::DescribeTrainingT
     return prom->get_future();
 }
 
+TioneClient::DescribeUploadedAggregatedMetricsConfigOutcome TioneClient::DescribeUploadedAggregatedMetricsConfig(const DescribeUploadedAggregatedMetricsConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeUploadedAggregatedMetricsConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeUploadedAggregatedMetricsConfigResponse rsp = DescribeUploadedAggregatedMetricsConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeUploadedAggregatedMetricsConfigOutcome(rsp);
+        else
+            return DescribeUploadedAggregatedMetricsConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeUploadedAggregatedMetricsConfigOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeUploadedAggregatedMetricsConfigAsync(const DescribeUploadedAggregatedMetricsConfigRequest& request, const DescribeUploadedAggregatedMetricsConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeUploadedAggregatedMetricsConfigRequest&;
+    using Resp = DescribeUploadedAggregatedMetricsConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeUploadedAggregatedMetricsConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeUploadedAggregatedMetricsConfigOutcomeCallable TioneClient::DescribeUploadedAggregatedMetricsConfigCallable(const DescribeUploadedAggregatedMetricsConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeUploadedAggregatedMetricsConfigOutcome>>();
+    DescribeUploadedAggregatedMetricsConfigAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeUploadedAggregatedMetricsConfigRequest&,
+        DescribeUploadedAggregatedMetricsConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeUploadedAggregatedMetricsFilesOutcome TioneClient::DescribeUploadedAggregatedMetricsFiles(const DescribeUploadedAggregatedMetricsFilesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeUploadedAggregatedMetricsFiles");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeUploadedAggregatedMetricsFilesResponse rsp = DescribeUploadedAggregatedMetricsFilesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeUploadedAggregatedMetricsFilesOutcome(rsp);
+        else
+            return DescribeUploadedAggregatedMetricsFilesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeUploadedAggregatedMetricsFilesOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeUploadedAggregatedMetricsFilesAsync(const DescribeUploadedAggregatedMetricsFilesRequest& request, const DescribeUploadedAggregatedMetricsFilesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeUploadedAggregatedMetricsFilesRequest&;
+    using Resp = DescribeUploadedAggregatedMetricsFilesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeUploadedAggregatedMetricsFiles", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeUploadedAggregatedMetricsFilesOutcomeCallable TioneClient::DescribeUploadedAggregatedMetricsFilesCallable(const DescribeUploadedAggregatedMetricsFilesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeUploadedAggregatedMetricsFilesOutcome>>();
+    DescribeUploadedAggregatedMetricsFilesAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeUploadedAggregatedMetricsFilesRequest&,
+        DescribeUploadedAggregatedMetricsFilesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeUploadedDatasetMetricsConfigOutcome TioneClient::DescribeUploadedDatasetMetricsConfig(const DescribeUploadedDatasetMetricsConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeUploadedDatasetMetricsConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeUploadedDatasetMetricsConfigResponse rsp = DescribeUploadedDatasetMetricsConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeUploadedDatasetMetricsConfigOutcome(rsp);
+        else
+            return DescribeUploadedDatasetMetricsConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeUploadedDatasetMetricsConfigOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeUploadedDatasetMetricsConfigAsync(const DescribeUploadedDatasetMetricsConfigRequest& request, const DescribeUploadedDatasetMetricsConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeUploadedDatasetMetricsConfigRequest&;
+    using Resp = DescribeUploadedDatasetMetricsConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeUploadedDatasetMetricsConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeUploadedDatasetMetricsConfigOutcomeCallable TioneClient::DescribeUploadedDatasetMetricsConfigCallable(const DescribeUploadedDatasetMetricsConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeUploadedDatasetMetricsConfigOutcome>>();
+    DescribeUploadedDatasetMetricsConfigAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeUploadedDatasetMetricsConfigRequest&,
+        DescribeUploadedDatasetMetricsConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::DescribeUploadedDatasetMetricsFilesOutcome TioneClient::DescribeUploadedDatasetMetricsFiles(const DescribeUploadedDatasetMetricsFilesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeUploadedDatasetMetricsFiles");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeUploadedDatasetMetricsFilesResponse rsp = DescribeUploadedDatasetMetricsFilesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeUploadedDatasetMetricsFilesOutcome(rsp);
+        else
+            return DescribeUploadedDatasetMetricsFilesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeUploadedDatasetMetricsFilesOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::DescribeUploadedDatasetMetricsFilesAsync(const DescribeUploadedDatasetMetricsFilesRequest& request, const DescribeUploadedDatasetMetricsFilesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeUploadedDatasetMetricsFilesRequest&;
+    using Resp = DescribeUploadedDatasetMetricsFilesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeUploadedDatasetMetricsFiles", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::DescribeUploadedDatasetMetricsFilesOutcomeCallable TioneClient::DescribeUploadedDatasetMetricsFilesCallable(const DescribeUploadedDatasetMetricsFilesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeUploadedDatasetMetricsFilesOutcome>>();
+    DescribeUploadedDatasetMetricsFilesAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const DescribeUploadedDatasetMetricsFilesRequest&,
+        DescribeUploadedDatasetMetricsFilesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::DescribeWorkspaceOutcome TioneClient::DescribeWorkspace(const DescribeWorkspaceRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeWorkspace");
@@ -3640,6 +7690,206 @@ TioneClient::EnableTrainingTaskClsConfigOutcomeCallable TioneClient::EnableTrain
     return prom->get_future();
 }
 
+TioneClient::ModifyBaselineOutcome TioneClient::ModifyBaseline(const ModifyBaselineRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyBaseline");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyBaselineResponse rsp = ModifyBaselineResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyBaselineOutcome(rsp);
+        else
+            return ModifyBaselineOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyBaselineOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyBaselineAsync(const ModifyBaselineRequest& request, const ModifyBaselineAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyBaselineRequest&;
+    using Resp = ModifyBaselineResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyBaseline", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyBaselineOutcomeCallable TioneClient::ModifyBaselineCallable(const ModifyBaselineRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyBaselineOutcome>>();
+    ModifyBaselineAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyBaselineRequest&,
+        ModifyBaselineOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyEvaluationModelInfoOutcome TioneClient::ModifyEvaluationModelInfo(const ModifyEvaluationModelInfoRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyEvaluationModelInfo");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyEvaluationModelInfoResponse rsp = ModifyEvaluationModelInfoResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyEvaluationModelInfoOutcome(rsp);
+        else
+            return ModifyEvaluationModelInfoOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyEvaluationModelInfoOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyEvaluationModelInfoAsync(const ModifyEvaluationModelInfoRequest& request, const ModifyEvaluationModelInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyEvaluationModelInfoRequest&;
+    using Resp = ModifyEvaluationModelInfoResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyEvaluationModelInfo", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyEvaluationModelInfoOutcomeCallable TioneClient::ModifyEvaluationModelInfoCallable(const ModifyEvaluationModelInfoRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyEvaluationModelInfoOutcome>>();
+    ModifyEvaluationModelInfoAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyEvaluationModelInfoRequest&,
+        ModifyEvaluationModelInfoOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyEvaluationSetOutcome TioneClient::ModifyEvaluationSet(const ModifyEvaluationSetRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyEvaluationSet");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyEvaluationSetResponse rsp = ModifyEvaluationSetResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyEvaluationSetOutcome(rsp);
+        else
+            return ModifyEvaluationSetOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyEvaluationSetOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyEvaluationSetAsync(const ModifyEvaluationSetRequest& request, const ModifyEvaluationSetAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyEvaluationSetRequest&;
+    using Resp = ModifyEvaluationSetResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyEvaluationSet", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyEvaluationSetOutcomeCallable TioneClient::ModifyEvaluationSetCallable(const ModifyEvaluationSetRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyEvaluationSetOutcome>>();
+    ModifyEvaluationSetAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyEvaluationSetRequest&,
+        ModifyEvaluationSetOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyEvaluationTemplateOutcome TioneClient::ModifyEvaluationTemplate(const ModifyEvaluationTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyEvaluationTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyEvaluationTemplateResponse rsp = ModifyEvaluationTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyEvaluationTemplateOutcome(rsp);
+        else
+            return ModifyEvaluationTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyEvaluationTemplateOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyEvaluationTemplateAsync(const ModifyEvaluationTemplateRequest& request, const ModifyEvaluationTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyEvaluationTemplateRequest&;
+    using Resp = ModifyEvaluationTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyEvaluationTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyEvaluationTemplateOutcomeCallable TioneClient::ModifyEvaluationTemplateCallable(const ModifyEvaluationTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyEvaluationTemplateOutcome>>();
+    ModifyEvaluationTemplateAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyEvaluationTemplateRequest&,
+        ModifyEvaluationTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::ModifyModelServiceOutcome TioneClient::ModifyModelService(const ModifyModelServiceRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyModelService");
@@ -3890,6 +8140,306 @@ TioneClient::ModifyNotebookTagsOutcomeCallable TioneClient::ModifyNotebookTagsCa
     return prom->get_future();
 }
 
+TioneClient::ModifyObjectiveEvaluationOutcome TioneClient::ModifyObjectiveEvaluation(const ModifyObjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyObjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyObjectiveEvaluationResponse rsp = ModifyObjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyObjectiveEvaluationOutcome(rsp);
+        else
+            return ModifyObjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyObjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyObjectiveEvaluationAsync(const ModifyObjectiveEvaluationRequest& request, const ModifyObjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyObjectiveEvaluationRequest&;
+    using Resp = ModifyObjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyObjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyObjectiveEvaluationOutcomeCallable TioneClient::ModifyObjectiveEvaluationCallable(const ModifyObjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyObjectiveEvaluationOutcome>>();
+    ModifyObjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyObjectiveEvaluationRequest&,
+        ModifyObjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyObjectiveEvaluationMetricsWeightsOutcome TioneClient::ModifyObjectiveEvaluationMetricsWeights(const ModifyObjectiveEvaluationMetricsWeightsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyObjectiveEvaluationMetricsWeights");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyObjectiveEvaluationMetricsWeightsResponse rsp = ModifyObjectiveEvaluationMetricsWeightsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyObjectiveEvaluationMetricsWeightsOutcome(rsp);
+        else
+            return ModifyObjectiveEvaluationMetricsWeightsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyObjectiveEvaluationMetricsWeightsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyObjectiveEvaluationMetricsWeightsAsync(const ModifyObjectiveEvaluationMetricsWeightsRequest& request, const ModifyObjectiveEvaluationMetricsWeightsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyObjectiveEvaluationMetricsWeightsRequest&;
+    using Resp = ModifyObjectiveEvaluationMetricsWeightsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyObjectiveEvaluationMetricsWeights", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyObjectiveEvaluationMetricsWeightsOutcomeCallable TioneClient::ModifyObjectiveEvaluationMetricsWeightsCallable(const ModifyObjectiveEvaluationMetricsWeightsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyObjectiveEvaluationMetricsWeightsOutcome>>();
+    ModifyObjectiveEvaluationMetricsWeightsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyObjectiveEvaluationMetricsWeightsRequest&,
+        ModifyObjectiveEvaluationMetricsWeightsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyObjectiveEvaluationNameOutcome TioneClient::ModifyObjectiveEvaluationName(const ModifyObjectiveEvaluationNameRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyObjectiveEvaluationName");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyObjectiveEvaluationNameResponse rsp = ModifyObjectiveEvaluationNameResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyObjectiveEvaluationNameOutcome(rsp);
+        else
+            return ModifyObjectiveEvaluationNameOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyObjectiveEvaluationNameOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyObjectiveEvaluationNameAsync(const ModifyObjectiveEvaluationNameRequest& request, const ModifyObjectiveEvaluationNameAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyObjectiveEvaluationNameRequest&;
+    using Resp = ModifyObjectiveEvaluationNameResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyObjectiveEvaluationName", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyObjectiveEvaluationNameOutcomeCallable TioneClient::ModifyObjectiveEvaluationNameCallable(const ModifyObjectiveEvaluationNameRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyObjectiveEvaluationNameOutcome>>();
+    ModifyObjectiveEvaluationNameAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyObjectiveEvaluationNameRequest&,
+        ModifyObjectiveEvaluationNameOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyObjevalTagsOutcome TioneClient::ModifyObjevalTags(const ModifyObjevalTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyObjevalTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyObjevalTagsResponse rsp = ModifyObjevalTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyObjevalTagsOutcome(rsp);
+        else
+            return ModifyObjevalTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyObjevalTagsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyObjevalTagsAsync(const ModifyObjevalTagsRequest& request, const ModifyObjevalTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyObjevalTagsRequest&;
+    using Resp = ModifyObjevalTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyObjevalTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyObjevalTagsOutcomeCallable TioneClient::ModifyObjevalTagsCallable(const ModifyObjevalTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyObjevalTagsOutcome>>();
+    ModifyObjevalTagsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyObjevalTagsRequest&,
+        ModifyObjevalTagsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyPerformanceEvaluationOutcome TioneClient::ModifyPerformanceEvaluation(const ModifyPerformanceEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyPerformanceEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyPerformanceEvaluationResponse rsp = ModifyPerformanceEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyPerformanceEvaluationOutcome(rsp);
+        else
+            return ModifyPerformanceEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyPerformanceEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyPerformanceEvaluationAsync(const ModifyPerformanceEvaluationRequest& request, const ModifyPerformanceEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyPerformanceEvaluationRequest&;
+    using Resp = ModifyPerformanceEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyPerformanceEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyPerformanceEvaluationOutcomeCallable TioneClient::ModifyPerformanceEvaluationCallable(const ModifyPerformanceEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyPerformanceEvaluationOutcome>>();
+    ModifyPerformanceEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyPerformanceEvaluationRequest&,
+        ModifyPerformanceEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifyPerformanceEvaluationConclusionConfigOutcome TioneClient::ModifyPerformanceEvaluationConclusionConfig(const ModifyPerformanceEvaluationConclusionConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyPerformanceEvaluationConclusionConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyPerformanceEvaluationConclusionConfigResponse rsp = ModifyPerformanceEvaluationConclusionConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyPerformanceEvaluationConclusionConfigOutcome(rsp);
+        else
+            return ModifyPerformanceEvaluationConclusionConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyPerformanceEvaluationConclusionConfigOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifyPerformanceEvaluationConclusionConfigAsync(const ModifyPerformanceEvaluationConclusionConfigRequest& request, const ModifyPerformanceEvaluationConclusionConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyPerformanceEvaluationConclusionConfigRequest&;
+    using Resp = ModifyPerformanceEvaluationConclusionConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyPerformanceEvaluationConclusionConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifyPerformanceEvaluationConclusionConfigOutcomeCallable TioneClient::ModifyPerformanceEvaluationConclusionConfigCallable(const ModifyPerformanceEvaluationConclusionConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyPerformanceEvaluationConclusionConfigOutcome>>();
+    ModifyPerformanceEvaluationConclusionConfigAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifyPerformanceEvaluationConclusionConfigRequest&,
+        ModifyPerformanceEvaluationConclusionConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::ModifyRoleOutcome TioneClient::ModifyRole(const ModifyRoleRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyRole");
@@ -4082,6 +8632,156 @@ TioneClient::ModifyServiceGroupWeightsOutcomeCallable TioneClient::ModifyService
         const TioneClient*,
         const ModifyServiceGroupWeightsRequest&,
         ModifyServiceGroupWeightsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifySubevalTagsOutcome TioneClient::ModifySubevalTags(const ModifySubevalTagsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifySubevalTags");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifySubevalTagsResponse rsp = ModifySubevalTagsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifySubevalTagsOutcome(rsp);
+        else
+            return ModifySubevalTagsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifySubevalTagsOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifySubevalTagsAsync(const ModifySubevalTagsRequest& request, const ModifySubevalTagsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifySubevalTagsRequest&;
+    using Resp = ModifySubevalTagsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifySubevalTags", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifySubevalTagsOutcomeCallable TioneClient::ModifySubevalTagsCallable(const ModifySubevalTagsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifySubevalTagsOutcome>>();
+    ModifySubevalTagsAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifySubevalTagsRequest&,
+        ModifySubevalTagsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifySubjectiveEvaluationOutcome TioneClient::ModifySubjectiveEvaluation(const ModifySubjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifySubjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifySubjectiveEvaluationResponse rsp = ModifySubjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifySubjectiveEvaluationOutcome(rsp);
+        else
+            return ModifySubjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifySubjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifySubjectiveEvaluationAsync(const ModifySubjectiveEvaluationRequest& request, const ModifySubjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifySubjectiveEvaluationRequest&;
+    using Resp = ModifySubjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifySubjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifySubjectiveEvaluationOutcomeCallable TioneClient::ModifySubjectiveEvaluationCallable(const ModifySubjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifySubjectiveEvaluationOutcome>>();
+    ModifySubjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifySubjectiveEvaluationRequest&,
+        ModifySubjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::ModifySubjectiveEvaluationNameOutcome TioneClient::ModifySubjectiveEvaluationName(const ModifySubjectiveEvaluationNameRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifySubjectiveEvaluationName");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifySubjectiveEvaluationNameResponse rsp = ModifySubjectiveEvaluationNameResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifySubjectiveEvaluationNameOutcome(rsp);
+        else
+            return ModifySubjectiveEvaluationNameOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifySubjectiveEvaluationNameOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::ModifySubjectiveEvaluationNameAsync(const ModifySubjectiveEvaluationNameRequest& request, const ModifySubjectiveEvaluationNameAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifySubjectiveEvaluationNameRequest&;
+    using Resp = ModifySubjectiveEvaluationNameResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifySubjectiveEvaluationName", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::ModifySubjectiveEvaluationNameOutcomeCallable TioneClient::ModifySubjectiveEvaluationNameCallable(const ModifySubjectiveEvaluationNameRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifySubjectiveEvaluationNameOutcome>>();
+    ModifySubjectiveEvaluationNameAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const ModifySubjectiveEvaluationNameRequest&,
+        ModifySubjectiveEvaluationNameOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4490,6 +9190,156 @@ TioneClient::StopNotebookOutcomeCallable TioneClient::StopNotebookCallable(const
     return prom->get_future();
 }
 
+TioneClient::StopObjectiveEvaluationOutcome TioneClient::StopObjectiveEvaluation(const StopObjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "StopObjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        StopObjectiveEvaluationResponse rsp = StopObjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return StopObjectiveEvaluationOutcome(rsp);
+        else
+            return StopObjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return StopObjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::StopObjectiveEvaluationAsync(const StopObjectiveEvaluationRequest& request, const StopObjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const StopObjectiveEvaluationRequest&;
+    using Resp = StopObjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "StopObjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::StopObjectiveEvaluationOutcomeCallable TioneClient::StopObjectiveEvaluationCallable(const StopObjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<StopObjectiveEvaluationOutcome>>();
+    StopObjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const StopObjectiveEvaluationRequest&,
+        StopObjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::StopPerformanceEvaluationOutcome TioneClient::StopPerformanceEvaluation(const StopPerformanceEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "StopPerformanceEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        StopPerformanceEvaluationResponse rsp = StopPerformanceEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return StopPerformanceEvaluationOutcome(rsp);
+        else
+            return StopPerformanceEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return StopPerformanceEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::StopPerformanceEvaluationAsync(const StopPerformanceEvaluationRequest& request, const StopPerformanceEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const StopPerformanceEvaluationRequest&;
+    using Resp = StopPerformanceEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "StopPerformanceEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::StopPerformanceEvaluationOutcomeCallable TioneClient::StopPerformanceEvaluationCallable(const StopPerformanceEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<StopPerformanceEvaluationOutcome>>();
+    StopPerformanceEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const StopPerformanceEvaluationRequest&,
+        StopPerformanceEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::StopSubjectiveEvaluationOutcome TioneClient::StopSubjectiveEvaluation(const StopSubjectiveEvaluationRequest &request)
+{
+    auto outcome = MakeRequest(request, "StopSubjectiveEvaluation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        StopSubjectiveEvaluationResponse rsp = StopSubjectiveEvaluationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return StopSubjectiveEvaluationOutcome(rsp);
+        else
+            return StopSubjectiveEvaluationOutcome(o.GetError());
+    }
+    else
+    {
+        return StopSubjectiveEvaluationOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::StopSubjectiveEvaluationAsync(const StopSubjectiveEvaluationRequest& request, const StopSubjectiveEvaluationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const StopSubjectiveEvaluationRequest&;
+    using Resp = StopSubjectiveEvaluationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "StopSubjectiveEvaluation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::StopSubjectiveEvaluationOutcomeCallable TioneClient::StopSubjectiveEvaluationCallable(const StopSubjectiveEvaluationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<StopSubjectiveEvaluationOutcome>>();
+    StopSubjectiveEvaluationAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const StopSubjectiveEvaluationRequest&,
+        StopSubjectiveEvaluationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TioneClient::StopTrainingTaskOutcome TioneClient::StopTrainingTask(const StopTrainingTaskRequest &request)
 {
     auto outcome = MakeRequest(request, "StopTrainingTask");
@@ -4532,6 +9382,56 @@ TioneClient::StopTrainingTaskOutcomeCallable TioneClient::StopTrainingTaskCallab
         const TioneClient*,
         const StopTrainingTaskRequest&,
         StopTrainingTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TioneClient::SubmitEvaluationScoreOutcome TioneClient::SubmitEvaluationScore(const SubmitEvaluationScoreRequest &request)
+{
+    auto outcome = MakeRequest(request, "SubmitEvaluationScore");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        SubmitEvaluationScoreResponse rsp = SubmitEvaluationScoreResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return SubmitEvaluationScoreOutcome(rsp);
+        else
+            return SubmitEvaluationScoreOutcome(o.GetError());
+    }
+    else
+    {
+        return SubmitEvaluationScoreOutcome(outcome.GetError());
+    }
+}
+
+void TioneClient::SubmitEvaluationScoreAsync(const SubmitEvaluationScoreRequest& request, const SubmitEvaluationScoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const SubmitEvaluationScoreRequest&;
+    using Resp = SubmitEvaluationScoreResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "SubmitEvaluationScore", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TioneClient::SubmitEvaluationScoreOutcomeCallable TioneClient::SubmitEvaluationScoreCallable(const SubmitEvaluationScoreRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<SubmitEvaluationScoreOutcome>>();
+    SubmitEvaluationScoreAsync(
+    request,
+    [prom](
+        const TioneClient*,
+        const SubmitEvaluationScoreRequest&,
+        SubmitEvaluationScoreOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

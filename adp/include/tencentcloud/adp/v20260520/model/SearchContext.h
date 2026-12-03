@@ -109,6 +109,27 @@ namespace TencentCloud
                      */
                     bool VisitorIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>空间 ID</p>
+                     * @return SpaceId <p>空间 ID</p>
+                     * 
+                     */
+                    std::string GetSpaceId() const;
+
+                    /**
+                     * 设置<p>空间 ID</p>
+                     * @param _spaceId <p>空间 ID</p>
+                     * 
+                     */
+                    void SetSpaceId(const std::string& _spaceId);
+
+                    /**
+                     * 判断参数 SpaceId 是否已赋值
+                     * @return SpaceId 是否已赋值
+                     * 
+                     */
+                    bool SpaceIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -128,6 +149,12 @@ namespace TencentCloud
                      */
                     std::string m_visitorId;
                     bool m_visitorIdHasBeenSet;
+
+                    /**
+                     * <p>空间 ID</p>
+                     */
+                    std::string m_spaceId;
+                    bool m_spaceIdHasBeenSet;
 
                 };
             }

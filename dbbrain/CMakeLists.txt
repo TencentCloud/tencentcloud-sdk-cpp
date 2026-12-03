@@ -145,7 +145,8 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/DescribeRedisBigKeyAnalysisTasksResponse.h
   include/tencentcloud/dbbrain/v20210527/model/PostgresSpaceObjectItem.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDBDiagReportTasksResponse.h
-  include/tencentcloud/dbbrain/v20210527/model/DiagReportUrlItem.h
+  include/tencentcloud/dbbrain/v20210527/model/DescribeTableSpaceDataRefreshTasksV2Response.h
+  include/tencentcloud/dbbrain/v20210527/model/TableSpaceDataRefreshTasksTaskInfo.h
   include/tencentcloud/dbbrain/v20210527/model/AddUserContactResponse.h
   include/tencentcloud/dbbrain/v20210527/model/IndexDDLInfo.h
   include/tencentcloud/dbbrain/v20210527/model/AuditInstanceInfo.h
@@ -184,6 +185,7 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/BlockingTrendPoint.h
   include/tencentcloud/dbbrain/v20210527/model/AutonomyEventVo.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDBAuditLogsRequest.h
+  include/tencentcloud/dbbrain/v20210527/model/SqlExplainTableRefV2.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceTablesResponse.h
   include/tencentcloud/dbbrain/v20210527/model/TaskInfo.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeMongoDBProcessListRequest.h
@@ -271,7 +273,7 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/InstanceItem.h
   include/tencentcloud/dbbrain/v20210527/model/AutonomyActionVo.h
   include/tencentcloud/dbbrain/v20210527/model/CloseAuditServiceResponse.h
-  include/tencentcloud/dbbrain/v20210527/model/SqlExplainTableRefV2.h
+  include/tencentcloud/dbbrain/v20210527/model/ModifyDiagDBInstanceConfRequest.h
   include/tencentcloud/dbbrain/v20210527/model/RedisKeySpaceData.h
   include/tencentcloud/dbbrain/v20210527/model/UpdateDatabaseAutonomyStatusResponse.h
   include/tencentcloud/dbbrain/v20210527/model/DeleteRedisBigKeyAnalysisTasksResponse.h
@@ -289,7 +291,8 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/HealthStatus.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeAllUserContactResponse.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeRedisCommandCostStatisticsResponse.h
-  include/tencentcloud/dbbrain/v20210527/model/ModifyDiagDBInstanceConfRequest.h
+  include/tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceSchemasRequest.h
+  include/tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceSchemasResponse.h
   include/tencentcloud/dbbrain/v20210527/model/CancelDBAutonomyEventResponse.h
   include/tencentcloud/dbbrain/v20210527/model/MonitorMetric.h
   include/tencentcloud/dbbrain/v20210527/model/ProfileInfo.h
@@ -312,7 +315,7 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/AlarmProfileList.h
   include/tencentcloud/dbbrain/v20210527/model/RedisPreKeySpaceData.h
   include/tencentcloud/dbbrain/v20210527/model/InstanceInfo.h
-  include/tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceSchemasRequest.h
+  include/tencentcloud/dbbrain/v20210527/model/CreateMailProfileResponse.h
   include/tencentcloud/dbbrain/v20210527/model/TemplateInfo.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeAuditInstanceListRequest.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceSchemasV2Request.h
@@ -359,7 +362,7 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/CreateSqlFilterResponse.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeSlowLogUserHostStatsRequest.h
   include/tencentcloud/dbbrain/v20210527/model/TagPair.h
-  include/tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceSchemasResponse.h
+  include/tencentcloud/dbbrain/v20210527/model/DescribeTableSpaceDataRefreshTasksV2Request.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDeadLockLogsRequest.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeSlowLogQueryTimeStatsResponse.h
   include/tencentcloud/dbbrain/v20210527/model/CreateProxySessionKillTaskResponse.h
@@ -395,6 +398,7 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/DescribeUserSqlAdviceRequest.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDBAutonomyActionResponse.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeBlockingLockTreeRequest.h
+  include/tencentcloud/dbbrain/v20210527/model/DiagReportUrlItem.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDBDiagReportTasksRequest.h
   include/tencentcloud/dbbrain/v20210527/model/MonitorMetricSeriesData.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDBPerfTimeSeriesResponse.h
@@ -415,8 +419,9 @@ set(dbbrain_public_header_model
   include/tencentcloud/dbbrain/v20210527/model/DescribeDBPerfTimeSeriesRequest.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeAuditLogFilesRequest.h
   include/tencentcloud/dbbrain/v20210527/model/DeleteSqlFiltersRequest.h
-  include/tencentcloud/dbbrain/v20210527/model/CreateMailProfileResponse.h
+  include/tencentcloud/dbbrain/v20210527/model/CreateTableSpaceDataRefreshTaskV2Response.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeDiagDBInstancesRequest.h
+  include/tencentcloud/dbbrain/v20210527/model/CreateTableSpaceDataRefreshTaskV2Request.h
   include/tencentcloud/dbbrain/v20210527/model/SlowLogAgg.h
   include/tencentcloud/dbbrain/v20210527/model/Table.h
   include/tencentcloud/dbbrain/v20210527/model/DescribeMySqlProcessListRequest.h
@@ -553,7 +558,8 @@ set(dbbrain_src
   src/v20210527/model/DescribeRedisBigKeyAnalysisTasksResponse.cpp
   src/v20210527/model/PostgresSpaceObjectItem.cpp
   src/v20210527/model/DescribeDBDiagReportTasksResponse.cpp
-  src/v20210527/model/DiagReportUrlItem.cpp
+  src/v20210527/model/DescribeTableSpaceDataRefreshTasksV2Response.cpp
+  src/v20210527/model/TableSpaceDataRefreshTasksTaskInfo.cpp
   src/v20210527/model/AddUserContactResponse.cpp
   src/v20210527/model/IndexDDLInfo.cpp
   src/v20210527/model/AuditInstanceInfo.cpp
@@ -592,6 +598,7 @@ set(dbbrain_src
   src/v20210527/model/BlockingTrendPoint.cpp
   src/v20210527/model/AutonomyEventVo.cpp
   src/v20210527/model/DescribeDBAuditLogsRequest.cpp
+  src/v20210527/model/SqlExplainTableRefV2.cpp
   src/v20210527/model/DescribeTopSpaceTablesResponse.cpp
   src/v20210527/model/TaskInfo.cpp
   src/v20210527/model/DescribeMongoDBProcessListRequest.cpp
@@ -679,7 +686,7 @@ set(dbbrain_src
   src/v20210527/model/InstanceItem.cpp
   src/v20210527/model/AutonomyActionVo.cpp
   src/v20210527/model/CloseAuditServiceResponse.cpp
-  src/v20210527/model/SqlExplainTableRefV2.cpp
+  src/v20210527/model/ModifyDiagDBInstanceConfRequest.cpp
   src/v20210527/model/RedisKeySpaceData.cpp
   src/v20210527/model/UpdateDatabaseAutonomyStatusResponse.cpp
   src/v20210527/model/DeleteRedisBigKeyAnalysisTasksResponse.cpp
@@ -697,7 +704,8 @@ set(dbbrain_src
   src/v20210527/model/HealthStatus.cpp
   src/v20210527/model/DescribeAllUserContactResponse.cpp
   src/v20210527/model/DescribeRedisCommandCostStatisticsResponse.cpp
-  src/v20210527/model/ModifyDiagDBInstanceConfRequest.cpp
+  src/v20210527/model/DescribeTopSpaceSchemasRequest.cpp
+  src/v20210527/model/DescribeTopSpaceSchemasResponse.cpp
   src/v20210527/model/CancelDBAutonomyEventResponse.cpp
   src/v20210527/model/MonitorMetric.cpp
   src/v20210527/model/ProfileInfo.cpp
@@ -720,7 +728,7 @@ set(dbbrain_src
   src/v20210527/model/AlarmProfileList.cpp
   src/v20210527/model/RedisPreKeySpaceData.cpp
   src/v20210527/model/InstanceInfo.cpp
-  src/v20210527/model/DescribeTopSpaceSchemasRequest.cpp
+  src/v20210527/model/CreateMailProfileResponse.cpp
   src/v20210527/model/TemplateInfo.cpp
   src/v20210527/model/DescribeAuditInstanceListRequest.cpp
   src/v20210527/model/DescribeTopSpaceSchemasV2Request.cpp
@@ -767,7 +775,7 @@ set(dbbrain_src
   src/v20210527/model/CreateSqlFilterResponse.cpp
   src/v20210527/model/DescribeSlowLogUserHostStatsRequest.cpp
   src/v20210527/model/TagPair.cpp
-  src/v20210527/model/DescribeTopSpaceSchemasResponse.cpp
+  src/v20210527/model/DescribeTableSpaceDataRefreshTasksV2Request.cpp
   src/v20210527/model/DescribeDeadLockLogsRequest.cpp
   src/v20210527/model/DescribeSlowLogQueryTimeStatsResponse.cpp
   src/v20210527/model/CreateProxySessionKillTaskResponse.cpp
@@ -803,6 +811,7 @@ set(dbbrain_src
   src/v20210527/model/DescribeUserSqlAdviceRequest.cpp
   src/v20210527/model/DescribeDBAutonomyActionResponse.cpp
   src/v20210527/model/DescribeBlockingLockTreeRequest.cpp
+  src/v20210527/model/DiagReportUrlItem.cpp
   src/v20210527/model/DescribeDBDiagReportTasksRequest.cpp
   src/v20210527/model/MonitorMetricSeriesData.cpp
   src/v20210527/model/DescribeDBPerfTimeSeriesResponse.cpp
@@ -823,8 +832,9 @@ set(dbbrain_src
   src/v20210527/model/DescribeDBPerfTimeSeriesRequest.cpp
   src/v20210527/model/DescribeAuditLogFilesRequest.cpp
   src/v20210527/model/DeleteSqlFiltersRequest.cpp
-  src/v20210527/model/CreateMailProfileResponse.cpp
+  src/v20210527/model/CreateTableSpaceDataRefreshTaskV2Response.cpp
   src/v20210527/model/DescribeDiagDBInstancesRequest.cpp
+  src/v20210527/model/CreateTableSpaceDataRefreshTaskV2Request.cpp
   src/v20210527/model/SlowLogAgg.cpp
   src/v20210527/model/Table.cpp
   src/v20210527/model/DescribeMySqlProcessListRequest.cpp

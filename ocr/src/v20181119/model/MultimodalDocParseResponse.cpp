@@ -24,7 +24,10 @@ using namespace TencentCloud::Ocr::V20181119::Model;
 using namespace std;
 
 MultimodalDocParseResponse::MultimodalDocParseResponse() :
-    m_resultUrlHasBeenSet(false)
+    m_resultUrlHasBeenSet(false),
+    m_failedPagesHasBeenSet(false),
+    m_successPageNumHasBeenSet(false),
+    m_failPageNumHasBeenSet(false)
 {
 }
 
@@ -72,6 +75,46 @@ CoreInternalOutcome MultimodalDocParseResponse::Deserialize(const string &payloa
         m_resultUrlHasBeenSet = true;
     }
 
+    if (rsp.HasMember("FailedPages") && !rsp["FailedPages"].IsNull())
+    {
+        if (!rsp["FailedPages"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `FailedPages` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["FailedPages"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            ReconstructDocumentFailedPage item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_failedPages.push_back(item);
+        }
+        m_failedPagesHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("SuccessPageNum") && !rsp["SuccessPageNum"].IsNull())
+    {
+        if (!rsp["SuccessPageNum"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SuccessPageNum` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_successPageNum = rsp["SuccessPageNum"].GetInt64();
+        m_successPageNumHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("FailPageNum") && !rsp["FailPageNum"].IsNull())
+    {
+        if (!rsp["FailPageNum"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `FailPageNum` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_failPageNum = rsp["FailPageNum"].GetInt64();
+        m_failPageNumHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -88,6 +131,37 @@ string MultimodalDocParseResponse::ToJsonString() const
         string key = "ResultUrl";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_resultUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_failedPagesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FailedPages";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_failedPages.begin(); itr != m_failedPages.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_successPageNumHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SuccessPageNum";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_successPageNum, allocator);
+    }
+
+    if (m_failPageNumHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FailPageNum";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_failPageNum, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -110,6 +184,36 @@ string MultimodalDocParseResponse::GetResultUrl() const
 bool MultimodalDocParseResponse::ResultUrlHasBeenSet() const
 {
     return m_resultUrlHasBeenSet;
+}
+
+vector<ReconstructDocumentFailedPage> MultimodalDocParseResponse::GetFailedPages() const
+{
+    return m_failedPages;
+}
+
+bool MultimodalDocParseResponse::FailedPagesHasBeenSet() const
+{
+    return m_failedPagesHasBeenSet;
+}
+
+int64_t MultimodalDocParseResponse::GetSuccessPageNum() const
+{
+    return m_successPageNum;
+}
+
+bool MultimodalDocParseResponse::SuccessPageNumHasBeenSet() const
+{
+    return m_successPageNumHasBeenSet;
+}
+
+int64_t MultimodalDocParseResponse::GetFailPageNum() const
+{
+    return m_failPageNum;
+}
+
+bool MultimodalDocParseResponse::FailPageNumHasBeenSet() const
+{
+    return m_failPageNumHasBeenSet;
 }
 
 

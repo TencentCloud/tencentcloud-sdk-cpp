@@ -720,6 +720,48 @@ namespace TencentCloud
                      */
                     bool ConsumerTimeoutHasBeenSet() const;
 
+                    /**
+                     * 获取<p>存储加密是否开启</p>
+                     * @return StoreEncryptEnabled <p>存储加密是否开启</p>
+                     * 
+                     */
+                    bool GetStoreEncryptEnabled() const;
+
+                    /**
+                     * 设置<p>存储加密是否开启</p>
+                     * @param _storeEncryptEnabled <p>存储加密是否开启</p>
+                     * 
+                     */
+                    void SetStoreEncryptEnabled(const bool& _storeEncryptEnabled);
+
+                    /**
+                     * 判断参数 StoreEncryptEnabled 是否已赋值
+                     * @return StoreEncryptEnabled 是否已赋值
+                     * 
+                     */
+                    bool StoreEncryptEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>开启的情况下使用的kmskeyid</p>
+                     * @return KmsKeyId <p>开启的情况下使用的kmskeyid</p>
+                     * 
+                     */
+                    std::string GetKmsKeyId() const;
+
+                    /**
+                     * 设置<p>开启的情况下使用的kmskeyid</p>
+                     * @param _kmsKeyId <p>开启的情况下使用的kmskeyid</p>
+                     * 
+                     */
+                    void SetKmsKeyId(const std::string& _kmsKeyId);
+
+                    /**
+                     * 判断参数 KmsKeyId 是否已赋值
+                     * @return KmsKeyId 是否已赋值
+                     * 
+                     */
+                    bool KmsKeyIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -913,6 +955,18 @@ namespace TencentCloud
                      */
                     uint64_t m_consumerTimeout;
                     bool m_consumerTimeoutHasBeenSet;
+
+                    /**
+                     * <p>存储加密是否开启</p>
+                     */
+                    bool m_storeEncryptEnabled;
+                    bool m_storeEncryptEnabledHasBeenSet;
+
+                    /**
+                     * <p>开启的情况下使用的kmskeyid</p>
+                     */
+                    std::string m_kmsKeyId;
+                    bool m_kmsKeyIdHasBeenSet;
 
                 };
             }

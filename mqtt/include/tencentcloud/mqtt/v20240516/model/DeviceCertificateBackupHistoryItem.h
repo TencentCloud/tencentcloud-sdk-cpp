@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DeviceCertificateHasBeenSet() const;
 
                     /**
-                     * 获取<p>设备证书SN序列号，用于唯一标识一个设备证书</p>
-                     * @return DeviceCertificateSn <p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+                     * 获取<p>设备证书ID号，用于唯一标识一个设备证书</p>
+                     * @return DeviceCertificateSn <p>设备证书ID号，用于唯一标识一个设备证书</p>
                      * 
                      */
                     std::string GetDeviceCertificateSn() const;
 
                     /**
-                     * 设置<p>设备证书SN序列号，用于唯一标识一个设备证书</p>
-                     * @param _deviceCertificateSn <p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+                     * 设置<p>设备证书ID号，用于唯一标识一个设备证书</p>
+                     * @param _deviceCertificateSn <p>设备证书ID号，用于唯一标识一个设备证书</p>
                      * 
                      */
                     void SetDeviceCertificateSn(const std::string& _deviceCertificateSn);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool DeviceCertificateCnHasBeenSet() const;
 
                     /**
-                     * 获取<p>签发该证书的CA证书的序列号</p>
-                     * @return CaSn <p>签发该证书的CA证书的序列号</p>
+                     * 获取<p>签发该证书的CA证书的ID号</p>
+                     * @return CaSn <p>签发该证书的CA证书的ID号</p>
                      * 
                      */
                     std::string GetCaSn() const;
 
                     /**
-                     * 设置<p>签发该证书的CA证书的序列号</p>
-                     * @param _caSn <p>签发该证书的CA证书的序列号</p>
+                     * 设置<p>签发该证书的CA证书的ID号</p>
+                     * @param _caSn <p>签发该证书的CA证书的ID号</p>
                      * 
                      */
                     void SetCaSn(const std::string& _caSn);
@@ -376,7 +376,7 @@ namespace TencentCloud
                     bool m_deviceCertificateHasBeenSet;
 
                     /**
-                     * <p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+                     * <p>设备证书ID号，用于唯一标识一个设备证书</p>
                      */
                     std::string m_deviceCertificateSn;
                     bool m_deviceCertificateSnHasBeenSet;
@@ -388,7 +388,7 @@ namespace TencentCloud
                     bool m_deviceCertificateCnHasBeenSet;
 
                     /**
-                     * <p>签发该证书的CA证书的序列号</p>
+                     * <p>签发该证书的CA证书的ID号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;

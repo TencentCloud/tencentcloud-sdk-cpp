@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取license列表
-                     * @return Licenses license列表
+                     * 获取<p>license列表</p>
+                     * @return Licenses <p>license列表</p>
                      * 
                      */
                     std::vector<License> GetLicenses() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool LicensesHasBeenSet() const;
 
                     /**
-                     * 获取license列表项数量
-                     * @return TotalCount license列表项数量
+                     * 获取<p>license列表项数量</p>
+                     * @return TotalCount <p>license列表项数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * license列表
+                     * <p>license列表</p>
                      */
                     std::vector<License> m_licenses;
                     bool m_licensesHasBeenSet;
 
                     /**
-                     * license列表项数量
+                     * <p>license列表项数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

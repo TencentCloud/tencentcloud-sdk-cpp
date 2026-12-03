@@ -182,6 +182,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/FailOverOption.h
   include/tencentcloud/mps/v20190612/model/AudioSRConfig.h
   include/tencentcloud/mps/v20190612/model/RawImageWatermarkInput.h
+  include/tencentcloud/mps/v20190612/model/ImageEraseObjectConfig.h
   include/tencentcloud/mps/v20190612/model/CloneViralAIGC.h
   include/tencentcloud/mps/v20190612/model/ViewImage.h
   include/tencentcloud/mps/v20190612/model/DescribeImageSpriteTemplatesRequest.h
@@ -1337,6 +1338,7 @@ set(mps_src
   src/v20190612/model/FailOverOption.cpp
   src/v20190612/model/AudioSRConfig.cpp
   src/v20190612/model/RawImageWatermarkInput.cpp
+  src/v20190612/model/ImageEraseObjectConfig.cpp
   src/v20190612/model/CloneViralAIGC.cpp
   src/v20190612/model/ViewImage.cpp
   src/v20190612/model/DescribeImageSpriteTemplatesRequest.cpp

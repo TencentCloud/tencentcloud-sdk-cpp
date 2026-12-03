@@ -44,8 +44,22 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取任务流ID
-                     * @return FlowId 任务流ID
+                     * 获取<p>任务ID</p>
+                     * @return TaskId <p>任务ID</p>
+                     * 
+                     */
+                    int64_t GetTaskId() const;
+
+                    /**
+                     * 判断参数 TaskId 是否已赋值
+                     * @return TaskId 是否已赋值
+                     * 
+                     */
+                    bool TaskIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>异步任务流ID</p>
+                     * @return FlowId <p>异步任务流ID</p>
                      * 
                      */
                     int64_t GetFlowId() const;
@@ -60,7 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 任务流ID
+                     * <p>任务ID</p>
+                     */
+                    int64_t m_taskId;
+                    bool m_taskIdHasBeenSet;
+
+                    /**
+                     * <p>异步任务流ID</p>
                      */
                     int64_t m_flowId;
                     bool m_flowIdHasBeenSet;

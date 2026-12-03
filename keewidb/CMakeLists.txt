@@ -20,6 +20,7 @@ set(keewidb_public_header
 
 set(keewidb_public_header_model
   include/tencentcloud/keewidb/v20220308/model/ModifyInstanceParamsResponse.h
+  include/tencentcloud/keewidb/v20220308/model/EnableReplicaReadonlyRequest.h
   include/tencentcloud/keewidb/v20220308/model/ModifyAutoBackupConfigResponse.h
   include/tencentcloud/keewidb/v20220308/model/TaskInfoDetail.h
   include/tencentcloud/keewidb/v20220308/model/CreateInstancesRequest.h
@@ -67,6 +68,7 @@ set(keewidb_public_header_model
   include/tencentcloud/keewidb/v20220308/model/InstanceParamHistory.h
   include/tencentcloud/keewidb/v20220308/model/DescribeInstanceParamRecordsRequest.h
   include/tencentcloud/keewidb/v20220308/model/DescribeTaskListRequest.h
+  include/tencentcloud/keewidb/v20220308/model/DisableReplicaReadonlyResponse.h
   include/tencentcloud/keewidb/v20220308/model/CreateInstancesResponse.h
   include/tencentcloud/keewidb/v20220308/model/KeeWiDBNode.h
   include/tencentcloud/keewidb/v20220308/model/DescribeConnectionConfigResponse.h
@@ -82,6 +84,7 @@ set(keewidb_public_header_model
   include/tencentcloud/keewidb/v20220308/model/DescribeProjectSecurityGroupsRequest.h
   include/tencentcloud/keewidb/v20220308/model/SecurityGroup.h
   include/tencentcloud/keewidb/v20220308/model/StartUpInstanceRequest.h
+  include/tencentcloud/keewidb/v20220308/model/EnableReplicaReadonlyResponse.h
   include/tencentcloud/keewidb/v20220308/model/DescribeMaintenanceWindowResponse.h
   include/tencentcloud/keewidb/v20220308/model/ResetPasswordRequest.h
   include/tencentcloud/keewidb/v20220308/model/ProductConf.h
@@ -117,6 +120,7 @@ set(keewidb_public_header_model
   include/tencentcloud/keewidb/v20220308/model/DescribeProxySlowLogRequest.h
   include/tencentcloud/keewidb/v20220308/model/DescribeProxySlowLogResponse.h
   include/tencentcloud/keewidb/v20220308/model/DescribeInstanceAccountResponse.h
+  include/tencentcloud/keewidb/v20220308/model/DisableReplicaReadonlyRequest.h
   include/tencentcloud/keewidb/v20220308/model/DescribeProductInfoRequest.h
   include/tencentcloud/keewidb/v20220308/model/DescribeInstanceParamsResponse.h
   include/tencentcloud/keewidb/v20220308/model/DisassociateSecurityGroupsRequest.h
@@ -136,6 +140,7 @@ set(keewidb_public_header_model
 set(keewidb_src
   src/v20220308/KeewidbClient.cpp
   src/v20220308/model/ModifyInstanceParamsResponse.cpp
+  src/v20220308/model/EnableReplicaReadonlyRequest.cpp
   src/v20220308/model/ModifyAutoBackupConfigResponse.cpp
   src/v20220308/model/TaskInfoDetail.cpp
   src/v20220308/model/CreateInstancesRequest.cpp
@@ -183,6 +188,7 @@ set(keewidb_src
   src/v20220308/model/InstanceParamHistory.cpp
   src/v20220308/model/DescribeInstanceParamRecordsRequest.cpp
   src/v20220308/model/DescribeTaskListRequest.cpp
+  src/v20220308/model/DisableReplicaReadonlyResponse.cpp
   src/v20220308/model/CreateInstancesResponse.cpp
   src/v20220308/model/KeeWiDBNode.cpp
   src/v20220308/model/DescribeConnectionConfigResponse.cpp
@@ -198,6 +204,7 @@ set(keewidb_src
   src/v20220308/model/DescribeProjectSecurityGroupsRequest.cpp
   src/v20220308/model/SecurityGroup.cpp
   src/v20220308/model/StartUpInstanceRequest.cpp
+  src/v20220308/model/EnableReplicaReadonlyResponse.cpp
   src/v20220308/model/DescribeMaintenanceWindowResponse.cpp
   src/v20220308/model/ResetPasswordRequest.cpp
   src/v20220308/model/ProductConf.cpp
@@ -233,6 +240,7 @@ set(keewidb_src
   src/v20220308/model/DescribeProxySlowLogRequest.cpp
   src/v20220308/model/DescribeProxySlowLogResponse.cpp
   src/v20220308/model/DescribeInstanceAccountResponse.cpp
+  src/v20220308/model/DisableReplicaReadonlyRequest.cpp
   src/v20220308/model/DescribeProductInfoRequest.cpp
   src/v20220308/model/DescribeInstanceParamsResponse.cpp
   src/v20220308/model/DisassociateSecurityGroupsRequest.cpp

@@ -171,6 +171,27 @@ namespace TencentCloud
                      */
                     bool TaskIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>会话已记录的推理等级</p>
+                     * @return ThinkingLevel <p>会话已记录的推理等级</p>
+                     * 
+                     */
+                    std::string GetThinkingLevel() const;
+
+                    /**
+                     * 设置<p>会话已记录的推理等级</p>
+                     * @param _thinkingLevel <p>会话已记录的推理等级</p>
+                     * 
+                     */
+                    void SetThinkingLevel(const std::string& _thinkingLevel);
+
+                    /**
+                     * 判断参数 ThinkingLevel 是否已赋值
+                     * @return ThinkingLevel 是否已赋值
+                     * 
+                     */
+                    bool ThinkingLevelHasBeenSet() const;
+
                 private:
 
                     /**
@@ -207,6 +228,12 @@ namespace TencentCloud
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
+
+                    /**
+                     * <p>会话已记录的推理等级</p>
+                     */
+                    std::string m_thinkingLevel;
+                    bool m_thinkingLevelHasBeenSet;
 
                 };
             }

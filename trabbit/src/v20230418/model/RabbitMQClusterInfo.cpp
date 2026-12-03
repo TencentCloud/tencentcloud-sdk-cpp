@@ -52,7 +52,9 @@ RabbitMQClusterInfo::RabbitMQClusterInfo() :
     m_elasticTpsFlagHasBeenSet(false),
     m_elasticTpsRatioHasBeenSet(false),
     m_maxRedeliverCountHasBeenSet(false),
-    m_consumerTimeoutHasBeenSet(false)
+    m_consumerTimeoutHasBeenSet(false),
+    m_storeEncryptEnabledHasBeenSet(false),
+    m_kmsKeyIdHasBeenSet(false)
 {
 }
 
@@ -404,6 +406,26 @@ CoreInternalOutcome RabbitMQClusterInfo::Deserialize(const rapidjson::Value &val
         m_consumerTimeoutHasBeenSet = true;
     }
 
+    if (value.HasMember("StoreEncryptEnabled") && !value["StoreEncryptEnabled"].IsNull())
+    {
+        if (!value["StoreEncryptEnabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `RabbitMQClusterInfo.StoreEncryptEnabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_storeEncryptEnabled = value["StoreEncryptEnabled"].GetBool();
+        m_storeEncryptEnabledHasBeenSet = true;
+    }
+
+    if (value.HasMember("KmsKeyId") && !value["KmsKeyId"].IsNull())
+    {
+        if (!value["KmsKeyId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RabbitMQClusterInfo.KmsKeyId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_kmsKeyId = string(value["KmsKeyId"].GetString());
+        m_kmsKeyIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -684,6 +706,22 @@ void RabbitMQClusterInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         string key = "ConsumerTimeout";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_consumerTimeout, allocator);
+    }
+
+    if (m_storeEncryptEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StoreEncryptEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_storeEncryptEnabled, allocator);
+    }
+
+    if (m_kmsKeyIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KmsKeyId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_kmsKeyId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1199,5 +1237,37 @@ void RabbitMQClusterInfo::SetConsumerTimeout(const uint64_t& _consumerTimeout)
 bool RabbitMQClusterInfo::ConsumerTimeoutHasBeenSet() const
 {
     return m_consumerTimeoutHasBeenSet;
+}
+
+bool RabbitMQClusterInfo::GetStoreEncryptEnabled() const
+{
+    return m_storeEncryptEnabled;
+}
+
+void RabbitMQClusterInfo::SetStoreEncryptEnabled(const bool& _storeEncryptEnabled)
+{
+    m_storeEncryptEnabled = _storeEncryptEnabled;
+    m_storeEncryptEnabledHasBeenSet = true;
+}
+
+bool RabbitMQClusterInfo::StoreEncryptEnabledHasBeenSet() const
+{
+    return m_storeEncryptEnabledHasBeenSet;
+}
+
+string RabbitMQClusterInfo::GetKmsKeyId() const
+{
+    return m_kmsKeyId;
+}
+
+void RabbitMQClusterInfo::SetKmsKeyId(const string& _kmsKeyId)
+{
+    m_kmsKeyId = _kmsKeyId;
+    m_kmsKeyIdHasBeenSet = true;
+}
+
+bool RabbitMQClusterInfo::KmsKeyIdHasBeenSet() const
+{
+    return m_kmsKeyIdHasBeenSet;
 }
 

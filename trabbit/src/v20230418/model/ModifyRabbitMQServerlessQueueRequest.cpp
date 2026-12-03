@@ -29,7 +29,9 @@ ModifyRabbitMQServerlessQueueRequest::ModifyRabbitMQServerlessQueueRequest() :
     m_remarkHasBeenSet(false),
     m_messageTTLHasBeenSet(false),
     m_deadLetterExchangeHasBeenSet(false),
-    m_deadLetterRoutingKeyHasBeenSet(false)
+    m_deadLetterRoutingKeyHasBeenSet(false),
+    m_deliveryLimitHasBeenSet(false),
+    m_consumerTimeoutHasBeenSet(false)
 {
 }
 
@@ -94,6 +96,22 @@ string ModifyRabbitMQServerlessQueueRequest::ToJsonString() const
         string key = "DeadLetterRoutingKey";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_deadLetterRoutingKey.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_deliveryLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeliveryLimit";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_deliveryLimit, allocator);
+    }
+
+    if (m_consumerTimeoutHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConsumerTimeout";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_consumerTimeout, allocator);
     }
 
 
@@ -214,6 +232,38 @@ void ModifyRabbitMQServerlessQueueRequest::SetDeadLetterRoutingKey(const string&
 bool ModifyRabbitMQServerlessQueueRequest::DeadLetterRoutingKeyHasBeenSet() const
 {
     return m_deadLetterRoutingKeyHasBeenSet;
+}
+
+uint64_t ModifyRabbitMQServerlessQueueRequest::GetDeliveryLimit() const
+{
+    return m_deliveryLimit;
+}
+
+void ModifyRabbitMQServerlessQueueRequest::SetDeliveryLimit(const uint64_t& _deliveryLimit)
+{
+    m_deliveryLimit = _deliveryLimit;
+    m_deliveryLimitHasBeenSet = true;
+}
+
+bool ModifyRabbitMQServerlessQueueRequest::DeliveryLimitHasBeenSet() const
+{
+    return m_deliveryLimitHasBeenSet;
+}
+
+uint64_t ModifyRabbitMQServerlessQueueRequest::GetConsumerTimeout() const
+{
+    return m_consumerTimeout;
+}
+
+void ModifyRabbitMQServerlessQueueRequest::SetConsumerTimeout(const uint64_t& _consumerTimeout)
+{
+    m_consumerTimeout = _consumerTimeout;
+    m_consumerTimeoutHasBeenSet = true;
+}
+
+bool ModifyRabbitMQServerlessQueueRequest::ConsumerTimeoutHasBeenSet() const
+{
+    return m_consumerTimeoutHasBeenSet;
 }
 
 

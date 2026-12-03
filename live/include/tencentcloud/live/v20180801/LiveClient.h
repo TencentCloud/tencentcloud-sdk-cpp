@@ -155,6 +155,8 @@
 #include <tencentcloud/live/v20180801/model/DeleteCasterMarkWordInfoResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteCasterOutputInfoRequest.h>
 #include <tencentcloud/live/v20180801/model/DeleteCasterOutputInfoResponse.h>
+#include <tencentcloud/live/v20180801/model/DeleteCustomDictTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DeleteCustomDictTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteLiveAvatarCloneFigureRequest.h>
 #include <tencentcloud/live/v20180801/model/DeleteLiveAvatarCloneFigureResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteLiveAvatarRoomRequest.h>
@@ -207,6 +209,8 @@
 #include <tencentcloud/live/v20180801/model/DeleteRecordTaskResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteScreenshotTaskRequest.h>
 #include <tencentcloud/live/v20180801/model/DeleteScreenshotTaskResponse.h>
+#include <tencentcloud/live/v20180801/model/DeleteSubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DeleteSubtitleTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeAIGCTaskStatusRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeAIGCTaskStatusResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeAllStreamPlayInfoListRequest.h>
@@ -797,6 +801,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteCasterOutputInfoResponse> DeleteCasterOutputInfoOutcome;
                 typedef std::future<DeleteCasterOutputInfoOutcome> DeleteCasterOutputInfoOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DeleteCasterOutputInfoRequest&, DeleteCasterOutputInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCasterOutputInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteCustomDictTemplateResponse> DeleteCustomDictTemplateOutcome;
+                typedef std::future<DeleteCustomDictTemplateOutcome> DeleteCustomDictTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DeleteCustomDictTemplateRequest&, DeleteCustomDictTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCustomDictTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteLiveAvatarCloneFigureResponse> DeleteLiveAvatarCloneFigureOutcome;
                 typedef std::future<DeleteLiveAvatarCloneFigureOutcome> DeleteLiveAvatarCloneFigureOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DeleteLiveAvatarCloneFigureRequest&, DeleteLiveAvatarCloneFigureOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLiveAvatarCloneFigureAsyncHandler;
@@ -875,6 +882,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteScreenshotTaskResponse> DeleteScreenshotTaskOutcome;
                 typedef std::future<DeleteScreenshotTaskOutcome> DeleteScreenshotTaskOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DeleteScreenshotTaskRequest&, DeleteScreenshotTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteScreenshotTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteSubtitleTemplateResponse> DeleteSubtitleTemplateOutcome;
+                typedef std::future<DeleteSubtitleTemplateOutcome> DeleteSubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DeleteSubtitleTemplateRequest&, DeleteSubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSubtitleTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAIGCTaskStatusResponse> DescribeAIGCTaskStatusOutcome;
                 typedef std::future<DescribeAIGCTaskStatusOutcome> DescribeAIGCTaskStatusOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeAIGCTaskStatusRequest&, DescribeAIGCTaskStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIGCTaskStatusAsyncHandler;
@@ -2102,6 +2112,15 @@ namespace TencentCloud
                 DeleteCasterOutputInfoOutcomeCallable DeleteCasterOutputInfoCallable(const Model::DeleteCasterOutputInfoRequest& request);
 
                 /**
+                 *删除字幕热词模板。
+                 * @param req DeleteCustomDictTemplateRequest
+                 * @return DeleteCustomDictTemplateOutcome
+                 */
+                DeleteCustomDictTemplateOutcome DeleteCustomDictTemplate(const Model::DeleteCustomDictTemplateRequest &request);
+                void DeleteCustomDictTemplateAsync(const Model::DeleteCustomDictTemplateRequest& request, const DeleteCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteCustomDictTemplateOutcomeCallable DeleteCustomDictTemplateCallable(const Model::DeleteCustomDictTemplateRequest& request);
+
+                /**
                  *调用该接口，用于删除已有的数字人直播间里面的话术。
                  * @param req DeleteLiveAvatarCloneFigureRequest
                  * @return DeleteLiveAvatarCloneFigureOutcome
@@ -2338,6 +2357,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 DeleteScreenshotTaskOutcome DeleteScreenshotTask(const Model::DeleteScreenshotTaskRequest &request);
                 void DeleteScreenshotTaskAsync(const Model::DeleteScreenshotTaskRequest& request, const DeleteScreenshotTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteScreenshotTaskOutcomeCallable DeleteScreenshotTaskCallable(const Model::DeleteScreenshotTaskRequest& request);
+
+                /**
+                 *删除字幕模板。
+                 * @param req DeleteSubtitleTemplateRequest
+                 * @return DeleteSubtitleTemplateOutcome
+                 */
+                DeleteSubtitleTemplateOutcome DeleteSubtitleTemplate(const Model::DeleteSubtitleTemplateRequest &request);
+                void DeleteSubtitleTemplateAsync(const Model::DeleteSubtitleTemplateRequest& request, const DeleteSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteSubtitleTemplateOutcomeCallable DeleteSubtitleTemplateCallable(const Model::DeleteSubtitleTemplateRequest& request);
 
                 /**
                  *查询视频转绘任务

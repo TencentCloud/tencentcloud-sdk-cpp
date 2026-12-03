@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>置信度阈值</p>
-                     * @return Confidence <p>置信度阈值</p>
+                     * 获取置信度阈值
+                     * @return Confidence 置信度阈值
                      * 
                      */
                     double GetConfidence() const;
 
                     /**
-                     * 设置<p>置信度阈值</p>
-                     * @param _confidence <p>置信度阈值</p>
+                     * 设置置信度阈值
+                     * @param _confidence 置信度阈值
                      * 
                      */
                     void SetConfidence(const double& _confidence);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ConfidenceHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否启用</p>
-                     * @return Enabled <p>是否启用</p>
+                     * 获取是否启用
+                     * @return Enabled 是否启用
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置<p>是否启用</p>
-                     * @param _enabled <p>是否启用</p>
+                     * 设置是否启用
+                     * @param _enabled 是否启用
                      * 
                      */
                     void SetEnabled(const bool& _enabled);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool EnabledHasBeenSet() const;
 
                     /**
-                     * 获取<p>返回前 N 条</p>
-                     * @return TopN <p>返回前 N 条</p>
+                     * 获取返回前 N 条
+                     * @return TopN 返回前 N 条
                      * 
                      */
                     uint64_t GetTopN() const;
 
                     /**
-                     * 设置<p>返回前 N 条</p>
-                     * @param _topN <p>返回前 N 条</p>
+                     * 设置返回前 N 条
+                     * @param _topN 返回前 N 条
                      * 
                      */
                     void SetTopN(const uint64_t& _topN);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>置信度阈值</p>
+                     * 置信度阈值
                      */
                     double m_confidence;
                     bool m_confidenceHasBeenSet;
 
                     /**
-                     * <p>是否启用</p>
+                     * 是否启用
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;
 
                     /**
-                     * <p>返回前 N 条</p>
+                     * 返回前 N 条
                      */
                     uint64_t m_topN;
                     bool m_topNHasBeenSet;

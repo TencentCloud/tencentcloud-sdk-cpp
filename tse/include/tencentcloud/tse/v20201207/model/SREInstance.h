@@ -32,6 +32,7 @@
 #include <tencentcloud/tse/v20201207/model/StorageOption.h>
 #include <tencentcloud/tse/v20201207/model/ZookeeperRegionInfo.h>
 #include <tencentcloud/tse/v20201207/model/MaintenanceWindow.h>
+#include <tencentcloud/tse/v20201207/model/InstanceTagInfo.h>
 
 
 namespace TencentCloud
@@ -957,6 +958,27 @@ namespace TencentCloud
                      */
                     bool MaintenanceWindowHasBeenSet() const;
 
+                    /**
+                     * 获取<p>标签信息</p>
+                     * @return TagInfos <p>标签信息</p>
+                     * 
+                     */
+                    std::vector<InstanceTagInfo> GetTagInfos() const;
+
+                    /**
+                     * 设置<p>标签信息</p>
+                     * @param _tagInfos <p>标签信息</p>
+                     * 
+                     */
+                    void SetTagInfos(const std::vector<InstanceTagInfo>& _tagInfos);
+
+                    /**
+                     * 判断参数 TagInfos 是否已赋值
+                     * @return TagInfos 是否已赋值
+                     * 
+                     */
+                    bool TagInfosHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1216,6 +1238,12 @@ namespace TencentCloud
                      */
                     std::vector<MaintenanceWindow> m_maintenanceWindow;
                     bool m_maintenanceWindowHasBeenSet;
+
+                    /**
+                     * <p>标签信息</p>
+                     */
+                    std::vector<InstanceTagInfo> m_tagInfos;
+                    bool m_tagInfosHasBeenSet;
 
                 };
             }

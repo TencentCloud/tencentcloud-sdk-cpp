@@ -30,6 +30,7 @@
 #include <tencentcloud/alb/v20251030/model/RemoveHTTPHeaderInfo.h>
 #include <tencentcloud/alb/v20251030/model/HTTPRewriteInfo.h>
 #include <tencentcloud/alb/v20251030/model/TargetGroupConfig.h>
+#include <tencentcloud/alb/v20251030/model/CorsConfig.h>
 
 
 namespace TencentCloud
@@ -53,15 +54,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。
-                     * @return Order 转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。
+                     * 获取<p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
+                     * @return Order <p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
                      * 
                      */
                     int64_t GetOrder() const;
 
                     /**
-                     * 设置转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。
-                     * @param _order 转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。
+                     * 设置<p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
+                     * @param _order <p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
                      * 
                      */
                     void SetOrder(const int64_t& _order);
@@ -74,43 +75,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取转发动作类型。取值：
-TargetGroup：转发至目标组。
-Redirect：重定向。
-FixedResponse：返回固定内容。
-Rewrite：重写。
-InsertHeader：写入HTTP Header。
-RemoveHeader：删除HTTP Header。
-转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
-                     * @return Type 转发动作类型。取值：
-TargetGroup：转发至目标组。
-Redirect：重定向。
-FixedResponse：返回固定内容。
-Rewrite：重写。
-InsertHeader：写入HTTP Header。
-RemoveHeader：删除HTTP Header。
-转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
+                     * 获取<p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
+                     * @return Type <p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置转发动作类型。取值：
-TargetGroup：转发至目标组。
-Redirect：重定向。
-FixedResponse：返回固定内容。
-Rewrite：重写。
-InsertHeader：写入HTTP Header。
-RemoveHeader：删除HTTP Header。
-转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
-                     * @param _type 转发动作类型。取值：
-TargetGroup：转发至目标组。
-Redirect：重定向。
-FixedResponse：返回固定内容。
-Rewrite：重写。
-InsertHeader：写入HTTP Header。
-RemoveHeader：删除HTTP Header。
-转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
+                     * 设置<p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
+                     * @param _type <p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -123,15 +96,15 @@ RemoveHeader：删除HTTP Header。
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取固定响应内容配置。
-                     * @return FixedResponseConfig 固定响应内容配置。
+                     * 获取<p>固定响应内容配置。</p>
+                     * @return FixedResponseConfig <p>固定响应内容配置。</p>
                      * 
                      */
                     FixedResponseInfo GetFixedResponseConfig() const;
 
                     /**
-                     * 设置固定响应内容配置。
-                     * @param _fixedResponseConfig 固定响应内容配置。
+                     * 设置<p>固定响应内容配置。</p>
+                     * @param _fixedResponseConfig <p>固定响应内容配置。</p>
                      * 
                      */
                     void SetFixedResponseConfig(const FixedResponseInfo& _fixedResponseConfig);
@@ -144,15 +117,15 @@ RemoveHeader：删除HTTP Header。
                     bool FixedResponseConfigHasBeenSet() const;
 
                     /**
-                     * 获取插入HTTP Header配置。
-                     * @return InsertHeaderConfig 插入HTTP Header配置。
+                     * 获取<p>插入HTTP Header配置。</p>
+                     * @return InsertHeaderConfig <p>插入HTTP Header配置。</p>
                      * 
                      */
                     InsertHTTPHeaderInfo GetInsertHeaderConfig() const;
 
                     /**
-                     * 设置插入HTTP Header配置。
-                     * @param _insertHeaderConfig 插入HTTP Header配置。
+                     * 设置<p>插入HTTP Header配置。</p>
+                     * @param _insertHeaderConfig <p>插入HTTP Header配置。</p>
                      * 
                      */
                     void SetInsertHeaderConfig(const InsertHTTPHeaderInfo& _insertHeaderConfig);
@@ -165,15 +138,15 @@ RemoveHeader：删除HTTP Header。
                     bool InsertHeaderConfigHasBeenSet() const;
 
                     /**
-                     * 获取重定向配置。除HttpCode外，其他配置不能都使用默认值。
-                     * @return RedirectConfig 重定向配置。除HttpCode外，其他配置不能都使用默认值。
+                     * 获取<p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
+                     * @return RedirectConfig <p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
                      * 
                      */
                     HTTPRedirectInfo GetRedirectConfig() const;
 
                     /**
-                     * 设置重定向配置。除HttpCode外，其他配置不能都使用默认值。
-                     * @param _redirectConfig 重定向配置。除HttpCode外，其他配置不能都使用默认值。
+                     * 设置<p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
+                     * @param _redirectConfig <p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
                      * 
                      */
                     void SetRedirectConfig(const HTTPRedirectInfo& _redirectConfig);
@@ -186,15 +159,15 @@ RemoveHeader：删除HTTP Header。
                     bool RedirectConfigHasBeenSet() const;
 
                     /**
-                     * 获取删除HTTP Header配置。
-                     * @return RemoveHeaderConfig 删除HTTP Header配置。
+                     * 获取<p>删除HTTP Header配置。</p>
+                     * @return RemoveHeaderConfig <p>删除HTTP Header配置。</p>
                      * 
                      */
                     RemoveHTTPHeaderInfo GetRemoveHeaderConfig() const;
 
                     /**
-                     * 设置删除HTTP Header配置。
-                     * @param _removeHeaderConfig 删除HTTP Header配置。
+                     * 设置<p>删除HTTP Header配置。</p>
+                     * @param _removeHeaderConfig <p>删除HTTP Header配置。</p>
                      * 
                      */
                     void SetRemoveHeaderConfig(const RemoveHTTPHeaderInfo& _removeHeaderConfig);
@@ -207,15 +180,15 @@ RemoveHeader：删除HTTP Header。
                     bool RemoveHeaderConfigHasBeenSet() const;
 
                     /**
-                     * 获取重写配置。
-                     * @return RewriteConfig 重写配置。
+                     * 获取<p>重写配置。</p>
+                     * @return RewriteConfig <p>重写配置。</p>
                      * 
                      */
                     HTTPRewriteInfo GetRewriteConfig() const;
 
                     /**
-                     * 设置重写配置。
-                     * @param _rewriteConfig 重写配置。
+                     * 设置<p>重写配置。</p>
+                     * @param _rewriteConfig <p>重写配置。</p>
                      * 
                      */
                     void SetRewriteConfig(const HTTPRewriteInfo& _rewriteConfig);
@@ -228,15 +201,15 @@ RemoveHeader：删除HTTP Header。
                     bool RewriteConfigHasBeenSet() const;
 
                     /**
-                     * 获取转发目标组配置。
-                     * @return TargetGroupConfig 转发目标组配置。
+                     * 获取<p>转发目标组配置。</p>
+                     * @return TargetGroupConfig <p>转发目标组配置。</p>
                      * 
                      */
                     TargetGroupConfig GetTargetGroupConfig() const;
 
                     /**
-                     * 设置转发目标组配置。
-                     * @param _targetGroupConfig 转发目标组配置。
+                     * 设置<p>转发目标组配置。</p>
+                     * @param _targetGroupConfig <p>转发目标组配置。</p>
                      * 
                      */
                     void SetTargetGroupConfig(const TargetGroupConfig& _targetGroupConfig);
@@ -248,62 +221,82 @@ RemoveHeader：删除HTTP Header。
                      */
                     bool TargetGroupConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>CORS跨域配置</p>
+                     * @return CorsConfig <p>CORS跨域配置</p>
+                     * 
+                     */
+                    CorsConfig GetCorsConfig() const;
+
+                    /**
+                     * 设置<p>CORS跨域配置</p>
+                     * @param _corsConfig <p>CORS跨域配置</p>
+                     * 
+                     */
+                    void SetCorsConfig(const CorsConfig& _corsConfig);
+
+                    /**
+                     * 判断参数 CorsConfig 是否已赋值
+                     * @return CorsConfig 是否已赋值
+                     * 
+                     */
+                    bool CorsConfigHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。
+                     * <p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
                      */
                     int64_t m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * 转发动作类型。取值：
-TargetGroup：转发至目标组。
-Redirect：重定向。
-FixedResponse：返回固定内容。
-Rewrite：重写。
-InsertHeader：写入HTTP Header。
-RemoveHeader：删除HTTP Header。
-转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
+                     * <p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 固定响应内容配置。
+                     * <p>固定响应内容配置。</p>
                      */
                     FixedResponseInfo m_fixedResponseConfig;
                     bool m_fixedResponseConfigHasBeenSet;
 
                     /**
-                     * 插入HTTP Header配置。
+                     * <p>插入HTTP Header配置。</p>
                      */
                     InsertHTTPHeaderInfo m_insertHeaderConfig;
                     bool m_insertHeaderConfigHasBeenSet;
 
                     /**
-                     * 重定向配置。除HttpCode外，其他配置不能都使用默认值。
+                     * <p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
                      */
                     HTTPRedirectInfo m_redirectConfig;
                     bool m_redirectConfigHasBeenSet;
 
                     /**
-                     * 删除HTTP Header配置。
+                     * <p>删除HTTP Header配置。</p>
                      */
                     RemoveHTTPHeaderInfo m_removeHeaderConfig;
                     bool m_removeHeaderConfigHasBeenSet;
 
                     /**
-                     * 重写配置。
+                     * <p>重写配置。</p>
                      */
                     HTTPRewriteInfo m_rewriteConfig;
                     bool m_rewriteConfigHasBeenSet;
 
                     /**
-                     * 转发目标组配置。
+                     * <p>转发目标组配置。</p>
                      */
                     TargetGroupConfig m_targetGroupConfig;
                     bool m_targetGroupConfigHasBeenSet;
+
+                    /**
+                     * <p>CORS跨域配置</p>
+                     */
+                    CorsConfig m_corsConfig;
+                    bool m_corsConfigHasBeenSet;
 
                 };
             }

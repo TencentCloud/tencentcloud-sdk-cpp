@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取公网域名
-                     * @return PublicAccessEndpoint 公网域名
+                     * 获取<p>公网域名</p>
+                     * @return PublicAccessEndpoint <p>公网域名</p>
                      * 
                      */
                     std::string GetPublicAccessEndpoint() const;
 
                     /**
-                     * 设置公网域名
-                     * @param _publicAccessEndpoint 公网域名
+                     * 设置<p>公网域名</p>
+                     * @param _publicAccessEndpoint <p>公网域名</p>
                      * 
                      */
                     void SetPublicAccessEndpoint(const std::string& _publicAccessEndpoint);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PublicAccessEndpointHasBeenSet() const;
 
                     /**
-                     * 获取公网状态
-                     * @return PublicDataStreamStatus 公网状态
+                     * 获取<p>公网状态</p>
+                     * @return PublicDataStreamStatus <p>公网状态</p>
                      * 
                      */
                     std::string GetPublicDataStreamStatus() const;
 
                     /**
-                     * 设置公网状态
-                     * @param _publicDataStreamStatus 公网状态
+                     * 设置<p>公网状态</p>
+                     * @param _publicDataStreamStatus <p>公网状态</p>
                      * 
                      */
                     void SetPublicDataStreamStatus(const std::string& _publicDataStreamStatus);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PublicDataStreamStatusHasBeenSet() const;
 
                     /**
-                     * 获取公网CLB实例ID
-                     * @return PublicClbId 公网CLB实例ID
+                     * 获取<p>公网CLB实例ID</p>
+                     * @return PublicClbId <p>公网CLB实例ID</p>
                      * 
                      */
                     std::string GetPublicClbId() const;
 
                     /**
-                     * 设置公网CLB实例ID
-                     * @param _publicClbId 公网CLB实例ID
+                     * 设置<p>公网CLB实例ID</p>
+                     * @param _publicClbId <p>公网CLB实例ID</p>
                      * 
                      */
                     void SetPublicClbId(const std::string& _publicClbId);
@@ -109,25 +109,106 @@ namespace TencentCloud
                      */
                     bool PublicClbIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>tls端口绑定的clb</p>
+                     * @return TlsPublicClbId <p>tls端口绑定的clb</p>
+                     * 
+                     */
+                    std::string GetTlsPublicClbId() const;
+
+                    /**
+                     * 设置<p>tls端口绑定的clb</p>
+                     * @param _tlsPublicClbId <p>tls端口绑定的clb</p>
+                     * 
+                     */
+                    void SetTlsPublicClbId(const std::string& _tlsPublicClbId);
+
+                    /**
+                     * 判断参数 TlsPublicClbId 是否已赋值
+                     * @return TlsPublicClbId 是否已赋值
+                     * 
+                     */
+                    bool TlsPublicClbIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>tls公网接入点</p>
+                     * @return TlsPublicAccessEndpoint <p>tls公网接入点</p>
+                     * 
+                     */
+                    std::string GetTlsPublicAccessEndpoint() const;
+
+                    /**
+                     * 设置<p>tls公网接入点</p>
+                     * @param _tlsPublicAccessEndpoint <p>tls公网接入点</p>
+                     * 
+                     */
+                    void SetTlsPublicAccessEndpoint(const std::string& _tlsPublicAccessEndpoint);
+
+                    /**
+                     * 判断参数 TlsPublicAccessEndpoint 是否已赋值
+                     * @return TlsPublicAccessEndpoint 是否已赋值
+                     * 
+                     */
+                    bool TlsPublicAccessEndpointHasBeenSet() const;
+
+                    /**
+                     * 获取<p>tls公网接入点状态</p>
+                     * @return TlsPublicDataStreamStatus <p>tls公网接入点状态</p>
+                     * 
+                     */
+                    std::string GetTlsPublicDataStreamStatus() const;
+
+                    /**
+                     * 设置<p>tls公网接入点状态</p>
+                     * @param _tlsPublicDataStreamStatus <p>tls公网接入点状态</p>
+                     * 
+                     */
+                    void SetTlsPublicDataStreamStatus(const std::string& _tlsPublicDataStreamStatus);
+
+                    /**
+                     * 判断参数 TlsPublicDataStreamStatus 是否已赋值
+                     * @return TlsPublicDataStreamStatus 是否已赋值
+                     * 
+                     */
+                    bool TlsPublicDataStreamStatusHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 公网域名
+                     * <p>公网域名</p>
                      */
                     std::string m_publicAccessEndpoint;
                     bool m_publicAccessEndpointHasBeenSet;
 
                     /**
-                     * 公网状态
+                     * <p>公网状态</p>
                      */
                     std::string m_publicDataStreamStatus;
                     bool m_publicDataStreamStatusHasBeenSet;
 
                     /**
-                     * 公网CLB实例ID
+                     * <p>公网CLB实例ID</p>
                      */
                     std::string m_publicClbId;
                     bool m_publicClbIdHasBeenSet;
+
+                    /**
+                     * <p>tls端口绑定的clb</p>
+                     */
+                    std::string m_tlsPublicClbId;
+                    bool m_tlsPublicClbIdHasBeenSet;
+
+                    /**
+                     * <p>tls公网接入点</p>
+                     */
+                    std::string m_tlsPublicAccessEndpoint;
+                    bool m_tlsPublicAccessEndpointHasBeenSet;
+
+                    /**
+                     * <p>tls公网接入点状态</p>
+                     */
+                    std::string m_tlsPublicDataStreamStatus;
+                    bool m_tlsPublicDataStreamStatusHasBeenSet;
 
                 };
             }

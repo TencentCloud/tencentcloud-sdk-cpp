@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取创建时间，毫秒级时间戳 。
-                     * @return CreatedTime 创建时间，毫秒级时间戳 。
+                     * 获取<p>创建时间，毫秒级时间戳 。</p>
+                     * @return CreatedTime <p>创建时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetCreatedTime() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次更新时间，毫秒级时间戳 。
-                     * @return UpdateTime 上次更新时间，毫秒级时间戳 。
+                     * 获取<p>上次更新时间，毫秒级时间戳 。</p>
+                     * @return UpdateTime <p>上次更新时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetUpdateTime() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取证书失效日期，毫秒级时间戳 。
-                     * @return NotAfterTime 证书失效日期，毫秒级时间戳 。
+                     * 获取<p>证书失效日期，毫秒级时间戳 。</p>
+                     * @return NotAfterTime <p>证书失效日期，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetNotAfterTime() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool NotAfterTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次激活时间，毫秒级时间戳 。
-                     * @return LastActivationTime 上次激活时间，毫秒级时间戳 。
+                     * 获取<p>上次激活时间，毫秒级时间戳 。</p>
+                     * @return LastActivationTime <p>上次激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetLastActivationTime() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool LastActivationTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次取消激活时间，毫秒级时间戳 。
-                     * @return LastInactivationTime 上次取消激活时间，毫秒级时间戳 。
+                     * 获取<p>上次取消激活时间，毫秒级时间戳 。</p>
+                     * @return LastInactivationTime <p>上次取消激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetLastInactivationTime() const;
@@ -114,16 +114,8 @@ namespace TencentCloud
                     bool LastInactivationTimeHasBeenSet() const;
 
                     /**
-                     * 获取设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
-                     * @return Status 设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
+                     * 获取<p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
+                     * @return Status <p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -136,8 +128,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Ca证书序列号
-                     * @return CaSn Ca证书序列号
+                     * 获取<p>Ca证书序列号</p>
+                     * @return CaSn <p>Ca证书序列号</p>
                      * 
                      */
                     std::string GetCaSn() const;
@@ -150,8 +142,8 @@ namespace TencentCloud
                     bool CaSnHasBeenSet() const;
 
                     /**
-                     * 获取设备证书序列号
-                     * @return DeviceCertificateSn 设备证书序列号
+                     * 获取<p>设备证书序列号</p>
+                     * @return DeviceCertificateSn <p>设备证书序列号</p>
                      * 
                      */
                     std::string GetDeviceCertificateSn() const;
@@ -164,8 +156,8 @@ namespace TencentCloud
                     bool DeviceCertificateSnHasBeenSet() const;
 
                     /**
-                     * 获取设备证书内容
-                     * @return DeviceCertificate 设备证书内容
+                     * 获取<p>设备证书内容</p>
+                     * @return DeviceCertificate <p>设备证书内容</p>
                      * 
                      */
                     std::string GetDeviceCertificate() const;
@@ -178,8 +170,8 @@ namespace TencentCloud
                     bool DeviceCertificateHasBeenSet() const;
 
                     /**
-                     * 获取设备证书common name
-                     * @return DeviceCertificateCn 设备证书common name
+                     * 获取<p>设备证书common name</p>
+                     * @return DeviceCertificateCn <p>设备证书common name</p>
                      * 
                      */
                     std::string GetDeviceCertificateCn() const;
@@ -192,8 +184,8 @@ namespace TencentCloud
                     bool DeviceCertificateCnHasBeenSet() const;
 
                     /**
-                     * 获取证书格式，当前仅支持PEM格式
-                     * @return Format 证书格式，当前仅支持PEM格式
+                     * 获取<p>证书格式，当前仅支持PEM格式</p>
+                     * @return Format <p>证书格式，当前仅支持PEM格式</p>
                      * 
                      */
                     std::string GetFormat() const;
@@ -206,8 +198,8 @@ namespace TencentCloud
                     bool FormatHasBeenSet() const;
 
                     /**
-                     * 获取客户端id
-                     * @return ClientId 客户端id
+                     * 获取<p>客户端id</p>
+                     * @return ClientId <p>客户端id</p>
                      * 
                      */
                     std::string GetClientId() const;
@@ -220,12 +212,8 @@ namespace TencentCloud
                     bool ClientIdHasBeenSet() const;
 
                     /**
-                     * 获取证书来源    
-API：手动注册   
-JITP：自动注册
-                     * @return CertificateSource 证书来源    
-API：手动注册   
-JITP：自动注册
+                     * 获取<p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
+                     * @return CertificateSource <p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
                      * 
                      */
                     std::string GetCertificateSource() const;
@@ -238,8 +226,8 @@ JITP：自动注册
                     bool CertificateSourceHasBeenSet() const;
 
                     /**
-                     * 获取证书生效开始时间，毫秒级时间戳 。
-                     * @return NotBeforeTime 证书生效开始时间，毫秒级时间戳 。
+                     * 获取<p>证书生效开始时间，毫秒级时间戳 。</p>
+                     * @return NotBeforeTime <p>证书生效开始时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetNotBeforeTime() const;
@@ -252,8 +240,8 @@ JITP：自动注册
                     bool NotBeforeTimeHasBeenSet() const;
 
                     /**
-                     * 获取组织单位
-                     * @return OrganizationalUnit 组织单位
+                     * 获取<p>组织单位</p>
+                     * @return OrganizationalUnit <p>组织单位</p>
                      * 
                      */
                     std::string GetOrganizationalUnit() const;
@@ -268,97 +256,91 @@ JITP：自动注册
                 private:
 
                     /**
-                     * 创建时间，毫秒级时间戳 。
+                     * <p>创建时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 上次更新时间，毫秒级时间戳 。
+                     * <p>上次更新时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * 证书失效日期，毫秒级时间戳 。
+                     * <p>证书失效日期，毫秒级时间戳 。</p>
                      */
                     int64_t m_notAfterTime;
                     bool m_notAfterTimeHasBeenSet;
 
                     /**
-                     * 上次激活时间，毫秒级时间戳 。
+                     * <p>上次激活时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_lastActivationTime;
                     bool m_lastActivationTimeHasBeenSet;
 
                     /**
-                     * 上次取消激活时间，毫秒级时间戳 。
+                     * <p>上次取消激活时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_lastInactivationTime;
                     bool m_lastInactivationTimeHasBeenSet;
 
                     /**
-                     * 设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
+                     * <p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Ca证书序列号
+                     * <p>Ca证书序列号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;
 
                     /**
-                     * 设备证书序列号
+                     * <p>设备证书序列号</p>
                      */
                     std::string m_deviceCertificateSn;
                     bool m_deviceCertificateSnHasBeenSet;
 
                     /**
-                     * 设备证书内容
+                     * <p>设备证书内容</p>
                      */
                     std::string m_deviceCertificate;
                     bool m_deviceCertificateHasBeenSet;
 
                     /**
-                     * 设备证书common name
+                     * <p>设备证书common name</p>
                      */
                     std::string m_deviceCertificateCn;
                     bool m_deviceCertificateCnHasBeenSet;
 
                     /**
-                     * 证书格式，当前仅支持PEM格式
+                     * <p>证书格式，当前仅支持PEM格式</p>
                      */
                     std::string m_format;
                     bool m_formatHasBeenSet;
 
                     /**
-                     * 客户端id
+                     * <p>客户端id</p>
                      */
                     std::string m_clientId;
                     bool m_clientIdHasBeenSet;
 
                     /**
-                     * 证书来源    
-API：手动注册   
-JITP：自动注册
+                     * <p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
                      */
                     std::string m_certificateSource;
                     bool m_certificateSourceHasBeenSet;
 
                     /**
-                     * 证书生效开始时间，毫秒级时间戳 。
+                     * <p>证书生效开始时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_notBeforeTime;
                     bool m_notBeforeTimeHasBeenSet;
 
                     /**
-                     * 组织单位
+                     * <p>组织单位</p>
                      */
                     std::string m_organizationalUnit;
                     bool m_organizationalUnitHasBeenSet;

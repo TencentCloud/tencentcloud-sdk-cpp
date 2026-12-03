@@ -29,7 +29,8 @@ RequestParam::RequestParam() :
     m_nameHasBeenSet(false),
     m_oneOfHasBeenSet(false),
     m_subParamsHasBeenSet(false),
-    m_typeHasBeenSet(false)
+    m_typeHasBeenSet(false),
+    m_defaultValueConfigHasBeenSet(false)
 {
 }
 
@@ -158,6 +159,23 @@ CoreInternalOutcome RequestParam::Deserialize(const rapidjson::Value &value)
         m_typeHasBeenSet = true;
     }
 
+    if (value.HasMember("DefaultValueConfig") && !value["DefaultValueConfig"].IsNull())
+    {
+        if (!value["DefaultValueConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RequestParam.DefaultValueConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_defaultValueConfig.Deserialize(value["DefaultValueConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_defaultValueConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -265,6 +283,15 @@ void RequestParam::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         string key = "Type";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_type, allocator);
+    }
+
+    if (m_defaultValueConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DefaultValueConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_defaultValueConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -412,5 +439,21 @@ void RequestParam::SetType(const int64_t& _type)
 bool RequestParam::TypeHasBeenSet() const
 {
     return m_typeHasBeenSet;
+}
+
+ParamValueConfig RequestParam::GetDefaultValueConfig() const
+{
+    return m_defaultValueConfig;
+}
+
+void RequestParam::SetDefaultValueConfig(const ParamValueConfig& _defaultValueConfig)
+{
+    m_defaultValueConfig = _defaultValueConfig;
+    m_defaultValueConfigHasBeenSet = true;
+}
+
+bool RequestParam::DefaultValueConfigHasBeenSet() const
+{
+    return m_defaultValueConfigHasBeenSet;
 }
 

@@ -25,13 +25,14 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/adp/v20260520/model/ConversationFileInfo.h>
+#include <tencentcloud/adp/v20260520/model/ConversationMcpApp.h>
 #include <tencentcloud/adp/v20260520/model/ConversationQuestionnaire.h>
 #include <tencentcloud/adp/v20260520/model/ConversationQuoteInfo.h>
 #include <tencentcloud/adp/v20260520/model/ConversationReference.h>
 #include <tencentcloud/adp/v20260520/model/ConversationAgentTask.h>
 #include <tencentcloud/adp/v20260520/model/ConversationWidget.h>
 #include <tencentcloud/adp/v20260520/model/ConversationWidgetAction.h>
-#include <tencentcloud/adp/v20260520/model/ConversationMcpApp.h>
+#include <tencentcloud/adp/v20260520/model/ConversationSecureInput.h>
 
 
 namespace TencentCloud
@@ -212,6 +213,31 @@ namespace TencentCloud
                      * 
                      */
                     bool FileHasBeenSet() const;
+
+                    /**
+                     * 获取<p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return McpApp <p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ConversationMcpApp GetMcpApp() const;
+
+                    /**
+                     * 设置<p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _mcpApp <p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetMcpApp(const ConversationMcpApp& _mcpApp);
+
+                    /**
+                     * 判断参数 McpApp 是否已赋值
+                     * @return McpApp 是否已赋值
+                     * 
+                     */
+                    bool McpAppHasBeenSet() const;
 
                     /**
                      * 获取<p>选项卡列表</p>
@@ -532,29 +558,29 @@ namespace TencentCloud
                     bool WorkflowInputHasBeenSet() const;
 
                     /**
-                     * 获取<p>MCP-APP调用信息</p>
+                     * 获取<p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return McpApp <p>MCP-APP调用信息</p>
+                     * @return SecureInput <p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
-                    ConversationMcpApp GetMcpApp() const;
+                    ConversationSecureInput GetSecureInput() const;
 
                     /**
-                     * 设置<p>MCP-APP调用信息</p>
+                     * 设置<p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _mcpApp <p>MCP-APP调用信息</p>
+                     * @param _secureInput <p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
-                    void SetMcpApp(const ConversationMcpApp& _mcpApp);
+                    void SetSecureInput(const ConversationSecureInput& _secureInput);
 
                     /**
-                     * 判断参数 McpApp 是否已赋值
-                     * @return McpApp 是否已赋值
+                     * 判断参数 SecureInput 是否已赋值
+                     * @return SecureInput 是否已赋值
                      * 
                      */
-                    bool McpAppHasBeenSet() const;
+                    bool SecureInputHasBeenSet() const;
 
                 private:
 
@@ -602,6 +628,13 @@ namespace TencentCloud
                      */
                     ConversationFileInfo m_file;
                     bool m_fileHasBeenSet;
+
+                    /**
+                     * <p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ConversationMcpApp m_mcpApp;
+                    bool m_mcpAppHasBeenSet;
 
                     /**
                      * <p>选项卡列表</p>
@@ -694,11 +727,11 @@ namespace TencentCloud
                     bool m_workflowInputHasBeenSet;
 
                     /**
-                     * <p>MCP-APP调用信息</p>
+                     * <p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
-                    ConversationMcpApp m_mcpApp;
-                    bool m_mcpAppHasBeenSet;
+                    ConversationSecureInput m_secureInput;
+                    bool m_secureInputHasBeenSet;
 
                 };
             }

@@ -73,7 +73,7 @@ set(alb_public_header_model
   include/tencentcloud/alb/v20251030/model/CreateRulesResponse.h
   include/tencentcloud/alb/v20251030/model/CreateSecurityPolicyResponse.h
   include/tencentcloud/alb/v20251030/model/DeleteListenerRequest.h
-  include/tencentcloud/alb/v20251030/model/ModifyTargetGroupAttributesResponse.h
+  include/tencentcloud/alb/v20251030/model/CorsConfig.h
   include/tencentcloud/alb/v20251030/model/RuleModify.h
   include/tencentcloud/alb/v20251030/model/StickySessionConfig.h
   include/tencentcloud/alb/v20251030/model/AssociateListenerAdditionalCertificatesResponse.h
@@ -82,6 +82,7 @@ set(alb_public_header_model
   include/tencentcloud/alb/v20251030/model/CreateRulesRequest.h
   include/tencentcloud/alb/v20251030/model/DeleteSecurityPolicyResponse.h
   include/tencentcloud/alb/v20251030/model/TargetToAdd.h
+  include/tencentcloud/alb/v20251030/model/ModifyTargetGroupAttributesResponse.h
   include/tencentcloud/alb/v20251030/model/DisassociateListenerAdditionalCertificatesResponse.h
   include/tencentcloud/alb/v20251030/model/DescribeSecurityPolicyCapabilitiesResponse.h
   include/tencentcloud/alb/v20251030/model/RemoveHTTPHeaderInfo.h
@@ -226,7 +227,7 @@ set(alb_src
   src/v20251030/model/CreateRulesResponse.cpp
   src/v20251030/model/CreateSecurityPolicyResponse.cpp
   src/v20251030/model/DeleteListenerRequest.cpp
-  src/v20251030/model/ModifyTargetGroupAttributesResponse.cpp
+  src/v20251030/model/CorsConfig.cpp
   src/v20251030/model/RuleModify.cpp
   src/v20251030/model/StickySessionConfig.cpp
   src/v20251030/model/AssociateListenerAdditionalCertificatesResponse.cpp
@@ -235,6 +236,7 @@ set(alb_src
   src/v20251030/model/CreateRulesRequest.cpp
   src/v20251030/model/DeleteSecurityPolicyResponse.cpp
   src/v20251030/model/TargetToAdd.cpp
+  src/v20251030/model/ModifyTargetGroupAttributesResponse.cpp
   src/v20251030/model/DisassociateListenerAdditionalCertificatesResponse.cpp
   src/v20251030/model/DescribeSecurityPolicyCapabilitiesResponse.cpp
   src/v20251030/model/RemoveHTTPHeaderInfo.cpp

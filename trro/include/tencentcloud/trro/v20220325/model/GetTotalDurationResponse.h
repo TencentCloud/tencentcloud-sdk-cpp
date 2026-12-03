@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取语音:min
-                     * @return Voice 语音:min
+                     * 获取<p>语音:min</p>
+                     * @return Voice <p>语音:min</p>
                      * 
                      */
                     int64_t GetVoice() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool VoiceHasBeenSet() const;
 
                     /**
-                     * 获取标清:min
-                     * @return SD 标清:min
+                     * 获取<p>标清:min</p>
+                     * @return SD <p>标清:min</p>
                      * 
                      */
                     int64_t GetSD() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool SDHasBeenSet() const;
 
                     /**
-                     * 获取高清:min
-                     * @return HD 高清:min
+                     * 获取<p>高清:min</p>
+                     * @return HD <p>高清:min</p>
                      * 
                      */
                     int64_t GetHD() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool HDHasBeenSet() const;
 
                     /**
-                     * 获取超高清:min
-                     * @return FHD 超高清:min
+                     * 获取<p>超高清:min</p>
+                     * @return FHD <p>超高清:min</p>
                      * 
                      */
                     int64_t GetFHD() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool FHDHasBeenSet() const;
 
                     /**
-                     * 获取2k:min
-                     * @return TwoK 2k:min
+                     * 获取<p>2k:min</p>
+                     * @return TwoK <p>2k:min</p>
                      * 
                      */
                     int64_t GetTwoK() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool TwoKHasBeenSet() const;
 
                     /**
-                     * 获取4k:min
-                     * @return FourK 4k:min
+                     * 获取<p>4k:min</p>
+                     * @return FourK <p>4k:min</p>
                      * 
                      */
                     int64_t GetFourK() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool FourKHasBeenSet() const;
 
                     /**
-                     * 获取在线时长:min 
-                     * @return Online 在线时长:min 
+                     * 获取<p>在线时长:min</p>
+                     * @return Online <p>在线时长:min</p>
                      * 
                      */
                     int64_t GetOnline() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool OnlineHasBeenSet() const;
 
                     /**
-                     * 获取多网标清:min
-                     * @return MultiSD 多网标清:min
+                     * 获取<p>多网标清:min</p>
+                     * @return MultiSD <p>多网标清:min</p>
                      * 
                      */
                     int64_t GetMultiSD() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool MultiSDHasBeenSet() const;
 
                     /**
-                     * 获取多网高清:min
-                     * @return MultiHD 多网高清:min
+                     * 获取<p>多网高清:min</p>
+                     * @return MultiHD <p>多网高清:min</p>
                      * 
                      */
                     int64_t GetMultiHD() const;
@@ -170,8 +170,8 @@ namespace TencentCloud
                     bool MultiHDHasBeenSet() const;
 
                     /**
-                     * 获取多网超高清:min
-                     * @return MultiFHD 多网超高清:min
+                     * 获取<p>多网超高清:min</p>
+                     * @return MultiFHD <p>多网超高清:min</p>
                      * 
                      */
                     int64_t GetMultiFHD() const;
@@ -184,8 +184,8 @@ namespace TencentCloud
                     bool MultiFHDHasBeenSet() const;
 
                     /**
-                     * 获取多网2k:min
-                     * @return MultiTwoK 多网2k:min
+                     * 获取<p>多网2k:min</p>
+                     * @return MultiTwoK <p>多网2k:min</p>
                      * 
                      */
                     int64_t GetMultiTwoK() const;
@@ -198,8 +198,8 @@ namespace TencentCloud
                     bool MultiTwoKHasBeenSet() const;
 
                     /**
-                     * 获取多网4k:min
-                     * @return MultiFourK 多网4k:min
+                     * 获取<p>多网4k:min</p>
+                     * @return MultiFourK <p>多网4k:min</p>
                      * 
                      */
                     int64_t GetMultiFourK() const;
@@ -212,8 +212,8 @@ namespace TencentCloud
                     bool MultiFourKHasBeenSet() const;
 
                     /**
-                     * 获取多网在线时长:min 
-                     * @return MultiOnline 多网在线时长:min 
+                     * 获取<p>多网在线时长:min</p>
+                     * @return MultiOnline <p>多网在线时长:min</p>
                      * 
                      */
                     int64_t GetMultiOnline() const;
@@ -226,8 +226,8 @@ namespace TencentCloud
                     bool MultiOnlineHasBeenSet() const;
 
                     /**
-                     * 获取总抵扣时长:min 
-                     * @return DeductDuration 总抵扣时长:min 
+                     * 获取<p>总抵扣时长:min</p>
+                     * @return DeductDuration <p>总抵扣时长:min</p>
                      * 
                      */
                     int64_t GetDeductDuration() const;
@@ -242,85 +242,85 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 语音:min
+                     * <p>语音:min</p>
                      */
                     int64_t m_voice;
                     bool m_voiceHasBeenSet;
 
                     /**
-                     * 标清:min
+                     * <p>标清:min</p>
                      */
                     int64_t m_sD;
                     bool m_sDHasBeenSet;
 
                     /**
-                     * 高清:min
+                     * <p>高清:min</p>
                      */
                     int64_t m_hD;
                     bool m_hDHasBeenSet;
 
                     /**
-                     * 超高清:min
+                     * <p>超高清:min</p>
                      */
                     int64_t m_fHD;
                     bool m_fHDHasBeenSet;
 
                     /**
-                     * 2k:min
+                     * <p>2k:min</p>
                      */
                     int64_t m_twoK;
                     bool m_twoKHasBeenSet;
 
                     /**
-                     * 4k:min
+                     * <p>4k:min</p>
                      */
                     int64_t m_fourK;
                     bool m_fourKHasBeenSet;
 
                     /**
-                     * 在线时长:min 
+                     * <p>在线时长:min</p>
                      */
                     int64_t m_online;
                     bool m_onlineHasBeenSet;
 
                     /**
-                     * 多网标清:min
+                     * <p>多网标清:min</p>
                      */
                     int64_t m_multiSD;
                     bool m_multiSDHasBeenSet;
 
                     /**
-                     * 多网高清:min
+                     * <p>多网高清:min</p>
                      */
                     int64_t m_multiHD;
                     bool m_multiHDHasBeenSet;
 
                     /**
-                     * 多网超高清:min
+                     * <p>多网超高清:min</p>
                      */
                     int64_t m_multiFHD;
                     bool m_multiFHDHasBeenSet;
 
                     /**
-                     * 多网2k:min
+                     * <p>多网2k:min</p>
                      */
                     int64_t m_multiTwoK;
                     bool m_multiTwoKHasBeenSet;
 
                     /**
-                     * 多网4k:min
+                     * <p>多网4k:min</p>
                      */
                     int64_t m_multiFourK;
                     bool m_multiFourKHasBeenSet;
 
                     /**
-                     * 多网在线时长:min 
+                     * <p>多网在线时长:min</p>
                      */
                     int64_t m_multiOnline;
                     bool m_multiOnlineHasBeenSet;
 
                     /**
-                     * 总抵扣时长:min 
+                     * <p>总抵扣时长:min</p>
                      */
                     int64_t m_deductDuration;
                     bool m_deductDurationHasBeenSet;

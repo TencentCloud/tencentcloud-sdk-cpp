@@ -81,8 +81,12 @@
 #include <tencentcloud/keewidb/v20220308/model/DestroyPostpaidInstanceResponse.h>
 #include <tencentcloud/keewidb/v20220308/model/DestroyPrepaidInstanceRequest.h>
 #include <tencentcloud/keewidb/v20220308/model/DestroyPrepaidInstanceResponse.h>
+#include <tencentcloud/keewidb/v20220308/model/DisableReplicaReadonlyRequest.h>
+#include <tencentcloud/keewidb/v20220308/model/DisableReplicaReadonlyResponse.h>
 #include <tencentcloud/keewidb/v20220308/model/DisassociateSecurityGroupsRequest.h>
 #include <tencentcloud/keewidb/v20220308/model/DisassociateSecurityGroupsResponse.h>
+#include <tencentcloud/keewidb/v20220308/model/EnableReplicaReadonlyRequest.h>
+#include <tencentcloud/keewidb/v20220308/model/EnableReplicaReadonlyResponse.h>
 #include <tencentcloud/keewidb/v20220308/model/ModifyAutoBackupConfigRequest.h>
 #include <tencentcloud/keewidb/v20220308/model/ModifyAutoBackupConfigResponse.h>
 #include <tencentcloud/keewidb/v20220308/model/ModifyConnectionConfigRequest.h>
@@ -208,9 +212,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DestroyPrepaidInstanceResponse> DestroyPrepaidInstanceOutcome;
                 typedef std::future<DestroyPrepaidInstanceOutcome> DestroyPrepaidInstanceOutcomeCallable;
                 typedef std::function<void(const KeewidbClient*, const Model::DestroyPrepaidInstanceRequest&, DestroyPrepaidInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DestroyPrepaidInstanceAsyncHandler;
+                typedef Outcome<Core::Error, Model::DisableReplicaReadonlyResponse> DisableReplicaReadonlyOutcome;
+                typedef std::future<DisableReplicaReadonlyOutcome> DisableReplicaReadonlyOutcomeCallable;
+                typedef std::function<void(const KeewidbClient*, const Model::DisableReplicaReadonlyRequest&, DisableReplicaReadonlyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DisableReplicaReadonlyAsyncHandler;
                 typedef Outcome<Core::Error, Model::DisassociateSecurityGroupsResponse> DisassociateSecurityGroupsOutcome;
                 typedef std::future<DisassociateSecurityGroupsOutcome> DisassociateSecurityGroupsOutcomeCallable;
                 typedef std::function<void(const KeewidbClient*, const Model::DisassociateSecurityGroupsRequest&, DisassociateSecurityGroupsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DisassociateSecurityGroupsAsyncHandler;
+                typedef Outcome<Core::Error, Model::EnableReplicaReadonlyResponse> EnableReplicaReadonlyOutcome;
+                typedef std::future<EnableReplicaReadonlyOutcome> EnableReplicaReadonlyOutcomeCallable;
+                typedef std::function<void(const KeewidbClient*, const Model::EnableReplicaReadonlyRequest&, EnableReplicaReadonlyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> EnableReplicaReadonlyAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAutoBackupConfigResponse> ModifyAutoBackupConfigOutcome;
                 typedef std::future<ModifyAutoBackupConfigOutcome> ModifyAutoBackupConfigOutcomeCallable;
                 typedef std::function<void(const KeewidbClient*, const Model::ModifyAutoBackupConfigRequest&, ModifyAutoBackupConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAutoBackupConfigAsyncHandler;
@@ -297,7 +307,7 @@ namespace TencentCloud
                 CreateBackupManuallyOutcomeCallable CreateBackupManuallyCallable(const Model::CreateBackupManuallyRequest& request);
 
                 /**
-                 *本接口（CreateInstanceAccount）用于自定义访问实例的账号。
+                 *本接口（CreateInstanceAccount）用于自定义访问实例的账号（仅存储版支持）。
                  * @param req CreateInstanceAccountRequest
                  * @return CreateInstanceAccountOutcome
                  */
@@ -315,7 +325,7 @@ namespace TencentCloud
                 CreateInstancesOutcomeCallable CreateInstancesCallable(const Model::CreateInstancesRequest& request);
 
                 /**
-                 *本接口（DeleteInstanceAccount）用于删除实例自定义账号。
+                 *本接口（DeleteInstanceAccount）用于删除实例自定义账号（仅存储版支持）。
                  * @param req DeleteInstanceAccountRequest
                  * @return DeleteInstanceAccountOutcome
                  */
@@ -351,7 +361,7 @@ namespace TencentCloud
                 DescribeDBSecurityGroupsOutcomeCallable DescribeDBSecurityGroupsCallable(const Model::DescribeDBSecurityGroupsRequest& request);
 
                 /**
-                 *本接口（DescribeInstanceAccount）用于查看实例账号信息。
+                 *本接口（DescribeInstanceAccount）用于查看实例账号信息（仅存储版支持）。
                  * @param req DescribeInstanceAccountRequest
                  * @return DescribeInstanceAccountOutcome
                  */
@@ -513,6 +523,15 @@ namespace TencentCloud
                 DestroyPrepaidInstanceOutcomeCallable DestroyPrepaidInstanceCallable(const Model::DestroyPrepaidInstanceRequest& request);
 
                 /**
+                 *本接口（DisableReplicaReadonly）用于禁用副本只读功能（仅存储版支持）。
+                 * @param req DisableReplicaReadonlyRequest
+                 * @return DisableReplicaReadonlyOutcome
+                 */
+                DisableReplicaReadonlyOutcome DisableReplicaReadonly(const Model::DisableReplicaReadonlyRequest &request);
+                void DisableReplicaReadonlyAsync(const Model::DisableReplicaReadonlyRequest& request, const DisableReplicaReadonlyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DisableReplicaReadonlyOutcomeCallable DisableReplicaReadonlyCallable(const Model::DisableReplicaReadonlyRequest& request);
+
+                /**
                  *本接口(DisassociateSecurityGroups)用于安全组批量解绑实例。
                  * @param req DisassociateSecurityGroupsRequest
                  * @return DisassociateSecurityGroupsOutcome
@@ -520,6 +539,15 @@ namespace TencentCloud
                 DisassociateSecurityGroupsOutcome DisassociateSecurityGroups(const Model::DisassociateSecurityGroupsRequest &request);
                 void DisassociateSecurityGroupsAsync(const Model::DisassociateSecurityGroupsRequest& request, const DisassociateSecurityGroupsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DisassociateSecurityGroupsOutcomeCallable DisassociateSecurityGroupsCallable(const Model::DisassociateSecurityGroupsRequest& request);
+
+                /**
+                 *本接口（EnableReplicaReadonly）用于启用副本只读功能（仅存储版支持）。
+                 * @param req EnableReplicaReadonlyRequest
+                 * @return EnableReplicaReadonlyOutcome
+                 */
+                EnableReplicaReadonlyOutcome EnableReplicaReadonly(const Model::EnableReplicaReadonlyRequest &request);
+                void EnableReplicaReadonlyAsync(const Model::EnableReplicaReadonlyRequest& request, const EnableReplicaReadonlyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                EnableReplicaReadonlyOutcomeCallable EnableReplicaReadonlyCallable(const Model::EnableReplicaReadonlyRequest& request);
 
                 /**
                  *本接口（ModifyAutoBackupConfig）用于修改自动备份配置。
@@ -558,7 +586,7 @@ namespace TencentCloud
                 ModifyInstanceOutcomeCallable ModifyInstanceCallable(const Model::ModifyInstanceRequest& request);
 
                 /**
-                 *本接口（ModifyInstanceAccount）用于修改实例账号。
+                 *本接口（ModifyInstanceAccount）用于修改实例账号（仅存储版支持）。
                  * @param req ModifyInstanceAccountRequest
                  * @return ModifyInstanceAccountOutcome
                  */

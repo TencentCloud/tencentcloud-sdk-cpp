@@ -61,6 +61,8 @@
 #include <tencentcloud/dbbrain/v20210527/model/CreateSecurityAuditLogExportTaskResponse.h>
 #include <tencentcloud/dbbrain/v20210527/model/CreateSqlFilterRequest.h>
 #include <tencentcloud/dbbrain/v20210527/model/CreateSqlFilterResponse.h>
+#include <tencentcloud/dbbrain/v20210527/model/CreateTableSpaceDataRefreshTaskV2Request.h>
+#include <tencentcloud/dbbrain/v20210527/model/CreateTableSpaceDataRefreshTaskV2Response.h>
 #include <tencentcloud/dbbrain/v20210527/model/CreateUserAutonomyProfileRequest.h>
 #include <tencentcloud/dbbrain/v20210527/model/CreateUserAutonomyProfileResponse.h>
 #include <tencentcloud/dbbrain/v20210527/model/DeleteAuditLogFileRequest.h>
@@ -189,6 +191,8 @@
 #include <tencentcloud/dbbrain/v20210527/model/DescribeSqlFiltersResponse.h>
 #include <tencentcloud/dbbrain/v20210527/model/DescribeSqlTemplateRequest.h>
 #include <tencentcloud/dbbrain/v20210527/model/DescribeSqlTemplateResponse.h>
+#include <tencentcloud/dbbrain/v20210527/model/DescribeTableSpaceDataRefreshTasksV2Request.h>
+#include <tencentcloud/dbbrain/v20210527/model/DescribeTableSpaceDataRefreshTasksV2Response.h>
 #include <tencentcloud/dbbrain/v20210527/model/DescribeTableSpaceDataV2Request.h>
 #include <tencentcloud/dbbrain/v20210527/model/DescribeTableSpaceDataV2Response.h>
 #include <tencentcloud/dbbrain/v20210527/model/DescribeTopSpaceSchemaTimeSeriesRequest.h>
@@ -300,6 +304,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateSqlFilterResponse> CreateSqlFilterOutcome;
                 typedef std::future<CreateSqlFilterOutcome> CreateSqlFilterOutcomeCallable;
                 typedef std::function<void(const DbbrainClient*, const Model::CreateSqlFilterRequest&, CreateSqlFilterOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSqlFilterAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateTableSpaceDataRefreshTaskV2Response> CreateTableSpaceDataRefreshTaskV2Outcome;
+                typedef std::future<CreateTableSpaceDataRefreshTaskV2Outcome> CreateTableSpaceDataRefreshTaskV2OutcomeCallable;
+                typedef std::function<void(const DbbrainClient*, const Model::CreateTableSpaceDataRefreshTaskV2Request&, CreateTableSpaceDataRefreshTaskV2Outcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateTableSpaceDataRefreshTaskV2AsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateUserAutonomyProfileResponse> CreateUserAutonomyProfileOutcome;
                 typedef std::future<CreateUserAutonomyProfileOutcome> CreateUserAutonomyProfileOutcomeCallable;
                 typedef std::function<void(const DbbrainClient*, const Model::CreateUserAutonomyProfileRequest&, CreateUserAutonomyProfileOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateUserAutonomyProfileAsyncHandler;
@@ -492,6 +499,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeSqlTemplateResponse> DescribeSqlTemplateOutcome;
                 typedef std::future<DescribeSqlTemplateOutcome> DescribeSqlTemplateOutcomeCallable;
                 typedef std::function<void(const DbbrainClient*, const Model::DescribeSqlTemplateRequest&, DescribeSqlTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSqlTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTableSpaceDataRefreshTasksV2Response> DescribeTableSpaceDataRefreshTasksV2Outcome;
+                typedef std::future<DescribeTableSpaceDataRefreshTasksV2Outcome> DescribeTableSpaceDataRefreshTasksV2OutcomeCallable;
+                typedef std::function<void(const DbbrainClient*, const Model::DescribeTableSpaceDataRefreshTasksV2Request&, DescribeTableSpaceDataRefreshTasksV2Outcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTableSpaceDataRefreshTasksV2AsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeTableSpaceDataV2Response> DescribeTableSpaceDataV2Outcome;
                 typedef std::future<DescribeTableSpaceDataV2Outcome> DescribeTableSpaceDataV2OutcomeCallable;
                 typedef std::function<void(const DbbrainClient*, const Model::DescribeTableSpaceDataV2Request&, DescribeTableSpaceDataV2Outcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTableSpaceDataV2AsyncHandler;
@@ -725,6 +735,15 @@ namespace TencentCloud
                 CreateSqlFilterOutcome CreateSqlFilter(const Model::CreateSqlFilterRequest &request);
                 void CreateSqlFilterAsync(const Model::CreateSqlFilterRequest& request, const CreateSqlFilterAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateSqlFilterOutcomeCallable CreateSqlFilterCallable(const Model::CreateSqlFilterRequest& request);
+
+                /**
+                 *创建一个表空间数据刷新任务（扫描实例所有表空间信息，支持 MySQL 系列/MongoDB 等）。
+                 * @param req CreateTableSpaceDataRefreshTaskV2Request
+                 * @return CreateTableSpaceDataRefreshTaskV2Outcome
+                 */
+                CreateTableSpaceDataRefreshTaskV2Outcome CreateTableSpaceDataRefreshTaskV2(const Model::CreateTableSpaceDataRefreshTaskV2Request &request);
+                void CreateTableSpaceDataRefreshTaskV2Async(const Model::CreateTableSpaceDataRefreshTaskV2Request& request, const CreateTableSpaceDataRefreshTaskV2AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateTableSpaceDataRefreshTaskV2OutcomeCallable CreateTableSpaceDataRefreshTaskV2Callable(const Model::CreateTableSpaceDataRefreshTaskV2Request& request);
 
                 /**
                  *自治中心-终止自治任务（单次）；注意：接口需要加白名单。
@@ -1301,6 +1320,15 @@ namespace TencentCloud
                 DescribeSqlTemplateOutcome DescribeSqlTemplate(const Model::DescribeSqlTemplateRequest &request);
                 void DescribeSqlTemplateAsync(const Model::DescribeSqlTemplateRequest& request, const DescribeSqlTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeSqlTemplateOutcomeCallable DescribeSqlTemplateCallable(const Model::DescribeSqlTemplateRequest& request);
+
+                /**
+                 *查询表空间数据刷新任务列表及状态。
+                 * @param req DescribeTableSpaceDataRefreshTasksV2Request
+                 * @return DescribeTableSpaceDataRefreshTasksV2Outcome
+                 */
+                DescribeTableSpaceDataRefreshTasksV2Outcome DescribeTableSpaceDataRefreshTasksV2(const Model::DescribeTableSpaceDataRefreshTasksV2Request &request);
+                void DescribeTableSpaceDataRefreshTasksV2Async(const Model::DescribeTableSpaceDataRefreshTasksV2Request& request, const DescribeTableSpaceDataRefreshTasksV2AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTableSpaceDataRefreshTasksV2OutcomeCallable DescribeTableSpaceDataRefreshTasksV2Callable(const Model::DescribeTableSpaceDataRefreshTasksV2Request& request);
 
                 /**
                  *表空间数据查询（融合接口，多产品统一入口）。按入参 TableSchema + TableName（PG 系额外需 TableCatalog）定位单张表/集合，返回该表的空间使用明细。支持产品：mysql（云数据库 MySQL）、cynosdb（TDSQL-C MySQL 版）、mongodb（云数据库 MongoDB）、postgres（云数据库 PostgreSQL）、sqlserver（SQL Server）、dcdb（TDSQL MySQL 版）、tdsql（TDSQL）、mariadb（云数据库 MariaDB）。返回值按产品隔离：MySQL 系列返回 MysqlTableSpaceData；PostgreSQL 返回 PostgresTableSpaceData；MongoDB 返回 MongodbTableSpaceData（含集合明细列表 SpaceSchemas 和外层 Timestamp）；SQL Server 返回 SqlServerTableSpaceData。注意：只读实例（CDB RO / RO 组 / CynosDB RO / TDSQL-C 集群 RO）不支持空间分析，调用将直接报错。

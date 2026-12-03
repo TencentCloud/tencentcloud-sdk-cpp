@@ -41,7 +41,9 @@ CreateModelRequest::CreateModelRequest() :
     m_cMRPrivateNetworkTunnelIdHasBeenSet(false),
     m_healthCheckConfigsHasBeenSet(false),
     m_capabilityHasBeenSet(false),
-    m_endpointPathHasBeenSet(false)
+    m_endpointPathHasBeenSet(false),
+    m_connectionTypeHasBeenSet(false),
+    m_intranetSiteHasBeenSet(false)
 {
 }
 
@@ -238,6 +240,22 @@ string CreateModelRequest::ToJsonString() const
         string key = "EndpointPath";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_endpointPath.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_connectionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConnectionType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_connectionType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_intranetSiteHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IntranetSite";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_intranetSite.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -550,6 +568,38 @@ void CreateModelRequest::SetEndpointPath(const string& _endpointPath)
 bool CreateModelRequest::EndpointPathHasBeenSet() const
 {
     return m_endpointPathHasBeenSet;
+}
+
+string CreateModelRequest::GetConnectionType() const
+{
+    return m_connectionType;
+}
+
+void CreateModelRequest::SetConnectionType(const string& _connectionType)
+{
+    m_connectionType = _connectionType;
+    m_connectionTypeHasBeenSet = true;
+}
+
+bool CreateModelRequest::ConnectionTypeHasBeenSet() const
+{
+    return m_connectionTypeHasBeenSet;
+}
+
+string CreateModelRequest::GetIntranetSite() const
+{
+    return m_intranetSite;
+}
+
+void CreateModelRequest::SetIntranetSite(const string& _intranetSite)
+{
+    m_intranetSite = _intranetSite;
+    m_intranetSiteHasBeenSet = true;
+}
+
+bool CreateModelRequest::IntranetSiteHasBeenSet() const
+{
+    return m_intranetSiteHasBeenSet;
 }
 
 

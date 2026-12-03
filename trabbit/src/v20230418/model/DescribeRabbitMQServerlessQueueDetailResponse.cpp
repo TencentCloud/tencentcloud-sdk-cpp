@@ -53,7 +53,8 @@ DescribeRabbitMQServerlessQueueDetailResponse::DescribeRabbitMQServerlessQueueDe
     m_quorumInitialGroupSizeHasBeenSet(false),
     m_exclusiveHasBeenSet(false),
     m_policyHasBeenSet(false),
-    m_argumentsHasBeenSet(false)
+    m_argumentsHasBeenSet(false),
+    m_consumerTimeoutHasBeenSet(false)
 {
 }
 
@@ -391,6 +392,16 @@ CoreInternalOutcome DescribeRabbitMQServerlessQueueDetailResponse::Deserialize(c
         m_argumentsHasBeenSet = true;
     }
 
+    if (rsp.HasMember("ConsumerTimeout") && !rsp["ConsumerTimeout"].IsNull())
+    {
+        if (!rsp["ConsumerTimeout"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumerTimeout` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_consumerTimeout = rsp["ConsumerTimeout"].GetInt64();
+        m_consumerTimeoutHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -639,6 +650,14 @@ string DescribeRabbitMQServerlessQueueDetailResponse::ToJsonString() const
         string key = "Arguments";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_arguments.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_consumerTimeoutHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConsumerTimeout";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_consumerTimeout, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -951,6 +970,16 @@ string DescribeRabbitMQServerlessQueueDetailResponse::GetArguments() const
 bool DescribeRabbitMQServerlessQueueDetailResponse::ArgumentsHasBeenSet() const
 {
     return m_argumentsHasBeenSet;
+}
+
+int64_t DescribeRabbitMQServerlessQueueDetailResponse::GetConsumerTimeout() const
+{
+    return m_consumerTimeout;
+}
+
+bool DescribeRabbitMQServerlessQueueDetailResponse::ConsumerTimeoutHasBeenSet() const
+{
+    return m_consumerTimeoutHasBeenSet;
 }
 
 

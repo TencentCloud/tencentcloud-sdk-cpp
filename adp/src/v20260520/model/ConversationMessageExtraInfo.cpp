@@ -32,18 +32,20 @@ ConversationMessageExtraInfo::ConversationMessageExtraInfo() :
     m_traceIdHasBeenSet(false),
     m_canFeedbackHasBeenSet(false),
     m_canRateHasBeenSet(false),
+    m_commandExecutionInfoHasBeenSet(false),
     m_endTimeHasBeenSet(false),
     m_hasReadHasBeenSet(false),
     m_isModelGeneratedHasBeenSet(false),
+    m_isSubAgentHasBeenSet(false),
+    m_isTeammateHasBeenSet(false),
     m_reasonListHasBeenSet(false),
     m_replyMethodHasBeenSet(false),
     m_scoreHasBeenSet(false),
     m_subAgentRunIdHasBeenSet(false),
-    m_isSubAgentHasBeenSet(false),
     m_subAgentThreadIdHasBeenSet(false),
-    m_isTeammateHasBeenSet(false),
     m_teammateNameHasBeenSet(false),
-    m_workflowNodeNameHasBeenSet(false)
+    m_workflowNodeNameHasBeenSet(false),
+    m_toolDescriptionHasBeenSet(false)
 {
 }
 
@@ -162,6 +164,26 @@ CoreInternalOutcome ConversationMessageExtraInfo::Deserialize(const rapidjson::V
         m_canRateHasBeenSet = true;
     }
 
+    if (value.HasMember("CommandExecutionInfo") && !value["CommandExecutionInfo"].IsNull())
+    {
+        if (!value["CommandExecutionInfo"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ConversationMessageExtraInfo.CommandExecutionInfo` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["CommandExecutionInfo"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            CommandExecutionInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_commandExecutionInfo.push_back(item);
+        }
+        m_commandExecutionInfoHasBeenSet = true;
+    }
+
     if (value.HasMember("EndTime") && !value["EndTime"].IsNull())
     {
         if (!value["EndTime"].IsString())
@@ -190,6 +212,26 @@ CoreInternalOutcome ConversationMessageExtraInfo::Deserialize(const rapidjson::V
         }
         m_isModelGenerated = value["IsModelGenerated"].GetBool();
         m_isModelGeneratedHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsSubAgent") && !value["IsSubAgent"].IsNull())
+    {
+        if (!value["IsSubAgent"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConversationMessageExtraInfo.IsSubAgent` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isSubAgent = value["IsSubAgent"].GetBool();
+        m_isSubAgentHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsTeammate") && !value["IsTeammate"].IsNull())
+    {
+        if (!value["IsTeammate"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConversationMessageExtraInfo.IsTeammate` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isTeammate = value["IsTeammate"].GetBool();
+        m_isTeammateHasBeenSet = true;
     }
 
     if (value.HasMember("ReasonList") && !value["ReasonList"].IsNull())
@@ -235,16 +277,6 @@ CoreInternalOutcome ConversationMessageExtraInfo::Deserialize(const rapidjson::V
         m_subAgentRunIdHasBeenSet = true;
     }
 
-    if (value.HasMember("IsSubAgent") && !value["IsSubAgent"].IsNull())
-    {
-        if (!value["IsSubAgent"].IsBool())
-        {
-            return CoreInternalOutcome(Core::Error("response `ConversationMessageExtraInfo.IsSubAgent` IsBool=false incorrectly").SetRequestId(requestId));
-        }
-        m_isSubAgent = value["IsSubAgent"].GetBool();
-        m_isSubAgentHasBeenSet = true;
-    }
-
     if (value.HasMember("SubAgentThreadId") && !value["SubAgentThreadId"].IsNull())
     {
         if (!value["SubAgentThreadId"].IsString())
@@ -253,16 +285,6 @@ CoreInternalOutcome ConversationMessageExtraInfo::Deserialize(const rapidjson::V
         }
         m_subAgentThreadId = string(value["SubAgentThreadId"].GetString());
         m_subAgentThreadIdHasBeenSet = true;
-    }
-
-    if (value.HasMember("IsTeammate") && !value["IsTeammate"].IsNull())
-    {
-        if (!value["IsTeammate"].IsBool())
-        {
-            return CoreInternalOutcome(Core::Error("response `ConversationMessageExtraInfo.IsTeammate` IsBool=false incorrectly").SetRequestId(requestId));
-        }
-        m_isTeammate = value["IsTeammate"].GetBool();
-        m_isTeammateHasBeenSet = true;
     }
 
     if (value.HasMember("TeammateName") && !value["TeammateName"].IsNull())
@@ -283,6 +305,16 @@ CoreInternalOutcome ConversationMessageExtraInfo::Deserialize(const rapidjson::V
         }
         m_workflowNodeName = string(value["WorkflowNodeName"].GetString());
         m_workflowNodeNameHasBeenSet = true;
+    }
+
+    if (value.HasMember("ToolDescription") && !value["ToolDescription"].IsNull())
+    {
+        if (!value["ToolDescription"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConversationMessageExtraInfo.ToolDescription` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_toolDescription = string(value["ToolDescription"].GetString());
+        m_toolDescriptionHasBeenSet = true;
     }
 
 
@@ -380,6 +412,21 @@ void ConversationMessageExtraInfo::ToJsonObject(rapidjson::Value &value, rapidjs
         value.AddMember(iKey, m_canRate, allocator);
     }
 
+    if (m_commandExecutionInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CommandExecutionInfo";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_commandExecutionInfo.begin(); itr != m_commandExecutionInfo.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
     if (m_endTimeHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -402,6 +449,22 @@ void ConversationMessageExtraInfo::ToJsonObject(rapidjson::Value &value, rapidjs
         string key = "IsModelGenerated";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_isModelGenerated, allocator);
+    }
+
+    if (m_isSubAgentHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsSubAgent";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isSubAgent, allocator);
+    }
+
+    if (m_isTeammateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsTeammate";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isTeammate, allocator);
     }
 
     if (m_reasonListHasBeenSet)
@@ -441,28 +504,12 @@ void ConversationMessageExtraInfo::ToJsonObject(rapidjson::Value &value, rapidjs
         value.AddMember(iKey, rapidjson::Value(m_subAgentRunId.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_isSubAgentHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "IsSubAgent";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, m_isSubAgent, allocator);
-    }
-
     if (m_subAgentThreadIdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "SubAgentThreadId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_subAgentThreadId.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_isTeammateHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "IsTeammate";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, m_isTeammate, allocator);
     }
 
     if (m_teammateNameHasBeenSet)
@@ -479,6 +526,14 @@ void ConversationMessageExtraInfo::ToJsonObject(rapidjson::Value &value, rapidjs
         string key = "WorkflowNodeName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_workflowNodeName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_toolDescriptionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ToolDescription";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_toolDescription.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -660,6 +715,22 @@ bool ConversationMessageExtraInfo::CanRateHasBeenSet() const
     return m_canRateHasBeenSet;
 }
 
+vector<CommandExecutionInfo> ConversationMessageExtraInfo::GetCommandExecutionInfo() const
+{
+    return m_commandExecutionInfo;
+}
+
+void ConversationMessageExtraInfo::SetCommandExecutionInfo(const vector<CommandExecutionInfo>& _commandExecutionInfo)
+{
+    m_commandExecutionInfo = _commandExecutionInfo;
+    m_commandExecutionInfoHasBeenSet = true;
+}
+
+bool ConversationMessageExtraInfo::CommandExecutionInfoHasBeenSet() const
+{
+    return m_commandExecutionInfoHasBeenSet;
+}
+
 string ConversationMessageExtraInfo::GetEndTime() const
 {
     return m_endTime;
@@ -706,6 +777,38 @@ void ConversationMessageExtraInfo::SetIsModelGenerated(const bool& _isModelGener
 bool ConversationMessageExtraInfo::IsModelGeneratedHasBeenSet() const
 {
     return m_isModelGeneratedHasBeenSet;
+}
+
+bool ConversationMessageExtraInfo::GetIsSubAgent() const
+{
+    return m_isSubAgent;
+}
+
+void ConversationMessageExtraInfo::SetIsSubAgent(const bool& _isSubAgent)
+{
+    m_isSubAgent = _isSubAgent;
+    m_isSubAgentHasBeenSet = true;
+}
+
+bool ConversationMessageExtraInfo::IsSubAgentHasBeenSet() const
+{
+    return m_isSubAgentHasBeenSet;
+}
+
+bool ConversationMessageExtraInfo::GetIsTeammate() const
+{
+    return m_isTeammate;
+}
+
+void ConversationMessageExtraInfo::SetIsTeammate(const bool& _isTeammate)
+{
+    m_isTeammate = _isTeammate;
+    m_isTeammateHasBeenSet = true;
+}
+
+bool ConversationMessageExtraInfo::IsTeammateHasBeenSet() const
+{
+    return m_isTeammateHasBeenSet;
 }
 
 vector<string> ConversationMessageExtraInfo::GetReasonList() const
@@ -772,22 +875,6 @@ bool ConversationMessageExtraInfo::SubAgentRunIdHasBeenSet() const
     return m_subAgentRunIdHasBeenSet;
 }
 
-bool ConversationMessageExtraInfo::GetIsSubAgent() const
-{
-    return m_isSubAgent;
-}
-
-void ConversationMessageExtraInfo::SetIsSubAgent(const bool& _isSubAgent)
-{
-    m_isSubAgent = _isSubAgent;
-    m_isSubAgentHasBeenSet = true;
-}
-
-bool ConversationMessageExtraInfo::IsSubAgentHasBeenSet() const
-{
-    return m_isSubAgentHasBeenSet;
-}
-
 string ConversationMessageExtraInfo::GetSubAgentThreadId() const
 {
     return m_subAgentThreadId;
@@ -802,22 +889,6 @@ void ConversationMessageExtraInfo::SetSubAgentThreadId(const string& _subAgentTh
 bool ConversationMessageExtraInfo::SubAgentThreadIdHasBeenSet() const
 {
     return m_subAgentThreadIdHasBeenSet;
-}
-
-bool ConversationMessageExtraInfo::GetIsTeammate() const
-{
-    return m_isTeammate;
-}
-
-void ConversationMessageExtraInfo::SetIsTeammate(const bool& _isTeammate)
-{
-    m_isTeammate = _isTeammate;
-    m_isTeammateHasBeenSet = true;
-}
-
-bool ConversationMessageExtraInfo::IsTeammateHasBeenSet() const
-{
-    return m_isTeammateHasBeenSet;
 }
 
 string ConversationMessageExtraInfo::GetTeammateName() const
@@ -850,5 +921,21 @@ void ConversationMessageExtraInfo::SetWorkflowNodeName(const string& _workflowNo
 bool ConversationMessageExtraInfo::WorkflowNodeNameHasBeenSet() const
 {
     return m_workflowNodeNameHasBeenSet;
+}
+
+string ConversationMessageExtraInfo::GetToolDescription() const
+{
+    return m_toolDescription;
+}
+
+void ConversationMessageExtraInfo::SetToolDescription(const string& _toolDescription)
+{
+    m_toolDescription = _toolDescription;
+    m_toolDescriptionHasBeenSet = true;
+}
+
+bool ConversationMessageExtraInfo::ToolDescriptionHasBeenSet() const
+{
+    return m_toolDescriptionHasBeenSet;
 }
 

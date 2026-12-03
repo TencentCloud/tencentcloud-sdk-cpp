@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>是否启用</p>
-                     * @return Enabled <p>是否启用</p>
+                     * 获取是否启用
+                     * @return Enabled 是否启用
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置<p>是否启用</p>
-                     * @param _enabled <p>是否启用</p>
+                     * 设置是否启用
+                     * @param _enabled 是否启用
                      * 
                      */
                     void SetEnabled(const bool& _enabled);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EnabledHasBeenSet() const;
 
                     /**
-                     * 获取<p>模型名称</p>
-                     * @return ModelName <p>模型名称</p>
+                     * 获取模型名称
+                     * @return ModelName 模型名称
                      * 
                      */
                     std::string GetModelName() const;
 
                     /**
-                     * 设置<p>模型名称</p>
-                     * @param _modelName <p>模型名称</p>
+                     * 设置模型名称
+                     * @param _modelName 模型名称
                      * 
                      */
                     void SetModelName(const std::string& _modelName);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>是否启用</p>
+                     * 是否启用
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;
 
                     /**
-                     * <p>模型名称</p>
+                     * 模型名称
                      */
                     std::string m_modelName;
                     bool m_modelNameHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取项目信息数组
-                     * @return Projects 项目信息数组
+                     * 获取<p>项目信息数组</p>
+                     * @return Projects <p>项目信息数组</p>
                      * 
                      */
                     std::vector<ProjectInfo> GetProjects() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ProjectsHasBeenSet() const;
 
                     /**
-                     * 获取项目总数
-                     * @return Total 项目总数
+                     * 获取<p>项目总数</p>
+                     * @return Total <p>项目总数</p>
                      * 
                      */
                     int64_t GetTotal() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool TotalHasBeenSet() const;
 
                     /**
-                     * 获取本次返回的项目数
-                     * @return Num 本次返回的项目数
+                     * 获取<p>本次返回的项目数</p>
+                     * @return Num <p>本次返回的项目数</p>
                      * 
                      */
                     int64_t GetNum() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 项目信息数组
+                     * <p>项目信息数组</p>
                      */
                     std::vector<ProjectInfo> m_projects;
                     bool m_projectsHasBeenSet;
 
                     /**
-                     * 项目总数
+                     * <p>项目总数</p>
                      */
                     int64_t m_total;
                     bool m_totalHasBeenSet;
 
                     /**
-                     * 本次返回的项目数
+                     * <p>本次返回的项目数</p>
                      */
                     int64_t m_num;
                     bool m_numHasBeenSet;

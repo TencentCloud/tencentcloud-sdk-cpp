@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
-                     * @return OnlyRetrievalSelectedLabel <p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
+                     * 获取是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
+                     * @return OnlyRetrievalSelectedLabel 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
                      * 
                      */
                     bool GetOnlyRetrievalSelectedLabel() const;
 
                     /**
-                     * 设置<p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
-                     * @param _onlyRetrievalSelectedLabel <p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
+                     * 设置是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
+                     * @param _onlyRetrievalSelectedLabel 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
                      * 
                      */
                     void SetOnlyRetrievalSelectedLabel(const bool& _onlyRetrievalSelectedLabel);
@@ -69,18 +69,18 @@ namespace TencentCloud
                     bool OnlyRetrievalSelectedLabelHasBeenSet() const;
 
                     /**
-                     * 获取<p>检索过滤</p>
+                     * 获取检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SearchFilter <p>检索过滤</p>
+                     * @return SearchFilter 检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     SearchFilter GetSearchFilter() const;
 
                     /**
-                     * 设置<p>检索过滤</p>
+                     * 设置检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _searchFilter <p>检索过滤</p>
+                     * @param _searchFilter 检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -96,13 +96,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
+                     * 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
                      */
                     bool m_onlyRetrievalSelectedLabel;
                     bool m_onlyRetrievalSelectedLabelHasBeenSet;
 
                     /**
-                     * <p>检索过滤</p>
+                     * 检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     SearchFilter m_searchFilter;

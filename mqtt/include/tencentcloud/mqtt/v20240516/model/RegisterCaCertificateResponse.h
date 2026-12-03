@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ca 证书的序列号</p>
-                     * @return CaSn <p>ca 证书的序列号</p>
+                     * 获取<p>CA证书的ID号</p>
+                     * @return CaSn <p>CA证书的ID号</p>
                      * 
                      */
                     std::string GetCaSn() const;
@@ -80,7 +80,7 @@ namespace TencentCloud
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * <p>ca 证书的序列号</p>
+                     * <p>CA证书的ID号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;

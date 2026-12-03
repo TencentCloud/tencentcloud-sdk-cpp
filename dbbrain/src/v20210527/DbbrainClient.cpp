@@ -990,6 +990,56 @@ DbbrainClient::CreateSqlFilterOutcomeCallable DbbrainClient::CreateSqlFilterCall
     return prom->get_future();
 }
 
+DbbrainClient::CreateTableSpaceDataRefreshTaskV2Outcome DbbrainClient::CreateTableSpaceDataRefreshTaskV2(const CreateTableSpaceDataRefreshTaskV2Request &request)
+{
+    auto outcome = MakeRequest(request, "CreateTableSpaceDataRefreshTaskV2");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateTableSpaceDataRefreshTaskV2Response rsp = CreateTableSpaceDataRefreshTaskV2Response();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateTableSpaceDataRefreshTaskV2Outcome(rsp);
+        else
+            return CreateTableSpaceDataRefreshTaskV2Outcome(o.GetError());
+    }
+    else
+    {
+        return CreateTableSpaceDataRefreshTaskV2Outcome(outcome.GetError());
+    }
+}
+
+void DbbrainClient::CreateTableSpaceDataRefreshTaskV2Async(const CreateTableSpaceDataRefreshTaskV2Request& request, const CreateTableSpaceDataRefreshTaskV2AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateTableSpaceDataRefreshTaskV2Request&;
+    using Resp = CreateTableSpaceDataRefreshTaskV2Response;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateTableSpaceDataRefreshTaskV2", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DbbrainClient::CreateTableSpaceDataRefreshTaskV2OutcomeCallable DbbrainClient::CreateTableSpaceDataRefreshTaskV2Callable(const CreateTableSpaceDataRefreshTaskV2Request &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateTableSpaceDataRefreshTaskV2Outcome>>();
+    CreateTableSpaceDataRefreshTaskV2Async(
+    request,
+    [prom](
+        const DbbrainClient*,
+        const CreateTableSpaceDataRefreshTaskV2Request&,
+        CreateTableSpaceDataRefreshTaskV2Outcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DbbrainClient::CreateUserAutonomyProfileOutcome DbbrainClient::CreateUserAutonomyProfile(const CreateUserAutonomyProfileRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateUserAutonomyProfile");
@@ -4182,6 +4232,56 @@ DbbrainClient::DescribeSqlTemplateOutcomeCallable DbbrainClient::DescribeSqlTemp
         const DbbrainClient*,
         const DescribeSqlTemplateRequest&,
         DescribeSqlTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DbbrainClient::DescribeTableSpaceDataRefreshTasksV2Outcome DbbrainClient::DescribeTableSpaceDataRefreshTasksV2(const DescribeTableSpaceDataRefreshTasksV2Request &request)
+{
+    auto outcome = MakeRequest(request, "DescribeTableSpaceDataRefreshTasksV2");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeTableSpaceDataRefreshTasksV2Response rsp = DescribeTableSpaceDataRefreshTasksV2Response();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeTableSpaceDataRefreshTasksV2Outcome(rsp);
+        else
+            return DescribeTableSpaceDataRefreshTasksV2Outcome(o.GetError());
+    }
+    else
+    {
+        return DescribeTableSpaceDataRefreshTasksV2Outcome(outcome.GetError());
+    }
+}
+
+void DbbrainClient::DescribeTableSpaceDataRefreshTasksV2Async(const DescribeTableSpaceDataRefreshTasksV2Request& request, const DescribeTableSpaceDataRefreshTasksV2AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeTableSpaceDataRefreshTasksV2Request&;
+    using Resp = DescribeTableSpaceDataRefreshTasksV2Response;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeTableSpaceDataRefreshTasksV2", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DbbrainClient::DescribeTableSpaceDataRefreshTasksV2OutcomeCallable DbbrainClient::DescribeTableSpaceDataRefreshTasksV2Callable(const DescribeTableSpaceDataRefreshTasksV2Request &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeTableSpaceDataRefreshTasksV2Outcome>>();
+    DescribeTableSpaceDataRefreshTasksV2Async(
+    request,
+    [prom](
+        const DbbrainClient*,
+        const DescribeTableSpaceDataRefreshTasksV2Request&,
+        DescribeTableSpaceDataRefreshTasksV2Outcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

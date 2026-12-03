@@ -47,7 +47,8 @@ CCN::CCN() :
     m_mrtbPolicyValueFlagHasBeenSet(false),
     m_routeTablePolicyValueCommunityFlagHasBeenSet(false),
     m_policyBasedRoutingFlagHasBeenSet(false),
-    m_serviceLevelModeHasBeenSet(false)
+    m_serviceLevelModeHasBeenSet(false),
+    m_postpaidBillingStatusHasBeenSet(false)
 {
 }
 
@@ -336,6 +337,16 @@ CoreInternalOutcome CCN::Deserialize(const rapidjson::Value &value)
         m_serviceLevelModeHasBeenSet = true;
     }
 
+    if (value.HasMember("PostpaidBillingStatus") && !value["PostpaidBillingStatus"].IsNull())
+    {
+        if (!value["PostpaidBillingStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CCN.PostpaidBillingStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_postpaidBillingStatus = string(value["PostpaidBillingStatus"].GetString());
+        m_postpaidBillingStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -564,6 +575,14 @@ void CCN::ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorTy
         string key = "ServiceLevelMode";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_serviceLevelMode, allocator);
+    }
+
+    if (m_postpaidBillingStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PostpaidBillingStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_postpaidBillingStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -999,5 +1018,21 @@ void CCN::SetServiceLevelMode(const uint64_t& _serviceLevelMode)
 bool CCN::ServiceLevelModeHasBeenSet() const
 {
     return m_serviceLevelModeHasBeenSet;
+}
+
+string CCN::GetPostpaidBillingStatus() const
+{
+    return m_postpaidBillingStatus;
+}
+
+void CCN::SetPostpaidBillingStatus(const string& _postpaidBillingStatus)
+{
+    m_postpaidBillingStatus = _postpaidBillingStatus;
+    m_postpaidBillingStatusHasBeenSet = true;
+}
+
+bool CCN::PostpaidBillingStatusHasBeenSet() const
+{
+    return m_postpaidBillingStatusHasBeenSet;
 }
 

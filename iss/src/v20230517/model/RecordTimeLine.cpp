@@ -23,7 +23,8 @@ using namespace std;
 RecordTimeLine::RecordTimeLine() :
     m_beginHasBeenSet(false),
     m_endHasBeenSet(false),
-    m_hlsUrlHasBeenSet(false)
+    m_hlsUrlHasBeenSet(false),
+    m_flvUrlHasBeenSet(false)
 {
 }
 
@@ -62,6 +63,16 @@ CoreInternalOutcome RecordTimeLine::Deserialize(const rapidjson::Value &value)
         m_hlsUrlHasBeenSet = true;
     }
 
+    if (value.HasMember("FlvUrl") && !value["FlvUrl"].IsNull())
+    {
+        if (!value["FlvUrl"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RecordTimeLine.FlvUrl` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_flvUrl = string(value["FlvUrl"].GetString());
+        m_flvUrlHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -91,6 +102,14 @@ void RecordTimeLine::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "HlsUrl";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_hlsUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_flvUrlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FlvUrl";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_flvUrl.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -142,5 +161,21 @@ void RecordTimeLine::SetHlsUrl(const string& _hlsUrl)
 bool RecordTimeLine::HlsUrlHasBeenSet() const
 {
     return m_hlsUrlHasBeenSet;
+}
+
+string RecordTimeLine::GetFlvUrl() const
+{
+    return m_flvUrl;
+}
+
+void RecordTimeLine::SetFlvUrl(const string& _flvUrl)
+{
+    m_flvUrl = _flvUrl;
+    m_flvUrlHasBeenSet = true;
+}
+
+bool RecordTimeLine::FlvUrlHasBeenSet() const
+{
+    return m_flvUrlHasBeenSet;
 }
 

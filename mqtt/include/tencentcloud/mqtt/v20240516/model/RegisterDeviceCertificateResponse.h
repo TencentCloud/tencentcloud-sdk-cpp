@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
-                     * @return InstanceId 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+                     * 获取<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+                     * @return InstanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
                      * 
                      */
                     std::string GetInstanceId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取关联的CA证书SN
-                     * @return CaSn 关联的CA证书SN
+                     * 获取<p>关联的CA证书ID号</p>
+                     * @return CaSn <p>关联的CA证书ID号</p>
                      * 
                      */
                     std::string GetCaSn() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool CaSnHasBeenSet() const;
 
                     /**
-                     * 获取设备证书的SN
-                     * @return DeviceCertificateSn 设备证书的SN
+                     * 获取<p>设备证书的ID号</p>
+                     * @return DeviceCertificateSn <p>设备证书的ID号</p>
                      * 
                      */
                     std::string GetDeviceCertificateSn() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+                     * <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 关联的CA证书SN
+                     * <p>关联的CA证书ID号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;
 
                     /**
-                     * 设备证书的SN
+                     * <p>设备证书的ID号</p>
                      */
                     std::string m_deviceCertificateSn;
                     bool m_deviceCertificateSnHasBeenSet;

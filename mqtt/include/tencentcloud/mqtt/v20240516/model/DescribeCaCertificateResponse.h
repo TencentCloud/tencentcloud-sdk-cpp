@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取创建时间，毫秒级时间戳 。
-                     * @return CreatedTime 创建时间，毫秒级时间戳 。
+                     * 获取<p>创建时间，毫秒级时间戳 。</p>
+                     * @return CreatedTime <p>创建时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetCreatedTime() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次更新时间，毫秒级时间戳 。
-                     * @return UpdateTime 上次更新时间，毫秒级时间戳 。
+                     * 获取<p>上次更新时间，毫秒级时间戳 。</p>
+                     * @return UpdateTime <p>上次更新时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetUpdateTime() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取失效日期，毫秒级时间戳 。
-                     * @return NotAfterTime 失效日期，毫秒级时间戳 。
+                     * 获取<p>失效日期，毫秒级时间戳 。</p>
+                     * @return NotAfterTime <p>失效日期，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetNotAfterTime() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool NotAfterTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次激活时间，毫秒级时间戳 。
-                     * @return LastActivationTime 上次激活时间，毫秒级时间戳 。
+                     * 获取<p>上次激活时间，毫秒级时间戳 。</p>
+                     * @return LastActivationTime <p>上次激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetLastActivationTime() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool LastActivationTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次吊销时间，毫秒级时间戳 。
-                     * @return LastInactivationTime 上次吊销时间，毫秒级时间戳 。
+                     * 获取<p>上次吊销时间，毫秒级时间戳 。</p>
+                     * @return LastInactivationTime <p>上次吊销时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetLastInactivationTime() const;
@@ -114,14 +114,8 @@ namespace TencentCloud
                     bool LastInactivationTimeHasBeenSet() const;
 
                     /**
-                     * 获取CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
-                     * @return Status CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
+                     * 获取<p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
+                     * @return Status <p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -134,8 +128,8 @@ INACTIVE：未激活
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取证书序列号
-                     * @return CaSn 证书序列号
+                     * 获取<p>CA证书ID号</p>
+                     * @return CaSn <p>CA证书ID号</p>
                      * 
                      */
                     std::string GetCaSn() const;
@@ -148,8 +142,8 @@ INACTIVE：未激活
                     bool CaSnHasBeenSet() const;
 
                     /**
-                     * 获取证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
-                     * @return CaCn 证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
+                     * 获取<p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
+                     * @return CaCn <p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
                      * 
                      */
                     std::string GetCaCn() const;
@@ -162,8 +156,8 @@ INACTIVE：未激活
                     bool CaCnHasBeenSet() const;
 
                     /**
-                     * 获取证书内容
-                     * @return CaCertificate 证书内容
+                     * 获取<p>证书内容</p>
+                     * @return CaCertificate <p>证书内容</p>
                      * 
                      */
                     std::string GetCaCertificate() const;
@@ -176,8 +170,8 @@ INACTIVE：未激活
                     bool CaCertificateHasBeenSet() const;
 
                     /**
-                     * 获取证书格式，当仅支持PEM格式
-                     * @return Format 证书格式，当仅支持PEM格式
+                     * 获取<p>证书格式，当仅支持PEM格式</p>
+                     * @return Format <p>证书格式，当仅支持PEM格式</p>
                      * 
                      */
                     std::string GetFormat() const;
@@ -190,8 +184,8 @@ INACTIVE：未激活
                     bool FormatHasBeenSet() const;
 
                     /**
-                     * 获取Ca证书颁发者CN
-                     * @return CaIssuerCn Ca证书颁发者CN
+                     * 获取<p>Ca证书颁发者CN</p>
+                     * @return CaIssuerCn <p>Ca证书颁发者CN</p>
                      * 
                      */
                     std::string GetCaIssuerCn() const;
@@ -204,8 +198,8 @@ INACTIVE：未激活
                     bool CaIssuerCnHasBeenSet() const;
 
                     /**
-                     * 获取生效开始时间，毫秒级时间戳 。
-                     * @return NotBeforeTime 生效开始时间，毫秒级时间戳 。
+                     * 获取<p>生效开始时间，毫秒级时间戳 。</p>
+                     * @return NotBeforeTime <p>生效开始时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetNotBeforeTime() const;
@@ -220,76 +214,73 @@ INACTIVE：未激活
                 private:
 
                     /**
-                     * 创建时间，毫秒级时间戳 。
+                     * <p>创建时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 上次更新时间，毫秒级时间戳 。
+                     * <p>上次更新时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * 失效日期，毫秒级时间戳 。
+                     * <p>失效日期，毫秒级时间戳 。</p>
                      */
                     int64_t m_notAfterTime;
                     bool m_notAfterTimeHasBeenSet;
 
                     /**
-                     * 上次激活时间，毫秒级时间戳 。
+                     * <p>上次激活时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_lastActivationTime;
                     bool m_lastActivationTimeHasBeenSet;
 
                     /**
-                     * 上次吊销时间，毫秒级时间戳 。
+                     * <p>上次吊销时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_lastInactivationTime;
                     bool m_lastInactivationTimeHasBeenSet;
 
                     /**
-                     * CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
+                     * <p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 证书序列号
+                     * <p>CA证书ID号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;
 
                     /**
-                     * 证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
+                     * <p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
                      */
                     std::string m_caCn;
                     bool m_caCnHasBeenSet;
 
                     /**
-                     * 证书内容
+                     * <p>证书内容</p>
                      */
                     std::string m_caCertificate;
                     bool m_caCertificateHasBeenSet;
 
                     /**
-                     * 证书格式，当仅支持PEM格式
+                     * <p>证书格式，当仅支持PEM格式</p>
                      */
                     std::string m_format;
                     bool m_formatHasBeenSet;
 
                     /**
-                     * Ca证书颁发者CN
+                     * <p>Ca证书颁发者CN</p>
                      */
                     std::string m_caIssuerCn;
                     bool m_caIssuerCnHasBeenSet;
 
                     /**
-                     * 生效开始时间，毫秒级时间戳 。
+                     * <p>生效开始时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_notBeforeTime;
                     bool m_notBeforeTimeHasBeenSet;

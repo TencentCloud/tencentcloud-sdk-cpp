@@ -1490,6 +1490,56 @@ KeewidbClient::DestroyPrepaidInstanceOutcomeCallable KeewidbClient::DestroyPrepa
     return prom->get_future();
 }
 
+KeewidbClient::DisableReplicaReadonlyOutcome KeewidbClient::DisableReplicaReadonly(const DisableReplicaReadonlyRequest &request)
+{
+    auto outcome = MakeRequest(request, "DisableReplicaReadonly");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DisableReplicaReadonlyResponse rsp = DisableReplicaReadonlyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DisableReplicaReadonlyOutcome(rsp);
+        else
+            return DisableReplicaReadonlyOutcome(o.GetError());
+    }
+    else
+    {
+        return DisableReplicaReadonlyOutcome(outcome.GetError());
+    }
+}
+
+void KeewidbClient::DisableReplicaReadonlyAsync(const DisableReplicaReadonlyRequest& request, const DisableReplicaReadonlyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DisableReplicaReadonlyRequest&;
+    using Resp = DisableReplicaReadonlyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DisableReplicaReadonly", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+KeewidbClient::DisableReplicaReadonlyOutcomeCallable KeewidbClient::DisableReplicaReadonlyCallable(const DisableReplicaReadonlyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DisableReplicaReadonlyOutcome>>();
+    DisableReplicaReadonlyAsync(
+    request,
+    [prom](
+        const KeewidbClient*,
+        const DisableReplicaReadonlyRequest&,
+        DisableReplicaReadonlyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 KeewidbClient::DisassociateSecurityGroupsOutcome KeewidbClient::DisassociateSecurityGroups(const DisassociateSecurityGroupsRequest &request)
 {
     auto outcome = MakeRequest(request, "DisassociateSecurityGroups");
@@ -1532,6 +1582,56 @@ KeewidbClient::DisassociateSecurityGroupsOutcomeCallable KeewidbClient::Disassoc
         const KeewidbClient*,
         const DisassociateSecurityGroupsRequest&,
         DisassociateSecurityGroupsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+KeewidbClient::EnableReplicaReadonlyOutcome KeewidbClient::EnableReplicaReadonly(const EnableReplicaReadonlyRequest &request)
+{
+    auto outcome = MakeRequest(request, "EnableReplicaReadonly");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        EnableReplicaReadonlyResponse rsp = EnableReplicaReadonlyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return EnableReplicaReadonlyOutcome(rsp);
+        else
+            return EnableReplicaReadonlyOutcome(o.GetError());
+    }
+    else
+    {
+        return EnableReplicaReadonlyOutcome(outcome.GetError());
+    }
+}
+
+void KeewidbClient::EnableReplicaReadonlyAsync(const EnableReplicaReadonlyRequest& request, const EnableReplicaReadonlyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const EnableReplicaReadonlyRequest&;
+    using Resp = EnableReplicaReadonlyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "EnableReplicaReadonly", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+KeewidbClient::EnableReplicaReadonlyOutcomeCallable KeewidbClient::EnableReplicaReadonlyCallable(const EnableReplicaReadonlyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<EnableReplicaReadonlyOutcome>>();
+    EnableReplicaReadonlyAsync(
+    request,
+    [prom](
+        const KeewidbClient*,
+        const EnableReplicaReadonlyRequest&,
+        EnableReplicaReadonlyOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

@@ -790,6 +790,56 @@ IssClient::CallISAPIOutcomeCallable IssClient::CallISAPICallable(const CallISAPI
     return prom->get_future();
 }
 
+IssClient::ControlCloudRecordOutcome IssClient::ControlCloudRecord(const ControlCloudRecordRequest &request)
+{
+    auto outcome = MakeRequest(request, "ControlCloudRecord");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ControlCloudRecordResponse rsp = ControlCloudRecordResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ControlCloudRecordOutcome(rsp);
+        else
+            return ControlCloudRecordOutcome(o.GetError());
+    }
+    else
+    {
+        return ControlCloudRecordOutcome(outcome.GetError());
+    }
+}
+
+void IssClient::ControlCloudRecordAsync(const ControlCloudRecordRequest& request, const ControlCloudRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ControlCloudRecordRequest&;
+    using Resp = ControlCloudRecordResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ControlCloudRecord", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+IssClient::ControlCloudRecordOutcomeCallable IssClient::ControlCloudRecordCallable(const ControlCloudRecordRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ControlCloudRecordOutcome>>();
+    ControlCloudRecordAsync(
+    request,
+    [prom](
+        const IssClient*,
+        const ControlCloudRecordRequest&,
+        ControlCloudRecordOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 IssClient::ControlDevicePTZOutcome IssClient::ControlDevicePTZ(const ControlDevicePTZRequest &request)
 {
     auto outcome = MakeRequest(request, "ControlDevicePTZ");

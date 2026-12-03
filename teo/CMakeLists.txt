@@ -955,6 +955,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DescribeAccelerationDomainsRequest.h
   include/tencentcloud/teo/v20220901/model/CreateDnsRecordResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeTimingL4DataRequest.h
+  include/tencentcloud/teo/v20220901/model/URLNormalizationParameters.h
   include/tencentcloud/teo/v20220901/model/DescribeTimingL4DataResponse.h
   include/tencentcloud/teo/v20220901/model/CNAMEDetail.h
   include/tencentcloud/teo/v20220901/model/OriginAuthenticationParameters.h
@@ -1900,6 +1901,7 @@ set(teo_src
   src/v20220901/model/DescribeAccelerationDomainsRequest.cpp
   src/v20220901/model/CreateDnsRecordResponse.cpp
   src/v20220901/model/DescribeTimingL4DataRequest.cpp
+  src/v20220901/model/URLNormalizationParameters.cpp
   src/v20220901/model/DescribeTimingL4DataResponse.cpp
   src/v20220901/model/CNAMEDetail.cpp
   src/v20220901/model/OriginAuthenticationParameters.cpp

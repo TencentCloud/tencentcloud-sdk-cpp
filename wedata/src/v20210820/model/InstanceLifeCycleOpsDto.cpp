@@ -38,7 +38,10 @@ InstanceLifeCycleOpsDto::InstanceLifeCycleOpsDto() :
     m_instanceRunTypeHasBeenSet(false),
     m_totalLifeRoundHasBeenSet(false),
     m_taskTypeHasBeenSet(false),
-    m_resourceGroupHasBeenSet(false)
+    m_resourceGroupHasBeenSet(false),
+    m_serverlessResourceSpecHasBeenSet(false),
+    m_serverlessImageIdHasBeenSet(false),
+    m_serverlessImageNameHasBeenSet(false)
 {
 }
 
@@ -251,6 +254,36 @@ CoreInternalOutcome InstanceLifeCycleOpsDto::Deserialize(const rapidjson::Value 
         m_resourceGroupHasBeenSet = true;
     }
 
+    if (value.HasMember("ServerlessResourceSpec") && !value["ServerlessResourceSpec"].IsNull())
+    {
+        if (!value["ServerlessResourceSpec"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLifeCycleOpsDto.ServerlessResourceSpec` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_serverlessResourceSpec = string(value["ServerlessResourceSpec"].GetString());
+        m_serverlessResourceSpecHasBeenSet = true;
+    }
+
+    if (value.HasMember("ServerlessImageId") && !value["ServerlessImageId"].IsNull())
+    {
+        if (!value["ServerlessImageId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLifeCycleOpsDto.ServerlessImageId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_serverlessImageId = string(value["ServerlessImageId"].GetString());
+        m_serverlessImageIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("ServerlessImageName") && !value["ServerlessImageName"].IsNull())
+    {
+        if (!value["ServerlessImageName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLifeCycleOpsDto.ServerlessImageName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_serverlessImageName = string(value["ServerlessImageName"].GetString());
+        m_serverlessImageNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -409,6 +442,30 @@ void InstanceLifeCycleOpsDto::ToJsonObject(rapidjson::Value &value, rapidjson::D
         string key = "ResourceGroup";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_resourceGroup.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_serverlessResourceSpecHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServerlessResourceSpec";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_serverlessResourceSpec.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_serverlessImageIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServerlessImageId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_serverlessImageId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_serverlessImageNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServerlessImageName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_serverlessImageName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -700,5 +757,53 @@ void InstanceLifeCycleOpsDto::SetResourceGroup(const string& _resourceGroup)
 bool InstanceLifeCycleOpsDto::ResourceGroupHasBeenSet() const
 {
     return m_resourceGroupHasBeenSet;
+}
+
+string InstanceLifeCycleOpsDto::GetServerlessResourceSpec() const
+{
+    return m_serverlessResourceSpec;
+}
+
+void InstanceLifeCycleOpsDto::SetServerlessResourceSpec(const string& _serverlessResourceSpec)
+{
+    m_serverlessResourceSpec = _serverlessResourceSpec;
+    m_serverlessResourceSpecHasBeenSet = true;
+}
+
+bool InstanceLifeCycleOpsDto::ServerlessResourceSpecHasBeenSet() const
+{
+    return m_serverlessResourceSpecHasBeenSet;
+}
+
+string InstanceLifeCycleOpsDto::GetServerlessImageId() const
+{
+    return m_serverlessImageId;
+}
+
+void InstanceLifeCycleOpsDto::SetServerlessImageId(const string& _serverlessImageId)
+{
+    m_serverlessImageId = _serverlessImageId;
+    m_serverlessImageIdHasBeenSet = true;
+}
+
+bool InstanceLifeCycleOpsDto::ServerlessImageIdHasBeenSet() const
+{
+    return m_serverlessImageIdHasBeenSet;
+}
+
+string InstanceLifeCycleOpsDto::GetServerlessImageName() const
+{
+    return m_serverlessImageName;
+}
+
+void InstanceLifeCycleOpsDto::SetServerlessImageName(const string& _serverlessImageName)
+{
+    m_serverlessImageName = _serverlessImageName;
+    m_serverlessImageNameHasBeenSet = true;
+}
+
+bool InstanceLifeCycleOpsDto::ServerlessImageNameHasBeenSet() const
+{
+    return m_serverlessImageNameHasBeenSet;
 }
 

@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/adp/v20260520/model/ParamValueConfig.h>
 
 
 namespace TencentCloud
@@ -237,6 +238,31 @@ namespace TencentCloud
                      */
                     bool TypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DefaultValueConfig <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ParamValueConfig GetDefaultValueConfig() const;
+
+                    /**
+                     * 设置<p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _defaultValueConfig <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetDefaultValueConfig(const ParamValueConfig& _defaultValueConfig);
+
+                    /**
+                     * 判断参数 DefaultValueConfig 是否已赋值
+                     * @return DefaultValueConfig 是否已赋值
+                     * 
+                     */
+                    bool DefaultValueConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -292,6 +318,13 @@ namespace TencentCloud
                      */
                     int64_t m_type;
                     bool m_typeHasBeenSet;
+
+                    /**
+                     * <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ParamValueConfig m_defaultValueConfig;
+                    bool m_defaultValueConfigHasBeenSet;
 
                 };
             }

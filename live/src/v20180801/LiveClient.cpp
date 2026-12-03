@@ -3340,6 +3340,56 @@ LiveClient::DeleteCasterOutputInfoOutcomeCallable LiveClient::DeleteCasterOutput
     return prom->get_future();
 }
 
+LiveClient::DeleteCustomDictTemplateOutcome LiveClient::DeleteCustomDictTemplate(const DeleteCustomDictTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteCustomDictTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteCustomDictTemplateResponse rsp = DeleteCustomDictTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteCustomDictTemplateOutcome(rsp);
+        else
+            return DeleteCustomDictTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteCustomDictTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DeleteCustomDictTemplateAsync(const DeleteCustomDictTemplateRequest& request, const DeleteCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteCustomDictTemplateRequest&;
+    using Resp = DeleteCustomDictTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteCustomDictTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DeleteCustomDictTemplateOutcomeCallable LiveClient::DeleteCustomDictTemplateCallable(const DeleteCustomDictTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteCustomDictTemplateOutcome>>();
+    DeleteCustomDictTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DeleteCustomDictTemplateRequest&,
+        DeleteCustomDictTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::DeleteLiveAvatarCloneFigureOutcome LiveClient::DeleteLiveAvatarCloneFigure(const DeleteLiveAvatarCloneFigureRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteLiveAvatarCloneFigure");
@@ -4632,6 +4682,56 @@ LiveClient::DeleteScreenshotTaskOutcomeCallable LiveClient::DeleteScreenshotTask
         const LiveClient*,
         const DeleteScreenshotTaskRequest&,
         DeleteScreenshotTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+LiveClient::DeleteSubtitleTemplateOutcome LiveClient::DeleteSubtitleTemplate(const DeleteSubtitleTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteSubtitleTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteSubtitleTemplateResponse rsp = DeleteSubtitleTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteSubtitleTemplateOutcome(rsp);
+        else
+            return DeleteSubtitleTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteSubtitleTemplateOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DeleteSubtitleTemplateAsync(const DeleteSubtitleTemplateRequest& request, const DeleteSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteSubtitleTemplateRequest&;
+    using Resp = DeleteSubtitleTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteSubtitleTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DeleteSubtitleTemplateOutcomeCallable LiveClient::DeleteSubtitleTemplateCallable(const DeleteSubtitleTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteSubtitleTemplateOutcome>>();
+    DeleteSubtitleTemplateAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DeleteSubtitleTemplateRequest&,
+        DeleteSubtitleTemplateOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

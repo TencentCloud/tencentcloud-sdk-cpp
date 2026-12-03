@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
-                     * @return InstanceId 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+                     * 获取<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+                     * @return InstanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
-                     * @param _instanceId 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+                     * 设置<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+                     * @param _instanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
-                     * @return DeviceCertificate 设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
+                     * 获取<p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
+                     * @return DeviceCertificate <p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
                      * 
                      */
                     std::string GetDeviceCertificate() const;
 
                     /**
-                     * 设置设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
-                     * @param _deviceCertificate 设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
+                     * 设置<p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
+                     * @param _deviceCertificate <p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
                      * 
                      */
                     void SetDeviceCertificate(const std::string& _deviceCertificate);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DeviceCertificateHasBeenSet() const;
 
                     /**
-                     * 获取关联的CA证书SN
-                     * @return CaSn 关联的CA证书SN
+                     * 获取<p>关联的CA证书SN</p>
+                     * @return CaSn <p>关联的CA证书SN</p>
                      * 
                      */
                     std::string GetCaSn() const;
 
                     /**
-                     * 设置关联的CA证书SN
-                     * @param _caSn 关联的CA证书SN
+                     * 设置<p>关联的CA证书SN</p>
+                     * @param _caSn <p>关联的CA证书SN</p>
                      * 
                      */
                     void SetCaSn(const std::string& _caSn);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool CaSnHasBeenSet() const;
 
                     /**
-                     * 获取客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
-                     * @return ClientId 客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
+                     * 获取<p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
+                     * @return ClientId <p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
                      * 
                      */
                     std::string GetClientId() const;
 
                     /**
-                     * 设置客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
-                     * @param _clientId 客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
+                     * 设置<p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
+                     * @param _clientId <p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
                      * 
                      */
                     void SetClientId(const std::string& _clientId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ClientIdHasBeenSet() const;
 
                     /**
-                     * 获取证书格式，默认为PEM，当前仅支持PEM格式
-                     * @return Format 证书格式，默认为PEM，当前仅支持PEM格式
+                     * 获取<p>证书格式，默认为PEM，当前仅支持PEM格式</p>
+                     * @return Format <p>证书格式，默认为PEM，当前仅支持PEM格式</p>
                      * 
                      */
                     std::string GetFormat() const;
 
                     /**
-                     * 设置证书格式，默认为PEM，当前仅支持PEM格式
-                     * @param _format 证书格式，默认为PEM，当前仅支持PEM格式
+                     * 设置<p>证书格式，默认为PEM，当前仅支持PEM格式</p>
+                     * @param _format <p>证书格式，默认为PEM，当前仅支持PEM格式</p>
                      * 
                      */
                     void SetFormat(const std::string& _format);
@@ -148,23 +148,15 @@ namespace TencentCloud
                     bool FormatHasBeenSet() const;
 
                     /**
-                     * 获取 客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
-                     * @return Status  客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
+                     * 获取<p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
+                     * @return Status <p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置 客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
-                     * @param _status  客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
+                     * 设置<p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
+                     * @param _status <p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -179,39 +171,37 @@ INACTIVE：未激活
                 private:
 
                     /**
-                     * 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+                     * <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
+                     * <p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
                      */
                     std::string m_deviceCertificate;
                     bool m_deviceCertificateHasBeenSet;
 
                     /**
-                     * 关联的CA证书SN
+                     * <p>关联的CA证书SN</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;
 
                     /**
-                     * 客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
+                     * <p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
                      */
                     std::string m_clientId;
                     bool m_clientIdHasBeenSet;
 
                     /**
-                     * 证书格式，默认为PEM，当前仅支持PEM格式
+                     * <p>证书格式，默认为PEM，当前仅支持PEM格式</p>
                      */
                     std::string m_format;
                     bool m_formatHasBeenSet;
 
                     /**
-                     *  客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
+                     * <p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;

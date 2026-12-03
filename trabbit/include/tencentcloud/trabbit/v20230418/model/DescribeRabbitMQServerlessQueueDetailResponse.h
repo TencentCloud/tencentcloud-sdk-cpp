@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例id
-                     * @return InstanceId 实例id
+                     * 获取<p>实例id</p>
+                     * @return InstanceId <p>实例id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取Vhost参数
-                     * @return VirtualHost Vhost参数
+                     * 获取<p>Vhost参数</p>
+                     * @return VirtualHost <p>Vhost参数</p>
                      * 
                      */
                     std::string GetVirtualHost() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool VirtualHostHasBeenSet() const;
 
                     /**
-                     * 获取队列名称
-                     * @return QueueName 队列名称
+                     * 获取<p>队列名称</p>
+                     * @return QueueName <p>队列名称</p>
                      * 
                      */
                     std::string GetQueueName() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool QueueNameHasBeenSet() const;
 
                     /**
-                     * 获取队列类型,取值classic或quorum
-                     * @return QueueType 队列类型,取值classic或quorum
+                     * 获取<p>队列类型,取值classic或quorum</p>
+                     * @return QueueType <p>队列类型,取值classic或quorum</p>
                      * 
                      */
                     std::string GetQueueType() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool QueueTypeHasBeenSet() const;
 
                     /**
-                     * 获取在线消费者数量
-                     * @return Consumers 在线消费者数量
+                     * 获取<p>在线消费者数量</p>
+                     * @return Consumers <p>在线消费者数量</p>
                      * 
                      */
                     int64_t GetConsumers() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool ConsumersHasBeenSet() const;
 
                     /**
-                     * 获取持久标记
-                     * @return Durable 持久标记
+                     * 获取<p>持久标记</p>
+                     * @return Durable <p>持久标记</p>
                      * 
                      */
                     bool GetDurable() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool DurableHasBeenSet() const;
 
                     /**
-                     * 获取自动清除
-                     * @return AutoDelete 自动清除
+                     * 获取<p>自动清除</p>
+                     * @return AutoDelete <p>自动清除</p>
                      * 
                      */
                     bool GetAutoDelete() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool AutoDeleteHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return Remark 备注
+                     * 获取<p>备注</p>
+                     * @return Remark <p>备注</p>
                      * 
                      */
                     std::string GetRemark() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取MessageTTL参数,classic类型专用
-                     * @return MessageTTL MessageTTL参数,classic类型专用
+                     * 获取<p>MessageTTL参数,classic类型专用</p>
+                     * @return MessageTTL <p>MessageTTL参数,classic类型专用</p>
                      * 
                      */
                     int64_t GetMessageTTL() const;
@@ -170,8 +170,8 @@ namespace TencentCloud
                     bool MessageTTLHasBeenSet() const;
 
                     /**
-                     * 获取AutoExpire参数
-                     * @return AutoExpire AutoExpire参数
+                     * 获取<p>AutoExpire参数</p>
+                     * @return AutoExpire <p>AutoExpire参数</p>
                      * 
                      */
                     int64_t GetAutoExpire() const;
@@ -184,8 +184,8 @@ namespace TencentCloud
                     bool AutoExpireHasBeenSet() const;
 
                     /**
-                     * 获取MaxLength参数
-                     * @return MaxLength MaxLength参数
+                     * 获取<p>MaxLength参数</p>
+                     * @return MaxLength <p>MaxLength参数</p>
                      * 
                      */
                     int64_t GetMaxLength() const;
@@ -198,8 +198,8 @@ namespace TencentCloud
                     bool MaxLengthHasBeenSet() const;
 
                     /**
-                     * 获取MaxLengthBytes参数
-                     * @return MaxLengthBytes MaxLengthBytes参数
+                     * 获取<p>MaxLengthBytes参数</p>
+                     * @return MaxLengthBytes <p>MaxLengthBytes参数</p>
                      * 
                      */
                     int64_t GetMaxLengthBytes() const;
@@ -212,8 +212,8 @@ namespace TencentCloud
                     bool MaxLengthBytesHasBeenSet() const;
 
                     /**
-                     * 获取DeliveryLimit参数,quorum类型专用
-                     * @return DeliveryLimit DeliveryLimit参数,quorum类型专用
+                     * 获取<p>DeliveryLimit参数,quorum类型专用</p>
+                     * @return DeliveryLimit <p>DeliveryLimit参数,quorum类型专用</p>
                      * 
                      */
                     int64_t GetDeliveryLimit() const;
@@ -226,8 +226,8 @@ namespace TencentCloud
                     bool DeliveryLimitHasBeenSet() const;
 
                     /**
-                     * 获取OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx
-                     * @return OverflowBehaviour OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx
+                     * 获取<p>OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx</p>
+                     * @return OverflowBehaviour <p>OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx</p>
                      * 
                      */
                     std::string GetOverflowBehaviour() const;
@@ -240,8 +240,8 @@ namespace TencentCloud
                     bool OverflowBehaviourHasBeenSet() const;
 
                     /**
-                     * 获取DeadLetterExchange参数
-                     * @return DeadLetterExchange DeadLetterExchange参数
+                     * 获取<p>DeadLetterExchange参数</p>
+                     * @return DeadLetterExchange <p>DeadLetterExchange参数</p>
                      * 
                      */
                     std::string GetDeadLetterExchange() const;
@@ -254,8 +254,8 @@ namespace TencentCloud
                     bool DeadLetterExchangeHasBeenSet() const;
 
                     /**
-                     * 获取DeadLetterRoutingKey参数
-                     * @return DeadLetterRoutingKey DeadLetterRoutingKey参数
+                     * 获取<p>DeadLetterRoutingKey参数</p>
+                     * @return DeadLetterRoutingKey <p>DeadLetterRoutingKey参数</p>
                      * 
                      */
                     std::string GetDeadLetterRoutingKey() const;
@@ -268,8 +268,8 @@ namespace TencentCloud
                     bool DeadLetterRoutingKeyHasBeenSet() const;
 
                     /**
-                     * 获取SingleActiveConsumer参数
-                     * @return SingleActiveConsumer SingleActiveConsumer参数
+                     * 获取<p>SingleActiveConsumer参数</p>
+                     * @return SingleActiveConsumer <p>SingleActiveConsumer参数</p>
                      * 
                      */
                     bool GetSingleActiveConsumer() const;
@@ -282,8 +282,8 @@ namespace TencentCloud
                     bool SingleActiveConsumerHasBeenSet() const;
 
                     /**
-                     * 获取MaximumPriority参数,classic类型专用
-                     * @return MaximumPriority MaximumPriority参数,classic类型专用
+                     * 获取<p>MaximumPriority参数,classic类型专用</p>
+                     * @return MaximumPriority <p>MaximumPriority参数,classic类型专用</p>
                      * 
                      */
                     int64_t GetMaximumPriority() const;
@@ -296,8 +296,8 @@ namespace TencentCloud
                     bool MaximumPriorityHasBeenSet() const;
 
                     /**
-                     * 获取LazyMode参数,classic类型专用
-                     * @return LazyMode LazyMode参数,classic类型专用
+                     * 获取<p>LazyMode参数,classic类型专用</p>
+                     * @return LazyMode <p>LazyMode参数,classic类型专用</p>
                      * 
                      */
                     bool GetLazyMode() const;
@@ -310,8 +310,8 @@ namespace TencentCloud
                     bool LazyModeHasBeenSet() const;
 
                     /**
-                     * 获取MasterLocator参数,classic类型专用
-                     * @return MasterLocator MasterLocator参数,classic类型专用
+                     * 获取<p>MasterLocator参数,classic类型专用</p>
+                     * @return MasterLocator <p>MasterLocator参数,classic类型专用</p>
                      * 
                      */
                     std::string GetMasterLocator() const;
@@ -324,8 +324,8 @@ namespace TencentCloud
                     bool MasterLocatorHasBeenSet() const;
 
                     /**
-                     * 获取MaxInMemoryLength参数,quorum类型专用
-                     * @return MaxInMemoryLength MaxInMemoryLength参数,quorum类型专用
+                     * 获取<p>MaxInMemoryLength参数,quorum类型专用</p>
+                     * @return MaxInMemoryLength <p>MaxInMemoryLength参数,quorum类型专用</p>
                      * 
                      */
                     int64_t GetMaxInMemoryLength() const;
@@ -338,8 +338,8 @@ namespace TencentCloud
                     bool MaxInMemoryLengthHasBeenSet() const;
 
                     /**
-                     * 获取MaxInMemoryBytes参数,quorum类型专用
-                     * @return MaxInMemoryBytes MaxInMemoryBytes参数,quorum类型专用
+                     * 获取<p>MaxInMemoryBytes参数,quorum类型专用</p>
+                     * @return MaxInMemoryBytes <p>MaxInMemoryBytes参数,quorum类型专用</p>
                      * 
                      */
                     int64_t GetMaxInMemoryBytes() const;
@@ -352,8 +352,8 @@ namespace TencentCloud
                     bool MaxInMemoryBytesHasBeenSet() const;
 
                     /**
-                     * 获取创建时间戳,单位秒
-                     * @return CreateTime 创建时间戳,单位秒
+                     * 获取<p>创建时间戳,单位秒</p>
+                     * @return CreateTime <p>创建时间戳,单位秒</p>
                      * 
                      */
                     int64_t GetCreateTime() const;
@@ -366,8 +366,8 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取节点
-                     * @return Node 节点
+                     * 获取<p>节点</p>
+                     * @return Node <p>节点</p>
                      * 
                      */
                     std::string GetNode() const;
@@ -380,8 +380,8 @@ namespace TencentCloud
                     bool NodeHasBeenSet() const;
 
                     /**
-                     * 获取仲裁队列死信一致性策略
-                     * @return DeadLetterStrategy 仲裁队列死信一致性策略
+                     * 获取<p>仲裁队列死信一致性策略</p>
+                     * @return DeadLetterStrategy <p>仲裁队列死信一致性策略</p>
                      * 
                      */
                     std::string GetDeadLetterStrategy() const;
@@ -394,8 +394,8 @@ namespace TencentCloud
                     bool DeadLetterStrategyHasBeenSet() const;
 
                     /**
-                     * 获取仲裁队列的领导者选举策略
-                     * @return QueueLeaderLocator 仲裁队列的领导者选举策略
+                     * 获取<p>仲裁队列的领导者选举策略</p>
+                     * @return QueueLeaderLocator <p>仲裁队列的领导者选举策略</p>
                      * 
                      */
                     std::string GetQueueLeaderLocator() const;
@@ -408,8 +408,8 @@ namespace TencentCloud
                     bool QueueLeaderLocatorHasBeenSet() const;
 
                     /**
-                     * 获取仲裁队列的初始副本组大小
-                     * @return QuorumInitialGroupSize 仲裁队列的初始副本组大小
+                     * 获取<p>仲裁队列的初始副本组大小</p>
+                     * @return QuorumInitialGroupSize <p>仲裁队列的初始副本组大小</p>
                      * 
                      */
                     int64_t GetQuorumInitialGroupSize() const;
@@ -422,8 +422,8 @@ namespace TencentCloud
                     bool QuorumInitialGroupSizeHasBeenSet() const;
 
                     /**
-                     * 获取是否为独占队列
-                     * @return Exclusive 是否为独占队列
+                     * 获取<p>是否为独占队列</p>
+                     * @return Exclusive <p>是否为独占队列</p>
                      * 
                      */
                     bool GetExclusive() const;
@@ -436,8 +436,8 @@ namespace TencentCloud
                     bool ExclusiveHasBeenSet() const;
 
                     /**
-                     * 获取生效的策略名
-                     * @return Policy 生效的策略名
+                     * 获取<p>生效的策略名</p>
+                     * @return Policy <p>生效的策略名</p>
                      * 
                      */
                     std::string GetPolicy() const;
@@ -450,8 +450,8 @@ namespace TencentCloud
                     bool PolicyHasBeenSet() const;
 
                     /**
-                     * 获取扩展参数 key-value
-                     * @return Arguments 扩展参数 key-value
+                     * 获取<p>扩展参数 key-value</p>
+                     * @return Arguments <p>扩展参数 key-value</p>
                      * 
                      */
                     std::string GetArguments() const;
@@ -463,187 +463,207 @@ namespace TencentCloud
                      */
                     bool ArgumentsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>消费超时时间</p><p>单位：分</p><p>默认值：30</p>
+                     * @return ConsumerTimeout <p>消费超时时间</p><p>单位：分</p><p>默认值：30</p>
+                     * 
+                     */
+                    int64_t GetConsumerTimeout() const;
+
+                    /**
+                     * 判断参数 ConsumerTimeout 是否已赋值
+                     * @return ConsumerTimeout 是否已赋值
+                     * 
+                     */
+                    bool ConsumerTimeoutHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例id
+                     * <p>实例id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * Vhost参数
+                     * <p>Vhost参数</p>
                      */
                     std::string m_virtualHost;
                     bool m_virtualHostHasBeenSet;
 
                     /**
-                     * 队列名称
+                     * <p>队列名称</p>
                      */
                     std::string m_queueName;
                     bool m_queueNameHasBeenSet;
 
                     /**
-                     * 队列类型,取值classic或quorum
+                     * <p>队列类型,取值classic或quorum</p>
                      */
                     std::string m_queueType;
                     bool m_queueTypeHasBeenSet;
 
                     /**
-                     * 在线消费者数量
+                     * <p>在线消费者数量</p>
                      */
                     int64_t m_consumers;
                     bool m_consumersHasBeenSet;
 
                     /**
-                     * 持久标记
+                     * <p>持久标记</p>
                      */
                     bool m_durable;
                     bool m_durableHasBeenSet;
 
                     /**
-                     * 自动清除
+                     * <p>自动清除</p>
                      */
                     bool m_autoDelete;
                     bool m_autoDeleteHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * MessageTTL参数,classic类型专用
+                     * <p>MessageTTL参数,classic类型专用</p>
                      */
                     int64_t m_messageTTL;
                     bool m_messageTTLHasBeenSet;
 
                     /**
-                     * AutoExpire参数
+                     * <p>AutoExpire参数</p>
                      */
                     int64_t m_autoExpire;
                     bool m_autoExpireHasBeenSet;
 
                     /**
-                     * MaxLength参数
+                     * <p>MaxLength参数</p>
                      */
                     int64_t m_maxLength;
                     bool m_maxLengthHasBeenSet;
 
                     /**
-                     * MaxLengthBytes参数
+                     * <p>MaxLengthBytes参数</p>
                      */
                     int64_t m_maxLengthBytes;
                     bool m_maxLengthBytesHasBeenSet;
 
                     /**
-                     * DeliveryLimit参数,quorum类型专用
+                     * <p>DeliveryLimit参数,quorum类型专用</p>
                      */
                     int64_t m_deliveryLimit;
                     bool m_deliveryLimitHasBeenSet;
 
                     /**
-                     * OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx
+                     * <p>OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx</p>
                      */
                     std::string m_overflowBehaviour;
                     bool m_overflowBehaviourHasBeenSet;
 
                     /**
-                     * DeadLetterExchange参数
+                     * <p>DeadLetterExchange参数</p>
                      */
                     std::string m_deadLetterExchange;
                     bool m_deadLetterExchangeHasBeenSet;
 
                     /**
-                     * DeadLetterRoutingKey参数
+                     * <p>DeadLetterRoutingKey参数</p>
                      */
                     std::string m_deadLetterRoutingKey;
                     bool m_deadLetterRoutingKeyHasBeenSet;
 
                     /**
-                     * SingleActiveConsumer参数
+                     * <p>SingleActiveConsumer参数</p>
                      */
                     bool m_singleActiveConsumer;
                     bool m_singleActiveConsumerHasBeenSet;
 
                     /**
-                     * MaximumPriority参数,classic类型专用
+                     * <p>MaximumPriority参数,classic类型专用</p>
                      */
                     int64_t m_maximumPriority;
                     bool m_maximumPriorityHasBeenSet;
 
                     /**
-                     * LazyMode参数,classic类型专用
+                     * <p>LazyMode参数,classic类型专用</p>
                      */
                     bool m_lazyMode;
                     bool m_lazyModeHasBeenSet;
 
                     /**
-                     * MasterLocator参数,classic类型专用
+                     * <p>MasterLocator参数,classic类型专用</p>
                      */
                     std::string m_masterLocator;
                     bool m_masterLocatorHasBeenSet;
 
                     /**
-                     * MaxInMemoryLength参数,quorum类型专用
+                     * <p>MaxInMemoryLength参数,quorum类型专用</p>
                      */
                     int64_t m_maxInMemoryLength;
                     bool m_maxInMemoryLengthHasBeenSet;
 
                     /**
-                     * MaxInMemoryBytes参数,quorum类型专用
+                     * <p>MaxInMemoryBytes参数,quorum类型专用</p>
                      */
                     int64_t m_maxInMemoryBytes;
                     bool m_maxInMemoryBytesHasBeenSet;
 
                     /**
-                     * 创建时间戳,单位秒
+                     * <p>创建时间戳,单位秒</p>
                      */
                     int64_t m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 节点
+                     * <p>节点</p>
                      */
                     std::string m_node;
                     bool m_nodeHasBeenSet;
 
                     /**
-                     * 仲裁队列死信一致性策略
+                     * <p>仲裁队列死信一致性策略</p>
                      */
                     std::string m_deadLetterStrategy;
                     bool m_deadLetterStrategyHasBeenSet;
 
                     /**
-                     * 仲裁队列的领导者选举策略
+                     * <p>仲裁队列的领导者选举策略</p>
                      */
                     std::string m_queueLeaderLocator;
                     bool m_queueLeaderLocatorHasBeenSet;
 
                     /**
-                     * 仲裁队列的初始副本组大小
+                     * <p>仲裁队列的初始副本组大小</p>
                      */
                     int64_t m_quorumInitialGroupSize;
                     bool m_quorumInitialGroupSizeHasBeenSet;
 
                     /**
-                     * 是否为独占队列
+                     * <p>是否为独占队列</p>
                      */
                     bool m_exclusive;
                     bool m_exclusiveHasBeenSet;
 
                     /**
-                     * 生效的策略名
+                     * <p>生效的策略名</p>
                      */
                     std::string m_policy;
                     bool m_policyHasBeenSet;
 
                     /**
-                     * 扩展参数 key-value
+                     * <p>扩展参数 key-value</p>
                      */
                     std::string m_arguments;
                     bool m_argumentsHasBeenSet;
+
+                    /**
+                     * <p>消费超时时间</p><p>单位：分</p><p>默认值：30</p>
+                     */
+                    int64_t m_consumerTimeout;
+                    bool m_consumerTimeoutHasBeenSet;
 
                 };
             }

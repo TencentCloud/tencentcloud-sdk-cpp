@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DestinationHasBeenSet() const;
 
                     /**
-                     * 获取<p>CA证书的SN</p>
-                     * @return CaSn <p>CA证书的SN</p>
+                     * 获取<p>CA证书的ID号</p>
+                     * @return CaSn <p>CA证书的ID号</p>
                      * 
                      */
                     std::string GetCaSn() const;
 
                     /**
-                     * 设置<p>CA证书的SN</p>
-                     * @param _caSn <p>CA证书的SN</p>
+                     * 设置<p>CA证书的ID号</p>
+                     * @param _caSn <p>CA证书的ID号</p>
                      * 
                      */
                     void SetCaSn(const std::string& _caSn);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool CaSnHasBeenSet() const;
 
                     /**
-                     * 获取<p>设备证书的SN</p>
-                     * @return DeviceCertificateSn <p>设备证书的SN</p>
+                     * 获取<p>设备证书的ID号</p>
+                     * @return DeviceCertificateSn <p>设备证书的ID号</p>
                      * 
                      */
                     std::string GetDeviceCertificateSn() const;
 
                     /**
-                     * 设置<p>设备证书的SN</p>
-                     * @param _deviceCertificateSn <p>设备证书的SN</p>
+                     * 设置<p>设备证书的ID号</p>
+                     * @param _deviceCertificateSn <p>设备证书的ID号</p>
                      * 
                      */
                     void SetDeviceCertificateSn(const std::string& _deviceCertificateSn);
@@ -204,13 +204,13 @@ namespace TencentCloud
                     bool m_destinationHasBeenSet;
 
                     /**
-                     * <p>CA证书的SN</p>
+                     * <p>CA证书的ID号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;
 
                     /**
-                     * <p>设备证书的SN</p>
+                     * <p>设备证书的ID号</p>
                      */
                     std::string m_deviceCertificateSn;
                     bool m_deviceCertificateSnHasBeenSet;

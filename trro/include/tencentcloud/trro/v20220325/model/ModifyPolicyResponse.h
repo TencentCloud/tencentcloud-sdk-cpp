@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取添加关联失败的现场设备ID列表
-                     * @return FailedInsertIds 添加关联失败的现场设备ID列表
+                     * 获取<p>添加关联失败的现场设备ID列表</p>
+                     * @return FailedInsertIds <p>添加关联失败的现场设备ID列表</p>
                      * 
                      */
                     std::vector<std::string> GetFailedInsertIds() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool FailedInsertIdsHasBeenSet() const;
 
                     /**
-                     * 获取解除关联失败的现场设备ID列表
-                     * @return FailedDeleteIds 解除关联失败的现场设备ID列表
+                     * 获取<p>解除关联失败的现场设备ID列表</p>
+                     * @return FailedDeleteIds <p>解除关联失败的现场设备ID列表</p>
                      * 
                      */
                     std::vector<std::string> GetFailedDeleteIds() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 添加关联失败的现场设备ID列表
+                     * <p>添加关联失败的现场设备ID列表</p>
                      */
                     std::vector<std::string> m_failedInsertIds;
                     bool m_failedInsertIdsHasBeenSet;
 
                     /**
-                     * 解除关联失败的现场设备ID列表
+                     * <p>解除关联失败的现场设备ID列表</p>
                      */
                     std::vector<std::string> m_failedDeleteIds;
                     bool m_failedDeleteIdsHasBeenSet;

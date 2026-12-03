@@ -24,7 +24,8 @@ SearchAdvancedConfig::SearchAdvancedConfig() :
     m_finalRerankConfigHasBeenSet(false),
     m_kbRetrievalListHasBeenSet(false),
     m_knowledgeTypeHasBeenSet(false),
-    m_recallCountHasBeenSet(false)
+    m_recallCountHasBeenSet(false),
+    m_graphDecomposeModelHasBeenSet(false)
 {
 }
 
@@ -90,6 +91,23 @@ CoreInternalOutcome SearchAdvancedConfig::Deserialize(const rapidjson::Value &va
         m_recallCountHasBeenSet = true;
     }
 
+    if (value.HasMember("GraphDecomposeModel") && !value["GraphDecomposeModel"].IsNull())
+    {
+        if (!value["GraphDecomposeModel"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `SearchAdvancedConfig.GraphDecomposeModel` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_graphDecomposeModel.Deserialize(value["GraphDecomposeModel"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_graphDecomposeModelHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -135,6 +153,15 @@ void SearchAdvancedConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "RecallCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_recallCount, allocator);
+    }
+
+    if (m_graphDecomposeModelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GraphDecomposeModel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_graphDecomposeModel.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -202,5 +229,21 @@ void SearchAdvancedConfig::SetRecallCount(const uint64_t& _recallCount)
 bool SearchAdvancedConfig::RecallCountHasBeenSet() const
 {
     return m_recallCountHasBeenSet;
+}
+
+ModelDetailInfo SearchAdvancedConfig::GetGraphDecomposeModel() const
+{
+    return m_graphDecomposeModel;
+}
+
+void SearchAdvancedConfig::SetGraphDecomposeModel(const ModelDetailInfo& _graphDecomposeModel)
+{
+    m_graphDecomposeModel = _graphDecomposeModel;
+    m_graphDecomposeModelHasBeenSet = true;
+}
+
+bool SearchAdvancedConfig::GraphDecomposeModelHasBeenSet() const
+{
+    return m_graphDecomposeModelHasBeenSet;
 }
 

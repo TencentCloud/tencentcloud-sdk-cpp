@@ -24,6 +24,7 @@ using namespace TencentCloud::Cynosdb::V20190107::Model;
 using namespace std;
 
 ModifyInstanceParamResponse::ModifyInstanceParamResponse() :
+    m_taskIdHasBeenSet(false),
     m_flowIdHasBeenSet(false)
 {
 }
@@ -62,6 +63,16 @@ CoreInternalOutcome ModifyInstanceParamResponse::Deserialize(const string &paylo
     }
 
 
+    if (rsp.HasMember("TaskId") && !rsp["TaskId"].IsNull())
+    {
+        if (!rsp["TaskId"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TaskId` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_taskId = rsp["TaskId"].GetInt64();
+        m_taskIdHasBeenSet = true;
+    }
+
     if (rsp.HasMember("FlowId") && !rsp["FlowId"].IsNull())
     {
         if (!rsp["FlowId"].IsInt64())
@@ -82,6 +93,14 @@ string ModifyInstanceParamResponse::ToJsonString() const
     value.SetObject();
     rapidjson::Document::AllocatorType& allocator = value.GetAllocator();
 
+    if (m_taskIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TaskId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_taskId, allocator);
+    }
+
     if (m_flowIdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -101,6 +120,16 @@ string ModifyInstanceParamResponse::ToJsonString() const
     return buffer.GetString();
 }
 
+
+int64_t ModifyInstanceParamResponse::GetTaskId() const
+{
+    return m_taskId;
+}
+
+bool ModifyInstanceParamResponse::TaskIdHasBeenSet() const
+{
+    return m_taskIdHasBeenSet;
+}
 
 int64_t ModifyInstanceParamResponse::GetFlowId() const
 {

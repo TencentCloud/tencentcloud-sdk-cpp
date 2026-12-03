@@ -24,7 +24,8 @@ Intention::Intention() :
     m_intentionTypeHasBeenSet(false),
     m_intentionQuestionsHasBeenSet(false),
     m_intentionActionsHasBeenSet(false),
-    m_ruleIdConfigHasBeenSet(false)
+    m_ruleIdConfigHasBeenSet(false),
+    m_videoVerifyTimesLimitHasBeenSet(false)
 {
 }
 
@@ -100,6 +101,16 @@ CoreInternalOutcome Intention::Deserialize(const rapidjson::Value &value)
         m_ruleIdConfigHasBeenSet = true;
     }
 
+    if (value.HasMember("VideoVerifyTimesLimit") && !value["VideoVerifyTimesLimit"].IsNull())
+    {
+        if (!value["VideoVerifyTimesLimit"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `Intention.VideoVerifyTimesLimit` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_videoVerifyTimesLimit = value["VideoVerifyTimesLimit"].GetUint64();
+        m_videoVerifyTimesLimitHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -152,6 +163,14 @@ void Intention::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_ruleIdConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_videoVerifyTimesLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VideoVerifyTimesLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_videoVerifyTimesLimit, allocator);
     }
 
 }
@@ -219,5 +238,21 @@ void Intention::SetRuleIdConfig(const RuleIdConfig& _ruleIdConfig)
 bool Intention::RuleIdConfigHasBeenSet() const
 {
     return m_ruleIdConfigHasBeenSet;
+}
+
+uint64_t Intention::GetVideoVerifyTimesLimit() const
+{
+    return m_videoVerifyTimesLimit;
+}
+
+void Intention::SetVideoVerifyTimesLimit(const uint64_t& _videoVerifyTimesLimit)
+{
+    m_videoVerifyTimesLimit = _videoVerifyTimesLimit;
+    m_videoVerifyTimesLimitHasBeenSet = true;
+}
+
+bool Intention::VideoVerifyTimesLimitHasBeenSet() const
+{
+    return m_videoVerifyTimesLimitHasBeenSet;
 }
 

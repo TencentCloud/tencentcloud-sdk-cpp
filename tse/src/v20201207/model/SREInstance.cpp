@@ -63,7 +63,8 @@ SREInstance::SREInstance() :
     m_isMainRegionHasBeenSet(false),
     m_mutationEnabledHasBeenSet(false),
     m_maxCapacityLimitEnabledHasBeenSet(false),
-    m_maintenanceWindowHasBeenSet(false)
+    m_maintenanceWindowHasBeenSet(false),
+    m_tagInfosHasBeenSet(false)
 {
 }
 
@@ -585,6 +586,26 @@ CoreInternalOutcome SREInstance::Deserialize(const rapidjson::Value &value)
         m_maintenanceWindowHasBeenSet = true;
     }
 
+    if (value.HasMember("TagInfos") && !value["TagInfos"].IsNull())
+    {
+        if (!value["TagInfos"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `SREInstance.TagInfos` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["TagInfos"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            InstanceTagInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_tagInfos.push_back(item);
+        }
+        m_tagInfosHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -990,6 +1011,21 @@ void SREInstance::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
 
         int i=0;
         for (auto itr = m_maintenanceWindow.begin(); itr != m_maintenanceWindow.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_tagInfosHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TagInfos";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_tagInfos.begin(); itr != m_tagInfos.end(); ++itr, ++i)
         {
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
@@ -1685,5 +1721,21 @@ void SREInstance::SetMaintenanceWindow(const vector<MaintenanceWindow>& _mainten
 bool SREInstance::MaintenanceWindowHasBeenSet() const
 {
     return m_maintenanceWindowHasBeenSet;
+}
+
+vector<InstanceTagInfo> SREInstance::GetTagInfos() const
+{
+    return m_tagInfos;
+}
+
+void SREInstance::SetTagInfos(const vector<InstanceTagInfo>& _tagInfos)
+{
+    m_tagInfos = _tagInfos;
+    m_tagInfosHasBeenSet = true;
+}
+
+bool SREInstance::TagInfosHasBeenSet() const
+{
+    return m_tagInfosHasBeenSet;
 }
 

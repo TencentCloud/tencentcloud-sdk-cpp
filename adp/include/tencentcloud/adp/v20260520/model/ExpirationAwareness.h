@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
-                     * @return Enabled <p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+                     * 获取是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
+                     * @return Enabled 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置<p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
-                     * @param _enabled <p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+                     * 设置是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
+                     * @param _enabled 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
                      * 
                      */
                     void SetEnabled(const bool& _enabled);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+                     * 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;

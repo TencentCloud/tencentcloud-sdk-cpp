@@ -43,7 +43,8 @@ ZoneConfig::ZoneConfig() :
     m_grpcHasBeenSet(false),
     m_networkErrorLoggingHasBeenSet(false),
     m_accelerateMainlandHasBeenSet(false),
-    m_standardDebugHasBeenSet(false)
+    m_standardDebugHasBeenSet(false),
+    m_uRLNormalizationHasBeenSet(false)
 {
 }
 
@@ -443,6 +444,23 @@ CoreInternalOutcome ZoneConfig::Deserialize(const rapidjson::Value &value)
         m_standardDebugHasBeenSet = true;
     }
 
+    if (value.HasMember("URLNormalization") && !value["URLNormalization"].IsNull())
+    {
+        if (!value["URLNormalization"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ZoneConfig.URLNormalization` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_uRLNormalization.Deserialize(value["URLNormalization"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_uRLNormalizationHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -655,6 +673,15 @@ void ZoneConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_standardDebug.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_uRLNormalizationHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "URLNormalization";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_uRLNormalization.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -1026,5 +1053,21 @@ void ZoneConfig::SetStandardDebug(const StandardDebugParameters& _standardDebug)
 bool ZoneConfig::StandardDebugHasBeenSet() const
 {
     return m_standardDebugHasBeenSet;
+}
+
+URLNormalizationParameters ZoneConfig::GetURLNormalization() const
+{
+    return m_uRLNormalization;
+}
+
+void ZoneConfig::SetURLNormalization(const URLNormalizationParameters& _uRLNormalization)
+{
+    m_uRLNormalization = _uRLNormalization;
+    m_uRLNormalizationHasBeenSet = true;
+}
+
+bool ZoneConfig::URLNormalizationHasBeenSet() const
+{
+    return m_uRLNormalizationHasBeenSet;
 }
 

@@ -46,8 +46,18 @@ ModifyLiveTranscodeTemplateRequest::ModifyLiveTranscodeTemplateRequest() :
     m_dRMTracksHasBeenSet(false),
     m_isAdaptiveBitRateHasBeenSet(false),
     m_adaptiveChildrenHasBeenSet(false),
+    m_hlsContainerFormatHasBeenSet(false),
+    m_hlsMp4VideoCodecTagHasBeenSet(false),
+    m_openFaceBlurHasBeenSet(false),
+    m_loudnessHasBeenSet(false),
+    m_subtitleTemplateIdHasBeenSet(false),
     m_audienceDrivenTranscodeHasBeenSet(false),
-    m_audienceThresholdHasBeenSet(false)
+    m_audienceThresholdHasBeenSet(false),
+    m_audioSampleRateHasBeenSet(false),
+    m_audioChannelsHasBeenSet(false),
+    m_passthroughSEIHasBeenSet(false),
+    m_idleStopTimeHasBeenSet(false),
+    m_maxVideoBitrateHasBeenSet(false)
 {
 }
 
@@ -249,6 +259,46 @@ string ModifyLiveTranscodeTemplateRequest::ToJsonString() const
         }
     }
 
+    if (m_hlsContainerFormatHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HlsContainerFormat";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_hlsContainerFormat.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hlsMp4VideoCodecTagHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HlsMp4VideoCodecTag";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_hlsMp4VideoCodecTag.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_openFaceBlurHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OpenFaceBlur";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_openFaceBlur, allocator);
+    }
+
+    if (m_loudnessHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Loudness";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_loudness, allocator);
+    }
+
+    if (m_subtitleTemplateIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubtitleTemplateId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_subtitleTemplateId, allocator);
+    }
+
     if (m_audienceDrivenTranscodeHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -263,6 +313,46 @@ string ModifyLiveTranscodeTemplateRequest::ToJsonString() const
         string key = "AudienceThreshold";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_audienceThreshold, allocator);
+    }
+
+    if (m_audioSampleRateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AudioSampleRate";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_audioSampleRate, allocator);
+    }
+
+    if (m_audioChannelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AudioChannels";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_audioChannels, allocator);
+    }
+
+    if (m_passthroughSEIHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PassthroughSEI";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_passthroughSEI, allocator);
+    }
+
+    if (m_idleStopTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IdleStopTime";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_idleStopTime, allocator);
+    }
+
+    if (m_maxVideoBitrateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaxVideoBitrate";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_maxVideoBitrate, allocator);
     }
 
 
@@ -641,6 +731,86 @@ bool ModifyLiveTranscodeTemplateRequest::AdaptiveChildrenHasBeenSet() const
     return m_adaptiveChildrenHasBeenSet;
 }
 
+string ModifyLiveTranscodeTemplateRequest::GetHlsContainerFormat() const
+{
+    return m_hlsContainerFormat;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetHlsContainerFormat(const string& _hlsContainerFormat)
+{
+    m_hlsContainerFormat = _hlsContainerFormat;
+    m_hlsContainerFormatHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::HlsContainerFormatHasBeenSet() const
+{
+    return m_hlsContainerFormatHasBeenSet;
+}
+
+string ModifyLiveTranscodeTemplateRequest::GetHlsMp4VideoCodecTag() const
+{
+    return m_hlsMp4VideoCodecTag;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetHlsMp4VideoCodecTag(const string& _hlsMp4VideoCodecTag)
+{
+    m_hlsMp4VideoCodecTag = _hlsMp4VideoCodecTag;
+    m_hlsMp4VideoCodecTagHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::HlsMp4VideoCodecTagHasBeenSet() const
+{
+    return m_hlsMp4VideoCodecTagHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetOpenFaceBlur() const
+{
+    return m_openFaceBlur;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetOpenFaceBlur(const int64_t& _openFaceBlur)
+{
+    m_openFaceBlur = _openFaceBlur;
+    m_openFaceBlurHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::OpenFaceBlurHasBeenSet() const
+{
+    return m_openFaceBlurHasBeenSet;
+}
+
+double ModifyLiveTranscodeTemplateRequest::GetLoudness() const
+{
+    return m_loudness;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetLoudness(const double& _loudness)
+{
+    m_loudness = _loudness;
+    m_loudnessHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::LoudnessHasBeenSet() const
+{
+    return m_loudnessHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetSubtitleTemplateId() const
+{
+    return m_subtitleTemplateId;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetSubtitleTemplateId(const int64_t& _subtitleTemplateId)
+{
+    m_subtitleTemplateId = _subtitleTemplateId;
+    m_subtitleTemplateIdHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::SubtitleTemplateIdHasBeenSet() const
+{
+    return m_subtitleTemplateIdHasBeenSet;
+}
+
 int64_t ModifyLiveTranscodeTemplateRequest::GetAudienceDrivenTranscode() const
 {
     return m_audienceDrivenTranscode;
@@ -671,6 +841,86 @@ void ModifyLiveTranscodeTemplateRequest::SetAudienceThreshold(const int64_t& _au
 bool ModifyLiveTranscodeTemplateRequest::AudienceThresholdHasBeenSet() const
 {
     return m_audienceThresholdHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetAudioSampleRate() const
+{
+    return m_audioSampleRate;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetAudioSampleRate(const int64_t& _audioSampleRate)
+{
+    m_audioSampleRate = _audioSampleRate;
+    m_audioSampleRateHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::AudioSampleRateHasBeenSet() const
+{
+    return m_audioSampleRateHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetAudioChannels() const
+{
+    return m_audioChannels;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetAudioChannels(const int64_t& _audioChannels)
+{
+    m_audioChannels = _audioChannels;
+    m_audioChannelsHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::AudioChannelsHasBeenSet() const
+{
+    return m_audioChannelsHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetPassthroughSEI() const
+{
+    return m_passthroughSEI;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetPassthroughSEI(const int64_t& _passthroughSEI)
+{
+    m_passthroughSEI = _passthroughSEI;
+    m_passthroughSEIHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::PassthroughSEIHasBeenSet() const
+{
+    return m_passthroughSEIHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetIdleStopTime() const
+{
+    return m_idleStopTime;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetIdleStopTime(const int64_t& _idleStopTime)
+{
+    m_idleStopTime = _idleStopTime;
+    m_idleStopTimeHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::IdleStopTimeHasBeenSet() const
+{
+    return m_idleStopTimeHasBeenSet;
+}
+
+int64_t ModifyLiveTranscodeTemplateRequest::GetMaxVideoBitrate() const
+{
+    return m_maxVideoBitrate;
+}
+
+void ModifyLiveTranscodeTemplateRequest::SetMaxVideoBitrate(const int64_t& _maxVideoBitrate)
+{
+    m_maxVideoBitrate = _maxVideoBitrate;
+    m_maxVideoBitrateHasBeenSet = true;
+}
+
+bool ModifyLiveTranscodeTemplateRequest::MaxVideoBitrateHasBeenSet() const
+{
+    return m_maxVideoBitrateHasBeenSet;
 }
 
 

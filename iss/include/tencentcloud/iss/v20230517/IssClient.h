@@ -53,6 +53,8 @@
 #include <tencentcloud/iss/v20230517/model/BatchOperateDeviceResponse.h>
 #include <tencentcloud/iss/v20230517/model/CallISAPIRequest.h>
 #include <tencentcloud/iss/v20230517/model/CallISAPIResponse.h>
+#include <tencentcloud/iss/v20230517/model/ControlCloudRecordRequest.h>
+#include <tencentcloud/iss/v20230517/model/ControlCloudRecordResponse.h>
 #include <tencentcloud/iss/v20230517/model/ControlDevicePTZRequest.h>
 #include <tencentcloud/iss/v20230517/model/ControlDevicePTZResponse.h>
 #include <tencentcloud/iss/v20230517/model/ControlDevicePresetRequest.h>
@@ -282,6 +284,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CallISAPIResponse> CallISAPIOutcome;
                 typedef std::future<CallISAPIOutcome> CallISAPIOutcomeCallable;
                 typedef std::function<void(const IssClient*, const Model::CallISAPIRequest&, CallISAPIOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CallISAPIAsyncHandler;
+                typedef Outcome<Core::Error, Model::ControlCloudRecordResponse> ControlCloudRecordOutcome;
+                typedef std::future<ControlCloudRecordOutcome> ControlCloudRecordOutcomeCallable;
+                typedef std::function<void(const IssClient*, const Model::ControlCloudRecordRequest&, ControlCloudRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ControlCloudRecordAsyncHandler;
                 typedef Outcome<Core::Error, Model::ControlDevicePTZResponse> ControlDevicePTZOutcome;
                 typedef std::future<ControlDevicePTZOutcome> ControlDevicePTZOutcomeCallable;
                 typedef std::function<void(const IssClient*, const Model::ControlDevicePTZRequest&, ControlDevicePTZOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ControlDevicePTZAsyncHandler;
@@ -677,6 +682,15 @@ namespace TencentCloud
                 CallISAPIOutcome CallISAPI(const Model::CallISAPIRequest &request);
                 void CallISAPIAsync(const Model::CallISAPIRequest& request, const CallISAPIAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CallISAPIOutcomeCallable CallISAPICallable(const Model::CallISAPIRequest& request);
+
+                /**
+                 *用于云端录像回放过程中的倍速、跳转、播放/暂停/停止等控制。
+                 * @param req ControlCloudRecordRequest
+                 * @return ControlCloudRecordOutcome
+                 */
+                ControlCloudRecordOutcome ControlCloudRecord(const Model::ControlCloudRecordRequest &request);
+                void ControlCloudRecordAsync(const Model::ControlCloudRecordRequest& request, const ControlCloudRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ControlCloudRecordOutcomeCallable ControlCloudRecordCallable(const Model::ControlCloudRecordRequest& request);
 
                 /**
                  *用于设备通道云台控制，包括转动、变倍、变焦、光圈等。

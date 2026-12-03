@@ -13890,6 +13890,56 @@ CsipClient::DescribeCWPScanIpInfoOutcomeCallable CsipClient::DescribeCWPScanIpIn
     return prom->get_future();
 }
 
+CsipClient::DescribeCWPSummaryOutcome CsipClient::DescribeCWPSummary(const DescribeCWPSummaryRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPSummary");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPSummaryResponse rsp = DescribeCWPSummaryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPSummaryOutcome(rsp);
+        else
+            return DescribeCWPSummaryOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPSummaryOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPSummaryAsync(const DescribeCWPSummaryRequest& request, const DescribeCWPSummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPSummaryRequest&;
+    using Resp = DescribeCWPSummaryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPSummary", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPSummaryOutcomeCallable CsipClient::DescribeCWPSummaryCallable(const DescribeCWPSummaryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPSummaryOutcome>>();
+    DescribeCWPSummaryAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPSummaryRequest&,
+        DescribeCWPSummaryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeCWPTaskDurationOutcome CsipClient::DescribeCWPTaskDuration(const DescribeCWPTaskDurationRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCWPTaskDuration");

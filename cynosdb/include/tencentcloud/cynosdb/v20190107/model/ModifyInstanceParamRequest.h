@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群ID
-                     * @return ClusterId 集群ID
+                     * 获取<p>集群ID</p>
+                     * @return ClusterId <p>集群ID</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群ID
-                     * @param _clusterId 集群ID
+                     * 设置<p>集群ID</p>
+                     * @param _clusterId <p>集群ID</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceIds 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceIds <p>实例ID</p>
                      * 
                      */
                     std::vector<std::string> GetInstanceIds() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceIds 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceIds <p>实例ID</p>
                      * 
                      */
                     void SetInstanceIds(const std::vector<std::string>& _instanceIds);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool InstanceIdsHasBeenSet() const;
 
                     /**
-                     * 获取集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
-                     * @return ClusterParamList 集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
+                     * 获取<p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
+                     * @return ClusterParamList <p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
                      * 
                      */
                     std::vector<ModifyParamItem> GetClusterParamList() const;
 
                     /**
-                     * 设置集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
-                     * @param _clusterParamList 集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
+                     * 设置<p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
+                     * @param _clusterParamList <p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
                      * 
                      */
                     void SetClusterParamList(const std::vector<ModifyParamItem>& _clusterParamList);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ClusterParamListHasBeenSet() const;
 
                     /**
-                     * 获取实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
-                     * @return InstanceParamList 实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
+                     * 获取<p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
+                     * @return InstanceParamList <p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
                      * 
                      */
                     std::vector<ModifyParamItem> GetInstanceParamList() const;
 
                     /**
-                     * 设置实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
-                     * @param _instanceParamList 实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
+                     * 设置<p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
+                     * @param _instanceParamList <p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
                      * 
                      */
                     void SetInstanceParamList(const std::vector<ModifyParamItem>& _instanceParamList);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool InstanceParamListHasBeenSet() const;
 
                     /**
-                     * 获取yes：在运维时间窗内修改，no：立即执行（默认值）
-                     * @return IsInMaintainPeriod yes：在运维时间窗内修改，no：立即执行（默认值）
+                     * 获取<p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
+                     * @return IsInMaintainPeriod <p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
                      * 
                      */
                     std::string GetIsInMaintainPeriod() const;
 
                     /**
-                     * 设置yes：在运维时间窗内修改，no：立即执行（默认值）
-                     * @param _isInMaintainPeriod yes：在运维时间窗内修改，no：立即执行（默认值）
+                     * 设置<p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
+                     * @param _isInMaintainPeriod <p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
                      * 
                      */
                     void SetIsInMaintainPeriod(const std::string& _isInMaintainPeriod);
@@ -151,31 +151,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 集群ID
+                     * <p>集群ID</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::vector<std::string> m_instanceIds;
                     bool m_instanceIdsHasBeenSet;
 
                     /**
-                     * 集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
+                     * <p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
                      */
                     std::vector<ModifyParamItem> m_clusterParamList;
                     bool m_clusterParamListHasBeenSet;
 
                     /**
-                     * 实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
+                     * <p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
                      */
                     std::vector<ModifyParamItem> m_instanceParamList;
                     bool m_instanceParamListHasBeenSet;
 
                     /**
-                     * yes：在运维时间窗内修改，no：立即执行（默认值）
+                     * <p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
                      */
                     std::string m_isInMaintainPeriod;
                     bool m_isInMaintainPeriodHasBeenSet;

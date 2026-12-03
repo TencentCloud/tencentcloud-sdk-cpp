@@ -44,7 +44,8 @@ CreateEngineRequest::CreateEngineRequest() :
     m_storageOptionHasBeenSet(false),
     m_affinityConstraintHasBeenSet(false),
     m_zoneIdsHasBeenSet(false),
-    m_engineRegionTagHasBeenSet(false)
+    m_engineRegionTagHasBeenSet(false),
+    m_zooKeeperConfigInfoListHasBeenSet(false)
 {
 }
 
@@ -263,6 +264,21 @@ string CreateEngineRequest::ToJsonString() const
         string key = "EngineRegionTag";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_engineRegionTag.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_zooKeeperConfigInfoListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ZooKeeperConfigInfoList";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_zooKeeperConfigInfoList.begin(); itr != m_zooKeeperConfigInfoList.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
     }
 
 
@@ -623,6 +639,22 @@ void CreateEngineRequest::SetEngineRegionTag(const string& _engineRegionTag)
 bool CreateEngineRequest::EngineRegionTagHasBeenSet() const
 {
     return m_engineRegionTagHasBeenSet;
+}
+
+vector<ZooKeeperConfigInfo> CreateEngineRequest::GetZooKeeperConfigInfoList() const
+{
+    return m_zooKeeperConfigInfoList;
+}
+
+void CreateEngineRequest::SetZooKeeperConfigInfoList(const vector<ZooKeeperConfigInfo>& _zooKeeperConfigInfoList)
+{
+    m_zooKeeperConfigInfoList = _zooKeeperConfigInfoList;
+    m_zooKeeperConfigInfoListHasBeenSet = true;
+}
+
+bool CreateEngineRequest::ZooKeeperConfigInfoListHasBeenSet() const
+{
+    return m_zooKeeperConfigInfoListHasBeenSet;
 }
 
 

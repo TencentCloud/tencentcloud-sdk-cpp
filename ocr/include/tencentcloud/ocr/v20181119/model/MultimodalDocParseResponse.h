@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/ocr/v20181119/model/ReconstructDocumentFailedPage.h>
 
 
 namespace TencentCloud
@@ -57,6 +58,48 @@ namespace TencentCloud
                      */
                     bool ResultUrlHasBeenSet() const;
 
+                    /**
+                     * 获取<p>解析失败的页码列表。</p>
+                     * @return FailedPages <p>解析失败的页码列表。</p>
+                     * 
+                     */
+                    std::vector<ReconstructDocumentFailedPage> GetFailedPages() const;
+
+                    /**
+                     * 判断参数 FailedPages 是否已赋值
+                     * @return FailedPages 是否已赋值
+                     * 
+                     */
+                    bool FailedPagesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>解析成功页数。</p>
+                     * @return SuccessPageNum <p>解析成功页数。</p>
+                     * 
+                     */
+                    int64_t GetSuccessPageNum() const;
+
+                    /**
+                     * 判断参数 SuccessPageNum 是否已赋值
+                     * @return SuccessPageNum 是否已赋值
+                     * 
+                     */
+                    bool SuccessPageNumHasBeenSet() const;
+
+                    /**
+                     * 获取<p>解析失败页数。</p>
+                     * @return FailPageNum <p>解析失败页数。</p>
+                     * 
+                     */
+                    int64_t GetFailPageNum() const;
+
+                    /**
+                     * 判断参数 FailPageNum 是否已赋值
+                     * @return FailPageNum 是否已赋值
+                     * 
+                     */
+                    bool FailPageNumHasBeenSet() const;
+
                 private:
 
                     /**
@@ -64,6 +107,24 @@ namespace TencentCloud
                      */
                     std::string m_resultUrl;
                     bool m_resultUrlHasBeenSet;
+
+                    /**
+                     * <p>解析失败的页码列表。</p>
+                     */
+                    std::vector<ReconstructDocumentFailedPage> m_failedPages;
+                    bool m_failedPagesHasBeenSet;
+
+                    /**
+                     * <p>解析成功页数。</p>
+                     */
+                    int64_t m_successPageNum;
+                    bool m_successPageNumHasBeenSet;
+
+                    /**
+                     * <p>解析失败页数。</p>
+                     */
+                    int64_t m_failPageNum;
+                    bool m_failPageNumHasBeenSet;
 
                 };
             }

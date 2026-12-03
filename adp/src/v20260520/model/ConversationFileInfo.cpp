@@ -27,8 +27,8 @@ ConversationFileInfo::ConversationFileInfo() :
     m_fileSizeHasBeenSet(false),
     m_fileTypeHasBeenSet(false),
     m_fileUrlHasBeenSet(false),
-    m_localPathHasBeenSet(false),
-    m_auditStatusHasBeenSet(false)
+    m_auditStatusHasBeenSet(false),
+    m_localPathHasBeenSet(false)
 {
 }
 
@@ -97,16 +97,6 @@ CoreInternalOutcome ConversationFileInfo::Deserialize(const rapidjson::Value &va
         m_fileUrlHasBeenSet = true;
     }
 
-    if (value.HasMember("LocalPath") && !value["LocalPath"].IsNull())
-    {
-        if (!value["LocalPath"].IsString())
-        {
-            return CoreInternalOutcome(Core::Error("response `ConversationFileInfo.LocalPath` IsString=false incorrectly").SetRequestId(requestId));
-        }
-        m_localPath = string(value["LocalPath"].GetString());
-        m_localPathHasBeenSet = true;
-    }
-
     if (value.HasMember("AuditStatus") && !value["AuditStatus"].IsNull())
     {
         if (!value["AuditStatus"].IsUint64())
@@ -115,6 +105,16 @@ CoreInternalOutcome ConversationFileInfo::Deserialize(const rapidjson::Value &va
         }
         m_auditStatus = value["AuditStatus"].GetUint64();
         m_auditStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("LocalPath") && !value["LocalPath"].IsNull())
+    {
+        if (!value["LocalPath"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConversationFileInfo.LocalPath` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_localPath = string(value["LocalPath"].GetString());
+        m_localPathHasBeenSet = true;
     }
 
 
@@ -172,20 +172,20 @@ void ConversationFileInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         value.AddMember(iKey, rapidjson::Value(m_fileUrl.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_localPathHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "LocalPath";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, rapidjson::Value(m_localPath.c_str(), allocator).Move(), allocator);
-    }
-
     if (m_auditStatusHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "AuditStatus";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_auditStatus, allocator);
+    }
+
+    if (m_localPathHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LocalPath";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_localPath.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -287,22 +287,6 @@ bool ConversationFileInfo::FileUrlHasBeenSet() const
     return m_fileUrlHasBeenSet;
 }
 
-string ConversationFileInfo::GetLocalPath() const
-{
-    return m_localPath;
-}
-
-void ConversationFileInfo::SetLocalPath(const string& _localPath)
-{
-    m_localPath = _localPath;
-    m_localPathHasBeenSet = true;
-}
-
-bool ConversationFileInfo::LocalPathHasBeenSet() const
-{
-    return m_localPathHasBeenSet;
-}
-
 uint64_t ConversationFileInfo::GetAuditStatus() const
 {
     return m_auditStatus;
@@ -317,5 +301,21 @@ void ConversationFileInfo::SetAuditStatus(const uint64_t& _auditStatus)
 bool ConversationFileInfo::AuditStatusHasBeenSet() const
 {
     return m_auditStatusHasBeenSet;
+}
+
+string ConversationFileInfo::GetLocalPath() const
+{
+    return m_localPath;
+}
+
+void ConversationFileInfo::SetLocalPath(const string& _localPath)
+{
+    m_localPath = _localPath;
+    m_localPathHasBeenSet = true;
+}
+
+bool ConversationFileInfo::LocalPathHasBeenSet() const
+{
+    return m_localPathHasBeenSet;
 }
 

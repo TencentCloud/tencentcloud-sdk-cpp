@@ -23,7 +23,8 @@ using namespace std;
 SearchContext::SearchContext() :
     m_callSourceHasBeenSet(false),
     m_domainHasBeenSet(false),
-    m_visitorIdHasBeenSet(false)
+    m_visitorIdHasBeenSet(false),
+    m_spaceIdHasBeenSet(false)
 {
 }
 
@@ -62,6 +63,16 @@ CoreInternalOutcome SearchContext::Deserialize(const rapidjson::Value &value)
         m_visitorIdHasBeenSet = true;
     }
 
+    if (value.HasMember("SpaceId") && !value["SpaceId"].IsNull())
+    {
+        if (!value["SpaceId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SearchContext.SpaceId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_spaceId = string(value["SpaceId"].GetString());
+        m_spaceIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -91,6 +102,14 @@ void SearchContext::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "VisitorId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_visitorId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -142,5 +161,21 @@ void SearchContext::SetVisitorId(const string& _visitorId)
 bool SearchContext::VisitorIdHasBeenSet() const
 {
     return m_visitorIdHasBeenSet;
+}
+
+string SearchContext::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void SearchContext::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool SearchContext::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
 }
 

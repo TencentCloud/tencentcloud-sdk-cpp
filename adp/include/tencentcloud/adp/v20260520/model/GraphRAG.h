@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>是否启用</p>
-                     * @return Enabled <p>是否启用</p>
+                     * 获取是否启用
+                     * @return Enabled 是否启用
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置<p>是否启用</p>
-                     * @param _enabled <p>是否启用</p>
+                     * 设置是否启用
+                     * @param _enabled 是否启用
                      * 
                      */
                     void SetEnabled(const bool& _enabled);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>是否启用</p>
+                     * 是否启用
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;

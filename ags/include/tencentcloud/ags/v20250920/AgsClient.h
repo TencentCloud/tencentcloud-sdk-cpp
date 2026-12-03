@@ -53,6 +53,10 @@
 #include <tencentcloud/ags/v20250920/model/CreateSessionResponse.h>
 #include <tencentcloud/ags/v20250920/model/CreateSessionSpaceRequest.h>
 #include <tencentcloud/ags/v20250920/model/CreateSessionSpaceResponse.h>
+#include <tencentcloud/ags/v20250920/model/CreateVolumeRequest.h>
+#include <tencentcloud/ags/v20250920/model/CreateVolumeResponse.h>
+#include <tencentcloud/ags/v20250920/model/CreateVolumeTemplateRequest.h>
+#include <tencentcloud/ags/v20250920/model/CreateVolumeTemplateResponse.h>
 #include <tencentcloud/ags/v20250920/model/DeleteAPIKeyRequest.h>
 #include <tencentcloud/ags/v20250920/model/DeleteAPIKeyResponse.h>
 #include <tencentcloud/ags/v20250920/model/DeleteDeploymentRequest.h>
@@ -75,6 +79,10 @@
 #include <tencentcloud/ags/v20250920/model/DeleteSessionResponse.h>
 #include <tencentcloud/ags/v20250920/model/DeleteSessionSpaceRequest.h>
 #include <tencentcloud/ags/v20250920/model/DeleteSessionSpaceResponse.h>
+#include <tencentcloud/ags/v20250920/model/DeleteVolumeRequest.h>
+#include <tencentcloud/ags/v20250920/model/DeleteVolumeResponse.h>
+#include <tencentcloud/ags/v20250920/model/DeleteVolumeTemplateRequest.h>
+#include <tencentcloud/ags/v20250920/model/DeleteVolumeTemplateResponse.h>
 #include <tencentcloud/ags/v20250920/model/DescribeAPIKeyListRequest.h>
 #include <tencentcloud/ags/v20250920/model/DescribeAPIKeyListResponse.h>
 #include <tencentcloud/ags/v20250920/model/DescribeDeploymentRequest.h>
@@ -127,6 +135,10 @@
 #include <tencentcloud/ags/v20250920/model/DescribeSessionSpacesResponse.h>
 #include <tencentcloud/ags/v20250920/model/DescribeSessionsRequest.h>
 #include <tencentcloud/ags/v20250920/model/DescribeSessionsResponse.h>
+#include <tencentcloud/ags/v20250920/model/DescribeVolumeListRequest.h>
+#include <tencentcloud/ags/v20250920/model/DescribeVolumeListResponse.h>
+#include <tencentcloud/ags/v20250920/model/DescribeVolumeTemplateListRequest.h>
+#include <tencentcloud/ags/v20250920/model/DescribeVolumeTemplateListResponse.h>
 #include <tencentcloud/ags/v20250920/model/GetSkillPackageDownloadURLRequest.h>
 #include <tencentcloud/ags/v20250920/model/GetSkillPackageDownloadURLResponse.h>
 #include <tencentcloud/ags/v20250920/model/GetSkillPackageUploadURLRequest.h>
@@ -163,6 +175,10 @@
 #include <tencentcloud/ags/v20250920/model/UpdateSandboxInstanceResponse.h>
 #include <tencentcloud/ags/v20250920/model/UpdateSandboxToolRequest.h>
 #include <tencentcloud/ags/v20250920/model/UpdateSandboxToolResponse.h>
+#include <tencentcloud/ags/v20250920/model/UpdateVolumeRequest.h>
+#include <tencentcloud/ags/v20250920/model/UpdateVolumeResponse.h>
+#include <tencentcloud/ags/v20250920/model/UpdateVolumeTemplateRequest.h>
+#include <tencentcloud/ags/v20250920/model/UpdateVolumeTemplateResponse.h>
 
 
 namespace TencentCloud
@@ -222,6 +238,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateSessionSpaceResponse> CreateSessionSpaceOutcome;
                 typedef std::future<CreateSessionSpaceOutcome> CreateSessionSpaceOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::CreateSessionSpaceRequest&, CreateSessionSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSessionSpaceAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateVolumeResponse> CreateVolumeOutcome;
+                typedef std::future<CreateVolumeOutcome> CreateVolumeOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::CreateVolumeRequest&, CreateVolumeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateVolumeAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateVolumeTemplateResponse> CreateVolumeTemplateOutcome;
+                typedef std::future<CreateVolumeTemplateOutcome> CreateVolumeTemplateOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::CreateVolumeTemplateRequest&, CreateVolumeTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateVolumeTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteAPIKeyResponse> DeleteAPIKeyOutcome;
                 typedef std::future<DeleteAPIKeyOutcome> DeleteAPIKeyOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::DeleteAPIKeyRequest&, DeleteAPIKeyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAPIKeyAsyncHandler;
@@ -255,6 +277,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteSessionSpaceResponse> DeleteSessionSpaceOutcome;
                 typedef std::future<DeleteSessionSpaceOutcome> DeleteSessionSpaceOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::DeleteSessionSpaceRequest&, DeleteSessionSpaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSessionSpaceAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteVolumeResponse> DeleteVolumeOutcome;
+                typedef std::future<DeleteVolumeOutcome> DeleteVolumeOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::DeleteVolumeRequest&, DeleteVolumeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteVolumeAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteVolumeTemplateResponse> DeleteVolumeTemplateOutcome;
+                typedef std::future<DeleteVolumeTemplateOutcome> DeleteVolumeTemplateOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::DeleteVolumeTemplateRequest&, DeleteVolumeTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteVolumeTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAPIKeyListResponse> DescribeAPIKeyListOutcome;
                 typedef std::future<DescribeAPIKeyListOutcome> DescribeAPIKeyListOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::DescribeAPIKeyListRequest&, DescribeAPIKeyListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAPIKeyListAsyncHandler;
@@ -333,6 +361,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeSessionsResponse> DescribeSessionsOutcome;
                 typedef std::future<DescribeSessionsOutcome> DescribeSessionsOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::DescribeSessionsRequest&, DescribeSessionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSessionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeVolumeListResponse> DescribeVolumeListOutcome;
+                typedef std::future<DescribeVolumeListOutcome> DescribeVolumeListOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::DescribeVolumeListRequest&, DescribeVolumeListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVolumeListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeVolumeTemplateListResponse> DescribeVolumeTemplateListOutcome;
+                typedef std::future<DescribeVolumeTemplateListOutcome> DescribeVolumeTemplateListOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::DescribeVolumeTemplateListRequest&, DescribeVolumeTemplateListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVolumeTemplateListAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetSkillPackageDownloadURLResponse> GetSkillPackageDownloadURLOutcome;
                 typedef std::future<GetSkillPackageDownloadURLOutcome> GetSkillPackageDownloadURLOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::GetSkillPackageDownloadURLRequest&, GetSkillPackageDownloadURLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetSkillPackageDownloadURLAsyncHandler;
@@ -387,6 +421,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateSandboxToolResponse> UpdateSandboxToolOutcome;
                 typedef std::future<UpdateSandboxToolOutcome> UpdateSandboxToolOutcomeCallable;
                 typedef std::function<void(const AgsClient*, const Model::UpdateSandboxToolRequest&, UpdateSandboxToolOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateSandboxToolAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateVolumeResponse> UpdateVolumeOutcome;
+                typedef std::future<UpdateVolumeOutcome> UpdateVolumeOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::UpdateVolumeRequest&, UpdateVolumeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateVolumeAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateVolumeTemplateResponse> UpdateVolumeTemplateOutcome;
+                typedef std::future<UpdateVolumeTemplateOutcome> UpdateVolumeTemplateOutcomeCallable;
+                typedef std::function<void(const AgsClient*, const Model::UpdateVolumeTemplateRequest&, UpdateVolumeTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateVolumeTemplateAsyncHandler;
 
 
 
@@ -533,6 +573,24 @@ namespace TencentCloud
                 CreateSessionSpaceOutcomeCallable CreateSessionSpaceCallable(const Model::CreateSessionSpaceRequest& request);
 
                 /**
+                 *创建 Volume
+                 * @param req CreateVolumeRequest
+                 * @return CreateVolumeOutcome
+                 */
+                CreateVolumeOutcome CreateVolume(const Model::CreateVolumeRequest &request);
+                void CreateVolumeAsync(const Model::CreateVolumeRequest& request, const CreateVolumeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateVolumeOutcomeCallable CreateVolumeCallable(const Model::CreateVolumeRequest& request);
+
+                /**
+                 *创建 VolumeTemplate
+                 * @param req CreateVolumeTemplateRequest
+                 * @return CreateVolumeTemplateOutcome
+                 */
+                CreateVolumeTemplateOutcome CreateVolumeTemplate(const Model::CreateVolumeTemplateRequest &request);
+                void CreateVolumeTemplateAsync(const Model::CreateVolumeTemplateRequest& request, const CreateVolumeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateVolumeTemplateOutcomeCallable CreateVolumeTemplateCallable(const Model::CreateVolumeTemplateRequest& request);
+
+                /**
                  *删除API密钥。注意区别于腾讯云Secret ID Secret Key，本接口删除的是Agent Sandbox专用API key。
                  * @param req DeleteAPIKeyRequest
                  * @return DeleteAPIKeyOutcome
@@ -632,6 +690,24 @@ namespace TencentCloud
                 DeleteSessionSpaceOutcome DeleteSessionSpace(const Model::DeleteSessionSpaceRequest &request);
                 void DeleteSessionSpaceAsync(const Model::DeleteSessionSpaceRequest& request, const DeleteSessionSpaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteSessionSpaceOutcomeCallable DeleteSessionSpaceCallable(const Model::DeleteSessionSpaceRequest& request);
+
+                /**
+                 *删除 Volume
+                 * @param req DeleteVolumeRequest
+                 * @return DeleteVolumeOutcome
+                 */
+                DeleteVolumeOutcome DeleteVolume(const Model::DeleteVolumeRequest &request);
+                void DeleteVolumeAsync(const Model::DeleteVolumeRequest& request, const DeleteVolumeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteVolumeOutcomeCallable DeleteVolumeCallable(const Model::DeleteVolumeRequest& request);
+
+                /**
+                 *删除 VolumeTemplate
+                 * @param req DeleteVolumeTemplateRequest
+                 * @return DeleteVolumeTemplateOutcome
+                 */
+                DeleteVolumeTemplateOutcome DeleteVolumeTemplate(const Model::DeleteVolumeTemplateRequest &request);
+                void DeleteVolumeTemplateAsync(const Model::DeleteVolumeTemplateRequest& request, const DeleteVolumeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteVolumeTemplateOutcomeCallable DeleteVolumeTemplateCallable(const Model::DeleteVolumeTemplateRequest& request);
 
                 /**
                  *获取API密钥列表，包含API密钥简略信息，包含名称、创建时间等。
@@ -874,6 +950,24 @@ namespace TencentCloud
                 DescribeSessionsOutcomeCallable DescribeSessionsCallable(const Model::DescribeSessionsRequest& request);
 
                 /**
+                 *查询 Volume 列表
+                 * @param req DescribeVolumeListRequest
+                 * @return DescribeVolumeListOutcome
+                 */
+                DescribeVolumeListOutcome DescribeVolumeList(const Model::DescribeVolumeListRequest &request);
+                void DescribeVolumeListAsync(const Model::DescribeVolumeListRequest& request, const DescribeVolumeListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeVolumeListOutcomeCallable DescribeVolumeListCallable(const Model::DescribeVolumeListRequest& request);
+
+                /**
+                 *查询 VolumeTemplate 列表
+                 * @param req DescribeVolumeTemplateListRequest
+                 * @return DescribeVolumeTemplateListOutcome
+                 */
+                DescribeVolumeTemplateListOutcome DescribeVolumeTemplateList(const Model::DescribeVolumeTemplateListRequest &request);
+                void DescribeVolumeTemplateListAsync(const Model::DescribeVolumeTemplateListRequest& request, const DescribeVolumeTemplateListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeVolumeTemplateListOutcomeCallable DescribeVolumeTemplateListCallable(const Model::DescribeVolumeTemplateListRequest& request);
+
+                /**
                  *获取 Skill 包下载 URL。VersionId 与 Label 互斥；均省略时使用 Stable。响应包含 ResolvedVersionId，便于调用方回填。
                  * @param req GetSkillPackageDownloadURLRequest
                  * @return GetSkillPackageDownloadURLOutcome
@@ -1035,6 +1129,24 @@ namespace TencentCloud
                 UpdateSandboxToolOutcome UpdateSandboxTool(const Model::UpdateSandboxToolRequest &request);
                 void UpdateSandboxToolAsync(const Model::UpdateSandboxToolRequest& request, const UpdateSandboxToolAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UpdateSandboxToolOutcomeCallable UpdateSandboxToolCallable(const Model::UpdateSandboxToolRequest& request);
+
+                /**
+                 *更新 Volume
+                 * @param req UpdateVolumeRequest
+                 * @return UpdateVolumeOutcome
+                 */
+                UpdateVolumeOutcome UpdateVolume(const Model::UpdateVolumeRequest &request);
+                void UpdateVolumeAsync(const Model::UpdateVolumeRequest& request, const UpdateVolumeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateVolumeOutcomeCallable UpdateVolumeCallable(const Model::UpdateVolumeRequest& request);
+
+                /**
+                 *更新 VolumeTemplate
+                 * @param req UpdateVolumeTemplateRequest
+                 * @return UpdateVolumeTemplateOutcome
+                 */
+                UpdateVolumeTemplateOutcome UpdateVolumeTemplate(const Model::UpdateVolumeTemplateRequest &request);
+                void UpdateVolumeTemplateAsync(const Model::UpdateVolumeTemplateRequest& request, const UpdateVolumeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateVolumeTemplateOutcomeCallable UpdateVolumeTemplateCallable(const Model::UpdateVolumeTemplateRequest& request);
 
             };
         }

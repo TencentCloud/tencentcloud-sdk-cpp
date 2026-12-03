@@ -67,6 +67,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/CreateCloudNativeAPIGatewayCanaryRuleResponse.h
   include/tencentcloud/tse/v20201207/model/CloudNativeAPIGatewayLLMModelAPI.h
   include/tencentcloud/tse/v20201207/model/CustomGuardrailResourceRefInput.h
+  include/tencentcloud/tse/v20201207/model/ZooKeeperConfigInfo.h
   include/tencentcloud/tse/v20201207/model/DeleteGovernanceNamespacesResponse.h
   include/tencentcloud/tse/v20201207/model/Label.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayRoutesResponse.h
@@ -659,6 +660,7 @@ set(tse_src
   src/v20201207/model/CreateCloudNativeAPIGatewayCanaryRuleResponse.cpp
   src/v20201207/model/CloudNativeAPIGatewayLLMModelAPI.cpp
   src/v20201207/model/CustomGuardrailResourceRefInput.cpp
+  src/v20201207/model/ZooKeeperConfigInfo.cpp
   src/v20201207/model/DeleteGovernanceNamespacesResponse.cpp
   src/v20201207/model/Label.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayRoutesResponse.cpp

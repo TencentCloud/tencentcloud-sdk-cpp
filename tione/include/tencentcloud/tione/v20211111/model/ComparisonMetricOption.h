@@ -1,0 +1,111 @@
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+#ifndef TENCENTCLOUD_TIONE_V20211111_MODEL_COMPARISONMETRICOPTION_H_
+#define TENCENTCLOUD_TIONE_V20211111_MODEL_COMPARISONMETRICOPTION_H_
+
+#include <string>
+#include <vector>
+#include <map>
+#include <tencentcloud/core/utils/rapidjson/document.h>
+#include <tencentcloud/core/utils/rapidjson/writer.h>
+#include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
+#include <tencentcloud/core/AbstractModel.h>
+
+
+namespace TencentCloud
+{
+    namespace Tione
+    {
+        namespace V20211111
+        {
+            namespace Model
+            {
+                /**
+                * 任务报告对比中某个评测项下的可选指标
+                */
+                class ComparisonMetricOption : public AbstractModel
+                {
+                public:
+                    ComparisonMetricOption();
+                    ~ComparisonMetricOption() = default;
+                    void ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const;
+                    CoreInternalOutcome Deserialize(const rapidjson::Value &value);
+
+
+                    /**
+                     * 获取指标名称
+                     * @return Name 指标名称
+                     * 
+                     */
+                    std::string GetName() const;
+
+                    /**
+                     * 设置指标名称
+                     * @param _name 指标名称
+                     * 
+                     */
+                    void SetName(const std::string& _name);
+
+                    /**
+                     * 判断参数 Name 是否已赋值
+                     * @return Name 是否已赋值
+                     * 
+                     */
+                    bool NameHasBeenSet() const;
+
+                    /**
+                     * 获取指标单位；效果指标取落库结果里的单位，性能指标按既有约定含在指标名中，此时为空
+                     * @return Unit 指标单位；效果指标取落库结果里的单位，性能指标按既有约定含在指标名中，此时为空
+                     * 
+                     */
+                    std::string GetUnit() const;
+
+                    /**
+                     * 设置指标单位；效果指标取落库结果里的单位，性能指标按既有约定含在指标名中，此时为空
+                     * @param _unit 指标单位；效果指标取落库结果里的单位，性能指标按既有约定含在指标名中，此时为空
+                     * 
+                     */
+                    void SetUnit(const std::string& _unit);
+
+                    /**
+                     * 判断参数 Unit 是否已赋值
+                     * @return Unit 是否已赋值
+                     * 
+                     */
+                    bool UnitHasBeenSet() const;
+
+                private:
+
+                    /**
+                     * 指标名称
+                     */
+                    std::string m_name;
+                    bool m_nameHasBeenSet;
+
+                    /**
+                     * 指标单位；效果指标取落库结果里的单位，性能指标按既有约定含在指标名中，此时为空
+                     */
+                    std::string m_unit;
+                    bool m_unitHasBeenSet;
+
+                };
+            }
+        }
+    }
+}
+
+#endif // !TENCENTCLOUD_TIONE_V20211111_MODEL_COMPARISONMETRICOPTION_H_

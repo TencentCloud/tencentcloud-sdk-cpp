@@ -126,6 +126,27 @@ namespace TencentCloud
                      */
                     bool UseNewModelHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否输出单元格坐标。注：仅当UseNewModel=true时支持。</p><p>默认值：false</p>
+                     * @return EnableTableCellCoord <p>是否输出单元格坐标。注：仅当UseNewModel=true时支持。</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetEnableTableCellCoord() const;
+
+                    /**
+                     * 设置<p>是否输出单元格坐标。注：仅当UseNewModel=true时支持。</p><p>默认值：false</p>
+                     * @param _enableTableCellCoord <p>是否输出单元格坐标。注：仅当UseNewModel=true时支持。</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetEnableTableCellCoord(const bool& _enableTableCellCoord);
+
+                    /**
+                     * 判断参数 EnableTableCellCoord 是否已赋值
+                     * @return EnableTableCellCoord 是否已赋值
+                     * 
+                     */
+                    bool EnableTableCellCoordHasBeenSet() const;
+
                 private:
 
                     /**
@@ -151,6 +172,12 @@ namespace TencentCloud
                      */
                     bool m_useNewModel;
                     bool m_useNewModelHasBeenSet;
+
+                    /**
+                     * <p>是否输出单元格坐标。注：仅当UseNewModel=true时支持。</p><p>默认值：false</p>
+                     */
+                    bool m_enableTableCellCoord;
+                    bool m_enableTableCellCoordHasBeenSet;
 
                 };
             }

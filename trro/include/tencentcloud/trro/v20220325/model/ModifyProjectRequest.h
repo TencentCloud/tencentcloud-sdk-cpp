@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取目标修改项目的项目ID
-                     * @return ProjectId 目标修改项目的项目ID
+                     * 获取<p>项目ID</p>
+                     * @return ProjectId <p>项目ID</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置目标修改项目的项目ID
-                     * @param _projectId 目标修改项目的项目ID
+                     * 设置<p>项目ID</p>
+                     * @param _projectId <p>项目ID</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取修改后的项目名称，不填则不修改
-                     * @return ProjectName 修改后的项目名称，不填则不修改
+                     * 获取<p>修改后的项目名称，不填则不修改</p>
+                     * @return ProjectName <p>修改后的项目名称，不填则不修改</p>
                      * 
                      */
                     std::string GetProjectName() const;
 
                     /**
-                     * 设置修改后的项目名称，不填则不修改
-                     * @param _projectName 修改后的项目名称，不填则不修改
+                     * 设置<p>修改后的项目名称，不填则不修改</p>
+                     * @param _projectName <p>修改后的项目名称，不填则不修改</p>
                      * 
                      */
                     void SetProjectName(const std::string& _projectName);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectNameHasBeenSet() const;
 
                     /**
-                     * 获取修改后的项目描述，不填则不修改
-                     * @return ProjectDescription 修改后的项目描述，不填则不修改
+                     * 获取<p>修改后的项目描述，不填则不修改</p>
+                     * @return ProjectDescription <p>修改后的项目描述，不填则不修改</p>
                      * 
                      */
                     std::string GetProjectDescription() const;
 
                     /**
-                     * 设置修改后的项目描述，不填则不修改
-                     * @param _projectDescription 修改后的项目描述，不填则不修改
+                     * 设置<p>修改后的项目描述，不填则不修改</p>
+                     * @param _projectDescription <p>修改后的项目描述，不填则不修改</p>
                      * 
                      */
                     void SetProjectDescription(const std::string& _projectDescription);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ProjectDescriptionHasBeenSet() const;
 
                     /**
-                     * 获取修改后的权限模式，black为黑名单，white为白名单,不填则不修改
-                     * @return PolicyMode 修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+                     * 获取<p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
+                     * @return PolicyMode <p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
                      * 
                      */
                     std::string GetPolicyMode() const;
 
                     /**
-                     * 设置修改后的权限模式，black为黑名单，white为白名单,不填则不修改
-                     * @param _policyMode 修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+                     * 设置<p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
+                     * @param _policyMode <p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
                      * 
                      */
                     void SetPolicyMode(const std::string& _policyMode);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 目标修改项目的项目ID
+                     * <p>项目ID</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * 修改后的项目名称，不填则不修改
+                     * <p>修改后的项目名称，不填则不修改</p>
                      */
                     std::string m_projectName;
                     bool m_projectNameHasBeenSet;
 
                     /**
-                     * 修改后的项目描述，不填则不修改
+                     * <p>修改后的项目描述，不填则不修改</p>
                      */
                     std::string m_projectDescription;
                     bool m_projectDescriptionHasBeenSet;
 
                     /**
-                     * 修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+                     * <p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
                      */
                     std::string m_policyMode;
                     bool m_policyModeHasBeenSet;

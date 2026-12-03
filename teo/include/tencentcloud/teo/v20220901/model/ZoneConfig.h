@@ -47,6 +47,7 @@
 #include <tencentcloud/teo/v20220901/model/NetworkErrorLoggingParameters.h>
 #include <tencentcloud/teo/v20220901/model/AccelerateMainlandParameters.h>
 #include <tencentcloud/teo/v20220901/model/StandardDebugParameters.h>
+#include <tencentcloud/teo/v20220901/model/URLNormalizationParameters.h>
 
 
 namespace TencentCloud
@@ -644,6 +645,31 @@ namespace TencentCloud
                      */
                     bool StandardDebugHasBeenSet() const;
 
+                    /**
+                     * 获取<p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return URLNormalization <p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    URLNormalizationParameters GetURLNormalization() const;
+
+                    /**
+                     * 设置<p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _uRLNormalization <p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetURLNormalization(const URLNormalizationParameters& _uRLNormalization);
+
+                    /**
+                     * 判断参数 URLNormalization 是否已赋值
+                     * @return URLNormalization 是否已赋值
+                     * 
+                     */
+                    bool URLNormalizationHasBeenSet() const;
+
                 private:
 
                     /**
@@ -806,6 +832,13 @@ namespace TencentCloud
                      */
                     StandardDebugParameters m_standardDebug;
                     bool m_standardDebugHasBeenSet;
+
+                    /**
+                     * <p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    URLNormalizationParameters m_uRLNormalization;
+                    bool m_uRLNormalizationHasBeenSet;
 
                 };
             }

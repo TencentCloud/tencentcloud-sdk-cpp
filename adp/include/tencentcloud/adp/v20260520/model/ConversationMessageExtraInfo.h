@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/adp/v20260520/model/CommandExecutionInfo.h>
 
 
 namespace TencentCloud
@@ -278,6 +279,27 @@ namespace TencentCloud
                     bool CanRateHasBeenSet() const;
 
                     /**
+                     * 获取<p>命令执行信息</p>
+                     * @return CommandExecutionInfo <p>命令执行信息</p>
+                     * 
+                     */
+                    std::vector<CommandExecutionInfo> GetCommandExecutionInfo() const;
+
+                    /**
+                     * 设置<p>命令执行信息</p>
+                     * @param _commandExecutionInfo <p>命令执行信息</p>
+                     * 
+                     */
+                    void SetCommandExecutionInfo(const std::vector<CommandExecutionInfo>& _commandExecutionInfo);
+
+                    /**
+                     * 判断参数 CommandExecutionInfo 是否已赋值
+                     * @return CommandExecutionInfo 是否已赋值
+                     * 
+                     */
+                    bool CommandExecutionInfoHasBeenSet() const;
+
+                    /**
                      * 获取<p>消息处理开始时间戳（毫秒）</p>
                      * @return EndTime <p>消息处理开始时间戳（毫秒）</p>
                      * 
@@ -339,6 +361,48 @@ namespace TencentCloud
                      * 
                      */
                     bool IsModelGeneratedHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否是子 Agent 的消息</p>
+                     * @return IsSubAgent <p>是否是子 Agent 的消息</p>
+                     * 
+                     */
+                    bool GetIsSubAgent() const;
+
+                    /**
+                     * 设置<p>是否是子 Agent 的消息</p>
+                     * @param _isSubAgent <p>是否是子 Agent 的消息</p>
+                     * 
+                     */
+                    void SetIsSubAgent(const bool& _isSubAgent);
+
+                    /**
+                     * 判断参数 IsSubAgent 是否已赋值
+                     * @return IsSubAgent 是否已赋值
+                     * 
+                     */
+                    bool IsSubAgentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否是 Agent Team 模式下的 teammate 成员</p>
+                     * @return IsTeammate <p>是否是 Agent Team 模式下的 teammate 成员</p>
+                     * 
+                     */
+                    bool GetIsTeammate() const;
+
+                    /**
+                     * 设置<p>是否是 Agent Team 模式下的 teammate 成员</p>
+                     * @param _isTeammate <p>是否是 Agent Team 模式下的 teammate 成员</p>
+                     * 
+                     */
+                    void SetIsTeammate(const bool& _isTeammate);
+
+                    /**
+                     * 判断参数 IsTeammate 是否已赋值
+                     * @return IsTeammate 是否已赋值
+                     * 
+                     */
+                    bool IsTeammateHasBeenSet() const;
 
                     /**
                      * 获取<p>用户反馈标签列表</p>
@@ -425,27 +489,6 @@ namespace TencentCloud
                     bool SubAgentRunIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否是子 Agent 的消息</p>
-                     * @return IsSubAgent <p>是否是子 Agent 的消息</p>
-                     * 
-                     */
-                    bool GetIsSubAgent() const;
-
-                    /**
-                     * 设置<p>是否是子 Agent 的消息</p>
-                     * @param _isSubAgent <p>是否是子 Agent 的消息</p>
-                     * 
-                     */
-                    void SetIsSubAgent(const bool& _isSubAgent);
-
-                    /**
-                     * 判断参数 IsSubAgent 是否已赋值
-                     * @return IsSubAgent 是否已赋值
-                     * 
-                     */
-                    bool IsSubAgentHasBeenSet() const;
-
-                    /**
                      * 获取<p>子 Agent 线程 ID</p>
                      * @return SubAgentThreadId <p>子 Agent 线程 ID</p>
                      * 
@@ -465,27 +508,6 @@ namespace TencentCloud
                      * 
                      */
                     bool SubAgentThreadIdHasBeenSet() const;
-
-                    /**
-                     * 获取<p>是否是 Agent Team 模式下的 teammate 成员</p>
-                     * @return IsTeammate <p>是否是 Agent Team 模式下的 teammate 成员</p>
-                     * 
-                     */
-                    bool GetIsTeammate() const;
-
-                    /**
-                     * 设置<p>是否是 Agent Team 模式下的 teammate 成员</p>
-                     * @param _isTeammate <p>是否是 Agent Team 模式下的 teammate 成员</p>
-                     * 
-                     */
-                    void SetIsTeammate(const bool& _isTeammate);
-
-                    /**
-                     * 判断参数 IsTeammate 是否已赋值
-                     * @return IsTeammate 是否已赋值
-                     * 
-                     */
-                    bool IsTeammateHasBeenSet() const;
 
                     /**
                      * 获取<p>Agent Team 模式下的 teammate 名称</p>
@@ -528,6 +550,27 @@ namespace TencentCloud
                      * 
                      */
                     bool WorkflowNodeNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>工具描述</p>
+                     * @return ToolDescription <p>工具描述</p>
+                     * 
+                     */
+                    std::string GetToolDescription() const;
+
+                    /**
+                     * 设置<p>工具描述</p>
+                     * @param _toolDescription <p>工具描述</p>
+                     * 
+                     */
+                    void SetToolDescription(const std::string& _toolDescription);
+
+                    /**
+                     * 判断参数 ToolDescription 是否已赋值
+                     * @return ToolDescription 是否已赋值
+                     * 
+                     */
+                    bool ToolDescriptionHasBeenSet() const;
 
                 private:
 
@@ -598,6 +641,12 @@ namespace TencentCloud
                     bool m_canRateHasBeenSet;
 
                     /**
+                     * <p>命令执行信息</p>
+                     */
+                    std::vector<CommandExecutionInfo> m_commandExecutionInfo;
+                    bool m_commandExecutionInfoHasBeenSet;
+
+                    /**
                      * <p>消息处理开始时间戳（毫秒）</p>
                      */
                     std::string m_endTime;
@@ -614,6 +663,18 @@ namespace TencentCloud
                      */
                     bool m_isModelGenerated;
                     bool m_isModelGeneratedHasBeenSet;
+
+                    /**
+                     * <p>是否是子 Agent 的消息</p>
+                     */
+                    bool m_isSubAgent;
+                    bool m_isSubAgentHasBeenSet;
+
+                    /**
+                     * <p>是否是 Agent Team 模式下的 teammate 成员</p>
+                     */
+                    bool m_isTeammate;
+                    bool m_isTeammateHasBeenSet;
 
                     /**
                      * <p>用户反馈标签列表</p>
@@ -640,22 +701,10 @@ namespace TencentCloud
                     bool m_subAgentRunIdHasBeenSet;
 
                     /**
-                     * <p>是否是子 Agent 的消息</p>
-                     */
-                    bool m_isSubAgent;
-                    bool m_isSubAgentHasBeenSet;
-
-                    /**
                      * <p>子 Agent 线程 ID</p>
                      */
                     std::string m_subAgentThreadId;
                     bool m_subAgentThreadIdHasBeenSet;
-
-                    /**
-                     * <p>是否是 Agent Team 模式下的 teammate 成员</p>
-                     */
-                    bool m_isTeammate;
-                    bool m_isTeammateHasBeenSet;
 
                     /**
                      * <p>Agent Team 模式下的 teammate 名称</p>
@@ -668,6 +717,12 @@ namespace TencentCloud
                      */
                     std::string m_workflowNodeName;
                     bool m_workflowNodeNameHasBeenSet;
+
+                    /**
+                     * <p>工具描述</p>
+                     */
+                    std::string m_toolDescription;
+                    bool m_toolDescriptionHasBeenSet;
 
                 };
             }

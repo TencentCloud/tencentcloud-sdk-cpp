@@ -30,6 +30,8 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/CloudSkillSourceInput.h
   include/tencentcloud/ags/v20250920/model/CreatePreCacheImageTaskResponse.h
   include/tencentcloud/ags/v20250920/model/QuotaResourceInfo.h
+  include/tencentcloud/ags/v20250920/model/CfsSpec.h
+  include/tencentcloud/ags/v20250920/model/CreateVolumeRequest.h
   include/tencentcloud/ags/v20250920/model/DeletePreCacheImageCleanupPolicyResponse.h
   include/tencentcloud/ags/v20250920/model/ResumeSandboxInstanceRequest.h
   include/tencentcloud/ags/v20250920/model/UpdatePreCacheImageCleanupPolicyRequest.h
@@ -65,6 +67,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/CloudVersionApprovalAction.h
   include/tencentcloud/ags/v20250920/model/VPCConfig.h
   include/tencentcloud/ags/v20250920/model/CreateRegistryResponse.h
+  include/tencentcloud/ags/v20250920/model/DeleteVolumeTemplateRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteAPIKeyRequest.h
   include/tencentcloud/ags/v20250920/model/ProbeConfiguration.h
   include/tencentcloud/ags/v20250920/model/DeleteDeploymentRequest.h
@@ -74,33 +77,40 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeSessionSpacesResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRecordVersionListResponse.h
   include/tencentcloud/ags/v20250920/model/DeleteSandboxSnapshotResponse.h
+  include/tencentcloud/ags/v20250920/model/DescribeVolumeTemplateListResponse.h
   include/tencentcloud/ags/v20250920/model/CreatePreCacheImageCleanupPolicyResponse.h
   include/tencentcloud/ags/v20250920/model/DescribePreCacheImageListRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRecordVersionListRequest.h
   include/tencentcloud/ags/v20250920/model/RejectRegistryRecordRequest.h
   include/tencentcloud/ags/v20250920/model/CreateDeploymentRequest.h
+  include/tencentcloud/ags/v20250920/model/Storage.h
+  include/tencentcloud/ags/v20250920/model/UpdateVolumeResponse.h
   include/tencentcloud/ags/v20250920/model/CfsStorageSource.h
   include/tencentcloud/ags/v20250920/model/CreatePreCacheImageCleanupPolicyRequest.h
+  include/tencentcloud/ags/v20250920/model/CreateVolumeTemplateResponse.h
   include/tencentcloud/ags/v20250920/model/VolumeTemplateRef.h
   include/tencentcloud/ags/v20250920/model/StopSandboxInstanceRequest.h
   include/tencentcloud/ags/v20250920/model/GetSkillPackageDownloadURLRequest.h
   include/tencentcloud/ags/v20250920/model/DeletePreCacheImageCleanupPolicyRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxToolListResponse.h
-  include/tencentcloud/ags/v20250920/model/DescribeGPUResourceSpecsRequest.h
+  include/tencentcloud/ags/v20250920/model/CosSource.h
   include/tencentcloud/ags/v20250920/model/CreateSandboxSnapshotResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourceGroupsResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeQuotaOverviewResponse.h
   include/tencentcloud/ags/v20250920/model/UpdateSandboxToolResponse.h
   include/tencentcloud/ags/v20250920/model/InlineDataInfo.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRecordRequest.h
+  include/tencentcloud/ags/v20250920/model/AgentCbsSpec.h
   include/tencentcloud/ags/v20250920/model/CancelRegistryRecordRequest.h
+  include/tencentcloud/ags/v20250920/model/SandboxTool.h
+  include/tencentcloud/ags/v20250920/model/DescribeVolumeListResponse.h
   include/tencentcloud/ags/v20250920/model/APIKeyInfo.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxToolListRequest.h
   include/tencentcloud/ags/v20250920/model/StorageSource.h
   include/tencentcloud/ags/v20250920/model/DeleteSandboxToolRequest.h
   include/tencentcloud/ags/v20250920/model/CreateAPIKeyRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteSandboxToolResponse.h
-  include/tencentcloud/ags/v20250920/model/SandboxTool.h
+  include/tencentcloud/ags/v20250920/model/CreateVolumeTemplateRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteSandboxSnapshotRequest.h
   include/tencentcloud/ags/v20250920/model/CreateRegistryRecordResponse.h
   include/tencentcloud/ags/v20250920/model/SessionSpaceInfo.h
@@ -113,12 +123,13 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/ModifyGPUResourceGroupRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteRegistryResponse.h
-  include/tencentcloud/ags/v20250920/model/DescribeAPIKeyListRequest.h
+  include/tencentcloud/ags/v20250920/model/CreateDeploymentResponse.h
   include/tencentcloud/ags/v20250920/model/UpdateSandboxInstanceRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxInstanceListResponse.h
   include/tencentcloud/ags/v20250920/model/EventInfo.h
   include/tencentcloud/ags/v20250920/model/GetSkillPackageUploadURLResponse.h
   include/tencentcloud/ags/v20250920/model/CreateSessionSpaceResponse.h
+  include/tencentcloud/ags/v20250920/model/UpdateVolumeTemplateRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourcesRequest.h
   include/tencentcloud/ags/v20250920/model/CLSConfig.h
   include/tencentcloud/ags/v20250920/model/UpdateRegistryRequest.h
@@ -126,8 +137,10 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeSessionsResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeDeploymentListRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryAuditLogListRequest.h
+  include/tencentcloud/ags/v20250920/model/DescribeVolumeListRequest.h
   include/tencentcloud/ags/v20250920/model/EventItem.h
   include/tencentcloud/ags/v20250920/model/PauseSandboxInstanceRequest.h
+  include/tencentcloud/ags/v20250920/model/CosSpec.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRecordListResponse.h
   include/tencentcloud/ags/v20250920/model/CloudAuditLog.h
   include/tencentcloud/ags/v20250920/model/UpdateRegistryRecordRequest.h
@@ -140,6 +153,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeDeploymentListResponse.h
   include/tencentcloud/ags/v20250920/model/GPUResourceGroupStatistics.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryResponse.h
+  include/tencentcloud/ags/v20250920/model/StorageSpec.h
   include/tencentcloud/ags/v20250920/model/ModifySessionSpaceRequest.h
   include/tencentcloud/ags/v20250920/model/CreateSessionSpaceRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteAPIKeyResponse.h
@@ -147,23 +161,29 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/OSWorldConfiguration.h
   include/tencentcloud/ags/v20250920/model/CustomConfigurationDetail.h
   include/tencentcloud/ags/v20250920/model/DescribePreCacheImageCleanupPolicyListRequest.h
-  include/tencentcloud/ags/v20250920/model/CreateDeploymentResponse.h
+  include/tencentcloud/ags/v20250920/model/DescribeAPIKeyListRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteRegistryRequest.h
   include/tencentcloud/ags/v20250920/model/GetSkillPackageDownloadURLResponse.h
+  include/tencentcloud/ags/v20250920/model/DeleteVolumeTemplateResponse.h
+  include/tencentcloud/ags/v20250920/model/DeleteVolumeRequest.h
   include/tencentcloud/ags/v20250920/model/PreCacheImage.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourcesResponse.h
+  include/tencentcloud/ags/v20250920/model/UpdateVolumeTemplateResponse.h
   include/tencentcloud/ags/v20250920/model/SessionState.h
+  include/tencentcloud/ags/v20250920/model/AgentCbsSource.h
   include/tencentcloud/ags/v20250920/model/MountOption.h
   include/tencentcloud/ags/v20250920/model/CreateSessionResponse.h
   include/tencentcloud/ags/v20250920/model/StartSandboxInstanceResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourceGroupsRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeSessionSpaceRequest.h
+  include/tencentcloud/ags/v20250920/model/DescribeGPUResourceSpecsRequest.h
   include/tencentcloud/ags/v20250920/model/UpdatePreCacheImageCleanupPolicyResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxInstanceListRequest.h
   include/tencentcloud/ags/v20250920/model/NetworkConfiguration.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourceSpecsResponse.h
   include/tencentcloud/ags/v20250920/model/CloudAgentSourceInput.h
   include/tencentcloud/ags/v20250920/model/ImageStorageSource.h
+  include/tencentcloud/ags/v20250920/model/CfsSource.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryAuditLogListResponse.h
   include/tencentcloud/ags/v20250920/model/AcquireSandboxInstanceTokenResponse.h
   include/tencentcloud/ags/v20250920/model/AccountQuotaOverview.h
@@ -171,6 +191,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/MetadataEntry.h
   include/tencentcloud/ags/v20250920/model/DeletePreCacheImageRequest.h
   include/tencentcloud/ags/v20250920/model/CloudRecordLabelMutation.h
+  include/tencentcloud/ags/v20250920/model/WAAConfiguration.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxSnapshotListResponse.h
   include/tencentcloud/ags/v20250920/model/PauseSandboxInstanceResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxInstancesRequest.h
@@ -180,8 +201,9 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeSessionSpacesRequest.h
   include/tencentcloud/ags/v20250920/model/SandboxInstance.h
   include/tencentcloud/ags/v20250920/model/Capabilities.h
-  include/tencentcloud/ags/v20250920/model/WAAConfiguration.h
+  include/tencentcloud/ags/v20250920/model/UpdateVolumeRequest.h
   include/tencentcloud/ags/v20250920/model/StorageMount.h
+  include/tencentcloud/ags/v20250920/model/CreateVolumeResponse.h
   include/tencentcloud/ags/v20250920/model/ComputerConfiguration.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryListResponse.h
   include/tencentcloud/ags/v20250920/model/UpdateRegistryRecordResponse.h
@@ -194,13 +216,16 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribePreCacheImageTaskResponse.h
   include/tencentcloud/ags/v20250920/model/DeleteRegistryRecordResponse.h
   include/tencentcloud/ags/v20250920/model/CreateRegistryRecordRequest.h
+  include/tencentcloud/ags/v20250920/model/Volume.h
   include/tencentcloud/ags/v20250920/model/DescribeEventCenterEventsResponse.h
   include/tencentcloud/ags/v20250920/model/ModifySessionResponse.h
   include/tencentcloud/ags/v20250920/model/GPUResourceSpec.h
   include/tencentcloud/ags/v20250920/model/UpdateSandboxInstanceResponse.h
   include/tencentcloud/ags/v20250920/model/Deployment.h
   include/tencentcloud/ags/v20250920/model/DeleteDeploymentResponse.h
+  include/tencentcloud/ags/v20250920/model/DescribeVolumeTemplateListRequest.h
   include/tencentcloud/ags/v20250920/model/SyncRegistryRecordResponse.h
+  include/tencentcloud/ags/v20250920/model/DeleteVolumeResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeSessionResponse.h
   include/tencentcloud/ags/v20250920/model/DeleteRegistryRecordRequest.h
   include/tencentcloud/ags/v20250920/model/EventPartInfo.h
@@ -212,6 +237,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/AppendEventRequest.h
   include/tencentcloud/ags/v20250920/model/QuotaGroupOverview.h
   include/tencentcloud/ags/v20250920/model/DeleteSessionResponse.h
+  include/tencentcloud/ags/v20250920/model/VolumeTemplate.h
   include/tencentcloud/ags/v20250920/model/LifecycleConfiguration.h
   include/tencentcloud/ags/v20250920/model/DeleteGPUResourceGroupResponse.h
   include/tencentcloud/ags/v20250920/model/PreviewRegistryRecordRequest.h
@@ -246,6 +272,8 @@ set(ags_src
   src/v20250920/model/CloudSkillSourceInput.cpp
   src/v20250920/model/CreatePreCacheImageTaskResponse.cpp
   src/v20250920/model/QuotaResourceInfo.cpp
+  src/v20250920/model/CfsSpec.cpp
+  src/v20250920/model/CreateVolumeRequest.cpp
   src/v20250920/model/DeletePreCacheImageCleanupPolicyResponse.cpp
   src/v20250920/model/ResumeSandboxInstanceRequest.cpp
   src/v20250920/model/UpdatePreCacheImageCleanupPolicyRequest.cpp
@@ -281,6 +309,7 @@ set(ags_src
   src/v20250920/model/CloudVersionApprovalAction.cpp
   src/v20250920/model/VPCConfig.cpp
   src/v20250920/model/CreateRegistryResponse.cpp
+  src/v20250920/model/DeleteVolumeTemplateRequest.cpp
   src/v20250920/model/DeleteAPIKeyRequest.cpp
   src/v20250920/model/ProbeConfiguration.cpp
   src/v20250920/model/DeleteDeploymentRequest.cpp
@@ -290,33 +319,40 @@ set(ags_src
   src/v20250920/model/DescribeSessionSpacesResponse.cpp
   src/v20250920/model/DescribeRegistryRecordVersionListResponse.cpp
   src/v20250920/model/DeleteSandboxSnapshotResponse.cpp
+  src/v20250920/model/DescribeVolumeTemplateListResponse.cpp
   src/v20250920/model/CreatePreCacheImageCleanupPolicyResponse.cpp
   src/v20250920/model/DescribePreCacheImageListRequest.cpp
   src/v20250920/model/DescribeRegistryRecordVersionListRequest.cpp
   src/v20250920/model/RejectRegistryRecordRequest.cpp
   src/v20250920/model/CreateDeploymentRequest.cpp
+  src/v20250920/model/Storage.cpp
+  src/v20250920/model/UpdateVolumeResponse.cpp
   src/v20250920/model/CfsStorageSource.cpp
   src/v20250920/model/CreatePreCacheImageCleanupPolicyRequest.cpp
+  src/v20250920/model/CreateVolumeTemplateResponse.cpp
   src/v20250920/model/VolumeTemplateRef.cpp
   src/v20250920/model/StopSandboxInstanceRequest.cpp
   src/v20250920/model/GetSkillPackageDownloadURLRequest.cpp
   src/v20250920/model/DeletePreCacheImageCleanupPolicyRequest.cpp
   src/v20250920/model/DescribeSandboxToolListResponse.cpp
-  src/v20250920/model/DescribeGPUResourceSpecsRequest.cpp
+  src/v20250920/model/CosSource.cpp
   src/v20250920/model/CreateSandboxSnapshotResponse.cpp
   src/v20250920/model/DescribeGPUResourceGroupsResponse.cpp
   src/v20250920/model/DescribeQuotaOverviewResponse.cpp
   src/v20250920/model/UpdateSandboxToolResponse.cpp
   src/v20250920/model/InlineDataInfo.cpp
   src/v20250920/model/DescribeRegistryRecordRequest.cpp
+  src/v20250920/model/AgentCbsSpec.cpp
   src/v20250920/model/CancelRegistryRecordRequest.cpp
+  src/v20250920/model/SandboxTool.cpp
+  src/v20250920/model/DescribeVolumeListResponse.cpp
   src/v20250920/model/APIKeyInfo.cpp
   src/v20250920/model/DescribeSandboxToolListRequest.cpp
   src/v20250920/model/StorageSource.cpp
   src/v20250920/model/DeleteSandboxToolRequest.cpp
   src/v20250920/model/CreateAPIKeyRequest.cpp
   src/v20250920/model/DeleteSandboxToolResponse.cpp
-  src/v20250920/model/SandboxTool.cpp
+  src/v20250920/model/CreateVolumeTemplateRequest.cpp
   src/v20250920/model/DeleteSandboxSnapshotRequest.cpp
   src/v20250920/model/CreateRegistryRecordResponse.cpp
   src/v20250920/model/SessionSpaceInfo.cpp
@@ -329,12 +365,13 @@ set(ags_src
   src/v20250920/model/ModifyGPUResourceGroupRequest.cpp
   src/v20250920/model/DescribeRegistryRequest.cpp
   src/v20250920/model/DeleteRegistryResponse.cpp
-  src/v20250920/model/DescribeAPIKeyListRequest.cpp
+  src/v20250920/model/CreateDeploymentResponse.cpp
   src/v20250920/model/UpdateSandboxInstanceRequest.cpp
   src/v20250920/model/DescribeSandboxInstanceListResponse.cpp
   src/v20250920/model/EventInfo.cpp
   src/v20250920/model/GetSkillPackageUploadURLResponse.cpp
   src/v20250920/model/CreateSessionSpaceResponse.cpp
+  src/v20250920/model/UpdateVolumeTemplateRequest.cpp
   src/v20250920/model/DescribeGPUResourcesRequest.cpp
   src/v20250920/model/CLSConfig.cpp
   src/v20250920/model/UpdateRegistryRequest.cpp
@@ -342,8 +379,10 @@ set(ags_src
   src/v20250920/model/DescribeSessionsResponse.cpp
   src/v20250920/model/DescribeDeploymentListRequest.cpp
   src/v20250920/model/DescribeRegistryAuditLogListRequest.cpp
+  src/v20250920/model/DescribeVolumeListRequest.cpp
   src/v20250920/model/EventItem.cpp
   src/v20250920/model/PauseSandboxInstanceRequest.cpp
+  src/v20250920/model/CosSpec.cpp
   src/v20250920/model/DescribeRegistryRecordListResponse.cpp
   src/v20250920/model/CloudAuditLog.cpp
   src/v20250920/model/UpdateRegistryRecordRequest.cpp
@@ -356,6 +395,7 @@ set(ags_src
   src/v20250920/model/DescribeDeploymentListResponse.cpp
   src/v20250920/model/GPUResourceGroupStatistics.cpp
   src/v20250920/model/DescribeRegistryResponse.cpp
+  src/v20250920/model/StorageSpec.cpp
   src/v20250920/model/ModifySessionSpaceRequest.cpp
   src/v20250920/model/CreateSessionSpaceRequest.cpp
   src/v20250920/model/DeleteAPIKeyResponse.cpp
@@ -363,23 +403,29 @@ set(ags_src
   src/v20250920/model/OSWorldConfiguration.cpp
   src/v20250920/model/CustomConfigurationDetail.cpp
   src/v20250920/model/DescribePreCacheImageCleanupPolicyListRequest.cpp
-  src/v20250920/model/CreateDeploymentResponse.cpp
+  src/v20250920/model/DescribeAPIKeyListRequest.cpp
   src/v20250920/model/DeleteRegistryRequest.cpp
   src/v20250920/model/GetSkillPackageDownloadURLResponse.cpp
+  src/v20250920/model/DeleteVolumeTemplateResponse.cpp
+  src/v20250920/model/DeleteVolumeRequest.cpp
   src/v20250920/model/PreCacheImage.cpp
   src/v20250920/model/DescribeGPUResourcesResponse.cpp
+  src/v20250920/model/UpdateVolumeTemplateResponse.cpp
   src/v20250920/model/SessionState.cpp
+  src/v20250920/model/AgentCbsSource.cpp
   src/v20250920/model/MountOption.cpp
   src/v20250920/model/CreateSessionResponse.cpp
   src/v20250920/model/StartSandboxInstanceResponse.cpp
   src/v20250920/model/DescribeGPUResourceGroupsRequest.cpp
   src/v20250920/model/DescribeSessionSpaceRequest.cpp
+  src/v20250920/model/DescribeGPUResourceSpecsRequest.cpp
   src/v20250920/model/UpdatePreCacheImageCleanupPolicyResponse.cpp
   src/v20250920/model/DescribeSandboxInstanceListRequest.cpp
   src/v20250920/model/NetworkConfiguration.cpp
   src/v20250920/model/DescribeGPUResourceSpecsResponse.cpp
   src/v20250920/model/CloudAgentSourceInput.cpp
   src/v20250920/model/ImageStorageSource.cpp
+  src/v20250920/model/CfsSource.cpp
   src/v20250920/model/DescribeRegistryAuditLogListResponse.cpp
   src/v20250920/model/AcquireSandboxInstanceTokenResponse.cpp
   src/v20250920/model/AccountQuotaOverview.cpp
@@ -387,6 +433,7 @@ set(ags_src
   src/v20250920/model/MetadataEntry.cpp
   src/v20250920/model/DeletePreCacheImageRequest.cpp
   src/v20250920/model/CloudRecordLabelMutation.cpp
+  src/v20250920/model/WAAConfiguration.cpp
   src/v20250920/model/DescribeSandboxSnapshotListResponse.cpp
   src/v20250920/model/PauseSandboxInstanceResponse.cpp
   src/v20250920/model/DescribeSandboxInstancesRequest.cpp
@@ -396,8 +443,9 @@ set(ags_src
   src/v20250920/model/DescribeSessionSpacesRequest.cpp
   src/v20250920/model/SandboxInstance.cpp
   src/v20250920/model/Capabilities.cpp
-  src/v20250920/model/WAAConfiguration.cpp
+  src/v20250920/model/UpdateVolumeRequest.cpp
   src/v20250920/model/StorageMount.cpp
+  src/v20250920/model/CreateVolumeResponse.cpp
   src/v20250920/model/ComputerConfiguration.cpp
   src/v20250920/model/DescribeRegistryListResponse.cpp
   src/v20250920/model/UpdateRegistryRecordResponse.cpp
@@ -410,13 +458,16 @@ set(ags_src
   src/v20250920/model/DescribePreCacheImageTaskResponse.cpp
   src/v20250920/model/DeleteRegistryRecordResponse.cpp
   src/v20250920/model/CreateRegistryRecordRequest.cpp
+  src/v20250920/model/Volume.cpp
   src/v20250920/model/DescribeEventCenterEventsResponse.cpp
   src/v20250920/model/ModifySessionResponse.cpp
   src/v20250920/model/GPUResourceSpec.cpp
   src/v20250920/model/UpdateSandboxInstanceResponse.cpp
   src/v20250920/model/Deployment.cpp
   src/v20250920/model/DeleteDeploymentResponse.cpp
+  src/v20250920/model/DescribeVolumeTemplateListRequest.cpp
   src/v20250920/model/SyncRegistryRecordResponse.cpp
+  src/v20250920/model/DeleteVolumeResponse.cpp
   src/v20250920/model/DescribeSessionResponse.cpp
   src/v20250920/model/DeleteRegistryRecordRequest.cpp
   src/v20250920/model/EventPartInfo.cpp
@@ -428,6 +479,7 @@ set(ags_src
   src/v20250920/model/AppendEventRequest.cpp
   src/v20250920/model/QuotaGroupOverview.cpp
   src/v20250920/model/DeleteSessionResponse.cpp
+  src/v20250920/model/VolumeTemplate.cpp
   src/v20250920/model/LifecycleConfiguration.cpp
   src/v20250920/model/DeleteGPUResourceGroupResponse.cpp
   src/v20250920/model/PreviewRegistryRecordRequest.cpp

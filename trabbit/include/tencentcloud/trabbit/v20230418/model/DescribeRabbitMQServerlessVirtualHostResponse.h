@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回vhost数量
-                     * @return TotalCount 返回vhost数量
+                     * 获取<p>返回vhost数量</p>
+                     * @return TotalCount <p>返回vhost数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取vhost详情列表
-                     * @return VirtualHostList vhost详情列表
+                     * 获取<p>vhost详情列表</p>
+                     * @return VirtualHostList <p>vhost详情列表</p>
                      * 
                      */
                     std::vector<RabbitMQVirtualHostInfo> GetVirtualHostList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回vhost数量
+                     * <p>返回vhost数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * vhost详情列表
+                     * <p>vhost详情列表</p>
                      */
                     std::vector<RabbitMQVirtualHostInfo> m_virtualHostList;
                     bool m_virtualHostListHasBeenSet;

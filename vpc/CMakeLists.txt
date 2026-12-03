@@ -681,6 +681,7 @@ set(vpc_public_header_model
   include/tencentcloud/vpc/v20170312/model/ResetRoutePolicyAssociationsRequest.h
   include/tencentcloud/vpc/v20170312/model/CreateVpnConnRoute.h
   include/tencentcloud/vpc/v20170312/model/CreatePrivateNatGatewayRequest.h
+  include/tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslServerLogsRequest.h
   include/tencentcloud/vpc/v20170312/model/CreateCcnRouteTablesRequest.h
   include/tencentcloud/vpc/v20170312/model/CreateDefaultVpcResponse.h
   include/tencentcloud/vpc/v20170312/model/ModifyVpcAttributeResponse.h
@@ -821,7 +822,7 @@ set(vpc_public_header_model
   include/tencentcloud/vpc/v20170312/model/DescribeIp6TranslatorQuotaResponse.h
   include/tencentcloud/vpc/v20170312/model/DeleteServiceTemplateGroupRequest.h
   include/tencentcloud/vpc/v20170312/model/DeleteNatGatewayResponse.h
-  include/tencentcloud/vpc/v20170312/model/ReplaceSecurityGroupPoliciesRequest.h
+  include/tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslServerLogsResponse.h
   include/tencentcloud/vpc/v20170312/model/DeletePrivateNatGatewayRequest.h
   include/tencentcloud/vpc/v20170312/model/AdjustPublicAddressRequest.h
   include/tencentcloud/vpc/v20170312/model/CreateDirectConnectGatewayResponse.h
@@ -1052,6 +1053,7 @@ set(vpc_public_header_model
   include/tencentcloud/vpc/v20170312/model/ConflictSource.h
   include/tencentcloud/vpc/v20170312/model/CreateDhcpIpRequest.h
   include/tencentcloud/vpc/v20170312/model/EnableRoutesRequest.h
+  include/tencentcloud/vpc/v20170312/model/ReplaceSecurityGroupPoliciesRequest.h
   include/tencentcloud/vpc/v20170312/model/DeleteTrafficPackagesResponse.h
   include/tencentcloud/vpc/v20170312/model/DeleteCustomerGatewayRequest.h
   include/tencentcloud/vpc/v20170312/model/LockCcnBandwidthsResponse.h
@@ -1766,6 +1768,7 @@ set(vpc_src
   src/v20170312/model/ResetRoutePolicyAssociationsRequest.cpp
   src/v20170312/model/CreateVpnConnRoute.cpp
   src/v20170312/model/CreatePrivateNatGatewayRequest.cpp
+  src/v20170312/model/DescribeVpnGatewaySslServerLogsRequest.cpp
   src/v20170312/model/CreateCcnRouteTablesRequest.cpp
   src/v20170312/model/CreateDefaultVpcResponse.cpp
   src/v20170312/model/ModifyVpcAttributeResponse.cpp
@@ -1906,7 +1909,7 @@ set(vpc_src
   src/v20170312/model/DescribeIp6TranslatorQuotaResponse.cpp
   src/v20170312/model/DeleteServiceTemplateGroupRequest.cpp
   src/v20170312/model/DeleteNatGatewayResponse.cpp
-  src/v20170312/model/ReplaceSecurityGroupPoliciesRequest.cpp
+  src/v20170312/model/DescribeVpnGatewaySslServerLogsResponse.cpp
   src/v20170312/model/DeletePrivateNatGatewayRequest.cpp
   src/v20170312/model/AdjustPublicAddressRequest.cpp
   src/v20170312/model/CreateDirectConnectGatewayResponse.cpp
@@ -2137,6 +2140,7 @@ set(vpc_src
   src/v20170312/model/ConflictSource.cpp
   src/v20170312/model/CreateDhcpIpRequest.cpp
   src/v20170312/model/EnableRoutesRequest.cpp
+  src/v20170312/model/ReplaceSecurityGroupPoliciesRequest.cpp
   src/v20170312/model/DeleteTrafficPackagesResponse.cpp
   src/v20170312/model/DeleteCustomerGatewayRequest.cpp
   src/v20170312/model/LockCcnBandwidthsResponse.cpp

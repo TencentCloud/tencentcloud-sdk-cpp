@@ -54,18 +54,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>数据库检索配置</p>
+                     * 获取数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DbRetrievalConfig <p>数据库检索配置</p>
+                     * @return DbRetrievalConfig 数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     DBRetrievalConfig GetDbRetrievalConfig() const;
 
                     /**
-                     * 设置<p>数据库检索配置</p>
+                     * 设置数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _dbRetrievalConfig <p>数据库检索配置</p>
+                     * @param _dbRetrievalConfig 数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -79,18 +79,18 @@ namespace TencentCloud
                     bool DbRetrievalConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>文档检索配置</p>
+                     * 获取文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DocRetrievalConfig <p>文档检索配置</p>
+                     * @return DocRetrievalConfig 文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     DocRetrievalConfig GetDocRetrievalConfig() const;
 
                     /**
-                     * 设置<p>文档检索配置</p>
+                     * 设置文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _docRetrievalConfig <p>文档检索配置</p>
+                     * @param _docRetrievalConfig 文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -104,15 +104,15 @@ namespace TencentCloud
                     bool DocRetrievalConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>知识库 ID</p>
-                     * @return KbId <p>知识库 ID</p>
+                     * 获取知识库 ID
+                     * @return KbId 知识库 ID
                      * 
                      */
                     std::string GetKbId() const;
 
                     /**
-                     * 设置<p>知识库 ID</p>
-                     * @param _kbId <p>知识库 ID</p>
+                     * 设置知识库 ID
+                     * @param _kbId 知识库 ID
                      * 
                      */
                     void SetKbId(const std::string& _kbId);
@@ -125,18 +125,18 @@ namespace TencentCloud
                     bool KbIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>检索可选配置</p>
+                     * 获取检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return OptionConfig <p>检索可选配置</p>
+                     * @return OptionConfig 检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     RetrievalOption GetOptionConfig() const;
 
                     /**
-                     * 设置<p>检索可选配置</p>
+                     * 设置检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _optionConfig <p>检索可选配置</p>
+                     * @param _optionConfig 检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -150,18 +150,18 @@ namespace TencentCloud
                     bool OptionConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>QA 检索配置</p>
+                     * 获取QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return QaRetrievalConfig <p>QA 检索配置</p>
+                     * @return QaRetrievalConfig QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     QARetrievalConfig GetQaRetrievalConfig() const;
 
                     /**
-                     * 设置<p>QA 检索配置</p>
+                     * 设置QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _qaRetrievalConfig <p>QA 检索配置</p>
+                     * @param _qaRetrievalConfig QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -175,18 +175,18 @@ namespace TencentCloud
                     bool QaRetrievalConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>rerank 配置</p>
+                     * 获取rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return RerankConfig <p>rerank 配置</p>
+                     * @return RerankConfig rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     RerankConfig GetRerankConfig() const;
 
                     /**
-                     * 设置<p>rerank 配置</p>
+                     * 设置rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _rerankConfig <p>rerank 配置</p>
+                     * @param _rerankConfig rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -200,18 +200,18 @@ namespace TencentCloud
                     bool RerankConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>检索过滤配置</p>
+                     * 获取检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SearchFilterConfig <p>检索过滤配置</p>
+                     * @return SearchFilterConfig 检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     SearchFilterConfig GetSearchFilterConfig() const;
 
                     /**
-                     * 设置<p>检索过滤配置</p>
+                     * 设置检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _searchFilterConfig <p>检索过滤配置</p>
+                     * @param _searchFilterConfig 检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -225,15 +225,15 @@ namespace TencentCloud
                     bool SearchFilterConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
-                     * @return StrategyType <p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
+                     * 获取检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
+                     * @return StrategyType 检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
                      * 
                      */
                     int64_t GetStrategyType() const;
 
                     /**
-                     * 设置<p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
-                     * @param _strategyType <p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
+                     * 设置检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
+                     * @param _strategyType 检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
                      * 
                      */
                     void SetStrategyType(const int64_t& _strategyType);
@@ -246,18 +246,18 @@ namespace TencentCloud
                     bool StrategyTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>text2sql 模型</p>
+                     * 获取text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TextToSqlModel <p>text2sql 模型</p>
+                     * @return TextToSqlModel text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     ModelDetailInfo GetTextToSqlModel() const;
 
                     /**
-                     * 设置<p>text2sql 模型</p>
+                     * 设置text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _textToSqlModel <p>text2sql 模型</p>
+                     * @param _textToSqlModel text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -273,61 +273,61 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>数据库检索配置</p>
+                     * 数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     DBRetrievalConfig m_dbRetrievalConfig;
                     bool m_dbRetrievalConfigHasBeenSet;
 
                     /**
-                     * <p>文档检索配置</p>
+                     * 文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     DocRetrievalConfig m_docRetrievalConfig;
                     bool m_docRetrievalConfigHasBeenSet;
 
                     /**
-                     * <p>知识库 ID</p>
+                     * 知识库 ID
                      */
                     std::string m_kbId;
                     bool m_kbIdHasBeenSet;
 
                     /**
-                     * <p>检索可选配置</p>
+                     * 检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     RetrievalOption m_optionConfig;
                     bool m_optionConfigHasBeenSet;
 
                     /**
-                     * <p>QA 检索配置</p>
+                     * QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     QARetrievalConfig m_qaRetrievalConfig;
                     bool m_qaRetrievalConfigHasBeenSet;
 
                     /**
-                     * <p>rerank 配置</p>
+                     * rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     RerankConfig m_rerankConfig;
                     bool m_rerankConfigHasBeenSet;
 
                     /**
-                     * <p>检索过滤配置</p>
+                     * 检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     SearchFilterConfig m_searchFilterConfig;
                     bool m_searchFilterConfigHasBeenSet;
 
                     /**
-                     * <p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
+                     * 检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
                      */
                     int64_t m_strategyType;
                     bool m_strategyTypeHasBeenSet;
 
                     /**
-                     * <p>text2sql 模型</p>
+                     * text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     ModelDetailInfo m_textToSqlModel;

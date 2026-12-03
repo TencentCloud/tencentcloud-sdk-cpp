@@ -25,7 +25,8 @@ SessionInfo::SessionInfo() :
     m_agentIdHasBeenSet(false),
     m_titleHasBeenSet(false),
     m_statusHasBeenSet(false),
-    m_taskIdHasBeenSet(false)
+    m_taskIdHasBeenSet(false),
+    m_thinkingLevelHasBeenSet(false)
 {
 }
 
@@ -84,6 +85,16 @@ CoreInternalOutcome SessionInfo::Deserialize(const rapidjson::Value &value)
         m_taskIdHasBeenSet = true;
     }
 
+    if (value.HasMember("ThinkingLevel") && !value["ThinkingLevel"].IsNull())
+    {
+        if (!value["ThinkingLevel"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SessionInfo.ThinkingLevel` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_thinkingLevel = string(value["ThinkingLevel"].GetString());
+        m_thinkingLevelHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -129,6 +140,14 @@ void SessionInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "TaskId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_taskId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_thinkingLevelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ThinkingLevel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_thinkingLevel.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -212,5 +231,21 @@ void SessionInfo::SetTaskId(const string& _taskId)
 bool SessionInfo::TaskIdHasBeenSet() const
 {
     return m_taskIdHasBeenSet;
+}
+
+string SessionInfo::GetThinkingLevel() const
+{
+    return m_thinkingLevel;
+}
+
+void SessionInfo::SetThinkingLevel(const string& _thinkingLevel)
+{
+    m_thinkingLevel = _thinkingLevel;
+    m_thinkingLevelHasBeenSet = true;
+}
+
+bool SessionInfo::ThinkingLevelHasBeenSet() const
+{
+    return m_thinkingLevelHasBeenSet;
 }
 

@@ -28,7 +28,8 @@ RuleAction::RuleAction() :
     m_redirectConfigHasBeenSet(false),
     m_removeHeaderConfigHasBeenSet(false),
     m_rewriteConfigHasBeenSet(false),
-    m_targetGroupConfigHasBeenSet(false)
+    m_targetGroupConfigHasBeenSet(false),
+    m_corsConfigHasBeenSet(false)
 {
 }
 
@@ -159,6 +160,23 @@ CoreInternalOutcome RuleAction::Deserialize(const rapidjson::Value &value)
         m_targetGroupConfigHasBeenSet = true;
     }
 
+    if (value.HasMember("CorsConfig") && !value["CorsConfig"].IsNull())
+    {
+        if (!value["CorsConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RuleAction.CorsConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_corsConfig.Deserialize(value["CorsConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_corsConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -234,6 +252,15 @@ void RuleAction::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_targetGroupConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_corsConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CorsConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_corsConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -365,5 +392,21 @@ void RuleAction::SetTargetGroupConfig(const TargetGroupConfig& _targetGroupConfi
 bool RuleAction::TargetGroupConfigHasBeenSet() const
 {
     return m_targetGroupConfigHasBeenSet;
+}
+
+CorsConfig RuleAction::GetCorsConfig() const
+{
+    return m_corsConfig;
+}
+
+void RuleAction::SetCorsConfig(const CorsConfig& _corsConfig)
+{
+    m_corsConfig = _corsConfig;
+    m_corsConfigHasBeenSet = true;
+}
+
+bool RuleAction::CorsConfigHasBeenSet() const
+{
+    return m_corsConfigHasBeenSet;
 }
 

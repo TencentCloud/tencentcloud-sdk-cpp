@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取证书的公用名(Common Name)
-                     * @return CaCn 证书的公用名(Common Name)
+                     * 获取<p>证书的公用名(Common Name)</p>
+                     * @return CaCn <p>证书的公用名(Common Name)</p>
                      * 
                      */
                     std::string GetCaCn() const;
 
                     /**
-                     * 设置证书的公用名(Common Name)
-                     * @param _caCn 证书的公用名(Common Name)
+                     * 设置<p>证书的公用名(Common Name)</p>
+                     * @param _caCn <p>证书的公用名(Common Name)</p>
                      * 
                      */
                     void SetCaCn(const std::string& _caCn);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool CaCnHasBeenSet() const;
 
                     /**
-                     * 获取证书内容
-                     * @return CaCertificate 证书内容
+                     * 获取<p>证书内容</p>
+                     * @return CaCertificate <p>证书内容</p>
                      * 
                      */
                     std::string GetCaCertificate() const;
 
                     /**
-                     * 设置证书内容
-                     * @param _caCertificate 证书内容
+                     * 设置<p>证书内容</p>
+                     * @param _caCertificate <p>证书内容</p>
                      * 
                      */
                     void SetCaCertificate(const std::string& _caCertificate);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CaCertificateHasBeenSet() const;
 
                     /**
-                     * 获取证书序列号
-                     * @return CaSn 证书序列号
+                     * 获取<p>CA证书ID号</p>
+                     * @return CaSn <p>CA证书ID号</p>
                      * 
                      */
                     std::string GetCaSn() const;
 
                     /**
-                     * 设置证书序列号
-                     * @param _caSn 证书序列号
+                     * 设置<p>CA证书ID号</p>
+                     * @param _caSn <p>CA证书ID号</p>
                      * 
                      */
                     void SetCaSn(const std::string& _caSn);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool CaSnHasBeenSet() const;
 
                     /**
-                     * 获取证书格式，当前仅支持 PEM 格式
-                     * @return Format 证书格式，当前仅支持 PEM 格式
+                     * 获取<p>证书格式，当前仅支持 PEM 格式</p>
+                     * @return Format <p>证书格式，当前仅支持 PEM 格式</p>
                      * 
                      */
                     std::string GetFormat() const;
 
                     /**
-                     * 设置证书格式，当前仅支持 PEM 格式
-                     * @param _format 证书格式，当前仅支持 PEM 格式
+                     * 设置<p>证书格式，当前仅支持 PEM 格式</p>
+                     * @param _format <p>证书格式，当前仅支持 PEM 格式</p>
                      * 
                      */
                     void SetFormat(const std::string& _format);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool FormatHasBeenSet() const;
 
                     /**
-                     * 获取验证证书内容
-                     * @return VerificationCertificate 验证证书内容
+                     * 获取<p>验证证书内容</p>
+                     * @return VerificationCertificate <p>验证证书内容</p>
                      * 
                      */
                     std::string GetVerificationCertificate() const;
 
                     /**
-                     * 设置验证证书内容
-                     * @param _verificationCertificate 验证证书内容
+                     * 设置<p>验证证书内容</p>
+                     * @param _verificationCertificate <p>验证证书内容</p>
                      * 
                      */
                     void SetVerificationCertificate(const std::string& _verificationCertificate);
@@ -152,31 +152,15 @@ namespace TencentCloud
                     bool VerificationCertificateHasBeenSet() const;
 
                     /**
-                     * 获取CA证书的状态
-    ACTIVE：激活
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
-                     * @return Status CA证书的状态
-    ACTIVE：激活
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
+                     * 获取<p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
+                     * @return Status <p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置CA证书的状态
-    ACTIVE：激活
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
-                     * @param _status CA证书的状态
-    ACTIVE：激活
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
+                     * 设置<p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
+                     * @param _status <p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -189,15 +173,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取上次激活时间，毫秒级时间戳 。
-                     * @return LastActivationTime 上次激活时间，毫秒级时间戳 。
+                     * 获取<p>上次激活时间，毫秒级时间戳 。</p>
+                     * @return LastActivationTime <p>上次激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetLastActivationTime() const;
 
                     /**
-                     * 设置上次激活时间，毫秒级时间戳 。
-                     * @param _lastActivationTime 上次激活时间，毫秒级时间戳 。
+                     * 设置<p>上次激活时间，毫秒级时间戳 。</p>
+                     * @param _lastActivationTime <p>上次激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     void SetLastActivationTime(const int64_t& _lastActivationTime);
@@ -210,15 +194,15 @@ namespace TencentCloud
                     bool LastActivationTimeHasBeenSet() const;
 
                     /**
-                     * 获取创建时间，毫秒级时间戳 。
-                     * @return CreatedTime 创建时间，毫秒级时间戳 。
+                     * 获取<p>创建时间，毫秒级时间戳 。</p>
+                     * @return CreatedTime <p>创建时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetCreatedTime() const;
 
                     /**
-                     * 设置创建时间，毫秒级时间戳 。
-                     * @param _createdTime 创建时间，毫秒级时间戳 。
+                     * 设置<p>创建时间，毫秒级时间戳 。</p>
+                     * @param _createdTime <p>创建时间，毫秒级时间戳 。</p>
                      * 
                      */
                     void SetCreatedTime(const int64_t& _createdTime);
@@ -231,15 +215,15 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取更新时间，毫秒级时间戳 。
-                     * @return UpdateTime 更新时间，毫秒级时间戳 。
+                     * 获取<p>更新时间，毫秒级时间戳 。</p>
+                     * @return UpdateTime <p>更新时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetUpdateTime() const;
 
                     /**
-                     * 设置更新时间，毫秒级时间戳 。
-                     * @param _updateTime 更新时间，毫秒级时间戳 。
+                     * 设置<p>更新时间，毫秒级时间戳 。</p>
+                     * @param _updateTime <p>更新时间，毫秒级时间戳 。</p>
                      * 
                      */
                     void SetUpdateTime(const int64_t& _updateTime);
@@ -252,15 +236,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次去激活时间，毫秒级时间戳 。
-                     * @return LastInactivationTime 上次去激活时间，毫秒级时间戳 。
+                     * 获取<p>上次去激活时间，毫秒级时间戳 。</p>
+                     * @return LastInactivationTime <p>上次去激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetLastInactivationTime() const;
 
                     /**
-                     * 设置上次去激活时间，毫秒级时间戳 。
-                     * @param _lastInactivationTime 上次去激活时间，毫秒级时间戳 。
+                     * 设置<p>上次去激活时间，毫秒级时间戳 。</p>
+                     * @param _lastInactivationTime <p>上次去激活时间，毫秒级时间戳 。</p>
                      * 
                      */
                     void SetLastInactivationTime(const int64_t& _lastInactivationTime);
@@ -273,15 +257,15 @@ namespace TencentCloud
                     bool LastInactivationTimeHasBeenSet() const;
 
                     /**
-                     * 获取Ca证书颁发者CN
-                     * @return CaIssuerCn Ca证书颁发者CN
+                     * 获取<p>Ca证书颁发者CN</p>
+                     * @return CaIssuerCn <p>Ca证书颁发者CN</p>
                      * 
                      */
                     std::string GetCaIssuerCn() const;
 
                     /**
-                     * 设置Ca证书颁发者CN
-                     * @param _caIssuerCn Ca证书颁发者CN
+                     * 设置<p>Ca证书颁发者CN</p>
+                     * @param _caIssuerCn <p>Ca证书颁发者CN</p>
                      * 
                      */
                     void SetCaIssuerCn(const std::string& _caIssuerCn);
@@ -294,15 +278,15 @@ namespace TencentCloud
                     bool CaIssuerCnHasBeenSet() const;
 
                     /**
-                     * 获取生效时间，毫秒级时间戳 。
-                     * @return NotBeforeTime 生效时间，毫秒级时间戳 。
+                     * 获取<p>生效时间，毫秒级时间戳 。</p>
+                     * @return NotBeforeTime <p>生效时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetNotBeforeTime() const;
 
                     /**
-                     * 设置生效时间，毫秒级时间戳 。
-                     * @param _notBeforeTime 生效时间，毫秒级时间戳 。
+                     * 设置<p>生效时间，毫秒级时间戳 。</p>
+                     * @param _notBeforeTime <p>生效时间，毫秒级时间戳 。</p>
                      * 
                      */
                     void SetNotBeforeTime(const int64_t& _notBeforeTime);
@@ -315,15 +299,15 @@ namespace TencentCloud
                     bool NotBeforeTimeHasBeenSet() const;
 
                     /**
-                     * 获取失效时间，毫秒级时间戳 。
-                     * @return NotAfterTime 失效时间，毫秒级时间戳 。
+                     * 获取<p>失效时间，毫秒级时间戳 。</p>
+                     * @return NotAfterTime <p>失效时间，毫秒级时间戳 。</p>
                      * 
                      */
                     int64_t GetNotAfterTime() const;
 
                     /**
-                     * 设置失效时间，毫秒级时间戳 。
-                     * @param _notAfterTime 失效时间，毫秒级时间戳 。
+                     * 设置<p>失效时间，毫秒级时间戳 。</p>
+                     * @param _notAfterTime <p>失效时间，毫秒级时间戳 。</p>
                      * 
                      */
                     void SetNotAfterTime(const int64_t& _notAfterTime);
@@ -338,83 +322,79 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 证书的公用名(Common Name)
+                     * <p>证书的公用名(Common Name)</p>
                      */
                     std::string m_caCn;
                     bool m_caCnHasBeenSet;
 
                     /**
-                     * 证书内容
+                     * <p>证书内容</p>
                      */
                     std::string m_caCertificate;
                     bool m_caCertificateHasBeenSet;
 
                     /**
-                     * 证书序列号
+                     * <p>CA证书ID号</p>
                      */
                     std::string m_caSn;
                     bool m_caSnHasBeenSet;
 
                     /**
-                     * 证书格式，当前仅支持 PEM 格式
+                     * <p>证书格式，当前仅支持 PEM 格式</p>
                      */
                     std::string m_format;
                     bool m_formatHasBeenSet;
 
                     /**
-                     * 验证证书内容
+                     * <p>验证证书内容</p>
                      */
                     std::string m_verificationCertificate;
                     bool m_verificationCertificateHasBeenSet;
 
                     /**
-                     * CA证书的状态
-    ACTIVE：激活
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
+                     * <p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 上次激活时间，毫秒级时间戳 。
+                     * <p>上次激活时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_lastActivationTime;
                     bool m_lastActivationTimeHasBeenSet;
 
                     /**
-                     * 创建时间，毫秒级时间戳 。
+                     * <p>创建时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 更新时间，毫秒级时间戳 。
+                     * <p>更新时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * 上次去激活时间，毫秒级时间戳 。
+                     * <p>上次去激活时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_lastInactivationTime;
                     bool m_lastInactivationTimeHasBeenSet;
 
                     /**
-                     * Ca证书颁发者CN
+                     * <p>Ca证书颁发者CN</p>
                      */
                     std::string m_caIssuerCn;
                     bool m_caIssuerCnHasBeenSet;
 
                     /**
-                     * 生效时间，毫秒级时间戳 。
+                     * <p>生效时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_notBeforeTime;
                     bool m_notBeforeTimeHasBeenSet;
 
                     /**
-                     * 失效时间，毫秒级时间戳 。
+                     * <p>失效时间，毫秒级时间戳 。</p>
                      */
                     int64_t m_notAfterTime;
                     bool m_notAfterTimeHasBeenSet;

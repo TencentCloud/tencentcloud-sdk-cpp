@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取页码
-                     * @return PageNum 页码
+                     * 获取<p>页码</p>
+                     * @return PageNum <p>页码</p>
                      * 
                      */
                     int64_t GetPageNum() const;
 
                     /**
-                     * 设置页码
-                     * @param _pageNum 页码
+                     * 设置<p>页码</p>
+                     * @param _pageNum <p>页码</p>
                      * 
                      */
                     void SetPageNum(const int64_t& _pageNum);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PageNumHasBeenSet() const;
 
                     /**
-                     * 获取页面数量
-                     * @return PageSize 页面数量
+                     * 获取<p>页面数量</p>
+                     * @return PageSize <p>页面数量</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置页面数量
-                     * @param _pageSize 页面数量
+                     * 设置<p>页面数量</p>
+                     * @param _pageSize <p>页面数量</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取projectId
-                     * @return ProjectId projectId
+                     * 获取<p>项目id</p>
+                     * @return ProjectId <p>项目id</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置projectId
-                     * @param _projectId projectId
+                     * 设置<p>项目id</p>
+                     * @param _projectId <p>项目id</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取DeviceId
-                     * @return DeviceId DeviceId
+                     * 获取<p>设备id</p>
+                     * @return DeviceId <p>设备id</p>
                      * 
                      */
                     std::string GetDeviceId() const;
 
                     /**
-                     * 设置DeviceId
-                     * @param _deviceId DeviceId
+                     * 设置<p>设备id</p>
+                     * @param _deviceId <p>设备id</p>
                      * 
                      */
                     void SetDeviceId(const std::string& _deviceId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool DeviceIdHasBeenSet() const;
 
                     /**
-                     * 获取license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
-                     * @return Status license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+                     * 获取<p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
+                     * @return Status <p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
-                     * @param _status license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+                     * 设置<p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
+                     * @param _status <p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 页码
+                     * <p>页码</p>
                      */
                     int64_t m_pageNum;
                     bool m_pageNumHasBeenSet;
 
                     /**
-                     * 页面数量
+                     * <p>页面数量</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * projectId
+                     * <p>项目id</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * DeviceId
+                     * <p>设备id</p>
                      */
                     std::string m_deviceId;
                     bool m_deviceIdHasBeenSet;
 
                     /**
-                     * license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+                     * <p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;

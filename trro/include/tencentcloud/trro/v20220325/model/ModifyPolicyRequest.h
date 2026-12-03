@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取修改权限配置的项目ID
-                     * @return ProjectId 修改权限配置的项目ID
+                     * 获取<p>修改权限配置的项目ID</p>
+                     * @return ProjectId <p>修改权限配置的项目ID</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置修改权限配置的项目ID
-                     * @param _projectId 修改权限配置的项目ID
+                     * 设置<p>修改权限配置的项目ID</p>
+                     * @param _projectId <p>修改权限配置的项目ID</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取修改权限配置的远端设备ID
-                     * @return RemoteDeviceId 修改权限配置的远端设备ID
+                     * 获取<p>修改权限配置的远端设备ID</p>
+                     * @return RemoteDeviceId <p>修改权限配置的远端设备ID</p>
                      * 
                      */
                     std::string GetRemoteDeviceId() const;
 
                     /**
-                     * 设置修改权限配置的远端设备ID
-                     * @param _remoteDeviceId 修改权限配置的远端设备ID
+                     * 设置<p>修改权限配置的远端设备ID</p>
+                     * @param _remoteDeviceId <p>修改权限配置的远端设备ID</p>
                      * 
                      */
                     void SetRemoteDeviceId(const std::string& _remoteDeviceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool RemoteDeviceIdHasBeenSet() const;
 
                     /**
-                     * 获取权限修改涉及的现场设备ID数组
-                     * @return FieldDeviceIds 权限修改涉及的现场设备ID数组
+                     * 获取<p>权限修改涉及的现场设备ID数组</p>
+                     * @return FieldDeviceIds <p>权限修改涉及的现场设备ID数组</p>
                      * 
                      */
                     std::vector<std::string> GetFieldDeviceIds() const;
 
                     /**
-                     * 设置权限修改涉及的现场设备ID数组
-                     * @param _fieldDeviceIds 权限修改涉及的现场设备ID数组
+                     * 设置<p>权限修改涉及的现场设备ID数组</p>
+                     * @param _fieldDeviceIds <p>权限修改涉及的现场设备ID数组</p>
                      * 
                      */
                     void SetFieldDeviceIds(const std::vector<std::string>& _fieldDeviceIds);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool FieldDeviceIdsHasBeenSet() const;
 
                     /**
-                     * 获取修改的目标权限模式，black为黑名单，white为白名单
-                     * @return PolicyMode 修改的目标权限模式，black为黑名单，white为白名单
+                     * 获取<p>修改的目标权限模式，black为黑名单，white为白名单</p>
+                     * @return PolicyMode <p>修改的目标权限模式，black为黑名单，white为白名单</p>
                      * 
                      */
                     std::string GetPolicyMode() const;
 
                     /**
-                     * 设置修改的目标权限模式，black为黑名单，white为白名单
-                     * @param _policyMode 修改的目标权限模式，black为黑名单，white为白名单
+                     * 设置<p>修改的目标权限模式，black为黑名单，white为白名单</p>
+                     * @param _policyMode <p>修改的目标权限模式，black为黑名单，white为白名单</p>
                      * 
                      */
                     void SetPolicyMode(const std::string& _policyMode);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool PolicyModeHasBeenSet() const;
 
                     /**
-                     * 获取修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
-                     * @return ModifyMode 修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+                     * 获取<p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
+                     * @return ModifyMode <p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
                      * 
                      */
                     std::string GetModifyMode() const;
 
                     /**
-                     * 设置修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
-                     * @param _modifyMode 修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+                     * 设置<p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
+                     * @param _modifyMode <p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
                      * 
                      */
                     void SetModifyMode(const std::string& _modifyMode);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 修改权限配置的项目ID
+                     * <p>修改权限配置的项目ID</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * 修改权限配置的远端设备ID
+                     * <p>修改权限配置的远端设备ID</p>
                      */
                     std::string m_remoteDeviceId;
                     bool m_remoteDeviceIdHasBeenSet;
 
                     /**
-                     * 权限修改涉及的现场设备ID数组
+                     * <p>权限修改涉及的现场设备ID数组</p>
                      */
                     std::vector<std::string> m_fieldDeviceIds;
                     bool m_fieldDeviceIdsHasBeenSet;
 
                     /**
-                     * 修改的目标权限模式，black为黑名单，white为白名单
+                     * <p>修改的目标权限模式，black为黑名单，white为白名单</p>
                      */
                     std::string m_policyMode;
                     bool m_policyModeHasBeenSet;
 
                     /**
-                     * 修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+                     * <p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
                      */
                     std::string m_modifyMode;
                     bool m_modifyModeHasBeenSet;

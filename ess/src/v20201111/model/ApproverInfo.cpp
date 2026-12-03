@@ -48,7 +48,9 @@ ApproverInfo::ApproverInfo() :
     m_registerInfoHasBeenSet(false),
     m_notSaveContactHasBeenSet(false),
     m_approverEmailHasBeenSet(false),
-    m_pinCodeHasBeenSet(false)
+    m_pinCodeHasBeenSet(false),
+    m_certificateLevelHasBeenSet(false),
+    m_intentionHasBeenSet(false)
 {
 }
 
@@ -393,6 +395,33 @@ CoreInternalOutcome ApproverInfo::Deserialize(const rapidjson::Value &value)
         m_pinCodeHasBeenSet = true;
     }
 
+    if (value.HasMember("CertificateLevel") && !value["CertificateLevel"].IsNull())
+    {
+        if (!value["CertificateLevel"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ApproverInfo.CertificateLevel` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_certificateLevel = string(value["CertificateLevel"].GetString());
+        m_certificateLevelHasBeenSet = true;
+    }
+
+    if (value.HasMember("Intention") && !value["Intention"].IsNull())
+    {
+        if (!value["Intention"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ApproverInfo.Intention` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_intention.Deserialize(value["Intention"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_intentionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -665,6 +694,23 @@ void ApproverInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         string key = "PinCode";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_pinCode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_certificateLevelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CertificateLevel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_certificateLevel.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_intentionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Intention";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_intention.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -1116,5 +1162,37 @@ void ApproverInfo::SetPinCode(const string& _pinCode)
 bool ApproverInfo::PinCodeHasBeenSet() const
 {
     return m_pinCodeHasBeenSet;
+}
+
+string ApproverInfo::GetCertificateLevel() const
+{
+    return m_certificateLevel;
+}
+
+void ApproverInfo::SetCertificateLevel(const string& _certificateLevel)
+{
+    m_certificateLevel = _certificateLevel;
+    m_certificateLevelHasBeenSet = true;
+}
+
+bool ApproverInfo::CertificateLevelHasBeenSet() const
+{
+    return m_certificateLevelHasBeenSet;
+}
+
+Intention ApproverInfo::GetIntention() const
+{
+    return m_intention;
+}
+
+void ApproverInfo::SetIntention(const Intention& _intention)
+{
+    m_intention = _intention;
+    m_intentionHasBeenSet = true;
+}
+
+bool ApproverInfo::IntentionHasBeenSet() const
+{
+    return m_intentionHasBeenSet;
 }
 

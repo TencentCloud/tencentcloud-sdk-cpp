@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ResultTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否开启子图提取，默认为 false。</p>
-                     * @return EnableSubImg <p>是否开启子图提取，默认为 false。</p>
+                     * 获取<p>是否支持子图解析。仅输入格式为 Markdown 时生效，且子图需使用 Markdown 图片语法传入。</p><p></p><p>默认值：false</p>
+                     * @return EnableSubImg <p>是否支持子图解析。仅输入格式为 Markdown 时生效，且子图需使用 Markdown 图片语法传入。</p><p></p><p>默认值：false</p>
                      * 
                      */
                     bool GetEnableSubImg() const;
 
                     /**
-                     * 设置<p>是否开启子图提取，默认为 false。</p>
-                     * @param _enableSubImg <p>是否开启子图提取，默认为 false。</p>
+                     * 设置<p>是否支持子图解析。仅输入格式为 Markdown 时生效，且子图需使用 Markdown 图片语法传入。</p><p></p><p>默认值：false</p>
+                     * @param _enableSubImg <p>是否支持子图解析。仅输入格式为 Markdown 时生效，且子图需使用 Markdown 图片语法传入。</p><p></p><p>默认值：false</p>
                      * 
                      */
                     void SetEnableSubImg(const bool& _enableSubImg);
@@ -258,7 +258,7 @@ namespace TencentCloud
                     bool m_resultTypeHasBeenSet;
 
                     /**
-                     * <p>是否开启子图提取，默认为 false。</p>
+                     * <p>是否支持子图解析。仅输入格式为 Markdown 时生效，且子图需使用 Markdown 图片语法传入。</p><p></p><p>默认值：false</p>
                      */
                     bool m_enableSubImg;
                     bool m_enableSubImgHasBeenSet;

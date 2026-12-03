@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例Id
-                     * @return InstanceId 实例Id
+                     * 获取<p>实例Id</p>
+                     * @return InstanceId <p>实例Id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例Id
-                     * @param _instanceId 实例Id
+                     * 设置<p>实例Id</p>
+                     * @param _instanceId <p>实例Id</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取Vhost参数
-                     * @return VirtualHost Vhost参数
+                     * 获取<p>Vhost参数</p>
+                     * @return VirtualHost <p>Vhost参数</p>
                      * 
                      */
                     std::string GetVirtualHost() const;
 
                     /**
-                     * 设置Vhost参数
-                     * @param _virtualHost Vhost参数
+                     * 设置<p>Vhost参数</p>
+                     * @param _virtualHost <p>Vhost参数</p>
                      * 
                      */
                     void SetVirtualHost(const std::string& _virtualHost);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool VirtualHostHasBeenSet() const;
 
                     /**
-                     * 获取队列名称
-                     * @return QueueName 队列名称
+                     * 获取<p>队列名称</p>
+                     * @return QueueName <p>队列名称</p>
                      * 
                      */
                     std::string GetQueueName() const;
 
                     /**
-                     * 设置队列名称
-                     * @param _queueName 队列名称
+                     * 设置<p>队列名称</p>
+                     * @param _queueName <p>队列名称</p>
                      * 
                      */
                     void SetQueueName(const std::string& _queueName);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool QueueNameHasBeenSet() const;
 
                     /**
-                     * 获取新修改的备注
-                     * @return Remark 新修改的备注
+                     * 获取<p>新修改的备注</p>
+                     * @return Remark <p>新修改的备注</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置新修改的备注
-                     * @param _remark 新修改的备注
+                     * 设置<p>新修改的备注</p>
+                     * @param _remark <p>新修改的备注</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取MessageTTL参数单位ms,classic类型专用	
-                     * @return MessageTTL MessageTTL参数单位ms,classic类型专用	
+                     * 获取<p>MessageTTL参数单位ms,classic类型专用</p>
+                     * @return MessageTTL <p>MessageTTL参数单位ms,classic类型专用</p>
                      * 
                      */
                     int64_t GetMessageTTL() const;
 
                     /**
-                     * 设置MessageTTL参数单位ms,classic类型专用	
-                     * @param _messageTTL MessageTTL参数单位ms,classic类型专用	
+                     * 设置<p>MessageTTL参数单位ms,classic类型专用</p>
+                     * @param _messageTTL <p>MessageTTL参数单位ms,classic类型专用</p>
                      * 
                      */
                     void SetMessageTTL(const int64_t& _messageTTL);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool MessageTTLHasBeenSet() const;
 
                     /**
-                     * 获取DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
-                     * @return DeadLetterExchange DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
+                     * 获取<p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
+                     * @return DeadLetterExchange <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
                      * 
                      */
                     std::string GetDeadLetterExchange() const;
 
                     /**
-                     * 设置DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
-                     * @param _deadLetterExchange DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
+                     * 设置<p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
+                     * @param _deadLetterExchange <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
                      * 
                      */
                     void SetDeadLetterExchange(const std::string& _deadLetterExchange);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool DeadLetterExchangeHasBeenSet() const;
 
                     /**
-                     * 获取DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
-                     * @return DeadLetterRoutingKey DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+                     * 获取<p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
+                     * @return DeadLetterRoutingKey <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
                      * 
                      */
                     std::string GetDeadLetterRoutingKey() const;
 
                     /**
-                     * 设置DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
-                     * @param _deadLetterRoutingKey DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+                     * 设置<p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
+                     * @param _deadLetterRoutingKey <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
                      * 
                      */
                     void SetDeadLetterRoutingKey(const std::string& _deadLetterRoutingKey);
@@ -189,49 +189,103 @@ namespace TencentCloud
                      */
                     bool DeadLetterRoutingKeyHasBeenSet() const;
 
+                    /**
+                     * 获取<p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+                     * @return DeliveryLimit <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+                     * 
+                     */
+                    uint64_t GetDeliveryLimit() const;
+
+                    /**
+                     * 设置<p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+                     * @param _deliveryLimit <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+                     * 
+                     */
+                    void SetDeliveryLimit(const uint64_t& _deliveryLimit);
+
+                    /**
+                     * 判断参数 DeliveryLimit 是否已赋值
+                     * @return DeliveryLimit 是否已赋值
+                     * 
+                     */
+                    bool DeliveryLimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+                     * @return ConsumerTimeout <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+                     * 
+                     */
+                    uint64_t GetConsumerTimeout() const;
+
+                    /**
+                     * 设置<p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+                     * @param _consumerTimeout <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+                     * 
+                     */
+                    void SetConsumerTimeout(const uint64_t& _consumerTimeout);
+
+                    /**
+                     * 判断参数 ConsumerTimeout 是否已赋值
+                     * @return ConsumerTimeout 是否已赋值
+                     * 
+                     */
+                    bool ConsumerTimeoutHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例Id
+                     * <p>实例Id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * Vhost参数
+                     * <p>Vhost参数</p>
                      */
                     std::string m_virtualHost;
                     bool m_virtualHostHasBeenSet;
 
                     /**
-                     * 队列名称
+                     * <p>队列名称</p>
                      */
                     std::string m_queueName;
                     bool m_queueNameHasBeenSet;
 
                     /**
-                     * 新修改的备注
+                     * <p>新修改的备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * MessageTTL参数单位ms,classic类型专用	
+                     * <p>MessageTTL参数单位ms,classic类型专用</p>
                      */
                     int64_t m_messageTTL;
                     bool m_messageTTLHasBeenSet;
 
                     /**
-                     * DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
+                     * <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
                      */
                     std::string m_deadLetterExchange;
                     bool m_deadLetterExchangeHasBeenSet;
 
                     /**
-                     * DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+                     * <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
                      */
                     std::string m_deadLetterRoutingKey;
                     bool m_deadLetterRoutingKeyHasBeenSet;
+
+                    /**
+                     * <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+                     */
+                    uint64_t m_deliveryLimit;
+                    bool m_deliveryLimitHasBeenSet;
+
+                    /**
+                     * <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+                     */
+                    uint64_t m_consumerTimeout;
+                    bool m_consumerTimeoutHasBeenSet;
 
                 };
             }

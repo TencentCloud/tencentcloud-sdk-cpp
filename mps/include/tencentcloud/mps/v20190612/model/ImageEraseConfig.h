@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/mps/v20190612/model/ImageEraseLogoConfig.h>
+#include <tencentcloud/mps/v20190612/model/ImageEraseObjectConfig.h>
 
 
 namespace TencentCloud
@@ -48,18 +49,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取图标擦除配置。
+                     * 获取<p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ImageEraseLogo 图标擦除配置。
+                     * @return ImageEraseLogo <p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     ImageEraseLogoConfig GetImageEraseLogo() const;
 
                     /**
-                     * 设置图标擦除配置。
+                     * 设置<p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _imageEraseLogo 图标擦除配置。
+                     * @param _imageEraseLogo <p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,14 +73,46 @@ namespace TencentCloud
                      */
                     bool ImageEraseLogoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ImageEraseObject <p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ImageEraseObjectConfig GetImageEraseObject() const;
+
+                    /**
+                     * 设置<p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _imageEraseObject <p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetImageEraseObject(const ImageEraseObjectConfig& _imageEraseObject);
+
+                    /**
+                     * 判断参数 ImageEraseObject 是否已赋值
+                     * @return ImageEraseObject 是否已赋值
+                     * 
+                     */
+                    bool ImageEraseObjectHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 图标擦除配置。
+                     * <p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     ImageEraseLogoConfig m_imageEraseLogo;
                     bool m_imageEraseLogoHasBeenSet;
+
+                    /**
+                     * <p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ImageEraseObjectConfig m_imageEraseObject;
+                    bool m_imageEraseObjectHasBeenSet;
 
                 };
             }

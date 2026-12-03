@@ -577,6 +577,8 @@
 #include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewayRoutesResponse.h>
 #include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslClientsRequest.h>
 #include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslClientsResponse.h>
+#include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslServerLogsRequest.h>
+#include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslServerLogsResponse.h>
 #include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslServersRequest.h>
 #include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaySslServersResponse.h>
 #include <tencentcloud/vpc/v20170312/model/DescribeVpnGatewaysRequest.h>
@@ -1764,6 +1766,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeVpnGatewaySslClientsResponse> DescribeVpnGatewaySslClientsOutcome;
                 typedef std::future<DescribeVpnGatewaySslClientsOutcome> DescribeVpnGatewaySslClientsOutcomeCallable;
                 typedef std::function<void(const VpcClient*, const Model::DescribeVpnGatewaySslClientsRequest&, DescribeVpnGatewaySslClientsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVpnGatewaySslClientsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeVpnGatewaySslServerLogsResponse> DescribeVpnGatewaySslServerLogsOutcome;
+                typedef std::future<DescribeVpnGatewaySslServerLogsOutcome> DescribeVpnGatewaySslServerLogsOutcomeCallable;
+                typedef std::function<void(const VpcClient*, const Model::DescribeVpnGatewaySslServerLogsRequest&, DescribeVpnGatewaySslServerLogsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVpnGatewaySslServerLogsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeVpnGatewaySslServersResponse> DescribeVpnGatewaySslServersOutcome;
                 typedef std::future<DescribeVpnGatewaySslServersOutcome> DescribeVpnGatewaySslServersOutcomeCallable;
                 typedef std::function<void(const VpcClient*, const Model::DescribeVpnGatewaySslServersRequest&, DescribeVpnGatewaySslServersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVpnGatewaySslServersAsyncHandler;
@@ -5004,6 +5009,15 @@ LimitTypes取值范围：
                 DescribeVpnGatewaySslClientsOutcome DescribeVpnGatewaySslClients(const Model::DescribeVpnGatewaySslClientsRequest &request);
                 void DescribeVpnGatewaySslClientsAsync(const Model::DescribeVpnGatewaySslClientsRequest& request, const DescribeVpnGatewaySslClientsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeVpnGatewaySslClientsOutcomeCallable DescribeVpnGatewaySslClientsCallable(const Model::DescribeVpnGatewaySslClientsRequest& request);
+
+                /**
+                 *本接口（DescribeVpnGatewaySslServerLogs）用于查询SSL-VPN-SERVER日志。
+                 * @param req DescribeVpnGatewaySslServerLogsRequest
+                 * @return DescribeVpnGatewaySslServerLogsOutcome
+                 */
+                DescribeVpnGatewaySslServerLogsOutcome DescribeVpnGatewaySslServerLogs(const Model::DescribeVpnGatewaySslServerLogsRequest &request);
+                void DescribeVpnGatewaySslServerLogsAsync(const Model::DescribeVpnGatewaySslServerLogsRequest& request, const DescribeVpnGatewaySslServerLogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeVpnGatewaySslServerLogsOutcomeCallable DescribeVpnGatewaySslServerLogsCallable(const Model::DescribeVpnGatewaySslServerLogsRequest& request);
 
                 /**
                  *本接口（DescribeVpnGatewaySslServers）用于查询SSL-VPN SERVER 列表信息。

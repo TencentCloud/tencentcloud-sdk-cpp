@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/adp/v20260520/model/FinalRerankConfig.h>
 #include <tencentcloud/adp/v20260520/model/KBRetrievalConfig.h>
+#include <tencentcloud/adp/v20260520/model/ModelDetailInfo.h>
 
 
 namespace TencentCloud
@@ -136,6 +137,31 @@ namespace TencentCloud
                      */
                     bool RecallCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return GraphDecomposeModel <p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ModelDetailInfo GetGraphDecomposeModel() const;
+
+                    /**
+                     * 设置<p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _graphDecomposeModel <p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetGraphDecomposeModel(const ModelDetailInfo& _graphDecomposeModel);
+
+                    /**
+                     * 判断参数 GraphDecomposeModel 是否已赋值
+                     * @return GraphDecomposeModel 是否已赋值
+                     * 
+                     */
+                    bool GraphDecomposeModelHasBeenSet() const;
+
                 private:
 
                     /**
@@ -162,6 +188,13 @@ namespace TencentCloud
                      */
                     uint64_t m_recallCount;
                     bool m_recallCountHasBeenSet;
+
+                    /**
+                     * <p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ModelDetailInfo m_graphDecomposeModel;
+                    bool m_graphDecomposeModelHasBeenSet;
 
                 };
             }

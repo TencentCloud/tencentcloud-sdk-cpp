@@ -209,6 +209,8 @@
 #include <tencentcloud/adp/v20260520/model/DescribeReleaseSummaryResponse.h>
 #include <tencentcloud/adp/v20260520/model/DescribeResourceSummaryRequest.h>
 #include <tencentcloud/adp/v20260520/model/DescribeResourceSummaryResponse.h>
+#include <tencentcloud/adp/v20260520/model/DescribeResourceUsageListRequest.h>
+#include <tencentcloud/adp/v20260520/model/DescribeResourceUsageListResponse.h>
 #include <tencentcloud/adp/v20260520/model/DescribeSkillCategoryListRequest.h>
 #include <tencentcloud/adp/v20260520/model/DescribeSkillCategoryListResponse.h>
 #include <tencentcloud/adp/v20260520/model/DescribeSkillDetailRequest.h>
@@ -608,6 +610,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeResourceSummaryResponse> DescribeResourceSummaryOutcome;
                 typedef std::future<DescribeResourceSummaryOutcome> DescribeResourceSummaryOutcomeCallable;
                 typedef std::function<void(const AdpClient*, const Model::DescribeResourceSummaryRequest&, DescribeResourceSummaryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeResourceSummaryAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeResourceUsageListResponse> DescribeResourceUsageListOutcome;
+                typedef std::future<DescribeResourceUsageListOutcome> DescribeResourceUsageListOutcomeCallable;
+                typedef std::function<void(const AdpClient*, const Model::DescribeResourceUsageListRequest&, DescribeResourceUsageListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeResourceUsageListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeSkillCategoryListResponse> DescribeSkillCategoryListOutcome;
                 typedef std::future<DescribeSkillCategoryListOutcome> DescribeSkillCategoryListOutcomeCallable;
                 typedef std::function<void(const AdpClient*, const Model::DescribeSkillCategoryListRequest&, DescribeSkillCategoryListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSkillCategoryListAsyncHandler;
@@ -1607,6 +1612,15 @@ namespace TencentCloud
                 DescribeResourceSummaryOutcome DescribeResourceSummary(const Model::DescribeResourceSummaryRequest &request);
                 void DescribeResourceSummaryAsync(const Model::DescribeResourceSummaryRequest& request, const DescribeResourceSummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeResourceSummaryOutcomeCallable DescribeResourceSummaryCallable(const Model::DescribeResourceSummaryRequest& request);
+
+                /**
+                 *查询账号资源详情，返回当前各项资源的配额与用量；每条用量均带资源类型（ResourceType）与计量单位（ResourceUnit），覆盖 PU、知识库存储容量、成员、共享知识库、空间、应用、云盘、专属并发、专属TPM、专属算力、应用接口QPM 等资源
+                 * @param req DescribeResourceUsageListRequest
+                 * @return DescribeResourceUsageListOutcome
+                 */
+                DescribeResourceUsageListOutcome DescribeResourceUsageList(const Model::DescribeResourceUsageListRequest &request);
+                void DescribeResourceUsageListAsync(const Model::DescribeResourceUsageListRequest& request, const DescribeResourceUsageListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeResourceUsageListOutcomeCallable DescribeResourceUsageListCallable(const Model::DescribeResourceUsageListRequest& request);
 
                 /**
                  *查询 Skill 分类列表

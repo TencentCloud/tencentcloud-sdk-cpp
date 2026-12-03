@@ -42,7 +42,8 @@ RabbitMQServerlessInstance::RabbitMQServerlessInstance() :
     m_maxStorageHasBeenSet(false),
     m_isolatedTimeHasBeenSet(false),
     m_serverlessExtHasBeenSet(false),
-    m_tagsHasBeenSet(false)
+    m_tagsHasBeenSet(false),
+    m_tlsPublicAccessEndpointHasBeenSet(false)
 {
 }
 
@@ -291,6 +292,16 @@ CoreInternalOutcome RabbitMQServerlessInstance::Deserialize(const rapidjson::Val
         m_tagsHasBeenSet = true;
     }
 
+    if (value.HasMember("TlsPublicAccessEndpoint") && !value["TlsPublicAccessEndpoint"].IsNull())
+    {
+        if (!value["TlsPublicAccessEndpoint"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RabbitMQServerlessInstance.TlsPublicAccessEndpoint` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tlsPublicAccessEndpoint = string(value["TlsPublicAccessEndpoint"].GetString());
+        m_tlsPublicAccessEndpointHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -486,6 +497,14 @@ void RabbitMQServerlessInstance::ToJsonObject(rapidjson::Value &value, rapidjson
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_tlsPublicAccessEndpointHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TlsPublicAccessEndpoint";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tlsPublicAccessEndpoint.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -841,5 +860,21 @@ void RabbitMQServerlessInstance::SetTags(const vector<RabbitMQServerlessTag>& _t
 bool RabbitMQServerlessInstance::TagsHasBeenSet() const
 {
     return m_tagsHasBeenSet;
+}
+
+string RabbitMQServerlessInstance::GetTlsPublicAccessEndpoint() const
+{
+    return m_tlsPublicAccessEndpoint;
+}
+
+void RabbitMQServerlessInstance::SetTlsPublicAccessEndpoint(const string& _tlsPublicAccessEndpoint)
+{
+    m_tlsPublicAccessEndpoint = _tlsPublicAccessEndpoint;
+    m_tlsPublicAccessEndpointHasBeenSet = true;
+}
+
+bool RabbitMQServerlessInstance::TlsPublicAccessEndpointHasBeenSet() const
+{
+    return m_tlsPublicAccessEndpointHasBeenSet;
 }
 

@@ -13890,6 +13890,56 @@ VpcClient::DescribeVpnGatewaySslClientsOutcomeCallable VpcClient::DescribeVpnGat
     return prom->get_future();
 }
 
+VpcClient::DescribeVpnGatewaySslServerLogsOutcome VpcClient::DescribeVpnGatewaySslServerLogs(const DescribeVpnGatewaySslServerLogsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeVpnGatewaySslServerLogs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeVpnGatewaySslServerLogsResponse rsp = DescribeVpnGatewaySslServerLogsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeVpnGatewaySslServerLogsOutcome(rsp);
+        else
+            return DescribeVpnGatewaySslServerLogsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeVpnGatewaySslServerLogsOutcome(outcome.GetError());
+    }
+}
+
+void VpcClient::DescribeVpnGatewaySslServerLogsAsync(const DescribeVpnGatewaySslServerLogsRequest& request, const DescribeVpnGatewaySslServerLogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeVpnGatewaySslServerLogsRequest&;
+    using Resp = DescribeVpnGatewaySslServerLogsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeVpnGatewaySslServerLogs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+VpcClient::DescribeVpnGatewaySslServerLogsOutcomeCallable VpcClient::DescribeVpnGatewaySslServerLogsCallable(const DescribeVpnGatewaySslServerLogsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeVpnGatewaySslServerLogsOutcome>>();
+    DescribeVpnGatewaySslServerLogsAsync(
+    request,
+    [prom](
+        const VpcClient*,
+        const DescribeVpnGatewaySslServerLogsRequest&,
+        DescribeVpnGatewaySslServerLogsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 VpcClient::DescribeVpnGatewaySslServersOutcome VpcClient::DescribeVpnGatewaySslServers(const DescribeVpnGatewaySslServersRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeVpnGatewaySslServers");

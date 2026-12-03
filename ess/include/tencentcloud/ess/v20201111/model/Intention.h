@@ -135,6 +135,27 @@ namespace TencentCloud
                      */
                     bool RuleIdConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+                     * @return VideoVerifyTimesLimit <p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+                     * 
+                     */
+                    uint64_t GetVideoVerifyTimesLimit() const;
+
+                    /**
+                     * 设置<p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+                     * @param _videoVerifyTimesLimit <p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+                     * 
+                     */
+                    void SetVideoVerifyTimesLimit(const uint64_t& _videoVerifyTimesLimit);
+
+                    /**
+                     * 判断参数 VideoVerifyTimesLimit 是否已赋值
+                     * @return VideoVerifyTimesLimit 是否已赋值
+                     * 
+                     */
+                    bool VideoVerifyTimesLimitHasBeenSet() const;
+
                 private:
 
                     /**
@@ -160,6 +181,12 @@ namespace TencentCloud
                      */
                     RuleIdConfig m_ruleIdConfig;
                     bool m_ruleIdConfigHasBeenSet;
+
+                    /**
+                     * <p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+                     */
+                    uint64_t m_videoVerifyTimesLimit;
+                    bool m_videoVerifyTimesLimitHasBeenSet;
 
                 };
             }

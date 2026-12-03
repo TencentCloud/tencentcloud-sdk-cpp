@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群ID
-                     * @return ClusterId 集群ID
+                     * 获取<p>集群ID</p>
+                     * @return ClusterId <p>集群ID</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群ID
-                     * @param _clusterId 集群ID
+                     * 设置<p>集群ID</p>
+                     * @param _clusterId <p>集群ID</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -66,15 +66,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
-                     * @return RollbackStrategy 回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
+                     * 获取<p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
+                     * @return RollbackStrategy <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
                      * 
                      */
                     std::string GetRollbackStrategy() const;
 
                     /**
-                     * 设置回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
-                     * @param _rollbackStrategy 回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
+                     * 设置<p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
+                     * @param _rollbackStrategy <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
                      * 
                      */
                     void SetRollbackStrategy(const std::string& _rollbackStrategy);
@@ -87,19 +87,15 @@ namespace TencentCloud
                     bool RollbackStrategyHasBeenSet() const;
 
                     /**
-                     * 获取备份文件ID。
-回档策略为按备份文件回档时必填。
-                     * @return RollbackId 备份文件ID。
-回档策略为按备份文件回档时必填。
+                     * 获取<p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
+                     * @return RollbackId <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
                      * 
                      */
                     uint64_t GetRollbackId() const;
 
                     /**
-                     * 设置备份文件ID。
-回档策略为按备份文件回档时必填。
-                     * @param _rollbackId 备份文件ID。
-回档策略为按备份文件回档时必填。
+                     * 设置<p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
+                     * @param _rollbackId <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
                      * 
                      */
                     void SetRollbackId(const uint64_t& _rollbackId);
@@ -112,19 +108,15 @@ namespace TencentCloud
                     bool RollbackIdHasBeenSet() const;
 
                     /**
-                     * 获取期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
-                     * @return ExpectTime 期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
+                     * 获取<p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
+                     * @return ExpectTime <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
                      * 
                      */
                     std::string GetExpectTime() const;
 
                     /**
-                     * 设置期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
-                     * @param _expectTime 期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
+                     * 设置<p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
+                     * @param _expectTime <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
                      * 
                      */
                     void SetExpectTime(const std::string& _expectTime);
@@ -137,15 +129,15 @@ namespace TencentCloud
                     bool ExpectTimeHasBeenSet() const;
 
                     /**
-                     * 获取期望阈值（已废弃）
-                     * @return ExpectTimeThresh 期望阈值（已废弃）
+                     * 获取<p>期望阈值（已废弃）</p>
+                     * @return ExpectTimeThresh <p>期望阈值（已废弃）</p>
                      * 
                      */
                     uint64_t GetExpectTimeThresh() const;
 
                     /**
-                     * 设置期望阈值（已废弃）
-                     * @param _expectTimeThresh 期望阈值（已废弃）
+                     * 设置<p>期望阈值（已废弃）</p>
+                     * @param _expectTimeThresh <p>期望阈值（已废弃）</p>
                      * 
                      */
                     void SetExpectTimeThresh(const uint64_t& _expectTimeThresh);
@@ -158,15 +150,15 @@ namespace TencentCloud
                     bool ExpectTimeThreshHasBeenSet() const;
 
                     /**
-                     * 获取回档数据库列表
-                     * @return RollbackDatabases 回档数据库列表
+                     * 获取<p>回档数据库列表</p>
+                     * @return RollbackDatabases <p>回档数据库列表</p>
                      * 
                      */
                     std::vector<RollbackDatabase> GetRollbackDatabases() const;
 
                     /**
-                     * 设置回档数据库列表
-                     * @param _rollbackDatabases 回档数据库列表
+                     * 设置<p>回档数据库列表</p>
+                     * @param _rollbackDatabases <p>回档数据库列表</p>
                      * 
                      */
                     void SetRollbackDatabases(const std::vector<RollbackDatabase>& _rollbackDatabases);
@@ -179,15 +171,15 @@ namespace TencentCloud
                     bool RollbackDatabasesHasBeenSet() const;
 
                     /**
-                     * 获取回档数据库表列表
-                     * @return RollbackTables 回档数据库表列表
+                     * 获取<p>回档数据库表列表</p>
+                     * @return RollbackTables <p>回档数据库表列表</p>
                      * 
                      */
                     std::vector<RollbackTable> GetRollbackTables() const;
 
                     /**
-                     * 设置回档数据库表列表
-                     * @param _rollbackTables 回档数据库表列表
+                     * 设置<p>回档数据库表列表</p>
+                     * @param _rollbackTables <p>回档数据库表列表</p>
                      * 
                      */
                     void SetRollbackTables(const std::vector<RollbackTable>& _rollbackTables);
@@ -200,15 +192,15 @@ namespace TencentCloud
                     bool RollbackTablesHasBeenSet() const;
 
                     /**
-                     * 获取按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
-                     * @return RollbackMode 按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
+                     * 获取<p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
+                     * @return RollbackMode <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
                      * 
                      */
                     std::string GetRollbackMode() const;
 
                     /**
-                     * 设置按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
-                     * @param _rollbackMode 按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
+                     * 设置<p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
+                     * @param _rollbackMode <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
                      * 
                      */
                     void SetRollbackMode(const std::string& _rollbackMode);
@@ -221,15 +213,15 @@ namespace TencentCloud
                     bool RollbackModeHasBeenSet() const;
 
                     /**
-                     * 获取保险箱id
-                     * @return VaultId 保险箱id
+                     * 获取<p>保险箱id</p>
+                     * @return VaultId <p>保险箱id</p>
                      * 
                      */
                     std::string GetVaultId() const;
 
                     /**
-                     * 设置保险箱id
-                     * @param _vaultId 保险箱id
+                     * 设置<p>保险箱id</p>
+                     * @param _vaultId <p>保险箱id</p>
                      * 
                      */
                     void SetVaultId(const std::string& _vaultId);
@@ -244,57 +236,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 集群ID
+                     * <p>集群ID</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
+                     * <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
                      */
                     std::string m_rollbackStrategy;
                     bool m_rollbackStrategyHasBeenSet;
 
                     /**
-                     * 备份文件ID。
-回档策略为按备份文件回档时必填。
+                     * <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
                      */
                     uint64_t m_rollbackId;
                     bool m_rollbackIdHasBeenSet;
 
                     /**
-                     * 期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
+                     * <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
                      */
                     std::string m_expectTime;
                     bool m_expectTimeHasBeenSet;
 
                     /**
-                     * 期望阈值（已废弃）
+                     * <p>期望阈值（已废弃）</p>
                      */
                     uint64_t m_expectTimeThresh;
                     bool m_expectTimeThreshHasBeenSet;
 
                     /**
-                     * 回档数据库列表
+                     * <p>回档数据库列表</p>
                      */
                     std::vector<RollbackDatabase> m_rollbackDatabases;
                     bool m_rollbackDatabasesHasBeenSet;
 
                     /**
-                     * 回档数据库表列表
+                     * <p>回档数据库表列表</p>
                      */
                     std::vector<RollbackTable> m_rollbackTables;
                     bool m_rollbackTablesHasBeenSet;
 
                     /**
-                     * 按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
+                     * <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
                      */
                     std::string m_rollbackMode;
                     bool m_rollbackModeHasBeenSet;
 
                     /**
-                     * 保险箱id
+                     * <p>保险箱id</p>
                      */
                     std::string m_vaultId;
                     bool m_vaultIdHasBeenSet;

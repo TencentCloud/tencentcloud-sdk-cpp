@@ -4690,6 +4690,56 @@ AdpClient::DescribeResourceSummaryOutcomeCallable AdpClient::DescribeResourceSum
     return prom->get_future();
 }
 
+AdpClient::DescribeResourceUsageListOutcome AdpClient::DescribeResourceUsageList(const DescribeResourceUsageListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeResourceUsageList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeResourceUsageListResponse rsp = DescribeResourceUsageListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeResourceUsageListOutcome(rsp);
+        else
+            return DescribeResourceUsageListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeResourceUsageListOutcome(outcome.GetError());
+    }
+}
+
+void AdpClient::DescribeResourceUsageListAsync(const DescribeResourceUsageListRequest& request, const DescribeResourceUsageListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeResourceUsageListRequest&;
+    using Resp = DescribeResourceUsageListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeResourceUsageList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AdpClient::DescribeResourceUsageListOutcomeCallable AdpClient::DescribeResourceUsageListCallable(const DescribeResourceUsageListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeResourceUsageListOutcome>>();
+    DescribeResourceUsageListAsync(
+    request,
+    [prom](
+        const AdpClient*,
+        const DescribeResourceUsageListRequest&,
+        DescribeResourceUsageListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 AdpClient::DescribeSkillCategoryListOutcome AdpClient::DescribeSkillCategoryList(const DescribeSkillCategoryListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeSkillCategoryList");

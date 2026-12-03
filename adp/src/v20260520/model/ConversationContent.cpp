@@ -28,6 +28,7 @@ ConversationContent::ConversationContent() :
     m_customVariablesDataHasBeenSet(false),
     m_enterpriseChartsHasBeenSet(false),
     m_fileHasBeenSet(false),
+    m_mcpAppHasBeenSet(false),
     m_optionCardListHasBeenSet(false),
     m_optionCardsHasBeenSet(false),
     m_optionModeHasBeenSet(false),
@@ -42,7 +43,7 @@ ConversationContent::ConversationContent() :
     m_widgetHasBeenSet(false),
     m_widgetActionHasBeenSet(false),
     m_workflowInputHasBeenSet(false),
-    m_mcpAppHasBeenSet(false)
+    m_secureInputHasBeenSet(false)
 {
 }
 
@@ -132,6 +133,23 @@ CoreInternalOutcome ConversationContent::Deserialize(const rapidjson::Value &val
         }
 
         m_fileHasBeenSet = true;
+    }
+
+    if (value.HasMember("McpApp") && !value["McpApp"].IsNull())
+    {
+        if (!value["McpApp"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConversationContent.McpApp` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_mcpApp.Deserialize(value["McpApp"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_mcpAppHasBeenSet = true;
     }
 
     if (value.HasMember("OptionCardList") && !value["OptionCardList"].IsNull())
@@ -361,21 +379,21 @@ CoreInternalOutcome ConversationContent::Deserialize(const rapidjson::Value &val
         m_workflowInputHasBeenSet = true;
     }
 
-    if (value.HasMember("McpApp") && !value["McpApp"].IsNull())
+    if (value.HasMember("SecureInput") && !value["SecureInput"].IsNull())
     {
-        if (!value["McpApp"].IsObject())
+        if (!value["SecureInput"].IsObject())
         {
-            return CoreInternalOutcome(Core::Error("response `ConversationContent.McpApp` is not object type").SetRequestId(requestId));
+            return CoreInternalOutcome(Core::Error("response `ConversationContent.SecureInput` is not object type").SetRequestId(requestId));
         }
 
-        CoreInternalOutcome outcome = m_mcpApp.Deserialize(value["McpApp"]);
+        CoreInternalOutcome outcome = m_secureInput.Deserialize(value["SecureInput"]);
         if (!outcome.IsSuccess())
         {
             outcome.GetError().SetRequestId(requestId);
             return outcome;
         }
 
-        m_mcpAppHasBeenSet = true;
+        m_secureInputHasBeenSet = true;
     }
 
 
@@ -450,6 +468,15 @@ void ConversationContent::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_file.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_mcpAppHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "McpApp";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_mcpApp.ToJsonObject(value[key.c_str()], allocator);
     }
 
     if (m_optionCardListHasBeenSet)
@@ -619,13 +646,13 @@ void ConversationContent::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         value.AddMember(iKey, rapidjson::Value(m_workflowInput.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_mcpAppHasBeenSet)
+    if (m_secureInputHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "McpApp";
+        string key = "SecureInput";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
-        m_mcpApp.ToJsonObject(value[key.c_str()], allocator);
+        m_secureInput.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -741,6 +768,22 @@ void ConversationContent::SetFile(const ConversationFileInfo& _file)
 bool ConversationContent::FileHasBeenSet() const
 {
     return m_fileHasBeenSet;
+}
+
+ConversationMcpApp ConversationContent::GetMcpApp() const
+{
+    return m_mcpApp;
+}
+
+void ConversationContent::SetMcpApp(const ConversationMcpApp& _mcpApp)
+{
+    m_mcpApp = _mcpApp;
+    m_mcpAppHasBeenSet = true;
+}
+
+bool ConversationContent::McpAppHasBeenSet() const
+{
+    return m_mcpAppHasBeenSet;
 }
 
 vector<string> ConversationContent::GetOptionCardList() const
@@ -967,19 +1010,19 @@ bool ConversationContent::WorkflowInputHasBeenSet() const
     return m_workflowInputHasBeenSet;
 }
 
-ConversationMcpApp ConversationContent::GetMcpApp() const
+ConversationSecureInput ConversationContent::GetSecureInput() const
 {
-    return m_mcpApp;
+    return m_secureInput;
 }
 
-void ConversationContent::SetMcpApp(const ConversationMcpApp& _mcpApp)
+void ConversationContent::SetSecureInput(const ConversationSecureInput& _secureInput)
 {
-    m_mcpApp = _mcpApp;
-    m_mcpAppHasBeenSet = true;
+    m_secureInput = _secureInput;
+    m_secureInputHasBeenSet = true;
 }
 
-bool ConversationContent::McpAppHasBeenSet() const
+bool ConversationContent::SecureInputHasBeenSet() const
 {
-    return m_mcpAppHasBeenSet;
+    return m_secureInputHasBeenSet;
 }
 

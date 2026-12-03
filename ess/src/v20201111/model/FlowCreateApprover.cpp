@@ -52,7 +52,9 @@ FlowCreateApprover::FlowCreateApprover() :
     m_signEndpointsHasBeenSet(false),
     m_notSaveContactHasBeenSet(false),
     m_approverEmailHasBeenSet(false),
-    m_pinCodeHasBeenSet(false)
+    m_pinCodeHasBeenSet(false),
+    m_signInstructionContentHasBeenSet(false),
+    m_certificateLevelHasBeenSet(false)
 {
 }
 
@@ -437,6 +439,26 @@ CoreInternalOutcome FlowCreateApprover::Deserialize(const rapidjson::Value &valu
         m_pinCodeHasBeenSet = true;
     }
 
+    if (value.HasMember("SignInstructionContent") && !value["SignInstructionContent"].IsNull())
+    {
+        if (!value["SignInstructionContent"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `FlowCreateApprover.SignInstructionContent` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_signInstructionContent = string(value["SignInstructionContent"].GetString());
+        m_signInstructionContentHasBeenSet = true;
+    }
+
+    if (value.HasMember("CertificateLevel") && !value["CertificateLevel"].IsNull())
+    {
+        if (!value["CertificateLevel"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `FlowCreateApprover.CertificateLevel` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_certificateLevel = string(value["CertificateLevel"].GetString());
+        m_certificateLevelHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -740,6 +762,22 @@ void FlowCreateApprover::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "PinCode";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_pinCode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_signInstructionContentHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SignInstructionContent";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_signInstructionContent.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_certificateLevelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CertificateLevel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_certificateLevel.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1255,5 +1293,37 @@ void FlowCreateApprover::SetPinCode(const string& _pinCode)
 bool FlowCreateApprover::PinCodeHasBeenSet() const
 {
     return m_pinCodeHasBeenSet;
+}
+
+string FlowCreateApprover::GetSignInstructionContent() const
+{
+    return m_signInstructionContent;
+}
+
+void FlowCreateApprover::SetSignInstructionContent(const string& _signInstructionContent)
+{
+    m_signInstructionContent = _signInstructionContent;
+    m_signInstructionContentHasBeenSet = true;
+}
+
+bool FlowCreateApprover::SignInstructionContentHasBeenSet() const
+{
+    return m_signInstructionContentHasBeenSet;
+}
+
+string FlowCreateApprover::GetCertificateLevel() const
+{
+    return m_certificateLevel;
+}
+
+void FlowCreateApprover::SetCertificateLevel(const string& _certificateLevel)
+{
+    m_certificateLevel = _certificateLevel;
+    m_certificateLevelHasBeenSet = true;
+}
+
+bool FlowCreateApprover::CertificateLevelHasBeenSet() const
+{
+    return m_certificateLevelHasBeenSet;
 }
 

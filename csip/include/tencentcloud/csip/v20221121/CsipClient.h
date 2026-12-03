@@ -577,6 +577,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeCWPOrderListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPScanIpInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPScanIpInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPSummaryRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPSummaryResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPTaskDurationRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPTaskDurationResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCallRecordRequest.h>
@@ -2440,6 +2442,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCWPScanIpInfoResponse> DescribeCWPScanIpInfoOutcome;
                 typedef std::future<DescribeCWPScanIpInfoOutcome> DescribeCWPScanIpInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPScanIpInfoRequest&, DescribeCWPScanIpInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPScanIpInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPSummaryResponse> DescribeCWPSummaryOutcome;
+                typedef std::future<DescribeCWPSummaryOutcome> DescribeCWPSummaryOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPSummaryRequest&, DescribeCWPSummaryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPSummaryAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPTaskDurationResponse> DescribeCWPTaskDurationOutcome;
                 typedef std::future<DescribeCWPTaskDurationOutcome> DescribeCWPTaskDurationOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPTaskDurationRequest&, DescribeCWPTaskDurationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPTaskDurationAsyncHandler;
@@ -6483,6 +6488,15 @@ namespace TencentCloud
                 DescribeCWPScanIpInfoOutcome DescribeCWPScanIpInfo(const Model::DescribeCWPScanIpInfoRequest &request);
                 void DescribeCWPScanIpInfoAsync(const Model::DescribeCWPScanIpInfoRequest& request, const DescribeCWPScanIpInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCWPScanIpInfoOutcomeCallable DescribeCWPScanIpInfoCallable(const Model::DescribeCWPScanIpInfoRequest& request);
+
+                /**
+                 *主机数据概览
+                 * @param req DescribeCWPSummaryRequest
+                 * @return DescribeCWPSummaryOutcome
+                 */
+                DescribeCWPSummaryOutcome DescribeCWPSummary(const Model::DescribeCWPSummaryRequest &request);
+                void DescribeCWPSummaryAsync(const Model::DescribeCWPSummaryRequest& request, const DescribeCWPSummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPSummaryOutcomeCallable DescribeCWPSummaryCallable(const Model::DescribeCWPSummaryRequest& request);
 
                 /**
                  *获取任务下发时长

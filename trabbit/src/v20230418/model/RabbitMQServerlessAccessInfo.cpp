@@ -23,7 +23,10 @@ using namespace std;
 RabbitMQServerlessAccessInfo::RabbitMQServerlessAccessInfo() :
     m_publicAccessEndpointHasBeenSet(false),
     m_publicDataStreamStatusHasBeenSet(false),
-    m_publicClbIdHasBeenSet(false)
+    m_publicClbIdHasBeenSet(false),
+    m_tlsPublicClbIdHasBeenSet(false),
+    m_tlsPublicAccessEndpointHasBeenSet(false),
+    m_tlsPublicDataStreamStatusHasBeenSet(false)
 {
 }
 
@@ -62,6 +65,36 @@ CoreInternalOutcome RabbitMQServerlessAccessInfo::Deserialize(const rapidjson::V
         m_publicClbIdHasBeenSet = true;
     }
 
+    if (value.HasMember("TlsPublicClbId") && !value["TlsPublicClbId"].IsNull())
+    {
+        if (!value["TlsPublicClbId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RabbitMQServerlessAccessInfo.TlsPublicClbId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tlsPublicClbId = string(value["TlsPublicClbId"].GetString());
+        m_tlsPublicClbIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("TlsPublicAccessEndpoint") && !value["TlsPublicAccessEndpoint"].IsNull())
+    {
+        if (!value["TlsPublicAccessEndpoint"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RabbitMQServerlessAccessInfo.TlsPublicAccessEndpoint` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tlsPublicAccessEndpoint = string(value["TlsPublicAccessEndpoint"].GetString());
+        m_tlsPublicAccessEndpointHasBeenSet = true;
+    }
+
+    if (value.HasMember("TlsPublicDataStreamStatus") && !value["TlsPublicDataStreamStatus"].IsNull())
+    {
+        if (!value["TlsPublicDataStreamStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RabbitMQServerlessAccessInfo.TlsPublicDataStreamStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tlsPublicDataStreamStatus = string(value["TlsPublicDataStreamStatus"].GetString());
+        m_tlsPublicDataStreamStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -91,6 +124,30 @@ void RabbitMQServerlessAccessInfo::ToJsonObject(rapidjson::Value &value, rapidjs
         string key = "PublicClbId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_publicClbId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tlsPublicClbIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TlsPublicClbId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tlsPublicClbId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tlsPublicAccessEndpointHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TlsPublicAccessEndpoint";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tlsPublicAccessEndpoint.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tlsPublicDataStreamStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TlsPublicDataStreamStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tlsPublicDataStreamStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -142,5 +199,53 @@ void RabbitMQServerlessAccessInfo::SetPublicClbId(const string& _publicClbId)
 bool RabbitMQServerlessAccessInfo::PublicClbIdHasBeenSet() const
 {
     return m_publicClbIdHasBeenSet;
+}
+
+string RabbitMQServerlessAccessInfo::GetTlsPublicClbId() const
+{
+    return m_tlsPublicClbId;
+}
+
+void RabbitMQServerlessAccessInfo::SetTlsPublicClbId(const string& _tlsPublicClbId)
+{
+    m_tlsPublicClbId = _tlsPublicClbId;
+    m_tlsPublicClbIdHasBeenSet = true;
+}
+
+bool RabbitMQServerlessAccessInfo::TlsPublicClbIdHasBeenSet() const
+{
+    return m_tlsPublicClbIdHasBeenSet;
+}
+
+string RabbitMQServerlessAccessInfo::GetTlsPublicAccessEndpoint() const
+{
+    return m_tlsPublicAccessEndpoint;
+}
+
+void RabbitMQServerlessAccessInfo::SetTlsPublicAccessEndpoint(const string& _tlsPublicAccessEndpoint)
+{
+    m_tlsPublicAccessEndpoint = _tlsPublicAccessEndpoint;
+    m_tlsPublicAccessEndpointHasBeenSet = true;
+}
+
+bool RabbitMQServerlessAccessInfo::TlsPublicAccessEndpointHasBeenSet() const
+{
+    return m_tlsPublicAccessEndpointHasBeenSet;
+}
+
+string RabbitMQServerlessAccessInfo::GetTlsPublicDataStreamStatus() const
+{
+    return m_tlsPublicDataStreamStatus;
+}
+
+void RabbitMQServerlessAccessInfo::SetTlsPublicDataStreamStatus(const string& _tlsPublicDataStreamStatus)
+{
+    m_tlsPublicDataStreamStatus = _tlsPublicDataStreamStatus;
+    m_tlsPublicDataStreamStatusHasBeenSet = true;
+}
+
+bool RabbitMQServerlessAccessInfo::TlsPublicDataStreamStatusHasBeenSet() const
+{
+    return m_tlsPublicDataStreamStatusHasBeenSet;
 }
 

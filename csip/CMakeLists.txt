@@ -317,6 +317,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/InstallKeySandboxSkillResponse.h
   include/tencentcloud/csip/v20221121/model/ModifyNFSScanConfResponse.h
   include/tencentcloud/csip/v20221121/model/AccessKeyRisk.h
+  include/tencentcloud/csip/v20221121/model/DescribeCWPSummaryRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemsRequest.h
   include/tencentcloud/csip/v20221121/model/DBAssetVO.h
   include/tencentcloud/csip/v20221121/model/DescribeCheckConnectivityHostListRequest.h
@@ -1384,6 +1385,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemPkgsRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeCosOverviewResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeVULRiskAdvanceCFGListResponse.h
+  include/tencentcloud/csip/v20221121/model/DescribeCWPSummaryResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeRepositoryImageAssetsRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeImageRegistryTimedScanTaskConfigResponse.h
   include/tencentcloud/csip/v20221121/model/CreateDspmAssetAccessTopologyExportJobRequest.h
@@ -1773,7 +1775,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeLoginTypeHostResponse.h
   include/tencentcloud/csip/v20221121/model/FilterDataObject.h
   include/tencentcloud/csip/v20221121/model/DspmIdentifyLevelGroupItem.h
-  include/tencentcloud/csip/v20221121/model/UpdateAccessKeyRemarkResponse.h
+  include/tencentcloud/csip/v20221121/model/CloudMachineInfo.h
   include/tencentcloud/csip/v20221121/model/CreateCosRiskScanTaskResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeNatRulesResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeRiskCenterRiskTrendAnalysisRequest.h
@@ -1966,6 +1968,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeCVMAssetsResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeBaselineIgnorePolicyListResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemsResponse.h
+  include/tencentcloud/csip/v20221121/model/UpdateAccessKeyRemarkResponse.h
   include/tencentcloud/csip/v20221121/model/ModifyShareUserAKResponse.h
   include/tencentcloud/csip/v20221121/model/CreateAllAssetsExportJobResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeDspmBackupSettingRequest.h
@@ -2493,6 +2496,7 @@ set(csip_src
   src/v20221121/model/InstallKeySandboxSkillResponse.cpp
   src/v20221121/model/ModifyNFSScanConfResponse.cpp
   src/v20221121/model/AccessKeyRisk.cpp
+  src/v20221121/model/DescribeCWPSummaryRequest.cpp
   src/v20221121/model/DescribeCWPMachineSystemsRequest.cpp
   src/v20221121/model/DBAssetVO.cpp
   src/v20221121/model/DescribeCheckConnectivityHostListRequest.cpp
@@ -3560,6 +3564,7 @@ set(csip_src
   src/v20221121/model/DescribeCWPMachineSystemPkgsRequest.cpp
   src/v20221121/model/DescribeCosOverviewResponse.cpp
   src/v20221121/model/DescribeVULRiskAdvanceCFGListResponse.cpp
+  src/v20221121/model/DescribeCWPSummaryResponse.cpp
   src/v20221121/model/DescribeRepositoryImageAssetsRequest.cpp
   src/v20221121/model/DescribeImageRegistryTimedScanTaskConfigResponse.cpp
   src/v20221121/model/CreateDspmAssetAccessTopologyExportJobRequest.cpp
@@ -3949,7 +3954,7 @@ set(csip_src
   src/v20221121/model/DescribeLoginTypeHostResponse.cpp
   src/v20221121/model/FilterDataObject.cpp
   src/v20221121/model/DspmIdentifyLevelGroupItem.cpp
-  src/v20221121/model/UpdateAccessKeyRemarkResponse.cpp
+  src/v20221121/model/CloudMachineInfo.cpp
   src/v20221121/model/CreateCosRiskScanTaskResponse.cpp
   src/v20221121/model/DescribeNatRulesResponse.cpp
   src/v20221121/model/DescribeRiskCenterRiskTrendAnalysisRequest.cpp
@@ -4142,6 +4147,7 @@ set(csip_src
   src/v20221121/model/DescribeCVMAssetsResponse.cpp
   src/v20221121/model/DescribeBaselineIgnorePolicyListResponse.cpp
   src/v20221121/model/DescribeCWPMachineSystemsResponse.cpp
+  src/v20221121/model/UpdateAccessKeyRemarkResponse.cpp
   src/v20221121/model/ModifyShareUserAKResponse.cpp
   src/v20221121/model/CreateAllAssetsExportJobResponse.cpp
   src/v20221121/model/DescribeDspmBackupSettingRequest.cpp

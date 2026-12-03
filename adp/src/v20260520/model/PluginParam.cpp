@@ -24,7 +24,8 @@ PluginParam::PluginParam() :
     m_isGlobalHiddenHasBeenSet(false),
     m_isRequiredHasBeenSet(false),
     m_nameHasBeenSet(false),
-    m_valueHasBeenSet(false)
+    m_valueHasBeenSet(false),
+    m_defaultValueConfigHasBeenSet(false)
 {
 }
 
@@ -73,6 +74,23 @@ CoreInternalOutcome PluginParam::Deserialize(const rapidjson::Value &value)
         m_valueHasBeenSet = true;
     }
 
+    if (value.HasMember("DefaultValueConfig") && !value["DefaultValueConfig"].IsNull())
+    {
+        if (!value["DefaultValueConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `PluginParam.DefaultValueConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_defaultValueConfig.Deserialize(value["DefaultValueConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_defaultValueConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -110,6 +128,15 @@ void PluginParam::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "Value";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_value.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_defaultValueConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DefaultValueConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_defaultValueConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -177,5 +204,21 @@ void PluginParam::SetValue(const string& _value)
 bool PluginParam::ValueHasBeenSet() const
 {
     return m_valueHasBeenSet;
+}
+
+ParamValueConfig PluginParam::GetDefaultValueConfig() const
+{
+    return m_defaultValueConfig;
+}
+
+void PluginParam::SetDefaultValueConfig(const ParamValueConfig& _defaultValueConfig)
+{
+    m_defaultValueConfig = _defaultValueConfig;
+    m_defaultValueConfigHasBeenSet = true;
+}
+
+bool PluginParam::DefaultValueConfigHasBeenSet() const
+{
+    return m_defaultValueConfigHasBeenSet;
 }
 
