@@ -110,6 +110,27 @@ namespace TencentCloud
                      */
                     bool MetadataHasBeenSet() const;
 
+                    /**
+                     * 获取<p>用量类型</p>
+                     * @return DosageType <p>用量类型</p>
+                     * 
+                     */
+                    std::string GetDosageType() const;
+
+                    /**
+                     * 设置<p>用量类型</p>
+                     * @param _dosageType <p>用量类型</p>
+                     * 
+                     */
+                    void SetDosageType(const std::string& _dosageType);
+
+                    /**
+                     * 判断参数 DosageType 是否已赋值
+                     * @return DosageType 是否已赋值
+                     * 
+                     */
+                    bool DosageTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -129,6 +150,12 @@ namespace TencentCloud
                      */
                     std::vector<DisplayMetadata> m_metadata;
                     bool m_metadataHasBeenSet;
+
+                    /**
+                     * <p>用量类型</p>
+                     */
+                    std::string m_dosageType;
+                    bool m_dosageTypeHasBeenSet;
 
                 };
             }

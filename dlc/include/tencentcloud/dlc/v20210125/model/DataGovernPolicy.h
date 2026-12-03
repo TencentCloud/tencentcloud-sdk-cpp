@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取治理规则类型，Customize: 自定义；Intelligence: 智能治理
-                     * @return RuleType 治理规则类型，Customize: 自定义；Intelligence: 智能治理
+                     * 获取<p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
+                     * @return RuleType <p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
                      * 
                      */
                     std::string GetRuleType() const;
 
                     /**
-                     * 设置治理规则类型，Customize: 自定义；Intelligence: 智能治理
-                     * @param _ruleType 治理规则类型，Customize: 自定义；Intelligence: 智能治理
+                     * 设置<p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
+                     * @param _ruleType <p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
                      * 
                      */
                     void SetRuleType(const std::string& _ruleType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleTypeHasBeenSet() const;
 
                     /**
-                     * 获取治理引擎
-                     * @return GovernEngine 治理引擎
+                     * 获取<p>治理引擎</p>
+                     * @return GovernEngine <p>治理引擎</p>
                      * 
                      */
                     std::string GetGovernEngine() const;
 
                     /**
-                     * 设置治理引擎
-                     * @param _governEngine 治理引擎
+                     * 设置<p>治理引擎</p>
+                     * @param _governEngine <p>治理引擎</p>
                      * 
                      */
                     void SetGovernEngine(const std::string& _governEngine);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 治理规则类型，Customize: 自定义；Intelligence: 智能治理
+                     * <p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
                      */
                     std::string m_ruleType;
                     bool m_ruleTypeHasBeenSet;
 
                     /**
-                     * 治理引擎
+                     * <p>治理引擎</p>
                      */
                     std::string m_governEngine;
                     bool m_governEngineHasBeenSet;

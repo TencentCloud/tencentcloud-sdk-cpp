@@ -1490,6 +1490,56 @@ TdmysqlClient::DescribeMaintenanceWindowOutcomeCallable TdmysqlClient::DescribeM
     return prom->get_future();
 }
 
+TdmysqlClient::DescribePasswordComplexityOutcome TdmysqlClient::DescribePasswordComplexity(const DescribePasswordComplexityRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePasswordComplexity");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePasswordComplexityResponse rsp = DescribePasswordComplexityResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePasswordComplexityOutcome(rsp);
+        else
+            return DescribePasswordComplexityOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePasswordComplexityOutcome(outcome.GetError());
+    }
+}
+
+void TdmysqlClient::DescribePasswordComplexityAsync(const DescribePasswordComplexityRequest& request, const DescribePasswordComplexityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePasswordComplexityRequest&;
+    using Resp = DescribePasswordComplexityResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePasswordComplexity", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TdmysqlClient::DescribePasswordComplexityOutcomeCallable TdmysqlClient::DescribePasswordComplexityCallable(const DescribePasswordComplexityRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePasswordComplexityOutcome>>();
+    DescribePasswordComplexityAsync(
+    request,
+    [prom](
+        const TdmysqlClient*,
+        const DescribePasswordComplexityRequest&,
+        DescribePasswordComplexityOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TdmysqlClient::DescribeSaleInfoOutcome TdmysqlClient::DescribeSaleInfo(const DescribeSaleInfoRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeSaleInfo");
@@ -2532,6 +2582,56 @@ TdmysqlClient::ModifyMaintenanceWindowOutcomeCallable TdmysqlClient::ModifyMaint
         const TdmysqlClient*,
         const ModifyMaintenanceWindowRequest&,
         ModifyMaintenanceWindowOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TdmysqlClient::ModifyPasswordComplexityOutcome TdmysqlClient::ModifyPasswordComplexity(const ModifyPasswordComplexityRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyPasswordComplexity");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyPasswordComplexityResponse rsp = ModifyPasswordComplexityResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyPasswordComplexityOutcome(rsp);
+        else
+            return ModifyPasswordComplexityOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyPasswordComplexityOutcome(outcome.GetError());
+    }
+}
+
+void TdmysqlClient::ModifyPasswordComplexityAsync(const ModifyPasswordComplexityRequest& request, const ModifyPasswordComplexityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyPasswordComplexityRequest&;
+    using Resp = ModifyPasswordComplexityResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyPasswordComplexity", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TdmysqlClient::ModifyPasswordComplexityOutcomeCallable TdmysqlClient::ModifyPasswordComplexityCallable(const ModifyPasswordComplexityRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyPasswordComplexityOutcome>>();
+    ModifyPasswordComplexityAsync(
+    request,
+    [prom](
+        const TdmysqlClient*,
+        const ModifyPasswordComplexityRequest&,
+        ModifyPasswordComplexityOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

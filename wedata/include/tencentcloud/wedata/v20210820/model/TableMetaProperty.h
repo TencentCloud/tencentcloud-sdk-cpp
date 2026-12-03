@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取属性的key
+                     * 获取<p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Key 属性的key
+                     * @return Key <p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置属性的key
+                     * 设置<p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _key 属性的key
+                     * @param _key <p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取属性的值
+                     * 获取<p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Value 属性的值
+                     * @return Value <p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置属性的值
+                     * 设置<p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _value 属性的值
+                     * @param _value <p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -99,14 +99,14 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 属性的key
+                     * <p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * 属性的值
+                     * <p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_value;

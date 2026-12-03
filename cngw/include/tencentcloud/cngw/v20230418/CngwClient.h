@@ -27,8 +27,12 @@
 #include <tencentcloud/cngw/v20230418/model/AddCloudNativeAPIGatewayConsumerGroupAuthResponse.h>
 #include <tencentcloud/cngw/v20230418/model/AddCloudNativeAPIGatewayConsumerInGroupRequest.h>
 #include <tencentcloud/cngw/v20230418/model/AddCloudNativeAPIGatewayConsumerInGroupResponse.h>
+#include <tencentcloud/cngw/v20230418/model/ApplyCloudNativeAPIGatewayLLMCacheRequest.h>
+#include <tencentcloud/cngw/v20230418/model/ApplyCloudNativeAPIGatewayLLMCacheResponse.h>
 #include <tencentcloud/cngw/v20230418/model/BindCloudNativeAPIGatewaySecretKeyRequest.h>
 #include <tencentcloud/cngw/v20230418/model/BindCloudNativeAPIGatewaySecretKeyResponse.h>
+#include <tencentcloud/cngw/v20230418/model/CheckCloudNativeAPIGatewayAIQuotaConflictRequest.h>
+#include <tencentcloud/cngw/v20230418/model/CheckCloudNativeAPIGatewayAIQuotaConflictResponse.h>
 #include <tencentcloud/cngw/v20230418/model/CheckCloudNativeAPIGatewayMCPRouteMatchRequest.h>
 #include <tencentcloud/cngw/v20230418/model/CheckCloudNativeAPIGatewayMCPRouteMatchResponse.h>
 #include <tencentcloud/cngw/v20230418/model/CheckCloudNativeAPIGatewayMCPToolVersionExistRequest.h>
@@ -37,6 +41,8 @@
 #include <tencentcloud/cngw/v20230418/model/CompareCloudNativeAPIGatewayMCPToolVersionResponse.h>
 #include <tencentcloud/cngw/v20230418/model/CreateAIGWCustomGuardrailPolicyRequest.h>
 #include <tencentcloud/cngw/v20230418/model/CreateAIGWCustomGuardrailPolicyResponse.h>
+#include <tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIQuotaRequest.h>
+#include <tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIQuotaResponse.h>
 #include <tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIServiceSourceRequest.h>
 #include <tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIServiceSourceResponse.h>
 #include <tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayConsumerRequest.h>
@@ -59,6 +65,8 @@
 #include <tencentcloud/cngw/v20230418/model/CreateOrModifyCloudNativeAPIGatewayIPRestrictionResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteAIGWCustomGuardrailPolicyRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteAIGWCustomGuardrailPolicyResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIServiceSourceRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIServiceSourceResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayConsumerRequest.h>
@@ -67,6 +75,8 @@
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayConsumerGroupResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayIPRestrictionRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayIPRestrictionResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMCacheRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMCacheResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelAPIRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelAPIResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelServiceRequest.h>
@@ -81,6 +91,10 @@
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolVersionResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewaySecretKeyRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewaySecretKeyResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaAllocationRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaAllocationResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaListRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaListResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailBindableResourcesRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailBindableResourcesResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesRequest.h>
@@ -107,6 +121,12 @@
 #include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayConsumerGroupResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayIPRestrictionRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayIPRestrictionResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheListRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheListResponse.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest.h>
+#include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelAPIRequest.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelAPIResponse.h>
 #include <tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelAPIsRequest.h>
@@ -155,6 +175,8 @@
 #include <tencentcloud/cngw/v20230418/model/ModifyAIGWCustomGuardrailPolicyResponse.h>
 #include <tencentcloud/cngw/v20230418/model/ModifyAIGWLLMModelAPIIPRestrictionRequest.h>
 #include <tencentcloud/cngw/v20230418/model/ModifyAIGWLLMModelAPIIPRestrictionResponse.h>
+#include <tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayAIQuotaRequest.h>
+#include <tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayAIQuotaResponse.h>
 #include <tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayAIServiceSourceRequest.h>
 #include <tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayAIServiceSourceResponse.h>
 #include <tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayConsumerRequest.h>
@@ -215,9 +237,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::AddCloudNativeAPIGatewayConsumerInGroupResponse> AddCloudNativeAPIGatewayConsumerInGroupOutcome;
                 typedef std::future<AddCloudNativeAPIGatewayConsumerInGroupOutcome> AddCloudNativeAPIGatewayConsumerInGroupOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::AddCloudNativeAPIGatewayConsumerInGroupRequest&, AddCloudNativeAPIGatewayConsumerInGroupOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddCloudNativeAPIGatewayConsumerInGroupAsyncHandler;
+                typedef Outcome<Core::Error, Model::ApplyCloudNativeAPIGatewayLLMCacheResponse> ApplyCloudNativeAPIGatewayLLMCacheOutcome;
+                typedef std::future<ApplyCloudNativeAPIGatewayLLMCacheOutcome> ApplyCloudNativeAPIGatewayLLMCacheOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::ApplyCloudNativeAPIGatewayLLMCacheRequest&, ApplyCloudNativeAPIGatewayLLMCacheOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ApplyCloudNativeAPIGatewayLLMCacheAsyncHandler;
                 typedef Outcome<Core::Error, Model::BindCloudNativeAPIGatewaySecretKeyResponse> BindCloudNativeAPIGatewaySecretKeyOutcome;
                 typedef std::future<BindCloudNativeAPIGatewaySecretKeyOutcome> BindCloudNativeAPIGatewaySecretKeyOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::BindCloudNativeAPIGatewaySecretKeyRequest&, BindCloudNativeAPIGatewaySecretKeyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BindCloudNativeAPIGatewaySecretKeyAsyncHandler;
+                typedef Outcome<Core::Error, Model::CheckCloudNativeAPIGatewayAIQuotaConflictResponse> CheckCloudNativeAPIGatewayAIQuotaConflictOutcome;
+                typedef std::future<CheckCloudNativeAPIGatewayAIQuotaConflictOutcome> CheckCloudNativeAPIGatewayAIQuotaConflictOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::CheckCloudNativeAPIGatewayAIQuotaConflictRequest&, CheckCloudNativeAPIGatewayAIQuotaConflictOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CheckCloudNativeAPIGatewayAIQuotaConflictAsyncHandler;
                 typedef Outcome<Core::Error, Model::CheckCloudNativeAPIGatewayMCPRouteMatchResponse> CheckCloudNativeAPIGatewayMCPRouteMatchOutcome;
                 typedef std::future<CheckCloudNativeAPIGatewayMCPRouteMatchOutcome> CheckCloudNativeAPIGatewayMCPRouteMatchOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::CheckCloudNativeAPIGatewayMCPRouteMatchRequest&, CheckCloudNativeAPIGatewayMCPRouteMatchOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CheckCloudNativeAPIGatewayMCPRouteMatchAsyncHandler;
@@ -230,6 +258,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateAIGWCustomGuardrailPolicyResponse> CreateAIGWCustomGuardrailPolicyOutcome;
                 typedef std::future<CreateAIGWCustomGuardrailPolicyOutcome> CreateAIGWCustomGuardrailPolicyOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::CreateAIGWCustomGuardrailPolicyRequest&, CreateAIGWCustomGuardrailPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAIGWCustomGuardrailPolicyAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateCloudNativeAPIGatewayAIQuotaResponse> CreateCloudNativeAPIGatewayAIQuotaOutcome;
+                typedef std::future<CreateCloudNativeAPIGatewayAIQuotaOutcome> CreateCloudNativeAPIGatewayAIQuotaOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::CreateCloudNativeAPIGatewayAIQuotaRequest&, CreateCloudNativeAPIGatewayAIQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCloudNativeAPIGatewayAIQuotaAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateCloudNativeAPIGatewayAIServiceSourceResponse> CreateCloudNativeAPIGatewayAIServiceSourceOutcome;
                 typedef std::future<CreateCloudNativeAPIGatewayAIServiceSourceOutcome> CreateCloudNativeAPIGatewayAIServiceSourceOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::CreateCloudNativeAPIGatewayAIServiceSourceRequest&, CreateCloudNativeAPIGatewayAIServiceSourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCloudNativeAPIGatewayAIServiceSourceAsyncHandler;
@@ -263,6 +294,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteAIGWCustomGuardrailPolicyResponse> DeleteAIGWCustomGuardrailPolicyOutcome;
                 typedef std::future<DeleteAIGWCustomGuardrailPolicyOutcome> DeleteAIGWCustomGuardrailPolicyOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DeleteAIGWCustomGuardrailPolicyRequest&, DeleteAIGWCustomGuardrailPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAIGWCustomGuardrailPolicyAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteCloudNativeAPIGatewayAIQuotaResponse> DeleteCloudNativeAPIGatewayAIQuotaOutcome;
+                typedef std::future<DeleteCloudNativeAPIGatewayAIQuotaOutcome> DeleteCloudNativeAPIGatewayAIQuotaOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DeleteCloudNativeAPIGatewayAIQuotaRequest&, DeleteCloudNativeAPIGatewayAIQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudNativeAPIGatewayAIQuotaAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteCloudNativeAPIGatewayAIServiceSourceResponse> DeleteCloudNativeAPIGatewayAIServiceSourceOutcome;
                 typedef std::future<DeleteCloudNativeAPIGatewayAIServiceSourceOutcome> DeleteCloudNativeAPIGatewayAIServiceSourceOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DeleteCloudNativeAPIGatewayAIServiceSourceRequest&, DeleteCloudNativeAPIGatewayAIServiceSourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudNativeAPIGatewayAIServiceSourceAsyncHandler;
@@ -275,6 +309,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteCloudNativeAPIGatewayIPRestrictionResponse> DeleteCloudNativeAPIGatewayIPRestrictionOutcome;
                 typedef std::future<DeleteCloudNativeAPIGatewayIPRestrictionOutcome> DeleteCloudNativeAPIGatewayIPRestrictionOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DeleteCloudNativeAPIGatewayIPRestrictionRequest&, DeleteCloudNativeAPIGatewayIPRestrictionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudNativeAPIGatewayIPRestrictionAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteCloudNativeAPIGatewayLLMCacheResponse> DeleteCloudNativeAPIGatewayLLMCacheOutcome;
+                typedef std::future<DeleteCloudNativeAPIGatewayLLMCacheOutcome> DeleteCloudNativeAPIGatewayLLMCacheOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DeleteCloudNativeAPIGatewayLLMCacheRequest&, DeleteCloudNativeAPIGatewayLLMCacheOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudNativeAPIGatewayLLMCacheAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteCloudNativeAPIGatewayLLMModelAPIResponse> DeleteCloudNativeAPIGatewayLLMModelAPIOutcome;
                 typedef std::future<DeleteCloudNativeAPIGatewayLLMModelAPIOutcome> DeleteCloudNativeAPIGatewayLLMModelAPIOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DeleteCloudNativeAPIGatewayLLMModelAPIRequest&, DeleteCloudNativeAPIGatewayLLMModelAPIOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudNativeAPIGatewayLLMModelAPIAsyncHandler;
@@ -296,6 +333,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteCloudNativeAPIGatewaySecretKeyResponse> DeleteCloudNativeAPIGatewaySecretKeyOutcome;
                 typedef std::future<DeleteCloudNativeAPIGatewaySecretKeyOutcome> DeleteCloudNativeAPIGatewaySecretKeyOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DeleteCloudNativeAPIGatewaySecretKeyRequest&, DeleteCloudNativeAPIGatewaySecretKeyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudNativeAPIGatewaySecretKeyAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAIGWConsumerGroupAIQuotaAllocationResponse> DescribeAIGWConsumerGroupAIQuotaAllocationOutcome;
+                typedef std::future<DescribeAIGWConsumerGroupAIQuotaAllocationOutcome> DescribeAIGWConsumerGroupAIQuotaAllocationOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DescribeAIGWConsumerGroupAIQuotaAllocationRequest&, DescribeAIGWConsumerGroupAIQuotaAllocationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIGWConsumerGroupAIQuotaAllocationAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAIGWConsumerGroupAIQuotaListResponse> DescribeAIGWConsumerGroupAIQuotaListOutcome;
+                typedef std::future<DescribeAIGWConsumerGroupAIQuotaListOutcome> DescribeAIGWConsumerGroupAIQuotaListOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DescribeAIGWConsumerGroupAIQuotaListRequest&, DescribeAIGWConsumerGroupAIQuotaListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIGWConsumerGroupAIQuotaListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAIGWCustomGuardrailBindableResourcesResponse> DescribeAIGWCustomGuardrailBindableResourcesOutcome;
                 typedef std::future<DescribeAIGWCustomGuardrailBindableResourcesOutcome> DescribeAIGWCustomGuardrailBindableResourcesOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DescribeAIGWCustomGuardrailBindableResourcesRequest&, DescribeAIGWCustomGuardrailBindableResourcesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIGWCustomGuardrailBindableResourcesAsyncHandler;
@@ -335,6 +378,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCloudNativeAPIGatewayIPRestrictionResponse> DescribeCloudNativeAPIGatewayIPRestrictionOutcome;
                 typedef std::future<DescribeCloudNativeAPIGatewayIPRestrictionOutcome> DescribeCloudNativeAPIGatewayIPRestrictionOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DescribeCloudNativeAPIGatewayIPRestrictionRequest&, DescribeCloudNativeAPIGatewayIPRestrictionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudNativeAPIGatewayIPRestrictionAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudNativeAPIGatewayLLMCacheResponse> DescribeCloudNativeAPIGatewayLLMCacheOutcome;
+                typedef std::future<DescribeCloudNativeAPIGatewayLLMCacheOutcome> DescribeCloudNativeAPIGatewayLLMCacheOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DescribeCloudNativeAPIGatewayLLMCacheRequest&, DescribeCloudNativeAPIGatewayLLMCacheOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudNativeAPIGatewayLLMCacheAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudNativeAPIGatewayLLMCacheListResponse> DescribeCloudNativeAPIGatewayLLMCacheListOutcome;
+                typedef std::future<DescribeCloudNativeAPIGatewayLLMCacheListOutcome> DescribeCloudNativeAPIGatewayLLMCacheListOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DescribeCloudNativeAPIGatewayLLMCacheListRequest&, DescribeCloudNativeAPIGatewayLLMCacheListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudNativeAPIGatewayLLMCacheListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse> DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome;
+                typedef std::future<DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome> DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest&, DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudNativeAPIGatewayLLMCacheOverviewAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCloudNativeAPIGatewayLLMModelAPIResponse> DescribeCloudNativeAPIGatewayLLMModelAPIOutcome;
                 typedef std::future<DescribeCloudNativeAPIGatewayLLMModelAPIOutcome> DescribeCloudNativeAPIGatewayLLMModelAPIOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::DescribeCloudNativeAPIGatewayLLMModelAPIRequest&, DescribeCloudNativeAPIGatewayLLMModelAPIOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudNativeAPIGatewayLLMModelAPIAsyncHandler;
@@ -407,6 +459,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyAIGWLLMModelAPIIPRestrictionResponse> ModifyAIGWLLMModelAPIIPRestrictionOutcome;
                 typedef std::future<ModifyAIGWLLMModelAPIIPRestrictionOutcome> ModifyAIGWLLMModelAPIIPRestrictionOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::ModifyAIGWLLMModelAPIIPRestrictionRequest&, ModifyAIGWLLMModelAPIIPRestrictionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAIGWLLMModelAPIIPRestrictionAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyCloudNativeAPIGatewayAIQuotaResponse> ModifyCloudNativeAPIGatewayAIQuotaOutcome;
+                typedef std::future<ModifyCloudNativeAPIGatewayAIQuotaOutcome> ModifyCloudNativeAPIGatewayAIQuotaOutcomeCallable;
+                typedef std::function<void(const CngwClient*, const Model::ModifyCloudNativeAPIGatewayAIQuotaRequest&, ModifyCloudNativeAPIGatewayAIQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCloudNativeAPIGatewayAIQuotaAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyCloudNativeAPIGatewayAIServiceSourceResponse> ModifyCloudNativeAPIGatewayAIServiceSourceOutcome;
                 typedef std::future<ModifyCloudNativeAPIGatewayAIServiceSourceOutcome> ModifyCloudNativeAPIGatewayAIServiceSourceOutcomeCallable;
                 typedef std::function<void(const CngwClient*, const Model::ModifyCloudNativeAPIGatewayAIServiceSourceRequest&, ModifyCloudNativeAPIGatewayAIServiceSourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCloudNativeAPIGatewayAIServiceSourceAsyncHandler;
@@ -489,6 +544,15 @@ namespace TencentCloud
                 AddCloudNativeAPIGatewayConsumerInGroupOutcomeCallable AddCloudNativeAPIGatewayConsumerInGroupCallable(const Model::AddCloudNativeAPIGatewayConsumerInGroupRequest& request);
 
                 /**
+                 *创建 模型API 缓存策略
+                 * @param req ApplyCloudNativeAPIGatewayLLMCacheRequest
+                 * @return ApplyCloudNativeAPIGatewayLLMCacheOutcome
+                 */
+                ApplyCloudNativeAPIGatewayLLMCacheOutcome ApplyCloudNativeAPIGatewayLLMCache(const Model::ApplyCloudNativeAPIGatewayLLMCacheRequest &request);
+                void ApplyCloudNativeAPIGatewayLLMCacheAsync(const Model::ApplyCloudNativeAPIGatewayLLMCacheRequest& request, const ApplyCloudNativeAPIGatewayLLMCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ApplyCloudNativeAPIGatewayLLMCacheOutcomeCallable ApplyCloudNativeAPIGatewayLLMCacheCallable(const Model::ApplyCloudNativeAPIGatewayLLMCacheRequest& request);
+
+                /**
                  *添加密钥与资源的引用关系接口
 【消费者批量自动分配 API Key｜修改：内部并发/配额逻辑，字段不变】ResourceType=Consumer 时与批量预留共用实例写锁，单消费者绑定配额使用当前锁定读。仍按原 SecretKeyId、ResourceIds 绑定；消费者目标最多一个，单密钥不能同时绑定多个消费者，成功仍返回 Result=true。此入口不新增 OperationDenied.BatchKeyPending；该错误属于下述四个变更入口的保护逻辑。
                  * @param req BindCloudNativeAPIGatewaySecretKeyRequest
@@ -497,6 +561,17 @@ namespace TencentCloud
                 BindCloudNativeAPIGatewaySecretKeyOutcome BindCloudNativeAPIGatewaySecretKey(const Model::BindCloudNativeAPIGatewaySecretKeyRequest &request);
                 void BindCloudNativeAPIGatewaySecretKeyAsync(const Model::BindCloudNativeAPIGatewaySecretKeyRequest& request, const BindCloudNativeAPIGatewaySecretKeyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 BindCloudNativeAPIGatewaySecretKeyOutcomeCallable BindCloudNativeAPIGatewaySecretKeyCallable(const Model::BindCloudNativeAPIGatewaySecretKeyRequest& request);
+
+                /**
+                 *检查AI网关配额是否冲突
+
+支持 ConsumerGroup。只检查同网关、同资源、同配额类型和同周期的规则是否已存在，停用规则也占用组合；Result=true 表示冲突，不检查上下级分配预算。
+                 * @param req CheckCloudNativeAPIGatewayAIQuotaConflictRequest
+                 * @return CheckCloudNativeAPIGatewayAIQuotaConflictOutcome
+                 */
+                CheckCloudNativeAPIGatewayAIQuotaConflictOutcome CheckCloudNativeAPIGatewayAIQuotaConflict(const Model::CheckCloudNativeAPIGatewayAIQuotaConflictRequest &request);
+                void CheckCloudNativeAPIGatewayAIQuotaConflictAsync(const Model::CheckCloudNativeAPIGatewayAIQuotaConflictRequest& request, const CheckCloudNativeAPIGatewayAIQuotaConflictAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CheckCloudNativeAPIGatewayAIQuotaConflictOutcomeCallable CheckCloudNativeAPIGatewayAIQuotaConflictCallable(const Model::CheckCloudNativeAPIGatewayAIQuotaConflictRequest& request);
 
                 /**
                  *上传插件前置操作，获取COS相关信息
@@ -537,6 +612,17 @@ namespace TencentCloud
                 CreateAIGWCustomGuardrailPolicyOutcome CreateAIGWCustomGuardrailPolicy(const Model::CreateAIGWCustomGuardrailPolicyRequest &request);
                 void CreateAIGWCustomGuardrailPolicyAsync(const Model::CreateAIGWCustomGuardrailPolicyRequest& request, const CreateAIGWCustomGuardrailPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateAIGWCustomGuardrailPolicyOutcomeCallable CreateAIGWCustomGuardrailPolicyCallable(const Model::CreateAIGWCustomGuardrailPolicyRequest& request);
+
+                /**
+                 *创建AI网关配额
+
+支持消费者和消费者组配额。组配额要求网关版本不低于 3.9.8、组处于 active 且不是系统未分组节点；允许超过上下级预算建议保存。
+                 * @param req CreateCloudNativeAPIGatewayAIQuotaRequest
+                 * @return CreateCloudNativeAPIGatewayAIQuotaOutcome
+                 */
+                CreateCloudNativeAPIGatewayAIQuotaOutcome CreateCloudNativeAPIGatewayAIQuota(const Model::CreateCloudNativeAPIGatewayAIQuotaRequest &request);
+                void CreateCloudNativeAPIGatewayAIQuotaAsync(const Model::CreateCloudNativeAPIGatewayAIQuotaRequest& request, const CreateCloudNativeAPIGatewayAIQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateCloudNativeAPIGatewayAIQuotaOutcomeCallable CreateCloudNativeAPIGatewayAIQuotaCallable(const Model::CreateCloudNativeAPIGatewayAIQuotaRequest& request);
 
                 /**
                  *创建云原生网关AI服务来源
@@ -641,6 +727,17 @@ namespace TencentCloud
                 DeleteAIGWCustomGuardrailPolicyOutcomeCallable DeleteAIGWCustomGuardrailPolicyCallable(const Model::DeleteAIGWCustomGuardrailPolicyRequest& request);
 
                 /**
+                 *删除AI网关配额
+
+按规则 Id 删除 Consumer 或 ConsumerGroup 配额；组织失效后仍可删除其规则。成功无业务 Result 字段。
+                 * @param req DeleteCloudNativeAPIGatewayAIQuotaRequest
+                 * @return DeleteCloudNativeAPIGatewayAIQuotaOutcome
+                 */
+                DeleteCloudNativeAPIGatewayAIQuotaOutcome DeleteCloudNativeAPIGatewayAIQuota(const Model::DeleteCloudNativeAPIGatewayAIQuotaRequest &request);
+                void DeleteCloudNativeAPIGatewayAIQuotaAsync(const Model::DeleteCloudNativeAPIGatewayAIQuotaRequest& request, const DeleteCloudNativeAPIGatewayAIQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteCloudNativeAPIGatewayAIQuotaOutcomeCallable DeleteCloudNativeAPIGatewayAIQuotaCallable(const Model::DeleteCloudNativeAPIGatewayAIQuotaRequest& request);
+
+                /**
                  *删除云原生网关AI服务来源
                  * @param req DeleteCloudNativeAPIGatewayAIServiceSourceRequest
                  * @return DeleteCloudNativeAPIGatewayAIServiceSourceOutcome
@@ -677,6 +774,15 @@ namespace TencentCloud
                 DeleteCloudNativeAPIGatewayIPRestrictionOutcome DeleteCloudNativeAPIGatewayIPRestriction(const Model::DeleteCloudNativeAPIGatewayIPRestrictionRequest &request);
                 void DeleteCloudNativeAPIGatewayIPRestrictionAsync(const Model::DeleteCloudNativeAPIGatewayIPRestrictionRequest& request, const DeleteCloudNativeAPIGatewayIPRestrictionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteCloudNativeAPIGatewayIPRestrictionOutcomeCallable DeleteCloudNativeAPIGatewayIPRestrictionCallable(const Model::DeleteCloudNativeAPIGatewayIPRestrictionRequest& request);
+
+                /**
+                 *删除模型API 缓存策略
+                 * @param req DeleteCloudNativeAPIGatewayLLMCacheRequest
+                 * @return DeleteCloudNativeAPIGatewayLLMCacheOutcome
+                 */
+                DeleteCloudNativeAPIGatewayLLMCacheOutcome DeleteCloudNativeAPIGatewayLLMCache(const Model::DeleteCloudNativeAPIGatewayLLMCacheRequest &request);
+                void DeleteCloudNativeAPIGatewayLLMCacheAsync(const Model::DeleteCloudNativeAPIGatewayLLMCacheRequest& request, const DeleteCloudNativeAPIGatewayLLMCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteCloudNativeAPIGatewayLLMCacheOutcomeCallable DeleteCloudNativeAPIGatewayLLMCacheCallable(const Model::DeleteCloudNativeAPIGatewayLLMCacheRequest& request);
 
                 /**
                  *删除 LLM 模型 API。
@@ -743,6 +849,24 @@ namespace TencentCloud
                 DeleteCloudNativeAPIGatewaySecretKeyOutcomeCallable DeleteCloudNativeAPIGatewaySecretKeyCallable(const Model::DeleteCloudNativeAPIGatewaySecretKeyRequest& request);
 
                 /**
+                 *查询创建或修改消费者组配额时的配置参考。按同配额类型和同周期返回 AllocatedQuota 及可选 SuggestedQuotaLimit，不读取实际用量、不预占额度、不阻止保存。无有效配额祖先时省略 SuggestedQuotaLimit，表示无上级限额约束。要求网关不低于 3.9.8、目标组 active 且非系统未分组节点。
+                 * @param req DescribeAIGWConsumerGroupAIQuotaAllocationRequest
+                 * @return DescribeAIGWConsumerGroupAIQuotaAllocationOutcome
+                 */
+                DescribeAIGWConsumerGroupAIQuotaAllocationOutcome DescribeAIGWConsumerGroupAIQuotaAllocation(const Model::DescribeAIGWConsumerGroupAIQuotaAllocationRequest &request);
+                void DescribeAIGWConsumerGroupAIQuotaAllocationAsync(const Model::DescribeAIGWConsumerGroupAIQuotaAllocationRequest& request, const DescribeAIGWConsumerGroupAIQuotaAllocationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAIGWConsumerGroupAIQuotaAllocationOutcomeCallable DescribeAIGWConsumerGroupAIQuotaAllocationCallable(const Model::DescribeAIGWConsumerGroupAIQuotaAllocationRequest& request);
+
+                /**
+                 *按当前组与祖先或下级组与直属成员的关系查询实际配额规则、用量和告警。返回启用及停用规则，不为无规则资源补零，不返回 DefaultPolicy。先筛选再分页，告警统计覆盖完整关系范围。自定义和同步组织均按全部父边及全部成员归属确定范围，不按 IsPrimary 筛选，重复资源去重。网关版本不低于 3.9.8，失效组可读取规则。
+                 * @param req DescribeAIGWConsumerGroupAIQuotaListRequest
+                 * @return DescribeAIGWConsumerGroupAIQuotaListOutcome
+                 */
+                DescribeAIGWConsumerGroupAIQuotaListOutcome DescribeAIGWConsumerGroupAIQuotaList(const Model::DescribeAIGWConsumerGroupAIQuotaListRequest &request);
+                void DescribeAIGWConsumerGroupAIQuotaListAsync(const Model::DescribeAIGWConsumerGroupAIQuotaListRequest& request, const DescribeAIGWConsumerGroupAIQuotaListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAIGWConsumerGroupAIQuotaListOutcomeCallable DescribeAIGWConsumerGroupAIQuotaListCallable(const Model::DescribeAIGWConsumerGroupAIQuotaListRequest& request);
+
+                /**
                  *按一种业务资源类型分页查询绑定候选及 Route 占用情况。编辑策略时传 PolicyId 排除自身占用，选择时同时检查 Supported 和 Occupied。当前屏蔽的 Dify/Custom Agent、Legacy SSE MCP 不进入可绑定列表。创建策略时使用 ResourceId，不使用 RouteIds。
 
 本产品为 cngw，版本为 2023-04-18。公共参数及签名按云 API 规范配置；在 API Explorer 选择目标环境，示例正文仅为业务参数，中文诊断示例以公共参数 Language=zh-CN 为前提。响应业务字段统一位于 Response.Result，Response.RequestId 为云 API 请求 ID；HTTP 成功不代表 Result.Success=true。示例 ID、域名和鉴权值均为占位内容，须替换为实际值。
@@ -798,7 +922,7 @@ namespace TencentCloud
                 DescribeAIGWCustomGuardrailPolicyListOutcomeCallable DescribeAIGWCustomGuardrailPolicyListCallable(const Model::DescribeAIGWCustomGuardrailPolicyListRequest& request);
 
                 /**
-                 *查询指定模型 API 的 IP 黑白名单配置。
+                 *查询指定模型 API 的 IP 黑白名单配置。已配置时返回启用状态、名单类型和地址列表。
                  * @param req DescribeAIGWLLMModelAPIIPRestrictionRequest
                  * @return DescribeAIGWLLMModelAPIIPRestrictionOutcome
                  */
@@ -876,6 +1000,33 @@ namespace TencentCloud
                 DescribeCloudNativeAPIGatewayIPRestrictionOutcome DescribeCloudNativeAPIGatewayIPRestriction(const Model::DescribeCloudNativeAPIGatewayIPRestrictionRequest &request);
                 void DescribeCloudNativeAPIGatewayIPRestrictionAsync(const Model::DescribeCloudNativeAPIGatewayIPRestrictionRequest& request, const DescribeCloudNativeAPIGatewayIPRestrictionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCloudNativeAPIGatewayIPRestrictionOutcomeCallable DescribeCloudNativeAPIGatewayIPRestrictionCallable(const Model::DescribeCloudNativeAPIGatewayIPRestrictionRequest& request);
+
+                /**
+                 *查询 模型API 缓存策略
+                 * @param req DescribeCloudNativeAPIGatewayLLMCacheRequest
+                 * @return DescribeCloudNativeAPIGatewayLLMCacheOutcome
+                 */
+                DescribeCloudNativeAPIGatewayLLMCacheOutcome DescribeCloudNativeAPIGatewayLLMCache(const Model::DescribeCloudNativeAPIGatewayLLMCacheRequest &request);
+                void DescribeCloudNativeAPIGatewayLLMCacheAsync(const Model::DescribeCloudNativeAPIGatewayLLMCacheRequest& request, const DescribeCloudNativeAPIGatewayLLMCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudNativeAPIGatewayLLMCacheOutcomeCallable DescribeCloudNativeAPIGatewayLLMCacheCallable(const Model::DescribeCloudNativeAPIGatewayLLMCacheRequest& request);
+
+                /**
+                 *分页查询模型API缓存策略列表
+                 * @param req DescribeCloudNativeAPIGatewayLLMCacheListRequest
+                 * @return DescribeCloudNativeAPIGatewayLLMCacheListOutcome
+                 */
+                DescribeCloudNativeAPIGatewayLLMCacheListOutcome DescribeCloudNativeAPIGatewayLLMCacheList(const Model::DescribeCloudNativeAPIGatewayLLMCacheListRequest &request);
+                void DescribeCloudNativeAPIGatewayLLMCacheListAsync(const Model::DescribeCloudNativeAPIGatewayLLMCacheListRequest& request, const DescribeCloudNativeAPIGatewayLLMCacheListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudNativeAPIGatewayLLMCacheListOutcomeCallable DescribeCloudNativeAPIGatewayLLMCacheListCallable(const Model::DescribeCloudNativeAPIGatewayLLMCacheListRequest& request);
+
+                /**
+                 *查询模型API缓存策略配置汇总信息
+                 * @param req DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest
+                 * @return DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome
+                 */
+                DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome DescribeCloudNativeAPIGatewayLLMCacheOverview(const Model::DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest &request);
+                void DescribeCloudNativeAPIGatewayLLMCacheOverviewAsync(const Model::DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest& request, const DescribeCloudNativeAPIGatewayLLMCacheOverviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcomeCallable DescribeCloudNativeAPIGatewayLLMCacheOverviewCallable(const Model::DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest& request);
 
                 /**
                  *查询单个 LLM 模型 API 详情。
@@ -1095,13 +1246,24 @@ namespace TencentCloud
                 ModifyAIGWCustomGuardrailPolicyOutcomeCallable ModifyAIGWCustomGuardrailPolicyCallable(const Model::ModifyAIGWCustomGuardrailPolicyRequest& request);
 
                 /**
-                 *创建或整体覆盖指定模型 API 的 IP 黑白名单配置。PUT 覆盖语义（每次以请求值为最终态）。
+                 *为指定模型 API 启用、更新或关闭 IP 黑白名单。启用时须提供名单类型和 IP 地址列表。每次请求整体覆盖原配置。
                  * @param req ModifyAIGWLLMModelAPIIPRestrictionRequest
                  * @return ModifyAIGWLLMModelAPIIPRestrictionOutcome
                  */
                 ModifyAIGWLLMModelAPIIPRestrictionOutcome ModifyAIGWLLMModelAPIIPRestriction(const Model::ModifyAIGWLLMModelAPIIPRestrictionRequest &request);
                 void ModifyAIGWLLMModelAPIIPRestrictionAsync(const Model::ModifyAIGWLLMModelAPIIPRestrictionRequest& request, const ModifyAIGWLLMModelAPIIPRestrictionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyAIGWLLMModelAPIIPRestrictionOutcomeCallable ModifyAIGWLLMModelAPIIPRestrictionCallable(const Model::ModifyAIGWLLMModelAPIIPRestrictionRequest& request);
+
+                /**
+                 *修改AI网关配额
+
+根据规则 Id 修改，不能更换资源绑定。除 GatewayId、Id 外均可选；仅停用时可清理失效组规则。ConsumerGroup 只支持 Reject，修改规则不强校验上下级分配预算。
+                 * @param req ModifyCloudNativeAPIGatewayAIQuotaRequest
+                 * @return ModifyCloudNativeAPIGatewayAIQuotaOutcome
+                 */
+                ModifyCloudNativeAPIGatewayAIQuotaOutcome ModifyCloudNativeAPIGatewayAIQuota(const Model::ModifyCloudNativeAPIGatewayAIQuotaRequest &request);
+                void ModifyCloudNativeAPIGatewayAIQuotaAsync(const Model::ModifyCloudNativeAPIGatewayAIQuotaRequest& request, const ModifyCloudNativeAPIGatewayAIQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyCloudNativeAPIGatewayAIQuotaOutcomeCallable ModifyCloudNativeAPIGatewayAIQuotaCallable(const Model::ModifyCloudNativeAPIGatewayAIQuotaRequest& request);
 
                 /**
                  *修改云原生网关AI服务来源

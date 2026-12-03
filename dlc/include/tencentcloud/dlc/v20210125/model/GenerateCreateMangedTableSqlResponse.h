@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取创建托管存储内表sql语句描述
-                     * @return Execution 创建托管存储内表sql语句描述
+                     * 获取<p>创建托管存储内表sql语句描述</p>
+                     * @return Execution <p>创建托管存储内表sql语句描述</p>
                      * 
                      */
                     Execution GetExecution() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 创建托管存储内表sql语句描述
+                     * <p>创建托管存储内表sql语句描述</p>
                      */
                     Execution m_execution;
                     bool m_executionHasBeenSet;

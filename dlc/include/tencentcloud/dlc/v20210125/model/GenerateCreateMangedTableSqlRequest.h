@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取表基本信息
-                     * @return TableBaseInfo 表基本信息
+                     * 获取<p>表基本信息</p>
+                     * @return TableBaseInfo <p>表基本信息</p>
                      * 
                      */
                     TableBaseInfo GetTableBaseInfo() const;
 
                     /**
-                     * 设置表基本信息
-                     * @param _tableBaseInfo 表基本信息
+                     * 设置<p>表基本信息</p>
+                     * @param _tableBaseInfo <p>表基本信息</p>
                      * 
                      */
                     void SetTableBaseInfo(const TableBaseInfo& _tableBaseInfo);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TableBaseInfoHasBeenSet() const;
 
                     /**
-                     * 获取表字段信息
-                     * @return Columns 表字段信息
+                     * 获取<p>表字段信息</p>
+                     * @return Columns <p>表字段信息</p>
                      * 
                      */
                     std::vector<TColumn> GetColumns() const;
 
                     /**
-                     * 设置表字段信息
-                     * @param _columns 表字段信息
+                     * 设置<p>表字段信息</p>
+                     * @param _columns <p>表字段信息</p>
                      * 
                      */
                     void SetColumns(const std::vector<TColumn>& _columns);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ColumnsHasBeenSet() const;
 
                     /**
-                     * 获取表分区信息
-                     * @return Partitions 表分区信息
+                     * 获取<p>表分区信息</p>
+                     * @return Partitions <p>表分区信息</p>
                      * 
                      */
                     std::vector<TPartition> GetPartitions() const;
 
                     /**
-                     * 设置表分区信息
-                     * @param _partitions 表分区信息
+                     * 设置<p>表分区信息</p>
+                     * @param _partitions <p>表分区信息</p>
                      * 
                      */
                     void SetPartitions(const std::vector<TPartition>& _partitions);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool PartitionsHasBeenSet() const;
 
                     /**
-                     * 获取表属性信息
-                     * @return Properties 表属性信息
+                     * 获取<p>表属性信息</p>
+                     * @return Properties <p>表属性信息</p>
                      * 
                      */
                     std::vector<Property> GetProperties() const;
 
                     /**
-                     * 设置表属性信息
-                     * @param _properties 表属性信息
+                     * 设置<p>表属性信息</p>
+                     * @param _properties <p>表属性信息</p>
                      * 
                      */
                     void SetProperties(const std::vector<Property>& _properties);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool PropertiesHasBeenSet() const;
 
                     /**
-                     * 获取V2 upsert表 upsert键
-                     * @return UpsertKeys V2 upsert表 upsert键
+                     * 获取<p>V2 upsert表 upsert键</p>
+                     * @return UpsertKeys <p>V2 upsert表 upsert键</p>
                      * 
                      */
                     std::vector<std::string> GetUpsertKeys() const;
 
                     /**
-                     * 设置V2 upsert表 upsert键
-                     * @param _upsertKeys V2 upsert表 upsert键
+                     * 设置<p>V2 upsert表 upsert键</p>
+                     * @param _upsertKeys <p>V2 upsert表 upsert键</p>
                      * 
                      */
                     void SetUpsertKeys(const std::vector<std::string>& _upsertKeys);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 表基本信息
+                     * <p>表基本信息</p>
                      */
                     TableBaseInfo m_tableBaseInfo;
                     bool m_tableBaseInfoHasBeenSet;
 
                     /**
-                     * 表字段信息
+                     * <p>表字段信息</p>
                      */
                     std::vector<TColumn> m_columns;
                     bool m_columnsHasBeenSet;
 
                     /**
-                     * 表分区信息
+                     * <p>表分区信息</p>
                      */
                     std::vector<TPartition> m_partitions;
                     bool m_partitionsHasBeenSet;
 
                     /**
-                     * 表属性信息
+                     * <p>表属性信息</p>
                      */
                     std::vector<Property> m_properties;
                     bool m_propertiesHasBeenSet;
 
                     /**
-                     * V2 upsert表 upsert键
+                     * <p>V2 upsert表 upsert键</p>
                      */
                     std::vector<std::string> m_upsertKeys;
                     bool m_upsertKeysHasBeenSet;

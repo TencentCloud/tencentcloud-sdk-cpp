@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据源id
+                     * 获取<p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DatasourceId 数据源id
+                     * @return DatasourceId <p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDatasourceId() const;
 
                     /**
-                     * 设置数据源id
+                     * 设置<p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _datasourceId 数据源id
+                     * @param _datasourceId <p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool DatasourceIdHasBeenSet() const;
 
                     /**
-                     * 获取数据源名称
+                     * 获取<p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DatasourceName 数据源名称
+                     * @return DatasourceName <p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDatasourceName() const;
 
                     /**
-                     * 设置数据源名称
+                     * 设置<p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _datasourceName 数据源名称
+                     * @param _datasourceName <p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool DatasourceNameHasBeenSet() const;
 
                     /**
-                     * 获取数据源集群ID
+                     * 获取<p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DatasourceClusterId 数据源集群ID
+                     * @return DatasourceClusterId <p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDatasourceClusterId() const;
 
                     /**
-                     * 设置数据源集群ID
+                     * 设置<p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _datasourceClusterId 数据源集群ID
+                     * @param _datasourceClusterId <p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,18 +122,18 @@ namespace TencentCloud
                     bool DatasourceClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取数据源urn
+                     * 获取<p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DatasourceUrn 数据源urn
+                     * @return DatasourceUrn <p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDatasourceUrn() const;
 
                     /**
-                     * 设置数据源urn
+                     * 设置<p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _datasourceUrn 数据源urn
+                     * @param _datasourceUrn <p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -147,18 +147,18 @@ namespace TencentCloud
                     bool DatasourceUrnHasBeenSet() const;
 
                     /**
-                     * 获取数据源环境
+                     * 获取<p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DatasourceEnv 数据源环境
+                     * @return DatasourceEnv <p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDatasourceEnv() const;
 
                     /**
-                     * 设置数据源环境
+                     * 设置<p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _datasourceEnv 数据源环境
+                     * @param _datasourceEnv <p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -174,35 +174,35 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据源id
+                     * <p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_datasourceId;
                     bool m_datasourceIdHasBeenSet;
 
                     /**
-                     * 数据源名称
+                     * <p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_datasourceName;
                     bool m_datasourceNameHasBeenSet;
 
                     /**
-                     * 数据源集群ID
+                     * <p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_datasourceClusterId;
                     bool m_datasourceClusterIdHasBeenSet;
 
                     /**
-                     * 数据源urn
+                     * <p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_datasourceUrn;
                     bool m_datasourceUrnHasBeenSet;
 
                     /**
-                     * 数据源环境
+                     * <p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_datasourceEnv;

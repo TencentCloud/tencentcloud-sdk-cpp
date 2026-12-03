@@ -33,7 +33,8 @@ DialProbe::DialProbe() :
     m_domainHasBeenSet(false),
     m_skipReasonHasBeenSet(false),
     m_regionHasBeenSet(false),
-    m_operatorHasBeenSet(false)
+    m_operatorHasBeenSet(false),
+    m_statusHasBeenSet(false)
 {
 }
 
@@ -172,6 +173,16 @@ CoreInternalOutcome DialProbe::Deserialize(const rapidjson::Value &value)
         m_operatorHasBeenSet = true;
     }
 
+    if (value.HasMember("Status") && !value["Status"].IsNull())
+    {
+        if (!value["Status"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `DialProbe.Status` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_status = string(value["Status"].GetString());
+        m_statusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -281,6 +292,14 @@ void DialProbe::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "Operator";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_operator.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_statusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Status";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -492,5 +511,21 @@ void DialProbe::SetOperator(const string& _operator)
 bool DialProbe::OperatorHasBeenSet() const
 {
     return m_operatorHasBeenSet;
+}
+
+string DialProbe::GetStatus() const
+{
+    return m_status;
+}
+
+void DialProbe::SetStatus(const string& _status)
+{
+    m_status = _status;
+    m_statusHasBeenSet = true;
+}
+
+bool DialProbe::StatusHasBeenSet() const
+{
+    return m_statusHasBeenSet;
 }
 

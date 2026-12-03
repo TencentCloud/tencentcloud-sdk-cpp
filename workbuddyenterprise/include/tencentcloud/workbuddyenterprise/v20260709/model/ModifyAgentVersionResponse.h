@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取版本 ID
-                     * @return VersionId 版本 ID
+                     * 获取<p>版本 ID</p>
+                     * @return VersionId <p>版本 ID</p>
                      * 
                      */
                     std::string GetVersionId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取Agent 业务 ID
-                     * @return AgentId Agent 业务 ID
+                     * 获取<p>Agent 业务 ID</p>
+                     * @return AgentId <p>Agent 业务 ID</p>
                      * 
                      */
                     std::string GetAgentId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool AgentIdHasBeenSet() const;
 
                     /**
-                     * 获取版本名称
-                     * @return VersionName 版本名称
+                     * 获取<p>版本名称</p>
+                     * @return VersionName <p>版本名称</p>
                      * 
                      */
                     std::string GetVersionName() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool VersionNameHasBeenSet() const;
 
                     /**
-                     * 获取版本类型：DEFAULT / TEST / PROD
-                     * @return VersionType 版本类型：DEFAULT / TEST / PROD
+                     * 获取<p>版本类型：DEFAULT / TEST / PROD</p>
+                     * @return VersionType <p>版本类型：DEFAULT / TEST / PROD</p>
                      * 
                      */
                     std::string GetVersionType() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool VersionTypeHasBeenSet() const;
 
                     /**
-                     * 获取版本变更说明
-                     * @return Description 版本变更说明
+                     * 获取<p>版本变更说明</p>
+                     * @return Description <p>版本变更说明</p>
                      * 
                      */
                     std::string GetDescription() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取模型标识
-                     * @return Model 模型标识
+                     * 获取<p>模型标识</p>
+                     * @return Model <p>模型标识</p>
                      * 
                      */
                     std::string GetModel() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool ModelHasBeenSet() const;
 
                     /**
-                     * 获取Manifest v2.0 精简 manifest 原文（JSON 字符串）
-                     * @return Manifest Manifest v2.0 精简 manifest 原文（JSON 字符串）
+                     * 获取<p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
+                     * @return Manifest <p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
                      * 
                      */
                     std::string GetManifest() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool ManifestHasBeenSet() const;
 
                     /**
-                     * 获取版本状态：DRAFT / ENABLED / DISABLED
-                     * @return Status 版本状态：DRAFT / ENABLED / DISABLED
+                     * 获取<p>版本状态：DRAFT / ENABLED / DISABLED</p>
+                     * @return Status <p>版本状态：DRAFT / ENABLED / DISABLED</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
-                     * @return CreatedTime 创建时间
+                     * 获取<p>创建时间</p>
+                     * @return CreatedTime <p>创建时间</p>
                      * 
                      */
                     std::string GetCreatedTime() const;
@@ -170,8 +170,8 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取更新时间
-                     * @return ModifiedTime 更新时间
+                     * 获取<p>更新时间</p>
+                     * @return ModifiedTime <p>更新时间</p>
                      * 
                      */
                     std::string GetModifiedTime() const;
@@ -184,8 +184,8 @@ namespace TencentCloud
                     bool ModifiedTimeHasBeenSet() const;
 
                     /**
-                     * 获取绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
-                     * @return SandboxTemplateId 绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
+                     * 获取<p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
+                     * @return SandboxTemplateId <p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
                      * 
                      */
                     std::string GetSandboxTemplateId() const;
@@ -200,67 +200,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 版本 ID
+                     * <p>版本 ID</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * Agent 业务 ID
+                     * <p>Agent 业务 ID</p>
                      */
                     std::string m_agentId;
                     bool m_agentIdHasBeenSet;
 
                     /**
-                     * 版本名称
+                     * <p>版本名称</p>
                      */
                     std::string m_versionName;
                     bool m_versionNameHasBeenSet;
 
                     /**
-                     * 版本类型：DEFAULT / TEST / PROD
+                     * <p>版本类型：DEFAULT / TEST / PROD</p>
                      */
                     std::string m_versionType;
                     bool m_versionTypeHasBeenSet;
 
                     /**
-                     * 版本变更说明
+                     * <p>版本变更说明</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 模型标识
+                     * <p>模型标识</p>
                      */
                     std::string m_model;
                     bool m_modelHasBeenSet;
 
                     /**
-                     * Manifest v2.0 精简 manifest 原文（JSON 字符串）
+                     * <p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
                      */
                     std::string m_manifest;
                     bool m_manifestHasBeenSet;
 
                     /**
-                     * 版本状态：DRAFT / ENABLED / DISABLED
+                     * <p>版本状态：DRAFT / ENABLED / DISABLED</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
                      */
                     std::string m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 更新时间
+                     * <p>更新时间</p>
                      */
                     std::string m_modifiedTime;
                     bool m_modifiedTimeHasBeenSet;
 
                     /**
-                     * 绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
+                     * <p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
                      */
                     std::string m_sandboxTemplateId;
                     bool m_sandboxTemplateIdHasBeenSet;

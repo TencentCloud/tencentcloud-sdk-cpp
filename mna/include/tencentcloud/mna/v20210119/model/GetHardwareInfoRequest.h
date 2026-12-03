@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取厂商名称
-                     * @return Vendor 厂商名称
+                     * 获取<p>厂商名称</p>
+                     * @return Vendor <p>厂商名称</p>
                      * 
                      */
                     std::string GetVendor() const;
 
                     /**
-                     * 设置厂商名称
-                     * @param _vendor 厂商名称
+                     * 设置<p>厂商名称</p>
+                     * @param _vendor <p>厂商名称</p>
                      * 
                      */
                     void SetVendor(const std::string& _vendor);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool VendorHasBeenSet() const;
 
                     /**
-                     * 获取设备SN序列号
-                     * @return SN 设备SN序列号
+                     * 获取<p>设备SN序列号</p>
+                     * @return SN <p>设备SN序列号</p>
                      * 
                      */
                     std::string GetSN() const;
 
                     /**
-                     * 设置设备SN序列号
-                     * @param _sN 设备SN序列号
+                     * 设置<p>设备SN序列号</p>
+                     * @param _sN <p>设备SN序列号</p>
                      * 
                      */
                     void SetSN(const std::string& _sN);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 厂商名称
+                     * <p>厂商名称</p>
                      */
                     std::string m_vendor;
                     bool m_vendorHasBeenSet;
 
                     /**
-                     * 设备SN序列号
+                     * <p>设备SN序列号</p>
                      */
                     std::string m_sN;
                     bool m_sNHasBeenSet;

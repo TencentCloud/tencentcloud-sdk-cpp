@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取对应的id 值
-                     * @return ID 对应的id 值
+                     * 获取<p>对应的id 值</p>
+                     * @return ID <p>对应的id 值</p>
                      * 
                      */
                     std::string GetID() const;
 
                     /**
-                     * 设置对应的id 值
-                     * @param _iD 对应的id 值
+                     * 设置<p>对应的id 值</p>
+                     * @param _iD <p>对应的id 值</p>
                      * 
                      */
                     void SetID(const std::string& _iD);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IDHasBeenSet() const;
 
                     /**
-                     * 获取是否成功
-                     * @return Success 是否成功
+                     * 获取<p>是否成功</p>
+                     * @return Success <p>是否成功</p>
                      * 
                      */
                     bool GetSuccess() const;
 
                     /**
-                     * 设置是否成功
-                     * @param _success 是否成功
+                     * 设置<p>是否成功</p>
+                     * @param _success <p>是否成功</p>
                      * 
                      */
                     void SetSuccess(const bool& _success);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 对应的id 值
+                     * <p>对应的id 值</p>
                      */
                     std::string m_iD;
                     bool m_iDHasBeenSet;
 
                     /**
-                     * 是否成功
+                     * <p>是否成功</p>
                      */
                     bool m_success;
                     bool m_successHasBeenSet;

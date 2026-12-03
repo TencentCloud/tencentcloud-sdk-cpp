@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取分组ID
-                     * @return GroupId 分组ID
+                     * 获取<p>分组ID</p>
+                     * @return GroupId <p>分组ID</p>
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置分组ID
-                     * @param _groupId 分组ID
+                     * 设置<p>分组ID</p>
+                     * @param _groupId <p>分组ID</p>
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -64,23 +64,15 @@ namespace TencentCloud
                     bool GroupIdHasBeenSet() const;
 
                     /**
-                     * 获取每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
-                     * @return PageSize 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
+                     * 获取<p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @return PageSize <p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
-                     * @param _pageSize 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
+                     * 设置<p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @param _pageSize <p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -93,23 +85,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
-                     * @return PageNumber 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
+                     * 获取<p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @return PageNumber <p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
-                     * @param _pageNumber 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
+                     * 设置<p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @param _pageNumber <p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -122,15 +106,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取搜索关键字
-                     * @return KeyWord 搜索关键字
+                     * 获取<p>搜索关键字</p>
+                     * @return KeyWord <p>搜索关键字</p>
                      * 
                      */
                     std::string GetKeyWord() const;
 
                     /**
-                     * 设置搜索关键字
-                     * @param _keyWord 搜索关键字
+                     * 设置<p>搜索关键字</p>
+                     * @param _keyWord <p>搜索关键字</p>
                      * 
                      */
                     void SetKeyWord(const std::string& _keyWord);
@@ -145,29 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 分组ID
+                     * <p>分组ID</p>
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;
 
                     /**
-                     * 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
+                     * <p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
+                     * <p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * 搜索关键字
+                     * <p>搜索关键字</p>
                      */
                     std::string m_keyWord;
                     bool m_keyWordHasBeenSet;

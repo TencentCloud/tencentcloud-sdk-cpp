@@ -63,6 +63,48 @@ namespace TencentCloud
                      */
                     bool JobDefinitionIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+                     * @return JobSource <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+                     * 
+                     */
+                    std::string GetJobSource() const;
+
+                    /**
+                     * 设置<p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+                     * @param _jobSource <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+                     * 
+                     */
+                    void SetJobSource(const std::string& _jobSource);
+
+                    /**
+                     * 判断参数 JobSource 是否已赋值
+                     * @return JobSource 是否已赋值
+                     * 
+                     */
+                    bool JobSourceHasBeenSet() const;
+
+                    /**
+                     * 获取<p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+                     * @return SourceExtra <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+                     * 
+                     */
+                    std::string GetSourceExtra() const;
+
+                    /**
+                     * 设置<p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+                     * @param _sourceExtra <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+                     * 
+                     */
+                    void SetSourceExtra(const std::string& _sourceExtra);
+
+                    /**
+                     * 判断参数 SourceExtra 是否已赋值
+                     * @return SourceExtra 是否已赋值
+                     * 
+                     */
+                    bool SourceExtraHasBeenSet() const;
+
                 private:
 
                     /**
@@ -70,6 +112,18 @@ namespace TencentCloud
                      */
                     std::string m_jobDefinitionId;
                     bool m_jobDefinitionIdHasBeenSet;
+
+                    /**
+                     * <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+                     */
+                    std::string m_jobSource;
+                    bool m_jobSourceHasBeenSet;
+
+                    /**
+                     * <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+                     */
+                    std::string m_sourceExtra;
+                    bool m_sourceExtraHasBeenSet;
 
                 };
             }

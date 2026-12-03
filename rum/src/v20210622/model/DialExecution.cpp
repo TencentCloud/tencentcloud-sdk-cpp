@@ -37,7 +37,8 @@ DialExecution::DialExecution() :
     m_notProbedHasBeenSet(false),
     m_avgDurationHasBeenSet(false),
     m_hasMTRHasBeenSet(false),
-    m_sessionIdHasBeenSet(false)
+    m_sessionIdHasBeenSet(false),
+    m_osHasBeenSet(false)
 {
 }
 
@@ -229,6 +230,16 @@ CoreInternalOutcome DialExecution::Deserialize(const rapidjson::Value &value)
         m_sessionIdHasBeenSet = true;
     }
 
+    if (value.HasMember("Os") && !value["Os"].IsNull())
+    {
+        if (!value["Os"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `DialExecution.Os` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_os = string(value["Os"].GetString());
+        m_osHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -382,6 +393,14 @@ void DialExecution::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "SessionId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_sessionId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_osHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Os";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_os.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -657,5 +676,21 @@ void DialExecution::SetSessionId(const string& _sessionId)
 bool DialExecution::SessionIdHasBeenSet() const
 {
     return m_sessionIdHasBeenSet;
+}
+
+string DialExecution::GetOs() const
+{
+    return m_os;
+}
+
+void DialExecution::SetOs(const string& _os)
+{
+    m_os = _os;
+    m_osHasBeenSet = true;
+}
+
+bool DialExecution::OsHasBeenSet() const
+{
+    return m_osHasBeenSet;
 }
 

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回sql
-                     * @return Execution 返回sql
+                     * 获取<p>返回sql</p>
+                     * @return Execution <p>返回sql</p>
                      * 
                      */
                     Execution GetExecution() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ExecutionHasBeenSet() const;
 
                     /**
-                     * 获取是否tciceberg
-                     * @return IsTIcebergSql 是否tciceberg
+                     * 获取<p>是否tciceberg</p>
+                     * @return IsTIcebergSql <p>是否tciceberg</p>
                      * 
                      */
                     bool GetIsTIcebergSql() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回sql
+                     * <p>返回sql</p>
                      */
                     Execution m_execution;
                     bool m_executionHasBeenSet;
 
                     /**
-                     * 是否tciceberg
+                     * <p>是否tciceberg</p>
                      */
                     bool m_isTIcebergSql;
                     bool m_isTIcebergSqlHasBeenSet;

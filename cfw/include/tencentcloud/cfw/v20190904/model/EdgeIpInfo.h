@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取公网IP
-                     * @return PublicIp 公网IP
+                     * 获取<p>公网IP</p>
+                     * @return PublicIp <p>公网IP</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置公网IP
-                     * @param _publicIp 公网IP
+                     * 设置<p>公网IP</p>
+                     * @param _publicIp <p>公网IP</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PublicIpHasBeenSet() const;
 
                     /**
-                     * 获取公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
-                     * @return PublicIpType 公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
+                     * 获取<p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
+                     * @return PublicIpType <p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
                      * 
                      */
                     int64_t GetPublicIpType() const;
 
                     /**
-                     * 设置公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
-                     * @param _publicIpType 公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
+                     * 设置<p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
+                     * @param _publicIpType <p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
                      * 
                      */
                     void SetPublicIpType(const int64_t& _publicIpType);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PublicIpTypeHasBeenSet() const;
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取实例名
-                     * @return InstanceName 实例名
+                     * 获取<p>实例名</p>
+                     * @return InstanceName <p>实例名</p>
                      * 
                      */
                     std::string GetInstanceName() const;
 
                     /**
-                     * 设置实例名
-                     * @param _instanceName 实例名
+                     * 设置<p>实例名</p>
+                     * @param _instanceName <p>实例名</p>
                      * 
                      */
                     void SetInstanceName(const std::string& _instanceName);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool InstanceNameHasBeenSet() const;
 
                     /**
-                     * 获取内网IP
-                     * @return IntranetIp 内网IP
+                     * 获取<p>内网IP</p>
+                     * @return IntranetIp <p>内网IP</p>
                      * 
                      */
                     std::string GetIntranetIp() const;
 
                     /**
-                     * 设置内网IP
-                     * @param _intranetIp 内网IP
+                     * 设置<p>内网IP</p>
+                     * @param _intranetIp <p>内网IP</p>
                      * 
                      */
                     void SetIntranetIp(const std::string& _intranetIp);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool IntranetIpHasBeenSet() const;
 
                     /**
-                     * 获取资产类型
-                     * @return AssetType 资产类型
+                     * 获取<p>资产类型</p>
+                     * @return AssetType <p>资产类型</p>
                      * 
                      */
                     std::string GetAssetType() const;
 
                     /**
-                     * 设置资产类型
-                     * @param _assetType 资产类型
+                     * 设置<p>资产类型</p>
+                     * @param _assetType <p>资产类型</p>
                      * 
                      */
                     void SetAssetType(const std::string& _assetType);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool AssetTypeHasBeenSet() const;
 
                     /**
-                     * 获取地域
-                     * @return Region 地域
+                     * 获取<p>地域</p>
+                     * @return Region <p>地域</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置地域
-                     * @param _region 地域
+                     * 设置<p>地域</p>
+                     * @param _region <p>地域</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取风险端口数
-                     * @return PortRiskCount 风险端口数
+                     * 获取<p>风险端口数</p>
+                     * @return PortRiskCount <p>风险端口数</p>
                      * 
                      */
                     int64_t GetPortRiskCount() const;
 
                     /**
-                     * 设置风险端口数
-                     * @param _portRiskCount 风险端口数
+                     * 设置<p>风险端口数</p>
+                     * @param _portRiskCount <p>风险端口数</p>
                      * 
                      */
                     void SetPortRiskCount(const int64_t& _portRiskCount);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool PortRiskCountHasBeenSet() const;
 
                     /**
-                     * 获取最近扫描时间
-                     * @return LastScanTime 最近扫描时间
+                     * 获取<p>最近扫描时间</p>
+                     * @return LastScanTime <p>最近扫描时间</p>
                      * 
                      */
                     std::string GetLastScanTime() const;
 
                     /**
-                     * 设置最近扫描时间
-                     * @param _lastScanTime 最近扫描时间
+                     * 设置<p>最近扫描时间</p>
+                     * @param _lastScanTime <p>最近扫描时间</p>
                      * 
                      */
                     void SetLastScanTime(const std::string& _lastScanTime);
@@ -236,23 +236,15 @@ namespace TencentCloud
                     bool LastScanTimeHasBeenSet() const;
 
                     /**
-                     * 获取是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
-                     * @return IsRegionEip 是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
+                     * 获取<p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
+                     * @return IsRegionEip <p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
                      * 
                      */
                     int64_t GetIsRegionEip() const;
 
                     /**
-                     * 设置是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
-                     * @param _isRegionEip 是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
+                     * 设置<p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
+                     * @param _isRegionEip <p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
                      * 
                      */
                     void SetIsRegionEip(const int64_t& _isRegionEip);
@@ -265,15 +257,15 @@ namespace TencentCloud
                     bool IsRegionEipHasBeenSet() const;
 
                     /**
-                     * 获取EIP 所关联的VPC
-                     * @return VpcId EIP 所关联的VPC
+                     * 获取<p>EIP 所关联的VPC</p>
+                     * @return VpcId <p>EIP 所关联的VPC</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置EIP 所关联的VPC
-                     * @param _vpcId EIP 所关联的VPC
+                     * 设置<p>EIP 所关联的VPC</p>
+                     * @param _vpcId <p>EIP 所关联的VPC</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -286,27 +278,15 @@ namespace TencentCloud
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
-                     * @return IsSerialRegion 0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
+                     * 获取<p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
+                     * @return IsSerialRegion <p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
                      * 
                      */
                     int64_t GetIsSerialRegion() const;
 
                     /**
-                     * 设置0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
-                     * @param _isSerialRegion 0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
+                     * 设置<p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
+                     * @param _isSerialRegion <p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
                      * 
                      */
                     void SetIsSerialRegion(const int64_t& _isSerialRegion);
@@ -319,23 +299,15 @@ namespace TencentCloud
                     bool IsSerialRegionHasBeenSet() const;
 
                     /**
-                     * 获取0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
-                     * @return IsPublicClb 0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
+                     * 获取<p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
+                     * @return IsPublicClb <p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
                      * 
                      */
                     int64_t GetIsPublicClb() const;
 
                     /**
-                     * 设置0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
-                     * @param _isPublicClb 0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
+                     * 设置<p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
+                     * @param _isPublicClb <p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
                      * 
                      */
                     void SetIsPublicClb(const int64_t& _isPublicClb);
@@ -348,23 +320,15 @@ namespace TencentCloud
                     bool IsPublicClbHasBeenSet() const;
 
                     /**
-                     * 获取0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
-                     * @return EndpointBindEipNum 0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
+                     * 获取<p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
+                     * @return EndpointBindEipNum <p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
                      * 
                      */
                     int64_t GetEndpointBindEipNum() const;
 
                     /**
-                     * 设置0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
-                     * @param _endpointBindEipNum 0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
+                     * 设置<p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
+                     * @param _endpointBindEipNum <p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
                      * 
                      */
                     void SetEndpointBindEipNum(const int64_t& _endpointBindEipNum);
@@ -377,15 +341,15 @@ namespace TencentCloud
                     bool EndpointBindEipNumHasBeenSet() const;
 
                     /**
-                     * 获取扫描深度
-                     * @return ScanMode 扫描深度
+                     * 获取<p>扫描深度</p>
+                     * @return ScanMode <p>扫描深度</p>
                      * 
                      */
                     std::string GetScanMode() const;
 
                     /**
-                     * 设置扫描深度
-                     * @param _scanMode 扫描深度
+                     * 设置<p>扫描深度</p>
+                     * @param _scanMode <p>扫描深度</p>
                      * 
                      */
                     void SetScanMode(const std::string& _scanMode);
@@ -398,15 +362,15 @@ namespace TencentCloud
                     bool ScanModeHasBeenSet() const;
 
                     /**
-                     * 获取扫描状态
-                     * @return ScanStatus 扫描状态
+                     * 获取<p>扫描状态</p>
+                     * @return ScanStatus <p>扫描状态</p>
                      * 
                      */
                     int64_t GetScanStatus() const;
 
                     /**
-                     * 设置扫描状态
-                     * @param _scanStatus 扫描状态
+                     * 设置<p>扫描状态</p>
+                     * @param _scanStatus <p>扫描状态</p>
                      * 
                      */
                     void SetScanStatus(const int64_t& _scanStatus);
@@ -419,35 +383,15 @@ namespace TencentCloud
                     bool ScanStatusHasBeenSet() const;
 
                     /**
-                     * 获取开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
-                     * @return Status 开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
+                     * 获取<p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
+                     * @return Status <p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
-                     * @param _status 开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
+                     * 设置<p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
+                     * @param _status <p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -460,15 +404,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取私有连接ID
-                     * @return EndpointId 私有连接ID
+                     * 获取<p>私有连接ID</p>
+                     * @return EndpointId <p>私有连接ID</p>
                      * 
                      */
                     std::string GetEndpointId() const;
 
                     /**
-                     * 设置私有连接ID
-                     * @param _endpointId 私有连接ID
+                     * 设置<p>私有连接ID</p>
+                     * @param _endpointId <p>私有连接ID</p>
                      * 
                      */
                     void SetEndpointId(const std::string& _endpointId);
@@ -481,15 +425,15 @@ namespace TencentCloud
                     bool EndpointIdHasBeenSet() const;
 
                     /**
-                     * 获取私有连接IP
-                     * @return EndpointIp 私有连接IP
+                     * 获取<p>私有连接IP</p>
+                     * @return EndpointIp <p>私有连接IP</p>
                      * 
                      */
                     std::string GetEndpointIp() const;
 
                     /**
-                     * 设置私有连接IP
-                     * @param _endpointIp 私有连接IP
+                     * 设置<p>私有连接IP</p>
+                     * @param _endpointIp <p>私有连接IP</p>
                      * 
                      */
                     void SetEndpointIp(const std::string& _endpointIp);
@@ -502,23 +446,15 @@ namespace TencentCloud
                     bool EndpointIpHasBeenSet() const;
 
                     /**
-                     * 获取0 : 旁路
-1 : 串行
-2 : 正在模式切换
-                     * @return SwitchMode 0 : 旁路
-1 : 串行
-2 : 正在模式切换
+                     * 获取<p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
+                     * @return SwitchMode <p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
                      * 
                      */
                     uint64_t GetSwitchMode() const;
 
                     /**
-                     * 设置0 : 旁路
-1 : 串行
-2 : 正在模式切换
-                     * @param _switchMode 0 : 旁路
-1 : 串行
-2 : 正在模式切换
+                     * 设置<p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
+                     * @param _switchMode <p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
                      * 
                      */
                     void SetSwitchMode(const uint64_t& _switchMode);
@@ -531,15 +467,15 @@ namespace TencentCloud
                     bool SwitchModeHasBeenSet() const;
 
                     /**
-                     * 获取开关权重
-                     * @return SwitchWeight 开关权重
+                     * 获取<p>开关权重</p>
+                     * @return SwitchWeight <p>开关权重</p>
                      * 
                      */
                     int64_t GetSwitchWeight() const;
 
                     /**
-                     * 设置开关权重
-                     * @param _switchWeight 开关权重
+                     * 设置<p>开关权重</p>
+                     * @param _switchWeight <p>开关权重</p>
                      * 
                      */
                     void SetSwitchWeight(const int64_t& _switchWeight);
@@ -552,15 +488,15 @@ namespace TencentCloud
                     bool SwitchWeightHasBeenSet() const;
 
                     /**
-                     * 获取域名化CLB的域名
-                     * @return Domain 域名化CLB的域名
+                     * 获取<p>域名化CLB的域名</p>
+                     * @return Domain <p>域名化CLB的域名</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置域名化CLB的域名
-                     * @param _domain 域名化CLB的域名
+                     * 设置<p>域名化CLB的域名</p>
+                     * @param _domain <p>域名化CLB的域名</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -573,15 +509,15 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取IP超量状态
-                     * @return OverUsedStatus IP超量状态
+                     * 获取<p>IP超量状态</p>
+                     * @return OverUsedStatus <p>IP超量状态</p>
                      * 
                      */
                     int64_t GetOverUsedStatus() const;
 
                     /**
-                     * 设置IP超量状态
-                     * @param _overUsedStatus IP超量状态
+                     * 设置<p>IP超量状态</p>
+                     * @param _overUsedStatus <p>IP超量状态</p>
                      * 
                      */
                     void SetOverUsedStatus(const int64_t& _overUsedStatus);
@@ -594,27 +530,15 @@ namespace TencentCloud
                     bool OverUsedStatusHasBeenSet() const;
 
                     /**
-                     * 获取0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
-                     * @return SwitchSupportType 0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
+                     * 获取<p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
+                     * @return SwitchSupportType <p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
                      * 
                      */
                     int64_t GetSwitchSupportType() const;
 
                     /**
-                     * 设置0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
-                     * @param _switchSupportType 0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
+                     * 设置<p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
+                     * @param _switchSupportType <p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
                      * 
                      */
                     void SetSwitchSupportType(const int64_t& _switchSupportType);
@@ -626,170 +550,178 @@ namespace TencentCloud
                      */
                     bool SwitchSupportTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+                     * @return EipChecked <p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+                     * 
+                     */
+                    int64_t GetEipChecked() const;
+
+                    /**
+                     * 设置<p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+                     * @param _eipChecked <p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+                     * 
+                     */
+                    void SetEipChecked(const int64_t& _eipChecked);
+
+                    /**
+                     * 判断参数 EipChecked 是否已赋值
+                     * @return EipChecked 是否已赋值
+                     * 
+                     */
+                    bool EipCheckedHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 公网IP
+                     * <p>公网IP</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
 
                     /**
-                     * 公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
+                     * <p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
                      */
                     int64_t m_publicIpType;
                     bool m_publicIpTypeHasBeenSet;
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 实例名
+                     * <p>实例名</p>
                      */
                     std::string m_instanceName;
                     bool m_instanceNameHasBeenSet;
 
                     /**
-                     * 内网IP
+                     * <p>内网IP</p>
                      */
                     std::string m_intranetIp;
                     bool m_intranetIpHasBeenSet;
 
                     /**
-                     * 资产类型
+                     * <p>资产类型</p>
                      */
                     std::string m_assetType;
                     bool m_assetTypeHasBeenSet;
 
                     /**
-                     * 地域
+                     * <p>地域</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * 风险端口数
+                     * <p>风险端口数</p>
                      */
                     int64_t m_portRiskCount;
                     bool m_portRiskCountHasBeenSet;
 
                     /**
-                     * 最近扫描时间
+                     * <p>最近扫描时间</p>
                      */
                     std::string m_lastScanTime;
                     bool m_lastScanTimeHasBeenSet;
 
                     /**
-                     * 是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
+                     * <p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
                      */
                     int64_t m_isRegionEip;
                     bool m_isRegionEipHasBeenSet;
 
                     /**
-                     * EIP 所关联的VPC
+                     * <p>EIP 所关联的VPC</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * 0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
+                     * <p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
                      */
                     int64_t m_isSerialRegion;
                     bool m_isSerialRegionHasBeenSet;
 
                     /**
-                     * 0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
+                     * <p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
                      */
                     int64_t m_isPublicClb;
                     bool m_isPublicClbHasBeenSet;
 
                     /**
-                     * 0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
+                     * <p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
                      */
                     int64_t m_endpointBindEipNum;
                     bool m_endpointBindEipNumHasBeenSet;
 
                     /**
-                     * 扫描深度
+                     * <p>扫描深度</p>
                      */
                     std::string m_scanMode;
                     bool m_scanModeHasBeenSet;
 
                     /**
-                     * 扫描状态
+                     * <p>扫描状态</p>
                      */
                     int64_t m_scanStatus;
                     bool m_scanStatusHasBeenSet;
 
                     /**
-                     * 开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
+                     * <p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 私有连接ID
+                     * <p>私有连接ID</p>
                      */
                     std::string m_endpointId;
                     bool m_endpointIdHasBeenSet;
 
                     /**
-                     * 私有连接IP
+                     * <p>私有连接IP</p>
                      */
                     std::string m_endpointIp;
                     bool m_endpointIpHasBeenSet;
 
                     /**
-                     * 0 : 旁路
-1 : 串行
-2 : 正在模式切换
+                     * <p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
                      */
                     uint64_t m_switchMode;
                     bool m_switchModeHasBeenSet;
 
                     /**
-                     * 开关权重
+                     * <p>开关权重</p>
                      */
                     int64_t m_switchWeight;
                     bool m_switchWeightHasBeenSet;
 
                     /**
-                     * 域名化CLB的域名
+                     * <p>域名化CLB的域名</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
 
                     /**
-                     * IP超量状态
+                     * <p>IP超量状态</p>
                      */
                     int64_t m_overUsedStatus;
                     bool m_overUsedStatusHasBeenSet;
 
                     /**
-                     * 0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
+                     * <p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
                      */
                     int64_t m_switchSupportType;
                     bool m_switchSupportTypeHasBeenSet;
+
+                    /**
+                     * <p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+                     */
+                    int64_t m_eipChecked;
+                    bool m_eipCheckedHasBeenSet;
 
                 };
             }

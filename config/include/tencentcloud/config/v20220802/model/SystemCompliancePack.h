@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取合规包ID
-                     * @return CompliancePackId 合规包ID
+                     * 获取<p>合规包ID</p>
+                     * @return CompliancePackId <p>合规包ID</p>
                      * 
                      */
                     std::string GetCompliancePackId() const;
 
                     /**
-                     * 设置合规包ID
-                     * @param _compliancePackId 合规包ID
+                     * 设置<p>合规包ID</p>
+                     * @param _compliancePackId <p>合规包ID</p>
                      * 
                      */
                     void SetCompliancePackId(const std::string& _compliancePackId);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool CompliancePackIdHasBeenSet() const;
 
                     /**
-                     * 获取名称
-                     * @return CompliancePackName 名称
+                     * 获取<p>名称</p>
+                     * @return CompliancePackName <p>名称</p>
                      * 
                      */
                     std::string GetCompliancePackName() const;
 
                     /**
-                     * 设置名称
-                     * @param _compliancePackName 名称
+                     * 设置<p>名称</p>
+                     * @param _compliancePackName <p>名称</p>
                      * 
                      */
                     void SetCompliancePackName(const std::string& _compliancePackName);
@@ -90,18 +90,18 @@ namespace TencentCloud
                     bool CompliancePackNameHasBeenSet() const;
 
                     /**
-                     * 获取描述
+                     * 获取<p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Description 描述
+                     * @return Description <p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置描述
+                     * 设置<p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _description 描述
+                     * @param _description <p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -115,23 +115,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
-                     * @return RiskLevel 合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
+                     * 获取<p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
+                     * @return RiskLevel <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
                      * 
                      */
                     uint64_t GetRiskLevel() const;
 
                     /**
-                     * 设置合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
-                     * @param _riskLevel 合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
+                     * 设置<p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
+                     * @param _riskLevel <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
                      * 
                      */
                     void SetRiskLevel(const uint64_t& _riskLevel);
@@ -144,18 +136,18 @@ namespace TencentCloud
                     bool RiskLevelHasBeenSet() const;
 
                     /**
-                     * 获取合规包规则信息
+                     * 获取<p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ConfigRules 合规包规则信息
+                     * @return ConfigRules <p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<CompliancePackRuleForManage> GetConfigRules() const;
 
                     /**
-                     * 设置合规包规则信息
+                     * 设置<p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _configRules 合规包规则信息
+                     * @param _configRules <p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -168,41 +160,98 @@ namespace TencentCloud
                      */
                     bool ConfigRulesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>合规包英文字段</p>
+                     * @return CompliancePackNameEn <p>合规包英文字段</p>
+                     * 
+                     */
+                    std::string GetCompliancePackNameEn() const;
+
+                    /**
+                     * 设置<p>合规包英文字段</p>
+                     * @param _compliancePackNameEn <p>合规包英文字段</p>
+                     * 
+                     */
+                    void SetCompliancePackNameEn(const std::string& _compliancePackNameEn);
+
+                    /**
+                     * 判断参数 CompliancePackNameEn 是否已赋值
+                     * @return CompliancePackNameEn 是否已赋值
+                     * 
+                     */
+                    bool CompliancePackNameEnHasBeenSet() const;
+
+                    /**
+                     * 获取<p>描述英文字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DescriptionEn <p>描述英文字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetDescriptionEn() const;
+
+                    /**
+                     * 设置<p>描述英文字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _descriptionEn <p>描述英文字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetDescriptionEn(const std::string& _descriptionEn);
+
+                    /**
+                     * 判断参数 DescriptionEn 是否已赋值
+                     * @return DescriptionEn 是否已赋值
+                     * 
+                     */
+                    bool DescriptionEnHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 合规包ID
+                     * <p>合规包ID</p>
                      */
                     std::string m_compliancePackId;
                     bool m_compliancePackIdHasBeenSet;
 
                     /**
-                     * 名称
+                     * <p>名称</p>
                      */
                     std::string m_compliancePackName;
                     bool m_compliancePackNameHasBeenSet;
 
                     /**
-                     * 描述
+                     * <p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
+                     * <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
                      */
                     uint64_t m_riskLevel;
                     bool m_riskLevelHasBeenSet;
 
                     /**
-                     * 合规包规则信息
+                     * <p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<CompliancePackRuleForManage> m_configRules;
                     bool m_configRulesHasBeenSet;
+
+                    /**
+                     * <p>合规包英文字段</p>
+                     */
+                    std::string m_compliancePackNameEn;
+                    bool m_compliancePackNameEnHasBeenSet;
+
+                    /**
+                     * <p>描述英文字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_descriptionEn;
+                    bool m_descriptionEnHasBeenSet;
 
                 };
             }

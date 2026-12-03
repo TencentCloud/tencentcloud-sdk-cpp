@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取产品
+                     * 获取<p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Product 产品
+                     * @return Product <p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetProduct() const;
 
                     /**
-                     * 设置产品
+                     * 设置<p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _product 产品
+                     * @param _product <p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool ProductHasBeenSet() const;
 
                     /**
-                     * 获取产品名
+                     * 获取<p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ProductName 产品名
+                     * @return ProductName <p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetProductName() const;
 
                     /**
-                     * 设置产品名
+                     * 设置<p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _productName 产品名
+                     * @param _productName <p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool ProductNameHasBeenSet() const;
 
                     /**
-                     * 获取资源类型
+                     * 获取<p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ResourceType 资源类型
+                     * @return ResourceType <p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetResourceType() const;
 
                     /**
-                     * 设置资源类型
+                     * 设置<p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _resourceType 资源类型
+                     * @param _resourceType <p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,18 +122,18 @@ namespace TencentCloud
                     bool ResourceTypeHasBeenSet() const;
 
                     /**
-                     * 获取资源类型名
+                     * 获取<p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ResourceTypeName 资源类型名
+                     * @return ResourceTypeName <p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetResourceTypeName() const;
 
                     /**
-                     * 设置资源类型名
+                     * 设置<p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _resourceTypeName 资源类型名
+                     * @param _resourceTypeName <p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -146,35 +146,116 @@ namespace TencentCloud
                      */
                     bool ResourceTypeNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>跳转链接</p>
+                     * @return LinkUrl <p>跳转链接</p>
+                     * 
+                     */
+                    std::string GetLinkUrl() const;
+
+                    /**
+                     * 设置<p>跳转链接</p>
+                     * @param _linkUrl <p>跳转链接</p>
+                     * 
+                     */
+                    void SetLinkUrl(const std::string& _linkUrl);
+
+                    /**
+                     * 判断参数 LinkUrl 是否已赋值
+                     * @return LinkUrl 是否已赋值
+                     * 
+                     */
+                    bool LinkUrlHasBeenSet() const;
+
+                    /**
+                     * 获取<p>资源类型英文字段</p>
+                     * @return ResourceTypeNameEn <p>资源类型英文字段</p>
+                     * 
+                     */
+                    std::string GetResourceTypeNameEn() const;
+
+                    /**
+                     * 设置<p>资源类型英文字段</p>
+                     * @param _resourceTypeNameEn <p>资源类型英文字段</p>
+                     * 
+                     */
+                    void SetResourceTypeNameEn(const std::string& _resourceTypeNameEn);
+
+                    /**
+                     * 判断参数 ResourceTypeNameEn 是否已赋值
+                     * @return ResourceTypeNameEn 是否已赋值
+                     * 
+                     */
+                    bool ResourceTypeNameEnHasBeenSet() const;
+
+                    /**
+                     * 获取<p>产品名称英文字段</p>
+                     * @return ProductNameEn <p>产品名称英文字段</p>
+                     * 
+                     */
+                    std::string GetProductNameEn() const;
+
+                    /**
+                     * 设置<p>产品名称英文字段</p>
+                     * @param _productNameEn <p>产品名称英文字段</p>
+                     * 
+                     */
+                    void SetProductNameEn(const std::string& _productNameEn);
+
+                    /**
+                     * 判断参数 ProductNameEn 是否已赋值
+                     * @return ProductNameEn 是否已赋值
+                     * 
+                     */
+                    bool ProductNameEnHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 产品
+                     * <p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_product;
                     bool m_productHasBeenSet;
 
                     /**
-                     * 产品名
+                     * <p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_productName;
                     bool m_productNameHasBeenSet;
 
                     /**
-                     * 资源类型
+                     * <p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_resourceType;
                     bool m_resourceTypeHasBeenSet;
 
                     /**
-                     * 资源类型名
+                     * <p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_resourceTypeName;
                     bool m_resourceTypeNameHasBeenSet;
+
+                    /**
+                     * <p>跳转链接</p>
+                     */
+                    std::string m_linkUrl;
+                    bool m_linkUrlHasBeenSet;
+
+                    /**
+                     * <p>资源类型英文字段</p>
+                     */
+                    std::string m_resourceTypeNameEn;
+                    bool m_resourceTypeNameEnHasBeenSet;
+
+                    /**
+                     * <p>产品名称英文字段</p>
+                     */
+                    std::string m_productNameEn;
+                    bool m_productNameEnHasBeenSet;
 
                 };
             }

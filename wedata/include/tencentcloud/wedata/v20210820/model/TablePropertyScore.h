@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取表ID
-                     * @return TableId 表ID
+                     * 获取<p>表ID</p>
+                     * @return TableId <p>表ID</p>
                      * 
                      */
                     std::string GetTableId() const;
 
                     /**
-                     * 设置表ID
-                     * @param _tableId 表ID
+                     * 设置<p>表ID</p>
+                     * @param _tableId <p>表ID</p>
                      * 
                      */
                     void SetTableId(const std::string& _tableId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TableIdHasBeenSet() const;
 
                     /**
-                     * 获取统计日期
-                     * @return DayTime 统计日期
+                     * 获取<p>统计日期</p>
+                     * @return DayTime <p>统计日期</p>
                      * 
                      */
                     std::string GetDayTime() const;
 
                     /**
-                     * 设置统计日期
-                     * @param _dayTime 统计日期
+                     * 设置<p>统计日期</p>
+                     * @param _dayTime <p>统计日期</p>
                      * 
                      */
                     void SetDayTime(const std::string& _dayTime);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DayTimeHasBeenSet() const;
 
                     /**
-                     * 获取表完整性评分
-                     * @return Integrity 表完整性评分
+                     * 获取<p>表完整性评分</p>
+                     * @return Integrity <p>表完整性评分</p>
                      * 
                      */
                     double GetIntegrity() const;
 
                     /**
-                     * 设置表完整性评分
-                     * @param _integrity 表完整性评分
+                     * 设置<p>表完整性评分</p>
+                     * @param _integrity <p>表完整性评分</p>
                      * 
                      */
                     void SetIntegrity(const double& _integrity);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IntegrityHasBeenSet() const;
 
                     /**
-                     * 获取表保障性评分
-                     * @return Safety 表保障性评分
+                     * 获取<p>表保障性评分</p>
+                     * @return Safety <p>表保障性评分</p>
                      * 
                      */
                     double GetSafety() const;
 
                     /**
-                     * 设置表保障性评分
-                     * @param _safety 表保障性评分
+                     * 设置<p>表保障性评分</p>
+                     * @param _safety <p>表保障性评分</p>
                      * 
                      */
                     void SetSafety(const double& _safety);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool SafetyHasBeenSet() const;
 
                     /**
-                     * 获取表及时性评分
-                     * @return Timeliness 表及时性评分
+                     * 获取<p>表及时性评分</p>
+                     * @return Timeliness <p>表及时性评分</p>
                      * 
                      */
                     double GetTimeliness() const;
 
                     /**
-                     * 设置表及时性评分
-                     * @param _timeliness 表及时性评分
+                     * 设置<p>表及时性评分</p>
+                     * @param _timeliness <p>表及时性评分</p>
                      * 
                      */
                     void SetTimeliness(const double& _timeliness);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool TimelinessHasBeenSet() const;
 
                     /**
-                     * 获取表稳定性评分
-                     * @return Stability 表稳定性评分
+                     * 获取<p>表稳定性评分</p>
+                     * @return Stability <p>表稳定性评分</p>
                      * 
                      */
                     double GetStability() const;
 
                     /**
-                     * 设置表稳定性评分
-                     * @param _stability 表稳定性评分
+                     * 设置<p>表稳定性评分</p>
+                     * @param _stability <p>表稳定性评分</p>
                      * 
                      */
                     void SetStability(const double& _stability);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool StabilityHasBeenSet() const;
 
                     /**
-                     * 获取表规范性评分
-                     * @return Normative 表规范性评分
+                     * 获取<p>表规范性评分</p>
+                     * @return Normative <p>表规范性评分</p>
                      * 
                      */
                     double GetNormative() const;
 
                     /**
-                     * 设置表规范性评分
-                     * @param _normative 表规范性评分
+                     * 设置<p>表规范性评分</p>
+                     * @param _normative <p>表规范性评分</p>
                      * 
                      */
                     void SetNormative(const double& _normative);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool NormativeHasBeenSet() const;
 
                     /**
-                     * 获取资产评分平均分
-                     * @return Average 资产评分平均分
+                     * 获取<p>资产评分平均分</p>
+                     * @return Average <p>资产评分平均分</p>
                      * 
                      */
                     double GetAverage() const;
 
                     /**
-                     * 设置资产评分平均分
-                     * @param _average 资产评分平均分
+                     * 设置<p>资产评分平均分</p>
+                     * @param _average <p>资产评分平均分</p>
                      * 
                      */
                     void SetAverage(const double& _average);
@@ -217,49 +217,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 表ID
+                     * <p>表ID</p>
                      */
                     std::string m_tableId;
                     bool m_tableIdHasBeenSet;
 
                     /**
-                     * 统计日期
+                     * <p>统计日期</p>
                      */
                     std::string m_dayTime;
                     bool m_dayTimeHasBeenSet;
 
                     /**
-                     * 表完整性评分
+                     * <p>表完整性评分</p>
                      */
                     double m_integrity;
                     bool m_integrityHasBeenSet;
 
                     /**
-                     * 表保障性评分
+                     * <p>表保障性评分</p>
                      */
                     double m_safety;
                     bool m_safetyHasBeenSet;
 
                     /**
-                     * 表及时性评分
+                     * <p>表及时性评分</p>
                      */
                     double m_timeliness;
                     bool m_timelinessHasBeenSet;
 
                     /**
-                     * 表稳定性评分
+                     * <p>表稳定性评分</p>
                      */
                     double m_stability;
                     bool m_stabilityHasBeenSet;
 
                     /**
-                     * 表规范性评分
+                     * <p>表规范性评分</p>
                      */
                     double m_normative;
                     bool m_normativeHasBeenSet;
 
                     /**
-                     * 资产评分平均分
+                     * <p>资产评分平均分</p>
                      */
                     double m_average;
                     bool m_averageHasBeenSet;

@@ -25,7 +25,9 @@ UserConfigResource::UserConfigResource() :
     m_productNameHasBeenSet(false),
     m_resourceTypeHasBeenSet(false),
     m_resourceTypeNameHasBeenSet(false),
-    m_updateTimeHasBeenSet(false)
+    m_updateTimeHasBeenSet(false),
+    m_resourceTypeNameEnHasBeenSet(false),
+    m_productNameEnHasBeenSet(false)
 {
 }
 
@@ -84,6 +86,26 @@ CoreInternalOutcome UserConfigResource::Deserialize(const rapidjson::Value &valu
         m_updateTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("ResourceTypeNameEn") && !value["ResourceTypeNameEn"].IsNull())
+    {
+        if (!value["ResourceTypeNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserConfigResource.ResourceTypeNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_resourceTypeNameEn = string(value["ResourceTypeNameEn"].GetString());
+        m_resourceTypeNameEnHasBeenSet = true;
+    }
+
+    if (value.HasMember("ProductNameEn") && !value["ProductNameEn"].IsNull())
+    {
+        if (!value["ProductNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserConfigResource.ProductNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_productNameEn = string(value["ProductNameEn"].GetString());
+        m_productNameEnHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -129,6 +151,22 @@ void UserConfigResource::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "UpdateTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_updateTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_resourceTypeNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResourceTypeNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_resourceTypeNameEn.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_productNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProductNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_productNameEn.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -212,5 +250,37 @@ void UserConfigResource::SetUpdateTime(const string& _updateTime)
 bool UserConfigResource::UpdateTimeHasBeenSet() const
 {
     return m_updateTimeHasBeenSet;
+}
+
+string UserConfigResource::GetResourceTypeNameEn() const
+{
+    return m_resourceTypeNameEn;
+}
+
+void UserConfigResource::SetResourceTypeNameEn(const string& _resourceTypeNameEn)
+{
+    m_resourceTypeNameEn = _resourceTypeNameEn;
+    m_resourceTypeNameEnHasBeenSet = true;
+}
+
+bool UserConfigResource::ResourceTypeNameEnHasBeenSet() const
+{
+    return m_resourceTypeNameEnHasBeenSet;
+}
+
+string UserConfigResource::GetProductNameEn() const
+{
+    return m_productNameEn;
+}
+
+void UserConfigResource::SetProductNameEn(const string& _productNameEn)
+{
+    m_productNameEn = _productNameEn;
+    m_productNameEnHasBeenSet = true;
+}
+
+bool UserConfigResource::ProductNameEnHasBeenSet() const
+{
+    return m_productNameEnHasBeenSet;
 }
 

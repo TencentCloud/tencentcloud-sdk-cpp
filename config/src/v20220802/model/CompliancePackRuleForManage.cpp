@@ -29,7 +29,9 @@ CompliancePackRuleForManage::CompliancePackRuleForManage() :
     m_updateTimeHasBeenSet(false),
     m_compliancePackRulesHasBeenSet(false),
     m_controlHasBeenSet(false),
-    m_resourceTypesHasBeenSet(false)
+    m_resourceTypesHasBeenSet(false),
+    m_descriptionEnHasBeenSet(false),
+    m_ruleNameEnHasBeenSet(false)
 {
 }
 
@@ -151,6 +153,26 @@ CoreInternalOutcome CompliancePackRuleForManage::Deserialize(const rapidjson::Va
         m_resourceTypesHasBeenSet = true;
     }
 
+    if (value.HasMember("DescriptionEn") && !value["DescriptionEn"].IsNull())
+    {
+        if (!value["DescriptionEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CompliancePackRuleForManage.DescriptionEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_descriptionEn = string(value["DescriptionEn"].GetString());
+        m_descriptionEnHasBeenSet = true;
+    }
+
+    if (value.HasMember("RuleNameEn") && !value["RuleNameEn"].IsNull())
+    {
+        if (!value["RuleNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CompliancePackRuleForManage.RuleNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_ruleNameEn = string(value["RuleNameEn"].GetString());
+        m_ruleNameEnHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -247,6 +269,22 @@ void CompliancePackRuleForManage::ToJsonObject(rapidjson::Value &value, rapidjso
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_descriptionEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DescriptionEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_descriptionEn.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ruleNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RuleNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_ruleNameEn.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -394,5 +432,37 @@ void CompliancePackRuleForManage::SetResourceTypes(const vector<string>& _resour
 bool CompliancePackRuleForManage::ResourceTypesHasBeenSet() const
 {
     return m_resourceTypesHasBeenSet;
+}
+
+string CompliancePackRuleForManage::GetDescriptionEn() const
+{
+    return m_descriptionEn;
+}
+
+void CompliancePackRuleForManage::SetDescriptionEn(const string& _descriptionEn)
+{
+    m_descriptionEn = _descriptionEn;
+    m_descriptionEnHasBeenSet = true;
+}
+
+bool CompliancePackRuleForManage::DescriptionEnHasBeenSet() const
+{
+    return m_descriptionEnHasBeenSet;
+}
+
+string CompliancePackRuleForManage::GetRuleNameEn() const
+{
+    return m_ruleNameEn;
+}
+
+void CompliancePackRuleForManage::SetRuleNameEn(const string& _ruleNameEn)
+{
+    m_ruleNameEn = _ruleNameEn;
+    m_ruleNameEnHasBeenSet = true;
+}
+
+bool CompliancePackRuleForManage::RuleNameEnHasBeenSet() const
+{
+    return m_ruleNameEnHasBeenSet;
 }
 

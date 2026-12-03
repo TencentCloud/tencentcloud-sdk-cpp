@@ -21,7 +21,8 @@ using namespace TencentCloud::Tione::V20211111::Model;
 using namespace std;
 
 SchedulePolicy::SchedulePolicy() :
-    m_priorityClassHasBeenSet(false)
+    m_priorityClassHasBeenSet(false),
+    m_backOffLimitHasBeenSet(false)
 {
 }
 
@@ -40,6 +41,16 @@ CoreInternalOutcome SchedulePolicy::Deserialize(const rapidjson::Value &value)
         m_priorityClassHasBeenSet = true;
     }
 
+    if (value.HasMember("BackOffLimit") && !value["BackOffLimit"].IsNull())
+    {
+        if (!value["BackOffLimit"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SchedulePolicy.BackOffLimit` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_backOffLimit = value["BackOffLimit"].GetInt64();
+        m_backOffLimitHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -53,6 +64,14 @@ void SchedulePolicy::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "PriorityClass";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_priorityClass.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_backOffLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BackOffLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_backOffLimit, allocator);
     }
 
 }
@@ -72,5 +91,21 @@ void SchedulePolicy::SetPriorityClass(const string& _priorityClass)
 bool SchedulePolicy::PriorityClassHasBeenSet() const
 {
     return m_priorityClassHasBeenSet;
+}
+
+int64_t SchedulePolicy::GetBackOffLimit() const
+{
+    return m_backOffLimit;
+}
+
+void SchedulePolicy::SetBackOffLimit(const int64_t& _backOffLimit)
+{
+    m_backOffLimit = _backOffLimit;
+    m_backOffLimitHasBeenSet = true;
+}
+
+bool SchedulePolicy::BackOffLimitHasBeenSet() const
+{
+    return m_backOffLimitHasBeenSet;
 }
 

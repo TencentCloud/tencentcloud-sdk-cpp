@@ -408,6 +408,27 @@ namespace TencentCloud
                      */
                     bool SessionIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+                     * @return Os <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+                     * 
+                     */
+                    std::string GetOs() const;
+
+                    /**
+                     * 设置<p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+                     * @param _os <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+                     * 
+                     */
+                    void SetOs(const std::string& _os);
+
+                    /**
+                     * 判断参数 Os 是否已赋值
+                     * @return Os 是否已赋值
+                     * 
+                     */
+                    bool OsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -512,6 +533,12 @@ namespace TencentCloud
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;
+
+                    /**
+                     * <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+                     */
+                    std::string m_os;
+                    bool m_osHasBeenSet;
 
                 };
             }

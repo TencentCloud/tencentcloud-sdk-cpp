@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取互通规则ID
-                     * @return L3ConnId 互通规则ID
+                     * 获取<p>互通规则ID</p>
+                     * @return L3ConnId <p>互通规则ID</p>
                      * 
                      */
                     std::string GetL3ConnId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 互通规则ID
+                     * <p>互通规则ID</p>
                      */
                     std::string m_l3ConnId;
                     bool m_l3ConnIdHasBeenSet;

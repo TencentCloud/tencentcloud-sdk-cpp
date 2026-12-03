@@ -94,6 +94,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/SubmitQuestionSplitJobRequest.h
   include/tencentcloud/ocr/v20181119/model/QuestionSplitOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/TableOCRResponse.h
+  include/tencentcloud/ocr/v20181119/model/QuestionAnswerAgentResponse.h
   include/tencentcloud/ocr/v20181119/model/RecognizeStoreNameRequest.h
   include/tencentcloud/ocr/v20181119/model/StructuralItem.h
   include/tencentcloud/ocr/v20181119/model/InvoiceDetectInfo.h
@@ -115,6 +116,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/BizLicenseOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/MixedInvoiceDetectResponse.h
   include/tencentcloud/ocr/v20181119/model/RideHailingDriverLicenseOCRRequest.h
+  include/tencentcloud/ocr/v20181119/model/QuestionAnswerAgentRequest.h
   include/tencentcloud/ocr/v20181119/model/VatInvoiceUserInfo.h
   include/tencentcloud/ocr/v20181119/model/CropEnhanceImageOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/GeneralAccurateOCRResponse.h
@@ -206,6 +208,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/RailwayTicketInfo.h
   include/tencentcloud/ocr/v20181119/model/RecognizeFormulaOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/TemporaryIDCardInfo.h
+  include/tencentcloud/ocr/v20181119/model/StoreInfo.h
   include/tencentcloud/ocr/v20181119/model/VatInvoiceVerifyNewRequest.h
   include/tencentcloud/ocr/v20181119/model/CarInvoiceInfo.h
   include/tencentcloud/ocr/v20181119/model/RecognizeGeneralInvoiceResponse.h
@@ -264,7 +267,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/RedLetterInvoiceItem.h
   include/tencentcloud/ocr/v20181119/model/VerifyScenePhotoResponse.h
   include/tencentcloud/ocr/v20181119/model/CarInvoiceOCRResponse.h
-  include/tencentcloud/ocr/v20181119/model/StoreInfo.h
+  include/tencentcloud/ocr/v20181119/model/QuestionConfig.h
   include/tencentcloud/ocr/v20181119/model/GeneralFastOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/ImageSize.h
   include/tencentcloud/ocr/v20181119/model/GenerateTextEmbeddingResponse.h
@@ -426,6 +429,7 @@ set(ocr_src
   src/v20181119/model/SubmitQuestionSplitJobRequest.cpp
   src/v20181119/model/QuestionSplitOCRResponse.cpp
   src/v20181119/model/TableOCRResponse.cpp
+  src/v20181119/model/QuestionAnswerAgentResponse.cpp
   src/v20181119/model/RecognizeStoreNameRequest.cpp
   src/v20181119/model/StructuralItem.cpp
   src/v20181119/model/InvoiceDetectInfo.cpp
@@ -447,6 +451,7 @@ set(ocr_src
   src/v20181119/model/BizLicenseOCRRequest.cpp
   src/v20181119/model/MixedInvoiceDetectResponse.cpp
   src/v20181119/model/RideHailingDriverLicenseOCRRequest.cpp
+  src/v20181119/model/QuestionAnswerAgentRequest.cpp
   src/v20181119/model/VatInvoiceUserInfo.cpp
   src/v20181119/model/CropEnhanceImageOCRResponse.cpp
   src/v20181119/model/GeneralAccurateOCRResponse.cpp
@@ -538,6 +543,7 @@ set(ocr_src
   src/v20181119/model/RailwayTicketInfo.cpp
   src/v20181119/model/RecognizeFormulaOCRRequest.cpp
   src/v20181119/model/TemporaryIDCardInfo.cpp
+  src/v20181119/model/StoreInfo.cpp
   src/v20181119/model/VatInvoiceVerifyNewRequest.cpp
   src/v20181119/model/CarInvoiceInfo.cpp
   src/v20181119/model/RecognizeGeneralInvoiceResponse.cpp
@@ -596,7 +602,7 @@ set(ocr_src
   src/v20181119/model/RedLetterInvoiceItem.cpp
   src/v20181119/model/VerifyScenePhotoResponse.cpp
   src/v20181119/model/CarInvoiceOCRResponse.cpp
-  src/v20181119/model/StoreInfo.cpp
+  src/v20181119/model/QuestionConfig.cpp
   src/v20181119/model/GeneralFastOCRRequest.cpp
   src/v20181119/model/ImageSize.cpp
   src/v20181119/model/GenerateTextEmbeddingResponse.cpp

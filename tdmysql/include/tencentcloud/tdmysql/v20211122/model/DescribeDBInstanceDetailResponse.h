@@ -956,6 +956,34 @@ namespace TencentCloud
                      */
                     bool CollationHasBeenSet() const;
 
+                    /**
+                     * 获取<p>过期时间</p>
+                     * @return OfflineTime <p>过期时间</p>
+                     * 
+                     */
+                    std::string GetOfflineTime() const;
+
+                    /**
+                     * 判断参数 OfflineTime 是否已赋值
+                     * @return OfflineTime 是否已赋值
+                     * 
+                     */
+                    bool OfflineTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
+                     * @return InstanceTotalDisk <p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
+                     * 
+                     */
+                    int64_t GetInstanceTotalDisk() const;
+
+                    /**
+                     * 判断参数 InstanceTotalDisk 是否已赋值
+                     * @return InstanceTotalDisk 是否已赋值
+                     * 
+                     */
+                    bool InstanceTotalDiskHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1346,6 +1374,18 @@ namespace TencentCloud
                      */
                     std::string m_collation;
                     bool m_collationHasBeenSet;
+
+                    /**
+                     * <p>过期时间</p>
+                     */
+                    std::string m_offlineTime;
+                    bool m_offlineTimeHasBeenSet;
+
+                    /**
+                     * <p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
+                     */
+                    int64_t m_instanceTotalDisk;
+                    bool m_instanceTotalDiskHasBeenSet;
 
                 };
             }

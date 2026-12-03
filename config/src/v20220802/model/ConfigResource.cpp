@@ -24,7 +24,10 @@ ConfigResource::ConfigResource() :
     m_productHasBeenSet(false),
     m_productNameHasBeenSet(false),
     m_resourceTypeHasBeenSet(false),
-    m_resourceTypeNameHasBeenSet(false)
+    m_resourceTypeNameHasBeenSet(false),
+    m_linkUrlHasBeenSet(false),
+    m_resourceTypeNameEnHasBeenSet(false),
+    m_productNameEnHasBeenSet(false)
 {
 }
 
@@ -73,6 +76,36 @@ CoreInternalOutcome ConfigResource::Deserialize(const rapidjson::Value &value)
         m_resourceTypeNameHasBeenSet = true;
     }
 
+    if (value.HasMember("LinkUrl") && !value["LinkUrl"].IsNull())
+    {
+        if (!value["LinkUrl"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConfigResource.LinkUrl` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_linkUrl = string(value["LinkUrl"].GetString());
+        m_linkUrlHasBeenSet = true;
+    }
+
+    if (value.HasMember("ResourceTypeNameEn") && !value["ResourceTypeNameEn"].IsNull())
+    {
+        if (!value["ResourceTypeNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConfigResource.ResourceTypeNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_resourceTypeNameEn = string(value["ResourceTypeNameEn"].GetString());
+        m_resourceTypeNameEnHasBeenSet = true;
+    }
+
+    if (value.HasMember("ProductNameEn") && !value["ProductNameEn"].IsNull())
+    {
+        if (!value["ProductNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConfigResource.ProductNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_productNameEn = string(value["ProductNameEn"].GetString());
+        m_productNameEnHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -110,6 +143,30 @@ void ConfigResource::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "ResourceTypeName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_resourceTypeName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_linkUrlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LinkUrl";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_linkUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_resourceTypeNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResourceTypeNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_resourceTypeNameEn.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_productNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProductNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_productNameEn.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -177,5 +234,53 @@ void ConfigResource::SetResourceTypeName(const string& _resourceTypeName)
 bool ConfigResource::ResourceTypeNameHasBeenSet() const
 {
     return m_resourceTypeNameHasBeenSet;
+}
+
+string ConfigResource::GetLinkUrl() const
+{
+    return m_linkUrl;
+}
+
+void ConfigResource::SetLinkUrl(const string& _linkUrl)
+{
+    m_linkUrl = _linkUrl;
+    m_linkUrlHasBeenSet = true;
+}
+
+bool ConfigResource::LinkUrlHasBeenSet() const
+{
+    return m_linkUrlHasBeenSet;
+}
+
+string ConfigResource::GetResourceTypeNameEn() const
+{
+    return m_resourceTypeNameEn;
+}
+
+void ConfigResource::SetResourceTypeNameEn(const string& _resourceTypeNameEn)
+{
+    m_resourceTypeNameEn = _resourceTypeNameEn;
+    m_resourceTypeNameEnHasBeenSet = true;
+}
+
+bool ConfigResource::ResourceTypeNameEnHasBeenSet() const
+{
+    return m_resourceTypeNameEnHasBeenSet;
+}
+
+string ConfigResource::GetProductNameEn() const
+{
+    return m_productNameEn;
+}
+
+void ConfigResource::SetProductNameEn(const string& _productNameEn)
+{
+    m_productNameEn = _productNameEn;
+    m_productNameEnHasBeenSet = true;
+}
+
+bool ConfigResource::ProductNameEnHasBeenSet() const
+{
+    return m_productNameEnHasBeenSet;
 }
 

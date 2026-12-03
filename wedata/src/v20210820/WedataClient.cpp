@@ -9440,6 +9440,56 @@ WedataClient::DescribeTableMetasOutcomeCallable WedataClient::DescribeTableMetas
     return prom->get_future();
 }
 
+WedataClient::DescribeTableMetasWithoutColumnOutcome WedataClient::DescribeTableMetasWithoutColumn(const DescribeTableMetasWithoutColumnRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeTableMetasWithoutColumn");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeTableMetasWithoutColumnResponse rsp = DescribeTableMetasWithoutColumnResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeTableMetasWithoutColumnOutcome(rsp);
+        else
+            return DescribeTableMetasWithoutColumnOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeTableMetasWithoutColumnOutcome(outcome.GetError());
+    }
+}
+
+void WedataClient::DescribeTableMetasWithoutColumnAsync(const DescribeTableMetasWithoutColumnRequest& request, const DescribeTableMetasWithoutColumnAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeTableMetasWithoutColumnRequest&;
+    using Resp = DescribeTableMetasWithoutColumnResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeTableMetasWithoutColumn", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WedataClient::DescribeTableMetasWithoutColumnOutcomeCallable WedataClient::DescribeTableMetasWithoutColumnCallable(const DescribeTableMetasWithoutColumnRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeTableMetasWithoutColumnOutcome>>();
+    DescribeTableMetasWithoutColumnAsync(
+    request,
+    [prom](
+        const WedataClient*,
+        const DescribeTableMetasWithoutColumnRequest&,
+        DescribeTableMetasWithoutColumnOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 WedataClient::DescribeTablePartitionsOutcome WedataClient::DescribeTablePartitions(const DescribeTablePartitionsRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeTablePartitions");

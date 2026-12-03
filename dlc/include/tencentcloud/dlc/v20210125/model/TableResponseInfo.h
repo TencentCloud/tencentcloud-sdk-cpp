@@ -51,15 +51,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据表基本信息。
-                     * @return TableBaseInfo 数据表基本信息。
+                     * 获取<p>数据表基本信息。</p>
+                     * @return TableBaseInfo <p>数据表基本信息。</p>
                      * 
                      */
                     TableBaseInfo GetTableBaseInfo() const;
 
                     /**
-                     * 设置数据表基本信息。
-                     * @param _tableBaseInfo 数据表基本信息。
+                     * 设置<p>数据表基本信息。</p>
+                     * @param _tableBaseInfo <p>数据表基本信息。</p>
                      * 
                      */
                     void SetTableBaseInfo(const TableBaseInfo& _tableBaseInfo);
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool TableBaseInfoHasBeenSet() const;
 
                     /**
-                     * 获取数据表列信息。
+                     * 获取<p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Columns 数据表列信息。
+                     * @return Columns <p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<Column> GetColumns() const;
 
                     /**
-                     * 设置数据表列信息。
+                     * 设置<p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _columns 数据表列信息。
+                     * @param _columns <p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool ColumnsHasBeenSet() const;
 
                     /**
-                     * 获取数据表分块信息。
+                     * 获取<p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Partitions 数据表分块信息。
+                     * @return Partitions <p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<Partition> GetPartitions() const;
 
                     /**
-                     * 设置数据表分块信息。
+                     * 设置<p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _partitions 数据表分块信息。
+                     * @param _partitions <p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,15 +122,15 @@ namespace TencentCloud
                     bool PartitionsHasBeenSet() const;
 
                     /**
-                     * 获取数据存储路径。
-                     * @return Location 数据存储路径。
+                     * 获取<p>数据存储路径。</p>
+                     * @return Location <p>数据存储路径。</p>
                      * 
                      */
                     std::string GetLocation() const;
 
                     /**
-                     * 设置数据存储路径。
-                     * @param _location 数据存储路径。
+                     * 设置<p>数据存储路径。</p>
+                     * @param _location <p>数据存储路径。</p>
                      * 
                      */
                     void SetLocation(const std::string& _location);
@@ -143,18 +143,18 @@ namespace TencentCloud
                     bool LocationHasBeenSet() const;
 
                     /**
-                     * 获取数据表属性信息。
+                     * 获取<p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Properties 数据表属性信息。
+                     * @return Properties <p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<Property> GetProperties() const;
 
                     /**
-                     * 设置数据表属性信息。
+                     * 设置<p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _properties 数据表属性信息。
+                     * @param _properties <p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -168,15 +168,15 @@ namespace TencentCloud
                     bool PropertiesHasBeenSet() const;
 
                     /**
-                     * 获取数据表更新时间, 单位: ms。
-                     * @return ModifiedTime 数据表更新时间, 单位: ms。
+                     * 获取<p>数据表更新时间, 单位: ms。</p>
+                     * @return ModifiedTime <p>数据表更新时间, 单位: ms。</p>
                      * 
                      */
                     std::string GetModifiedTime() const;
 
                     /**
-                     * 设置数据表更新时间, 单位: ms。
-                     * @param _modifiedTime 数据表更新时间, 单位: ms。
+                     * 设置<p>数据表更新时间, 单位: ms。</p>
+                     * @param _modifiedTime <p>数据表更新时间, 单位: ms。</p>
                      * 
                      */
                     void SetModifiedTime(const std::string& _modifiedTime);
@@ -189,15 +189,15 @@ namespace TencentCloud
                     bool ModifiedTimeHasBeenSet() const;
 
                     /**
-                     * 获取数据表创建时间,单位: ms。
-                     * @return CreateTime 数据表创建时间,单位: ms。
+                     * 获取<p>数据表创建时间,单位: ms。</p>
+                     * @return CreateTime <p>数据表创建时间,单位: ms。</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置数据表创建时间,单位: ms。
-                     * @param _createTime 数据表创建时间,单位: ms。
+                     * 设置<p>数据表创建时间,单位: ms。</p>
+                     * @param _createTime <p>数据表创建时间,单位: ms。</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -210,15 +210,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取数据格式。
-                     * @return InputFormat 数据格式。
+                     * 获取<p>数据格式。</p>
+                     * @return InputFormat <p>数据格式。</p>
                      * 
                      */
                     std::string GetInputFormat() const;
 
                     /**
-                     * 设置数据格式。
-                     * @param _inputFormat 数据格式。
+                     * 设置<p>数据格式。</p>
+                     * @param _inputFormat <p>数据格式。</p>
                      * 
                      */
                     void SetInputFormat(const std::string& _inputFormat);
@@ -231,15 +231,15 @@ namespace TencentCloud
                     bool InputFormatHasBeenSet() const;
 
                     /**
-                     * 获取数据表存储大小（单位：Byte）
-                     * @return StorageSize 数据表存储大小（单位：Byte）
+                     * 获取<p>数据表存储大小（单位：Byte）</p>
+                     * @return StorageSize <p>数据表存储大小（单位：Byte）</p>
                      * 
                      */
                     int64_t GetStorageSize() const;
 
                     /**
-                     * 设置数据表存储大小（单位：Byte）
-                     * @param _storageSize 数据表存储大小（单位：Byte）
+                     * 设置<p>数据表存储大小（单位：Byte）</p>
+                     * @param _storageSize <p>数据表存储大小（单位：Byte）</p>
                      * 
                      */
                     void SetStorageSize(const int64_t& _storageSize);
@@ -252,15 +252,15 @@ namespace TencentCloud
                     bool StorageSizeHasBeenSet() const;
 
                     /**
-                     * 获取数据表行数
-                     * @return RecordCount 数据表行数
+                     * 获取<p>数据表行数</p>
+                     * @return RecordCount <p>数据表行数</p>
                      * 
                      */
                     int64_t GetRecordCount() const;
 
                     /**
-                     * 设置数据表行数
-                     * @param _recordCount 数据表行数
+                     * 设置<p>数据表行数</p>
+                     * @param _recordCount <p>数据表行数</p>
                      * 
                      */
                     void SetRecordCount(const int64_t& _recordCount);
@@ -273,15 +273,15 @@ namespace TencentCloud
                     bool RecordCountHasBeenSet() const;
 
                     /**
-                     * 获取xxxx
-                     * @return MapMaterializedViewName xxxx
+                     * 获取<p>xxxx</p>
+                     * @return MapMaterializedViewName <p>xxxx</p>
                      * 
                      */
                     std::string GetMapMaterializedViewName() const;
 
                     /**
-                     * 设置xxxx
-                     * @param _mapMaterializedViewName xxxx
+                     * 设置<p>xxxx</p>
+                     * @param _mapMaterializedViewName <p>xxxx</p>
                      * 
                      */
                     void SetMapMaterializedViewName(const std::string& _mapMaterializedViewName);
@@ -294,15 +294,15 @@ namespace TencentCloud
                     bool MapMaterializedViewNameHasBeenSet() const;
 
                     /**
-                     * 获取访问热点
-                     * @return HeatValue 访问热点
+                     * 获取<p>访问热点</p>
+                     * @return HeatValue <p>访问热点</p>
                      * 
                      */
                     int64_t GetHeatValue() const;
 
                     /**
-                     * 设置访问热点
-                     * @param _heatValue 访问热点
+                     * 设置<p>访问热点</p>
+                     * @param _heatValue <p>访问热点</p>
                      * 
                      */
                     void SetHeatValue(const int64_t& _heatValue);
@@ -315,15 +315,15 @@ namespace TencentCloud
                     bool HeatValueHasBeenSet() const;
 
                     /**
-                     * 获取InputFormat的缩写
-                     * @return InputFormatShort InputFormat的缩写
+                     * 获取<p>InputFormat的缩写</p>
+                     * @return InputFormatShort <p>InputFormat的缩写</p>
                      * 
                      */
                     std::string GetInputFormatShort() const;
 
                     /**
-                     * 设置InputFormat的缩写
-                     * @param _inputFormatShort InputFormat的缩写
+                     * 设置<p>InputFormat的缩写</p>
+                     * @param _inputFormatShort <p>InputFormat的缩写</p>
                      * 
                      */
                     void SetInputFormatShort(const std::string& _inputFormatShort);
@@ -338,82 +338,82 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据表基本信息。
+                     * <p>数据表基本信息。</p>
                      */
                     TableBaseInfo m_tableBaseInfo;
                     bool m_tableBaseInfoHasBeenSet;
 
                     /**
-                     * 数据表列信息。
+                     * <p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Column> m_columns;
                     bool m_columnsHasBeenSet;
 
                     /**
-                     * 数据表分块信息。
+                     * <p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Partition> m_partitions;
                     bool m_partitionsHasBeenSet;
 
                     /**
-                     * 数据存储路径。
+                     * <p>数据存储路径。</p>
                      */
                     std::string m_location;
                     bool m_locationHasBeenSet;
 
                     /**
-                     * 数据表属性信息。
+                     * <p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Property> m_properties;
                     bool m_propertiesHasBeenSet;
 
                     /**
-                     * 数据表更新时间, 单位: ms。
+                     * <p>数据表更新时间, 单位: ms。</p>
                      */
                     std::string m_modifiedTime;
                     bool m_modifiedTimeHasBeenSet;
 
                     /**
-                     * 数据表创建时间,单位: ms。
+                     * <p>数据表创建时间,单位: ms。</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 数据格式。
+                     * <p>数据格式。</p>
                      */
                     std::string m_inputFormat;
                     bool m_inputFormatHasBeenSet;
 
                     /**
-                     * 数据表存储大小（单位：Byte）
+                     * <p>数据表存储大小（单位：Byte）</p>
                      */
                     int64_t m_storageSize;
                     bool m_storageSizeHasBeenSet;
 
                     /**
-                     * 数据表行数
+                     * <p>数据表行数</p>
                      */
                     int64_t m_recordCount;
                     bool m_recordCountHasBeenSet;
 
                     /**
-                     * xxxx
+                     * <p>xxxx</p>
                      */
                     std::string m_mapMaterializedViewName;
                     bool m_mapMaterializedViewNameHasBeenSet;
 
                     /**
-                     * 访问热点
+                     * <p>访问热点</p>
                      */
                     int64_t m_heatValue;
                     bool m_heatValueHasBeenSet;
 
                     /**
-                     * InputFormat的缩写
+                     * <p>InputFormat的缩写</p>
                      */
                     std::string m_inputFormatShort;
                     bool m_inputFormatShortHasBeenSet;

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取时间：s
-                     * @return Time 时间：s
+                     * 获取<p>时间：s</p>
+                     * @return Time <p>时间：s</p>
                      * 
                      */
                     std::string GetTime() const;
 
                     /**
-                     * 设置时间：s
-                     * @param _time 时间：s
+                     * 设置<p>时间：s</p>
+                     * @param _time <p>时间：s</p>
                      * 
                      */
                     void SetTime(const std::string& _time);
@@ -68,18 +68,18 @@ namespace TencentCloud
                     bool TimeHasBeenSet() const;
 
                     /**
-                     * 获取网关IP
+                     * 获取<p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return GatewayIp 网关IP
+                     * @return GatewayIp <p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetGatewayIp() const;
 
                     /**
-                     * 设置网关IP
+                     * 设置<p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _gatewayIp 网关IP
+                     * @param _gatewayIp <p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -93,18 +93,18 @@ namespace TencentCloud
                     bool GatewayIpHasBeenSet() const;
 
                     /**
-                     * 获取网关地址
+                     * 获取<p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return GatewaySite 网关地址
+                     * @return GatewaySite <p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetGatewaySite() const;
 
                     /**
-                     * 设置网关地址
+                     * 设置<p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _gatewaySite 网关地址
+                     * @param _gatewaySite <p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -118,18 +118,18 @@ namespace TencentCloud
                     bool GatewaySiteHasBeenSet() const;
 
                     /**
-                     * 获取目标IP数量
+                     * 获取<p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IpCount 目标IP数量
+                     * @return IpCount <p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetIpCount() const;
 
                     /**
-                     * 设置目标IP数量
+                     * 设置<p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _ipCount 目标IP数量
+                     * @param _ipCount <p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -143,18 +143,18 @@ namespace TencentCloud
                     bool IpCountHasBeenSet() const;
 
                     /**
-                     * 获取目标IP列表
+                     * 获取<p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IpList 目标IP列表
+                     * @return IpList <p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<std::string> GetIpList() const;
 
                     /**
-                     * 设置目标IP列表
+                     * 设置<p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _ipList 目标IP列表
+                     * @param _ipList <p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -170,34 +170,34 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 时间：s
+                     * <p>时间：s</p>
                      */
                     std::string m_time;
                     bool m_timeHasBeenSet;
 
                     /**
-                     * 网关IP
+                     * <p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_gatewayIp;
                     bool m_gatewayIpHasBeenSet;
 
                     /**
-                     * 网关地址
+                     * <p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_gatewaySite;
                     bool m_gatewaySiteHasBeenSet;
 
                     /**
-                     * 目标IP数量
+                     * <p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_ipCount;
                     bool m_ipCountHasBeenSet;
 
                     /**
-                     * 目标IP列表
+                     * <p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<std::string> m_ipList;

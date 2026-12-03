@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取网卡名
-                     * @return NetInfoName 网卡名
+                     * 获取<p>网卡名</p>
+                     * @return NetInfoName <p>网卡名</p>
                      * 
                      */
                     std::string GetNetInfoName() const;
 
                     /**
-                     * 设置网卡名
-                     * @param _netInfoName 网卡名
+                     * 设置<p>网卡名</p>
+                     * @param _netInfoName <p>网卡名</p>
                      * 
                      */
                     void SetNetInfoName(const std::string& _netInfoName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NetInfoNameHasBeenSet() const;
 
                     /**
-                     * 获取公网IP
-                     * @return PublicIP 公网IP
+                     * 获取<p>公网IP</p>
+                     * @return PublicIP <p>公网IP</p>
                      * 
                      */
                     std::string GetPublicIP() const;
 
                     /**
-                     * 设置公网IP
-                     * @param _publicIP 公网IP
+                     * 设置<p>公网IP</p>
+                     * @param _publicIP <p>公网IP</p>
                      * 
                      */
                     void SetPublicIP(const std::string& _publicIP);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PublicIPHasBeenSet() const;
 
                     /**
-                     * 获取指标数据（bps/ms/%）
-                     * @return Current 指标数据（bps/ms/%）
+                     * 获取<p>指标数据</p>
+                     * @return Current <p>指标数据</p>
                      * 
                      */
                     double GetCurrent() const;
 
                     /**
-                     * 设置指标数据（bps/ms/%）
-                     * @param _current 指标数据（bps/ms/%）
+                     * 设置<p>指标数据</p>
+                     * @param _current <p>指标数据</p>
                      * 
                      */
                     void SetCurrent(const double& _current);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 网卡名
+                     * <p>网卡名</p>
                      */
                     std::string m_netInfoName;
                     bool m_netInfoNameHasBeenSet;
 
                     /**
-                     * 公网IP
+                     * <p>公网IP</p>
                      */
                     std::string m_publicIP;
                     bool m_publicIPHasBeenSet;
 
                     /**
-                     * 指标数据（bps/ms/%）
+                     * <p>指标数据</p>
                      */
                     double m_current;
                     bool m_currentHasBeenSet;

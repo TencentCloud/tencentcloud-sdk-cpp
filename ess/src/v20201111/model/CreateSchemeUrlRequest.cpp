@@ -40,7 +40,8 @@ CreateSchemeUrlRequest::CreateSchemeUrlRequest() :
     m_flowGroupUrlInfoHasBeenSet(false),
     m_urlUseEnvHasBeenSet(false),
     m_pickUpAfterJoinedHasBeenSet(false),
-    m_canSkipReadFlowHasBeenSet(false)
+    m_canSkipReadFlowHasBeenSet(false),
+    m_signConfigHasBeenSet(false)
 {
 }
 
@@ -201,6 +202,15 @@ string CreateSchemeUrlRequest::ToJsonString() const
         string key = "CanSkipReadFlow";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_canSkipReadFlow, allocator);
+    }
+
+    if (m_signConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SignConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_signConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -497,6 +507,22 @@ void CreateSchemeUrlRequest::SetCanSkipReadFlow(const bool& _canSkipReadFlow)
 bool CreateSchemeUrlRequest::CanSkipReadFlowHasBeenSet() const
 {
     return m_canSkipReadFlowHasBeenSet;
+}
+
+SchemeUrlSignConfig CreateSchemeUrlRequest::GetSignConfig() const
+{
+    return m_signConfig;
+}
+
+void CreateSchemeUrlRequest::SetSignConfig(const SchemeUrlSignConfig& _signConfig)
+{
+    m_signConfig = _signConfig;
+    m_signConfigHasBeenSet = true;
+}
+
+bool CreateSchemeUrlRequest::SignConfigHasBeenSet() const
+{
+    return m_signConfigHasBeenSet;
 }
 
 

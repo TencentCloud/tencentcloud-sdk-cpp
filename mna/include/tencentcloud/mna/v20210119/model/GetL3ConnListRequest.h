@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
-                     * @return PageSize 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+                     * 获取<p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @return PageSize <p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
-                     * @param _pageSize 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+                     * 设置<p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @param _pageSize <p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
-                     * @return PageNumber 当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+                     * 获取<p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @return PageNumber <p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
-                     * @param _pageNumber 当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+                     * 设置<p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+                     * @param _pageNumber <p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取搜索分组的DeviceId，为空时匹配所有分组
-                     * @return DeviceId 搜索分组的DeviceId，为空时匹配所有分组
+                     * 获取<p>搜索分组的DeviceId，为空时匹配所有分组</p>
+                     * @return DeviceId <p>搜索分组的DeviceId，为空时匹配所有分组</p>
                      * 
                      */
                     std::string GetDeviceId() const;
 
                     /**
-                     * 设置搜索分组的DeviceId，为空时匹配所有分组
-                     * @param _deviceId 搜索分组的DeviceId，为空时匹配所有分组
+                     * 设置<p>搜索分组的DeviceId，为空时匹配所有分组</p>
+                     * @param _deviceId <p>搜索分组的DeviceId，为空时匹配所有分组</p>
                      * 
                      */
                     void SetDeviceId(const std::string& _deviceId);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+                     * <p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * 当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+                     * <p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * 搜索分组的DeviceId，为空时匹配所有分组
+                     * <p>搜索分组的DeviceId，为空时匹配所有分组</p>
                      */
                     std::string m_deviceId;
                     bool m_deviceIdHasBeenSet;

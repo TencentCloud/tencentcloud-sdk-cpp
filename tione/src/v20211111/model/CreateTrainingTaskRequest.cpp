@@ -46,6 +46,7 @@ CreateTrainingTaskRequest::CreateTrainingTaskRequest() :
     m_remarkHasBeenSet(false),
     m_dataSourceHasBeenSet(false),
     m_callbackUrlHasBeenSet(false),
+    m_schedulePolicyHasBeenSet(false),
     m_encodedStartCmdInfoHasBeenSet(false),
     m_codeReposHasBeenSet(false),
     m_exposeNetworkConfigHasBeenSet(false),
@@ -271,6 +272,15 @@ string CreateTrainingTaskRequest::ToJsonString() const
         string key = "CallbackUrl";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_callbackUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_schedulePolicyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SchedulePolicy";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_schedulePolicy.ToJsonObject(d[key.c_str()], allocator);
     }
 
     if (m_encodedStartCmdInfoHasBeenSet)
@@ -726,6 +736,22 @@ void CreateTrainingTaskRequest::SetCallbackUrl(const string& _callbackUrl)
 bool CreateTrainingTaskRequest::CallbackUrlHasBeenSet() const
 {
     return m_callbackUrlHasBeenSet;
+}
+
+SchedulePolicy CreateTrainingTaskRequest::GetSchedulePolicy() const
+{
+    return m_schedulePolicy;
+}
+
+void CreateTrainingTaskRequest::SetSchedulePolicy(const SchedulePolicy& _schedulePolicy)
+{
+    m_schedulePolicy = _schedulePolicy;
+    m_schedulePolicyHasBeenSet = true;
+}
+
+bool CreateTrainingTaskRequest::SchedulePolicyHasBeenSet() const
+{
+    return m_schedulePolicyHasBeenSet;
 }
 
 EncodedStartCmdInfo CreateTrainingTaskRequest::GetEncodedStartCmdInfo() const

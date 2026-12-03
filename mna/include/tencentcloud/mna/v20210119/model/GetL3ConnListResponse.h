@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取互通规则列表
-                     * @return L3ConnList 互通规则列表
+                     * 获取<p>互通规则列表</p>
+                     * @return L3ConnList <p>互通规则列表</p>
                      * 
                      */
                     std::vector<L3ConnInfo> GetL3ConnList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool L3ConnListHasBeenSet() const;
 
                     /**
-                     * 获取设备总记录条数
-                     * @return Length 设备总记录条数
+                     * 获取<p>互通规则总条数</p>
+                     * @return Length <p>互通规则总条数</p>
                      * 
                      */
                     int64_t GetLength() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool LengthHasBeenSet() const;
 
                     /**
-                     * 获取总页数
-                     * @return TotalPage 总页数
+                     * 获取<p>总页数</p>
+                     * @return TotalPage <p>总页数</p>
                      * 
                      */
                     int64_t GetTotalPage() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 互通规则列表
+                     * <p>互通规则列表</p>
                      */
                     std::vector<L3ConnInfo> m_l3ConnList;
                     bool m_l3ConnListHasBeenSet;
 
                     /**
-                     * 设备总记录条数
+                     * <p>互通规则总条数</p>
                      */
                     int64_t m_length;
                     bool m_lengthHasBeenSet;
 
                     /**
-                     * 总页数
+                     * <p>总页数</p>
                      */
                     int64_t m_totalPage;
                     bool m_totalPageHasBeenSet;

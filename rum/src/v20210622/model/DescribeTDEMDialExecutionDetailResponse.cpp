@@ -38,7 +38,8 @@ DescribeTDEMDialExecutionDetailResponse::DescribeTDEMDialExecutionDetailResponse
     m_operatorHasBeenSet(false),
     m_regionHasBeenSet(false),
     m_targetIpsHasBeenSet(false),
-    m_probesHasBeenSet(false)
+    m_probesHasBeenSet(false),
+    m_osHasBeenSet(false)
 {
 }
 
@@ -239,6 +240,16 @@ CoreInternalOutcome DescribeTDEMDialExecutionDetailResponse::Deserialize(const s
         m_probesHasBeenSet = true;
     }
 
+    if (rsp.HasMember("Os") && !rsp["Os"].IsNull())
+    {
+        if (!rsp["Os"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `Os` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_os = string(rsp["Os"].GetString());
+        m_osHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -379,6 +390,14 @@ string DescribeTDEMDialExecutionDetailResponse::ToJsonString() const
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_osHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Os";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_os.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -541,6 +560,16 @@ vector<DialProbe> DescribeTDEMDialExecutionDetailResponse::GetProbes() const
 bool DescribeTDEMDialExecutionDetailResponse::ProbesHasBeenSet() const
 {
     return m_probesHasBeenSet;
+}
+
+string DescribeTDEMDialExecutionDetailResponse::GetOs() const
+{
+    return m_os;
+}
+
+bool DescribeTDEMDialExecutionDetailResponse::OsHasBeenSet() const
+{
+    return m_osHasBeenSet;
 }
 
 

@@ -140,6 +140,56 @@ CngwClient::AddCloudNativeAPIGatewayConsumerInGroupOutcomeCallable CngwClient::A
     return prom->get_future();
 }
 
+CngwClient::ApplyCloudNativeAPIGatewayLLMCacheOutcome CngwClient::ApplyCloudNativeAPIGatewayLLMCache(const ApplyCloudNativeAPIGatewayLLMCacheRequest &request)
+{
+    auto outcome = MakeRequest(request, "ApplyCloudNativeAPIGatewayLLMCache");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ApplyCloudNativeAPIGatewayLLMCacheResponse rsp = ApplyCloudNativeAPIGatewayLLMCacheResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ApplyCloudNativeAPIGatewayLLMCacheOutcome(rsp);
+        else
+            return ApplyCloudNativeAPIGatewayLLMCacheOutcome(o.GetError());
+    }
+    else
+    {
+        return ApplyCloudNativeAPIGatewayLLMCacheOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::ApplyCloudNativeAPIGatewayLLMCacheAsync(const ApplyCloudNativeAPIGatewayLLMCacheRequest& request, const ApplyCloudNativeAPIGatewayLLMCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ApplyCloudNativeAPIGatewayLLMCacheRequest&;
+    using Resp = ApplyCloudNativeAPIGatewayLLMCacheResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ApplyCloudNativeAPIGatewayLLMCache", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::ApplyCloudNativeAPIGatewayLLMCacheOutcomeCallable CngwClient::ApplyCloudNativeAPIGatewayLLMCacheCallable(const ApplyCloudNativeAPIGatewayLLMCacheRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ApplyCloudNativeAPIGatewayLLMCacheOutcome>>();
+    ApplyCloudNativeAPIGatewayLLMCacheAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const ApplyCloudNativeAPIGatewayLLMCacheRequest&,
+        ApplyCloudNativeAPIGatewayLLMCacheOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CngwClient::BindCloudNativeAPIGatewaySecretKeyOutcome CngwClient::BindCloudNativeAPIGatewaySecretKey(const BindCloudNativeAPIGatewaySecretKeyRequest &request)
 {
     auto outcome = MakeRequest(request, "BindCloudNativeAPIGatewaySecretKey");
@@ -182,6 +232,56 @@ CngwClient::BindCloudNativeAPIGatewaySecretKeyOutcomeCallable CngwClient::BindCl
         const CngwClient*,
         const BindCloudNativeAPIGatewaySecretKeyRequest&,
         BindCloudNativeAPIGatewaySecretKeyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::CheckCloudNativeAPIGatewayAIQuotaConflictOutcome CngwClient::CheckCloudNativeAPIGatewayAIQuotaConflict(const CheckCloudNativeAPIGatewayAIQuotaConflictRequest &request)
+{
+    auto outcome = MakeRequest(request, "CheckCloudNativeAPIGatewayAIQuotaConflict");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CheckCloudNativeAPIGatewayAIQuotaConflictResponse rsp = CheckCloudNativeAPIGatewayAIQuotaConflictResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CheckCloudNativeAPIGatewayAIQuotaConflictOutcome(rsp);
+        else
+            return CheckCloudNativeAPIGatewayAIQuotaConflictOutcome(o.GetError());
+    }
+    else
+    {
+        return CheckCloudNativeAPIGatewayAIQuotaConflictOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::CheckCloudNativeAPIGatewayAIQuotaConflictAsync(const CheckCloudNativeAPIGatewayAIQuotaConflictRequest& request, const CheckCloudNativeAPIGatewayAIQuotaConflictAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CheckCloudNativeAPIGatewayAIQuotaConflictRequest&;
+    using Resp = CheckCloudNativeAPIGatewayAIQuotaConflictResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CheckCloudNativeAPIGatewayAIQuotaConflict", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::CheckCloudNativeAPIGatewayAIQuotaConflictOutcomeCallable CngwClient::CheckCloudNativeAPIGatewayAIQuotaConflictCallable(const CheckCloudNativeAPIGatewayAIQuotaConflictRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CheckCloudNativeAPIGatewayAIQuotaConflictOutcome>>();
+    CheckCloudNativeAPIGatewayAIQuotaConflictAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const CheckCloudNativeAPIGatewayAIQuotaConflictRequest&,
+        CheckCloudNativeAPIGatewayAIQuotaConflictOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -382,6 +482,56 @@ CngwClient::CreateAIGWCustomGuardrailPolicyOutcomeCallable CngwClient::CreateAIG
         const CngwClient*,
         const CreateAIGWCustomGuardrailPolicyRequest&,
         CreateAIGWCustomGuardrailPolicyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::CreateCloudNativeAPIGatewayAIQuotaOutcome CngwClient::CreateCloudNativeAPIGatewayAIQuota(const CreateCloudNativeAPIGatewayAIQuotaRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateCloudNativeAPIGatewayAIQuota");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateCloudNativeAPIGatewayAIQuotaResponse rsp = CreateCloudNativeAPIGatewayAIQuotaResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateCloudNativeAPIGatewayAIQuotaOutcome(rsp);
+        else
+            return CreateCloudNativeAPIGatewayAIQuotaOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateCloudNativeAPIGatewayAIQuotaOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::CreateCloudNativeAPIGatewayAIQuotaAsync(const CreateCloudNativeAPIGatewayAIQuotaRequest& request, const CreateCloudNativeAPIGatewayAIQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateCloudNativeAPIGatewayAIQuotaRequest&;
+    using Resp = CreateCloudNativeAPIGatewayAIQuotaResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateCloudNativeAPIGatewayAIQuota", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::CreateCloudNativeAPIGatewayAIQuotaOutcomeCallable CngwClient::CreateCloudNativeAPIGatewayAIQuotaCallable(const CreateCloudNativeAPIGatewayAIQuotaRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateCloudNativeAPIGatewayAIQuotaOutcome>>();
+    CreateCloudNativeAPIGatewayAIQuotaAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const CreateCloudNativeAPIGatewayAIQuotaRequest&,
+        CreateCloudNativeAPIGatewayAIQuotaOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -940,6 +1090,56 @@ CngwClient::DeleteAIGWCustomGuardrailPolicyOutcomeCallable CngwClient::DeleteAIG
     return prom->get_future();
 }
 
+CngwClient::DeleteCloudNativeAPIGatewayAIQuotaOutcome CngwClient::DeleteCloudNativeAPIGatewayAIQuota(const DeleteCloudNativeAPIGatewayAIQuotaRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteCloudNativeAPIGatewayAIQuota");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteCloudNativeAPIGatewayAIQuotaResponse rsp = DeleteCloudNativeAPIGatewayAIQuotaResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteCloudNativeAPIGatewayAIQuotaOutcome(rsp);
+        else
+            return DeleteCloudNativeAPIGatewayAIQuotaOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteCloudNativeAPIGatewayAIQuotaOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DeleteCloudNativeAPIGatewayAIQuotaAsync(const DeleteCloudNativeAPIGatewayAIQuotaRequest& request, const DeleteCloudNativeAPIGatewayAIQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteCloudNativeAPIGatewayAIQuotaRequest&;
+    using Resp = DeleteCloudNativeAPIGatewayAIQuotaResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteCloudNativeAPIGatewayAIQuota", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DeleteCloudNativeAPIGatewayAIQuotaOutcomeCallable CngwClient::DeleteCloudNativeAPIGatewayAIQuotaCallable(const DeleteCloudNativeAPIGatewayAIQuotaRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteCloudNativeAPIGatewayAIQuotaOutcome>>();
+    DeleteCloudNativeAPIGatewayAIQuotaAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DeleteCloudNativeAPIGatewayAIQuotaRequest&,
+        DeleteCloudNativeAPIGatewayAIQuotaOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CngwClient::DeleteCloudNativeAPIGatewayAIServiceSourceOutcome CngwClient::DeleteCloudNativeAPIGatewayAIServiceSource(const DeleteCloudNativeAPIGatewayAIServiceSourceRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteCloudNativeAPIGatewayAIServiceSource");
@@ -1132,6 +1332,56 @@ CngwClient::DeleteCloudNativeAPIGatewayIPRestrictionOutcomeCallable CngwClient::
         const CngwClient*,
         const DeleteCloudNativeAPIGatewayIPRestrictionRequest&,
         DeleteCloudNativeAPIGatewayIPRestrictionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DeleteCloudNativeAPIGatewayLLMCacheOutcome CngwClient::DeleteCloudNativeAPIGatewayLLMCache(const DeleteCloudNativeAPIGatewayLLMCacheRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteCloudNativeAPIGatewayLLMCache");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteCloudNativeAPIGatewayLLMCacheResponse rsp = DeleteCloudNativeAPIGatewayLLMCacheResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteCloudNativeAPIGatewayLLMCacheOutcome(rsp);
+        else
+            return DeleteCloudNativeAPIGatewayLLMCacheOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteCloudNativeAPIGatewayLLMCacheOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DeleteCloudNativeAPIGatewayLLMCacheAsync(const DeleteCloudNativeAPIGatewayLLMCacheRequest& request, const DeleteCloudNativeAPIGatewayLLMCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteCloudNativeAPIGatewayLLMCacheRequest&;
+    using Resp = DeleteCloudNativeAPIGatewayLLMCacheResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteCloudNativeAPIGatewayLLMCache", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DeleteCloudNativeAPIGatewayLLMCacheOutcomeCallable CngwClient::DeleteCloudNativeAPIGatewayLLMCacheCallable(const DeleteCloudNativeAPIGatewayLLMCacheRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteCloudNativeAPIGatewayLLMCacheOutcome>>();
+    DeleteCloudNativeAPIGatewayLLMCacheAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DeleteCloudNativeAPIGatewayLLMCacheRequest&,
+        DeleteCloudNativeAPIGatewayLLMCacheOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1482,6 +1732,106 @@ CngwClient::DeleteCloudNativeAPIGatewaySecretKeyOutcomeCallable CngwClient::Dele
         const CngwClient*,
         const DeleteCloudNativeAPIGatewaySecretKeyRequest&,
         DeleteCloudNativeAPIGatewaySecretKeyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeAIGWConsumerGroupAIQuotaAllocationOutcome CngwClient::DescribeAIGWConsumerGroupAIQuotaAllocation(const DescribeAIGWConsumerGroupAIQuotaAllocationRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIGWConsumerGroupAIQuotaAllocation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIGWConsumerGroupAIQuotaAllocationResponse rsp = DescribeAIGWConsumerGroupAIQuotaAllocationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIGWConsumerGroupAIQuotaAllocationOutcome(rsp);
+        else
+            return DescribeAIGWConsumerGroupAIQuotaAllocationOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIGWConsumerGroupAIQuotaAllocationOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeAIGWConsumerGroupAIQuotaAllocationAsync(const DescribeAIGWConsumerGroupAIQuotaAllocationRequest& request, const DescribeAIGWConsumerGroupAIQuotaAllocationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIGWConsumerGroupAIQuotaAllocationRequest&;
+    using Resp = DescribeAIGWConsumerGroupAIQuotaAllocationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIGWConsumerGroupAIQuotaAllocation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeAIGWConsumerGroupAIQuotaAllocationOutcomeCallable CngwClient::DescribeAIGWConsumerGroupAIQuotaAllocationCallable(const DescribeAIGWConsumerGroupAIQuotaAllocationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIGWConsumerGroupAIQuotaAllocationOutcome>>();
+    DescribeAIGWConsumerGroupAIQuotaAllocationAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeAIGWConsumerGroupAIQuotaAllocationRequest&,
+        DescribeAIGWConsumerGroupAIQuotaAllocationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeAIGWConsumerGroupAIQuotaListOutcome CngwClient::DescribeAIGWConsumerGroupAIQuotaList(const DescribeAIGWConsumerGroupAIQuotaListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIGWConsumerGroupAIQuotaList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIGWConsumerGroupAIQuotaListResponse rsp = DescribeAIGWConsumerGroupAIQuotaListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIGWConsumerGroupAIQuotaListOutcome(rsp);
+        else
+            return DescribeAIGWConsumerGroupAIQuotaListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIGWConsumerGroupAIQuotaListOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeAIGWConsumerGroupAIQuotaListAsync(const DescribeAIGWConsumerGroupAIQuotaListRequest& request, const DescribeAIGWConsumerGroupAIQuotaListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIGWConsumerGroupAIQuotaListRequest&;
+    using Resp = DescribeAIGWConsumerGroupAIQuotaListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIGWConsumerGroupAIQuotaList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeAIGWConsumerGroupAIQuotaListOutcomeCallable CngwClient::DescribeAIGWConsumerGroupAIQuotaListCallable(const DescribeAIGWConsumerGroupAIQuotaListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIGWConsumerGroupAIQuotaListOutcome>>();
+    DescribeAIGWConsumerGroupAIQuotaListAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeAIGWConsumerGroupAIQuotaListRequest&,
+        DescribeAIGWConsumerGroupAIQuotaListOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2132,6 +2482,156 @@ CngwClient::DescribeCloudNativeAPIGatewayIPRestrictionOutcomeCallable CngwClient
         const CngwClient*,
         const DescribeCloudNativeAPIGatewayIPRestrictionRequest&,
         DescribeCloudNativeAPIGatewayIPRestrictionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOutcome CngwClient::DescribeCloudNativeAPIGatewayLLMCache(const DescribeCloudNativeAPIGatewayLLMCacheRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudNativeAPIGatewayLLMCache");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudNativeAPIGatewayLLMCacheResponse rsp = DescribeCloudNativeAPIGatewayLLMCacheResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudNativeAPIGatewayLLMCacheOutcome(rsp);
+        else
+            return DescribeCloudNativeAPIGatewayLLMCacheOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudNativeAPIGatewayLLMCacheOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeCloudNativeAPIGatewayLLMCacheAsync(const DescribeCloudNativeAPIGatewayLLMCacheRequest& request, const DescribeCloudNativeAPIGatewayLLMCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudNativeAPIGatewayLLMCacheRequest&;
+    using Resp = DescribeCloudNativeAPIGatewayLLMCacheResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudNativeAPIGatewayLLMCache", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOutcomeCallable CngwClient::DescribeCloudNativeAPIGatewayLLMCacheCallable(const DescribeCloudNativeAPIGatewayLLMCacheRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudNativeAPIGatewayLLMCacheOutcome>>();
+    DescribeCloudNativeAPIGatewayLLMCacheAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeCloudNativeAPIGatewayLLMCacheRequest&,
+        DescribeCloudNativeAPIGatewayLLMCacheOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMCacheListOutcome CngwClient::DescribeCloudNativeAPIGatewayLLMCacheList(const DescribeCloudNativeAPIGatewayLLMCacheListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudNativeAPIGatewayLLMCacheList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudNativeAPIGatewayLLMCacheListResponse rsp = DescribeCloudNativeAPIGatewayLLMCacheListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudNativeAPIGatewayLLMCacheListOutcome(rsp);
+        else
+            return DescribeCloudNativeAPIGatewayLLMCacheListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudNativeAPIGatewayLLMCacheListOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeCloudNativeAPIGatewayLLMCacheListAsync(const DescribeCloudNativeAPIGatewayLLMCacheListRequest& request, const DescribeCloudNativeAPIGatewayLLMCacheListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudNativeAPIGatewayLLMCacheListRequest&;
+    using Resp = DescribeCloudNativeAPIGatewayLLMCacheListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudNativeAPIGatewayLLMCacheList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMCacheListOutcomeCallable CngwClient::DescribeCloudNativeAPIGatewayLLMCacheListCallable(const DescribeCloudNativeAPIGatewayLLMCacheListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudNativeAPIGatewayLLMCacheListOutcome>>();
+    DescribeCloudNativeAPIGatewayLLMCacheListAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeCloudNativeAPIGatewayLLMCacheListRequest&,
+        DescribeCloudNativeAPIGatewayLLMCacheListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOverview(const DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudNativeAPIGatewayLLMCacheOverview");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse rsp = DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome(rsp);
+        else
+            return DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOverviewAsync(const DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest& request, const DescribeCloudNativeAPIGatewayLLMCacheOverviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest&;
+    using Resp = DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudNativeAPIGatewayLLMCacheOverview", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcomeCallable CngwClient::DescribeCloudNativeAPIGatewayLLMCacheOverviewCallable(const DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome>>();
+    DescribeCloudNativeAPIGatewayLLMCacheOverviewAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest&,
+        DescribeCloudNativeAPIGatewayLLMCacheOverviewOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3332,6 +3832,56 @@ CngwClient::ModifyAIGWLLMModelAPIIPRestrictionOutcomeCallable CngwClient::Modify
         const CngwClient*,
         const ModifyAIGWLLMModelAPIIPRestrictionRequest&,
         ModifyAIGWLLMModelAPIIPRestrictionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::ModifyCloudNativeAPIGatewayAIQuotaOutcome CngwClient::ModifyCloudNativeAPIGatewayAIQuota(const ModifyCloudNativeAPIGatewayAIQuotaRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyCloudNativeAPIGatewayAIQuota");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyCloudNativeAPIGatewayAIQuotaResponse rsp = ModifyCloudNativeAPIGatewayAIQuotaResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyCloudNativeAPIGatewayAIQuotaOutcome(rsp);
+        else
+            return ModifyCloudNativeAPIGatewayAIQuotaOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyCloudNativeAPIGatewayAIQuotaOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::ModifyCloudNativeAPIGatewayAIQuotaAsync(const ModifyCloudNativeAPIGatewayAIQuotaRequest& request, const ModifyCloudNativeAPIGatewayAIQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyCloudNativeAPIGatewayAIQuotaRequest&;
+    using Resp = ModifyCloudNativeAPIGatewayAIQuotaResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyCloudNativeAPIGatewayAIQuota", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::ModifyCloudNativeAPIGatewayAIQuotaOutcomeCallable CngwClient::ModifyCloudNativeAPIGatewayAIQuotaCallable(const ModifyCloudNativeAPIGatewayAIQuotaRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyCloudNativeAPIGatewayAIQuotaOutcome>>();
+    ModifyCloudNativeAPIGatewayAIQuotaAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const ModifyCloudNativeAPIGatewayAIQuotaRequest&,
+        ModifyCloudNativeAPIGatewayAIQuotaOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

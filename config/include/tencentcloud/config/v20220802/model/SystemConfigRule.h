@@ -394,6 +394,69 @@ namespace TencentCloud
                      */
                     bool IdentifierTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>规则名称英文字段</p>
+                     * @return RuleNameEn <p>规则名称英文字段</p>
+                     * 
+                     */
+                    std::string GetRuleNameEn() const;
+
+                    /**
+                     * 设置<p>规则名称英文字段</p>
+                     * @param _ruleNameEn <p>规则名称英文字段</p>
+                     * 
+                     */
+                    void SetRuleNameEn(const std::string& _ruleNameEn);
+
+                    /**
+                     * 判断参数 RuleNameEn 是否已赋值
+                     * @return RuleNameEn 是否已赋值
+                     * 
+                     */
+                    bool RuleNameEnHasBeenSet() const;
+
+                    /**
+                     * 获取<p>标签英文字段</p>
+                     * @return LabelEn <p>标签英文字段</p>
+                     * 
+                     */
+                    std::vector<std::string> GetLabelEn() const;
+
+                    /**
+                     * 设置<p>标签英文字段</p>
+                     * @param _labelEn <p>标签英文字段</p>
+                     * 
+                     */
+                    void SetLabelEn(const std::vector<std::string>& _labelEn);
+
+                    /**
+                     * 判断参数 LabelEn 是否已赋值
+                     * @return LabelEn 是否已赋值
+                     * 
+                     */
+                    bool LabelEnHasBeenSet() const;
+
+                    /**
+                     * 获取<p>描述英文字段</p>
+                     * @return DescriptionEn <p>描述英文字段</p>
+                     * 
+                     */
+                    std::string GetDescriptionEn() const;
+
+                    /**
+                     * 设置<p>描述英文字段</p>
+                     * @param _descriptionEn <p>描述英文字段</p>
+                     * 
+                     */
+                    void SetDescriptionEn(const std::string& _descriptionEn);
+
+                    /**
+                     * 判断参数 DescriptionEn 是否已赋值
+                     * @return DescriptionEn 是否已赋值
+                     * 
+                     */
+                    bool DescriptionEnHasBeenSet() const;
+
                 private:
 
                     /**
@@ -492,6 +555,24 @@ namespace TencentCloud
                      */
                     std::string m_identifierType;
                     bool m_identifierTypeHasBeenSet;
+
+                    /**
+                     * <p>规则名称英文字段</p>
+                     */
+                    std::string m_ruleNameEn;
+                    bool m_ruleNameEnHasBeenSet;
+
+                    /**
+                     * <p>标签英文字段</p>
+                     */
+                    std::vector<std::string> m_labelEn;
+                    bool m_labelEnHasBeenSet;
+
+                    /**
+                     * <p>描述英文字段</p>
+                     */
+                    std::string m_descriptionEn;
+                    bool m_descriptionEnHasBeenSet;
 
                 };
             }

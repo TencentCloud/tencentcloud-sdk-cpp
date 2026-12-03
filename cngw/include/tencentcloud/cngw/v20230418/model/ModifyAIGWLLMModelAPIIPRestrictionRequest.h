@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ModelAPIIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否启用 IP 黑白名单</p>
-                     * @return Enable <p>是否启用 IP 黑白名单</p>
+                     * 获取<p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
+                     * @return Enable <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
                      * 
                      */
                     bool GetEnable() const;
 
                     /**
-                     * 设置<p>是否启用 IP 黑白名单</p>
-                     * @param _enable <p>是否启用 IP 黑白名单</p>
+                     * 设置<p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
+                     * @param _enable <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
                      * 
                      */
                     void SetEnable(const bool& _enable);
@@ -162,7 +162,7 @@ namespace TencentCloud
                     bool m_modelAPIIdHasBeenSet;
 
                     /**
-                     * <p>是否启用 IP 黑白名单</p>
+                     * <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
                      */
                     bool m_enable;
                     bool m_enableHasBeenSet;

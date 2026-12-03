@@ -44,14 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
-                     * @return LicensePayMode license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
+                     * 获取<p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
+                     * @return LicensePayMode <p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
                      * 
                      */
                     int64_t GetLicensePayMode() const;
@@ -64,8 +58,8 @@ namespace TencentCloud
                     bool LicensePayModeHasBeenSet() const;
 
                     /**
-                     * 获取付费方 0：客户付费 1：厂商付费
-                     * @return Payer 付费方 0：客户付费 1：厂商付费
+                     * 获取<p>付费方 0：客户付费 1：厂商付费</p>
+                     * @return Payer <p>付费方 0：客户付费 1：厂商付费</p>
                      * 
                      */
                     int64_t GetPayer() const;
@@ -78,8 +72,8 @@ namespace TencentCloud
                     bool PayerHasBeenSet() const;
 
                     /**
-                     * 获取硬件序列号
-                     * @return SN 硬件序列号
+                     * 获取<p>硬件序列号</p>
+                     * @return SN <p>硬件序列号</p>
                      * 
                      */
                     std::string GetSN() const;
@@ -92,8 +86,8 @@ namespace TencentCloud
                     bool SNHasBeenSet() const;
 
                     /**
-                     * 获取厂商名称
-                     * @return Vendor 厂商名称
+                     * 获取<p>厂商名称</p>
+                     * @return Vendor <p>厂商名称</p>
                      * 
                      */
                     std::string GetVendor() const;
@@ -108,28 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
+                     * <p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
                      */
                     int64_t m_licensePayMode;
                     bool m_licensePayModeHasBeenSet;
 
                     /**
-                     * 付费方 0：客户付费 1：厂商付费
+                     * <p>付费方 0：客户付费 1：厂商付费</p>
                      */
                     int64_t m_payer;
                     bool m_payerHasBeenSet;
 
                     /**
-                     * 硬件序列号
+                     * <p>硬件序列号</p>
                      */
                     std::string m_sN;
                     bool m_sNHasBeenSet;
 
                     /**
-                     * 厂商名称
+                     * <p>厂商名称</p>
                      */
                     std::string m_vendor;
                     bool m_vendorHasBeenSet;

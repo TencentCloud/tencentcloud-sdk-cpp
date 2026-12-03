@@ -717,6 +717,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeRealViewSchemaPageResponse.h
   include/tencentcloud/wedata/v20210820/model/ColumnLineageInfo.h
   include/tencentcloud/wedata/v20210820/model/TriggerManualTasksRequest.h
+  include/tencentcloud/wedata/v20210820/model/TableMetaNoColumn.h
   include/tencentcloud/wedata/v20210820/model/TaskLineageInfoPair.h
   include/tencentcloud/wedata/v20210820/model/BindProjectExecutorResourceRequest.h
   include/tencentcloud/wedata/v20210820/model/JudgeResourceFileResponse.h
@@ -951,6 +952,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeRuleExecLogResponse.h
   include/tencentcloud/wedata/v20210820/model/ParamInfo.h
   include/tencentcloud/wedata/v20210820/model/DescribeDsFolderTreeRequest.h
+  include/tencentcloud/wedata/v20210820/model/OperationOpsDto.h
   include/tencentcloud/wedata/v20210820/model/TableMetaProperty.h
   include/tencentcloud/wedata/v20210820/model/BatchDeleteIntegrationTasksRequest.h
   include/tencentcloud/wedata/v20210820/model/KillOpsMakePlanInstancesResponse.h
@@ -1105,7 +1107,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/SubmitWorkflow.h
   include/tencentcloud/wedata/v20210820/model/TableLineage.h
   include/tencentcloud/wedata/v20210820/model/BatchResumeIntegrationTasksRequest.h
-  include/tencentcloud/wedata/v20210820/model/OperationOpsDto.h
+  include/tencentcloud/wedata/v20210820/model/DescribeTableMetasWithoutColumnResponse.h
   include/tencentcloud/wedata/v20210820/model/DeleteTaskAlarmRegularResponse.h
   include/tencentcloud/wedata/v20210820/model/DeleteWorkflowByIdRequest.h
   include/tencentcloud/wedata/v20210820/model/ProjectBaseInfoOpsRequest.h
@@ -1211,6 +1213,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeRoleListRequest.h
   include/tencentcloud/wedata/v20210820/model/ExecutorResourcePackageInfo.h
   include/tencentcloud/wedata/v20210820/model/ModifyTaskAlarmRegularResponse.h
+  include/tencentcloud/wedata/v20210820/model/DescribeTableMetasWithoutColumnRequest.h
   include/tencentcloud/wedata/v20210820/model/InstanceSearchCondition.h
   include/tencentcloud/wedata/v20210820/model/CreateRuleResponse.h
   include/tencentcloud/wedata/v20210820/model/ModifyTaskLinksResponse.h
@@ -2383,6 +2386,7 @@ set(wedata_src
   src/v20210820/model/DescribeRealViewSchemaPageResponse.cpp
   src/v20210820/model/ColumnLineageInfo.cpp
   src/v20210820/model/TriggerManualTasksRequest.cpp
+  src/v20210820/model/TableMetaNoColumn.cpp
   src/v20210820/model/TaskLineageInfoPair.cpp
   src/v20210820/model/BindProjectExecutorResourceRequest.cpp
   src/v20210820/model/JudgeResourceFileResponse.cpp
@@ -2617,6 +2621,7 @@ set(wedata_src
   src/v20210820/model/DescribeRuleExecLogResponse.cpp
   src/v20210820/model/ParamInfo.cpp
   src/v20210820/model/DescribeDsFolderTreeRequest.cpp
+  src/v20210820/model/OperationOpsDto.cpp
   src/v20210820/model/TableMetaProperty.cpp
   src/v20210820/model/BatchDeleteIntegrationTasksRequest.cpp
   src/v20210820/model/KillOpsMakePlanInstancesResponse.cpp
@@ -2771,7 +2776,7 @@ set(wedata_src
   src/v20210820/model/SubmitWorkflow.cpp
   src/v20210820/model/TableLineage.cpp
   src/v20210820/model/BatchResumeIntegrationTasksRequest.cpp
-  src/v20210820/model/OperationOpsDto.cpp
+  src/v20210820/model/DescribeTableMetasWithoutColumnResponse.cpp
   src/v20210820/model/DeleteTaskAlarmRegularResponse.cpp
   src/v20210820/model/DeleteWorkflowByIdRequest.cpp
   src/v20210820/model/ProjectBaseInfoOpsRequest.cpp
@@ -2877,6 +2882,7 @@ set(wedata_src
   src/v20210820/model/DescribeRoleListRequest.cpp
   src/v20210820/model/ExecutorResourcePackageInfo.cpp
   src/v20210820/model/ModifyTaskAlarmRegularResponse.cpp
+  src/v20210820/model/DescribeTableMetasWithoutColumnRequest.cpp
   src/v20210820/model/InstanceSearchCondition.cpp
   src/v20210820/model/CreateRuleResponse.cpp
   src/v20210820/model/ModifyTaskLinksResponse.cpp

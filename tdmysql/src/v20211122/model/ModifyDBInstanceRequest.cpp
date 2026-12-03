@@ -34,7 +34,8 @@ ModifyDBInstanceRequest::ModifyDBInstanceRequest() :
     m_zonesHasBeenSet(false),
     m_aZModeHasBeenSet(false),
     m_primaryAZHasBeenSet(false),
-    m_fullReplicationsHasBeenSet(false)
+    m_fullReplicationsHasBeenSet(false),
+    m_waitSwitchHasBeenSet(false)
 {
 }
 
@@ -144,6 +145,14 @@ string ModifyDBInstanceRequest::ToJsonString() const
         string key = "FullReplications";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_fullReplications, allocator);
+    }
+
+    if (m_waitSwitchHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WaitSwitch";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_waitSwitch, allocator);
     }
 
 
@@ -344,6 +353,22 @@ void ModifyDBInstanceRequest::SetFullReplications(const int64_t& _fullReplicatio
 bool ModifyDBInstanceRequest::FullReplicationsHasBeenSet() const
 {
     return m_fullReplicationsHasBeenSet;
+}
+
+int64_t ModifyDBInstanceRequest::GetWaitSwitch() const
+{
+    return m_waitSwitch;
+}
+
+void ModifyDBInstanceRequest::SetWaitSwitch(const int64_t& _waitSwitch)
+{
+    m_waitSwitch = _waitSwitch;
+    m_waitSwitchHasBeenSet = true;
+}
+
+bool ModifyDBInstanceRequest::WaitSwitchHasBeenSet() const
+{
+    return m_waitSwitchHasBeenSet;
 }
 
 

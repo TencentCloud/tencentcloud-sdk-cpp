@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取文件下载链接
-                     * @return FilePath 文件下载链接
+                     * 获取<p>文件下载链接</p>
+                     * @return FilePath <p>文件下载链接</p>
                      * 
                      */
                     std::string GetFilePath() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 文件下载链接
+                     * <p>文件下载链接</p>
                      */
                     std::string m_filePath;
                     bool m_filePathHasBeenSet;

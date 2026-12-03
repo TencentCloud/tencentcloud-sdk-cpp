@@ -29,6 +29,8 @@ CreateJobRequest::CreateJobRequest() :
     m_minorTypeHasBeenSet(false),
     m_flowIdHasBeenSet(false),
     m_executionIdHasBeenSet(false),
+    m_jobSourceHasBeenSet(false),
+    m_sourceExtraHasBeenSet(false),
     m_runModeHasBeenSet(false),
     m_warehouseIdHasBeenSet(false),
     m_runtimeCodeHasBeenSet(false),
@@ -96,6 +98,22 @@ string CreateJobRequest::ToJsonString() const
         string key = "ExecutionId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_executionId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_jobSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_jobSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sourceExtraHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SourceExtra";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_sourceExtra.c_str(), allocator).Move(), allocator);
     }
 
     if (m_runModeHasBeenSet)
@@ -298,6 +316,38 @@ void CreateJobRequest::SetExecutionId(const string& _executionId)
 bool CreateJobRequest::ExecutionIdHasBeenSet() const
 {
     return m_executionIdHasBeenSet;
+}
+
+string CreateJobRequest::GetJobSource() const
+{
+    return m_jobSource;
+}
+
+void CreateJobRequest::SetJobSource(const string& _jobSource)
+{
+    m_jobSource = _jobSource;
+    m_jobSourceHasBeenSet = true;
+}
+
+bool CreateJobRequest::JobSourceHasBeenSet() const
+{
+    return m_jobSourceHasBeenSet;
+}
+
+string CreateJobRequest::GetSourceExtra() const
+{
+    return m_sourceExtra;
+}
+
+void CreateJobRequest::SetSourceExtra(const string& _sourceExtra)
+{
+    m_sourceExtra = _sourceExtra;
+    m_sourceExtraHasBeenSet = true;
+}
+
+bool CreateJobRequest::SourceExtraHasBeenSet() const
+{
+    return m_sourceExtraHasBeenSet;
 }
 
 string CreateJobRequest::GetRunMode() const

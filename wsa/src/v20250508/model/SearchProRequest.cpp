@@ -30,7 +30,8 @@ SearchProRequest::SearchProRequest() :
     m_industryHasBeenSet(false),
     m_switchHasBeenSet(false),
     m_freshnessHasBeenSet(false),
-    m_deeplinksHasBeenSet(false)
+    m_deeplinksHasBeenSet(false),
+    m_needContentHasBeenSet(false)
 {
 }
 
@@ -103,6 +104,14 @@ string SearchProRequest::ToJsonString() const
         string key = "Deeplinks";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_deeplinks, allocator);
+    }
+
+    if (m_needContentHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NeedContent";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_needContent, allocator);
     }
 
 
@@ -239,6 +248,22 @@ void SearchProRequest::SetDeeplinks(const bool& _deeplinks)
 bool SearchProRequest::DeeplinksHasBeenSet() const
 {
     return m_deeplinksHasBeenSet;
+}
+
+bool SearchProRequest::GetNeedContent() const
+{
+    return m_needContent;
+}
+
+void SearchProRequest::SetNeedContent(const bool& _needContent)
+{
+    m_needContent = _needContent;
+    m_needContentHasBeenSet = true;
+}
+
+bool SearchProRequest::NeedContentHasBeenSet() const
+{
+    return m_needContentHasBeenSet;
 }
 
 

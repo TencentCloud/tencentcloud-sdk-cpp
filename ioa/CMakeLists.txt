@@ -92,6 +92,7 @@ set(ioa_public_header_model
   include/tencentcloud/ioa/v20220601/model/ModifyBusinessResourceResponse.h
   include/tencentcloud/ioa/v20220601/model/CreateBusinessResourceRequest.h
   include/tencentcloud/ioa/v20220601/model/DescribeDeviceInfoRequest.h
+  include/tencentcloud/ioa/v20220601/model/DeleteBusinessResourceResponse.h
   include/tencentcloud/ioa/v20220601/model/ExportSoftwareInformationListResponse.h
   include/tencentcloud/ioa/v20220601/model/CreateBusinessResourceData.h
   include/tencentcloud/ioa/v20220601/model/DescribePublicEncryptKeyResponse.h
@@ -182,6 +183,7 @@ set(ioa_public_header_model
   include/tencentcloud/ioa/v20220601/model/DeleteDeliveryServerResponse.h
   include/tencentcloud/ioa/v20220601/model/DescribeDirectAccountGroupResourcesResponse.h
   include/tencentcloud/ioa/v20220601/model/SimpleRule.h
+  include/tencentcloud/ioa/v20220601/model/DeleteBusinessResourceRequest.h
   include/tencentcloud/ioa/v20220601/model/DescribeDLPFileDetectTaskResultRequest.h
   include/tencentcloud/ioa/v20220601/model/DescribeDeviceDetailListRequest.h
   include/tencentcloud/ioa/v20220601/model/DeviceServiceInfo.h
@@ -308,6 +310,7 @@ set(ioa_src
   src/v20220601/model/ModifyBusinessResourceResponse.cpp
   src/v20220601/model/CreateBusinessResourceRequest.cpp
   src/v20220601/model/DescribeDeviceInfoRequest.cpp
+  src/v20220601/model/DeleteBusinessResourceResponse.cpp
   src/v20220601/model/ExportSoftwareInformationListResponse.cpp
   src/v20220601/model/CreateBusinessResourceData.cpp
   src/v20220601/model/DescribePublicEncryptKeyResponse.cpp
@@ -398,6 +401,7 @@ set(ioa_src
   src/v20220601/model/DeleteDeliveryServerResponse.cpp
   src/v20220601/model/DescribeDirectAccountGroupResourcesResponse.cpp
   src/v20220601/model/SimpleRule.cpp
+  src/v20220601/model/DeleteBusinessResourceRequest.cpp
   src/v20220601/model/DescribeDLPFileDetectTaskResultRequest.cpp
   src/v20220601/model/DescribeDeviceDetailListRequest.cpp
   src/v20220601/model/DeviceServiceInfo.cpp

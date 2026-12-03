@@ -28,7 +28,8 @@ ExpandInstanceRequest::ExpandInstanceRequest() :
     m_zonesHasBeenSet(false),
     m_aZModeHasBeenSet(false),
     m_primaryAZHasBeenSet(false),
-    m_fullReplicationsHasBeenSet(false)
+    m_fullReplicationsHasBeenSet(false),
+    m_waitSwitchHasBeenSet(false)
 {
 }
 
@@ -90,6 +91,14 @@ string ExpandInstanceRequest::ToJsonString() const
         string key = "FullReplications";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_fullReplications, allocator);
+    }
+
+    if (m_waitSwitchHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WaitSwitch";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_waitSwitch, allocator);
     }
 
 
@@ -194,6 +203,22 @@ void ExpandInstanceRequest::SetFullReplications(const int64_t& _fullReplications
 bool ExpandInstanceRequest::FullReplicationsHasBeenSet() const
 {
     return m_fullReplicationsHasBeenSet;
+}
+
+int64_t ExpandInstanceRequest::GetWaitSwitch() const
+{
+    return m_waitSwitch;
+}
+
+void ExpandInstanceRequest::SetWaitSwitch(const int64_t& _waitSwitch)
+{
+    m_waitSwitch = _waitSwitch;
+    m_waitSwitchHasBeenSet = true;
+}
+
+bool ExpandInstanceRequest::WaitSwitchHasBeenSet() const
+{
+    return m_waitSwitchHasBeenSet;
 }
 
 

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取经过加密算法加密后的base64格式密钥
-                     * @return DataKey 经过加密算法加密后的base64格式密钥
+                     * 获取<p>经过加密算法加密后的base64格式密钥</p>
+                     * @return DataKey <p>经过加密算法加密后的base64格式密钥</p>
                      * 
                      */
                     std::string GetDataKey() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DataKeyHasBeenSet() const;
 
                     /**
-                     * 获取设备ID
-                     * @return DeviceId 设备ID
+                     * 获取<p>设备ID</p>
+                     * @return DeviceId <p>设备ID</p>
                      * 
                      */
                     std::string GetDeviceId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool DeviceIdHasBeenSet() const;
 
                     /**
-                     * 获取签名字符串
-                     * @return Signature 签名字符串
+                     * 获取<p>签名字符串</p>
+                     * @return Signature <p>签名字符串</p>
                      * 
                      */
                     std::string GetSignature() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 经过加密算法加密后的base64格式密钥
+                     * <p>经过加密算法加密后的base64格式密钥</p>
                      */
                     std::string m_dataKey;
                     bool m_dataKeyHasBeenSet;
 
                     /**
-                     * 设备ID
+                     * <p>设备ID</p>
                      */
                     std::string m_deviceId;
                     bool m_deviceIdHasBeenSet;
 
                     /**
-                     * 签名字符串
+                     * <p>签名字符串</p>
                      */
                     std::string m_signature;
                     bool m_signatureHasBeenSet;

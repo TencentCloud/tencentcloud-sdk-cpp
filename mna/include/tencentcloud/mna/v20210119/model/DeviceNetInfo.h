@@ -47,27 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取网络类型：
-0:数据
-1:Wi-Fi
-2:有线
-                     * @return Type 网络类型：
-0:数据
-1:Wi-Fi
-2:有线
+                     * 获取<p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
+                     * @return Type <p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
                      * 
                      */
                     int64_t GetType() const;
 
                     /**
-                     * 设置网络类型：
-0:数据
-1:Wi-Fi
-2:有线
-                     * @param _type 网络类型：
-0:数据
-1:Wi-Fi
-2:有线
+                     * 设置<p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
+                     * @param _type <p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
                      * 
                      */
                     void SetType(const int64_t& _type);
@@ -80,15 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取启用/禁用
-                     * @return DataEnable 启用/禁用
+                     * 获取<p>启用/禁用</p>
+                     * @return DataEnable <p>启用/禁用</p>
                      * 
                      */
                     bool GetDataEnable() const;
 
                     /**
-                     * 设置启用/禁用
-                     * @param _dataEnable 启用/禁用
+                     * 设置<p>启用/禁用</p>
+                     * @param _dataEnable <p>启用/禁用</p>
                      * 
                      */
                     void SetDataEnable(const bool& _dataEnable);
@@ -101,15 +89,15 @@ namespace TencentCloud
                     bool DataEnableHasBeenSet() const;
 
                     /**
-                     * 获取上行限速
-                     * @return UploadLimit 上行限速
+                     * 获取<p>上行限速，单位bps</p>
+                     * @return UploadLimit <p>上行限速，单位bps</p>
                      * 
                      */
                     std::string GetUploadLimit() const;
 
                     /**
-                     * 设置上行限速
-                     * @param _uploadLimit 上行限速
+                     * 设置<p>上行限速，单位bps</p>
+                     * @param _uploadLimit <p>上行限速，单位bps</p>
                      * 
                      */
                     void SetUploadLimit(const std::string& _uploadLimit);
@@ -122,15 +110,15 @@ namespace TencentCloud
                     bool UploadLimitHasBeenSet() const;
 
                     /**
-                     * 获取下行限速
-                     * @return DownloadLimit 下行限速
+                     * 获取<p>下行限速，单位bps</p>
+                     * @return DownloadLimit <p>下行限速，单位bps</p>
                      * 
                      */
                     std::string GetDownloadLimit() const;
 
                     /**
-                     * 设置下行限速
-                     * @param _downloadLimit 下行限速
+                     * 设置<p>下行限速，单位bps</p>
+                     * @param _downloadLimit <p>下行限速，单位bps</p>
                      * 
                      */
                     void SetDownloadLimit(const std::string& _downloadLimit);
@@ -143,15 +131,15 @@ namespace TencentCloud
                     bool DownloadLimitHasBeenSet() const;
 
                     /**
-                     * 获取接收实时速率
-                     * @return DataRx 接收实时速率
+                     * 获取<p>接收实时速率</p><p>单位：bps</p>
+                     * @return DataRx <p>接收实时速率</p><p>单位：bps</p>
                      * 
                      */
                     uint64_t GetDataRx() const;
 
                     /**
-                     * 设置接收实时速率
-                     * @param _dataRx 接收实时速率
+                     * 设置<p>接收实时速率</p><p>单位：bps</p>
+                     * @param _dataRx <p>接收实时速率</p><p>单位：bps</p>
                      * 
                      */
                     void SetDataRx(const uint64_t& _dataRx);
@@ -164,15 +152,15 @@ namespace TencentCloud
                     bool DataRxHasBeenSet() const;
 
                     /**
-                     * 获取发送实时速率
-                     * @return DataTx 发送实时速率
+                     * 获取<p>发送实时速率</p><p>单位：bps</p>
+                     * @return DataTx <p>发送实时速率</p><p>单位：bps</p>
                      * 
                      */
                     uint64_t GetDataTx() const;
 
                     /**
-                     * 设置发送实时速率
-                     * @param _dataTx 发送实时速率
+                     * 设置<p>发送实时速率</p><p>单位：bps</p>
+                     * @param _dataTx <p>发送实时速率</p><p>单位：bps</p>
                      * 
                      */
                     void SetDataTx(const uint64_t& _dataTx);
@@ -185,27 +173,15 @@ namespace TencentCloud
                     bool DataTxHasBeenSet() const;
 
                     /**
-                     * 获取运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
-                     * @return Vendor 运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
+                     * 获取<p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
+                     * @return Vendor <p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
                      * 
                      */
                     int64_t GetVendor() const;
 
                     /**
-                     * 设置运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
-                     * @param _vendor 运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
+                     * 设置<p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
+                     * @param _vendor <p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
                      * 
                      */
                     void SetVendor(const int64_t& _vendor);
@@ -218,27 +194,15 @@ namespace TencentCloud
                     bool VendorHasBeenSet() const;
 
                     /**
-                     * 获取连接状态：
-0:无连接
-1:连接中
-2:已连接
-                     * @return State 连接状态：
-0:无连接
-1:连接中
-2:已连接
+                     * 获取<p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
+                     * @return State <p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
                      * 
                      */
                     int64_t GetState() const;
 
                     /**
-                     * 设置连接状态：
-0:无连接
-1:连接中
-2:已连接
-                     * @param _state 连接状态：
-0:无连接
-1:连接中
-2:已连接
+                     * 设置<p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
+                     * @param _state <p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
                      * 
                      */
                     void SetState(const int64_t& _state);
@@ -251,15 +215,15 @@ namespace TencentCloud
                     bool StateHasBeenSet() const;
 
                     /**
-                     * 获取公网IP
-                     * @return PublicIp 公网IP
+                     * 获取<p>公网IP</p>
+                     * @return PublicIp <p>公网IP</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置公网IP
-                     * @param _publicIp 公网IP
+                     * 设置<p>公网IP</p>
+                     * @param _publicIp <p>公网IP</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -272,15 +236,15 @@ namespace TencentCloud
                     bool PublicIpHasBeenSet() const;
 
                     /**
-                     * 获取信号强度/单位：dbm
-                     * @return SignalStrength 信号强度/单位：dbm
+                     * 获取<p>信号强度/单位：dbm</p>
+                     * @return SignalStrength <p>信号强度/单位：dbm</p>
                      * 
                      */
                     int64_t GetSignalStrength() const;
 
                     /**
-                     * 设置信号强度/单位：dbm
-                     * @param _signalStrength 信号强度/单位：dbm
+                     * 设置<p>信号强度/单位：dbm</p>
+                     * @param _signalStrength <p>信号强度/单位：dbm</p>
                      * 
                      */
                     void SetSignalStrength(const int64_t& _signalStrength);
@@ -293,35 +257,15 @@ namespace TencentCloud
                     bool SignalStrengthHasBeenSet() const;
 
                     /**
-                     * 获取数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
-                     * @return Rat 数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
+                     * 获取<p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
+                     * @return Rat <p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
                      * 
                      */
                     int64_t GetRat() const;
 
                     /**
-                     * 设置数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
-                     * @param _rat 数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
+                     * 设置<p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
+                     * @param _rat <p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
                      * 
                      */
                     void SetRat(const int64_t& _rat);
@@ -334,15 +278,15 @@ namespace TencentCloud
                     bool RatHasBeenSet() const;
 
                     /**
-                     * 获取网卡名
-                     * @return NetInfoName 网卡名
+                     * 获取<p>网卡名</p>
+                     * @return NetInfoName <p>网卡名</p>
                      * 
                      */
                     std::string GetNetInfoName() const;
 
                     /**
-                     * 设置网卡名
-                     * @param _netInfoName 网卡名
+                     * 设置<p>网卡名</p>
+                     * @param _netInfoName <p>网卡名</p>
                      * 
                      */
                     void SetNetInfoName(const std::string& _netInfoName);
@@ -355,15 +299,15 @@ namespace TencentCloud
                     bool NetInfoNameHasBeenSet() const;
 
                     /**
-                     * 获取下行实时速率（浮点数类型代替上一版本DataRx的整型）
-                     * @return DownRate 下行实时速率（浮点数类型代替上一版本DataRx的整型）
+                     * 获取<p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
+                     * @return DownRate <p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
                      * 
                      */
                     double GetDownRate() const;
 
                     /**
-                     * 设置下行实时速率（浮点数类型代替上一版本DataRx的整型）
-                     * @param _downRate 下行实时速率（浮点数类型代替上一版本DataRx的整型）
+                     * 设置<p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
+                     * @param _downRate <p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
                      * 
                      */
                     void SetDownRate(const double& _downRate);
@@ -376,15 +320,15 @@ namespace TencentCloud
                     bool DownRateHasBeenSet() const;
 
                     /**
-                     * 获取上行实时速率（浮点数类型代替上一版本TxRate的整型）
-                     * @return UpRate 上行实时速率（浮点数类型代替上一版本TxRate的整型）
+                     * 获取<p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
+                     * @return UpRate <p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
                      * 
                      */
                     double GetUpRate() const;
 
                     /**
-                     * 设置上行实时速率（浮点数类型代替上一版本TxRate的整型）
-                     * @param _upRate 上行实时速率（浮点数类型代替上一版本TxRate的整型）
+                     * 设置<p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
+                     * @param _upRate <p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
                      * 
                      */
                     void SetUpRate(const double& _upRate);
@@ -399,99 +343,85 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 网络类型：
-0:数据
-1:Wi-Fi
-2:有线
+                     * <p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
                      */
                     int64_t m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 启用/禁用
+                     * <p>启用/禁用</p>
                      */
                     bool m_dataEnable;
                     bool m_dataEnableHasBeenSet;
 
                     /**
-                     * 上行限速
+                     * <p>上行限速，单位bps</p>
                      */
                     std::string m_uploadLimit;
                     bool m_uploadLimitHasBeenSet;
 
                     /**
-                     * 下行限速
+                     * <p>下行限速，单位bps</p>
                      */
                     std::string m_downloadLimit;
                     bool m_downloadLimitHasBeenSet;
 
                     /**
-                     * 接收实时速率
+                     * <p>接收实时速率</p><p>单位：bps</p>
                      */
                     uint64_t m_dataRx;
                     bool m_dataRxHasBeenSet;
 
                     /**
-                     * 发送实时速率
+                     * <p>发送实时速率</p><p>单位：bps</p>
                      */
                     uint64_t m_dataTx;
                     bool m_dataTxHasBeenSet;
 
                     /**
-                     * 运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
+                     * <p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
                      */
                     int64_t m_vendor;
                     bool m_vendorHasBeenSet;
 
                     /**
-                     * 连接状态：
-0:无连接
-1:连接中
-2:已连接
+                     * <p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
                      */
                     int64_t m_state;
                     bool m_stateHasBeenSet;
 
                     /**
-                     * 公网IP
+                     * <p>公网IP</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
 
                     /**
-                     * 信号强度/单位：dbm
+                     * <p>信号强度/单位：dbm</p>
                      */
                     int64_t m_signalStrength;
                     bool m_signalStrengthHasBeenSet;
 
                     /**
-                     * 数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
+                     * <p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
                      */
                     int64_t m_rat;
                     bool m_ratHasBeenSet;
 
                     /**
-                     * 网卡名
+                     * <p>网卡名</p>
                      */
                     std::string m_netInfoName;
                     bool m_netInfoNameHasBeenSet;
 
                     /**
-                     * 下行实时速率（浮点数类型代替上一版本DataRx的整型）
+                     * <p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
                      */
                     double m_downRate;
                     bool m_downRateHasBeenSet;
 
                     /**
-                     * 上行实时速率（浮点数类型代替上一版本TxRate的整型）
+                     * <p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
                      */
                     double m_upRate;
                     bool m_upRateHasBeenSet;

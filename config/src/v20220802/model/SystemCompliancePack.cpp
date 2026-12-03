@@ -25,7 +25,9 @@ SystemCompliancePack::SystemCompliancePack() :
     m_compliancePackNameHasBeenSet(false),
     m_descriptionHasBeenSet(false),
     m_riskLevelHasBeenSet(false),
-    m_configRulesHasBeenSet(false)
+    m_configRulesHasBeenSet(false),
+    m_compliancePackNameEnHasBeenSet(false),
+    m_descriptionEnHasBeenSet(false)
 {
 }
 
@@ -94,6 +96,26 @@ CoreInternalOutcome SystemCompliancePack::Deserialize(const rapidjson::Value &va
         m_configRulesHasBeenSet = true;
     }
 
+    if (value.HasMember("CompliancePackNameEn") && !value["CompliancePackNameEn"].IsNull())
+    {
+        if (!value["CompliancePackNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SystemCompliancePack.CompliancePackNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_compliancePackNameEn = string(value["CompliancePackNameEn"].GetString());
+        m_compliancePackNameEnHasBeenSet = true;
+    }
+
+    if (value.HasMember("DescriptionEn") && !value["DescriptionEn"].IsNull())
+    {
+        if (!value["DescriptionEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SystemCompliancePack.DescriptionEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_descriptionEn = string(value["DescriptionEn"].GetString());
+        m_descriptionEnHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -146,6 +168,22 @@ void SystemCompliancePack::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_compliancePackNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CompliancePackNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_compliancePackNameEn.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_descriptionEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DescriptionEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_descriptionEn.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -229,5 +267,37 @@ void SystemCompliancePack::SetConfigRules(const vector<CompliancePackRuleForMana
 bool SystemCompliancePack::ConfigRulesHasBeenSet() const
 {
     return m_configRulesHasBeenSet;
+}
+
+string SystemCompliancePack::GetCompliancePackNameEn() const
+{
+    return m_compliancePackNameEn;
+}
+
+void SystemCompliancePack::SetCompliancePackNameEn(const string& _compliancePackNameEn)
+{
+    m_compliancePackNameEn = _compliancePackNameEn;
+    m_compliancePackNameEnHasBeenSet = true;
+}
+
+bool SystemCompliancePack::CompliancePackNameEnHasBeenSet() const
+{
+    return m_compliancePackNameEnHasBeenSet;
+}
+
+string SystemCompliancePack::GetDescriptionEn() const
+{
+    return m_descriptionEn;
+}
+
+void SystemCompliancePack::SetDescriptionEn(const string& _descriptionEn)
+{
+    m_descriptionEn = _descriptionEn;
+    m_descriptionEnHasBeenSet = true;
+}
+
+bool SystemCompliancePack::DescriptionEnHasBeenSet() const
+{
+    return m_descriptionEnHasBeenSet;
 }
 

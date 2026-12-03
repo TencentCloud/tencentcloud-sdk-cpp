@@ -399,6 +399,8 @@
 #include <tencentcloud/wedata/v20210820/model/DescribeTableMetaResponse.h>
 #include <tencentcloud/wedata/v20210820/model/DescribeTableMetasRequest.h>
 #include <tencentcloud/wedata/v20210820/model/DescribeTableMetasResponse.h>
+#include <tencentcloud/wedata/v20210820/model/DescribeTableMetasWithoutColumnRequest.h>
+#include <tencentcloud/wedata/v20210820/model/DescribeTableMetasWithoutColumnResponse.h>
 #include <tencentcloud/wedata/v20210820/model/DescribeTablePartitionsRequest.h>
 #include <tencentcloud/wedata/v20210820/model/DescribeTablePartitionsResponse.h>
 #include <tencentcloud/wedata/v20210820/model/DescribeTableQualityDetailsRequest.h>
@@ -1219,6 +1221,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeTableMetasResponse> DescribeTableMetasOutcome;
                 typedef std::future<DescribeTableMetasOutcome> DescribeTableMetasOutcomeCallable;
                 typedef std::function<void(const WedataClient*, const Model::DescribeTableMetasRequest&, DescribeTableMetasOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTableMetasAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTableMetasWithoutColumnResponse> DescribeTableMetasWithoutColumnOutcome;
+                typedef std::future<DescribeTableMetasWithoutColumnOutcome> DescribeTableMetasWithoutColumnOutcomeCallable;
+                typedef std::function<void(const WedataClient*, const Model::DescribeTableMetasWithoutColumnRequest&, DescribeTableMetasWithoutColumnOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTableMetasWithoutColumnAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeTablePartitionsResponse> DescribeTablePartitionsOutcome;
                 typedef std::future<DescribeTablePartitionsOutcome> DescribeTablePartitionsOutcomeCallable;
                 typedef std::function<void(const WedataClient*, const Model::DescribeTablePartitionsRequest&, DescribeTablePartitionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTablePartitionsAsyncHandler;
@@ -3279,6 +3284,15 @@ namespace TencentCloud
                 DescribeTableMetasOutcome DescribeTableMetas(const Model::DescribeTableMetasRequest &request);
                 void DescribeTableMetasAsync(const Model::DescribeTableMetasRequest& request, const DescribeTableMetasAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeTableMetasOutcomeCallable DescribeTableMetasCallable(const Model::DescribeTableMetasRequest& request);
+
+                /**
+                 *获取不带字段信息的表元数据list
+                 * @param req DescribeTableMetasWithoutColumnRequest
+                 * @return DescribeTableMetasWithoutColumnOutcome
+                 */
+                DescribeTableMetasWithoutColumnOutcome DescribeTableMetasWithoutColumn(const Model::DescribeTableMetasWithoutColumnRequest &request);
+                void DescribeTableMetasWithoutColumnAsync(const Model::DescribeTableMetasWithoutColumnRequest& request, const DescribeTableMetasWithoutColumnAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTableMetasWithoutColumnOutcomeCallable DescribeTableMetasWithoutColumnCallable(const Model::DescribeTableMetasWithoutColumnRequest& request);
 
                 /**
                  *查询表的分区详情信息

@@ -294,6 +294,27 @@ namespace TencentCloud
                      */
                     bool FullReplicationsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+                     * @return WaitSwitch <p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+                     * 
+                     */
+                    int64_t GetWaitSwitch() const;
+
+                    /**
+                     * 设置<p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+                     * @param _waitSwitch <p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+                     * 
+                     */
+                    void SetWaitSwitch(const int64_t& _waitSwitch);
+
+                    /**
+                     * 判断参数 WaitSwitch 是否已赋值
+                     * @return WaitSwitch 是否已赋值
+                     * 
+                     */
+                    bool WaitSwitchHasBeenSet() const;
+
                 private:
 
                     /**
@@ -367,6 +388,12 @@ namespace TencentCloud
                      */
                     int64_t m_fullReplications;
                     bool m_fullReplicationsHasBeenSet;
+
+                    /**
+                     * <p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+                     */
+                    int64_t m_waitSwitch;
+                    bool m_waitSwitchHasBeenSet;
 
                 };
             }

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取新建设备的名称
-                     * @return DeviceName 新建设备的名称
+                     * 获取<p>新建设备的名称</p>
+                     * @return DeviceName <p>新建设备的名称</p>
                      * 
                      */
                     std::string GetDeviceName() const;
 
                     /**
-                     * 设置新建设备的名称
-                     * @param _deviceName 新建设备的名称
+                     * 设置<p>新建设备的名称</p>
+                     * @param _deviceName <p>新建设备的名称</p>
                      * 
                      */
                     void SetDeviceName(const std::string& _deviceName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DeviceNameHasBeenSet() const;
 
                     /**
-                     * 获取新建设备的备注
-                     * @return Remark 新建设备的备注
+                     * 获取<p>新建设备的备注</p>
+                     * @return Remark <p>新建设备的备注</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置新建设备的备注
-                     * @param _remark 新建设备的备注
+                     * 设置<p>新建设备的备注</p>
+                     * @param _remark <p>新建设备的备注</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
-                     * @return DataKey 新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
+                     * 获取<p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
+                     * @return DataKey <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
                      * 
                      */
                     std::string GetDataKey() const;
 
                     /**
-                     * 设置新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
-                     * @param _dataKey 新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
+                     * 设置<p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
+                     * @param _dataKey <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
                      * 
                      */
                     void SetDataKey(const std::string& _dataKey);
@@ -106,23 +106,15 @@ namespace TencentCloud
                     bool DataKeyHasBeenSet() const;
 
                     /**
-                     * 获取是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
-                     * @return Encrypted 是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
+                     * 获取<p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
+                     * @return Encrypted <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
                      * 
                      */
                     bool GetEncrypted() const;
 
                     /**
-                     * 设置是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
-                     * @param _encrypted 是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
+                     * 设置<p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
+                     * @param _encrypted <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
                      * 
                      */
                     void SetEncrypted(const bool& _encrypted);
@@ -135,31 +127,15 @@ false：不设置预置密钥。
                     bool EncryptedHasBeenSet() const;
 
                     /**
-                     * 获取接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
-                     * @return AccessScope 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
+                     * 获取<p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
+                     * @return AccessScope <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
                      * 
                      */
                     int64_t GetAccessScope() const;
 
                     /**
-                     * 设置接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
-                     * @param _accessScope 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
+                     * 设置<p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
+                     * @param _accessScope <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
                      * 
                      */
                     void SetAccessScope(const int64_t& _accessScope);
@@ -172,27 +148,15 @@ false：不设置预置密钥。
                     bool AccessScopeHasBeenSet() const;
 
                     /**
-                     * 获取license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
-                     * @return LicensePayMode license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
+                     * 获取<p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
+                     * @return LicensePayMode <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
                      * 
                      */
                     int64_t GetLicensePayMode() const;
 
                     /**
-                     * 设置license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
-                     * @param _licensePayMode license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
+                     * 设置<p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
+                     * @param _licensePayMode <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
                      * 
                      */
                     void SetLicensePayMode(const int64_t& _licensePayMode);
@@ -205,15 +169,15 @@ false：不设置预置密钥。
                     bool LicensePayModeHasBeenSet() const;
 
                     /**
-                     * 获取设备分组名称，非必选，预留参数，需要分组时传入GroupId
-                     * @return GroupName 设备分组名称，非必选，预留参数，需要分组时传入GroupId
+                     * 获取<p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
+                     * @return GroupName <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
                      * 
                      */
                     std::string GetGroupName() const;
 
                     /**
-                     * 设置设备分组名称，非必选，预留参数，需要分组时传入GroupId
-                     * @param _groupName 设备分组名称，非必选，预留参数，需要分组时传入GroupId
+                     * 设置<p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
+                     * @param _groupName <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
                      * 
                      */
                     void SetGroupName(const std::string& _groupName);
@@ -226,15 +190,15 @@ false：不设置预置密钥。
                     bool GroupNameHasBeenSet() const;
 
                     /**
-                     * 获取设备分组ID，非必选，如果不填写则默认设备无分组
-                     * @return GroupId 设备分组ID，非必选，如果不填写则默认设备无分组
+                     * 获取<p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
+                     * @return GroupId <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置设备分组ID，非必选，如果不填写则默认设备无分组
-                     * @param _groupId 设备分组ID，非必选，如果不填写则默认设备无分组
+                     * 设置<p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
+                     * @param _groupId <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -247,15 +211,15 @@ false：不设置预置密钥。
                     bool GroupIdHasBeenSet() const;
 
                     /**
-                     * 获取设备无流量包处理方式，0: 按量付费，1: 截断加速
-                     * @return FlowTrunc 设备无流量包处理方式，0: 按量付费，1: 截断加速
+                     * 获取<p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
+                     * @return FlowTrunc <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
                      * 
                      */
                     int64_t GetFlowTrunc() const;
 
                     /**
-                     * 设置设备无流量包处理方式，0: 按量付费，1: 截断加速
-                     * @param _flowTrunc 设备无流量包处理方式，0: 按量付费，1: 截断加速
+                     * 设置<p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
+                     * @param _flowTrunc <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
                      * 
                      */
                     void SetFlowTrunc(const int64_t& _flowTrunc);
@@ -270,64 +234,55 @@ false：不设置预置密钥。
                 private:
 
                     /**
-                     * 新建设备的名称
+                     * <p>新建设备的名称</p>
                      */
                     std::string m_deviceName;
                     bool m_deviceNameHasBeenSet;
 
                     /**
-                     * 新建设备的备注
+                     * <p>新建设备的备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
+                     * <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
                      */
                     std::string m_dataKey;
                     bool m_dataKeyHasBeenSet;
 
                     /**
-                     * 是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
+                     * <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
                      */
                     bool m_encrypted;
                     bool m_encryptedHasBeenSet;
 
                     /**
-                     * 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
+                     * <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
                      */
                     int64_t m_accessScope;
                     bool m_accessScopeHasBeenSet;
 
                     /**
-                     * license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
+                     * <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
                      */
                     int64_t m_licensePayMode;
                     bool m_licensePayModeHasBeenSet;
 
                     /**
-                     * 设备分组名称，非必选，预留参数，需要分组时传入GroupId
+                     * <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
                      */
                     std::string m_groupName;
                     bool m_groupNameHasBeenSet;
 
                     /**
-                     * 设备分组ID，非必选，如果不填写则默认设备无分组
+                     * <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;
 
                     /**
-                     * 设备无流量包处理方式，0: 按量付费，1: 截断加速
+                     * <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
                      */
                     int64_t m_flowTrunc;
                     bool m_flowTruncHasBeenSet;

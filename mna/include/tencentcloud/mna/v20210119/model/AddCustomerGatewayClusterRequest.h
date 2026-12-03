@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool BigAreaHasBeenSet() const;
 
                     /**
-                     * 获取<p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
-                     * @return RegionId <p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+                     * 获取<p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
+                     * @return RegionId <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
                      * 
                      */
                     std::string GetRegionId() const;
 
                     /**
-                     * 设置<p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
-                     * @param _regionId <p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+                     * 设置<p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
+                     * @param _regionId <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
                      * 
                      */
                     void SetRegionId(const std::string& _regionId);
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_bigAreaHasBeenSet;
 
                     /**
-                     * <p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+                     * <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
                      */
                     std::string m_regionId;
                     bool m_regionIdHasBeenSet;

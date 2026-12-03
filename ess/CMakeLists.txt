@@ -233,6 +233,7 @@ set(ess_public_header_model
   include/tencentcloud/ess/v20201111/model/DescribeContractComparisonTaskRequest.h
   include/tencentcloud/ess/v20201111/model/DescribeFlowBriefsRequest.h
   include/tencentcloud/ess/v20201111/model/CreateInformationExtractionWebUrlResponse.h
+  include/tencentcloud/ess/v20201111/model/SchemeUrlSignConfig.h
   include/tencentcloud/ess/v20201111/model/CreateFlowGroupSignReviewRequest.h
   include/tencentcloud/ess/v20201111/model/Admin.h
   include/tencentcloud/ess/v20201111/model/Caller.h
@@ -703,6 +704,7 @@ set(ess_src
   src/v20201111/model/DescribeContractComparisonTaskRequest.cpp
   src/v20201111/model/DescribeFlowBriefsRequest.cpp
   src/v20201111/model/CreateInformationExtractionWebUrlResponse.cpp
+  src/v20201111/model/SchemeUrlSignConfig.cpp
   src/v20201111/model/CreateFlowGroupSignReviewRequest.cpp
   src/v20201111/model/Admin.cpp
   src/v20201111/model/Caller.cpp

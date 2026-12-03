@@ -28,7 +28,8 @@ UpgradeInstanceRequest::UpgradeInstanceRequest() :
     m_diskHasBeenSet(false),
     m_storageNodeCpuHasBeenSet(false),
     m_storageNodeMemHasBeenSet(false),
-    m_storageTypeHasBeenSet(false)
+    m_storageTypeHasBeenSet(false),
+    m_waitSwitchHasBeenSet(false)
 {
 }
 
@@ -85,6 +86,14 @@ string UpgradeInstanceRequest::ToJsonString() const
         string key = "StorageType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_storageType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_waitSwitchHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WaitSwitch";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_waitSwitch, allocator);
     }
 
 
@@ -189,6 +198,22 @@ void UpgradeInstanceRequest::SetStorageType(const string& _storageType)
 bool UpgradeInstanceRequest::StorageTypeHasBeenSet() const
 {
     return m_storageTypeHasBeenSet;
+}
+
+int64_t UpgradeInstanceRequest::GetWaitSwitch() const
+{
+    return m_waitSwitch;
+}
+
+void UpgradeInstanceRequest::SetWaitSwitch(const int64_t& _waitSwitch)
+{
+    m_waitSwitch = _waitSwitch;
+    m_waitSwitchHasBeenSet = true;
+}
+
+bool UpgradeInstanceRequest::WaitSwitchHasBeenSet() const
+{
+    return m_waitSwitchHasBeenSet;
 }
 
 

@@ -114,6 +114,34 @@ namespace TencentCloud
                      */
                     bool ConfigRulesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>合规包名称英文字段</p>
+                     * @return CompliancePackNameEn <p>合规包名称英文字段</p>
+                     * 
+                     */
+                    std::string GetCompliancePackNameEn() const;
+
+                    /**
+                     * 判断参数 CompliancePackNameEn 是否已赋值
+                     * @return CompliancePackNameEn 是否已赋值
+                     * 
+                     */
+                    bool CompliancePackNameEnHasBeenSet() const;
+
+                    /**
+                     * 获取<p>描述英文字段</p>
+                     * @return DescriptionEn <p>描述英文字段</p>
+                     * 
+                     */
+                    std::string GetDescriptionEn() const;
+
+                    /**
+                     * 判断参数 DescriptionEn 是否已赋值
+                     * @return DescriptionEn 是否已赋值
+                     * 
+                     */
+                    bool DescriptionEnHasBeenSet() const;
+
                 private:
 
                     /**
@@ -145,6 +173,18 @@ namespace TencentCloud
                      */
                     std::vector<CompliancePackRuleForManage> m_configRules;
                     bool m_configRulesHasBeenSet;
+
+                    /**
+                     * <p>合规包名称英文字段</p>
+                     */
+                    std::string m_compliancePackNameEn;
+                    bool m_compliancePackNameEnHasBeenSet;
+
+                    /**
+                     * <p>描述英文字段</p>
+                     */
+                    std::string m_descriptionEn;
+                    bool m_descriptionEnHasBeenSet;
 
                 };
             }

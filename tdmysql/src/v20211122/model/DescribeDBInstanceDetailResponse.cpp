@@ -87,7 +87,9 @@ DescribeDBInstanceDetailResponse::DescribeDBInstanceDetailResponse() :
     m_encryptionKmsRegionHasBeenSet(false),
     m_autoScaleConfigsHasBeenSet(false),
     m_sSLStatusHasBeenSet(false),
-    m_collationHasBeenSet(false)
+    m_collationHasBeenSet(false),
+    m_offlineTimeHasBeenSet(false),
+    m_instanceTotalDiskHasBeenSet(false)
 {
 }
 
@@ -839,6 +841,26 @@ CoreInternalOutcome DescribeDBInstanceDetailResponse::Deserialize(const string &
         m_collationHasBeenSet = true;
     }
 
+    if (rsp.HasMember("OfflineTime") && !rsp["OfflineTime"].IsNull())
+    {
+        if (!rsp["OfflineTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `OfflineTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_offlineTime = string(rsp["OfflineTime"].GetString());
+        m_offlineTimeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("InstanceTotalDisk") && !rsp["InstanceTotalDisk"].IsNull())
+    {
+        if (!rsp["InstanceTotalDisk"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceTotalDisk` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_instanceTotalDisk = rsp["InstanceTotalDisk"].GetInt64();
+        m_instanceTotalDiskHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1402,6 +1424,22 @@ string DescribeDBInstanceDetailResponse::ToJsonString() const
         string key = "Collation";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_collation.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_offlineTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OfflineTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_offlineTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_instanceTotalDiskHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceTotalDisk";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_instanceTotalDisk, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -2054,6 +2092,26 @@ string DescribeDBInstanceDetailResponse::GetCollation() const
 bool DescribeDBInstanceDetailResponse::CollationHasBeenSet() const
 {
     return m_collationHasBeenSet;
+}
+
+string DescribeDBInstanceDetailResponse::GetOfflineTime() const
+{
+    return m_offlineTime;
+}
+
+bool DescribeDBInstanceDetailResponse::OfflineTimeHasBeenSet() const
+{
+    return m_offlineTimeHasBeenSet;
+}
+
+int64_t DescribeDBInstanceDetailResponse::GetInstanceTotalDisk() const
+{
+    return m_instanceTotalDisk;
+}
+
+bool DescribeDBInstanceDetailResponse::InstanceTotalDiskHasBeenSet() const
+{
+    return m_instanceTotalDiskHasBeenSet;
 }
 
 

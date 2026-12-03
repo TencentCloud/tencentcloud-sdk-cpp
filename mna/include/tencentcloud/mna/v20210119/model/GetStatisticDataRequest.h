@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool DeviceListHasBeenSet() const;
 
                     /**
-                     * 获取<p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
-                     * @return GroupId <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+                     * 获取<p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
+                     * @return GroupId <p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置<p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
-                     * @param _groupId <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+                     * 设置<p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
+                     * @param _groupId <p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -255,7 +255,7 @@ namespace TencentCloud
                     bool m_deviceListHasBeenSet;
 
                     /**
-                     * <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+                     * <p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;

@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取分组基本信息
-                     * @return GroupInfo 分组基本信息
+                     * 获取<p>分组基本信息</p>
+                     * @return GroupInfo <p>分组基本信息</p>
                      * 
                      */
                     GroupInfo GetGroupInfo() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool GroupInfoHasBeenSet() const;
 
                     /**
-                     * 获取分组中设备列表
-                     * @return DeviceInfos 分组中设备列表
+                     * 获取<p>分组中设备列表</p>
+                     * @return DeviceInfos <p>分组中设备列表</p>
                      * 
                      */
                     std::vector<DeviceBaseInfo> GetDeviceInfos() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool DeviceInfosHasBeenSet() const;
 
                     /**
-                     * 获取设备总记录条数
-                     * @return Length 设备总记录条数
+                     * 获取<p>设备总记录条数</p>
+                     * @return Length <p>设备总记录条数</p>
                      * 
                      */
                     int64_t GetLength() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool LengthHasBeenSet() const;
 
                     /**
-                     * 获取总页数
-                     * @return TotalPage 总页数
+                     * 获取<p>总页数</p>
+                     * @return TotalPage <p>总页数</p>
                      * 
                      */
                     int64_t GetTotalPage() const;
@@ -104,25 +104,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 分组基本信息
+                     * <p>分组基本信息</p>
                      */
                     GroupInfo m_groupInfo;
                     bool m_groupInfoHasBeenSet;
 
                     /**
-                     * 分组中设备列表
+                     * <p>分组中设备列表</p>
                      */
                     std::vector<DeviceBaseInfo> m_deviceInfos;
                     bool m_deviceInfosHasBeenSet;
 
                     /**
-                     * 设备总记录条数
+                     * <p>设备总记录条数</p>
                      */
                     int64_t m_length;
                     bool m_lengthHasBeenSet;
 
                     /**
-                     * 总页数
+                     * <p>总页数</p>
                      */
                     int64_t m_totalPage;
                     bool m_totalPageHasBeenSet;

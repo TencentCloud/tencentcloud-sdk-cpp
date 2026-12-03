@@ -590,6 +590,56 @@ IoaClient::DeleteAccountGroupResourcesOutcomeCallable IoaClient::DeleteAccountGr
     return prom->get_future();
 }
 
+IoaClient::DeleteBusinessResourceOutcome IoaClient::DeleteBusinessResource(const DeleteBusinessResourceRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteBusinessResource");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteBusinessResourceResponse rsp = DeleteBusinessResourceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteBusinessResourceOutcome(rsp);
+        else
+            return DeleteBusinessResourceOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteBusinessResourceOutcome(outcome.GetError());
+    }
+}
+
+void IoaClient::DeleteBusinessResourceAsync(const DeleteBusinessResourceRequest& request, const DeleteBusinessResourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteBusinessResourceRequest&;
+    using Resp = DeleteBusinessResourceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteBusinessResource", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+IoaClient::DeleteBusinessResourceOutcomeCallable IoaClient::DeleteBusinessResourceCallable(const DeleteBusinessResourceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteBusinessResourceOutcome>>();
+    DeleteBusinessResourceAsync(
+    request,
+    [prom](
+        const IoaClient*,
+        const DeleteBusinessResourceRequest&,
+        DeleteBusinessResourceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 IoaClient::DeleteDeliveryServerOutcome IoaClient::DeleteDeliveryServer(const DeleteDeliveryServerRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteDeliveryServer");

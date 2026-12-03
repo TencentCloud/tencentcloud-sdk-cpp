@@ -275,7 +275,7 @@ namespace TencentCloud
 注意：此字段可能返回 null，表示取不到有效值。
                      * @return SmartPolicy 智能数据治理配置项
 注意：此字段可能返回 null，表示取不到有效值。
-                     * 
+                     * @deprecated
                      */
                     SmartPolicy GetSmartPolicy() const;
 
@@ -284,14 +284,14 @@ namespace TencentCloud
 注意：此字段可能返回 null，表示取不到有效值。
                      * @param _smartPolicy 智能数据治理配置项
 注意：此字段可能返回 null，表示取不到有效值。
-                     * 
+                     * @deprecated
                      */
                     void SetSmartPolicy(const SmartPolicy& _smartPolicy);
 
                     /**
                      * 判断参数 SmartPolicy 是否已赋值
                      * @return SmartPolicy 是否已赋值
-                     * 
+                     * @deprecated
                      */
                     bool SmartPolicyHasBeenSet() const;
 

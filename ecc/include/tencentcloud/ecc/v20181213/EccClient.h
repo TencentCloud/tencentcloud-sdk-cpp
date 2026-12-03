@@ -61,7 +61,9 @@ namespace TencentCloud
 
 
                 /**
-                 *https://ecc.tencentcloudapi.com/?Action=CorrectMultiImage
+                 *产品规划
+
+https://ecc.tencentcloudapi.com/?Action=CorrectMultiImage
 多图像识别批改接口
                  * @param req CorrectMultiImageRequest
                  * @return CorrectMultiImageOutcome
@@ -71,7 +73,9 @@ namespace TencentCloud
                 CorrectMultiImageOutcomeCallable CorrectMultiImageCallable(const Model::CorrectMultiImageRequest& request);
 
                 /**
-                 *异步任务结果查询接口
+                 *产品规划
+
+异步任务结果查询接口
                  * @param req DescribeTaskRequest
                  * @return DescribeTaskOutcome
                  */
@@ -80,7 +84,9 @@ namespace TencentCloud
                 DescribeTaskOutcomeCallable DescribeTaskCallable(const Model::DescribeTaskRequest& request);
 
                 /**
-                 *纯文本英语作文批改
+                 *产品规划
+
+纯文本英语作文批改
                  * @param req ECCRequest
                  * @return ECCOutcome
                  */
@@ -89,7 +95,9 @@ namespace TencentCloud
                 ECCOutcomeCallable ECCCallable(const Model::ECCRequest& request);
 
                 /**
-                 *https://ecc.tencentcloudapi.com/?Action=EHOCR
+                 *产品规划
+
+https://ecc.tencentcloudapi.com/?Action=EHOCR
 图像识别批改接口
                  * @param req EHOCRRequest
                  * @return EHOCROutcome

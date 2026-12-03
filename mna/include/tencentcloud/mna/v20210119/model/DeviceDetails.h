@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取设备基本信息
-                     * @return DeviceBaseInfo 设备基本信息
+                     * 获取<p>设备基本信息</p>
+                     * @return DeviceBaseInfo <p>设备基本信息</p>
                      * 
                      */
                     DeviceBaseInfo GetDeviceBaseInfo() const;
 
                     /**
-                     * 设置设备基本信息
-                     * @param _deviceBaseInfo 设备基本信息
+                     * 设置<p>设备基本信息</p>
+                     * @param _deviceBaseInfo <p>设备基本信息</p>
                      * 
                      */
                     void SetDeviceBaseInfo(const DeviceBaseInfo& _deviceBaseInfo);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool DeviceBaseInfoHasBeenSet() const;
 
                     /**
-                     * 获取设备网络信息
-                     * @return DeviceNetInfo 设备网络信息
+                     * 获取<p>设备网络信息</p>
+                     * @return DeviceNetInfo <p>设备网络信息</p>
                      * 
                      */
                     std::vector<DeviceNetInfo> GetDeviceNetInfo() const;
 
                     /**
-                     * 设置设备网络信息
-                     * @param _deviceNetInfo 设备网络信息
+                     * 设置<p>设备网络信息</p>
+                     * @param _deviceNetInfo <p>设备网络信息</p>
                      * 
                      */
                     void SetDeviceNetInfo(const std::vector<DeviceNetInfo>& _deviceNetInfo);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool DeviceNetInfoHasBeenSet() const;
 
                     /**
-                     * 获取聚合服务器地址
-                     * @return GatewaySite 聚合服务器地址
+                     * 获取<p>聚合服务器地址</p>
+                     * @return GatewaySite <p>聚合服务器地址</p>
                      * 
                      */
                     std::string GetGatewaySite() const;
 
                     /**
-                     * 设置聚合服务器地址
-                     * @param _gatewaySite 聚合服务器地址
+                     * 设置<p>聚合服务器地址</p>
+                     * @param _gatewaySite <p>聚合服务器地址</p>
                      * 
                      */
                     void SetGatewaySite(const std::string& _gatewaySite);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool GatewaySiteHasBeenSet() const;
 
                     /**
-                     * 获取业务下行速率
-                     * @return BusinessDownRate 业务下行速率
+                     * 获取<p>业务下行速率</p><p>单位：bps</p>
+                     * @return BusinessDownRate <p>业务下行速率</p><p>单位：bps</p>
                      * 
                      */
                     double GetBusinessDownRate() const;
 
                     /**
-                     * 设置业务下行速率
-                     * @param _businessDownRate 业务下行速率
+                     * 设置<p>业务下行速率</p><p>单位：bps</p>
+                     * @param _businessDownRate <p>业务下行速率</p><p>单位：bps</p>
                      * 
                      */
                     void SetBusinessDownRate(const double& _businessDownRate);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool BusinessDownRateHasBeenSet() const;
 
                     /**
-                     * 获取业务上行速率
-                     * @return BusinessUpRate 业务上行速率
+                     * 获取<p>业务上行速率</p><p>单位：bps</p>
+                     * @return BusinessUpRate <p>业务上行速率</p><p>单位：bps</p>
                      * 
                      */
                     double GetBusinessUpRate() const;
 
                     /**
-                     * 设置业务上行速率
-                     * @param _businessUpRate 业务上行速率
+                     * 设置<p>业务上行速率</p><p>单位：bps</p>
+                     * @param _businessUpRate <p>业务上行速率</p><p>单位：bps</p>
                      * 
                      */
                     void SetBusinessUpRate(const double& _businessUpRate);
@@ -156,31 +156,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 设备基本信息
+                     * <p>设备基本信息</p>
                      */
                     DeviceBaseInfo m_deviceBaseInfo;
                     bool m_deviceBaseInfoHasBeenSet;
 
                     /**
-                     * 设备网络信息
+                     * <p>设备网络信息</p>
                      */
                     std::vector<DeviceNetInfo> m_deviceNetInfo;
                     bool m_deviceNetInfoHasBeenSet;
 
                     /**
-                     * 聚合服务器地址
+                     * <p>聚合服务器地址</p>
                      */
                     std::string m_gatewaySite;
                     bool m_gatewaySiteHasBeenSet;
 
                     /**
-                     * 业务下行速率
+                     * <p>业务下行速率</p><p>单位：bps</p>
                      */
                     double m_businessDownRate;
                     bool m_businessDownRateHasBeenSet;
 
                     /**
-                     * 业务上行速率
+                     * <p>业务上行速率</p><p>单位：bps</p>
                      */
                     double m_businessUpRate;
                     bool m_businessUpRateHasBeenSet;

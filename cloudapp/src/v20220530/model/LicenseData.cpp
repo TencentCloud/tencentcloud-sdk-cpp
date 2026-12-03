@@ -23,7 +23,8 @@ using namespace std;
 LicenseData::LicenseData() :
     m_textHasBeenSet(false),
     m_deploymentOutputHasBeenSet(false),
-    m_metadataHasBeenSet(false)
+    m_metadataHasBeenSet(false),
+    m_dosageTypeHasBeenSet(false)
 {
 }
 
@@ -72,6 +73,16 @@ CoreInternalOutcome LicenseData::Deserialize(const rapidjson::Value &value)
         m_metadataHasBeenSet = true;
     }
 
+    if (value.HasMember("DosageType") && !value["DosageType"].IsNull())
+    {
+        if (!value["DosageType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `LicenseData.DosageType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_dosageType = string(value["DosageType"].GetString());
+        m_dosageTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -108,6 +119,14 @@ void LicenseData::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_dosageTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DosageType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_dosageType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -159,5 +178,21 @@ void LicenseData::SetMetadata(const vector<DisplayMetadata>& _metadata)
 bool LicenseData::MetadataHasBeenSet() const
 {
     return m_metadataHasBeenSet;
+}
+
+string LicenseData::GetDosageType() const
+{
+    return m_dosageType;
+}
+
+void LicenseData::SetDosageType(const string& _dosageType)
+{
+    m_dosageType = _dosageType;
+    m_dosageTypeHasBeenSet = true;
+}
+
+bool LicenseData::DosageTypeHasBeenSet() const
+{
+    return m_dosageTypeHasBeenSet;
 }
 

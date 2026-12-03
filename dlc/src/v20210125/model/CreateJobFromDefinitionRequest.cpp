@@ -23,7 +23,9 @@ using namespace TencentCloud::Dlc::V20210125::Model;
 using namespace std;
 
 CreateJobFromDefinitionRequest::CreateJobFromDefinitionRequest() :
-    m_jobDefinitionIdHasBeenSet(false)
+    m_jobDefinitionIdHasBeenSet(false),
+    m_jobSourceHasBeenSet(false),
+    m_sourceExtraHasBeenSet(false)
 {
 }
 
@@ -40,6 +42,22 @@ string CreateJobFromDefinitionRequest::ToJsonString() const
         string key = "JobDefinitionId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_jobDefinitionId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_jobSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_jobSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sourceExtraHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SourceExtra";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_sourceExtra.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -64,6 +82,38 @@ void CreateJobFromDefinitionRequest::SetJobDefinitionId(const string& _jobDefini
 bool CreateJobFromDefinitionRequest::JobDefinitionIdHasBeenSet() const
 {
     return m_jobDefinitionIdHasBeenSet;
+}
+
+string CreateJobFromDefinitionRequest::GetJobSource() const
+{
+    return m_jobSource;
+}
+
+void CreateJobFromDefinitionRequest::SetJobSource(const string& _jobSource)
+{
+    m_jobSource = _jobSource;
+    m_jobSourceHasBeenSet = true;
+}
+
+bool CreateJobFromDefinitionRequest::JobSourceHasBeenSet() const
+{
+    return m_jobSourceHasBeenSet;
+}
+
+string CreateJobFromDefinitionRequest::GetSourceExtra() const
+{
+    return m_sourceExtra;
+}
+
+void CreateJobFromDefinitionRequest::SetSourceExtra(const string& _sourceExtra)
+{
+    m_sourceExtra = _sourceExtra;
+    m_sourceExtraHasBeenSet = true;
+}
+
+bool CreateJobFromDefinitionRequest::SourceExtraHasBeenSet() const
+{
+    return m_sourceExtraHasBeenSet;
 }
 
 

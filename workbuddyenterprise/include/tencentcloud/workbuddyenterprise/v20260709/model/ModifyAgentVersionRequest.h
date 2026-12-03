@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Agent 业务 ID
-                     * @return AgentId Agent 业务 ID
+                     * 获取<p>Agent 业务 ID</p>
+                     * @return AgentId <p>Agent 业务 ID</p>
                      * 
                      */
                     std::string GetAgentId() const;
 
                     /**
-                     * 设置Agent 业务 ID
-                     * @param _agentId Agent 业务 ID
+                     * 设置<p>Agent 业务 ID</p>
+                     * @param _agentId <p>Agent 业务 ID</p>
                      * 
                      */
                     void SetAgentId(const std::string& _agentId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool AgentIdHasBeenSet() const;
 
                     /**
-                     * 获取版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）
-                     * @return VersionId 版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）
+                     * 获取<p>版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）</p>
+                     * @return VersionId <p>版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）</p>
                      * 
                      */
                     std::string GetVersionId() const;
 
                     /**
-                     * 设置版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）
-                     * @param _versionId 版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）
+                     * 设置<p>版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）</p>
+                     * @param _versionId <p>版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）</p>
                      * 
                      */
                     void SetVersionId(const std::string& _versionId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）
-                     * @return Manifest Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）
+                     * 获取<p>Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）</p>
+                     * @return Manifest <p>Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）</p>
                      * 
                      */
                     std::string GetManifest() const;
 
                     /**
-                     * 设置Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）
-                     * @param _manifest Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）
+                     * 设置<p>Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）</p>
+                     * @param _manifest <p>Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）</p>
                      * 
                      */
                     void SetManifest(const std::string& _manifest);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ManifestHasBeenSet() const;
 
                     /**
-                     * 获取模型标识（可选）
-                     * @return Model 模型标识（可选）
+                     * 获取<p>模型标识（可选）</p>
+                     * @return Model <p>模型标识（可选）</p>
                      * 
                      */
                     std::string GetModel() const;
 
                     /**
-                     * 设置模型标识（可选）
-                     * @param _model 模型标识（可选）
+                     * 设置<p>模型标识（可选）</p>
+                     * @param _model <p>模型标识（可选）</p>
                      * 
                      */
                     void SetModel(const std::string& _model);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool ModelHasBeenSet() const;
 
                     /**
-                     * 获取版本变更说明（可选）
-                     * @return Description 版本变更说明（可选）
+                     * 获取<p>版本变更说明（可选）</p>
+                     * @return Description <p>版本变更说明（可选）</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置版本变更说明（可选）
-                     * @param _description 版本变更说明（可选）
+                     * 设置<p>版本变更说明（可选）</p>
+                     * @param _description <p>版本变更说明（可选）</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。
-                     * @return SandboxTemplateId 沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。
+                     * 获取<p>沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。</p>
+                     * @return SandboxTemplateId <p>沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。</p>
                      * 
                      */
                     std::string GetSandboxTemplateId() const;
 
                     /**
-                     * 设置沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。
-                     * @param _sandboxTemplateId 沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。
+                     * 设置<p>沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。</p>
+                     * @param _sandboxTemplateId <p>沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。</p>
                      * 
                      */
                     void SetSandboxTemplateId(const std::string& _sandboxTemplateId);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool SandboxTemplateIdHasBeenSet() const;
 
                     /**
-                     * 获取该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）
-                     * @return ConnectorSet 该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）
+                     * 获取<p>该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）</p>
+                     * @return ConnectorSet <p>该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）</p>
                      * 
                      */
                     std::vector<ConnectorRefInput> GetConnectorSet() const;
 
                     /**
-                     * 设置该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）
-                     * @param _connectorSet 该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）
+                     * 设置<p>该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）</p>
+                     * @param _connectorSet <p>该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）</p>
                      * 
                      */
                     void SetConnectorSet(const std::vector<ConnectorRefInput>& _connectorSet);
@@ -193,43 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Agent 业务 ID
+                     * <p>Agent 业务 ID</p>
                      */
                     std::string m_agentId;
                     bool m_agentIdHasBeenSet;
 
                     /**
-                     * 版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）
+                     * <p>版本 ID（仅 default 或 test 版本可原地更新，prod 拒绝）</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）
+                     * <p>Manifest v2.0 原文（可选；Manifest / Model / Description / SandboxTemplateId / ConnectorSet 五个可选字段至少提供一个）</p>
                      */
                     std::string m_manifest;
                     bool m_manifestHasBeenSet;
 
                     /**
-                     * 模型标识（可选）
+                     * <p>模型标识（可选）</p>
                      */
                     std::string m_model;
                     bool m_modelHasBeenSet;
 
                     /**
-                     * 版本变更说明（可选）
+                     * <p>版本变更说明（可选）</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。
+                     * <p>沙箱模板 ID。可选，patch 语义：null 不修改；空串解绑（恢复系统默认模板）；非空时模板须属于当前企业且可用（未删除、状态正常）。</p>
                      */
                     std::string m_sandboxTemplateId;
                     bool m_sandboxTemplateIdHasBeenSet;
 
                     /**
-                     * 该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）
+                     * <p>该版本最终绑定的连接器集合（全量覆盖语义）：缺省 = 本次不改动连接器绑定；空数组 = 解绑全部连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目，manifest 中不在本集合内的连接器条目会被移除（解绑在服务端闭环，无需调用方改写 Manifest）</p>
                      */
                     std::vector<ConnectorRefInput> m_connectorSet;
                     bool m_connectorSetHasBeenSet;

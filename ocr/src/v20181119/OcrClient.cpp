@@ -2440,6 +2440,56 @@ OcrClient::QueryEnterpriseBasicInfoOutcomeCallable OcrClient::QueryEnterpriseBas
     return prom->get_future();
 }
 
+OcrClient::QuestionAnswerAgentOutcome OcrClient::QuestionAnswerAgent(const QuestionAnswerAgentRequest &request)
+{
+    auto outcome = MakeRequest(request, "QuestionAnswerAgent");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        QuestionAnswerAgentResponse rsp = QuestionAnswerAgentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return QuestionAnswerAgentOutcome(rsp);
+        else
+            return QuestionAnswerAgentOutcome(o.GetError());
+    }
+    else
+    {
+        return QuestionAnswerAgentOutcome(outcome.GetError());
+    }
+}
+
+void OcrClient::QuestionAnswerAgentAsync(const QuestionAnswerAgentRequest& request, const QuestionAnswerAgentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const QuestionAnswerAgentRequest&;
+    using Resp = QuestionAnswerAgentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "QuestionAnswerAgent", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+OcrClient::QuestionAnswerAgentOutcomeCallable OcrClient::QuestionAnswerAgentCallable(const QuestionAnswerAgentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<QuestionAnswerAgentOutcome>>();
+    QuestionAnswerAgentAsync(
+    request,
+    [prom](
+        const OcrClient*,
+        const QuestionAnswerAgentRequest&,
+        QuestionAnswerAgentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 OcrClient::QuestionOCROutcome OcrClient::QuestionOCR(const QuestionOCRRequest &request)
 {
     auto outcome = MakeRequest(request, "QuestionOCR");

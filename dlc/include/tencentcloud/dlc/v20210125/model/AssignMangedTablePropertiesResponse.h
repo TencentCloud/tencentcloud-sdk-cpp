@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取分配的原生表表属性
-                     * @return Properties 分配的原生表表属性
+                     * 获取<p>分配的原生表表属性</p>
+                     * @return Properties <p>分配的原生表表属性</p>
                      * 
                      */
                     std::vector<Property> GetProperties() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 分配的原生表表属性
+                     * <p>分配的原生表表属性</p>
                      */
                     std::vector<Property> m_properties;
                     bool m_propertiesHasBeenSet;

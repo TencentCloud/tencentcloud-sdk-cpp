@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
-                     * @return Cidr1 设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+                     * 获取<p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+                     * @return Cidr1 <p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
                      * 
                      */
                     std::string GetCidr1() const;
 
                     /**
-                     * 设置设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
-                     * @param _cidr1 设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+                     * 设置<p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+                     * @param _cidr1 <p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
                      * 
                      */
                     void SetCidr1(const std::string& _cidr1);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool Cidr1HasBeenSet() const;
 
                     /**
-                     * 获取设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
-                     * @return Cidr2 设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+                     * 获取<p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+                     * @return Cidr2 <p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
                      * 
                      */
                     std::string GetCidr2() const;
 
                     /**
-                     * 设置设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
-                     * @param _cidr2 设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+                     * 设置<p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+                     * @param _cidr2 <p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
                      * 
                      */
                     void SetCidr2(const std::string& _cidr2);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool Cidr2HasBeenSet() const;
 
                     /**
-                     * 获取CIDR1对应的设备ID
-                     * @return DeviceId1 CIDR1对应的设备ID
+                     * 获取<p>CIDR1对应的设备ID</p>
+                     * @return DeviceId1 <p>CIDR1对应的设备ID</p>
                      * 
                      */
                     std::string GetDeviceId1() const;
 
                     /**
-                     * 设置CIDR1对应的设备ID
-                     * @param _deviceId1 CIDR1对应的设备ID
+                     * 设置<p>CIDR1对应的设备ID</p>
+                     * @param _deviceId1 <p>CIDR1对应的设备ID</p>
                      * 
                      */
                     void SetDeviceId1(const std::string& _deviceId1);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DeviceId1HasBeenSet() const;
 
                     /**
-                     * 获取CIDR2对应的设备ID
-                     * @return DeviceId2 CIDR2对应的设备ID
+                     * 获取<p>CIDR2对应的设备ID</p>
+                     * @return DeviceId2 <p>CIDR2对应的设备ID</p>
                      * 
                      */
                     std::string GetDeviceId2() const;
 
                     /**
-                     * 设置CIDR2对应的设备ID
-                     * @param _deviceId2 CIDR2对应的设备ID
+                     * 设置<p>CIDR2对应的设备ID</p>
+                     * @param _deviceId2 <p>CIDR2对应的设备ID</p>
                      * 
                      */
                     void SetDeviceId2(const std::string& _deviceId2);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool DeviceId2HasBeenSet() const;
 
                     /**
-                     * 获取规则描述
-                     * @return Description 规则描述
+                     * 获取<p>规则描述</p>
+                     * @return Description <p>规则描述</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置规则描述
-                     * @param _description 规则描述
+                     * 设置<p>规则描述</p>
+                     * @param _description <p>规则描述</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+                     * <p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
                      */
                     std::string m_cidr1;
                     bool m_cidr1HasBeenSet;
 
                     /**
-                     * 设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+                     * <p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
                      */
                     std::string m_cidr2;
                     bool m_cidr2HasBeenSet;
 
                     /**
-                     * CIDR1对应的设备ID
+                     * <p>CIDR1对应的设备ID</p>
                      */
                     std::string m_deviceId1;
                     bool m_deviceId1HasBeenSet;
 
                     /**
-                     * CIDR2对应的设备ID
+                     * <p>CIDR2对应的设备ID</p>
                      */
                     std::string m_deviceId2;
                     bool m_deviceId2HasBeenSet;
 
                     /**
-                     * 规则描述
+                     * <p>规则描述</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

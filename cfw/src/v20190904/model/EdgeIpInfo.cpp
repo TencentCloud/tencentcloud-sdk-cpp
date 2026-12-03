@@ -44,7 +44,8 @@ EdgeIpInfo::EdgeIpInfo() :
     m_switchWeightHasBeenSet(false),
     m_domainHasBeenSet(false),
     m_overUsedStatusHasBeenSet(false),
-    m_switchSupportTypeHasBeenSet(false)
+    m_switchSupportTypeHasBeenSet(false),
+    m_eipCheckedHasBeenSet(false)
 {
 }
 
@@ -293,6 +294,16 @@ CoreInternalOutcome EdgeIpInfo::Deserialize(const rapidjson::Value &value)
         m_switchSupportTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("EipChecked") && !value["EipChecked"].IsNull())
+    {
+        if (!value["EipChecked"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `EdgeIpInfo.EipChecked` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_eipChecked = value["EipChecked"].GetInt64();
+        m_eipCheckedHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -490,6 +501,14 @@ void EdgeIpInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "SwitchSupportType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_switchSupportType, allocator);
+    }
+
+    if (m_eipCheckedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EipChecked";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_eipChecked, allocator);
     }
 
 }
@@ -877,5 +896,21 @@ void EdgeIpInfo::SetSwitchSupportType(const int64_t& _switchSupportType)
 bool EdgeIpInfo::SwitchSupportTypeHasBeenSet() const
 {
     return m_switchSupportTypeHasBeenSet;
+}
+
+int64_t EdgeIpInfo::GetEipChecked() const
+{
+    return m_eipChecked;
+}
+
+void EdgeIpInfo::SetEipChecked(const int64_t& _eipChecked)
+{
+    m_eipChecked = _eipChecked;
+    m_eipCheckedHasBeenSet = true;
+}
+
+bool EdgeIpInfo::EipCheckedHasBeenSet() const
+{
+    return m_eipCheckedHasBeenSet;
 }
 

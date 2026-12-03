@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DeviceIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>1659514436</p>
-                     * @return BeginTime <p>1659514436</p>
+                     * 获取<p>开始时间</p>
+                     * @return BeginTime <p>开始时间</p>
                      * 
                      */
                     int64_t GetBeginTime() const;
 
                     /**
-                     * 设置<p>1659514436</p>
-                     * @param _beginTime <p>1659514436</p>
+                     * 设置<p>开始时间</p>
+                     * @param _beginTime <p>开始时间</p>
                      * 
                      */
                     void SetBeginTime(const int64_t& _beginTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool BeginTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>1659515000</p>
-                     * @return EndTime <p>1659515000</p>
+                     * 获取<p>结束时间</p>
+                     * @return EndTime <p>结束时间</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置<p>1659515000</p>
-                     * @param _endTime <p>1659515000</p>
+                     * 设置<p>结束时间</p>
+                     * @param _endTime <p>结束时间</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -198,13 +198,13 @@ namespace TencentCloud
                     bool m_deviceIdsHasBeenSet;
 
                     /**
-                     * <p>1659514436</p>
+                     * <p>开始时间</p>
                      */
                     int64_t m_beginTime;
                     bool m_beginTimeHasBeenSet;
 
                     /**
-                     * <p>1659515000</p>
+                     * <p>结束时间</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;

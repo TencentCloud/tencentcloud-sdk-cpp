@@ -23,7 +23,8 @@ using TencentCloud::CoreInternalOutcome;
 using namespace TencentCloud::Dlc::V20210125::Model;
 using namespace std;
 
-DescribeForbiddenTableProResponse::DescribeForbiddenTableProResponse()
+DescribeForbiddenTableProResponse::DescribeForbiddenTableProResponse() :
+    m_forbiddenTablePropertiesHasBeenSet(false)
 {
 }
 
@@ -61,6 +62,19 @@ CoreInternalOutcome DescribeForbiddenTableProResponse::Deserialize(const string 
     }
 
 
+    if (rsp.HasMember("ForbiddenTableProperties") && !rsp["ForbiddenTableProperties"].IsNull())
+    {
+        if (!rsp["ForbiddenTableProperties"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ForbiddenTableProperties` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["ForbiddenTableProperties"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_forbiddenTableProperties.push_back((*itr).GetString());
+        }
+        m_forbiddenTablePropertiesHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -70,6 +84,19 @@ string DescribeForbiddenTableProResponse::ToJsonString() const
     rapidjson::Document value;
     value.SetObject();
     rapidjson::Document::AllocatorType& allocator = value.GetAllocator();
+
+    if (m_forbiddenTablePropertiesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ForbiddenTableProperties";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_forbiddenTableProperties.begin(); itr != m_forbiddenTableProperties.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
 
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
@@ -82,5 +109,15 @@ string DescribeForbiddenTableProResponse::ToJsonString() const
     return buffer.GetString();
 }
 
+
+vector<string> DescribeForbiddenTableProResponse::GetForbiddenTableProperties() const
+{
+    return m_forbiddenTableProperties;
+}
+
+bool DescribeForbiddenTableProResponse::ForbiddenTablePropertiesHasBeenSet() const
+{
+    return m_forbiddenTablePropertiesHasBeenSet;
+}
 
 

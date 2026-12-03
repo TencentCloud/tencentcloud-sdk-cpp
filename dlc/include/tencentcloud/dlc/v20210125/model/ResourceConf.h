@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取当为TCLake优化资源时，优化任务的并行度
-                     * @return Parallelism 当为TCLake优化资源时，优化任务的并行度
+                     * 获取<p>当为TCLake优化资源时，优化任务的并行度</p>
+                     * @return Parallelism <p>当为TCLake优化资源时，优化任务的并行度</p>
                      * 
                      */
                     int64_t GetParallelism() const;
 
                     /**
-                     * 设置当为TCLake优化资源时，优化任务的并行度
-                     * @param _parallelism 当为TCLake优化资源时，优化任务的并行度
+                     * 设置<p>当为TCLake优化资源时，优化任务的并行度</p>
+                     * @param _parallelism <p>当为TCLake优化资源时，优化任务的并行度</p>
                      * 
                      */
                     void SetParallelism(const int64_t& _parallelism);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 当为TCLake优化资源时，优化任务的并行度
+                     * <p>当为TCLake优化资源时，优化任务的并行度</p>
                      */
                     int64_t m_parallelism;
                     bool m_parallelismHasBeenSet;

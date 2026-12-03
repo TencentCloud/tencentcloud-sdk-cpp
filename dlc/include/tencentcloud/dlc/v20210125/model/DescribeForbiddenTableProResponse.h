@@ -43,7 +43,27 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
+                     * @return ForbiddenTableProperties <p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
+                     * 
+                     */
+                    std::vector<std::string> GetForbiddenTableProperties() const;
+
+                    /**
+                     * 判断参数 ForbiddenTableProperties 是否已赋值
+                     * @return ForbiddenTableProperties 是否已赋值
+                     * 
+                     */
+                    bool ForbiddenTablePropertiesHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
+                     */
+                    std::vector<std::string> m_forbiddenTableProperties;
+                    bool m_forbiddenTablePropertiesHasBeenSet;
 
                 };
             }

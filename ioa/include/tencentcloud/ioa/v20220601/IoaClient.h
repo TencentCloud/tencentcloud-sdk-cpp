@@ -45,6 +45,8 @@
 #include <tencentcloud/ioa/v20220601/model/DeleteAccountGroupResponse.h>
 #include <tencentcloud/ioa/v20220601/model/DeleteAccountGroupResourcesRequest.h>
 #include <tencentcloud/ioa/v20220601/model/DeleteAccountGroupResourcesResponse.h>
+#include <tencentcloud/ioa/v20220601/model/DeleteBusinessResourceRequest.h>
+#include <tencentcloud/ioa/v20220601/model/DeleteBusinessResourceResponse.h>
 #include <tencentcloud/ioa/v20220601/model/DeleteDeliveryServerRequest.h>
 #include <tencentcloud/ioa/v20220601/model/DeleteDeliveryServerResponse.h>
 #include <tencentcloud/ioa/v20220601/model/DeleteDeliveryStrategyRequest.h>
@@ -186,6 +188,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteAccountGroupResourcesResponse> DeleteAccountGroupResourcesOutcome;
                 typedef std::future<DeleteAccountGroupResourcesOutcome> DeleteAccountGroupResourcesOutcomeCallable;
                 typedef std::function<void(const IoaClient*, const Model::DeleteAccountGroupResourcesRequest&, DeleteAccountGroupResourcesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAccountGroupResourcesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteBusinessResourceResponse> DeleteBusinessResourceOutcome;
+                typedef std::future<DeleteBusinessResourceOutcome> DeleteBusinessResourceOutcomeCallable;
+                typedef std::function<void(const IoaClient*, const Model::DeleteBusinessResourceRequest&, DeleteBusinessResourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteBusinessResourceAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteDeliveryServerResponse> DeleteDeliveryServerOutcome;
                 typedef std::future<DeleteDeliveryServerOutcome> DeleteDeliveryServerOutcomeCallable;
                 typedef std::function<void(const IoaClient*, const Model::DeleteDeliveryServerRequest&, DeleteDeliveryServerOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteDeliveryServerAsyncHandler;
@@ -428,6 +433,15 @@ namespace TencentCloud
                 DeleteAccountGroupResourcesOutcome DeleteAccountGroupResources(const Model::DeleteAccountGroupResourcesRequest &request);
                 void DeleteAccountGroupResourcesAsync(const Model::DeleteAccountGroupResourcesRequest& request, const DeleteAccountGroupResourcesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteAccountGroupResourcesOutcomeCallable DeleteAccountGroupResourcesCallable(const Model::DeleteAccountGroupResourcesRequest& request);
+
+                /**
+                 *删除对应的业务资源，会进行权限校验,私有化调用path为：capi/GatewayResource/DeleteBusinessResource
+                 * @param req DeleteBusinessResourceRequest
+                 * @return DeleteBusinessResourceOutcome
+                 */
+                DeleteBusinessResourceOutcome DeleteBusinessResource(const Model::DeleteBusinessResourceRequest &request);
+                void DeleteBusinessResourceAsync(const Model::DeleteBusinessResourceRequest& request, const DeleteBusinessResourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteBusinessResourceOutcomeCallable DeleteBusinessResourceCallable(const Model::DeleteBusinessResourceRequest& request);
 
                 /**
                  *删除转发服务器，私有化调用path为：capi/LogCenter/DeliveryLog/DeleteDeliveryServer

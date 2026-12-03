@@ -30,7 +30,8 @@ SaleParam::SaleParam() :
     m_paramTypeHasBeenSet(false),
     m_moduleIdHasBeenSet(false),
     m_moduleKeyHasBeenSet(false),
-    m_moduleNameHasBeenSet(false)
+    m_moduleNameHasBeenSet(false),
+    m_paramUnitHasBeenSet(false)
 {
 }
 
@@ -139,6 +140,16 @@ CoreInternalOutcome SaleParam::Deserialize(const rapidjson::Value &value)
         m_moduleNameHasBeenSet = true;
     }
 
+    if (value.HasMember("ParamUnit") && !value["ParamUnit"].IsNull())
+    {
+        if (!value["ParamUnit"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SaleParam.ParamUnit` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_paramUnit = string(value["ParamUnit"].GetString());
+        m_paramUnitHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -224,6 +235,14 @@ void SaleParam::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "ModuleName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_moduleName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_paramUnitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ParamUnit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_paramUnit.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -387,5 +406,21 @@ void SaleParam::SetModuleName(const string& _moduleName)
 bool SaleParam::ModuleNameHasBeenSet() const
 {
     return m_moduleNameHasBeenSet;
+}
+
+string SaleParam::GetParamUnit() const
+{
+    return m_paramUnit;
+}
+
+void SaleParam::SetParamUnit(const string& _paramUnit)
+{
+    m_paramUnit = _paramUnit;
+    m_paramUnitHasBeenSet = true;
+}
+
+bool SaleParam::ParamUnitHasBeenSet() const
+{
+    return m_paramUnitHasBeenSet;
 }
 

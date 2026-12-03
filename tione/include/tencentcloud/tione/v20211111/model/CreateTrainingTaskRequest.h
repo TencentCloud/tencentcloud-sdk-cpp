@@ -28,6 +28,7 @@
 #include <tencentcloud/tione/v20211111/model/StartCmdInfo.h>
 #include <tencentcloud/tione/v20211111/model/DataConfig.h>
 #include <tencentcloud/tione/v20211111/model/LogConfig.h>
+#include <tencentcloud/tione/v20211111/model/SchedulePolicy.h>
 #include <tencentcloud/tione/v20211111/model/EncodedStartCmdInfo.h>
 #include <tencentcloud/tione/v20211111/model/CodeRepoConfig.h>
 #include <tencentcloud/tione/v20211111/model/ExposeNetworkConfig.h>
@@ -539,6 +540,27 @@ namespace TencentCloud
                     bool CallbackUrlHasBeenSet() const;
 
                     /**
+                     * 获取<p>配置调度策略</p>
+                     * @return SchedulePolicy <p>配置调度策略</p>
+                     * 
+                     */
+                    SchedulePolicy GetSchedulePolicy() const;
+
+                    /**
+                     * 设置<p>配置调度策略</p>
+                     * @param _schedulePolicy <p>配置调度策略</p>
+                     * 
+                     */
+                    void SetSchedulePolicy(const SchedulePolicy& _schedulePolicy);
+
+                    /**
+                     * 判断参数 SchedulePolicy 是否已赋值
+                     * @return SchedulePolicy 是否已赋值
+                     * 
+                     */
+                    bool SchedulePolicyHasBeenSet() const;
+
+                    /**
                      * 获取<p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
                      * @return EncodedStartCmdInfo <p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
                      * 
@@ -824,6 +846,12 @@ namespace TencentCloud
                      */
                     std::string m_callbackUrl;
                     bool m_callbackUrlHasBeenSet;
+
+                    /**
+                     * <p>配置调度策略</p>
+                     */
+                    SchedulePolicy m_schedulePolicy;
+                    bool m_schedulePolicyHasBeenSet;
 
                     /**
                      * <p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>

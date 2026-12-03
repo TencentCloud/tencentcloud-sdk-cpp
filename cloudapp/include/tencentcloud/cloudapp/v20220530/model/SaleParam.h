@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取售卖参数标识
-                     * @return ParamKey 售卖参数标识
+                     * 获取<p>售卖参数标识</p>
+                     * @return ParamKey <p>售卖参数标识</p>
                      * 
                      */
                     std::string GetParamKey() const;
 
                     /**
-                     * 设置售卖参数标识
-                     * @param _paramKey 售卖参数标识
+                     * 设置<p>售卖参数标识</p>
+                     * @param _paramKey <p>售卖参数标识</p>
                      * 
                      */
                     void SetParamKey(const std::string& _paramKey);
@@ -68,18 +68,18 @@ namespace TencentCloud
                     bool ParamKeyHasBeenSet() const;
 
                     /**
-                     * 获取售卖参数的展示名称
+                     * 获取<p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ParamKeyName 售卖参数的展示名称
+                     * @return ParamKeyName <p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetParamKeyName() const;
 
                     /**
-                     * 设置售卖参数的展示名称
+                     * 设置<p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _paramKeyName 售卖参数的展示名称
+                     * @param _paramKeyName <p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -93,15 +93,15 @@ namespace TencentCloud
                     bool ParamKeyNameHasBeenSet() const;
 
                     /**
-                     * 获取参数 Id
-                     * @return ParamId 参数 Id
+                     * 获取<p>参数 Id</p>
+                     * @return ParamId <p>参数 Id</p>
                      * 
                      */
                     std::string GetParamId() const;
 
                     /**
-                     * 设置参数 Id
-                     * @param _paramId 参数 Id
+                     * 设置<p>参数 Id</p>
+                     * @param _paramId <p>参数 Id</p>
                      * 
                      */
                     void SetParamId(const std::string& _paramId);
@@ -114,15 +114,15 @@ namespace TencentCloud
                     bool ParamIdHasBeenSet() const;
 
                     /**
-                     * 获取参数值 Id
-                     * @return ParamValueId 参数值 Id
+                     * 获取<p>参数值 Id</p>
+                     * @return ParamValueId <p>参数值 Id</p>
                      * 
                      */
                     std::string GetParamValueId() const;
 
                     /**
-                     * 设置参数值 Id
-                     * @param _paramValueId 参数值 Id
+                     * 设置<p>参数值 Id</p>
+                     * @param _paramValueId <p>参数值 Id</p>
                      * 
                      */
                     void SetParamValueId(const std::string& _paramValueId);
@@ -135,18 +135,18 @@ namespace TencentCloud
                     bool ParamValueIdHasBeenSet() const;
 
                     /**
-                     * 获取售卖参数值，当ParamType=Quant时，该值有可能为Null
+                     * 获取<p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ParamValue 售卖参数值，当ParamType=Quant时，该值有可能为Null
+                     * @return ParamValue <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetParamValue() const;
 
                     /**
-                     * 设置售卖参数值，当ParamType=Quant时，该值有可能为Null
+                     * 设置<p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _paramValue 售卖参数值，当ParamType=Quant时，该值有可能为Null
+                     * @param _paramValue <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -160,18 +160,18 @@ namespace TencentCloud
                     bool ParamValueHasBeenSet() const;
 
                     /**
-                     * 获取售卖参数值的展示名称
+                     * 获取<p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ParamValueName 售卖参数值的展示名称
+                     * @return ParamValueName <p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetParamValueName() const;
 
                     /**
-                     * 设置售卖参数值的展示名称
+                     * 设置<p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _paramValueName 售卖参数值的展示名称
+                     * @param _paramValueName <p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -185,18 +185,18 @@ namespace TencentCloud
                     bool ParamValueNameHasBeenSet() const;
 
                     /**
-                     * 获取售卖参数的类型，目前支持枚举类Enum/数量类Quant
+                     * 获取<p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ParamType 售卖参数的类型，目前支持枚举类Enum/数量类Quant
+                     * @return ParamType <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetParamType() const;
 
                     /**
-                     * 设置售卖参数的类型，目前支持枚举类Enum/数量类Quant
+                     * 设置<p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _paramType 售卖参数的类型，目前支持枚举类Enum/数量类Quant
+                     * @param _paramType <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -210,15 +210,15 @@ namespace TencentCloud
                     bool ParamTypeHasBeenSet() const;
 
                     /**
-                     * 获取模块ID
-                     * @return ModuleId 模块ID
+                     * 获取<p>模块ID</p>
+                     * @return ModuleId <p>模块ID</p>
                      * 
                      */
                     std::string GetModuleId() const;
 
                     /**
-                     * 设置模块ID
-                     * @param _moduleId 模块ID
+                     * 设置<p>模块ID</p>
+                     * @param _moduleId <p>模块ID</p>
                      * 
                      */
                     void SetModuleId(const std::string& _moduleId);
@@ -231,15 +231,15 @@ namespace TencentCloud
                     bool ModuleIdHasBeenSet() const;
 
                     /**
-                     * 获取模块key
-                     * @return ModuleKey 模块key
+                     * 获取<p>模块key</p>
+                     * @return ModuleKey <p>模块key</p>
                      * 
                      */
                     std::string GetModuleKey() const;
 
                     /**
-                     * 设置模块key
-                     * @param _moduleKey 模块key
+                     * 设置<p>模块key</p>
+                     * @param _moduleKey <p>模块key</p>
                      * 
                      */
                     void SetModuleKey(const std::string& _moduleKey);
@@ -252,15 +252,15 @@ namespace TencentCloud
                     bool ModuleKeyHasBeenSet() const;
 
                     /**
-                     * 获取模块名称
-                     * @return ModuleName 模块名称
+                     * 获取<p>模块名称</p>
+                     * @return ModuleName <p>模块名称</p>
                      * 
                      */
                     std::string GetModuleName() const;
 
                     /**
-                     * 设置模块名称
-                     * @param _moduleName 模块名称
+                     * 设置<p>模块名称</p>
+                     * @param _moduleName <p>模块名称</p>
                      * 
                      */
                     void SetModuleName(const std::string& _moduleName);
@@ -272,71 +272,98 @@ namespace TencentCloud
                      */
                     bool ModuleNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>规格单位</p>
+                     * @return ParamUnit <p>规格单位</p>
+                     * 
+                     */
+                    std::string GetParamUnit() const;
+
+                    /**
+                     * 设置<p>规格单位</p>
+                     * @param _paramUnit <p>规格单位</p>
+                     * 
+                     */
+                    void SetParamUnit(const std::string& _paramUnit);
+
+                    /**
+                     * 判断参数 ParamUnit 是否已赋值
+                     * @return ParamUnit 是否已赋值
+                     * 
+                     */
+                    bool ParamUnitHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 售卖参数标识
+                     * <p>售卖参数标识</p>
                      */
                     std::string m_paramKey;
                     bool m_paramKeyHasBeenSet;
 
                     /**
-                     * 售卖参数的展示名称
+                     * <p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_paramKeyName;
                     bool m_paramKeyNameHasBeenSet;
 
                     /**
-                     * 参数 Id
+                     * <p>参数 Id</p>
                      */
                     std::string m_paramId;
                     bool m_paramIdHasBeenSet;
 
                     /**
-                     * 参数值 Id
+                     * <p>参数值 Id</p>
                      */
                     std::string m_paramValueId;
                     bool m_paramValueIdHasBeenSet;
 
                     /**
-                     * 售卖参数值，当ParamType=Quant时，该值有可能为Null
+                     * <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_paramValue;
                     bool m_paramValueHasBeenSet;
 
                     /**
-                     * 售卖参数值的展示名称
+                     * <p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_paramValueName;
                     bool m_paramValueNameHasBeenSet;
 
                     /**
-                     * 售卖参数的类型，目前支持枚举类Enum/数量类Quant
+                     * <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_paramType;
                     bool m_paramTypeHasBeenSet;
 
                     /**
-                     * 模块ID
+                     * <p>模块ID</p>
                      */
                     std::string m_moduleId;
                     bool m_moduleIdHasBeenSet;
 
                     /**
-                     * 模块key
+                     * <p>模块key</p>
                      */
                     std::string m_moduleKey;
                     bool m_moduleKeyHasBeenSet;
 
                     /**
-                     * 模块名称
+                     * <p>模块名称</p>
                      */
                     std::string m_moduleName;
                     bool m_moduleNameHasBeenSet;
+
+                    /**
+                     * <p>规格单位</p>
+                     */
+                    std::string m_paramUnit;
+                    bool m_paramUnitHasBeenSet;
 
                 };
             }

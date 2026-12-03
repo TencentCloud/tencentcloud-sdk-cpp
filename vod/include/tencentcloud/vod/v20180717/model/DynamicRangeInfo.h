@@ -47,23 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
-                     * @return Type 画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
+                     * 获取<p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
+                     * @return Type <p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
-                     * @param _type 画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
+                     * 设置<p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
+                     * @param _type <p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -76,23 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
-                     * @return HDRType 高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
+                     * 获取<p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
+                     * @return HDRType <p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
                      * 
                      */
                     std::string GetHDRType() const;
 
                     /**
-                     * 设置高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
-                     * @param _hDRType 高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
+                     * 设置<p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
+                     * @param _hDRType <p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
                      * 
                      */
                     void SetHDRType(const std::string& _hDRType);
@@ -107,17 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
+                     * <p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
+                     * <p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
                      */
                     std::string m_hDRType;
                     bool m_hDRTypeHasBeenSet;

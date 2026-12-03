@@ -71,6 +71,31 @@ namespace TencentCloud
                      */
                     bool PriorityClassHasBeenSet() const;
 
+                    /**
+                     * 获取<p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return BackOffLimit <p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetBackOffLimit() const;
+
+                    /**
+                     * 设置<p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _backOffLimit <p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetBackOffLimit(const int64_t& _backOffLimit);
+
+                    /**
+                     * 判断参数 BackOffLimit 是否已赋值
+                     * @return BackOffLimit 是否已赋值
+                     * 
+                     */
+                    bool BackOffLimitHasBeenSet() const;
+
                 private:
 
                     /**
@@ -79,6 +104,13 @@ namespace TencentCloud
                      */
                     std::string m_priorityClass;
                     bool m_priorityClassHasBeenSet;
+
+                    /**
+                     * <p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_backOffLimit;
+                    bool m_backOffLimitHasBeenSet;
 
                 };
             }

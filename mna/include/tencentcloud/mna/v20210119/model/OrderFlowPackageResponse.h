@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取流量包的唯一资源ID
-                     * @return ResourceId 流量包的唯一资源ID
+                     * 获取<p>流量包的唯一资源ID</p>
+                     * @return ResourceId <p>流量包的唯一资源ID</p>
                      * 
                      */
                     std::string GetResourceId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 流量包的唯一资源ID
+                     * <p>流量包的唯一资源ID</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取希望转到的VPC网络的VpcId
-                     * @return VpcId 希望转到的VPC网络的VpcId
+                     * 获取<p>希望转到的VPC网络的VpcId</p>
+                     * @return VpcId <p>希望转到的VPC网络的VpcId</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置希望转到的VPC网络的VpcId
-                     * @param _vpcId 希望转到的VPC网络的VpcId
+                     * 设置<p>希望转到的VPC网络的VpcId</p>
+                     * @param _vpcId <p>希望转到的VPC网络的VpcId</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取希望转到的VPC网络的子网ID
-                     * @return SubnetId 希望转到的VPC网络的子网ID
+                     * 获取<p>希望转到的VPC网络的子网ID</p>
+                     * @return SubnetId <p>希望转到的VPC网络的子网ID</p>
                      * 
                      */
                     std::string GetSubnetId() const;
 
                     /**
-                     * 设置希望转到的VPC网络的子网ID
-                     * @param _subnetId 希望转到的VPC网络的子网ID
+                     * 设置<p>希望转到的VPC网络的子网ID</p>
+                     * @param _subnetId <p>希望转到的VPC网络的子网ID</p>
                      * 
                      */
                     void SetSubnetId(const std::string& _subnetId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool SubnetIdHasBeenSet() const;
 
                     /**
-                     * 获取VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
-                     * @return VipReleaseDelay VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
+                     * 获取<p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
+                     * @return VipReleaseDelay <p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
                      * 
                      */
                     uint64_t GetVipReleaseDelay() const;
 
                     /**
-                     * 设置VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
-                     * @param _vipReleaseDelay VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
+                     * 设置<p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
+                     * @param _vipReleaseDelay <p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
                      * 
                      */
                     void SetVipReleaseDelay(const uint64_t& _vipReleaseDelay);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool VipReleaseDelayHasBeenSet() const;
 
                     /**
-                     * 获取指定vip变更，不填表示随机vip
-                     * @return Vip 指定vip变更，不填表示随机vip
+                     * 获取<p>指定vip变更，不填表示随机vip</p>
+                     * @return Vip <p>指定vip变更，不填表示随机vip</p>
                      * 
                      */
                     std::string GetVip() const;
 
                     /**
-                     * 设置指定vip变更，不填表示随机vip
-                     * @param _vip 指定vip变更，不填表示随机vip
+                     * 设置<p>指定vip变更，不填表示随机vip</p>
+                     * @param _vip <p>指定vip变更，不填表示随机vip</p>
                      * 
                      */
                     void SetVip(const std::string& _vip);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 希望转到的VPC网络的VpcId
+                     * <p>希望转到的VPC网络的VpcId</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * 希望转到的VPC网络的子网ID
+                     * <p>希望转到的VPC网络的子网ID</p>
                      */
                     std::string m_subnetId;
                     bool m_subnetIdHasBeenSet;
 
                     /**
-                     * VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
+                     * <p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
                      */
                     uint64_t m_vipReleaseDelay;
                     bool m_vipReleaseDelayHasBeenSet;
 
                     /**
-                     * 指定vip变更，不填表示随机vip
+                     * <p>指定vip变更，不填表示随机vip</p>
                      */
                     std::string m_vip;
                     bool m_vipHasBeenSet;

@@ -337,6 +337,48 @@ namespace TencentCloud
                      */
                     bool WarehouseIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+                     * @return JobSource <p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+                     * 
+                     */
+                    std::string GetJobSource() const;
+
+                    /**
+                     * 设置<p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+                     * @param _jobSource <p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+                     * 
+                     */
+                    void SetJobSource(const std::string& _jobSource);
+
+                    /**
+                     * 判断参数 JobSource 是否已赋值
+                     * @return JobSource 是否已赋值
+                     * 
+                     */
+                    bool JobSourceHasBeenSet() const;
+
+                    /**
+                     * 获取<p>任务子渠道标签：调用方传入则用，否则为空。</p>
+                     * @return SourceExtra <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+                     * 
+                     */
+                    std::string GetSourceExtra() const;
+
+                    /**
+                     * 设置<p>任务子渠道标签：调用方传入则用，否则为空。</p>
+                     * @param _sourceExtra <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+                     * 
+                     */
+                    void SetSourceExtra(const std::string& _sourceExtra);
+
+                    /**
+                     * 判断参数 SourceExtra 是否已赋值
+                     * @return SourceExtra 是否已赋值
+                     * 
+                     */
+                    bool SourceExtraHasBeenSet() const;
+
                 private:
 
                     /**
@@ -422,6 +464,18 @@ namespace TencentCloud
                      */
                     std::string m_warehouseId;
                     bool m_warehouseIdHasBeenSet;
+
+                    /**
+                     * <p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+                     */
+                    std::string m_jobSource;
+                    bool m_jobSourceHasBeenSet;
+
+                    /**
+                     * <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+                     */
+                    std::string m_sourceExtra;
+                    bool m_sourceExtraHasBeenSet;
 
                 };
             }

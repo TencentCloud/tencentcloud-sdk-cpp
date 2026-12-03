@@ -323,6 +323,27 @@ namespace TencentCloud
                      */
                     bool OperatorHasBeenSet() const;
 
+                    /**
+                     * 获取<p>目标探测状态。例如，ok 表示探测成功。</p>
+                     * @return Status <p>目标探测状态。例如，ok 表示探测成功。</p>
+                     * 
+                     */
+                    std::string GetStatus() const;
+
+                    /**
+                     * 设置<p>目标探测状态。例如，ok 表示探测成功。</p>
+                     * @param _status <p>目标探测状态。例如，ok 表示探测成功。</p>
+                     * 
+                     */
+                    void SetStatus(const std::string& _status);
+
+                    /**
+                     * 判断参数 Status 是否已赋值
+                     * @return Status 是否已赋值
+                     * 
+                     */
+                    bool StatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -403,6 +424,12 @@ namespace TencentCloud
                      */
                     std::string m_operator;
                     bool m_operatorHasBeenSet;
+
+                    /**
+                     * <p>目标探测状态。例如，ok 表示探测成功。</p>
+                     */
+                    std::string m_status;
+                    bool m_statusHasBeenSet;
 
                 };
             }

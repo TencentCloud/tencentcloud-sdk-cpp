@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取表ID
+                     * 获取<p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TableId 表ID
+                     * @return TableId <p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetTableId() const;
 
                     /**
-                     * 设置表ID
+                     * 设置<p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tableId 表ID
+                     * @param _tableId <p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool TableIdHasBeenSet() const;
 
                     /**
-                     * 获取统计日期
+                     * 获取<p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DayTime 统计日期
+                     * @return DayTime <p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDayTime() const;
 
                     /**
-                     * 设置统计日期
+                     * 设置<p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _dayTime 统计日期
+                     * @param _dayTime <p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool DayTimeHasBeenSet() const;
 
                     /**
-                     * 获取表热度
+                     * 获取<p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Heat 表热度
+                     * @return Heat <p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetHeat() const;
 
                     /**
-                     * 设置表热度
+                     * 设置<p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _heat 表热度
+                     * @param _heat <p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,18 +122,18 @@ namespace TencentCloud
                     bool HeatHasBeenSet() const;
 
                     /**
-                     * 获取表热度最大值
+                     * 获取<p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MaxHeat 表热度最大值
+                     * @return MaxHeat <p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetMaxHeat() const;
 
                     /**
-                     * 设置表热度最大值
+                     * 设置<p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _maxHeat 表热度最大值
+                     * @param _maxHeat <p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -149,28 +149,28 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 表ID
+                     * <p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_tableId;
                     bool m_tableIdHasBeenSet;
 
                     /**
-                     * 统计日期
+                     * <p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_dayTime;
                     bool m_dayTimeHasBeenSet;
 
                     /**
-                     * 表热度
+                     * <p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_heat;
                     bool m_heatHasBeenSet;
 
                     /**
-                     * 表热度最大值
+                     * <p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_maxHeat;

@@ -35,7 +35,9 @@ CreateJobDefinitionRequest::CreateJobDefinitionRequest() :
     m_customPropertiesHasBeenSet(false),
     m_envVarsHasBeenSet(false),
     m_runModeHasBeenSet(false),
-    m_warehouseIdHasBeenSet(false)
+    m_warehouseIdHasBeenSet(false),
+    m_jobSourceHasBeenSet(false),
+    m_sourceExtraHasBeenSet(false)
 {
 }
 
@@ -155,6 +157,22 @@ string CreateJobDefinitionRequest::ToJsonString() const
         string key = "WarehouseId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_warehouseId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_jobSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_jobSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sourceExtraHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SourceExtra";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_sourceExtra.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -371,6 +389,38 @@ void CreateJobDefinitionRequest::SetWarehouseId(const string& _warehouseId)
 bool CreateJobDefinitionRequest::WarehouseIdHasBeenSet() const
 {
     return m_warehouseIdHasBeenSet;
+}
+
+string CreateJobDefinitionRequest::GetJobSource() const
+{
+    return m_jobSource;
+}
+
+void CreateJobDefinitionRequest::SetJobSource(const string& _jobSource)
+{
+    m_jobSource = _jobSource;
+    m_jobSourceHasBeenSet = true;
+}
+
+bool CreateJobDefinitionRequest::JobSourceHasBeenSet() const
+{
+    return m_jobSourceHasBeenSet;
+}
+
+string CreateJobDefinitionRequest::GetSourceExtra() const
+{
+    return m_sourceExtra;
+}
+
+void CreateJobDefinitionRequest::SetSourceExtra(const string& _sourceExtra)
+{
+    m_sourceExtra = _sourceExtra;
+    m_sourceExtraHasBeenSet = true;
+}
+
+bool CreateJobDefinitionRequest::SourceExtraHasBeenSet() const
+{
+    return m_sourceExtraHasBeenSet;
 }
 
 

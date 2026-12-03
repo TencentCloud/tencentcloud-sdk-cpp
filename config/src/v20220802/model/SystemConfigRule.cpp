@@ -34,7 +34,10 @@ SystemConfigRule::SystemConfigRule() :
     m_triggerTypeHasBeenSet(false),
     m_descriptionHasBeenSet(false),
     m_referenceCountHasBeenSet(false),
-    m_identifierTypeHasBeenSet(false)
+    m_identifierTypeHasBeenSet(false),
+    m_ruleNameEnHasBeenSet(false),
+    m_labelEnHasBeenSet(false),
+    m_descriptionEnHasBeenSet(false)
 {
 }
 
@@ -212,6 +215,39 @@ CoreInternalOutcome SystemConfigRule::Deserialize(const rapidjson::Value &value)
         m_identifierTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("RuleNameEn") && !value["RuleNameEn"].IsNull())
+    {
+        if (!value["RuleNameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SystemConfigRule.RuleNameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_ruleNameEn = string(value["RuleNameEn"].GetString());
+        m_ruleNameEnHasBeenSet = true;
+    }
+
+    if (value.HasMember("LabelEn") && !value["LabelEn"].IsNull())
+    {
+        if (!value["LabelEn"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `SystemConfigRule.LabelEn` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["LabelEn"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_labelEn.push_back((*itr).GetString());
+        }
+        m_labelEnHasBeenSet = true;
+    }
+
+    if (value.HasMember("DescriptionEn") && !value["DescriptionEn"].IsNull())
+    {
+        if (!value["DescriptionEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SystemConfigRule.DescriptionEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_descriptionEn = string(value["DescriptionEn"].GetString());
+        m_descriptionEnHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -358,6 +394,35 @@ void SystemConfigRule::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "IdentifierType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_identifierType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ruleNameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RuleNameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_ruleNameEn.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_labelEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LabelEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_labelEn.begin(); itr != m_labelEn.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_descriptionEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DescriptionEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_descriptionEn.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -585,5 +650,53 @@ void SystemConfigRule::SetIdentifierType(const string& _identifierType)
 bool SystemConfigRule::IdentifierTypeHasBeenSet() const
 {
     return m_identifierTypeHasBeenSet;
+}
+
+string SystemConfigRule::GetRuleNameEn() const
+{
+    return m_ruleNameEn;
+}
+
+void SystemConfigRule::SetRuleNameEn(const string& _ruleNameEn)
+{
+    m_ruleNameEn = _ruleNameEn;
+    m_ruleNameEnHasBeenSet = true;
+}
+
+bool SystemConfigRule::RuleNameEnHasBeenSet() const
+{
+    return m_ruleNameEnHasBeenSet;
+}
+
+vector<string> SystemConfigRule::GetLabelEn() const
+{
+    return m_labelEn;
+}
+
+void SystemConfigRule::SetLabelEn(const vector<string>& _labelEn)
+{
+    m_labelEn = _labelEn;
+    m_labelEnHasBeenSet = true;
+}
+
+bool SystemConfigRule::LabelEnHasBeenSet() const
+{
+    return m_labelEnHasBeenSet;
+}
+
+string SystemConfigRule::GetDescriptionEn() const
+{
+    return m_descriptionEn;
+}
+
+void SystemConfigRule::SetDescriptionEn(const string& _descriptionEn)
+{
+    m_descriptionEn = _descriptionEn;
+    m_descriptionEnHasBeenSet = true;
+}
+
+bool SystemConfigRule::DescriptionEnHasBeenSet() const
+{
+    return m_descriptionEnHasBeenSet;
 }
 

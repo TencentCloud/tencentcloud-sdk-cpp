@@ -261,6 +261,48 @@ namespace TencentCloud
                      */
                     bool ResourceTypesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>描述英文字段</p>
+                     * @return DescriptionEn <p>描述英文字段</p>
+                     * 
+                     */
+                    std::string GetDescriptionEn() const;
+
+                    /**
+                     * 设置<p>描述英文字段</p>
+                     * @param _descriptionEn <p>描述英文字段</p>
+                     * 
+                     */
+                    void SetDescriptionEn(const std::string& _descriptionEn);
+
+                    /**
+                     * 判断参数 DescriptionEn 是否已赋值
+                     * @return DescriptionEn 是否已赋值
+                     * 
+                     */
+                    bool DescriptionEnHasBeenSet() const;
+
+                    /**
+                     * 获取<p>规则名称英文字段</p>
+                     * @return RuleNameEn <p>规则名称英文字段</p>
+                     * 
+                     */
+                    std::string GetRuleNameEn() const;
+
+                    /**
+                     * 设置<p>规则名称英文字段</p>
+                     * @param _ruleNameEn <p>规则名称英文字段</p>
+                     * 
+                     */
+                    void SetRuleNameEn(const std::string& _ruleNameEn);
+
+                    /**
+                     * 判断参数 RuleNameEn 是否已赋值
+                     * @return RuleNameEn 是否已赋值
+                     * 
+                     */
+                    bool RuleNameEnHasBeenSet() const;
+
                 private:
 
                     /**
@@ -322,6 +364,18 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_resourceTypes;
                     bool m_resourceTypesHasBeenSet;
+
+                    /**
+                     * <p>描述英文字段</p>
+                     */
+                    std::string m_descriptionEn;
+                    bool m_descriptionEnHasBeenSet;
+
+                    /**
+                     * <p>规则名称英文字段</p>
+                     */
+                    std::string m_ruleNameEn;
+                    bool m_ruleNameEnHasBeenSet;
 
                 };
             }

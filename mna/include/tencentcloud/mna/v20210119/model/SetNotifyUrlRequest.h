@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取告警通知回调url
-                     * @return NotifyUrl 告警通知回调url
+                     * 获取<p>告警通知回调url</p>
+                     * @return NotifyUrl <p>告警通知回调url</p>
                      * 
                      */
                     std::string GetNotifyUrl() const;
 
                     /**
-                     * 设置告警通知回调url
-                     * @param _notifyUrl 告警通知回调url
+                     * 设置<p>告警通知回调url</p>
+                     * @param _notifyUrl <p>告警通知回调url</p>
                      * 
                      */
                     void SetNotifyUrl(const std::string& _notifyUrl);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool NotifyUrlHasBeenSet() const;
 
                     /**
-                     * 获取告警通知回调key
-                     * @return CallbackKey 告警通知回调key
+                     * 获取<p>告警通知回调key</p>
+                     * @return CallbackKey <p>告警通知回调key</p>
                      * 
                      */
                     std::string GetCallbackKey() const;
 
                     /**
-                     * 设置告警通知回调key
-                     * @param _callbackKey 告警通知回调key
+                     * 设置<p>告警通知回调key</p>
+                     * @param _callbackKey <p>告警通知回调key</p>
                      * 
                      */
                     void SetCallbackKey(const std::string& _callbackKey);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool CallbackKeyHasBeenSet() const;
 
                     /**
-                     * 获取流量包的告警阈值
-                     * @return AlarmValue 流量包的告警阈值
+                     * 获取<p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
+                     * @return AlarmValue <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
                      * 
                      */
                     int64_t GetAlarmValue() const;
 
                     /**
-                     * 设置流量包的告警阈值
-                     * @param _alarmValue 流量包的告警阈值
+                     * 设置<p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
+                     * @param _alarmValue <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
                      * 
                      */
                     void SetAlarmValue(const int64_t& _alarmValue);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 告警通知回调url
+                     * <p>告警通知回调url</p>
                      */
                     std::string m_notifyUrl;
                     bool m_notifyUrlHasBeenSet;
 
                     /**
-                     * 告警通知回调key
+                     * <p>告警通知回调key</p>
                      */
                     std::string m_callbackKey;
                     bool m_callbackKeyHasBeenSet;
 
                     /**
-                     * 流量包的告警阈值
+                     * <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
                      */
                     int64_t m_alarmValue;
                     bool m_alarmValueHasBeenSet;
