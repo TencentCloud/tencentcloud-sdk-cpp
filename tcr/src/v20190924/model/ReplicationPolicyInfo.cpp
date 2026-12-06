@@ -26,6 +26,7 @@ ReplicationPolicyInfo::ReplicationPolicyInfo() :
     m_descriptionHasBeenSet(false),
     m_filtersHasBeenSet(false),
     m_overrideHasBeenSet(false),
+    m_deletionHasBeenSet(false),
     m_enabledHasBeenSet(false),
     m_srcResourceHasBeenSet(false),
     m_destResourceHasBeenSet(false),
@@ -97,6 +98,16 @@ CoreInternalOutcome ReplicationPolicyInfo::Deserialize(const rapidjson::Value &v
         }
         m_override = value["Override"].GetBool();
         m_overrideHasBeenSet = true;
+    }
+
+    if (value.HasMember("Deletion") && !value["Deletion"].IsNull())
+    {
+        if (!value["Deletion"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ReplicationPolicyInfo.Deletion` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_deletion = value["Deletion"].GetBool();
+        m_deletionHasBeenSet = true;
     }
 
     if (value.HasMember("Enabled") && !value["Enabled"].IsNull())
@@ -201,6 +212,14 @@ void ReplicationPolicyInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "Override";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_override, allocator);
+    }
+
+    if (m_deletionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Deletion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_deletion, allocator);
     }
 
     if (m_enabledHasBeenSet)
@@ -324,6 +343,22 @@ void ReplicationPolicyInfo::SetOverride(const bool& _override)
 bool ReplicationPolicyInfo::OverrideHasBeenSet() const
 {
     return m_overrideHasBeenSet;
+}
+
+bool ReplicationPolicyInfo::GetDeletion() const
+{
+    return m_deletion;
+}
+
+void ReplicationPolicyInfo::SetDeletion(const bool& _deletion)
+{
+    m_deletion = _deletion;
+    m_deletionHasBeenSet = true;
+}
+
+bool ReplicationPolicyInfo::DeletionHasBeenSet() const
+{
+    return m_deletionHasBeenSet;
 }
 
 bool ReplicationPolicyInfo::GetEnabled() const

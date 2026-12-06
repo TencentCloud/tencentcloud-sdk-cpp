@@ -41,7 +41,8 @@ PlanInfo::PlanInfo() :
     m_flowControlSettingsHasBeenSet(false),
     m_enableObjectAclHasBeenSet(false),
     m_enableObjectTagsHasBeenSet(false),
-    m_productTypeHasBeenSet(false)
+    m_productTypeHasBeenSet(false),
+    m_latestBackupStateHasBeenSet(false)
 {
 }
 
@@ -289,6 +290,16 @@ CoreInternalOutcome PlanInfo::Deserialize(const rapidjson::Value &value)
         m_productTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("LatestBackupState") && !value["LatestBackupState"].IsNull())
+    {
+        if (!value["LatestBackupState"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PlanInfo.LatestBackupState` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_latestBackupState = string(value["LatestBackupState"].GetString());
+        m_latestBackupStateHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -490,6 +501,14 @@ void PlanInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "ProductType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_productType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_latestBackupStateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LatestBackupState";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_latestBackupState.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -829,5 +848,21 @@ void PlanInfo::SetProductType(const string& _productType)
 bool PlanInfo::ProductTypeHasBeenSet() const
 {
     return m_productTypeHasBeenSet;
+}
+
+string PlanInfo::GetLatestBackupState() const
+{
+    return m_latestBackupState;
+}
+
+void PlanInfo::SetLatestBackupState(const string& _latestBackupState)
+{
+    m_latestBackupState = _latestBackupState;
+    m_latestBackupStateHasBeenSet = true;
+}
+
+bool PlanInfo::LatestBackupStateHasBeenSet() const
+{
+    return m_latestBackupStateHasBeenSet;
 }
 

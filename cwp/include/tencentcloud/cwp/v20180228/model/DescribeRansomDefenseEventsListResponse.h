@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取事件列表
-                     * @return List 事件列表
+                     * 获取<p>事件列表</p>
+                     * @return List <p>事件列表</p>
                      * 
                      */
                     std::vector<RansomDefenseEvent> GetList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ListHasBeenSet() const;
 
                     /**
-                     * 获取分页查询记录总数
-                     * @return TotalCount 分页查询记录总数
+                     * 获取<p>分页查询记录总数</p>
+                     * @return TotalCount <p>分页查询记录总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 事件列表
+                     * <p>事件列表</p>
                      */
                     std::vector<RansomDefenseEvent> m_list;
                     bool m_listHasBeenSet;
 
                     /**
-                     * 分页查询记录总数
+                     * <p>分页查询记录总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

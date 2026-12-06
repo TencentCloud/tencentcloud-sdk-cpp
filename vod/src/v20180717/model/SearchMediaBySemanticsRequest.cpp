@@ -30,6 +30,7 @@ SearchMediaBySemanticsRequest::SearchMediaBySemanticsRequest() :
     m_knowledgeBaseIdHasBeenSet(false),
     m_limitHasBeenSet(false),
     m_categoriesHasBeenSet(false),
+    m_classIdsHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_personsHasBeenSet(false),
     m_taskTypesHasBeenSet(false)
@@ -101,6 +102,19 @@ string SearchMediaBySemanticsRequest::ToJsonString() const
         for (auto itr = m_categories.begin(); itr != m_categories.end(); ++itr)
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_classIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ClassIds";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_classIds.begin(); itr != m_classIds.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
         }
     }
 
@@ -261,6 +275,22 @@ void SearchMediaBySemanticsRequest::SetCategories(const vector<string>& _categor
 bool SearchMediaBySemanticsRequest::CategoriesHasBeenSet() const
 {
     return m_categoriesHasBeenSet;
+}
+
+vector<int64_t> SearchMediaBySemanticsRequest::GetClassIds() const
+{
+    return m_classIds;
+}
+
+void SearchMediaBySemanticsRequest::SetClassIds(const vector<int64_t>& _classIds)
+{
+    m_classIds = _classIds;
+    m_classIdsHasBeenSet = true;
+}
+
+bool SearchMediaBySemanticsRequest::ClassIdsHasBeenSet() const
+{
+    return m_classIdsHasBeenSet;
 }
 
 vector<string> SearchMediaBySemanticsRequest::GetTags() const

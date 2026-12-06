@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取备份策略ID
-                     * @return AutoBackupPolicyId 备份策略ID
+                     * 获取<p>备份策略ID</p>
+                     * @return AutoBackupPolicyId <p>备份策略ID</p>
                      * 
                      */
                     std::string GetAutoBackupPolicyId() const;
 
                     /**
-                     * 设置备份策略ID
-                     * @param _autoBackupPolicyId 备份策略ID
+                     * 设置<p>备份策略ID</p>
+                     * @param _autoBackupPolicyId <p>备份策略ID</p>
                      * 
                      */
                     void SetAutoBackupPolicyId(const std::string& _autoBackupPolicyId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AutoBackupPolicyIdHasBeenSet() const;
 
                     /**
-                     * 获取修改时间
-                     * @return ModifyTime 修改时间
+                     * 获取<p>修改时间</p>
+                     * @return ModifyTime <p>修改时间</p>
                      * 
                      */
                     std::string GetModifyTime() const;
 
                     /**
-                     * 设置修改时间
-                     * @param _modifyTime 修改时间
+                     * 设置<p>修改时间</p>
+                     * @param _modifyTime <p>修改时间</p>
                      * 
                      */
                     void SetModifyTime(const std::string& _modifyTime);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ModifyTimeHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
-                     * @return CreateTime 创建时间
+                     * 获取<p>创建时间</p>
+                     * @return CreateTime <p>创建时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置创建时间
-                     * @param _createTime 创建时间
+                     * 设置<p>创建时间</p>
+                     * @param _createTime <p>创建时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取APP ID
-                     * @return AppId APP ID
+                     * 获取<p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
+                     * @return AppId <p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置APP ID
-                     * @param _appId APP ID
+                     * 设置<p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
+                     * @param _appId <p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取备份数量
-                     * @return BackupCount 备份数量
+                     * 获取<p>备份数量</p>
+                     * @return BackupCount <p>备份数量</p>
                      * 
                      */
                     uint64_t GetBackupCount() const;
 
                     /**
-                     * 设置备份数量
-                     * @param _backupCount 备份数量
+                     * 设置<p>备份数量</p>
+                     * @param _backupCount <p>备份数量</p>
                      * 
                      */
                     void SetBackupCount(const uint64_t& _backupCount);
@@ -173,18 +173,18 @@ namespace TencentCloud
                     bool BackupCountHasBeenSet() const;
 
                     /**
-                     * 获取上次执行时间
+                     * 获取<p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return LastTriggerTime 上次执行时间
+                     * @return LastTriggerTime <p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetLastTriggerTime() const;
 
                     /**
-                     * 设置上次执行时间
+                     * 设置<p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _lastTriggerTime 上次执行时间
+                     * @param _lastTriggerTime <p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -198,18 +198,18 @@ namespace TencentCloud
                     bool LastTriggerTimeHasBeenSet() const;
 
                     /**
-                     * 获取上次执行错误信息，如果为空表示上次执行成功。
+                     * 获取<p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return LastTriggerError 上次执行错误信息，如果为空表示上次执行成功。
+                     * @return LastTriggerError <p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetLastTriggerError() const;
 
                     /**
-                     * 设置上次执行错误信息，如果为空表示上次执行成功。
+                     * 设置<p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _lastTriggerError 上次执行错误信息，如果为空表示上次执行成功。
+                     * @param _lastTriggerError <p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -222,57 +222,89 @@ namespace TencentCloud
                      */
                     bool LastTriggerErrorHasBeenSet() const;
 
+                    /**
+                     * 获取<p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return LatestBackupState <p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetLatestBackupState() const;
+
+                    /**
+                     * 设置<p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _latestBackupState <p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetLatestBackupState(const std::string& _latestBackupState);
+
+                    /**
+                     * 判断参数 LatestBackupState 是否已赋值
+                     * @return LatestBackupState 是否已赋值
+                     * 
+                     */
+                    bool LatestBackupStateHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 备份策略ID
+                     * <p>备份策略ID</p>
                      */
                     std::string m_autoBackupPolicyId;
                     bool m_autoBackupPolicyIdHasBeenSet;
 
                     /**
-                     * 修改时间
+                     * <p>修改时间</p>
                      */
                     std::string m_modifyTime;
                     bool m_modifyTimeHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * APP ID
+                     * <p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * 备份数量
+                     * <p>备份数量</p>
                      */
                     uint64_t m_backupCount;
                     bool m_backupCountHasBeenSet;
 
                     /**
-                     * 上次执行时间
+                     * <p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_lastTriggerTime;
                     bool m_lastTriggerTimeHasBeenSet;
 
                     /**
-                     * 上次执行错误信息，如果为空表示上次执行成功。
+                     * <p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_lastTriggerError;
                     bool m_lastTriggerErrorHasBeenSet;
+
+                    /**
+                     * <p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_latestBackupState;
+                    bool m_latestBackupStateHasBeenSet;
 
                 };
             }

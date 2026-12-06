@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool QueueTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
-                     * @return QueueName <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+                     * 获取<p>队列名称</p>
+                     * @return QueueName <p>队列名称</p>
                      * 
                      */
                     std::string GetQueueName() const;
 
                     /**
-                     * 设置<p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
-                     * @param _queueName <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+                     * 设置<p>队列名称</p>
+                     * @param _queueName <p>队列名称</p>
                      * 
                      */
                     void SetQueueName(const std::string& _queueName);
@@ -169,6 +169,48 @@ namespace TencentCloud
                      */
                     bool DescriptionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
+                     * @return HybridElasticEnabled <p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
+                     * 
+                     */
+                    bool GetHybridElasticEnabled() const;
+
+                    /**
+                     * 设置<p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
+                     * @param _hybridElasticEnabled <p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
+                     * 
+                     */
+                    void SetHybridElasticEnabled(const bool& _hybridElasticEnabled);
+
+                    /**
+                     * 判断参数 HybridElasticEnabled 是否已赋值
+                     * @return HybridElasticEnabled 是否已赋值
+                     * 
+                     */
+                    bool HybridElasticEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
+                     * @return MaxElasticCu <p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
+                     * 
+                     */
+                    int64_t GetMaxElasticCu() const;
+
+                    /**
+                     * 设置<p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
+                     * @param _maxElasticCu <p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
+                     * 
+                     */
+                    void SetMaxElasticCu(const int64_t& _maxElasticCu);
+
+                    /**
+                     * 判断参数 MaxElasticCu 是否已赋值
+                     * @return MaxElasticCu 是否已赋值
+                     * 
+                     */
+                    bool MaxElasticCuHasBeenSet() const;
+
                 private:
 
                     /**
@@ -190,7 +232,7 @@ namespace TencentCloud
                     bool m_queueTypeHasBeenSet;
 
                     /**
-                     * <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+                     * <p>队列名称</p>
                      */
                     std::string m_queueName;
                     bool m_queueNameHasBeenSet;
@@ -206,6 +248,18 @@ namespace TencentCloud
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
+
+                    /**
+                     * <p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
+                     */
+                    bool m_hybridElasticEnabled;
+                    bool m_hybridElasticEnabledHasBeenSet;
+
+                    /**
+                     * <p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
+                     */
+                    int64_t m_maxElasticCu;
+                    bool m_maxElasticCuHasBeenSet;
 
                 };
             }

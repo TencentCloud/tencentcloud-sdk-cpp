@@ -24,6 +24,7 @@ set(clb_public_header_model
   include/tencentcloud/clb/v20180317/model/ExtraInfo.h
   include/tencentcloud/clb/v20180317/model/DescribeRewriteResponse.h
   include/tencentcloud/clb/v20180317/model/ModelRouterModel.h
+  include/tencentcloud/clb/v20180317/model/QoSConfig.h
   include/tencentcloud/clb/v20180317/model/DescribeLoadBalancerTrafficResponse.h
   include/tencentcloud/clb/v20180317/model/RsTagRule.h
   include/tencentcloud/clb/v20180317/model/DescribeCustomizedConfigListResponse.h
@@ -105,6 +106,7 @@ set(clb_public_header_model
   include/tencentcloud/clb/v20180317/model/ModifyModelRouterAttributesRequest.h
   include/tencentcloud/clb/v20180317/model/ModelRouterLog.h
   include/tencentcloud/clb/v20180317/model/DescribeLoadBalancersRequest.h
+  include/tencentcloud/clb/v20180317/model/ModelWatermarks.h
   include/tencentcloud/clb/v20180317/model/RemoveModelKeyResponse.h
   include/tencentcloud/clb/v20180317/model/RealtimeRoutingStrategyArgs.h
   include/tencentcloud/clb/v20180317/model/RegenerateKeysRequest.h
@@ -194,6 +196,7 @@ set(clb_public_header_model
   include/tencentcloud/clb/v20180317/model/ModifyBudgetAttributesRequest.h
   include/tencentcloud/clb/v20180317/model/InquiryPriceRefundLoadBalancerResponse.h
   include/tencentcloud/clb/v20180317/model/DescribeClusterResourcesRequest.h
+  include/tencentcloud/clb/v20180317/model/Watermarks.h
   include/tencentcloud/clb/v20180317/model/ModifyTargetGroupAttributeResponse.h
   include/tencentcloud/clb/v20180317/model/DescribeSupportedProvidersResponse.h
   include/tencentcloud/clb/v20180317/model/Backend.h
@@ -506,6 +509,7 @@ set(clb_src
   src/v20180317/model/ExtraInfo.cpp
   src/v20180317/model/DescribeRewriteResponse.cpp
   src/v20180317/model/ModelRouterModel.cpp
+  src/v20180317/model/QoSConfig.cpp
   src/v20180317/model/DescribeLoadBalancerTrafficResponse.cpp
   src/v20180317/model/RsTagRule.cpp
   src/v20180317/model/DescribeCustomizedConfigListResponse.cpp
@@ -587,6 +591,7 @@ set(clb_src
   src/v20180317/model/ModifyModelRouterAttributesRequest.cpp
   src/v20180317/model/ModelRouterLog.cpp
   src/v20180317/model/DescribeLoadBalancersRequest.cpp
+  src/v20180317/model/ModelWatermarks.cpp
   src/v20180317/model/RemoveModelKeyResponse.cpp
   src/v20180317/model/RealtimeRoutingStrategyArgs.cpp
   src/v20180317/model/RegenerateKeysRequest.cpp
@@ -676,6 +681,7 @@ set(clb_src
   src/v20180317/model/ModifyBudgetAttributesRequest.cpp
   src/v20180317/model/InquiryPriceRefundLoadBalancerResponse.cpp
   src/v20180317/model/DescribeClusterResourcesRequest.cpp
+  src/v20180317/model/Watermarks.cpp
   src/v20180317/model/ModifyTargetGroupAttributeResponse.cpp
   src/v20180317/model/DescribeSupportedProvidersResponse.cpp
   src/v20180317/model/Backend.cpp

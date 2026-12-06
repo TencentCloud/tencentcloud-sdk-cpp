@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool EnterpriseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
-                     * @return Type <p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+                     * 获取<p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
+                     * @return Type <p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
-                     * @param _type <p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+                     * 设置<p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
+                     * @param _type <p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -479,7 +479,7 @@ namespace TencentCloud
                     bool m_enterpriseIdHasBeenSet;
 
                     /**
-                     * <p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+                     * <p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;

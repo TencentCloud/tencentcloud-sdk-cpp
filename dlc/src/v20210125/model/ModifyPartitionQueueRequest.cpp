@@ -29,7 +29,9 @@ ModifyPartitionQueueRequest::ModifyPartitionQueueRequest() :
     m_aliasHasBeenSet(false),
     m_descriptionHasBeenSet(false),
     m_resourceUsagesHasBeenSet(false),
-    m_queueTypeHasBeenSet(false)
+    m_queueTypeHasBeenSet(false),
+    m_maxElasticCuHasBeenSet(false),
+    m_hybridElasticEnabledHasBeenSet(false)
 {
 }
 
@@ -101,6 +103,22 @@ string ModifyPartitionQueueRequest::ToJsonString() const
         string key = "QueueType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_queueType, allocator);
+    }
+
+    if (m_maxElasticCuHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaxElasticCu";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_maxElasticCu, allocator);
+    }
+
+    if (m_hybridElasticEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HybridElasticEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_hybridElasticEnabled, allocator);
     }
 
 
@@ -221,6 +239,38 @@ void ModifyPartitionQueueRequest::SetQueueType(const int64_t& _queueType)
 bool ModifyPartitionQueueRequest::QueueTypeHasBeenSet() const
 {
     return m_queueTypeHasBeenSet;
+}
+
+int64_t ModifyPartitionQueueRequest::GetMaxElasticCu() const
+{
+    return m_maxElasticCu;
+}
+
+void ModifyPartitionQueueRequest::SetMaxElasticCu(const int64_t& _maxElasticCu)
+{
+    m_maxElasticCu = _maxElasticCu;
+    m_maxElasticCuHasBeenSet = true;
+}
+
+bool ModifyPartitionQueueRequest::MaxElasticCuHasBeenSet() const
+{
+    return m_maxElasticCuHasBeenSet;
+}
+
+bool ModifyPartitionQueueRequest::GetHybridElasticEnabled() const
+{
+    return m_hybridElasticEnabled;
+}
+
+void ModifyPartitionQueueRequest::SetHybridElasticEnabled(const bool& _hybridElasticEnabled)
+{
+    m_hybridElasticEnabled = _hybridElasticEnabled;
+    m_hybridElasticEnabledHasBeenSet = true;
+}
+
+bool ModifyPartitionQueueRequest::HybridElasticEnabledHasBeenSet() const
+{
+    return m_hybridElasticEnabledHasBeenSet;
 }
 
 

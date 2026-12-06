@@ -25,7 +25,8 @@ using namespace std;
 DescribeTDEMBusinessSystemsRequest::DescribeTDEMBusinessSystemsRequest() :
     m_offsetHasBeenSet(false),
     m_limitHasBeenSet(false),
-    m_demoModeHasBeenSet(false)
+    m_demoModeHasBeenSet(false),
+    m_keywordHasBeenSet(false)
 {
 }
 
@@ -58,6 +59,14 @@ string DescribeTDEMBusinessSystemsRequest::ToJsonString() const
         string key = "DemoMode";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_demoMode, allocator);
+    }
+
+    if (m_keywordHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Keyword";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_keyword.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -114,6 +123,22 @@ void DescribeTDEMBusinessSystemsRequest::SetDemoMode(const bool& _demoMode)
 bool DescribeTDEMBusinessSystemsRequest::DemoModeHasBeenSet() const
 {
     return m_demoModeHasBeenSet;
+}
+
+string DescribeTDEMBusinessSystemsRequest::GetKeyword() const
+{
+    return m_keyword;
+}
+
+void DescribeTDEMBusinessSystemsRequest::SetKeyword(const string& _keyword)
+{
+    m_keyword = _keyword;
+    m_keywordHasBeenSet = true;
+}
+
+bool DescribeTDEMBusinessSystemsRequest::KeywordHasBeenSet() const
+{
+    return m_keywordHasBeenSet;
 }
 
 

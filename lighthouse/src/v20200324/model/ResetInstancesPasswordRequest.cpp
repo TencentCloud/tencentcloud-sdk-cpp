@@ -25,7 +25,8 @@ using namespace std;
 ResetInstancesPasswordRequest::ResetInstancesPasswordRequest() :
     m_instanceIdsHasBeenSet(false),
     m_passwordHasBeenSet(false),
-    m_userNameHasBeenSet(false)
+    m_userNameHasBeenSet(false),
+    m_usernameHasBeenSet(false)
 {
 }
 
@@ -63,6 +64,14 @@ string ResetInstancesPasswordRequest::ToJsonString() const
         string key = "UserName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_userName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_usernameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Username";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_username.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -119,6 +128,22 @@ void ResetInstancesPasswordRequest::SetUserName(const string& _userName)
 bool ResetInstancesPasswordRequest::UserNameHasBeenSet() const
 {
     return m_userNameHasBeenSet;
+}
+
+string ResetInstancesPasswordRequest::GetUsername() const
+{
+    return m_username;
+}
+
+void ResetInstancesPasswordRequest::SetUsername(const string& _username)
+{
+    m_username = _username;
+    m_usernameHasBeenSet = true;
+}
+
+bool ResetInstancesPasswordRequest::UsernameHasBeenSet() const
+{
+    return m_usernameHasBeenSet;
 }
 
 

@@ -33,6 +33,7 @@ PartitionInfo::PartitionInfo() :
     m_createTimeHasBeenSet(false),
     m_updateTimeHasBeenSet(false),
     m_expireTimeHasBeenSet(false),
+    m_isolatedTimeHasBeenSet(false),
     m_resourcePoolKindHasBeenSet(false),
     m_externalClusterIdHasBeenSet(false),
     m_tagsHasBeenSet(false)
@@ -182,6 +183,16 @@ CoreInternalOutcome PartitionInfo::Deserialize(const rapidjson::Value &value)
         }
         m_expireTime = string(value["ExpireTime"].GetString());
         m_expireTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsolatedTime") && !value["IsolatedTime"].IsNull())
+    {
+        if (!value["IsolatedTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PartitionInfo.IsolatedTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_isolatedTime = string(value["IsolatedTime"].GetString());
+        m_isolatedTimeHasBeenSet = true;
     }
 
     if (value.HasMember("ResourcePoolKind") && !value["ResourcePoolKind"].IsNull())
@@ -339,6 +350,14 @@ void PartitionInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "ExpireTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_expireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_isolatedTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsolatedTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_isolatedTime.c_str(), allocator).Move(), allocator);
     }
 
     if (m_resourcePoolKindHasBeenSet)
@@ -565,6 +584,22 @@ void PartitionInfo::SetExpireTime(const string& _expireTime)
 bool PartitionInfo::ExpireTimeHasBeenSet() const
 {
     return m_expireTimeHasBeenSet;
+}
+
+string PartitionInfo::GetIsolatedTime() const
+{
+    return m_isolatedTime;
+}
+
+void PartitionInfo::SetIsolatedTime(const string& _isolatedTime)
+{
+    m_isolatedTime = _isolatedTime;
+    m_isolatedTimeHasBeenSet = true;
+}
+
+bool PartitionInfo::IsolatedTimeHasBeenSet() const
+{
+    return m_isolatedTimeHasBeenSet;
 }
 
 string PartitionInfo::GetResourcePoolKind() const

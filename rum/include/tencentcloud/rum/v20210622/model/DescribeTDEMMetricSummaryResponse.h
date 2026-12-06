@@ -77,6 +77,20 @@ namespace TencentCloud
                      */
                     bool ResultsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
+                     * @return MaybeUncollected <p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
+                     * 
+                     */
+                    bool GetMaybeUncollected() const;
+
+                    /**
+                     * 判断参数 MaybeUncollected 是否已赋值
+                     * @return MaybeUncollected 是否已赋值
+                     * 
+                     */
+                    bool MaybeUncollectedHasBeenSet() const;
+
                 private:
 
                     /**
@@ -92,6 +106,12 @@ namespace TencentCloud
                      */
                     std::vector<MetricSummaryBatchItem> m_results;
                     bool m_resultsHasBeenSet;
+
+                    /**
+                     * <p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
+                     */
+                    bool m_maybeUncollected;
+                    bool m_maybeUncollectedHasBeenSet;
 
                 };
             }

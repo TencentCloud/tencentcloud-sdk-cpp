@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取分页参数 最大100条
-                     * @return Limit 分页参数 最大100条
+                     * 获取<p>分页参数 最大100条</p>
+                     * @return Limit <p>分页参数 最大100条</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置分页参数 最大100条
-                     * @param _limit 分页参数 最大100条
+                     * 设置<p>分页参数 最大100条</p>
+                     * @param _limit <p>分页参数 最大100条</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取分页参数
-                     * @return Offset 分页参数
+                     * 获取<p>分页参数</p>
+                     * @return Offset <p>分页参数</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页参数
-                     * @param _offset 分页参数
+                     * 设置<p>分页参数</p>
+                     * @param _offset <p>分页参数</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -86,27 +86,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
-                     * @return Filters 过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
+                     * 获取<p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
+                     * @return Filters <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
-                     * @param _filters 过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
+                     * 设置<p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
+                     * @param _filters <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -119,15 +107,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取排序方法 ASC DESC
-                     * @return Order 排序方法 ASC DESC
+                     * 获取<p>排序方法 ASC DESC</p>
+                     * @return Order <p>排序方法 ASC DESC</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置排序方法 ASC DESC
-                     * @param _order 排序方法 ASC DESC
+                     * 设置<p>排序方法 ASC DESC</p>
+                     * @param _order <p>排序方法 ASC DESC</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -140,15 +128,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取排序字段支持CreateTime
-                     * @return By 排序字段支持CreateTime
+                     * 获取<p>排序字段支持CreateTime</p>
+                     * @return By <p>排序字段支持CreateTime</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置排序字段支持CreateTime
-                     * @param _by 排序字段支持CreateTime
+                     * 设置<p>排序字段支持CreateTime</p>
+                     * @param _by <p>排序字段支持CreateTime</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -161,15 +149,15 @@ namespace TencentCloud
                     bool ByHasBeenSet() const;
 
                     /**
-                     * 获取事件创建起始时间
-                     * @return CreateBeginTime 事件创建起始时间
+                     * 获取<p>事件创建起始时间</p>
+                     * @return CreateBeginTime <p>事件创建起始时间</p>
                      * 
                      */
                     std::string GetCreateBeginTime() const;
 
                     /**
-                     * 设置事件创建起始时间
-                     * @param _createBeginTime 事件创建起始时间
+                     * 设置<p>事件创建起始时间</p>
+                     * @param _createBeginTime <p>事件创建起始时间</p>
                      * 
                      */
                     void SetCreateBeginTime(const std::string& _createBeginTime);
@@ -182,15 +170,15 @@ namespace TencentCloud
                     bool CreateBeginTimeHasBeenSet() const;
 
                     /**
-                     * 获取事件创建结束时间
-                     * @return CreateEndTime 事件创建结束时间
+                     * 获取<p>事件创建结束时间</p>
+                     * @return CreateEndTime <p>事件创建结束时间</p>
                      * 
                      */
                     std::string GetCreateEndTime() const;
 
                     /**
-                     * 设置事件创建结束时间
-                     * @param _createEndTime 事件创建结束时间
+                     * 设置<p>事件创建结束时间</p>
+                     * @param _createEndTime <p>事件创建结束时间</p>
                      * 
                      */
                     void SetCreateEndTime(const std::string& _createEndTime);
@@ -205,46 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 分页参数 最大100条
+                     * <p>分页参数 最大100条</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 分页参数
+                     * <p>分页参数</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
+                     * <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 排序方法 ASC DESC
+                     * <p>排序方法 ASC DESC</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * 排序字段支持CreateTime
+                     * <p>排序字段支持CreateTime</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;
 
                     /**
-                     * 事件创建起始时间
+                     * <p>事件创建起始时间</p>
                      */
                     std::string m_createBeginTime;
                     bool m_createBeginTimeHasBeenSet;
 
                     /**
-                     * 事件创建结束时间
+                     * <p>事件创建结束时间</p>
                      */
                     std::string m_createEndTime;
                     bool m_createEndTimeHasBeenSet;

@@ -48,18 +48,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取策略ID
+                     * 获取<p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ID 策略ID
+                     * @return ID <p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetID() const;
 
                     /**
-                     * 设置策略ID
+                     * 设置<p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _iD 策略ID
+                     * @param _iD <p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -73,18 +73,18 @@ namespace TencentCloud
                     bool IDHasBeenSet() const;
 
                     /**
-                     * 获取策略名字
+                     * 获取<p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Name 策略名字
+                     * @return Name <p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置策略名字
+                     * 设置<p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _name 策略名字
+                     * @param _name <p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -98,18 +98,18 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取策略描述信息
+                     * 获取<p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Description 策略描述信息
+                     * @return Description <p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置策略描述信息
+                     * 设置<p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _description 策略描述信息
+                     * @param _description <p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -123,18 +123,18 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取策略过滤条件
+                     * 获取<p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Filters 策略过滤条件
+                     * @return Filters <p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<PolicyFilter> GetFilters() const;
 
                     /**
-                     * 设置策略过滤条件
+                     * 设置<p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _filters 策略过滤条件
+                     * @param _filters <p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -148,18 +148,18 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取是否覆盖对端同名镜像
+                     * 获取<p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Override 是否覆盖对端同名镜像
+                     * @return Override <p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     bool GetOverride() const;
 
                     /**
-                     * 设置是否覆盖对端同名镜像
+                     * 设置<p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _override 是否覆盖对端同名镜像
+                     * @param _override <p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -173,18 +173,39 @@ namespace TencentCloud
                     bool OverrideHasBeenSet() const;
 
                     /**
-                     * 获取是否开启
+                     * 获取<p>是否删除对端同名镜像</p>
+                     * @return Deletion <p>是否删除对端同名镜像</p>
+                     * 
+                     */
+                    bool GetDeletion() const;
+
+                    /**
+                     * 设置<p>是否删除对端同名镜像</p>
+                     * @param _deletion <p>是否删除对端同名镜像</p>
+                     * 
+                     */
+                    void SetDeletion(const bool& _deletion);
+
+                    /**
+                     * 判断参数 Deletion 是否已赋值
+                     * @return Deletion 是否已赋值
+                     * 
+                     */
+                    bool DeletionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Enabled 是否开启
+                     * @return Enabled <p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置是否开启
+                     * 设置<p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _enabled 是否开启
+                     * @param _enabled <p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -198,18 +219,18 @@ namespace TencentCloud
                     bool EnabledHasBeenSet() const;
 
                     /**
-                     * 获取源信息
+                     * 获取<p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SrcResource 源信息
+                     * @return SrcResource <p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetSrcResource() const;
 
                     /**
-                     * 设置源信息
+                     * 设置<p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _srcResource 源信息
+                     * @param _srcResource <p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -223,18 +244,18 @@ namespace TencentCloud
                     bool SrcResourceHasBeenSet() const;
 
                     /**
-                     * 获取目的资源
+                     * 获取<p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DestResource 目的资源
+                     * @return DestResource <p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDestResource() const;
 
                     /**
-                     * 设置目的资源
+                     * 设置<p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _destResource 目的资源
+                     * @param _destResource <p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -248,18 +269,18 @@ namespace TencentCloud
                     bool DestResourceHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
+                     * 获取<p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CreationTime 创建时间
+                     * @return CreationTime <p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetCreationTime() const;
 
                     /**
-                     * 设置创建时间
+                     * 设置<p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _creationTime 创建时间
+                     * @param _creationTime <p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -273,18 +294,18 @@ namespace TencentCloud
                     bool CreationTimeHasBeenSet() const;
 
                     /**
-                     * 获取更新时间
+                     * 获取<p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return UpdateTime 更新时间
+                     * @return UpdateTime <p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置更新时间
+                     * 设置<p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _updateTime 更新时间
+                     * @param _updateTime <p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -300,70 +321,76 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 策略ID
+                     * <p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_iD;
                     bool m_iDHasBeenSet;
 
                     /**
-                     * 策略名字
+                     * <p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 策略描述信息
+                     * <p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 策略过滤条件
+                     * <p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<PolicyFilter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 是否覆盖对端同名镜像
+                     * <p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     bool m_override;
                     bool m_overrideHasBeenSet;
 
                     /**
-                     * 是否开启
+                     * <p>是否删除对端同名镜像</p>
+                     */
+                    bool m_deletion;
+                    bool m_deletionHasBeenSet;
+
+                    /**
+                     * <p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;
 
                     /**
-                     * 源信息
+                     * <p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_srcResource;
                     bool m_srcResourceHasBeenSet;
 
                     /**
-                     * 目的资源
+                     * <p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_destResource;
                     bool m_destResourceHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_creationTime;
                     bool m_creationTimeHasBeenSet;
 
                     /**
-                     * 更新时间
+                     * <p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_updateTime;

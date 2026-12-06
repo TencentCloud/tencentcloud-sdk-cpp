@@ -190,6 +190,27 @@ namespace TencentCloud
                     bool CategoriesHasBeenSet() const;
 
                     /**
+                     * 获取<p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+                     * @return ClassIds <p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+                     * 
+                     */
+                    std::vector<int64_t> GetClassIds() const;
+
+                    /**
+                     * 设置<p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+                     * @param _classIds <p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+                     * 
+                     */
+                    void SetClassIds(const std::vector<int64_t>& _classIds);
+
+                    /**
+                     * 判断参数 ClassIds 是否已赋值
+                     * @return ClassIds 是否已赋值
+                     * 
+                     */
+                    bool ClassIdsHasBeenSet() const;
+
+                    /**
                      * 获取<p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
                      * @return Tags <p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
                      * 
@@ -295,6 +316,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_categories;
                     bool m_categoriesHasBeenSet;
+
+                    /**
+                     * <p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+                     */
+                    std::vector<int64_t> m_classIds;
+                    bool m_classIdsHasBeenSet;
 
                     /**
                      * <p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>

@@ -35,6 +35,14 @@ SubmitHunyuan3DTaskRequest::SubmitHunyuan3DTaskRequest() :
     m_resultFormatHasBeenSet(false),
     m_seedHasBeenSet(false),
     m_styleHasBeenSet(false),
+    m_faceStrictModeHasBeenSet(false),
+    m_seamLessHasBeenSet(false),
+    m_texResHasBeenSet(false),
+    m_texFmtHasBeenSet(false),
+    m_bakeLightingHasBeenSet(false),
+    m_aoStrengthHasBeenSet(false),
+    m_addRmaHasBeenSet(false),
+    m_footnoteHasBeenSet(false),
     m_storeCosParamHasBeenSet(false)
 {
 }
@@ -147,6 +155,70 @@ string SubmitHunyuan3DTaskRequest::ToJsonString() const
         string key = "Style";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_style.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_faceStrictModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FaceStrictMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_faceStrictMode, allocator);
+    }
+
+    if (m_seamLessHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SeamLess";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_seamLess, allocator);
+    }
+
+    if (m_texResHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TexRes";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_texRes.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_texFmtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TexFmt";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_texFmt.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_bakeLightingHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BakeLighting";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_bakeLighting, allocator);
+    }
+
+    if (m_aoStrengthHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AoStrength";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_aoStrength, allocator);
+    }
+
+    if (m_addRmaHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AddRma";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_addRma, allocator);
+    }
+
+    if (m_footnoteHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Footnote";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_footnote.c_str(), allocator).Move(), allocator);
     }
 
     if (m_storeCosParamHasBeenSet)
@@ -356,6 +428,134 @@ void SubmitHunyuan3DTaskRequest::SetStyle(const string& _style)
 bool SubmitHunyuan3DTaskRequest::StyleHasBeenSet() const
 {
     return m_styleHasBeenSet;
+}
+
+bool SubmitHunyuan3DTaskRequest::GetFaceStrictMode() const
+{
+    return m_faceStrictMode;
+}
+
+void SubmitHunyuan3DTaskRequest::SetFaceStrictMode(const bool& _faceStrictMode)
+{
+    m_faceStrictMode = _faceStrictMode;
+    m_faceStrictModeHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::FaceStrictModeHasBeenSet() const
+{
+    return m_faceStrictModeHasBeenSet;
+}
+
+bool SubmitHunyuan3DTaskRequest::GetSeamLess() const
+{
+    return m_seamLess;
+}
+
+void SubmitHunyuan3DTaskRequest::SetSeamLess(const bool& _seamLess)
+{
+    m_seamLess = _seamLess;
+    m_seamLessHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::SeamLessHasBeenSet() const
+{
+    return m_seamLessHasBeenSet;
+}
+
+string SubmitHunyuan3DTaskRequest::GetTexRes() const
+{
+    return m_texRes;
+}
+
+void SubmitHunyuan3DTaskRequest::SetTexRes(const string& _texRes)
+{
+    m_texRes = _texRes;
+    m_texResHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::TexResHasBeenSet() const
+{
+    return m_texResHasBeenSet;
+}
+
+string SubmitHunyuan3DTaskRequest::GetTexFmt() const
+{
+    return m_texFmt;
+}
+
+void SubmitHunyuan3DTaskRequest::SetTexFmt(const string& _texFmt)
+{
+    m_texFmt = _texFmt;
+    m_texFmtHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::TexFmtHasBeenSet() const
+{
+    return m_texFmtHasBeenSet;
+}
+
+bool SubmitHunyuan3DTaskRequest::GetBakeLighting() const
+{
+    return m_bakeLighting;
+}
+
+void SubmitHunyuan3DTaskRequest::SetBakeLighting(const bool& _bakeLighting)
+{
+    m_bakeLighting = _bakeLighting;
+    m_bakeLightingHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::BakeLightingHasBeenSet() const
+{
+    return m_bakeLightingHasBeenSet;
+}
+
+double SubmitHunyuan3DTaskRequest::GetAoStrength() const
+{
+    return m_aoStrength;
+}
+
+void SubmitHunyuan3DTaskRequest::SetAoStrength(const double& _aoStrength)
+{
+    m_aoStrength = _aoStrength;
+    m_aoStrengthHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::AoStrengthHasBeenSet() const
+{
+    return m_aoStrengthHasBeenSet;
+}
+
+bool SubmitHunyuan3DTaskRequest::GetAddRma() const
+{
+    return m_addRma;
+}
+
+void SubmitHunyuan3DTaskRequest::SetAddRma(const bool& _addRma)
+{
+    m_addRma = _addRma;
+    m_addRmaHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::AddRmaHasBeenSet() const
+{
+    return m_addRmaHasBeenSet;
+}
+
+string SubmitHunyuan3DTaskRequest::GetFootnote() const
+{
+    return m_footnote;
+}
+
+void SubmitHunyuan3DTaskRequest::SetFootnote(const string& _footnote)
+{
+    m_footnote = _footnote;
+    m_footnoteHasBeenSet = true;
+}
+
+bool SubmitHunyuan3DTaskRequest::FootnoteHasBeenSet() const
+{
+    return m_footnoteHasBeenSet;
 }
 
 AigcStoreCosParam SubmitHunyuan3DTaskRequest::GetStoreCosParam() const

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取主账号 UIN。
-                     * @return Uin 主账号 UIN。
+                     * 获取<p>主账号 UIN。</p>
+                     * @return Uin <p>主账号 UIN。</p>
                      * 
                      */
                     std::string GetUin() const;
 
                     /**
-                     * 设置主账号 UIN。
-                     * @param _uin 主账号 UIN。
+                     * 设置<p>主账号 UIN。</p>
+                     * @param _uin <p>主账号 UIN。</p>
                      * 
                      */
                     void SetUin(const std::string& _uin);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UinHasBeenSet() const;
 
                     /**
-                     * 获取模型名称。
-                     * @return ModelName 模型名称。
+                     * 获取<p>模型名称。</p>
+                     * @return ModelName <p>模型名称。</p>
                      * 
                      */
                     std::string GetModelName() const;
 
                     /**
-                     * 设置模型名称。
-                     * @param _modelName 模型名称。
+                     * 设置<p>模型名称。</p>
+                     * @param _modelName <p>模型名称。</p>
                      * 
                      */
                     void SetModelName(const std::string& _modelName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ModelNameHasBeenSet() const;
 
                     /**
-                     * 获取APIKey ID。
-                     * @return ApiKeyId APIKey ID。
+                     * 获取<p>APIKey ID。</p>
+                     * @return ApiKeyId <p>APIKey ID。</p>
                      * 
                      */
                     std::string GetApiKeyId() const;
 
                     /**
-                     * 设置APIKey ID。
-                     * @param _apiKeyId APIKey ID。
+                     * 设置<p>APIKey ID。</p>
+                     * @param _apiKeyId <p>APIKey ID。</p>
                      * 
                      */
                     void SetApiKeyId(const std::string& _apiKeyId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ApiKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取APIKey 名称。
-                     * @return ApiKeyName APIKey 名称。
+                     * 获取<p>APIKey 名称。</p>
+                     * @return ApiKeyName <p>APIKey 名称。</p>
                      * 
                      */
                     std::string GetApiKeyName() const;
 
                     /**
-                     * 设置APIKey 名称。
-                     * @param _apiKeyName APIKey 名称。
+                     * 设置<p>APIKey 名称。</p>
+                     * @param _apiKeyName <p>APIKey 名称。</p>
                      * 
                      */
                     void SetApiKeyName(const std::string& _apiKeyName);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool ApiKeyNameHasBeenSet() const;
 
                     /**
-                     * 获取请求 ID。
-                     * @return RequestId 请求 ID。
+                     * 获取<p>请求 ID。</p>
+                     * @return RequestId <p>请求 ID。</p>
                      * 
                      */
                     std::string GetRequestId() const;
 
                     /**
-                     * 设置请求 ID。
-                     * @param _requestId 请求 ID。
+                     * 设置<p>请求 ID。</p>
+                     * @param _requestId <p>请求 ID。</p>
                      * 
                      */
                     void SetRequestId(const std::string& _requestId);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool RequestIdHasBeenSet() const;
 
                     /**
-                     * 获取请求时间（RFC3339 格式）。
-                     * @return RequestTime 请求时间（RFC3339 格式）。
+                     * 获取<p>请求时间（RFC3339 格式）。</p>
+                     * @return RequestTime <p>请求时间（RFC3339 格式）。</p>
                      * 
                      */
                     std::string GetRequestTime() const;
 
                     /**
-                     * 设置请求时间（RFC3339 格式）。
-                     * @param _requestTime 请求时间（RFC3339 格式）。
+                     * 设置<p>请求时间（RFC3339 格式）。</p>
+                     * @param _requestTime <p>请求时间（RFC3339 格式）。</p>
                      * 
                      */
                     void SetRequestTime(const std::string& _requestTime);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool RequestTimeHasBeenSet() const;
 
                     /**
-                     * 获取输入 token 数。
-                     * @return InputToken 输入 token 数。
+                     * 获取<p>输入 token 数。</p>
+                     * @return InputToken <p>输入 token 数。</p>
                      * 
                      */
                     int64_t GetInputToken() const;
 
                     /**
-                     * 设置输入 token 数。
-                     * @param _inputToken 输入 token 数。
+                     * 设置<p>输入 token 数。</p>
+                     * @param _inputToken <p>输入 token 数。</p>
                      * 
                      */
                     void SetInputToken(const int64_t& _inputToken);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool InputTokenHasBeenSet() const;
 
                     /**
-                     * 获取缓存 token 数。
-                     * @return CacheToken 缓存 token 数。
+                     * 获取<p>缓存 token 数。</p>
+                     * @return CacheToken <p>缓存 token 数。</p>
                      * 
                      */
                     int64_t GetCacheToken() const;
 
                     /**
-                     * 设置缓存 token 数。
-                     * @param _cacheToken 缓存 token 数。
+                     * 设置<p>缓存 token 数。</p>
+                     * @param _cacheToken <p>缓存 token 数。</p>
                      * 
                      */
                     void SetCacheToken(const int64_t& _cacheToken);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool CacheTokenHasBeenSet() const;
 
                     /**
-                     * 获取输出 token 数。
-                     * @return OutputToken 输出 token 数。
+                     * 获取<p>输出 token 数。</p>
+                     * @return OutputToken <p>输出 token 数。</p>
                      * 
                      */
                     int64_t GetOutputToken() const;
 
                     /**
-                     * 设置输出 token 数。
-                     * @param _outputToken 输出 token 数。
+                     * 设置<p>输出 token 数。</p>
+                     * @param _outputToken <p>输出 token 数。</p>
                      * 
                      */
                     void SetOutputToken(const int64_t& _outputToken);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool OutputTokenHasBeenSet() const;
 
                     /**
-                     * 获取总 token 数。
-                     * @return TotalToken 总 token 数。
+                     * 获取<p>总 token 数。</p>
+                     * @return TotalToken <p>总 token 数。</p>
                      * 
                      */
                     int64_t GetTotalToken() const;
 
                     /**
-                     * 设置总 token 数。
-                     * @param _totalToken 总 token 数。
+                     * 设置<p>总 token 数。</p>
+                     * @param _totalToken <p>总 token 数。</p>
                      * 
                      */
                     void SetTotalToken(const int64_t& _totalToken);
@@ -257,23 +257,15 @@ namespace TencentCloud
                     bool TotalTokenHasBeenSet() const;
 
                     /**
-                     * 获取未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @return InputQuota 未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 获取<p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @return InputQuota <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     std::string GetInputQuota() const;
 
                     /**
-                     * 设置未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @param _inputQuota 未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 设置<p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @param _inputQuota <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     void SetInputQuota(const std::string& _inputQuota);
@@ -286,23 +278,15 @@ namespace TencentCloud
                     bool InputQuotaHasBeenSet() const;
 
                     /**
-                     * 获取缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @return CacheQuota 缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 获取<p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @return CacheQuota <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     std::string GetCacheQuota() const;
 
                     /**
-                     * 设置缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @param _cacheQuota 缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 设置<p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @param _cacheQuota <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     void SetCacheQuota(const std::string& _cacheQuota);
@@ -315,23 +299,15 @@ namespace TencentCloud
                     bool CacheQuotaHasBeenSet() const;
 
                     /**
-                     * 获取输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @return OutputQuota 输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 获取<p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @return OutputQuota <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     std::string GetOutputQuota() const;
 
                     /**
-                     * 设置输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @param _outputQuota 输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 设置<p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @param _outputQuota <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     void SetOutputQuota(const std::string& _outputQuota);
@@ -344,23 +320,15 @@ namespace TencentCloud
                     bool OutputQuotaHasBeenSet() const;
 
                     /**
-                     * 获取总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @return TotalQuota 总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 获取<p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @return TotalQuota <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     std::string GetTotalQuota() const;
 
                     /**
-                     * 设置总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-                     * @param _totalQuota 总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * 设置<p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+                     * @param _totalQuota <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      * 
                      */
                     void SetTotalQuota(const std::string& _totalQuota);
@@ -372,99 +340,253 @@ namespace TencentCloud
                      */
                     bool TotalQuotaHasBeenSet() const;
 
+                    /**
+                     * 获取<p>协议类型，如 /plan/v3/chat/completions</p>
+                     * @return Protocol <p>协议类型，如 /plan/v3/chat/completions</p>
+                     * 
+                     */
+                    std::string GetProtocol() const;
+
+                    /**
+                     * 设置<p>协议类型，如 /plan/v3/chat/completions</p>
+                     * @param _protocol <p>协议类型，如 /plan/v3/chat/completions</p>
+                     * 
+                     */
+                    void SetProtocol(const std::string& _protocol);
+
+                    /**
+                     * 判断参数 Protocol 是否已赋值
+                     * @return Protocol 是否已赋值
+                     * 
+                     */
+                    bool ProtocolHasBeenSet() const;
+
+                    /**
+                     * 获取<p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+                     * @return SessionId <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+                     * 
+                     */
+                    std::string GetSessionId() const;
+
+                    /**
+                     * 设置<p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+                     * @param _sessionId <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+                     * 
+                     */
+                    void SetSessionId(const std::string& _sessionId);
+
+                    /**
+                     * 判断参数 SessionId 是否已赋值
+                     * @return SessionId 是否已赋值
+                     * 
+                     */
+                    bool SessionIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>写缓存（5 分钟 TTL）积分</p>
+                     * @return CacheWrite5mQuota <p>写缓存（5 分钟 TTL）积分</p>
+                     * 
+                     */
+                    std::string GetCacheWrite5mQuota() const;
+
+                    /**
+                     * 设置<p>写缓存（5 分钟 TTL）积分</p>
+                     * @param _cacheWrite5mQuota <p>写缓存（5 分钟 TTL）积分</p>
+                     * 
+                     */
+                    void SetCacheWrite5mQuota(const std::string& _cacheWrite5mQuota);
+
+                    /**
+                     * 判断参数 CacheWrite5mQuota 是否已赋值
+                     * @return CacheWrite5mQuota 是否已赋值
+                     * 
+                     */
+                    bool CacheWrite5mQuotaHasBeenSet() const;
+
+                    /**
+                     * 获取<p>写缓存（1 小时 TTL）积分</p>
+                     * @return CacheWrite1hQuota <p>写缓存（1 小时 TTL）积分</p>
+                     * 
+                     */
+                    std::string GetCacheWrite1hQuota() const;
+
+                    /**
+                     * 设置<p>写缓存（1 小时 TTL）积分</p>
+                     * @param _cacheWrite1hQuota <p>写缓存（1 小时 TTL）积分</p>
+                     * 
+                     */
+                    void SetCacheWrite1hQuota(const std::string& _cacheWrite1hQuota);
+
+                    /**
+                     * 判断参数 CacheWrite1hQuota 是否已赋值
+                     * @return CacheWrite1hQuota 是否已赋值
+                     * 
+                     */
+                    bool CacheWrite1hQuotaHasBeenSet() const;
+
+                    /**
+                     * 获取<p>写缓存（5 分钟 TTL）token 数。</p>
+                     * @return CacheWrite5mToken <p>写缓存（5 分钟 TTL）token 数。</p>
+                     * 
+                     */
+                    int64_t GetCacheWrite5mToken() const;
+
+                    /**
+                     * 设置<p>写缓存（5 分钟 TTL）token 数。</p>
+                     * @param _cacheWrite5mToken <p>写缓存（5 分钟 TTL）token 数。</p>
+                     * 
+                     */
+                    void SetCacheWrite5mToken(const int64_t& _cacheWrite5mToken);
+
+                    /**
+                     * 判断参数 CacheWrite5mToken 是否已赋值
+                     * @return CacheWrite5mToken 是否已赋值
+                     * 
+                     */
+                    bool CacheWrite5mTokenHasBeenSet() const;
+
+                    /**
+                     * 获取<p>写缓存（1 小时 TTL）token 数。</p>
+                     * @return CacheWrite1hToken <p>写缓存（1 小时 TTL）token 数。</p>
+                     * 
+                     */
+                    int64_t GetCacheWrite1hToken() const;
+
+                    /**
+                     * 设置<p>写缓存（1 小时 TTL）token 数。</p>
+                     * @param _cacheWrite1hToken <p>写缓存（1 小时 TTL）token 数。</p>
+                     * 
+                     */
+                    void SetCacheWrite1hToken(const int64_t& _cacheWrite1hToken);
+
+                    /**
+                     * 判断参数 CacheWrite1hToken 是否已赋值
+                     * @return CacheWrite1hToken 是否已赋值
+                     * 
+                     */
+                    bool CacheWrite1hTokenHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 主账号 UIN。
+                     * <p>主账号 UIN。</p>
                      */
                     std::string m_uin;
                     bool m_uinHasBeenSet;
 
                     /**
-                     * 模型名称。
+                     * <p>模型名称。</p>
                      */
                     std::string m_modelName;
                     bool m_modelNameHasBeenSet;
 
                     /**
-                     * APIKey ID。
+                     * <p>APIKey ID。</p>
                      */
                     std::string m_apiKeyId;
                     bool m_apiKeyIdHasBeenSet;
 
                     /**
-                     * APIKey 名称。
+                     * <p>APIKey 名称。</p>
                      */
                     std::string m_apiKeyName;
                     bool m_apiKeyNameHasBeenSet;
 
                     /**
-                     * 请求 ID。
+                     * <p>请求 ID。</p>
                      */
                     std::string m_requestId;
                     bool m_requestIdHasBeenSet;
 
                     /**
-                     * 请求时间（RFC3339 格式）。
+                     * <p>请求时间（RFC3339 格式）。</p>
                      */
                     std::string m_requestTime;
                     bool m_requestTimeHasBeenSet;
 
                     /**
-                     * 输入 token 数。
+                     * <p>输入 token 数。</p>
                      */
                     int64_t m_inputToken;
                     bool m_inputTokenHasBeenSet;
 
                     /**
-                     * 缓存 token 数。
+                     * <p>缓存 token 数。</p>
                      */
                     int64_t m_cacheToken;
                     bool m_cacheTokenHasBeenSet;
 
                     /**
-                     * 输出 token 数。
+                     * <p>输出 token 数。</p>
                      */
                     int64_t m_outputToken;
                     bool m_outputTokenHasBeenSet;
 
                     /**
-                     * 总 token 数。
+                     * <p>总 token 数。</p>
                      */
                     int64_t m_totalToken;
                     bool m_totalTokenHasBeenSet;
 
                     /**
-                     * 未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      */
                     std::string m_inputQuota;
                     bool m_inputQuotaHasBeenSet;
 
                     /**
-                     * 缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      */
                     std::string m_cacheQuota;
                     bool m_cacheQuotaHasBeenSet;
 
                     /**
-                     * 输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      */
                     std::string m_outputQuota;
                     bool m_outputQuotaHasBeenSet;
 
                     /**
-                     * 总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+                     * <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
                      */
                     std::string m_totalQuota;
                     bool m_totalQuotaHasBeenSet;
+
+                    /**
+                     * <p>协议类型，如 /plan/v3/chat/completions</p>
+                     */
+                    std::string m_protocol;
+                    bool m_protocolHasBeenSet;
+
+                    /**
+                     * <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+                     */
+                    std::string m_sessionId;
+                    bool m_sessionIdHasBeenSet;
+
+                    /**
+                     * <p>写缓存（5 分钟 TTL）积分</p>
+                     */
+                    std::string m_cacheWrite5mQuota;
+                    bool m_cacheWrite5mQuotaHasBeenSet;
+
+                    /**
+                     * <p>写缓存（1 小时 TTL）积分</p>
+                     */
+                    std::string m_cacheWrite1hQuota;
+                    bool m_cacheWrite1hQuotaHasBeenSet;
+
+                    /**
+                     * <p>写缓存（5 分钟 TTL）token 数。</p>
+                     */
+                    int64_t m_cacheWrite5mToken;
+                    bool m_cacheWrite5mTokenHasBeenSet;
+
+                    /**
+                     * <p>写缓存（1 小时 TTL）token 数。</p>
+                     */
+                    int64_t m_cacheWrite1hToken;
+                    bool m_cacheWrite1hTokenHasBeenSet;
 
                 };
             }

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取事件id
-                     * @return Id 事件id
+                     * 获取<p>事件id</p>
+                     * @return Id <p>事件id</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置事件id
-                     * @param _id 事件id
+                     * 设置<p>事件id</p>
+                     * @param _id <p>事件id</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取主机uuid
-                     * @return Uuid 主机uuid
+                     * 获取<p>主机uuid</p>
+                     * @return Uuid <p>主机uuid</p>
                      * 
                      */
                     std::string GetUuid() const;
 
                     /**
-                     * 设置主机uuid
-                     * @param _uuid 主机uuid
+                     * 设置<p>主机uuid</p>
+                     * @param _uuid <p>主机uuid</p>
                      * 
                      */
                     void SetUuid(const std::string& _uuid);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UuidHasBeenSet() const;
 
                     /**
-                     * 获取cvm uuid
-                     * @return Quuid cvm uuid
+                     * 获取<p>cvm uuid</p>
+                     * @return Quuid <p>cvm uuid</p>
                      * 
                      */
                     std::string GetQuuid() const;
 
                     /**
-                     * 设置cvm uuid
-                     * @param _quuid cvm uuid
+                     * 设置<p>cvm uuid</p>
+                     * @param _quuid <p>cvm uuid</p>
                      * 
                      */
                     void SetQuuid(const std::string& _quuid);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool QuuidHasBeenSet() const;
 
                     /**
-                     * 获取主机名称
-                     * @return HostName 主机名称
+                     * 获取<p>主机名称</p>
+                     * @return HostName <p>主机名称</p>
                      * 
                      */
                     std::string GetHostName() const;
 
                     /**
-                     * 设置主机名称
-                     * @param _hostName 主机名称
+                     * 设置<p>主机名称</p>
+                     * @param _hostName <p>主机名称</p>
                      * 
                      */
                     void SetHostName(const std::string& _hostName);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool HostNameHasBeenSet() const;
 
                     /**
-                     * 获取事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
-                     * @return Status 事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
+                     * 获取<p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
+                     * @return Status <p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
-                     * @param _status 事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
+                     * 设置<p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
+                     * @param _status <p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取被篡改文件路径
-                     * @return BaitFilePath 被篡改文件路径
+                     * 获取<p>被篡改文件路径</p>
+                     * @return BaitFilePath <p>被篡改文件路径</p>
                      * 
                      */
                     std::string GetBaitFilePath() const;
 
                     /**
-                     * 设置被篡改文件路径
-                     * @param _baitFilePath 被篡改文件路径
+                     * 设置<p>被篡改文件路径</p>
+                     * @param _baitFilePath <p>被篡改文件路径</p>
                      * 
                      */
                     void SetBaitFilePath(const std::string& _baitFilePath);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool BaitFilePathHasBeenSet() const;
 
                     /**
-                     * 获取恶意文件路径
-                     * @return FilePath 恶意文件路径
+                     * 获取<p>恶意文件路径</p>
+                     * @return FilePath <p>恶意文件路径</p>
                      * 
                      */
                     std::string GetFilePath() const;
 
                     /**
-                     * 设置恶意文件路径
-                     * @param _filePath 恶意文件路径
+                     * 设置<p>恶意文件路径</p>
+                     * @param _filePath <p>恶意文件路径</p>
                      * 
                      */
                     void SetFilePath(const std::string& _filePath);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool FilePathHasBeenSet() const;
 
                     /**
-                     * 获取恶意进程id
-                     * @return Pid 恶意进程id
+                     * 获取<p>恶意进程id</p>
+                     * @return Pid <p>恶意进程id</p>
                      * 
                      */
                     uint64_t GetPid() const;
 
                     /**
-                     * 设置恶意进程id
-                     * @param _pid 恶意进程id
+                     * 设置<p>恶意进程id</p>
+                     * @param _pid <p>恶意进程id</p>
                      * 
                      */
                     void SetPid(const uint64_t& _pid);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool PidHasBeenSet() const;
 
                     /**
-                     * 获取恶意进程参数
-                     * @return PidParam 恶意进程参数
+                     * 获取<p>恶意进程参数</p>
+                     * @return PidParam <p>恶意进程参数</p>
                      * 
                      */
                     std::string GetPidParam() const;
 
                     /**
-                     * 设置恶意进程参数
-                     * @param _pidParam 恶意进程参数
+                     * 设置<p>恶意进程参数</p>
+                     * @param _pidParam <p>恶意进程参数</p>
                      * 
                      */
                     void SetPidParam(const std::string& _pidParam);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool PidParamHasBeenSet() const;
 
                     /**
-                     * 获取恶意文件大小
-                     * @return FileSize 恶意文件大小
+                     * 获取<p>恶意文件大小</p>
+                     * @return FileSize <p>恶意文件大小</p>
                      * 
                      */
                     uint64_t GetFileSize() const;
 
                     /**
-                     * 设置恶意文件大小
-                     * @param _fileSize 恶意文件大小
+                     * 设置<p>恶意文件大小</p>
+                     * @param _fileSize <p>恶意文件大小</p>
                      * 
                      */
                     void SetFileSize(const uint64_t& _fileSize);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool FileSizeHasBeenSet() const;
 
                     /**
-                     * 获取恶意文件md5
-                     * @return FileMd5 恶意文件md5
+                     * 获取<p>恶意文件md5</p>
+                     * @return FileMd5 <p>恶意文件md5</p>
                      * 
                      */
                     std::string GetFileMd5() const;
 
                     /**
-                     * 设置恶意文件md5
-                     * @param _fileMd5 恶意文件md5
+                     * 设置<p>恶意文件md5</p>
+                     * @param _fileMd5 <p>恶意文件md5</p>
                      * 
                      */
                     void SetFileMd5(const std::string& _fileMd5);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool FileMd5HasBeenSet() const;
 
                     /**
-                     * 获取事件类型：0加密勒索，1文件篡改
-                     * @return Type 事件类型：0加密勒索，1文件篡改
+                     * 获取<p>事件类型：0加密勒索，1文件篡改</p>
+                     * @return Type <p>事件类型：0加密勒索，1文件篡改</p>
                      * 
                      */
                     uint64_t GetType() const;
 
                     /**
-                     * 设置事件类型：0加密勒索，1文件篡改
-                     * @param _type 事件类型：0加密勒索，1文件篡改
+                     * 设置<p>事件类型：0加密勒索，1文件篡改</p>
+                     * @param _type <p>事件类型：0加密勒索，1文件篡改</p>
                      * 
                      */
                     void SetType(const uint64_t& _type);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取事件发送时间
-                     * @return CreateTime 事件发送时间
+                     * 获取<p>事件发送时间</p>
+                     * @return CreateTime <p>事件发送时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置事件发送时间
-                     * @param _createTime 事件发送时间
+                     * 设置<p>事件发送时间</p>
+                     * @param _createTime <p>事件发送时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取cvm 实例id
-                     * @return InstanceId cvm 实例id
+                     * 获取<p>cvm 实例id</p>
+                     * @return InstanceId <p>cvm 实例id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置cvm 实例id
-                     * @param _instanceId cvm 实例id
+                     * 设置<p>cvm 实例id</p>
+                     * @param _instanceId <p>cvm 实例id</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -341,15 +341,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取事件修改事件
-                     * @return ModifyTime 事件修改事件
+                     * 获取<p>事件修改事件</p>
+                     * @return ModifyTime <p>事件修改事件</p>
                      * 
                      */
                     std::string GetModifyTime() const;
 
                     /**
-                     * 设置事件修改事件
-                     * @param _modifyTime 事件修改事件
+                     * 设置<p>事件修改事件</p>
+                     * @param _modifyTime <p>事件修改事件</p>
                      * 
                      */
                     void SetModifyTime(const std::string& _modifyTime);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool ModifyTimeHasBeenSet() const;
 
                     /**
-                     * 获取策略id
-                     * @return StrategyId 策略id
+                     * 获取<p>策略id</p>
+                     * @return StrategyId <p>策略id</p>
                      * 
                      */
                     uint64_t GetStrategyId() const;
 
                     /**
-                     * 设置策略id
-                     * @param _strategyId 策略id
+                     * 设置<p>策略id</p>
+                     * @param _strategyId <p>策略id</p>
                      * 
                      */
                     void SetStrategyId(const uint64_t& _strategyId);
@@ -383,15 +383,15 @@ namespace TencentCloud
                     bool StrategyIdHasBeenSet() const;
 
                     /**
-                     * 获取策略名称
-                     * @return StrategyName 策略名称
+                     * 获取<p>策略名称</p>
+                     * @return StrategyName <p>策略名称</p>
                      * 
                      */
                     std::string GetStrategyName() const;
 
                     /**
-                     * 设置策略名称
-                     * @param _strategyName 策略名称
+                     * 设置<p>策略名称</p>
+                     * @param _strategyName <p>策略名称</p>
                      * 
                      */
                     void SetStrategyName(const std::string& _strategyName);
@@ -404,15 +404,15 @@ namespace TencentCloud
                     bool StrategyNameHasBeenSet() const;
 
                     /**
-                     * 获取主机外网ip
-                     * @return HostIp 主机外网ip
+                     * 获取<p>主机外网ip</p>
+                     * @return HostIp <p>主机外网ip</p>
                      * 
                      */
                     std::string GetHostIp() const;
 
                     /**
-                     * 设置主机外网ip
-                     * @param _hostIp 主机外网ip
+                     * 设置<p>主机外网ip</p>
+                     * @param _hostIp <p>主机外网ip</p>
                      * 
                      */
                     void SetHostIp(const std::string& _hostIp);
@@ -425,15 +425,15 @@ namespace TencentCloud
                     bool HostIpHasBeenSet() const;
 
                     /**
-                     * 获取主机内网ip
-                     * @return WanIp 主机内网ip
+                     * 获取<p>主机内网ip</p>
+                     * @return WanIp <p>主机内网ip</p>
                      * 
                      */
                     std::string GetWanIp() const;
 
                     /**
-                     * 设置主机内网ip
-                     * @param _wanIp 主机内网ip
+                     * 设置<p>主机内网ip</p>
+                     * @param _wanIp <p>主机内网ip</p>
                      * 
                      */
                     void SetWanIp(const std::string& _wanIp);
@@ -446,15 +446,15 @@ namespace TencentCloud
                     bool WanIpHasBeenSet() const;
 
                     /**
-                     * 获取进程树 base64 json
-                     * @return PsTree 进程树 base64 json
+                     * 获取<p>进程树 base64 json</p>
+                     * @return PsTree <p>进程树 base64 json</p>
                      * 
                      */
                     std::string GetPsTree() const;
 
                     /**
-                     * 设置进程树 base64 json
-                     * @param _psTree 进程树 base64 json
+                     * 设置<p>进程树 base64 json</p>
+                     * @param _psTree <p>进程树 base64 json</p>
                      * 
                      */
                     void SetPsTree(const std::string& _psTree);
@@ -467,15 +467,15 @@ namespace TencentCloud
                     bool PsTreeHasBeenSet() const;
 
                     /**
-                     * 获取进程启动时间
-                     * @return ProcessStartTime 进程启动时间
+                     * 获取<p>进程启动时间</p>
+                     * @return ProcessStartTime <p>进程启动时间</p>
                      * 
                      */
                     std::string GetProcessStartTime() const;
 
                     /**
-                     * 设置进程启动时间
-                     * @param _processStartTime 进程启动时间
+                     * 设置<p>进程启动时间</p>
+                     * @param _processStartTime <p>进程启动时间</p>
                      * 
                      */
                     void SetProcessStartTime(const std::string& _processStartTime);
@@ -488,15 +488,15 @@ namespace TencentCloud
                     bool ProcessStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取主机拥有快照备份数
-                     * @return SnapshotNum 主机拥有快照备份数
+                     * 获取<p>主机拥有快照备份数</p>
+                     * @return SnapshotNum <p>主机拥有快照备份数</p>
                      * 
                      */
                     uint64_t GetSnapshotNum() const;
 
                     /**
-                     * 设置主机拥有快照备份数
-                     * @param _snapshotNum 主机拥有快照备份数
+                     * 设置<p>主机拥有快照备份数</p>
+                     * @param _snapshotNum <p>主机拥有快照备份数</p>
                      * 
                      */
                     void SetSnapshotNum(const uint64_t& _snapshotNum);
@@ -511,133 +511,133 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 事件id
+                     * <p>事件id</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 主机uuid
+                     * <p>主机uuid</p>
                      */
                     std::string m_uuid;
                     bool m_uuidHasBeenSet;
 
                     /**
-                     * cvm uuid
+                     * <p>cvm uuid</p>
                      */
                     std::string m_quuid;
                     bool m_quuidHasBeenSet;
 
                     /**
-                     * 主机名称
+                     * <p>主机名称</p>
                      */
                     std::string m_hostName;
                     bool m_hostNameHasBeenSet;
 
                     /**
-                     * 事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
+                     * <p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 被篡改文件路径
+                     * <p>被篡改文件路径</p>
                      */
                     std::string m_baitFilePath;
                     bool m_baitFilePathHasBeenSet;
 
                     /**
-                     * 恶意文件路径
+                     * <p>恶意文件路径</p>
                      */
                     std::string m_filePath;
                     bool m_filePathHasBeenSet;
 
                     /**
-                     * 恶意进程id
+                     * <p>恶意进程id</p>
                      */
                     uint64_t m_pid;
                     bool m_pidHasBeenSet;
 
                     /**
-                     * 恶意进程参数
+                     * <p>恶意进程参数</p>
                      */
                     std::string m_pidParam;
                     bool m_pidParamHasBeenSet;
 
                     /**
-                     * 恶意文件大小
+                     * <p>恶意文件大小</p>
                      */
                     uint64_t m_fileSize;
                     bool m_fileSizeHasBeenSet;
 
                     /**
-                     * 恶意文件md5
+                     * <p>恶意文件md5</p>
                      */
                     std::string m_fileMd5;
                     bool m_fileMd5HasBeenSet;
 
                     /**
-                     * 事件类型：0加密勒索，1文件篡改
+                     * <p>事件类型：0加密勒索，1文件篡改</p>
                      */
                     uint64_t m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 事件发送时间
+                     * <p>事件发送时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * cvm 实例id
+                     * <p>cvm 实例id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 事件修改事件
+                     * <p>事件修改事件</p>
                      */
                     std::string m_modifyTime;
                     bool m_modifyTimeHasBeenSet;
 
                     /**
-                     * 策略id
+                     * <p>策略id</p>
                      */
                     uint64_t m_strategyId;
                     bool m_strategyIdHasBeenSet;
 
                     /**
-                     * 策略名称
+                     * <p>策略名称</p>
                      */
                     std::string m_strategyName;
                     bool m_strategyNameHasBeenSet;
 
                     /**
-                     * 主机外网ip
+                     * <p>主机外网ip</p>
                      */
                     std::string m_hostIp;
                     bool m_hostIpHasBeenSet;
 
                     /**
-                     * 主机内网ip
+                     * <p>主机内网ip</p>
                      */
                     std::string m_wanIp;
                     bool m_wanIpHasBeenSet;
 
                     /**
-                     * 进程树 base64 json
+                     * <p>进程树 base64 json</p>
                      */
                     std::string m_psTree;
                     bool m_psTreeHasBeenSet;
 
                     /**
-                     * 进程启动时间
+                     * <p>进程启动时间</p>
                      */
                     std::string m_processStartTime;
                     bool m_processStartTimeHasBeenSet;
 
                     /**
-                     * 主机拥有快照备份数
+                     * <p>主机拥有快照备份数</p>
                      */
                     uint64_t m_snapshotNum;
                     bool m_snapshotNumHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取检测到的文本信息
-                     * @return QuestionInfo 检测到的文本信息
+                     * 获取<p>检测到的文本信息</p>
+                     * @return QuestionInfo <p>检测到的文本信息</p>
                      * 
                      */
                     std::vector<QuestionInfo> GetQuestionInfo() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 检测到的文本信息
+                     * <p>检测到的文本信息</p>
                      */
                     std::vector<QuestionInfo> m_questionInfo;
                     bool m_questionInfoHasBeenSet;

@@ -28,7 +28,8 @@ BackupPlan::BackupPlan() :
     m_appIdHasBeenSet(false),
     m_backupCountHasBeenSet(false),
     m_lastTriggerTimeHasBeenSet(false),
-    m_lastTriggerErrorHasBeenSet(false)
+    m_lastTriggerErrorHasBeenSet(false),
+    m_latestBackupStateHasBeenSet(false)
 {
 }
 
@@ -117,6 +118,16 @@ CoreInternalOutcome BackupPlan::Deserialize(const rapidjson::Value &value)
         m_lastTriggerErrorHasBeenSet = true;
     }
 
+    if (value.HasMember("LatestBackupState") && !value["LatestBackupState"].IsNull())
+    {
+        if (!value["LatestBackupState"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `BackupPlan.LatestBackupState` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_latestBackupState = string(value["LatestBackupState"].GetString());
+        m_latestBackupStateHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -186,6 +197,14 @@ void BackupPlan::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "LastTriggerError";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_lastTriggerError.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_latestBackupStateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LatestBackupState";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_latestBackupState.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -317,5 +336,21 @@ void BackupPlan::SetLastTriggerError(const string& _lastTriggerError)
 bool BackupPlan::LastTriggerErrorHasBeenSet() const
 {
     return m_lastTriggerErrorHasBeenSet;
+}
+
+string BackupPlan::GetLatestBackupState() const
+{
+    return m_latestBackupState;
+}
+
+void BackupPlan::SetLatestBackupState(const string& _latestBackupState)
+{
+    m_latestBackupState = _latestBackupState;
+    m_latestBackupStateHasBeenSet = true;
+}
+
+bool BackupPlan::LatestBackupStateHasBeenSet() const
+{
+    return m_latestBackupStateHasBeenSet;
 }
 

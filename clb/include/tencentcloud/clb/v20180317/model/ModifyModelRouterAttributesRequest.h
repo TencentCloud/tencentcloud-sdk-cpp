@@ -29,6 +29,8 @@
 #include <tencentcloud/clb/v20180317/model/DecisionsConfig.h>
 #include <tencentcloud/clb/v20180317/model/ImageConfig.h>
 #include <tencentcloud/clb/v20180317/model/RedirectConfig.h>
+#include <tencentcloud/clb/v20180317/model/RealtimeConfig.h>
+#include <tencentcloud/clb/v20180317/model/QoSConfig.h>
 
 
 namespace TencentCloud
@@ -177,15 +179,15 @@ namespace TencentCloud
                     bool BandwidthHasBeenSet() const;
 
                     /**
-                     * 获取<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
-                     * @return Capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+                     * 获取<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
+                     * @return Capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
                      * 
                      */
                     std::string GetCapability() const;
 
                     /**
-                     * 设置<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
-                     * @param _capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+                     * 设置<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
+                     * @param _capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
                      * 
                      */
                     void SetCapability(const std::string& _capability);
@@ -365,6 +367,48 @@ namespace TencentCloud
                      */
                     bool PortHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+                     * @return RealtimeConfig <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+                     * 
+                     */
+                    RealtimeConfig GetRealtimeConfig() const;
+
+                    /**
+                     * 设置<p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+                     * @param _realtimeConfig <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+                     * 
+                     */
+                    void SetRealtimeConfig(const RealtimeConfig& _realtimeConfig);
+
+                    /**
+                     * 判断参数 RealtimeConfig 是否已赋值
+                     * @return RealtimeConfig 是否已赋值
+                     * 
+                     */
+                    bool RealtimeConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>QoS配置</p>
+                     * @return QoSConfig <p>QoS配置</p>
+                     * 
+                     */
+                    QoSConfig GetQoSConfig() const;
+
+                    /**
+                     * 设置<p>QoS配置</p>
+                     * @param _qoSConfig <p>QoS配置</p>
+                     * 
+                     */
+                    void SetQoSConfig(const QoSConfig& _qoSConfig);
+
+                    /**
+                     * 判断参数 QoSConfig 是否已赋值
+                     * @return QoSConfig 是否已赋值
+                     * 
+                     */
+                    bool QoSConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -404,7 +448,7 @@ namespace TencentCloud
                     bool m_bandwidthHasBeenSet;
 
                     /**
-                     * <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+                     * <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
                      */
                     std::string m_capability;
                     bool m_capabilityHasBeenSet;
@@ -456,6 +500,18 @@ namespace TencentCloud
                      */
                     uint64_t m_port;
                     bool m_portHasBeenSet;
+
+                    /**
+                     * <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+                     */
+                    RealtimeConfig m_realtimeConfig;
+                    bool m_realtimeConfigHasBeenSet;
+
+                    /**
+                     * <p>QoS配置</p>
+                     */
+                    QoSConfig m_qoSConfig;
+                    bool m_qoSConfigHasBeenSet;
 
                 };
             }

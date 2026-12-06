@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool PdfPageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
-                     * @return EnableImageCrop <p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+                     * 获取<p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
+                     * @return EnableImageCrop <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
                      * 
                      */
                     bool GetEnableImageCrop() const;
 
                     /**
-                     * 设置<p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
-                     * @param _enableImageCrop <p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+                     * 设置<p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
+                     * @param _enableImageCrop <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
                      * 
                      */
                     void SetEnableImageCrop(const bool& _enableImageCrop);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool EnableOnlyDetectBorderHasBeenSet() const;
 
                     /**
-                     * 获取<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
-                     * @return UseNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+                     * 获取<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
+                     * @return UseNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
                      * 
                      */
                     bool GetUseNewModel() const;
 
                     /**
-                     * 设置<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
-                     * @param _useNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+                     * 设置<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
+                     * @param _useNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
                      * 
                      */
                     void SetUseNewModel(const bool& _useNewModel);
@@ -237,7 +237,7 @@ namespace TencentCloud
                     bool m_pdfPageNumberHasBeenSet;
 
                     /**
-                     * <p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+                     * <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
                      */
                     bool m_enableImageCrop;
                     bool m_enableImageCropHasBeenSet;
@@ -249,7 +249,7 @@ namespace TencentCloud
                     bool m_enableOnlyDetectBorderHasBeenSet;
 
                     /**
-                     * <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+                     * <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
                      */
                     bool m_useNewModel;
                     bool m_useNewModelHasBeenSet;

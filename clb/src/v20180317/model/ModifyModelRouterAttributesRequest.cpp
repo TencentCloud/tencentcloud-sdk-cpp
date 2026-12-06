@@ -37,7 +37,9 @@ ModifyModelRouterAttributesRequest::ModifyModelRouterAttributesRequest() :
     m_imageConfigHasBeenSet(false),
     m_redirectConfigHasBeenSet(false),
     m_schemaHasBeenSet(false),
-    m_portHasBeenSet(false)
+    m_portHasBeenSet(false),
+    m_realtimeConfigHasBeenSet(false),
+    m_qoSConfigHasBeenSet(false)
 {
 }
 
@@ -174,6 +176,24 @@ string ModifyModelRouterAttributesRequest::ToJsonString() const
         string key = "Port";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_port, allocator);
+    }
+
+    if (m_realtimeConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RealtimeConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_realtimeConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_qoSConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QoSConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_qoSConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -422,6 +442,38 @@ void ModifyModelRouterAttributesRequest::SetPort(const uint64_t& _port)
 bool ModifyModelRouterAttributesRequest::PortHasBeenSet() const
 {
     return m_portHasBeenSet;
+}
+
+RealtimeConfig ModifyModelRouterAttributesRequest::GetRealtimeConfig() const
+{
+    return m_realtimeConfig;
+}
+
+void ModifyModelRouterAttributesRequest::SetRealtimeConfig(const RealtimeConfig& _realtimeConfig)
+{
+    m_realtimeConfig = _realtimeConfig;
+    m_realtimeConfigHasBeenSet = true;
+}
+
+bool ModifyModelRouterAttributesRequest::RealtimeConfigHasBeenSet() const
+{
+    return m_realtimeConfigHasBeenSet;
+}
+
+QoSConfig ModifyModelRouterAttributesRequest::GetQoSConfig() const
+{
+    return m_qoSConfig;
+}
+
+void ModifyModelRouterAttributesRequest::SetQoSConfig(const QoSConfig& _qoSConfig)
+{
+    m_qoSConfig = _qoSConfig;
+    m_qoSConfigHasBeenSet = true;
+}
+
+bool ModifyModelRouterAttributesRequest::QoSConfigHasBeenSet() const
+{
+    return m_qoSConfigHasBeenSet;
 }
 
 

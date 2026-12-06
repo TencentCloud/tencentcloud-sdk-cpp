@@ -28,7 +28,9 @@ QueueInfo::QueueInfo() :
     m_resourceQuotasHasBeenSet(false),
     m_descriptionHasBeenSet(false),
     m_isDefaultHasBeenSet(false),
-    m_queueTypeHasBeenSet(false)
+    m_queueTypeHasBeenSet(false),
+    m_hybridElasticStatusHasBeenSet(false),
+    m_maxElasticCuHasBeenSet(false)
 {
 }
 
@@ -137,6 +139,26 @@ CoreInternalOutcome QueueInfo::Deserialize(const rapidjson::Value &value)
         m_queueTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("HybridElasticStatus") && !value["HybridElasticStatus"].IsNull())
+    {
+        if (!value["HybridElasticStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `QueueInfo.HybridElasticStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_hybridElasticStatus = string(value["HybridElasticStatus"].GetString());
+        m_hybridElasticStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("MaxElasticCu") && !value["MaxElasticCu"].IsNull())
+    {
+        if (!value["MaxElasticCu"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `QueueInfo.MaxElasticCu` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_maxElasticCu = value["MaxElasticCu"].GetInt64();
+        m_maxElasticCuHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -220,6 +242,22 @@ void QueueInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "QueueType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_queueType, allocator);
+    }
+
+    if (m_hybridElasticStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HybridElasticStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_hybridElasticStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_maxElasticCuHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaxElasticCu";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_maxElasticCu, allocator);
     }
 
 }
@@ -351,5 +389,37 @@ void QueueInfo::SetQueueType(const int64_t& _queueType)
 bool QueueInfo::QueueTypeHasBeenSet() const
 {
     return m_queueTypeHasBeenSet;
+}
+
+string QueueInfo::GetHybridElasticStatus() const
+{
+    return m_hybridElasticStatus;
+}
+
+void QueueInfo::SetHybridElasticStatus(const string& _hybridElasticStatus)
+{
+    m_hybridElasticStatus = _hybridElasticStatus;
+    m_hybridElasticStatusHasBeenSet = true;
+}
+
+bool QueueInfo::HybridElasticStatusHasBeenSet() const
+{
+    return m_hybridElasticStatusHasBeenSet;
+}
+
+int64_t QueueInfo::GetMaxElasticCu() const
+{
+    return m_maxElasticCu;
+}
+
+void QueueInfo::SetMaxElasticCu(const int64_t& _maxElasticCu)
+{
+    m_maxElasticCu = _maxElasticCu;
+    m_maxElasticCuHasBeenSet = true;
+}
+
+bool QueueInfo::MaxElasticCuHasBeenSet() const
+{
+    return m_maxElasticCuHasBeenSet;
 }
 

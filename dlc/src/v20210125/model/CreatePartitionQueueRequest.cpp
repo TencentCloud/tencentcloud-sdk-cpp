@@ -28,7 +28,9 @@ CreatePartitionQueueRequest::CreatePartitionQueueRequest() :
     m_queueTypeHasBeenSet(false),
     m_queueNameHasBeenSet(false),
     m_aliasHasBeenSet(false),
-    m_descriptionHasBeenSet(false)
+    m_descriptionHasBeenSet(false),
+    m_hybridElasticEnabledHasBeenSet(false),
+    m_maxElasticCuHasBeenSet(false)
 {
 }
 
@@ -92,6 +94,22 @@ string CreatePartitionQueueRequest::ToJsonString() const
         string key = "Description";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hybridElasticEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HybridElasticEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_hybridElasticEnabled, allocator);
+    }
+
+    if (m_maxElasticCuHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaxElasticCu";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_maxElasticCu, allocator);
     }
 
 
@@ -196,6 +214,38 @@ void CreatePartitionQueueRequest::SetDescription(const string& _description)
 bool CreatePartitionQueueRequest::DescriptionHasBeenSet() const
 {
     return m_descriptionHasBeenSet;
+}
+
+bool CreatePartitionQueueRequest::GetHybridElasticEnabled() const
+{
+    return m_hybridElasticEnabled;
+}
+
+void CreatePartitionQueueRequest::SetHybridElasticEnabled(const bool& _hybridElasticEnabled)
+{
+    m_hybridElasticEnabled = _hybridElasticEnabled;
+    m_hybridElasticEnabledHasBeenSet = true;
+}
+
+bool CreatePartitionQueueRequest::HybridElasticEnabledHasBeenSet() const
+{
+    return m_hybridElasticEnabledHasBeenSet;
+}
+
+int64_t CreatePartitionQueueRequest::GetMaxElasticCu() const
+{
+    return m_maxElasticCu;
+}
+
+void CreatePartitionQueueRequest::SetMaxElasticCu(const int64_t& _maxElasticCu)
+{
+    m_maxElasticCu = _maxElasticCu;
+    m_maxElasticCuHasBeenSet = true;
+}
+
+bool CreatePartitionQueueRequest::MaxElasticCuHasBeenSet() const
+{
+    return m_maxElasticCuHasBeenSet;
 }
 
 

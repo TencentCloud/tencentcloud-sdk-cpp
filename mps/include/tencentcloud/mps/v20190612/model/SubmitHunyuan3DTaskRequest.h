@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
-                     * @return ModelVersion <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
+                     * 获取<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
+                     * @return ModelVersion <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
                      * 
                      */
                     std::string GetModelVersion() const;
 
                     /**
-                     * 设置<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
-                     * @param _modelVersion <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
+                     * 设置<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
+                     * @param _modelVersion <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
                      * 
                      */
                     void SetModelVersion(const std::string& _modelVersion);
@@ -192,15 +192,15 @@ namespace TencentCloud
                     bool EnablePBRHasBeenSet() const;
 
                     /**
-                     * 获取<p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效</p><p>取值范围：[3000, 1500000]</p><p>默认值：500000</p>
-                     * @return FaceCount <p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效</p><p>取值范围：[3000, 1500000]</p><p>默认值：500000</p>
+                     * 获取<p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效, 范围[1500001，2000000]区间仅3.6版本有效</p><p>取值范围：[3000, 2000000]</p><p>默认值：500000</p>
+                     * @return FaceCount <p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效, 范围[1500001，2000000]区间仅3.6版本有效</p><p>取值范围：[3000, 2000000]</p><p>默认值：500000</p>
                      * 
                      */
                     uint64_t GetFaceCount() const;
 
                     /**
-                     * 设置<p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效</p><p>取值范围：[3000, 1500000]</p><p>默认值：500000</p>
-                     * @param _faceCount <p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效</p><p>取值范围：[3000, 1500000]</p><p>默认值：500000</p>
+                     * 设置<p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效, 范围[1500001，2000000]区间仅3.6版本有效</p><p>取值范围：[3000, 2000000]</p><p>默认值：500000</p>
+                     * @param _faceCount <p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效, 范围[1500001，2000000]区间仅3.6版本有效</p><p>取值范围：[3000, 2000000]</p><p>默认值：500000</p>
                      * 
                      */
                     void SetFaceCount(const uint64_t& _faceCount);
@@ -297,6 +297,174 @@ namespace TencentCloud
                     bool StyleHasBeenSet() const;
 
                     /**
+                     * 获取<p>是否按 FaceCount 强制生成。false 时模型按几何误差调整面数</p><p>仅 3.6 的 gen / geometry 模型支持；3.1 或 texture 传入会报错</p><p>默认值：false</p>
+                     * @return FaceStrictMode <p>是否按 FaceCount 强制生成。false 时模型按几何误差调整面数</p><p>仅 3.6 的 gen / geometry 模型支持；3.1 或 texture 传入会报错</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetFaceStrictMode() const;
+
+                    /**
+                     * 设置<p>是否按 FaceCount 强制生成。false 时模型按几何误差调整面数</p><p>仅 3.6 的 gen / geometry 模型支持；3.1 或 texture 传入会报错</p><p>默认值：false</p>
+                     * @param _faceStrictMode <p>是否按 FaceCount 强制生成。false 时模型按几何误差调整面数</p><p>仅 3.6 的 gen / geometry 模型支持；3.1 或 texture 传入会报错</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetFaceStrictMode(const bool& _faceStrictMode);
+
+                    /**
+                     * 判断参数 FaceStrictMode 是否已赋值
+                     * @return FaceStrictMode 是否已赋值
+                     * 
+                     */
+                    bool FaceStrictModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>纹理贴图偏好：true 优先减少接缝，false 优先保留细节</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * @return SeamLess <p>纹理贴图偏好：true 优先减少接缝，false 优先保留细节</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetSeamLess() const;
+
+                    /**
+                     * 设置<p>纹理贴图偏好：true 优先减少接缝，false 优先保留细节</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * @param _seamLess <p>纹理贴图偏好：true 优先减少接缝，false 优先保留细节</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetSeamLess(const bool& _seamLess);
+
+                    /**
+                     * 判断参数 SeamLess 是否已赋值
+                     * @return SeamLess 是否已赋值
+                     * 
+                     */
+                    bool SeamLessHasBeenSet() const;
+
+                    /**
+                     * 获取<p>纹理贴图分辨率</p><p>枚举值：</p><ul><li>2k： 2K</li><li>4k： 4K</li><li>8k： 8K</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：4k</p>
+                     * @return TexRes <p>纹理贴图分辨率</p><p>枚举值：</p><ul><li>2k： 2K</li><li>4k： 4K</li><li>8k： 8K</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：4k</p>
+                     * 
+                     */
+                    std::string GetTexRes() const;
+
+                    /**
+                     * 设置<p>纹理贴图分辨率</p><p>枚举值：</p><ul><li>2k： 2K</li><li>4k： 4K</li><li>8k： 8K</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：4k</p>
+                     * @param _texRes <p>纹理贴图分辨率</p><p>枚举值：</p><ul><li>2k： 2K</li><li>4k： 4K</li><li>8k： 8K</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：4k</p>
+                     * 
+                     */
+                    void SetTexRes(const std::string& _texRes);
+
+                    /**
+                     * 判断参数 TexRes 是否已赋值
+                     * @return TexRes 是否已赋值
+                     * 
+                     */
+                    bool TexResHasBeenSet() const;
+
+                    /**
+                     * 获取<p>纹理贴图格式</p><p>枚举值：</p><ul><li>png： PNG</li><li>jpeg： JPEG</li><li>jpg： JPG</li><li>webp： WebP</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：jpeg</p>
+                     * @return TexFmt <p>纹理贴图格式</p><p>枚举值：</p><ul><li>png： PNG</li><li>jpeg： JPEG</li><li>jpg： JPG</li><li>webp： WebP</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：jpeg</p>
+                     * 
+                     */
+                    std::string GetTexFmt() const;
+
+                    /**
+                     * 设置<p>纹理贴图格式</p><p>枚举值：</p><ul><li>png： PNG</li><li>jpeg： JPEG</li><li>jpg： JPG</li><li>webp： WebP</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：jpeg</p>
+                     * @param _texFmt <p>纹理贴图格式</p><p>枚举值：</p><ul><li>png： PNG</li><li>jpeg： JPEG</li><li>jpg： JPG</li><li>webp： WebP</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：jpeg</p>
+                     * 
+                     */
+                    void SetTexFmt(const std::string& _texFmt);
+
+                    /**
+                     * 判断参数 TexFmt 是否已赋值
+                     * @return TexFmt 是否已赋值
+                     * 
+                     */
+                    bool TexFmtHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否将输入图中的光照效果烘焙到贴图。开启后贴图保留原图光影；关闭时去除光照，生成固有色贴图</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * @return BakeLighting <p>是否将输入图中的光照效果烘焙到贴图。开启后贴图保留原图光影；关闭时去除光照，生成固有色贴图</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetBakeLighting() const;
+
+                    /**
+                     * 设置<p>是否将输入图中的光照效果烘焙到贴图。开启后贴图保留原图光影；关闭时去除光照，生成固有色贴图</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * @param _bakeLighting <p>是否将输入图中的光照效果烘焙到贴图。开启后贴图保留原图光影；关闭时去除光照，生成固有色贴图</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetBakeLighting(const bool& _bakeLighting);
+
+                    /**
+                     * 判断参数 BakeLighting 是否已赋值
+                     * @return BakeLighting 是否已赋值
+                     * 
+                     */
+                    bool BakeLightingHasBeenSet() const;
+
+                    /**
+                     * 获取<p>AO（环境光遮蔽）强度</p><p>取值范围：[0, 1]</p><p>仅 3.6 的 views2gen（Normal）与 views2texture 支持；其他模型传入会报错，Geometry 传入后忽略</p><p>默认值：0</p>
+                     * @return AoStrength <p>AO（环境光遮蔽）强度</p><p>取值范围：[0, 1]</p><p>仅 3.6 的 views2gen（Normal）与 views2texture 支持；其他模型传入会报错，Geometry 传入后忽略</p><p>默认值：0</p>
+                     * 
+                     */
+                    double GetAoStrength() const;
+
+                    /**
+                     * 设置<p>AO（环境光遮蔽）强度</p><p>取值范围：[0, 1]</p><p>仅 3.6 的 views2gen（Normal）与 views2texture 支持；其他模型传入会报错，Geometry 传入后忽略</p><p>默认值：0</p>
+                     * @param _aoStrength <p>AO（环境光遮蔽）强度</p><p>取值范围：[0, 1]</p><p>仅 3.6 的 views2gen（Normal）与 views2texture 支持；其他模型传入会报错，Geometry 传入后忽略</p><p>默认值：0</p>
+                     * 
+                     */
+                    void SetAoStrength(const double& _aoStrength);
+
+                    /**
+                     * 判断参数 AoStrength 是否已赋值
+                     * @return AoStrength 是否已赋值
+                     * 
+                     */
+                    bool AoStrengthHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否额外输出 RMA 贴图</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p><p>默认值：false</p>
+                     * @return AddRma <p>是否额外输出 RMA 贴图</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetAddRma() const;
+
+                    /**
+                     * 设置<p>是否额外输出 RMA 贴图</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p><p>默认值：false</p>
+                     * @param _addRma <p>是否额外输出 RMA 贴图</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetAddRma(const bool& _addRma);
+
+                    /**
+                     * 判断参数 AddRma 是否已赋值
+                     * @return AddRma 是否已赋值
+                     * 
+                     */
+                    bool AddRmaHasBeenSet() const;
+
+                    /**
+                     * 获取<p>业务自定义水印内容，生成在图片右下角。去除换行与空格后最多 16 个字符</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p>
+                     * @return Footnote <p>业务自定义水印内容，生成在图片右下角。去除换行与空格后最多 16 个字符</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p>
+                     * 
+                     */
+                    std::string GetFootnote() const;
+
+                    /**
+                     * 设置<p>业务自定义水印内容，生成在图片右下角。去除换行与空格后最多 16 个字符</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p>
+                     * @param _footnote <p>业务自定义水印内容，生成在图片右下角。去除换行与空格后最多 16 个字符</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p>
+                     * 
+                     */
+                    void SetFootnote(const std::string& _footnote);
+
+                    /**
+                     * 判断参数 Footnote 是否已赋值
+                     * @return Footnote 是否已赋值
+                     * 
+                     */
+                    bool FootnoteHasBeenSet() const;
+
+                    /**
                      * 获取<p>客户自己申请创建的COS存储桶</p>
                      * @return StoreCosParam <p>客户自己申请创建的COS存储桶</p>
                      * 
@@ -320,7 +488,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
+                     * <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
                      */
                     std::string m_modelVersion;
                     bool m_modelVersionHasBeenSet;
@@ -362,7 +530,7 @@ namespace TencentCloud
                     bool m_enablePBRHasBeenSet;
 
                     /**
-                     * <p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效</p><p>取值范围：[3000, 1500000]</p><p>默认值：500000</p>
+                     * <p>面片数，范围 [3000, 1500000]。仅 Normal / Geometry 分支生效, 范围[1500001，2000000]区间仅3.6版本有效</p><p>取值范围：[3000, 2000000]</p><p>默认值：500000</p>
                      */
                     uint64_t m_faceCount;
                     bool m_faceCountHasBeenSet;
@@ -390,6 +558,54 @@ namespace TencentCloud
                      */
                     std::string m_style;
                     bool m_styleHasBeenSet;
+
+                    /**
+                     * <p>是否按 FaceCount 强制生成。false 时模型按几何误差调整面数</p><p>仅 3.6 的 gen / geometry 模型支持；3.1 或 texture 传入会报错</p><p>默认值：false</p>
+                     */
+                    bool m_faceStrictMode;
+                    bool m_faceStrictModeHasBeenSet;
+
+                    /**
+                     * <p>纹理贴图偏好：true 优先减少接缝，false 优先保留细节</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     */
+                    bool m_seamLess;
+                    bool m_seamLessHasBeenSet;
+
+                    /**
+                     * <p>纹理贴图分辨率</p><p>枚举值：</p><ul><li>2k： 2K</li><li>4k： 4K</li><li>8k： 8K</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：4k</p>
+                     */
+                    std::string m_texRes;
+                    bool m_texResHasBeenSet;
+
+                    /**
+                     * <p>纹理贴图格式</p><p>枚举值：</p><ul><li>png： PNG</li><li>jpeg： JPEG</li><li>jpg： JPG</li><li>webp： WebP</li></ul><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：jpeg</p>
+                     */
+                    std::string m_texFmt;
+                    bool m_texFmtHasBeenSet;
+
+                    /**
+                     * <p>是否将输入图中的光照效果烘焙到贴图。开启后贴图保留原图光影；关闭时去除光照，生成固有色贴图</p><p>仅 3.6 的 gen / texture 模型支持；3.1 传入会报错，Geometry 传入后忽略</p><p>默认值：false</p>
+                     */
+                    bool m_bakeLighting;
+                    bool m_bakeLightingHasBeenSet;
+
+                    /**
+                     * <p>AO（环境光遮蔽）强度</p><p>取值范围：[0, 1]</p><p>仅 3.6 的 views2gen（Normal）与 views2texture 支持；其他模型传入会报错，Geometry 传入后忽略</p><p>默认值：0</p>
+                     */
+                    double m_aoStrength;
+                    bool m_aoStrengthHasBeenSet;
+
+                    /**
+                     * <p>是否额外输出 RMA 贴图</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p><p>默认值：false</p>
+                     */
+                    bool m_addRma;
+                    bool m_addRmaHasBeenSet;
+
+                    /**
+                     * <p>业务自定义水印内容，生成在图片右下角。去除换行与空格后最多 16 个字符</p><p>仅 3.6 的 image2texture / views2texture 支持；其他模型传入会报错</p>
+                     */
+                    std::string m_footnote;
+                    bool m_footnoteHasBeenSet;
 
                     /**
                      * <p>客户自己申请创建的COS存储桶</p>

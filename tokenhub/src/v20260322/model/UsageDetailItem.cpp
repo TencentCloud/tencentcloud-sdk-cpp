@@ -34,7 +34,13 @@ UsageDetailItem::UsageDetailItem() :
     m_inputQuotaHasBeenSet(false),
     m_cacheQuotaHasBeenSet(false),
     m_outputQuotaHasBeenSet(false),
-    m_totalQuotaHasBeenSet(false)
+    m_totalQuotaHasBeenSet(false),
+    m_protocolHasBeenSet(false),
+    m_sessionIdHasBeenSet(false),
+    m_cacheWrite5mQuotaHasBeenSet(false),
+    m_cacheWrite1hQuotaHasBeenSet(false),
+    m_cacheWrite5mTokenHasBeenSet(false),
+    m_cacheWrite1hTokenHasBeenSet(false)
 {
 }
 
@@ -183,6 +189,66 @@ CoreInternalOutcome UsageDetailItem::Deserialize(const rapidjson::Value &value)
         m_totalQuotaHasBeenSet = true;
     }
 
+    if (value.HasMember("Protocol") && !value["Protocol"].IsNull())
+    {
+        if (!value["Protocol"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UsageDetailItem.Protocol` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_protocol = string(value["Protocol"].GetString());
+        m_protocolHasBeenSet = true;
+    }
+
+    if (value.HasMember("SessionId") && !value["SessionId"].IsNull())
+    {
+        if (!value["SessionId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UsageDetailItem.SessionId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_sessionId = string(value["SessionId"].GetString());
+        m_sessionIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("CacheWrite5mQuota") && !value["CacheWrite5mQuota"].IsNull())
+    {
+        if (!value["CacheWrite5mQuota"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UsageDetailItem.CacheWrite5mQuota` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_cacheWrite5mQuota = string(value["CacheWrite5mQuota"].GetString());
+        m_cacheWrite5mQuotaHasBeenSet = true;
+    }
+
+    if (value.HasMember("CacheWrite1hQuota") && !value["CacheWrite1hQuota"].IsNull())
+    {
+        if (!value["CacheWrite1hQuota"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UsageDetailItem.CacheWrite1hQuota` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_cacheWrite1hQuota = string(value["CacheWrite1hQuota"].GetString());
+        m_cacheWrite1hQuotaHasBeenSet = true;
+    }
+
+    if (value.HasMember("CacheWrite5mToken") && !value["CacheWrite5mToken"].IsNull())
+    {
+        if (!value["CacheWrite5mToken"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UsageDetailItem.CacheWrite5mToken` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_cacheWrite5mToken = value["CacheWrite5mToken"].GetInt64();
+        m_cacheWrite5mTokenHasBeenSet = true;
+    }
+
+    if (value.HasMember("CacheWrite1hToken") && !value["CacheWrite1hToken"].IsNull())
+    {
+        if (!value["CacheWrite1hToken"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UsageDetailItem.CacheWrite1hToken` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_cacheWrite1hToken = value["CacheWrite1hToken"].GetInt64();
+        m_cacheWrite1hTokenHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -300,6 +366,54 @@ void UsageDetailItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
         string key = "TotalQuota";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_totalQuota.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_protocolHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Protocol";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_protocol.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sessionIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SessionId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_sessionId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_cacheWrite5mQuotaHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CacheWrite5mQuota";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_cacheWrite5mQuota.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_cacheWrite1hQuotaHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CacheWrite1hQuota";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_cacheWrite1hQuota.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_cacheWrite5mTokenHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CacheWrite5mToken";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_cacheWrite5mToken, allocator);
+    }
+
+    if (m_cacheWrite1hTokenHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CacheWrite1hToken";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_cacheWrite1hToken, allocator);
     }
 
 }
@@ -527,5 +641,101 @@ void UsageDetailItem::SetTotalQuota(const string& _totalQuota)
 bool UsageDetailItem::TotalQuotaHasBeenSet() const
 {
     return m_totalQuotaHasBeenSet;
+}
+
+string UsageDetailItem::GetProtocol() const
+{
+    return m_protocol;
+}
+
+void UsageDetailItem::SetProtocol(const string& _protocol)
+{
+    m_protocol = _protocol;
+    m_protocolHasBeenSet = true;
+}
+
+bool UsageDetailItem::ProtocolHasBeenSet() const
+{
+    return m_protocolHasBeenSet;
+}
+
+string UsageDetailItem::GetSessionId() const
+{
+    return m_sessionId;
+}
+
+void UsageDetailItem::SetSessionId(const string& _sessionId)
+{
+    m_sessionId = _sessionId;
+    m_sessionIdHasBeenSet = true;
+}
+
+bool UsageDetailItem::SessionIdHasBeenSet() const
+{
+    return m_sessionIdHasBeenSet;
+}
+
+string UsageDetailItem::GetCacheWrite5mQuota() const
+{
+    return m_cacheWrite5mQuota;
+}
+
+void UsageDetailItem::SetCacheWrite5mQuota(const string& _cacheWrite5mQuota)
+{
+    m_cacheWrite5mQuota = _cacheWrite5mQuota;
+    m_cacheWrite5mQuotaHasBeenSet = true;
+}
+
+bool UsageDetailItem::CacheWrite5mQuotaHasBeenSet() const
+{
+    return m_cacheWrite5mQuotaHasBeenSet;
+}
+
+string UsageDetailItem::GetCacheWrite1hQuota() const
+{
+    return m_cacheWrite1hQuota;
+}
+
+void UsageDetailItem::SetCacheWrite1hQuota(const string& _cacheWrite1hQuota)
+{
+    m_cacheWrite1hQuota = _cacheWrite1hQuota;
+    m_cacheWrite1hQuotaHasBeenSet = true;
+}
+
+bool UsageDetailItem::CacheWrite1hQuotaHasBeenSet() const
+{
+    return m_cacheWrite1hQuotaHasBeenSet;
+}
+
+int64_t UsageDetailItem::GetCacheWrite5mToken() const
+{
+    return m_cacheWrite5mToken;
+}
+
+void UsageDetailItem::SetCacheWrite5mToken(const int64_t& _cacheWrite5mToken)
+{
+    m_cacheWrite5mToken = _cacheWrite5mToken;
+    m_cacheWrite5mTokenHasBeenSet = true;
+}
+
+bool UsageDetailItem::CacheWrite5mTokenHasBeenSet() const
+{
+    return m_cacheWrite5mTokenHasBeenSet;
+}
+
+int64_t UsageDetailItem::GetCacheWrite1hToken() const
+{
+    return m_cacheWrite1hToken;
+}
+
+void UsageDetailItem::SetCacheWrite1hToken(const int64_t& _cacheWrite1hToken)
+{
+    m_cacheWrite1hToken = _cacheWrite1hToken;
+    m_cacheWrite1hTokenHasBeenSet = true;
+}
+
+bool UsageDetailItem::CacheWrite1hTokenHasBeenSet() const
+{
+    return m_cacheWrite1hTokenHasBeenSet;
 }
 

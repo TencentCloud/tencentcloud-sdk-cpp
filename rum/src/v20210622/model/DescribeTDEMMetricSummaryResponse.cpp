@@ -25,7 +25,8 @@ using namespace std;
 
 DescribeTDEMMetricSummaryResponse::DescribeTDEMMetricSummaryResponse() :
     m_metricsHasBeenSet(false),
-    m_resultsHasBeenSet(false)
+    m_resultsHasBeenSet(false),
+    m_maybeUncollectedHasBeenSet(false)
 {
 }
 
@@ -103,6 +104,16 @@ CoreInternalOutcome DescribeTDEMMetricSummaryResponse::Deserialize(const string 
         m_resultsHasBeenSet = true;
     }
 
+    if (rsp.HasMember("MaybeUncollected") && !rsp["MaybeUncollected"].IsNull())
+    {
+        if (!rsp["MaybeUncollected"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `MaybeUncollected` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_maybeUncollected = rsp["MaybeUncollected"].GetBool();
+        m_maybeUncollectedHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -143,6 +154,14 @@ string DescribeTDEMMetricSummaryResponse::ToJsonString() const
         }
     }
 
+    if (m_maybeUncollectedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaybeUncollected";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_maybeUncollected, allocator);
+    }
+
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
     iKey.SetString(key.c_str(), allocator);
@@ -173,6 +192,16 @@ vector<MetricSummaryBatchItem> DescribeTDEMMetricSummaryResponse::GetResults() c
 bool DescribeTDEMMetricSummaryResponse::ResultsHasBeenSet() const
 {
     return m_resultsHasBeenSet;
+}
+
+bool DescribeTDEMMetricSummaryResponse::GetMaybeUncollected() const
+{
+    return m_maybeUncollected;
+}
+
+bool DescribeTDEMMetricSummaryResponse::MaybeUncollectedHasBeenSet() const
+{
+    return m_maybeUncollectedHasBeenSet;
 }
 
 

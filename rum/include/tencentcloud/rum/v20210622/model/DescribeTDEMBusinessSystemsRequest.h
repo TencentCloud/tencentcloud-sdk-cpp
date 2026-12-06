@@ -105,6 +105,27 @@ namespace TencentCloud
                      */
                     bool DemoModeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>搜索关键词</p>
+                     * @return Keyword <p>搜索关键词</p>
+                     * 
+                     */
+                    std::string GetKeyword() const;
+
+                    /**
+                     * 设置<p>搜索关键词</p>
+                     * @param _keyword <p>搜索关键词</p>
+                     * 
+                     */
+                    void SetKeyword(const std::string& _keyword);
+
+                    /**
+                     * 判断参数 Keyword 是否已赋值
+                     * @return Keyword 是否已赋值
+                     * 
+                     */
+                    bool KeywordHasBeenSet() const;
+
                 private:
 
                     /**
@@ -124,6 +145,12 @@ namespace TencentCloud
                      */
                     bool m_demoMode;
                     bool m_demoModeHasBeenSet;
+
+                    /**
+                     * <p>搜索关键词</p>
+                     */
+                    std::string m_keyword;
+                    bool m_keywordHasBeenSet;
 
                 };
             }

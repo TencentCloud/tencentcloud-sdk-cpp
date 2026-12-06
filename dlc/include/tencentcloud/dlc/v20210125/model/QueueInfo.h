@@ -228,6 +228,52 @@ namespace TencentCloud
                      */
                     bool QueueTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+                     * @return HybridElasticStatus <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+                     * 
+                     */
+                    std::string GetHybridElasticStatus() const;
+
+                    /**
+                     * 设置<p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+                     * @param _hybridElasticStatus <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+                     * 
+                     */
+                    void SetHybridElasticStatus(const std::string& _hybridElasticStatus);
+
+                    /**
+                     * 判断参数 HybridElasticStatus 是否已赋值
+                     * @return HybridElasticStatus 是否已赋值
+                     * 
+                     */
+                    bool HybridElasticStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return MaxElasticCu <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetMaxElasticCu() const;
+
+                    /**
+                     * 设置<p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _maxElasticCu <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetMaxElasticCu(const int64_t& _maxElasticCu);
+
+                    /**
+                     * 判断参数 MaxElasticCu 是否已赋值
+                     * @return MaxElasticCu 是否已赋值
+                     * 
+                     */
+                    bool MaxElasticCuHasBeenSet() const;
+
                 private:
 
                     /**
@@ -280,6 +326,19 @@ namespace TencentCloud
                      */
                     int64_t m_queueType;
                     bool m_queueTypeHasBeenSet;
+
+                    /**
+                     * <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+                     */
+                    std::string m_hybridElasticStatus;
+                    bool m_hybridElasticStatusHasBeenSet;
+
+                    /**
+                     * <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_maxElasticCu;
+                    bool m_maxElasticCuHasBeenSet;
 
                 };
             }
