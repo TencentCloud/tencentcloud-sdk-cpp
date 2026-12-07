@@ -45,7 +45,12 @@ DescribeMigrationDetailResponse::DescribeMigrationDetailResponse() :
     m_tradeInfoHasBeenSet(false),
     m_errorInfoHasBeenSet(false),
     m_dumperResumeCtrlHasBeenSet(false),
-    m_rateLimitOptionHasBeenSet(false)
+    m_rateLimitOptionHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false),
+    m_billedShardCountHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_pendingPaymentExpireTimeHasBeenSet(false),
+    m_hasUnpaidOrderHasBeenSet(false)
 {
 }
 
@@ -386,6 +391,56 @@ CoreInternalOutcome DescribeMigrationDetailResponse::Deserialize(const string &p
         m_rateLimitOptionHasBeenSet = true;
     }
 
+    if (rsp.HasMember("SrcShardCount") && !rsp["SrcShardCount"].IsNull())
+    {
+        if (!rsp["SrcShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SrcShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_srcShardCount = rsp["SrcShardCount"].GetUint64();
+        m_srcShardCountHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("BilledShardCount") && !rsp["BilledShardCount"].IsNull())
+    {
+        if (!rsp["BilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `BilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_billedShardCount = rsp["BilledShardCount"].GetUint64();
+        m_billedShardCountHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("PurchaseMode") && !rsp["PurchaseMode"].IsNull())
+    {
+        if (!rsp["PurchaseMode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PurchaseMode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_purchaseMode = string(rsp["PurchaseMode"].GetString());
+        m_purchaseModeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("PendingPaymentExpireTime") && !rsp["PendingPaymentExpireTime"].IsNull())
+    {
+        if (!rsp["PendingPaymentExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PendingPaymentExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_pendingPaymentExpireTime = string(rsp["PendingPaymentExpireTime"].GetString());
+        m_pendingPaymentExpireTimeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("HasUnpaidOrder") && !rsp["HasUnpaidOrder"].IsNull())
+    {
+        if (!rsp["HasUnpaidOrder"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `HasUnpaidOrder` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_hasUnpaidOrder = rsp["HasUnpaidOrder"].GetBool();
+        m_hasUnpaidOrderHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -593,6 +648,46 @@ string DescribeMigrationDetailResponse::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_rateLimitOption.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_srcShardCount, allocator);
+    }
+
+    if (m_billedShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_billedShardCount, allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_pendingPaymentExpireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PendingPaymentExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_pendingPaymentExpireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hasUnpaidOrderHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HasUnpaidOrder";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_hasUnpaidOrder, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -825,6 +920,56 @@ RateLimitOption DescribeMigrationDetailResponse::GetRateLimitOption() const
 bool DescribeMigrationDetailResponse::RateLimitOptionHasBeenSet() const
 {
     return m_rateLimitOptionHasBeenSet;
+}
+
+uint64_t DescribeMigrationDetailResponse::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+bool DescribeMigrationDetailResponse::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
+}
+
+uint64_t DescribeMigrationDetailResponse::GetBilledShardCount() const
+{
+    return m_billedShardCount;
+}
+
+bool DescribeMigrationDetailResponse::BilledShardCountHasBeenSet() const
+{
+    return m_billedShardCountHasBeenSet;
+}
+
+string DescribeMigrationDetailResponse::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+bool DescribeMigrationDetailResponse::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+string DescribeMigrationDetailResponse::GetPendingPaymentExpireTime() const
+{
+    return m_pendingPaymentExpireTime;
+}
+
+bool DescribeMigrationDetailResponse::PendingPaymentExpireTimeHasBeenSet() const
+{
+    return m_pendingPaymentExpireTimeHasBeenSet;
+}
+
+bool DescribeMigrationDetailResponse::GetHasUnpaidOrder() const
+{
+    return m_hasUnpaidOrder;
+}
+
+bool DescribeMigrationDetailResponse::HasUnpaidOrderHasBeenSet() const
+{
+    return m_hasUnpaidOrderHasBeenSet;
 }
 
 

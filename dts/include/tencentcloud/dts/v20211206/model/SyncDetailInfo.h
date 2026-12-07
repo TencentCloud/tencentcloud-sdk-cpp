@@ -262,6 +262,27 @@ namespace TencentCloud
                      */
                     bool ErrInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+                     * @return CauseOfSwapDisable <p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+                     * 
+                     */
+                    std::string GetCauseOfSwapDisable() const;
+
+                    /**
+                     * 设置<p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+                     * @param _causeOfSwapDisable <p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+                     * 
+                     */
+                    void SetCauseOfSwapDisable(const std::string& _causeOfSwapDisable);
+
+                    /**
+                     * 判断参数 CauseOfSwapDisable 是否已赋值
+                     * @return CauseOfSwapDisable 是否已赋值
+                     * 
+                     */
+                    bool CauseOfSwapDisableHasBeenSet() const;
+
                 private:
 
                     /**
@@ -324,6 +345,12 @@ namespace TencentCloud
                      */
                     ErrInfo m_errInfo;
                     bool m_errInfoHasBeenSet;
+
+                    /**
+                     * <p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+                     */
+                    std::string m_causeOfSwapDisable;
+                    bool m_causeOfSwapDisableHasBeenSet;
 
                 };
             }

@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取风险规则数量
-                     * @return TotalCount 风险规则数量
+                     * 获取<p>风险规则数量</p>
+                     * @return TotalCount <p>风险规则数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取风险规则列表
-                     * @return RiskRuleList 风险规则列表
+                     * 获取<p>风险规则列表</p>
+                     * @return RiskRuleList <p>风险规则列表</p>
                      * 
                      */
                     std::vector<RiskRuleItem> GetRiskRuleList() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool RiskRuleListHasBeenSet() const;
 
                     /**
-                     * 获取实例类型选项
-                     * @return InstanceTypeList 实例类型选项
+                     * 获取<p>实例类型选项</p>
+                     * @return InstanceTypeList <p>实例类型选项</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetInstanceTypeList() const;
@@ -90,19 +90,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 风险规则数量
+                     * <p>风险规则数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 风险规则列表
+                     * <p>风险规则列表</p>
                      */
                     std::vector<RiskRuleItem> m_riskRuleList;
                     bool m_riskRuleListHasBeenSet;
 
                     /**
-                     * 实例类型选项
+                     * <p>实例类型选项</p>
                      */
                     std::vector<AttributeOptionSet> m_instanceTypeList;
                     bool m_instanceTypeListHasBeenSet;

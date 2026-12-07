@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取边界规则列表
-                     * @return ExposeRuleList 边界规则列表
+                     * 获取<p>边界规则列表</p>
+                     * @return ExposeRuleList <p>边界规则列表</p>
                      * 
                      */
                     std::vector<ExposeRuleItem> GetExposeRuleList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 边界规则列表
+                     * <p>边界规则列表</p>
                      */
                     std::vector<ExposeRuleItem> m_exposeRuleList;
                     bool m_exposeRuleListHasBeenSet;

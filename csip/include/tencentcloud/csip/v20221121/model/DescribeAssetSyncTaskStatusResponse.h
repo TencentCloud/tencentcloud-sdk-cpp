@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资产同步任务状态
-                     * @return TaskStatus 资产同步任务状态
+                     * 获取<p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+                     * @return TaskStatus <p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
                      * 
                      */
                     std::string GetTaskStatus() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资产同步任务状态
+                     * <p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
                      */
                     std::string m_taskStatus;
                     bool m_taskStatusHasBeenSet;

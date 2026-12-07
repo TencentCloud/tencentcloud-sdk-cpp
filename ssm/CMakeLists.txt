@@ -24,6 +24,7 @@ set(ssm_public_header_model
   include/tencentcloud/ssm/v20190923/model/UpdateDescriptionResponse.h
   include/tencentcloud/ssm/v20190923/model/DescribeSecretResponse.h
   include/tencentcloud/ssm/v20190923/model/DescribeSupportedProductsRequest.h
+  include/tencentcloud/ssm/v20190923/model/SecretAccount.h
   include/tencentcloud/ssm/v20190923/model/GetSecretValueRequest.h
   include/tencentcloud/ssm/v20190923/model/DeleteSecretRequest.h
   include/tencentcloud/ssm/v20190923/model/CreateSecretRequest.h
@@ -84,6 +85,7 @@ set(ssm_src
   src/v20190923/model/UpdateDescriptionResponse.cpp
   src/v20190923/model/DescribeSecretResponse.cpp
   src/v20190923/model/DescribeSupportedProductsRequest.cpp
+  src/v20190923/model/SecretAccount.cpp
   src/v20190923/model/GetSecretValueRequest.cpp
   src/v20190923/model/DeleteSecretRequest.cpp
   src/v20190923/model/CreateSecretRequest.cpp

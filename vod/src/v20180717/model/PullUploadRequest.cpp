@@ -37,7 +37,8 @@ PullUploadRequest::PullUploadRequest() :
     m_sessionIdHasBeenSet(false),
     m_extInfoHasBeenSet(false),
     m_sourceContextHasBeenSet(false),
-    m_mediaStoragePathHasBeenSet(false)
+    m_mediaStoragePathHasBeenSet(false),
+    m_tagsHasBeenSet(false)
 {
 }
 
@@ -166,6 +167,19 @@ string PullUploadRequest::ToJsonString() const
         string key = "MediaStoragePath";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_mediaStoragePath.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tagsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Tags";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_tags.begin(); itr != m_tags.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
     }
 
 
@@ -414,6 +428,22 @@ void PullUploadRequest::SetMediaStoragePath(const string& _mediaStoragePath)
 bool PullUploadRequest::MediaStoragePathHasBeenSet() const
 {
     return m_mediaStoragePathHasBeenSet;
+}
+
+vector<string> PullUploadRequest::GetTags() const
+{
+    return m_tags;
+}
+
+void PullUploadRequest::SetTags(const vector<string>& _tags)
+{
+    m_tags = _tags;
+    m_tagsHasBeenSet = true;
+}
+
+bool PullUploadRequest::TagsHasBeenSet() const
+{
+    return m_tagsHasBeenSet;
 }
 
 

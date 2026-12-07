@@ -23,6 +23,7 @@ using namespace std;
 ProcessParams::ProcessParams() :
     m_modeHasBeenSet(false),
     m_editionHasBeenSet(false),
+    m_outputListHasBeenSet(false),
     m_extraParamsHasBeenSet(false)
 {
 }
@@ -50,6 +51,19 @@ CoreInternalOutcome ProcessParams::Deserialize(const rapidjson::Value &value)
         }
         m_edition = string(value["Edition"].GetString());
         m_editionHasBeenSet = true;
+    }
+
+    if (value.HasMember("OutputList") && !value["OutputList"].IsNull())
+    {
+        if (!value["OutputList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ProcessParams.OutputList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["OutputList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_outputList.push_back((*itr).GetString());
+        }
+        m_outputListHasBeenSet = true;
     }
 
     if (value.HasMember("ExtraParams") && !value["ExtraParams"].IsNull())
@@ -83,6 +97,19 @@ void ProcessParams::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "Edition";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_edition.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_outputListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OutputList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_outputList.begin(); itr != m_outputList.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
     }
 
     if (m_extraParamsHasBeenSet)
@@ -126,6 +153,22 @@ void ProcessParams::SetEdition(const string& _edition)
 bool ProcessParams::EditionHasBeenSet() const
 {
     return m_editionHasBeenSet;
+}
+
+vector<string> ProcessParams::GetOutputList() const
+{
+    return m_outputList;
+}
+
+void ProcessParams::SetOutputList(const vector<string>& _outputList)
+{
+    m_outputList = _outputList;
+    m_outputListHasBeenSet = true;
+}
+
+bool ProcessParams::OutputListHasBeenSet() const
+{
+    return m_outputListHasBeenSet;
 }
 
 string ProcessParams::GetExtraParams() const

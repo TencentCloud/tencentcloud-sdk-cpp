@@ -62,7 +62,29 @@ ContainerGroupDeploy::ContainerGroupDeploy() :
     m_containerNameHasBeenSet(false),
     m_additionalContainerListHasBeenSet(false),
     m_internalContainerListHasBeenSet(false),
-    m_serviceSettingListHasBeenSet(false)
+    m_serviceSettingListHasBeenSet(false),
+    m_meshSidecarVersionHasBeenSet(false),
+    m_containerKindHasBeenSet(false),
+    m_cpClusterIdHasBeenSet(false),
+    m_deployDescHasBeenSet(false),
+    m_imagePullSecretListHasBeenSet(false),
+    m_k8sNamespaceNameHasBeenSet(false),
+    m_observabilityConfigHasBeenSet(false),
+    m_partitionHasBeenSet(false),
+    m_podManagementPolicyTypeHasBeenSet(false),
+    m_repoNameFromDBHasBeenSet(false),
+    m_restartPolicyHasBeenSet(false),
+    m_runArgHasBeenSet(false),
+    m_runCommandHasBeenSet(false),
+    m_serviceGovernanceConfigHasBeenSet(false),
+    m_staticIpEnabledHasBeenSet(false),
+    m_tagNameFromDBHasBeenSet(false),
+    m_tsfDefaultEnvsHasBeenSet(false),
+    m_updatedNumHasBeenSet(false),
+    m_volumeInfoListHasBeenSet(false),
+    m_volumeMountInfoListHasBeenSet(false),
+    m_lifeCycleHookListHasBeenSet(false),
+    m_privilegeContainerEnableHasBeenSet(false)
 {
 }
 
@@ -589,6 +611,276 @@ CoreInternalOutcome ContainerGroupDeploy::Deserialize(const rapidjson::Value &va
         m_serviceSettingListHasBeenSet = true;
     }
 
+    if (value.HasMember("MeshSidecarVersion") && !value["MeshSidecarVersion"].IsNull())
+    {
+        if (!value["MeshSidecarVersion"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.MeshSidecarVersion` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_meshSidecarVersion = string(value["MeshSidecarVersion"].GetString());
+        m_meshSidecarVersionHasBeenSet = true;
+    }
+
+    if (value.HasMember("ContainerKind") && !value["ContainerKind"].IsNull())
+    {
+        if (!value["ContainerKind"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.ContainerKind` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_containerKind = string(value["ContainerKind"].GetString());
+        m_containerKindHasBeenSet = true;
+    }
+
+    if (value.HasMember("CpClusterId") && !value["CpClusterId"].IsNull())
+    {
+        if (!value["CpClusterId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.CpClusterId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_cpClusterId = string(value["CpClusterId"].GetString());
+        m_cpClusterIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("DeployDesc") && !value["DeployDesc"].IsNull())
+    {
+        if (!value["DeployDesc"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.DeployDesc` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_deployDesc = string(value["DeployDesc"].GetString());
+        m_deployDescHasBeenSet = true;
+    }
+
+    if (value.HasMember("ImagePullSecretList") && !value["ImagePullSecretList"].IsNull())
+    {
+        if (!value["ImagePullSecretList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.ImagePullSecretList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ImagePullSecretList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_imagePullSecretList.push_back((*itr).GetString());
+        }
+        m_imagePullSecretListHasBeenSet = true;
+    }
+
+    if (value.HasMember("K8sNamespaceName") && !value["K8sNamespaceName"].IsNull())
+    {
+        if (!value["K8sNamespaceName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.K8sNamespaceName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_k8sNamespaceName = string(value["K8sNamespaceName"].GetString());
+        m_k8sNamespaceNameHasBeenSet = true;
+    }
+
+    if (value.HasMember("ObservabilityConfig") && !value["ObservabilityConfig"].IsNull())
+    {
+        if (!value["ObservabilityConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.ObservabilityConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_observabilityConfig.Deserialize(value["ObservabilityConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_observabilityConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("Partition") && !value["Partition"].IsNull())
+    {
+        if (!value["Partition"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.Partition` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_partition = value["Partition"].GetInt64();
+        m_partitionHasBeenSet = true;
+    }
+
+    if (value.HasMember("PodManagementPolicyType") && !value["PodManagementPolicyType"].IsNull())
+    {
+        if (!value["PodManagementPolicyType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.PodManagementPolicyType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_podManagementPolicyType = string(value["PodManagementPolicyType"].GetString());
+        m_podManagementPolicyTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("RepoNameFromDB") && !value["RepoNameFromDB"].IsNull())
+    {
+        if (!value["RepoNameFromDB"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.RepoNameFromDB` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_repoNameFromDB = string(value["RepoNameFromDB"].GetString());
+        m_repoNameFromDBHasBeenSet = true;
+    }
+
+    if (value.HasMember("RestartPolicy") && !value["RestartPolicy"].IsNull())
+    {
+        if (!value["RestartPolicy"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.RestartPolicy` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_restartPolicy = string(value["RestartPolicy"].GetString());
+        m_restartPolicyHasBeenSet = true;
+    }
+
+    if (value.HasMember("RunArg") && !value["RunArg"].IsNull())
+    {
+        if (!value["RunArg"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.RunArg` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_runArg = string(value["RunArg"].GetString());
+        m_runArgHasBeenSet = true;
+    }
+
+    if (value.HasMember("RunCommand") && !value["RunCommand"].IsNull())
+    {
+        if (!value["RunCommand"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.RunCommand` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_runCommand = string(value["RunCommand"].GetString());
+        m_runCommandHasBeenSet = true;
+    }
+
+    if (value.HasMember("ServiceGovernanceConfig") && !value["ServiceGovernanceConfig"].IsNull())
+    {
+        if (!value["ServiceGovernanceConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.ServiceGovernanceConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_serviceGovernanceConfig.Deserialize(value["ServiceGovernanceConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_serviceGovernanceConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("StaticIpEnabled") && !value["StaticIpEnabled"].IsNull())
+    {
+        if (!value["StaticIpEnabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.StaticIpEnabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_staticIpEnabled = value["StaticIpEnabled"].GetBool();
+        m_staticIpEnabledHasBeenSet = true;
+    }
+
+    if (value.HasMember("TagNameFromDB") && !value["TagNameFromDB"].IsNull())
+    {
+        if (!value["TagNameFromDB"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.TagNameFromDB` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tagNameFromDB = string(value["TagNameFromDB"].GetString());
+        m_tagNameFromDBHasBeenSet = true;
+    }
+
+    if (value.HasMember("TsfDefaultEnvs") && !value["TsfDefaultEnvs"].IsNull())
+    {
+        if (!value["TsfDefaultEnvs"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.TsfDefaultEnvs` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["TsfDefaultEnvs"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_tsfDefaultEnvs.push_back((*itr).GetString());
+        }
+        m_tsfDefaultEnvsHasBeenSet = true;
+    }
+
+    if (value.HasMember("UpdatedNum") && !value["UpdatedNum"].IsNull())
+    {
+        if (!value["UpdatedNum"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.UpdatedNum` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_updatedNum = value["UpdatedNum"].GetInt64();
+        m_updatedNumHasBeenSet = true;
+    }
+
+    if (value.HasMember("VolumeInfoList") && !value["VolumeInfoList"].IsNull())
+    {
+        if (!value["VolumeInfoList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.VolumeInfoList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["VolumeInfoList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            VolumeInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_volumeInfoList.push_back(item);
+        }
+        m_volumeInfoListHasBeenSet = true;
+    }
+
+    if (value.HasMember("VolumeMountInfoList") && !value["VolumeMountInfoList"].IsNull())
+    {
+        if (!value["VolumeMountInfoList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.VolumeMountInfoList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["VolumeMountInfoList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            VolumeMountInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_volumeMountInfoList.push_back(item);
+        }
+        m_volumeMountInfoListHasBeenSet = true;
+    }
+
+    if (value.HasMember("LifeCycleHookList") && !value["LifeCycleHookList"].IsNull())
+    {
+        if (!value["LifeCycleHookList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.LifeCycleHookList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["LifeCycleHookList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            LifeCycleHook item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_lifeCycleHookList.push_back(item);
+        }
+        m_lifeCycleHookListHasBeenSet = true;
+    }
+
+    if (value.HasMember("PrivilegeContainerEnable") && !value["PrivilegeContainerEnable"].IsNull())
+    {
+        if (!value["PrivilegeContainerEnable"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContainerGroupDeploy.PrivilegeContainerEnable` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_privilegeContainerEnable = value["PrivilegeContainerEnable"].GetBool();
+        m_privilegeContainerEnableHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -983,6 +1275,215 @@ void ContainerGroupDeploy::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_meshSidecarVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MeshSidecarVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_meshSidecarVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_containerKindHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContainerKind";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_containerKind.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_cpClusterIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CpClusterId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_cpClusterId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_deployDescHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeployDesc";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_deployDesc.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_imagePullSecretListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ImagePullSecretList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_imagePullSecretList.begin(); itr != m_imagePullSecretList.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_k8sNamespaceNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "K8sNamespaceName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_k8sNamespaceName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_observabilityConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ObservabilityConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_observabilityConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_partitionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Partition";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_partition, allocator);
+    }
+
+    if (m_podManagementPolicyTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PodManagementPolicyType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_podManagementPolicyType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_repoNameFromDBHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RepoNameFromDB";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_repoNameFromDB.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_restartPolicyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RestartPolicy";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_restartPolicy.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_runArgHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RunArg";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_runArg.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_runCommandHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RunCommand";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_runCommand.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_serviceGovernanceConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServiceGovernanceConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_serviceGovernanceConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_staticIpEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StaticIpEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_staticIpEnabled, allocator);
+    }
+
+    if (m_tagNameFromDBHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TagNameFromDB";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tagNameFromDB.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tsfDefaultEnvsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TsfDefaultEnvs";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_tsfDefaultEnvs.begin(); itr != m_tsfDefaultEnvs.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_updatedNumHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UpdatedNum";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_updatedNum, allocator);
+    }
+
+    if (m_volumeInfoListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VolumeInfoList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_volumeInfoList.begin(); itr != m_volumeInfoList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_volumeMountInfoListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VolumeMountInfoList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_volumeMountInfoList.begin(); itr != m_volumeMountInfoList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_lifeCycleHookListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LifeCycleHookList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_lifeCycleHookList.begin(); itr != m_lifeCycleHookList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_privilegeContainerEnableHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrivilegeContainerEnable";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_privilegeContainerEnable, allocator);
     }
 
 }
@@ -1658,5 +2159,357 @@ void ContainerGroupDeploy::SetServiceSettingList(const vector<ServiceSetting>& _
 bool ContainerGroupDeploy::ServiceSettingListHasBeenSet() const
 {
     return m_serviceSettingListHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetMeshSidecarVersion() const
+{
+    return m_meshSidecarVersion;
+}
+
+void ContainerGroupDeploy::SetMeshSidecarVersion(const string& _meshSidecarVersion)
+{
+    m_meshSidecarVersion = _meshSidecarVersion;
+    m_meshSidecarVersionHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::MeshSidecarVersionHasBeenSet() const
+{
+    return m_meshSidecarVersionHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetContainerKind() const
+{
+    return m_containerKind;
+}
+
+void ContainerGroupDeploy::SetContainerKind(const string& _containerKind)
+{
+    m_containerKind = _containerKind;
+    m_containerKindHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::ContainerKindHasBeenSet() const
+{
+    return m_containerKindHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetCpClusterId() const
+{
+    return m_cpClusterId;
+}
+
+void ContainerGroupDeploy::SetCpClusterId(const string& _cpClusterId)
+{
+    m_cpClusterId = _cpClusterId;
+    m_cpClusterIdHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::CpClusterIdHasBeenSet() const
+{
+    return m_cpClusterIdHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetDeployDesc() const
+{
+    return m_deployDesc;
+}
+
+void ContainerGroupDeploy::SetDeployDesc(const string& _deployDesc)
+{
+    m_deployDesc = _deployDesc;
+    m_deployDescHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::DeployDescHasBeenSet() const
+{
+    return m_deployDescHasBeenSet;
+}
+
+vector<string> ContainerGroupDeploy::GetImagePullSecretList() const
+{
+    return m_imagePullSecretList;
+}
+
+void ContainerGroupDeploy::SetImagePullSecretList(const vector<string>& _imagePullSecretList)
+{
+    m_imagePullSecretList = _imagePullSecretList;
+    m_imagePullSecretListHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::ImagePullSecretListHasBeenSet() const
+{
+    return m_imagePullSecretListHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetK8sNamespaceName() const
+{
+    return m_k8sNamespaceName;
+}
+
+void ContainerGroupDeploy::SetK8sNamespaceName(const string& _k8sNamespaceName)
+{
+    m_k8sNamespaceName = _k8sNamespaceName;
+    m_k8sNamespaceNameHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::K8sNamespaceNameHasBeenSet() const
+{
+    return m_k8sNamespaceNameHasBeenSet;
+}
+
+ObservabilityConfig ContainerGroupDeploy::GetObservabilityConfig() const
+{
+    return m_observabilityConfig;
+}
+
+void ContainerGroupDeploy::SetObservabilityConfig(const ObservabilityConfig& _observabilityConfig)
+{
+    m_observabilityConfig = _observabilityConfig;
+    m_observabilityConfigHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::ObservabilityConfigHasBeenSet() const
+{
+    return m_observabilityConfigHasBeenSet;
+}
+
+int64_t ContainerGroupDeploy::GetPartition() const
+{
+    return m_partition;
+}
+
+void ContainerGroupDeploy::SetPartition(const int64_t& _partition)
+{
+    m_partition = _partition;
+    m_partitionHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::PartitionHasBeenSet() const
+{
+    return m_partitionHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetPodManagementPolicyType() const
+{
+    return m_podManagementPolicyType;
+}
+
+void ContainerGroupDeploy::SetPodManagementPolicyType(const string& _podManagementPolicyType)
+{
+    m_podManagementPolicyType = _podManagementPolicyType;
+    m_podManagementPolicyTypeHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::PodManagementPolicyTypeHasBeenSet() const
+{
+    return m_podManagementPolicyTypeHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetRepoNameFromDB() const
+{
+    return m_repoNameFromDB;
+}
+
+void ContainerGroupDeploy::SetRepoNameFromDB(const string& _repoNameFromDB)
+{
+    m_repoNameFromDB = _repoNameFromDB;
+    m_repoNameFromDBHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::RepoNameFromDBHasBeenSet() const
+{
+    return m_repoNameFromDBHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetRestartPolicy() const
+{
+    return m_restartPolicy;
+}
+
+void ContainerGroupDeploy::SetRestartPolicy(const string& _restartPolicy)
+{
+    m_restartPolicy = _restartPolicy;
+    m_restartPolicyHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::RestartPolicyHasBeenSet() const
+{
+    return m_restartPolicyHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetRunArg() const
+{
+    return m_runArg;
+}
+
+void ContainerGroupDeploy::SetRunArg(const string& _runArg)
+{
+    m_runArg = _runArg;
+    m_runArgHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::RunArgHasBeenSet() const
+{
+    return m_runArgHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetRunCommand() const
+{
+    return m_runCommand;
+}
+
+void ContainerGroupDeploy::SetRunCommand(const string& _runCommand)
+{
+    m_runCommand = _runCommand;
+    m_runCommandHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::RunCommandHasBeenSet() const
+{
+    return m_runCommandHasBeenSet;
+}
+
+ServiceGovernanceConfig ContainerGroupDeploy::GetServiceGovernanceConfig() const
+{
+    return m_serviceGovernanceConfig;
+}
+
+void ContainerGroupDeploy::SetServiceGovernanceConfig(const ServiceGovernanceConfig& _serviceGovernanceConfig)
+{
+    m_serviceGovernanceConfig = _serviceGovernanceConfig;
+    m_serviceGovernanceConfigHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::ServiceGovernanceConfigHasBeenSet() const
+{
+    return m_serviceGovernanceConfigHasBeenSet;
+}
+
+bool ContainerGroupDeploy::GetStaticIpEnabled() const
+{
+    return m_staticIpEnabled;
+}
+
+void ContainerGroupDeploy::SetStaticIpEnabled(const bool& _staticIpEnabled)
+{
+    m_staticIpEnabled = _staticIpEnabled;
+    m_staticIpEnabledHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::StaticIpEnabledHasBeenSet() const
+{
+    return m_staticIpEnabledHasBeenSet;
+}
+
+string ContainerGroupDeploy::GetTagNameFromDB() const
+{
+    return m_tagNameFromDB;
+}
+
+void ContainerGroupDeploy::SetTagNameFromDB(const string& _tagNameFromDB)
+{
+    m_tagNameFromDB = _tagNameFromDB;
+    m_tagNameFromDBHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::TagNameFromDBHasBeenSet() const
+{
+    return m_tagNameFromDBHasBeenSet;
+}
+
+vector<string> ContainerGroupDeploy::GetTsfDefaultEnvs() const
+{
+    return m_tsfDefaultEnvs;
+}
+
+void ContainerGroupDeploy::SetTsfDefaultEnvs(const vector<string>& _tsfDefaultEnvs)
+{
+    m_tsfDefaultEnvs = _tsfDefaultEnvs;
+    m_tsfDefaultEnvsHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::TsfDefaultEnvsHasBeenSet() const
+{
+    return m_tsfDefaultEnvsHasBeenSet;
+}
+
+int64_t ContainerGroupDeploy::GetUpdatedNum() const
+{
+    return m_updatedNum;
+}
+
+void ContainerGroupDeploy::SetUpdatedNum(const int64_t& _updatedNum)
+{
+    m_updatedNum = _updatedNum;
+    m_updatedNumHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::UpdatedNumHasBeenSet() const
+{
+    return m_updatedNumHasBeenSet;
+}
+
+vector<VolumeInfo> ContainerGroupDeploy::GetVolumeInfoList() const
+{
+    return m_volumeInfoList;
+}
+
+void ContainerGroupDeploy::SetVolumeInfoList(const vector<VolumeInfo>& _volumeInfoList)
+{
+    m_volumeInfoList = _volumeInfoList;
+    m_volumeInfoListHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::VolumeInfoListHasBeenSet() const
+{
+    return m_volumeInfoListHasBeenSet;
+}
+
+vector<VolumeMountInfo> ContainerGroupDeploy::GetVolumeMountInfoList() const
+{
+    return m_volumeMountInfoList;
+}
+
+void ContainerGroupDeploy::SetVolumeMountInfoList(const vector<VolumeMountInfo>& _volumeMountInfoList)
+{
+    m_volumeMountInfoList = _volumeMountInfoList;
+    m_volumeMountInfoListHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::VolumeMountInfoListHasBeenSet() const
+{
+    return m_volumeMountInfoListHasBeenSet;
+}
+
+vector<LifeCycleHook> ContainerGroupDeploy::GetLifeCycleHookList() const
+{
+    return m_lifeCycleHookList;
+}
+
+void ContainerGroupDeploy::SetLifeCycleHookList(const vector<LifeCycleHook>& _lifeCycleHookList)
+{
+    m_lifeCycleHookList = _lifeCycleHookList;
+    m_lifeCycleHookListHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::LifeCycleHookListHasBeenSet() const
+{
+    return m_lifeCycleHookListHasBeenSet;
+}
+
+bool ContainerGroupDeploy::GetPrivilegeContainerEnable() const
+{
+    return m_privilegeContainerEnable;
+}
+
+void ContainerGroupDeploy::SetPrivilegeContainerEnable(const bool& _privilegeContainerEnable)
+{
+    m_privilegeContainerEnable = _privilegeContainerEnable;
+    m_privilegeContainerEnableHasBeenSet = true;
+}
+
+bool ContainerGroupDeploy::PrivilegeContainerEnableHasBeenSet() const
+{
+    return m_privilegeContainerEnableHasBeenSet;
 }
 

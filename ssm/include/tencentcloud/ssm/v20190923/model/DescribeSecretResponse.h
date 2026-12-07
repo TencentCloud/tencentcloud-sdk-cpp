@@ -22,6 +22,7 @@
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/ssm/v20190923/model/SecretAccountInfo.h>
+#include <tencentcloud/ssm/v20190923/model/SecretAccount.h>
 
 
 namespace TencentCloud
@@ -353,8 +354,8 @@ namespace TencentCloud
                     bool AccountInfoListHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return NextRotationTime 
+                     * 获取<p>下次轮转日期。</p><p>参数格式：YYYY-MM-DD</p><p>开启轮转且可计算下次轮转日期时返回。</p>
+                     * @return NextRotationTime <p>下次轮转日期。</p><p>参数格式：YYYY-MM-DD</p><p>开启轮转且可计算下次轮转日期时返回。</p>
                      * 
                      */
                     std::string GetNextRotationTime() const;
@@ -365,6 +366,20 @@ namespace TencentCloud
                      * 
                      */
                     bool NextRotationTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>凭据所属账号信息。</p><p>账号名称无法获取时可能为空。</p>
+                     * @return Owner <p>凭据所属账号信息。</p><p>账号名称无法获取时可能为空。</p>
+                     * 
+                     */
+                    SecretAccount GetOwner() const;
+
+                    /**
+                     * 判断参数 Owner 是否已赋值
+                     * @return Owner 是否已赋值
+                     * 
+                     */
+                    bool OwnerHasBeenSet() const;
 
                 private:
 
@@ -501,10 +516,16 @@ namespace TencentCloud
                     bool m_accountInfoListHasBeenSet;
 
                     /**
-                     * 
+                     * <p>下次轮转日期。</p><p>参数格式：YYYY-MM-DD</p><p>开启轮转且可计算下次轮转日期时返回。</p>
                      */
                     std::string m_nextRotationTime;
                     bool m_nextRotationTimeHasBeenSet;
+
+                    /**
+                     * <p>凭据所属账号信息。</p><p>账号名称无法获取时可能为空。</p>
+                     */
+                    SecretAccount m_owner;
+                    bool m_ownerHasBeenSet;
 
                 };
             }

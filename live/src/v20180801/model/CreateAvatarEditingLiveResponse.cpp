@@ -26,7 +26,8 @@ using namespace std;
 CreateAvatarEditingLiveResponse::CreateAvatarEditingLiveResponse() :
     m_liveIdHasBeenSet(false),
     m_statusHasBeenSet(false),
-    m_channelIdHasBeenSet(false)
+    m_channelIdHasBeenSet(false),
+    m_relayTaskIdHasBeenSet(false)
 {
 }
 
@@ -94,6 +95,16 @@ CoreInternalOutcome CreateAvatarEditingLiveResponse::Deserialize(const string &p
         m_channelIdHasBeenSet = true;
     }
 
+    if (rsp.HasMember("RelayTaskId") && !rsp["RelayTaskId"].IsNull())
+    {
+        if (!rsp["RelayTaskId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RelayTaskId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_relayTaskId = string(rsp["RelayTaskId"].GetString());
+        m_relayTaskIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -126,6 +137,14 @@ string CreateAvatarEditingLiveResponse::ToJsonString() const
         string key = "ChannelId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_channelId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_relayTaskIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RelayTaskId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_relayTaskId.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -168,6 +187,16 @@ string CreateAvatarEditingLiveResponse::GetChannelId() const
 bool CreateAvatarEditingLiveResponse::ChannelIdHasBeenSet() const
 {
     return m_channelIdHasBeenSet;
+}
+
+string CreateAvatarEditingLiveResponse::GetRelayTaskId() const
+{
+    return m_relayTaskId;
+}
+
+bool CreateAvatarEditingLiveResponse::RelayTaskIdHasBeenSet() const
+{
+    return m_relayTaskIdHasBeenSet;
 }
 
 

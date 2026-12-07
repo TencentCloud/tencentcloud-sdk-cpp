@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取主机地址(ip或者域名)
-                     * @return Host 主机地址(ip或者域名)
+                     * 获取<p>主机地址(ip或者域名)</p>
+                     * @return Host <p>主机地址(ip或者域名)</p>
                      * 
                      */
                     std::string GetHost() const;
 
                     /**
-                     * 设置主机地址(ip或者域名)
-                     * @param _host 主机地址(ip或者域名)
+                     * 设置<p>主机地址(ip或者域名)</p>
+                     * @param _host <p>主机地址(ip或者域名)</p>
                      * 
                      */
                     void SetHost(const std::string& _host);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool HostHasBeenSet() const;
 
                     /**
-                     * 获取端口
-                     * @return Port 端口
+                     * 获取<p>端口</p>
+                     * @return Port <p>端口</p>
                      * 
                      */
                     uint64_t GetPort() const;
 
                     /**
-                     * 设置端口
-                     * @param _port 端口
+                     * 设置<p>端口</p>
+                     * @param _port <p>端口</p>
                      * 
                      */
                     void SetPort(const uint64_t& _port);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PortHasBeenSet() const;
 
                     /**
-                     * 获取协议
-                     * @return Protocol 协议
+                     * 获取<p>协议</p>
+                     * @return Protocol <p>协议</p>
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置协议
-                     * @param _protocol 协议
+                     * 设置<p>协议</p>
+                     * @param _protocol <p>协议</p>
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ProtocolHasBeenSet() const;
 
                     /**
-                     * 获取状态
-                     * @return Status 状态
+                     * 获取<p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
+                     * @return Status <p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置状态
-                     * @param _status 状态
+                     * 设置<p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
+                     * @param _status <p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取最近发现时间
-                     * @return UpdateTime 最近发现时间
+                     * 获取<p>最近发现时间</p>
+                     * @return UpdateTime <p>最近发现时间</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置最近发现时间
-                     * @param _updateTime 最近发现时间
+                     * 设置<p>最近发现时间</p>
+                     * @param _updateTime <p>最近发现时间</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 主机地址(ip或者域名)
+                     * <p>主机地址(ip或者域名)</p>
                      */
                     std::string m_host;
                     bool m_hostHasBeenSet;
 
                     /**
-                     * 端口
+                     * <p>端口</p>
                      */
                     uint64_t m_port;
                     bool m_portHasBeenSet;
 
                     /**
-                     * 协议
+                     * <p>协议</p>
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;
 
                     /**
-                     * 状态
+                     * <p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 最近发现时间
+                     * <p>最近发现时间</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

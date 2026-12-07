@@ -32,7 +32,8 @@ ListSecretsRequest::ListSecretsRequest() :
     m_secretTypeHasBeenSet(false),
     m_productNameHasBeenSet(false),
     m_encryptTypeHasBeenSet(false),
-    m_instanceIDHasBeenSet(false)
+    m_instanceIDHasBeenSet(false),
+    m_ownerUinListHasBeenSet(false)
 {
 }
 
@@ -128,6 +129,19 @@ string ListSecretsRequest::ToJsonString() const
         string key = "InstanceID";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_instanceID.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerUinListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUinList";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_ownerUinList.begin(); itr != m_ownerUinList.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
     }
 
 
@@ -296,6 +310,22 @@ void ListSecretsRequest::SetInstanceID(const string& _instanceID)
 bool ListSecretsRequest::InstanceIDHasBeenSet() const
 {
     return m_instanceIDHasBeenSet;
+}
+
+vector<string> ListSecretsRequest::GetOwnerUinList() const
+{
+    return m_ownerUinList;
+}
+
+void ListSecretsRequest::SetOwnerUinList(const vector<string>& _ownerUinList)
+{
+    m_ownerUinList = _ownerUinList;
+    m_ownerUinListHasBeenSet = true;
+}
+
+bool ListSecretsRequest::OwnerUinListHasBeenSet() const
+{
+    return m_ownerUinListHasBeenSet;
 }
 
 

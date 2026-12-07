@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool PortHasBeenSet() const;
 
                     /**
-                     * 获取<p>开放</p>
-                     * @return Status <p>开放</p>
+                     * 获取<p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
+                     * @return Status <p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>开放</p>
-                     * @param _status <p>开放</p>
+                     * 设置<p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
+                     * @param _status <p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>风险类型</p>
-                     * @return RiskType <p>风险类型</p>
+                     * 获取<p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
+                     * @return RiskType <p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
                      * 
                      */
                     std::string GetRiskType() const;
 
                     /**
-                     * 设置<p>风险类型</p>
-                     * @param _riskType <p>风险类型</p>
+                     * 设置<p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
+                     * @param _riskType <p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
                      * 
                      */
                     void SetRiskType(const std::string& _riskType);
@@ -551,15 +551,15 @@ namespace TencentCloud
                     bool DisplayRiskTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>扫描任务状态</p>
-                     * @return ScanTaskStatus <p>扫描任务状态</p>
+                     * 获取<p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
+                     * @return ScanTaskStatus <p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
                      * 
                      */
                     std::string GetScanTaskStatus() const;
 
                     /**
-                     * 设置<p>扫描任务状态</p>
-                     * @param _scanTaskStatus <p>扫描任务状态</p>
+                     * 设置<p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
+                     * @param _scanTaskStatus <p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
                      * 
                      */
                     void SetScanTaskStatus(const std::string& _scanTaskStatus);
@@ -719,15 +719,15 @@ namespace TencentCloud
                     bool PortDetectResultHasBeenSet() const;
 
                     /**
-                     * 获取<p>标签</p>
-                     * @return Tag <p>标签</p>
+                     * 获取<p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
+                     * @return Tag <p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
                      * 
                      */
                     std::string GetTag() const;
 
                     /**
-                     * 设置<p>标签</p>
-                     * @param _tag <p>标签</p>
+                     * 设置<p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
+                     * @param _tag <p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
                      * 
                      */
                     void SetTag(const std::string& _tag);
@@ -883,13 +883,13 @@ namespace TencentCloud
                     bool m_portHasBeenSet;
 
                     /**
-                     * <p>开放</p>
+                     * <p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>风险类型</p>
+                     * <p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
                      */
                     std::string m_riskType;
                     bool m_riskTypeHasBeenSet;
@@ -991,7 +991,7 @@ namespace TencentCloud
                     bool m_displayRiskTypeHasBeenSet;
 
                     /**
-                     * <p>扫描任务状态</p>
+                     * <p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
                      */
                     std::string m_scanTaskStatus;
                     bool m_scanTaskStatusHasBeenSet;
@@ -1039,7 +1039,7 @@ namespace TencentCloud
                     bool m_portDetectResultHasBeenSet;
 
                     /**
-                     * <p>标签</p>
+                     * <p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
                      */
                     std::string m_tag;
                     bool m_tagHasBeenSet;

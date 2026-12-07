@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>风险状态</p>
-                     * @return RiskStatus <p>风险状态</p>
+                     * 获取<p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
+                     * @return RiskStatus <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
                      * 
                      */
                     int64_t GetRiskStatus() const;
 
                     /**
-                     * 设置<p>风险状态</p>
-                     * @param _riskStatus <p>风险状态</p>
+                     * 设置<p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
+                     * @param _riskStatus <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
                      * 
                      */
                     void SetRiskStatus(const int64_t& _riskStatus);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool RiskRuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>风险验证状态</p>
-                     * @return CheckStatus <p>风险验证状态</p>
+                     * 获取<p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
+                     * @return CheckStatus <p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
                      * 
                      */
                     std::string GetCheckStatus() const;
 
                     /**
-                     * 设置<p>风险验证状态</p>
-                     * @param _checkStatus <p>风险验证状态</p>
+                     * 设置<p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
+                     * @param _checkStatus <p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
                      * 
                      */
                     void SetCheckStatus(const std::string& _checkStatus);
@@ -397,7 +397,7 @@ namespace TencentCloud
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>风险状态</p>
+                     * <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
                      */
                     int64_t m_riskStatus;
                     bool m_riskStatusHasBeenSet;
@@ -457,7 +457,7 @@ namespace TencentCloud
                     bool m_riskRuleIdHasBeenSet;
 
                     /**
-                     * <p>风险验证状态</p>
+                     * <p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
                      */
                     std::string m_checkStatus;
                     bool m_checkStatusHasBeenSet;

@@ -520,6 +520,27 @@ namespace TencentCloud
                      */
                     bool NotifyTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>1=存在或无法判定，0=按策略库查不到</p>
+                     * @return PolicyExists <p>1=存在或无法判定，0=按策略库查不到</p>
+                     * 
+                     */
+                    int64_t GetPolicyExists() const;
+
+                    /**
+                     * 设置<p>1=存在或无法判定，0=按策略库查不到</p>
+                     * @param _policyExists <p>1=存在或无法判定，0=按策略库查不到</p>
+                     * 
+                     */
+                    void SetPolicyExists(const int64_t& _policyExists);
+
+                    /**
+                     * 判断参数 PolicyExists 是否已赋值
+                     * @return PolicyExists 是否已赋值
+                     * 
+                     */
+                    bool PolicyExistsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -655,6 +676,12 @@ namespace TencentCloud
                      */
                     std::string m_notifyType;
                     bool m_notifyTypeHasBeenSet;
+
+                    /**
+                     * <p>1=存在或无法判定，0=按策略库查不到</p>
+                     */
+                    int64_t m_policyExists;
+                    bool m_policyExistsHasBeenSet;
 
                 };
             }

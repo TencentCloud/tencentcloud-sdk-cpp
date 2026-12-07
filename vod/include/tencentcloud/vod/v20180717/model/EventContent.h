@@ -61,6 +61,7 @@
 #include <tencentcloud/vod/v20180717/model/CreateAigcCustomVoiceTask.h>
 #include <tencentcloud/vod/v20180717/model/DescribeAigcFaceInfoAsyncTask.h>
 #include <tencentcloud/vod/v20180717/model/AigcHunyuan3DTask.h>
+#include <tencentcloud/vod/v20180717/model/CloneViralTask.h>
 
 
 namespace TencentCloud
@@ -1010,6 +1011,27 @@ namespace TencentCloud
                      */
                     bool AigcHunyuan3DCompleteEventHasBeenSet() const;
 
+                    /**
+                     * 获取<p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+                     * @return CloneViralCompleteEvent <p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+                     * 
+                     */
+                    CloneViralTask GetCloneViralCompleteEvent() const;
+
+                    /**
+                     * 设置<p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+                     * @param _cloneViralCompleteEvent <p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+                     * 
+                     */
+                    void SetCloneViralCompleteEvent(const CloneViralTask& _cloneViralCompleteEvent);
+
+                    /**
+                     * 判断参数 CloneViralCompleteEvent 是否已赋值
+                     * @return CloneViralCompleteEvent 是否已赋值
+                     * 
+                     */
+                    bool CloneViralCompleteEventHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1272,6 +1294,12 @@ namespace TencentCloud
                      */
                     AigcHunyuan3DTask m_aigcHunyuan3DCompleteEvent;
                     bool m_aigcHunyuan3DCompleteEventHasBeenSet;
+
+                    /**
+                     * <p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+                     */
+                    CloneViralTask m_cloneViralCompleteEvent;
+                    bool m_cloneViralCompleteEventHasBeenSet;
 
                 };
             }

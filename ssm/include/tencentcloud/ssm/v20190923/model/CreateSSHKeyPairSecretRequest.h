@@ -211,6 +211,27 @@ namespace TencentCloud
                      */
                     bool EncryptTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>创建凭据的目标腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建；为其他账号创建时，需满足相应的账号关系、角色和权限要求。</p>
+                     * @return OwnerUin <p>创建凭据的目标腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建；为其他账号创建时，需满足相应的账号关系、角色和权限要求。</p>
+                     * 
+                     */
+                    std::string GetOwnerUin() const;
+
+                    /**
+                     * 设置<p>创建凭据的目标腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建；为其他账号创建时，需满足相应的账号关系、角色和权限要求。</p>
+                     * @param _ownerUin <p>创建凭据的目标腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建；为其他账号创建时，需满足相应的账号关系、角色和权限要求。</p>
+                     * 
+                     */
+                    void SetOwnerUin(const std::string& _ownerUin);
+
+                    /**
+                     * 判断参数 OwnerUin 是否已赋值
+                     * @return OwnerUin 是否已赋值
+                     * 
+                     */
+                    bool OwnerUinHasBeenSet() const;
+
                 private:
 
                     /**
@@ -260,6 +281,12 @@ namespace TencentCloud
                      */
                     uint64_t m_encryptType;
                     bool m_encryptTypeHasBeenSet;
+
+                    /**
+                     * <p>创建凭据的目标腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建；为其他账号创建时，需满足相应的账号关系、角色和权限要求。</p>
+                     */
+                    std::string m_ownerUin;
+                    bool m_ownerUinHasBeenSet;
 
                 };
             }

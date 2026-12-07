@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取过滤项
-                     * @return Filters 过滤项
+                     * 获取<p>过滤项</p>
+                     * @return Filters <p>过滤项</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置过滤项
-                     * @param _filters 过滤项
+                     * 设置<p>过滤项</p>
+                     * @param _filters <p>过滤项</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -67,7 +67,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 过滤项
+                     * <p>过滤项</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;

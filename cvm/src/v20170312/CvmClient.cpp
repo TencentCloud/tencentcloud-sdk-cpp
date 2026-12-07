@@ -1190,6 +1190,56 @@ CvmClient::DescribeChcHostsOutcomeCallable CvmClient::DescribeChcHostsCallable(c
     return prom->get_future();
 }
 
+CvmClient::DescribeChcImportTaskOutcome CvmClient::DescribeChcImportTask(const DescribeChcImportTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeChcImportTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeChcImportTaskResponse rsp = DescribeChcImportTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeChcImportTaskOutcome(rsp);
+        else
+            return DescribeChcImportTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeChcImportTaskOutcome(outcome.GetError());
+    }
+}
+
+void CvmClient::DescribeChcImportTaskAsync(const DescribeChcImportTaskRequest& request, const DescribeChcImportTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeChcImportTaskRequest&;
+    using Resp = DescribeChcImportTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeChcImportTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CvmClient::DescribeChcImportTaskOutcomeCallable CvmClient::DescribeChcImportTaskCallable(const DescribeChcImportTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeChcImportTaskOutcome>>();
+    DescribeChcImportTaskAsync(
+    request,
+    [prom](
+        const CvmClient*,
+        const DescribeChcImportTaskRequest&,
+        DescribeChcImportTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CvmClient::DescribeDisasterRecoverGroupQuotaOutcome CvmClient::DescribeDisasterRecoverGroupQuota(const DescribeDisasterRecoverGroupQuotaRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeDisasterRecoverGroupQuota");
@@ -2932,6 +2982,56 @@ CvmClient::ExportImagesOutcomeCallable CvmClient::ExportImagesCallable(const Exp
         const CvmClient*,
         const ExportImagesRequest&,
         ExportImagesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CvmClient::ImportChcHostsOutcome CvmClient::ImportChcHosts(const ImportChcHostsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ImportChcHosts");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ImportChcHostsResponse rsp = ImportChcHostsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ImportChcHostsOutcome(rsp);
+        else
+            return ImportChcHostsOutcome(o.GetError());
+    }
+    else
+    {
+        return ImportChcHostsOutcome(outcome.GetError());
+    }
+}
+
+void CvmClient::ImportChcHostsAsync(const ImportChcHostsRequest& request, const ImportChcHostsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ImportChcHostsRequest&;
+    using Resp = ImportChcHostsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ImportChcHosts", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CvmClient::ImportChcHostsOutcomeCallable CvmClient::ImportChcHostsCallable(const ImportChcHostsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ImportChcHostsOutcome>>();
+    ImportChcHostsAsync(
+    request,
+    [prom](
+        const CvmClient*,
+        const ImportChcHostsRequest&,
+        ImportChcHostsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

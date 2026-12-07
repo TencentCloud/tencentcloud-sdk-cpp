@@ -633,6 +633,7 @@ set(tsf_public_header_model
   include/tencentcloud/tsf/v20180326/model/ContainerGroupServiceGovernanceConfig.h
   include/tencentcloud/tsf/v20180326/model/TsfPageApiGroupInfo.h
   include/tencentcloud/tsf/v20180326/model/ReleasePublicConfigRequest.h
+  include/tencentcloud/tsf/v20180326/model/ObservabilityConfig.h
   include/tencentcloud/tsf/v20180326/model/LaneGroup.h
   include/tencentcloud/tsf/v20180326/model/CreateGroupResponse.h
   )
@@ -1253,6 +1254,7 @@ set(tsf_src
   src/v20180326/model/ContainerGroupServiceGovernanceConfig.cpp
   src/v20180326/model/TsfPageApiGroupInfo.cpp
   src/v20180326/model/ReleasePublicConfigRequest.cpp
+  src/v20180326/model/ObservabilityConfig.cpp
   src/v20180326/model/LaneGroup.cpp
   src/v20180326/model/CreateGroupResponse.cpp
   )

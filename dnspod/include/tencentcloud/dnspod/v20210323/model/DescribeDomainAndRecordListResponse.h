@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取域名列表
-                     * @return DetailList 域名列表
+                     * 获取<p>域名列表</p>
+                     * @return DetailList <p>域名列表</p>
                      * 
                      */
                     std::vector<BatchSearchDomainInfo> GetDetailList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 域名列表
+                     * <p>域名列表</p>
                      */
                     std::vector<BatchSearchDomainInfo> m_detailList;
                     bool m_detailListHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取端口探测数量
-                     * @return TotalCount 端口探测数量
+                     * 获取<p>端口探测数量</p>
+                     * @return TotalCount <p>端口探测数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取端口探测列表
-                     * @return PortDetectList 端口探测列表
+                     * 获取<p>端口探测列表</p>
+                     * @return PortDetectList <p>端口探测列表</p>
                      * 
                      */
                     std::vector<PortDetectInfo> GetPortDetectList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 端口探测数量
+                     * <p>端口探测数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 端口探测列表
+                     * <p>端口探测列表</p>
                      */
                     std::vector<PortDetectInfo> m_portDetectList;
                     bool m_portDetectListHasBeenSet;

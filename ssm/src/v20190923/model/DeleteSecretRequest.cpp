@@ -26,7 +26,8 @@ DeleteSecretRequest::DeleteSecretRequest() :
     m_secretNameHasBeenSet(false),
     m_recoveryWindowInDaysHasBeenSet(false),
     m_cleanSSHKeyHasBeenSet(false),
-    m_deleteModeHasBeenSet(false)
+    m_deleteModeHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -67,6 +68,14 @@ string DeleteSecretRequest::ToJsonString() const
         string key = "DeleteMode";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_deleteMode, allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -139,6 +148,22 @@ void DeleteSecretRequest::SetDeleteMode(const uint64_t& _deleteMode)
 bool DeleteSecretRequest::DeleteModeHasBeenSet() const
 {
     return m_deleteModeHasBeenSet;
+}
+
+string DeleteSecretRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void DeleteSecretRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool DeleteSecretRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

@@ -88,6 +88,27 @@ namespace TencentCloud
                      */
                     bool KeyIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>旧Key过期时间</p>
+                     * @return OldKeyExpireTime <p>旧Key过期时间</p>
+                     * 
+                     */
+                    std::string GetOldKeyExpireTime() const;
+
+                    /**
+                     * 设置<p>旧Key过期时间</p>
+                     * @param _oldKeyExpireTime <p>旧Key过期时间</p>
+                     * 
+                     */
+                    void SetOldKeyExpireTime(const std::string& _oldKeyExpireTime);
+
+                    /**
+                     * 判断参数 OldKeyExpireTime 是否已赋值
+                     * @return OldKeyExpireTime 是否已赋值
+                     * 
+                     */
+                    bool OldKeyExpireTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -101,6 +122,12 @@ namespace TencentCloud
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
+
+                    /**
+                     * <p>旧Key过期时间</p>
+                     */
+                    std::string m_oldKeyExpireTime;
+                    bool m_oldKeyExpireTimeHasBeenSet;
 
                 };
             }

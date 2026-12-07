@@ -34,6 +34,9 @@
 #include <tencentcloud/tsf/v20180326/model/GatewayConfig.h>
 #include <tencentcloud/tsf/v20180326/model/GroupContainerInfo.h>
 #include <tencentcloud/tsf/v20180326/model/ServiceSetting.h>
+#include <tencentcloud/tsf/v20180326/model/ObservabilityConfig.h>
+#include <tencentcloud/tsf/v20180326/model/ServiceGovernanceConfig.h>
+#include <tencentcloud/tsf/v20180326/model/LifeCycleHook.h>
 
 
 namespace TencentCloud
@@ -57,15 +60,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取部署组id
-                     * @return GroupId 部署组id
+                     * 获取<p>部署组id</p>
+                     * @return GroupId <p>部署组id</p>
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置部署组id
-                     * @param _groupId 部署组id
+                     * 设置<p>部署组id</p>
+                     * @param _groupId <p>部署组id</p>
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -78,15 +81,15 @@ namespace TencentCloud
                     bool GroupIdHasBeenSet() const;
 
                     /**
-                     * 获取分组名称
-                     * @return GroupName 分组名称
+                     * 获取<p>分组名称</p>
+                     * @return GroupName <p>分组名称</p>
                      * 
                      */
                     std::string GetGroupName() const;
 
                     /**
-                     * 设置分组名称
-                     * @param _groupName 分组名称
+                     * 设置<p>分组名称</p>
+                     * @param _groupName <p>分组名称</p>
                      * 
                      */
                     void SetGroupName(const std::string& _groupName);
@@ -99,15 +102,15 @@ namespace TencentCloud
                     bool GroupNameHasBeenSet() const;
 
                     /**
-                     * 获取实例总数
-                     * @return InstanceNum 实例总数
+                     * 获取<p>实例总数</p>
+                     * @return InstanceNum <p>实例总数</p>
                      * 
                      */
                     int64_t GetInstanceNum() const;
 
                     /**
-                     * 设置实例总数
-                     * @param _instanceNum 实例总数
+                     * 设置<p>实例总数</p>
+                     * @param _instanceNum <p>实例总数</p>
                      * 
                      */
                     void SetInstanceNum(const int64_t& _instanceNum);
@@ -120,15 +123,15 @@ namespace TencentCloud
                     bool InstanceNumHasBeenSet() const;
 
                     /**
-                     * 获取已启动实例总数
-                     * @return CurrentNum 已启动实例总数
+                     * 获取<p>已启动实例总数</p>
+                     * @return CurrentNum <p>已启动实例总数</p>
                      * 
                      */
                     int64_t GetCurrentNum() const;
 
                     /**
-                     * 设置已启动实例总数
-                     * @param _currentNum 已启动实例总数
+                     * 设置<p>已启动实例总数</p>
+                     * @param _currentNum <p>已启动实例总数</p>
                      * 
                      */
                     void SetCurrentNum(const int64_t& _currentNum);
@@ -141,18 +144,18 @@ namespace TencentCloud
                     bool CurrentNumHasBeenSet() const;
 
                     /**
-                     * 获取镜像server
+                     * 获取<p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Server 镜像server
+                     * @return Server <p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetServer() const;
 
                     /**
-                     * 设置镜像server
+                     * 设置<p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _server 镜像server
+                     * @param _server <p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -166,43 +169,43 @@ namespace TencentCloud
                     bool ServerHasBeenSet() const;
 
                     /**
-                     * 获取镜像名，如/tsf/nginx
+                     * 获取<p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Reponame 镜像名，如/tsf/nginx
+                     * @return Reponame <p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * 
+                     * @deprecated
                      */
                     std::string GetReponame() const;
 
                     /**
-                     * 设置镜像名，如/tsf/nginx
+                     * 设置<p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _reponame 镜像名，如/tsf/nginx
+                     * @param _reponame <p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * 
+                     * @deprecated
                      */
                     void SetReponame(const std::string& _reponame);
 
                     /**
                      * 判断参数 Reponame 是否已赋值
                      * @return Reponame 是否已赋值
-                     * 
+                     * @deprecated
                      */
                     bool ReponameHasBeenSet() const;
 
                     /**
-                     * 获取镜像版本名称
+                     * 获取<p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TagName 镜像版本名称
+                     * @return TagName <p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetTagName() const;
 
                     /**
-                     * 设置镜像版本名称
+                     * 设置<p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tagName 镜像版本名称
+                     * @param _tagName <p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -216,18 +219,18 @@ namespace TencentCloud
                     bool TagNameHasBeenSet() const;
 
                     /**
-                     * 获取业务容器初始分配的 CPU 核数，对应 K8S request
+                     * 获取<p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CpuRequest 业务容器初始分配的 CPU 核数，对应 K8S request
+                     * @return CpuRequest <p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetCpuRequest() const;
 
                     /**
-                     * 设置业务容器初始分配的 CPU 核数，对应 K8S request
+                     * 设置<p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _cpuRequest 业务容器初始分配的 CPU 核数，对应 K8S request
+                     * @param _cpuRequest <p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -241,18 +244,18 @@ namespace TencentCloud
                     bool CpuRequestHasBeenSet() const;
 
                     /**
-                     * 获取业务容器最大分配的 CPU 核数，对应 K8S limit
+                     * 获取<p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CpuLimit 业务容器最大分配的 CPU 核数，对应 K8S limit
+                     * @return CpuLimit <p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetCpuLimit() const;
 
                     /**
-                     * 设置业务容器最大分配的 CPU 核数，对应 K8S limit
+                     * 设置<p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _cpuLimit 业务容器最大分配的 CPU 核数，对应 K8S limit
+                     * @param _cpuLimit <p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -266,18 +269,18 @@ namespace TencentCloud
                     bool CpuLimitHasBeenSet() const;
 
                     /**
-                     * 获取业务容器初始分配的内存 MiB 数，对应 K8S request
+                     * 获取<p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MemRequest 业务容器初始分配的内存 MiB 数，对应 K8S request
+                     * @return MemRequest <p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetMemRequest() const;
 
                     /**
-                     * 设置业务容器初始分配的内存 MiB 数，对应 K8S request
+                     * 设置<p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _memRequest 业务容器初始分配的内存 MiB 数，对应 K8S request
+                     * @param _memRequest <p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -291,18 +294,18 @@ namespace TencentCloud
                     bool MemRequestHasBeenSet() const;
 
                     /**
-                     * 获取业务容器最大分配的内存 MiB 数，对应 K8S limit
+                     * 获取<p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MemLimit 业务容器最大分配的内存 MiB 数，对应 K8S limit
+                     * @return MemLimit <p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetMemLimit() const;
 
                     /**
-                     * 设置业务容器最大分配的内存 MiB 数，对应 K8S limit
+                     * 设置<p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _memLimit 业务容器最大分配的内存 MiB 数，对应 K8S limit
+                     * @param _memLimit <p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -316,18 +319,18 @@ namespace TencentCloud
                     bool MemLimitHasBeenSet() const;
 
                     /**
-                     * 获取0:公网 1:集群内访问 2：NodePort
+                     * 获取<p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AccessType 0:公网 1:集群内访问 2：NodePort
+                     * @return AccessType <p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetAccessType() const;
 
                     /**
-                     * 设置0:公网 1:集群内访问 2：NodePort
+                     * 设置<p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _accessType 0:公网 1:集群内访问 2：NodePort
+                     * @param _accessType <p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -341,15 +344,15 @@ namespace TencentCloud
                     bool AccessTypeHasBeenSet() const;
 
                     /**
-                     * 获取端口映射
-                     * @return ProtocolPorts 端口映射
+                     * 获取<p>端口映射</p>
+                     * @return ProtocolPorts <p>端口映射</p>
                      * 
                      */
                     std::vector<ProtocolPort> GetProtocolPorts() const;
 
                     /**
-                     * 设置端口映射
-                     * @param _protocolPorts 端口映射
+                     * 设置<p>端口映射</p>
+                     * @param _protocolPorts <p>端口映射</p>
                      * 
                      */
                     void SetProtocolPorts(const std::vector<ProtocolPort>& _protocolPorts);
@@ -362,18 +365,18 @@ namespace TencentCloud
                     bool ProtocolPortsHasBeenSet() const;
 
                     /**
-                     * 获取更新方式：0:快速更新 1:滚动更新
+                     * 获取<p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return UpdateType 更新方式：0:快速更新 1:滚动更新
+                     * @return UpdateType <p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetUpdateType() const;
 
                     /**
-                     * 设置更新方式：0:快速更新 1:滚动更新
+                     * 设置<p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _updateType 更新方式：0:快速更新 1:滚动更新
+                     * @param _updateType <p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -387,18 +390,18 @@ namespace TencentCloud
                     bool UpdateTypeHasBeenSet() const;
 
                     /**
-                     * 获取更新间隔,单位秒
+                     * 获取<p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return UpdateIvl 更新间隔,单位秒
+                     * @return UpdateIvl <p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetUpdateIvl() const;
 
                     /**
-                     * 设置更新间隔,单位秒
+                     * 设置<p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _updateIvl 更新间隔,单位秒
+                     * @param _updateIvl <p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -412,18 +415,18 @@ namespace TencentCloud
                     bool UpdateIvlHasBeenSet() const;
 
                     /**
-                     * 获取jvm参数
+                     * 获取<p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return JvmOpts jvm参数
+                     * @return JvmOpts <p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetJvmOpts() const;
 
                     /**
-                     * 设置jvm参数
+                     * 设置<p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _jvmOpts jvm参数
+                     * @param _jvmOpts <p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -437,18 +440,18 @@ namespace TencentCloud
                     bool JvmOptsHasBeenSet() const;
 
                     /**
-                     * 获取子网id
+                     * 获取<p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SubnetId 子网id
+                     * @return SubnetId <p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetSubnetId() const;
 
                     /**
-                     * 设置子网id
+                     * 设置<p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _subnetId 子网id
+                     * @param _subnetId <p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -462,18 +465,18 @@ namespace TencentCloud
                     bool SubnetIdHasBeenSet() const;
 
                     /**
-                     * 获取agent容器初始分配的 CPU 核数，对应 K8S request
+                     * 获取<p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AgentCpuRequest agent容器初始分配的 CPU 核数，对应 K8S request
+                     * @return AgentCpuRequest <p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetAgentCpuRequest() const;
 
                     /**
-                     * 设置agent容器初始分配的 CPU 核数，对应 K8S request
+                     * 设置<p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _agentCpuRequest agent容器初始分配的 CPU 核数，对应 K8S request
+                     * @param _agentCpuRequest <p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -487,18 +490,18 @@ namespace TencentCloud
                     bool AgentCpuRequestHasBeenSet() const;
 
                     /**
-                     * 获取agent容器最大分配的 CPU 核数，对应 K8S limit
+                     * 获取<p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AgentCpuLimit agent容器最大分配的 CPU 核数，对应 K8S limit
+                     * @return AgentCpuLimit <p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetAgentCpuLimit() const;
 
                     /**
-                     * 设置agent容器最大分配的 CPU 核数，对应 K8S limit
+                     * 设置<p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _agentCpuLimit agent容器最大分配的 CPU 核数，对应 K8S limit
+                     * @param _agentCpuLimit <p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -512,18 +515,18 @@ namespace TencentCloud
                     bool AgentCpuLimitHasBeenSet() const;
 
                     /**
-                     * 获取agent容器初始分配的内存 MiB 数，对应 K8S request
+                     * 获取<p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AgentMemRequest agent容器初始分配的内存 MiB 数，对应 K8S request
+                     * @return AgentMemRequest <p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetAgentMemRequest() const;
 
                     /**
-                     * 设置agent容器初始分配的内存 MiB 数，对应 K8S request
+                     * 设置<p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _agentMemRequest agent容器初始分配的内存 MiB 数，对应 K8S request
+                     * @param _agentMemRequest <p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -537,18 +540,18 @@ namespace TencentCloud
                     bool AgentMemRequestHasBeenSet() const;
 
                     /**
-                     * 获取agent容器最大分配的内存 MiB 数，对应 K8S limit
+                     * 获取<p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AgentMemLimit agent容器最大分配的内存 MiB 数，对应 K8S limit
+                     * @return AgentMemLimit <p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetAgentMemLimit() const;
 
                     /**
-                     * 设置agent容器最大分配的内存 MiB 数，对应 K8S limit
+                     * 设置<p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _agentMemLimit agent容器最大分配的内存 MiB 数，对应 K8S limit
+                     * @param _agentMemLimit <p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -562,18 +565,18 @@ namespace TencentCloud
                     bool AgentMemLimitHasBeenSet() const;
 
                     /**
-                     * 获取istioproxy容器初始分配的 CPU 核数，对应 K8S request
+                     * 获取<p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IstioCpuRequest istioproxy容器初始分配的 CPU 核数，对应 K8S request
+                     * @return IstioCpuRequest <p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetIstioCpuRequest() const;
 
                     /**
-                     * 设置istioproxy容器初始分配的 CPU 核数，对应 K8S request
+                     * 设置<p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _istioCpuRequest istioproxy容器初始分配的 CPU 核数，对应 K8S request
+                     * @param _istioCpuRequest <p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -587,18 +590,18 @@ namespace TencentCloud
                     bool IstioCpuRequestHasBeenSet() const;
 
                     /**
-                     * 获取istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+                     * 获取<p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IstioCpuLimit istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+                     * @return IstioCpuLimit <p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetIstioCpuLimit() const;
 
                     /**
-                     * 设置istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+                     * 设置<p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _istioCpuLimit istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+                     * @param _istioCpuLimit <p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -612,18 +615,18 @@ namespace TencentCloud
                     bool IstioCpuLimitHasBeenSet() const;
 
                     /**
-                     * 获取istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+                     * 获取<p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IstioMemRequest istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+                     * @return IstioMemRequest <p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetIstioMemRequest() const;
 
                     /**
-                     * 设置istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+                     * 设置<p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _istioMemRequest istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+                     * @param _istioMemRequest <p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -637,18 +640,18 @@ namespace TencentCloud
                     bool IstioMemRequestHasBeenSet() const;
 
                     /**
-                     * 获取istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+                     * 获取<p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IstioMemLimit istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+                     * @return IstioMemLimit <p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetIstioMemLimit() const;
 
                     /**
-                     * 设置istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+                     * 设置<p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _istioMemLimit istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+                     * @param _istioMemLimit <p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -662,18 +665,18 @@ namespace TencentCloud
                     bool IstioMemLimitHasBeenSet() const;
 
                     /**
-                     * 获取部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+                     * 获取<p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Envs 部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+                     * @return Envs <p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<Env> GetEnvs() const;
 
                     /**
-                     * 设置部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+                     * 设置<p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _envs 部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+                     * @param _envs <p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -687,18 +690,18 @@ namespace TencentCloud
                     bool EnvsHasBeenSet() const;
 
                     /**
-                     * 获取健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+                     * 获取<p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return HealthCheckSettings 健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+                     * @return HealthCheckSettings <p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     HealthCheckSettings GetHealthCheckSettings() const;
 
                     /**
-                     * 设置健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+                     * 设置<p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _healthCheckSettings 健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+                     * @param _healthCheckSettings <p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -712,15 +715,15 @@ namespace TencentCloud
                     bool HealthCheckSettingsHasBeenSet() const;
 
                     /**
-                     * 获取是否部署Agent容器
-                     * @return DeployAgent 是否部署Agent容器
+                     * 获取<p>是否部署Agent容器</p>
+                     * @return DeployAgent <p>是否部署Agent容器</p>
                      * 
                      */
                     bool GetDeployAgent() const;
 
                     /**
-                     * 设置是否部署Agent容器
-                     * @param _deployAgent 是否部署Agent容器
+                     * 设置<p>是否部署Agent容器</p>
+                     * @param _deployAgent <p>是否部署Agent容器</p>
                      * 
                      */
                     void SetDeployAgent(const bool& _deployAgent);
@@ -733,18 +736,18 @@ namespace TencentCloud
                     bool DeployAgentHasBeenSet() const;
 
                     /**
-                     * 获取部署组备注
+                     * 获取<p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Alias 部署组备注
+                     * @return Alias <p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetAlias() const;
 
                     /**
-                     * 设置部署组备注
+                     * 设置<p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _alias 部署组备注
+                     * @param _alias <p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -758,15 +761,15 @@ namespace TencentCloud
                     bool AliasHasBeenSet() const;
 
                     /**
-                     * 获取是否创建 k8s service
-                     * @return DisableService 是否创建 k8s service
+                     * 获取<p>是否创建 k8s service</p>
+                     * @return DisableService <p>是否创建 k8s service</p>
                      * 
                      */
                     bool GetDisableService() const;
 
                     /**
-                     * 设置是否创建 k8s service
-                     * @param _disableService 是否创建 k8s service
+                     * 设置<p>是否创建 k8s service</p>
+                     * @param _disableService <p>是否创建 k8s service</p>
                      * 
                      */
                     void SetDisableService(const bool& _disableService);
@@ -779,15 +782,15 @@ namespace TencentCloud
                     bool DisableServiceHasBeenSet() const;
 
                     /**
-                     * 获取service 是否为 headless 类型
-                     * @return HeadlessService service 是否为 headless 类型
+                     * 获取<p>service 是否为 headless 类型</p>
+                     * @return HeadlessService <p>service 是否为 headless 类型</p>
                      * 
                      */
                     bool GetHeadlessService() const;
 
                     /**
-                     * 设置service 是否为 headless 类型
-                     * @param _headlessService service 是否为 headless 类型
+                     * 设置<p>service 是否为 headless 类型</p>
+                     * @param _headlessService <p>service 是否为 headless 类型</p>
                      * 
                      */
                     void SetHeadlessService(const bool& _headlessService);
@@ -800,18 +803,18 @@ namespace TencentCloud
                     bool HeadlessServiceHasBeenSet() const;
 
                     /**
-                     * 获取TcrRepoInfo值
+                     * 获取<p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TcrRepoInfo TcrRepoInfo值
+                     * @return TcrRepoInfo <p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     TcrRepoInfo GetTcrRepoInfo() const;
 
                     /**
-                     * 设置TcrRepoInfo值
+                     * 设置<p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tcrRepoInfo TcrRepoInfo值
+                     * @param _tcrRepoInfo <p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -825,18 +828,18 @@ namespace TencentCloud
                     bool TcrRepoInfoHasBeenSet() const;
 
                     /**
-                     * 获取数据卷信息，数组结构
+                     * 获取<p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return VolumeInfos 数据卷信息，数组结构
+                     * @return VolumeInfos <p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<VolumeInfo> GetVolumeInfos() const;
 
                     /**
-                     * 设置数据卷信息，数组结构
+                     * 设置<p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _volumeInfos 数据卷信息，数组结构
+                     * @param _volumeInfos <p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -850,18 +853,18 @@ namespace TencentCloud
                     bool VolumeInfosHasBeenSet() const;
 
                     /**
-                     * 获取数据卷挂载信息，list
+                     * 获取<p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return VolumeMountInfos 数据卷挂载信息，list
+                     * @return VolumeMountInfos <p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<VolumeMountInfo> GetVolumeMountInfos() const;
 
                     /**
-                     * 设置数据卷挂载信息，list
+                     * 设置<p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _volumeMountInfos 数据卷挂载信息，list
+                     * @param _volumeMountInfos <p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -875,18 +878,18 @@ namespace TencentCloud
                     bool VolumeMountInfosHasBeenSet() const;
 
                     /**
-                     * 获取KubeInjectEnable值
+                     * 获取<p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return KubeInjectEnable KubeInjectEnable值
+                     * @return KubeInjectEnable <p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     bool GetKubeInjectEnable() const;
 
                     /**
-                     * 设置KubeInjectEnable值
+                     * 设置<p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _kubeInjectEnable KubeInjectEnable值
+                     * @param _kubeInjectEnable <p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -900,15 +903,15 @@ namespace TencentCloud
                     bool KubeInjectEnableHasBeenSet() const;
 
                     /**
-                     * 获取仓库类型 (person, tcr)
-                     * @return RepoType 仓库类型 (person, tcr)
+                     * 获取<p>仓库类型 (person, tcr)</p>
+                     * @return RepoType <p>仓库类型 (person, tcr)</p>
                      * 
                      */
                     std::string GetRepoType() const;
 
                     /**
-                     * 设置仓库类型 (person, tcr)
-                     * @param _repoType 仓库类型 (person, tcr)
+                     * 设置<p>仓库类型 (person, tcr)</p>
+                     * @param _repoType <p>仓库类型 (person, tcr)</p>
                      * 
                      */
                     void SetRepoType(const std::string& _repoType);
@@ -921,15 +924,15 @@ namespace TencentCloud
                     bool RepoTypeHasBeenSet() const;
 
                     /**
-                     * 获取预热配置设置
-                     * @return WarmupSetting 预热配置设置
+                     * 获取<p>预热配置设置</p>
+                     * @return WarmupSetting <p>预热配置设置</p>
                      * 
                      */
                     WarmupSetting GetWarmupSetting() const;
 
                     /**
-                     * 设置预热配置设置
-                     * @param _warmupSetting 预热配置设置
+                     * 设置<p>预热配置设置</p>
+                     * @param _warmupSetting <p>预热配置设置</p>
                      * 
                      */
                     void SetWarmupSetting(const WarmupSetting& _warmupSetting);
@@ -942,18 +945,18 @@ namespace TencentCloud
                     bool WarmupSettingHasBeenSet() const;
 
                     /**
-                     * 获取Envoy网关服务配置
+                     * 获取<p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return GatewayConfig Envoy网关服务配置
+                     * @return GatewayConfig <p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     GatewayConfig GetGatewayConfig() const;
 
                     /**
-                     * 设置Envoy网关服务配置
+                     * 设置<p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _gatewayConfig Envoy网关服务配置
+                     * @param _gatewayConfig <p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -967,15 +970,15 @@ namespace TencentCloud
                     bool GatewayConfigHasBeenSet() const;
 
                     /**
-                     * 获取容器名称
-                     * @return ContainerName 容器名称
+                     * 获取<p>容器名称</p>
+                     * @return ContainerName <p>容器名称</p>
                      * 
                      */
                     std::string GetContainerName() const;
 
                     /**
-                     * 设置容器名称
-                     * @param _containerName 容器名称
+                     * 设置<p>容器名称</p>
+                     * @param _containerName <p>容器名称</p>
                      * 
                      */
                     void SetContainerName(const std::string& _containerName);
@@ -988,15 +991,15 @@ namespace TencentCloud
                     bool ContainerNameHasBeenSet() const;
 
                     /**
-                     * 获取附加容器列表
-                     * @return AdditionalContainerList 附加容器列表
+                     * 获取<p>附加容器列表</p>
+                     * @return AdditionalContainerList <p>附加容器列表</p>
                      * 
                      */
                     std::vector<GroupContainerInfo> GetAdditionalContainerList() const;
 
                     /**
-                     * 设置附加容器列表
-                     * @param _additionalContainerList 附加容器列表
+                     * 设置<p>附加容器列表</p>
+                     * @param _additionalContainerList <p>附加容器列表</p>
                      * 
                      */
                     void SetAdditionalContainerList(const std::vector<GroupContainerInfo>& _additionalContainerList);
@@ -1009,15 +1012,15 @@ namespace TencentCloud
                     bool AdditionalContainerListHasBeenSet() const;
 
                     /**
-                     * 获取内部容器列表
-                     * @return InternalContainerList 内部容器列表
+                     * 获取<p>内部容器列表</p>
+                     * @return InternalContainerList <p>内部容器列表</p>
                      * 
                      */
                     std::vector<GroupContainerInfo> GetInternalContainerList() const;
 
                     /**
-                     * 设置内部容器列表
-                     * @param _internalContainerList 内部容器列表
+                     * 设置<p>内部容器列表</p>
+                     * @param _internalContainerList <p>内部容器列表</p>
                      * 
                      */
                     void SetInternalContainerList(const std::vector<GroupContainerInfo>& _internalContainerList);
@@ -1030,15 +1033,15 @@ namespace TencentCloud
                     bool InternalContainerListHasBeenSet() const;
 
                     /**
-                     * 获取service列表
-                     * @return ServiceSettingList service列表
+                     * 获取<p>service列表</p>
+                     * @return ServiceSettingList <p>service列表</p>
                      * 
                      */
                     std::vector<ServiceSetting> GetServiceSettingList() const;
 
                     /**
-                     * 设置service列表
-                     * @param _serviceSettingList service列表
+                     * 设置<p>service列表</p>
+                     * @param _serviceSettingList <p>service列表</p>
                      * 
                      */
                     void SetServiceSettingList(const std::vector<ServiceSetting>& _serviceSettingList);
@@ -1050,287 +1053,991 @@ namespace TencentCloud
                      */
                     bool ServiceSettingListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return MeshSidecarVersion <p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetMeshSidecarVersion() const;
+
+                    /**
+                     * 设置<p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _meshSidecarVersion <p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetMeshSidecarVersion(const std::string& _meshSidecarVersion);
+
+                    /**
+                     * 判断参数 MeshSidecarVersion 是否已赋值
+                     * @return MeshSidecarVersion 是否已赋值
+                     * 
+                     */
+                    bool MeshSidecarVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ContainerKind <p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetContainerKind() const;
+
+                    /**
+                     * 设置<p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _containerKind <p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetContainerKind(const std::string& _containerKind);
+
+                    /**
+                     * 判断参数 ContainerKind 是否已赋值
+                     * @return ContainerKind 是否已赋值
+                     * 
+                     */
+                    bool ContainerKindHasBeenSet() const;
+
+                    /**
+                     * 获取<p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return CpClusterId <p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetCpClusterId() const;
+
+                    /**
+                     * 设置<p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _cpClusterId <p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetCpClusterId(const std::string& _cpClusterId);
+
+                    /**
+                     * 判断参数 CpClusterId 是否已赋值
+                     * @return CpClusterId 是否已赋值
+                     * 
+                     */
+                    bool CpClusterIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DeployDesc <p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetDeployDesc() const;
+
+                    /**
+                     * 设置<p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _deployDesc <p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetDeployDesc(const std::string& _deployDesc);
+
+                    /**
+                     * 判断参数 DeployDesc 是否已赋值
+                     * @return DeployDesc 是否已赋值
+                     * 
+                     */
+                    bool DeployDescHasBeenSet() const;
+
+                    /**
+                     * 获取<p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ImagePullSecretList <p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<std::string> GetImagePullSecretList() const;
+
+                    /**
+                     * 设置<p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _imagePullSecretList <p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetImagePullSecretList(const std::vector<std::string>& _imagePullSecretList);
+
+                    /**
+                     * 判断参数 ImagePullSecretList 是否已赋值
+                     * @return ImagePullSecretList 是否已赋值
+                     * 
+                     */
+                    bool ImagePullSecretListHasBeenSet() const;
+
+                    /**
+                     * 获取<p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return K8sNamespaceName <p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetK8sNamespaceName() const;
+
+                    /**
+                     * 设置<p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _k8sNamespaceName <p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetK8sNamespaceName(const std::string& _k8sNamespaceName);
+
+                    /**
+                     * 判断参数 K8sNamespaceName 是否已赋值
+                     * @return K8sNamespaceName 是否已赋值
+                     * 
+                     */
+                    bool K8sNamespaceNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ObservabilityConfig <p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ObservabilityConfig GetObservabilityConfig() const;
+
+                    /**
+                     * 设置<p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _observabilityConfig <p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetObservabilityConfig(const ObservabilityConfig& _observabilityConfig);
+
+                    /**
+                     * 判断参数 ObservabilityConfig 是否已赋值
+                     * @return ObservabilityConfig 是否已赋值
+                     * 
+                     */
+                    bool ObservabilityConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return Partition <p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetPartition() const;
+
+                    /**
+                     * 设置<p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _partition <p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPartition(const int64_t& _partition);
+
+                    /**
+                     * 判断参数 Partition 是否已赋值
+                     * @return Partition 是否已赋值
+                     * 
+                     */
+                    bool PartitionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PodManagementPolicyType <p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPodManagementPolicyType() const;
+
+                    /**
+                     * 设置<p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _podManagementPolicyType <p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPodManagementPolicyType(const std::string& _podManagementPolicyType);
+
+                    /**
+                     * 判断参数 PodManagementPolicyType 是否已赋值
+                     * @return PodManagementPolicyType 是否已赋值
+                     * 
+                     */
+                    bool PodManagementPolicyTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return RepoNameFromDB <p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetRepoNameFromDB() const;
+
+                    /**
+                     * 设置<p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _repoNameFromDB <p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetRepoNameFromDB(const std::string& _repoNameFromDB);
+
+                    /**
+                     * 判断参数 RepoNameFromDB 是否已赋值
+                     * @return RepoNameFromDB 是否已赋值
+                     * 
+                     */
+                    bool RepoNameFromDBHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return RestartPolicy <p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetRestartPolicy() const;
+
+                    /**
+                     * 设置<p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _restartPolicy <p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetRestartPolicy(const std::string& _restartPolicy);
+
+                    /**
+                     * 判断参数 RestartPolicy 是否已赋值
+                     * @return RestartPolicy 是否已赋值
+                     * 
+                     */
+                    bool RestartPolicyHasBeenSet() const;
+
+                    /**
+                     * 获取<p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return RunArg <p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetRunArg() const;
+
+                    /**
+                     * 设置<p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _runArg <p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetRunArg(const std::string& _runArg);
+
+                    /**
+                     * 判断参数 RunArg 是否已赋值
+                     * @return RunArg 是否已赋值
+                     * 
+                     */
+                    bool RunArgHasBeenSet() const;
+
+                    /**
+                     * 获取<p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return RunCommand <p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetRunCommand() const;
+
+                    /**
+                     * 设置<p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _runCommand <p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetRunCommand(const std::string& _runCommand);
+
+                    /**
+                     * 判断参数 RunCommand 是否已赋值
+                     * @return RunCommand 是否已赋值
+                     * 
+                     */
+                    bool RunCommandHasBeenSet() const;
+
+                    /**
+                     * 获取<p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ServiceGovernanceConfig <p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ServiceGovernanceConfig GetServiceGovernanceConfig() const;
+
+                    /**
+                     * 设置<p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _serviceGovernanceConfig <p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetServiceGovernanceConfig(const ServiceGovernanceConfig& _serviceGovernanceConfig);
+
+                    /**
+                     * 判断参数 ServiceGovernanceConfig 是否已赋值
+                     * @return ServiceGovernanceConfig 是否已赋值
+                     * 
+                     */
+                    bool ServiceGovernanceConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return StaticIpEnabled <p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetStaticIpEnabled() const;
+
+                    /**
+                     * 设置<p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _staticIpEnabled <p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetStaticIpEnabled(const bool& _staticIpEnabled);
+
+                    /**
+                     * 判断参数 StaticIpEnabled 是否已赋值
+                     * @return StaticIpEnabled 是否已赋值
+                     * 
+                     */
+                    bool StaticIpEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return TagNameFromDB <p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetTagNameFromDB() const;
+
+                    /**
+                     * 设置<p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _tagNameFromDB <p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetTagNameFromDB(const std::string& _tagNameFromDB);
+
+                    /**
+                     * 判断参数 TagNameFromDB 是否已赋值
+                     * @return TagNameFromDB 是否已赋值
+                     * 
+                     */
+                    bool TagNameFromDBHasBeenSet() const;
+
+                    /**
+                     * 获取<p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return TsfDefaultEnvs <p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<std::string> GetTsfDefaultEnvs() const;
+
+                    /**
+                     * 设置<p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _tsfDefaultEnvs <p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetTsfDefaultEnvs(const std::vector<std::string>& _tsfDefaultEnvs);
+
+                    /**
+                     * 判断参数 TsfDefaultEnvs 是否已赋值
+                     * @return TsfDefaultEnvs 是否已赋值
+                     * 
+                     */
+                    bool TsfDefaultEnvsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return UpdatedNum <p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetUpdatedNum() const;
+
+                    /**
+                     * 设置<p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _updatedNum <p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetUpdatedNum(const int64_t& _updatedNum);
+
+                    /**
+                     * 判断参数 UpdatedNum 是否已赋值
+                     * @return UpdatedNum 是否已赋值
+                     * 
+                     */
+                    bool UpdatedNumHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return VolumeInfoList <p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<VolumeInfo> GetVolumeInfoList() const;
+
+                    /**
+                     * 设置<p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _volumeInfoList <p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetVolumeInfoList(const std::vector<VolumeInfo>& _volumeInfoList);
+
+                    /**
+                     * 判断参数 VolumeInfoList 是否已赋值
+                     * @return VolumeInfoList 是否已赋值
+                     * 
+                     */
+                    bool VolumeInfoListHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return VolumeMountInfoList <p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<VolumeMountInfo> GetVolumeMountInfoList() const;
+
+                    /**
+                     * 设置<p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _volumeMountInfoList <p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetVolumeMountInfoList(const std::vector<VolumeMountInfo>& _volumeMountInfoList);
+
+                    /**
+                     * 判断参数 VolumeMountInfoList 是否已赋值
+                     * @return VolumeMountInfoList 是否已赋值
+                     * 
+                     */
+                    bool VolumeMountInfoListHasBeenSet() const;
+
+                    /**
+                     * 获取<p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return LifeCycleHookList <p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<LifeCycleHook> GetLifeCycleHookList() const;
+
+                    /**
+                     * 设置<p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _lifeCycleHookList <p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetLifeCycleHookList(const std::vector<LifeCycleHook>& _lifeCycleHookList);
+
+                    /**
+                     * 判断参数 LifeCycleHookList 是否已赋值
+                     * @return LifeCycleHookList 是否已赋值
+                     * 
+                     */
+                    bool LifeCycleHookListHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PrivilegeContainerEnable <p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetPrivilegeContainerEnable() const;
+
+                    /**
+                     * 设置<p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _privilegeContainerEnable <p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPrivilegeContainerEnable(const bool& _privilegeContainerEnable);
+
+                    /**
+                     * 判断参数 PrivilegeContainerEnable 是否已赋值
+                     * @return PrivilegeContainerEnable 是否已赋值
+                     * 
+                     */
+                    bool PrivilegeContainerEnableHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 部署组id
+                     * <p>部署组id</p>
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;
 
                     /**
-                     * 分组名称
+                     * <p>分组名称</p>
                      */
                     std::string m_groupName;
                     bool m_groupNameHasBeenSet;
 
                     /**
-                     * 实例总数
+                     * <p>实例总数</p>
                      */
                     int64_t m_instanceNum;
                     bool m_instanceNumHasBeenSet;
 
                     /**
-                     * 已启动实例总数
+                     * <p>已启动实例总数</p>
                      */
                     int64_t m_currentNum;
                     bool m_currentNumHasBeenSet;
 
                     /**
-                     * 镜像server
+                     * <p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_server;
                     bool m_serverHasBeenSet;
 
                     /**
-                     * 镜像名，如/tsf/nginx
+                     * <p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_reponame;
                     bool m_reponameHasBeenSet;
 
                     /**
-                     * 镜像版本名称
+                     * <p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_tagName;
                     bool m_tagNameHasBeenSet;
 
                     /**
-                     * 业务容器初始分配的 CPU 核数，对应 K8S request
+                     * <p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_cpuRequest;
                     bool m_cpuRequestHasBeenSet;
 
                     /**
-                     * 业务容器最大分配的 CPU 核数，对应 K8S limit
+                     * <p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_cpuLimit;
                     bool m_cpuLimitHasBeenSet;
 
                     /**
-                     * 业务容器初始分配的内存 MiB 数，对应 K8S request
+                     * <p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_memRequest;
                     bool m_memRequestHasBeenSet;
 
                     /**
-                     * 业务容器最大分配的内存 MiB 数，对应 K8S limit
+                     * <p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_memLimit;
                     bool m_memLimitHasBeenSet;
 
                     /**
-                     * 0:公网 1:集群内访问 2：NodePort
+                     * <p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_accessType;
                     bool m_accessTypeHasBeenSet;
 
                     /**
-                     * 端口映射
+                     * <p>端口映射</p>
                      */
                     std::vector<ProtocolPort> m_protocolPorts;
                     bool m_protocolPortsHasBeenSet;
 
                     /**
-                     * 更新方式：0:快速更新 1:滚动更新
+                     * <p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_updateType;
                     bool m_updateTypeHasBeenSet;
 
                     /**
-                     * 更新间隔,单位秒
+                     * <p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_updateIvl;
                     bool m_updateIvlHasBeenSet;
 
                     /**
-                     * jvm参数
+                     * <p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_jvmOpts;
                     bool m_jvmOptsHasBeenSet;
 
                     /**
-                     * 子网id
+                     * <p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_subnetId;
                     bool m_subnetIdHasBeenSet;
 
                     /**
-                     * agent容器初始分配的 CPU 核数，对应 K8S request
+                     * <p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_agentCpuRequest;
                     bool m_agentCpuRequestHasBeenSet;
 
                     /**
-                     * agent容器最大分配的 CPU 核数，对应 K8S limit
+                     * <p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_agentCpuLimit;
                     bool m_agentCpuLimitHasBeenSet;
 
                     /**
-                     * agent容器初始分配的内存 MiB 数，对应 K8S request
+                     * <p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_agentMemRequest;
                     bool m_agentMemRequestHasBeenSet;
 
                     /**
-                     * agent容器最大分配的内存 MiB 数，对应 K8S limit
+                     * <p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_agentMemLimit;
                     bool m_agentMemLimitHasBeenSet;
 
                     /**
-                     * istioproxy容器初始分配的 CPU 核数，对应 K8S request
+                     * <p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_istioCpuRequest;
                     bool m_istioCpuRequestHasBeenSet;
 
                     /**
-                     * istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+                     * <p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_istioCpuLimit;
                     bool m_istioCpuLimitHasBeenSet;
 
                     /**
-                     * istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+                     * <p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_istioMemRequest;
                     bool m_istioMemRequestHasBeenSet;
 
                     /**
-                     * istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+                     * <p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_istioMemLimit;
                     bool m_istioMemLimitHasBeenSet;
 
                     /**
-                     * 部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+                     * <p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Env> m_envs;
                     bool m_envsHasBeenSet;
 
                     /**
-                     * 健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+                     * <p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     HealthCheckSettings m_healthCheckSettings;
                     bool m_healthCheckSettingsHasBeenSet;
 
                     /**
-                     * 是否部署Agent容器
+                     * <p>是否部署Agent容器</p>
                      */
                     bool m_deployAgent;
                     bool m_deployAgentHasBeenSet;
 
                     /**
-                     * 部署组备注
+                     * <p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_alias;
                     bool m_aliasHasBeenSet;
 
                     /**
-                     * 是否创建 k8s service
+                     * <p>是否创建 k8s service</p>
                      */
                     bool m_disableService;
                     bool m_disableServiceHasBeenSet;
 
                     /**
-                     * service 是否为 headless 类型
+                     * <p>service 是否为 headless 类型</p>
                      */
                     bool m_headlessService;
                     bool m_headlessServiceHasBeenSet;
 
                     /**
-                     * TcrRepoInfo值
+                     * <p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     TcrRepoInfo m_tcrRepoInfo;
                     bool m_tcrRepoInfoHasBeenSet;
 
                     /**
-                     * 数据卷信息，数组结构
+                     * <p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<VolumeInfo> m_volumeInfos;
                     bool m_volumeInfosHasBeenSet;
 
                     /**
-                     * 数据卷挂载信息，list
+                     * <p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<VolumeMountInfo> m_volumeMountInfos;
                     bool m_volumeMountInfosHasBeenSet;
 
                     /**
-                     * KubeInjectEnable值
+                     * <p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     bool m_kubeInjectEnable;
                     bool m_kubeInjectEnableHasBeenSet;
 
                     /**
-                     * 仓库类型 (person, tcr)
+                     * <p>仓库类型 (person, tcr)</p>
                      */
                     std::string m_repoType;
                     bool m_repoTypeHasBeenSet;
 
                     /**
-                     * 预热配置设置
+                     * <p>预热配置设置</p>
                      */
                     WarmupSetting m_warmupSetting;
                     bool m_warmupSettingHasBeenSet;
 
                     /**
-                     * Envoy网关服务配置
+                     * <p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     GatewayConfig m_gatewayConfig;
                     bool m_gatewayConfigHasBeenSet;
 
                     /**
-                     * 容器名称
+                     * <p>容器名称</p>
                      */
                     std::string m_containerName;
                     bool m_containerNameHasBeenSet;
 
                     /**
-                     * 附加容器列表
+                     * <p>附加容器列表</p>
                      */
                     std::vector<GroupContainerInfo> m_additionalContainerList;
                     bool m_additionalContainerListHasBeenSet;
 
                     /**
-                     * 内部容器列表
+                     * <p>内部容器列表</p>
                      */
                     std::vector<GroupContainerInfo> m_internalContainerList;
                     bool m_internalContainerListHasBeenSet;
 
                     /**
-                     * service列表
+                     * <p>service列表</p>
                      */
                     std::vector<ServiceSetting> m_serviceSettingList;
                     bool m_serviceSettingListHasBeenSet;
+
+                    /**
+                     * <p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_meshSidecarVersion;
+                    bool m_meshSidecarVersionHasBeenSet;
+
+                    /**
+                     * <p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_containerKind;
+                    bool m_containerKindHasBeenSet;
+
+                    /**
+                     * <p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_cpClusterId;
+                    bool m_cpClusterIdHasBeenSet;
+
+                    /**
+                     * <p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_deployDesc;
+                    bool m_deployDescHasBeenSet;
+
+                    /**
+                     * <p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<std::string> m_imagePullSecretList;
+                    bool m_imagePullSecretListHasBeenSet;
+
+                    /**
+                     * <p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_k8sNamespaceName;
+                    bool m_k8sNamespaceNameHasBeenSet;
+
+                    /**
+                     * <p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ObservabilityConfig m_observabilityConfig;
+                    bool m_observabilityConfigHasBeenSet;
+
+                    /**
+                     * <p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_partition;
+                    bool m_partitionHasBeenSet;
+
+                    /**
+                     * <p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_podManagementPolicyType;
+                    bool m_podManagementPolicyTypeHasBeenSet;
+
+                    /**
+                     * <p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_repoNameFromDB;
+                    bool m_repoNameFromDBHasBeenSet;
+
+                    /**
+                     * <p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_restartPolicy;
+                    bool m_restartPolicyHasBeenSet;
+
+                    /**
+                     * <p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_runArg;
+                    bool m_runArgHasBeenSet;
+
+                    /**
+                     * <p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_runCommand;
+                    bool m_runCommandHasBeenSet;
+
+                    /**
+                     * <p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ServiceGovernanceConfig m_serviceGovernanceConfig;
+                    bool m_serviceGovernanceConfigHasBeenSet;
+
+                    /**
+                     * <p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_staticIpEnabled;
+                    bool m_staticIpEnabledHasBeenSet;
+
+                    /**
+                     * <p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_tagNameFromDB;
+                    bool m_tagNameFromDBHasBeenSet;
+
+                    /**
+                     * <p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<std::string> m_tsfDefaultEnvs;
+                    bool m_tsfDefaultEnvsHasBeenSet;
+
+                    /**
+                     * <p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_updatedNum;
+                    bool m_updatedNumHasBeenSet;
+
+                    /**
+                     * <p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<VolumeInfo> m_volumeInfoList;
+                    bool m_volumeInfoListHasBeenSet;
+
+                    /**
+                     * <p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<VolumeMountInfo> m_volumeMountInfoList;
+                    bool m_volumeMountInfoListHasBeenSet;
+
+                    /**
+                     * <p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<LifeCycleHook> m_lifeCycleHookList;
+                    bool m_lifeCycleHookListHasBeenSet;
+
+                    /**
+                     * <p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_privilegeContainerEnable;
+                    bool m_privilegeContainerEnableHasBeenSet;
 
                 };
             }

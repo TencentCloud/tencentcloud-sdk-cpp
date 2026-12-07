@@ -993,6 +993,27 @@ namespace TencentCloud
                     bool AutoArchiveDelayHoursHasBeenSet() const;
 
                     /**
+                     * 获取<p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+                     * @return StorageVersion <p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+                     * 
+                     */
+                    std::string GetStorageVersion() const;
+
+                    /**
+                     * 设置<p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+                     * @param _storageVersion <p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+                     * 
+                     */
+                    void SetStorageVersion(const std::string& _storageVersion);
+
+                    /**
+                     * 判断参数 StorageVersion 是否已赋值
+                     * @return StorageVersion 是否已赋值
+                     * 
+                     */
+                    bool StorageVersionHasBeenSet() const;
+
+                    /**
                      * 获取<p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>
                      * @return ClusterLevel <p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>
                      * 
@@ -1368,6 +1389,12 @@ namespace TencentCloud
                      */
                     int64_t m_autoArchiveDelayHours;
                     bool m_autoArchiveDelayHoursHasBeenSet;
+
+                    /**
+                     * <p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+                     */
+                    std::string m_storageVersion;
+                    bool m_storageVersionHasBeenSet;
 
                     /**
                      * <p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>

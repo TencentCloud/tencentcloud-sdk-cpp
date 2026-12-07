@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool LimitByHasBeenSet() const;
 
                     /**
-                     * 获取<p>限制QPS值，每秒请求次数</p>
-                     * @return LimitValue <p>限制QPS值，每秒请求次数</p>
+                     * 获取<p>客户端限频值，0或者-1不限制</p><p>取值范围：[0, 30]</p>
+                     * @return LimitValue <p>客户端限频值，0或者-1不限制</p><p>取值范围：[0, 30]</p>
                      * 
                      */
                     int64_t GetLimitValue() const;
 
                     /**
-                     * 设置<p>限制QPS值，每秒请求次数</p>
-                     * @param _limitValue <p>限制QPS值，每秒请求次数</p>
+                     * 设置<p>客户端限频值，0或者-1不限制</p><p>取值范围：[0, 30]</p>
+                     * @param _limitValue <p>客户端限频值，0或者-1不限制</p><p>取值范围：[0, 30]</p>
                      * 
                      */
                     void SetLimitValue(const int64_t& _limitValue);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_limitByHasBeenSet;
 
                     /**
-                     * <p>限制QPS值，每秒请求次数</p>
+                     * <p>客户端限频值，0或者-1不限制</p><p>取值范围：[0, 30]</p>
                      */
                     int64_t m_limitValue;
                     bool m_limitValueHasBeenSet;

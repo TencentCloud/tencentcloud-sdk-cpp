@@ -76,8 +76,10 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/AdBreakInfo.h
   include/tencentcloud/mps/v20190612/model/CreateAiFissionTaskResponse.h
   include/tencentcloud/mps/v20190612/model/DescribeAgentRecordTaskRequest.h
+  include/tencentcloud/mps/v20190612/model/CreateAgentWhiteModelTaskRequest.h
   include/tencentcloud/mps/v20190612/model/ScheduleAnalysisTaskResult.h
   include/tencentcloud/mps/v20190612/model/ModifyOutputInfo.h
+  include/tencentcloud/mps/v20190612/model/SmartSubtitleTaskAsrFullTextSegmentItem.h
   include/tencentcloud/mps/v20190612/model/MediaSnapshotByTimeOffsetItem.h
   include/tencentcloud/mps/v20190612/model/SmartSubtitleTaskAsrFullTextResult.h
   include/tencentcloud/mps/v20190612/model/NumberFormat.h
@@ -117,6 +119,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/CreateInputHLSPullSettings.h
   include/tencentcloud/mps/v20190612/model/ChangeVoiceResponse.h
   include/tencentcloud/mps/v20190612/model/DeleteStreamLinkSecurityGroupRequest.h
+  include/tencentcloud/mps/v20190612/model/WhiteModelContent.h
   include/tencentcloud/mps/v20190612/model/ContentReviewTemplateItem.h
   include/tencentcloud/mps/v20190612/model/ModifySmartEraseTemplateResponse.h
   include/tencentcloud/mps/v20190612/model/ModifyStreamLinkFlowResponse.h
@@ -184,7 +187,6 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/RawImageWatermarkInput.h
   include/tencentcloud/mps/v20190612/model/ImageEraseObjectConfig.h
   include/tencentcloud/mps/v20190612/model/CloneViralAIGC.h
-  include/tencentcloud/mps/v20190612/model/ViewImage.h
   include/tencentcloud/mps/v20190612/model/DescribeImageSpriteTemplatesRequest.h
   include/tencentcloud/mps/v20190612/model/AIDubbingTaskOutput.h
   include/tencentcloud/mps/v20190612/model/FissionTaskInfo.h
@@ -228,6 +230,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/UpdateVoiceRequest.h
   include/tencentcloud/mps/v20190612/model/DescribeInputSRTSettings.h
   include/tencentcloud/mps/v20190612/model/AiAnalysisTaskCoverResult.h
+  include/tencentcloud/mps/v20190612/model/WhiteModelUsage.h
   include/tencentcloud/mps/v20190612/model/AudioBeautifyConfig.h
   include/tencentcloud/mps/v20190612/model/TextToSpeechResponse.h
   include/tencentcloud/mps/v20190612/model/CreateStreamLinkSecurityGroupRequest.h
@@ -327,6 +330,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/FaceConfigureInfo.h
   include/tencentcloud/mps/v20190612/model/DescribeStreamLinkEventsResponse.h
   include/tencentcloud/mps/v20190612/model/DescribeSmartEraseTemplatesRequest.h
+  include/tencentcloud/mps/v20190612/model/CreateStreamPackageSSAIChannelResponse.h
   include/tencentcloud/mps/v20190612/model/StartStreamPackageLinearAssemblyChannelRequest.h
   include/tencentcloud/mps/v20190612/model/PoliticalAsrReviewTemplateInfoForUpdate.h
   include/tencentcloud/mps/v20190612/model/DescribeStreamLinkFlowStatisticsRequest.h
@@ -368,7 +372,6 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/DescribeMDPMPSUserInfoRequest.h
   include/tencentcloud/mps/v20190612/model/SSAIChannelInfo.h
   include/tencentcloud/mps/v20190612/model/Speakers.h
-  include/tencentcloud/mps/v20190612/model/WorkflowTrigger.h
   include/tencentcloud/mps/v20190612/model/CreateAgentRecordTaskRequest.h
   include/tencentcloud/mps/v20190612/model/DescribeBlindWatermarkTemplatesRequest.h
   include/tencentcloud/mps/v20190612/model/PureSubtitleTransResultOutput.h
@@ -481,13 +484,13 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/ProcessImageResponse.h
   include/tencentcloud/mps/v20190612/model/DescribeRTSPPullSourceAddress.h
   include/tencentcloud/mps/v20190612/model/DescribeStreamPackageLinearAssemblyChannelAlertsResponse.h
-  include/tencentcloud/mps/v20190612/model/QueryHunyuan3DTaskRequest.h
   include/tencentcloud/mps/v20190612/model/DashManifestInfo.h
   include/tencentcloud/mps/v20190612/model/VideoDramaCosInfo.h
   include/tencentcloud/mps/v20190612/model/DescribeOutputRTSPPullSettings.h
   include/tencentcloud/mps/v20190612/model/SourceAlert.h
   include/tencentcloud/mps/v20190612/model/CreateBlindWatermarkTemplateResponse.h
   include/tencentcloud/mps/v20190612/model/AiRecognitionTaskOcrFullTextResult.h
+  include/tencentcloud/mps/v20190612/model/DescribeAgentWhiteModelTaskRequest.h
   include/tencentcloud/mps/v20190612/model/AiAnalysisTaskSegmentOutput.h
   include/tencentcloud/mps/v20190612/model/ModifyProcessImageTemplateResponse.h
   include/tencentcloud/mps/v20190612/model/ComposeVideoItem.h
@@ -554,7 +557,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/AnimatedGraphicsTemplate.h
   include/tencentcloud/mps/v20190612/model/CreateInput.h
   include/tencentcloud/mps/v20190612/model/CreateOutputRTMPSettings.h
-  include/tencentcloud/mps/v20190612/model/SubmitHunyuan3DTaskRequest.h
+  include/tencentcloud/mps/v20190612/model/WorkflowTrigger.h
   include/tencentcloud/mps/v20190612/model/HLSPullSourceAddress.h
   include/tencentcloud/mps/v20190612/model/DescribeStreamPackageSourceLocationRequest.h
   include/tencentcloud/mps/v20190612/model/QueryProjectRequest.h
@@ -694,7 +697,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/BlindWatermarkConfig.h
   include/tencentcloud/mps/v20190612/model/MosaicInput.h
   include/tencentcloud/mps/v20190612/model/DeleteAsrHotwordsResponse.h
-  include/tencentcloud/mps/v20190612/model/SmartSubtitleTaskAsrFullTextSegmentItem.h
+  include/tencentcloud/mps/v20190612/model/DescribeAgentWhiteModelTaskResponse.h
   include/tencentcloud/mps/v20190612/model/QualityControlItem.h
   include/tencentcloud/mps/v20190612/model/TaskStatDataItem.h
   include/tencentcloud/mps/v20190612/model/SpekeDrm.h
@@ -788,7 +791,6 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/CreateSubtitleEmbedTemplateResponse.h
   include/tencentcloud/mps/v20190612/model/ImageTaskInfo.h
   include/tencentcloud/mps/v20190612/model/CreateStreamPackageSourceLocationResponse.h
-  include/tencentcloud/mps/v20190612/model/QueryHunyuan3DTaskResponse.h
   include/tencentcloud/mps/v20190612/model/DeleteSmartSubtitleTemplateRequest.h
   include/tencentcloud/mps/v20190612/model/DescribeStreamPackageLinearAssemblyProgramSchedulesRequest.h
   include/tencentcloud/mps/v20190612/model/CreateAIAnalysisTemplateResponse.h
@@ -817,7 +819,7 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/AsrFullTextConfigureInfo.h
   include/tencentcloud/mps/v20190612/model/AiAnalysisTaskVideoRemakeResult.h
   include/tencentcloud/mps/v20190612/model/ArtifactRepairConfig.h
-  include/tencentcloud/mps/v20190612/model/CreateStreamPackageSSAIChannelResponse.h
+  include/tencentcloud/mps/v20190612/model/CreateAgentWhiteModelTaskResponse.h
   include/tencentcloud/mps/v20190612/model/SyncDubbingOutputOption.h
   include/tencentcloud/mps/v20190612/model/CreateAIRecognitionTemplateRequest.h
   include/tencentcloud/mps/v20190612/model/DescribeTaskDetailRequest.h
@@ -896,7 +898,6 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/UserDefineFaceReviewTemplateInfoForUpdate.h
   include/tencentcloud/mps/v20190612/model/DescribeInputRTMPSettings.h
   include/tencentcloud/mps/v20190612/model/CreateProcessImageTemplateResponse.h
-  include/tencentcloud/mps/v20190612/model/File3D.h
   include/tencentcloud/mps/v20190612/model/CloneViralPersona.h
   include/tencentcloud/mps/v20190612/model/AigcVideoReferenceAudioInfo.h
   include/tencentcloud/mps/v20190612/model/DeleteProcessImageTemplateResponse.h
@@ -1115,7 +1116,6 @@ set(mps_public_header_model
   include/tencentcloud/mps/v20190612/model/CreateStreamPackageLinearAssemblyProgramResponse.h
   include/tencentcloud/mps/v20190612/model/ModifyDocToVideoTaskStatusRequest.h
   include/tencentcloud/mps/v20190612/model/PoliticalAsrReviewTemplateInfo.h
-  include/tencentcloud/mps/v20190612/model/SubmitHunyuan3DTaskResponse.h
   include/tencentcloud/mps/v20190612/model/DeleteProcessImageTemplateRequest.h
   include/tencentcloud/mps/v20190612/model/SmartSubtitlesTaskInput.h
   include/tencentcloud/mps/v20190612/model/CreateAnimatedGraphicsTemplateResponse.h
@@ -1232,8 +1232,10 @@ set(mps_src
   src/v20190612/model/AdBreakInfo.cpp
   src/v20190612/model/CreateAiFissionTaskResponse.cpp
   src/v20190612/model/DescribeAgentRecordTaskRequest.cpp
+  src/v20190612/model/CreateAgentWhiteModelTaskRequest.cpp
   src/v20190612/model/ScheduleAnalysisTaskResult.cpp
   src/v20190612/model/ModifyOutputInfo.cpp
+  src/v20190612/model/SmartSubtitleTaskAsrFullTextSegmentItem.cpp
   src/v20190612/model/MediaSnapshotByTimeOffsetItem.cpp
   src/v20190612/model/SmartSubtitleTaskAsrFullTextResult.cpp
   src/v20190612/model/NumberFormat.cpp
@@ -1273,6 +1275,7 @@ set(mps_src
   src/v20190612/model/CreateInputHLSPullSettings.cpp
   src/v20190612/model/ChangeVoiceResponse.cpp
   src/v20190612/model/DeleteStreamLinkSecurityGroupRequest.cpp
+  src/v20190612/model/WhiteModelContent.cpp
   src/v20190612/model/ContentReviewTemplateItem.cpp
   src/v20190612/model/ModifySmartEraseTemplateResponse.cpp
   src/v20190612/model/ModifyStreamLinkFlowResponse.cpp
@@ -1340,7 +1343,6 @@ set(mps_src
   src/v20190612/model/RawImageWatermarkInput.cpp
   src/v20190612/model/ImageEraseObjectConfig.cpp
   src/v20190612/model/CloneViralAIGC.cpp
-  src/v20190612/model/ViewImage.cpp
   src/v20190612/model/DescribeImageSpriteTemplatesRequest.cpp
   src/v20190612/model/AIDubbingTaskOutput.cpp
   src/v20190612/model/FissionTaskInfo.cpp
@@ -1384,6 +1386,7 @@ set(mps_src
   src/v20190612/model/UpdateVoiceRequest.cpp
   src/v20190612/model/DescribeInputSRTSettings.cpp
   src/v20190612/model/AiAnalysisTaskCoverResult.cpp
+  src/v20190612/model/WhiteModelUsage.cpp
   src/v20190612/model/AudioBeautifyConfig.cpp
   src/v20190612/model/TextToSpeechResponse.cpp
   src/v20190612/model/CreateStreamLinkSecurityGroupRequest.cpp
@@ -1483,6 +1486,7 @@ set(mps_src
   src/v20190612/model/FaceConfigureInfo.cpp
   src/v20190612/model/DescribeStreamLinkEventsResponse.cpp
   src/v20190612/model/DescribeSmartEraseTemplatesRequest.cpp
+  src/v20190612/model/CreateStreamPackageSSAIChannelResponse.cpp
   src/v20190612/model/StartStreamPackageLinearAssemblyChannelRequest.cpp
   src/v20190612/model/PoliticalAsrReviewTemplateInfoForUpdate.cpp
   src/v20190612/model/DescribeStreamLinkFlowStatisticsRequest.cpp
@@ -1524,7 +1528,6 @@ set(mps_src
   src/v20190612/model/DescribeMDPMPSUserInfoRequest.cpp
   src/v20190612/model/SSAIChannelInfo.cpp
   src/v20190612/model/Speakers.cpp
-  src/v20190612/model/WorkflowTrigger.cpp
   src/v20190612/model/CreateAgentRecordTaskRequest.cpp
   src/v20190612/model/DescribeBlindWatermarkTemplatesRequest.cpp
   src/v20190612/model/PureSubtitleTransResultOutput.cpp
@@ -1637,13 +1640,13 @@ set(mps_src
   src/v20190612/model/ProcessImageResponse.cpp
   src/v20190612/model/DescribeRTSPPullSourceAddress.cpp
   src/v20190612/model/DescribeStreamPackageLinearAssemblyChannelAlertsResponse.cpp
-  src/v20190612/model/QueryHunyuan3DTaskRequest.cpp
   src/v20190612/model/DashManifestInfo.cpp
   src/v20190612/model/VideoDramaCosInfo.cpp
   src/v20190612/model/DescribeOutputRTSPPullSettings.cpp
   src/v20190612/model/SourceAlert.cpp
   src/v20190612/model/CreateBlindWatermarkTemplateResponse.cpp
   src/v20190612/model/AiRecognitionTaskOcrFullTextResult.cpp
+  src/v20190612/model/DescribeAgentWhiteModelTaskRequest.cpp
   src/v20190612/model/AiAnalysisTaskSegmentOutput.cpp
   src/v20190612/model/ModifyProcessImageTemplateResponse.cpp
   src/v20190612/model/ComposeVideoItem.cpp
@@ -1710,7 +1713,7 @@ set(mps_src
   src/v20190612/model/AnimatedGraphicsTemplate.cpp
   src/v20190612/model/CreateInput.cpp
   src/v20190612/model/CreateOutputRTMPSettings.cpp
-  src/v20190612/model/SubmitHunyuan3DTaskRequest.cpp
+  src/v20190612/model/WorkflowTrigger.cpp
   src/v20190612/model/HLSPullSourceAddress.cpp
   src/v20190612/model/DescribeStreamPackageSourceLocationRequest.cpp
   src/v20190612/model/QueryProjectRequest.cpp
@@ -1850,7 +1853,7 @@ set(mps_src
   src/v20190612/model/BlindWatermarkConfig.cpp
   src/v20190612/model/MosaicInput.cpp
   src/v20190612/model/DeleteAsrHotwordsResponse.cpp
-  src/v20190612/model/SmartSubtitleTaskAsrFullTextSegmentItem.cpp
+  src/v20190612/model/DescribeAgentWhiteModelTaskResponse.cpp
   src/v20190612/model/QualityControlItem.cpp
   src/v20190612/model/TaskStatDataItem.cpp
   src/v20190612/model/SpekeDrm.cpp
@@ -1944,7 +1947,6 @@ set(mps_src
   src/v20190612/model/CreateSubtitleEmbedTemplateResponse.cpp
   src/v20190612/model/ImageTaskInfo.cpp
   src/v20190612/model/CreateStreamPackageSourceLocationResponse.cpp
-  src/v20190612/model/QueryHunyuan3DTaskResponse.cpp
   src/v20190612/model/DeleteSmartSubtitleTemplateRequest.cpp
   src/v20190612/model/DescribeStreamPackageLinearAssemblyProgramSchedulesRequest.cpp
   src/v20190612/model/CreateAIAnalysisTemplateResponse.cpp
@@ -1973,7 +1975,7 @@ set(mps_src
   src/v20190612/model/AsrFullTextConfigureInfo.cpp
   src/v20190612/model/AiAnalysisTaskVideoRemakeResult.cpp
   src/v20190612/model/ArtifactRepairConfig.cpp
-  src/v20190612/model/CreateStreamPackageSSAIChannelResponse.cpp
+  src/v20190612/model/CreateAgentWhiteModelTaskResponse.cpp
   src/v20190612/model/SyncDubbingOutputOption.cpp
   src/v20190612/model/CreateAIRecognitionTemplateRequest.cpp
   src/v20190612/model/DescribeTaskDetailRequest.cpp
@@ -2052,7 +2054,6 @@ set(mps_src
   src/v20190612/model/UserDefineFaceReviewTemplateInfoForUpdate.cpp
   src/v20190612/model/DescribeInputRTMPSettings.cpp
   src/v20190612/model/CreateProcessImageTemplateResponse.cpp
-  src/v20190612/model/File3D.cpp
   src/v20190612/model/CloneViralPersona.cpp
   src/v20190612/model/AigcVideoReferenceAudioInfo.cpp
   src/v20190612/model/DeleteProcessImageTemplateResponse.cpp
@@ -2271,7 +2272,6 @@ set(mps_src
   src/v20190612/model/CreateStreamPackageLinearAssemblyProgramResponse.cpp
   src/v20190612/model/ModifyDocToVideoTaskStatusRequest.cpp
   src/v20190612/model/PoliticalAsrReviewTemplateInfo.cpp
-  src/v20190612/model/SubmitHunyuan3DTaskResponse.cpp
   src/v20190612/model/DeleteProcessImageTemplateRequest.cpp
   src/v20190612/model/SmartSubtitlesTaskInput.cpp
   src/v20190612/model/CreateAnimatedGraphicsTemplateResponse.cpp

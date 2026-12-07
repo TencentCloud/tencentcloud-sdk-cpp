@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取同步任务ids
-                     * @return JobIds 同步任务ids
+                     * 获取<p>同步任务ids</p>
+                     * @return JobIds <p>同步任务ids</p>
                      * 
                      */
                     std::vector<std::string> GetJobIds() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 同步任务ids
+                     * <p>同步任务ids</p>
                      */
                     std::vector<std::string> m_jobIds;
                     bool m_jobIdsHasBeenSet;

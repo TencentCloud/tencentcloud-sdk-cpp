@@ -66,15 +66,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>用户账号名前缀，由用户自行指定，长度限定在8个字符以内，<br>可选字符集包括：<br>数字字符：[0, 9]，<br>小写字符：[a, z]，<br>大写字符：[A, Z]，<br>特殊字符(全英文符号)：下划线(_)，<br>前缀必须以大写或小写字母开头。</p>
-                     * @return UserNamePrefix <p>用户账号名前缀，由用户自行指定，长度限定在8个字符以内，<br>可选字符集包括：<br>数字字符：[0, 9]，<br>小写字符：[a, z]，<br>大写字符：[A, Z]，<br>特殊字符(全英文符号)：下划线(_)，<br>前缀必须以大写或小写字母开头。</p>
+                     * 获取<p>创建的云产品账号名称。</p><p>入参限制：账号名称的格式和长度限制以对应云产品为准，并需预留轮转账号名称所需的长度。</p>
+                     * @return UserNamePrefix <p>创建的云产品账号名称。</p><p>入参限制：账号名称的格式和长度限制以对应云产品为准，并需预留轮转账号名称所需的长度。</p>
                      * 
                      */
                     std::string GetUserNamePrefix() const;
 
                     /**
-                     * 设置<p>用户账号名前缀，由用户自行指定，长度限定在8个字符以内，<br>可选字符集包括：<br>数字字符：[0, 9]，<br>小写字符：[a, z]，<br>大写字符：[A, Z]，<br>特殊字符(全英文符号)：下划线(_)，<br>前缀必须以大写或小写字母开头。</p>
-                     * @param _userNamePrefix <p>用户账号名前缀，由用户自行指定，长度限定在8个字符以内，<br>可选字符集包括：<br>数字字符：[0, 9]，<br>小写字符：[a, z]，<br>大写字符：[A, Z]，<br>特殊字符(全英文符号)：下划线(_)，<br>前缀必须以大写或小写字母开头。</p>
+                     * 设置<p>创建的云产品账号名称。</p><p>入参限制：账号名称的格式和长度限制以对应云产品为准，并需预留轮转账号名称所需的长度。</p>
+                     * @param _userNamePrefix <p>创建的云产品账号名称。</p><p>入参限制：账号名称的格式和长度限制以对应云产品为准，并需预留轮转账号名称所需的长度。</p>
                      * 
                      */
                     void SetUserNamePrefix(const std::string& _userNamePrefix);
@@ -380,6 +380,27 @@ namespace TencentCloud
                      */
                     bool EncryptTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>创建的凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建凭据；为其他账号创建凭据时，需满足相应的账号关系、角色和权限要求。</p>
+                     * @return OwnerUin <p>创建的凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建凭据；为其他账号创建凭据时，需满足相应的账号关系、角色和权限要求。</p>
+                     * 
+                     */
+                    std::string GetOwnerUin() const;
+
+                    /**
+                     * 设置<p>创建的凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建凭据；为其他账号创建凭据时，需满足相应的账号关系、角色和权限要求。</p>
+                     * @param _ownerUin <p>创建的凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建凭据；为其他账号创建凭据时，需满足相应的账号关系、角色和权限要求。</p>
+                     * 
+                     */
+                    void SetOwnerUin(const std::string& _ownerUin);
+
+                    /**
+                     * 判断参数 OwnerUin 是否已赋值
+                     * @return OwnerUin 是否已赋值
+                     * 
+                     */
+                    bool OwnerUinHasBeenSet() const;
+
                 private:
 
                     /**
@@ -389,7 +410,7 @@ namespace TencentCloud
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * <p>用户账号名前缀，由用户自行指定，长度限定在8个字符以内，<br>可选字符集包括：<br>数字字符：[0, 9]，<br>小写字符：[a, z]，<br>大写字符：[A, Z]，<br>特殊字符(全英文符号)：下划线(_)，<br>前缀必须以大写或小写字母开头。</p>
+                     * <p>创建的云产品账号名称。</p><p>入参限制：账号名称的格式和长度限制以对应云产品为准，并需预留轮转账号名称所需的长度。</p>
                      */
                     std::string m_userNamePrefix;
                     bool m_userNamePrefixHasBeenSet;
@@ -477,6 +498,12 @@ namespace TencentCloud
                      */
                     uint64_t m_encryptType;
                     bool m_encryptTypeHasBeenSet;
+
+                    /**
+                     * <p>创建的凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，在当前账号下创建凭据；为其他账号创建凭据时，需满足相应的账号关系、角色和权限要求。</p>
+                     */
+                    std::string m_ownerUin;
+                    bool m_ownerUinHasBeenSet;
 
                 };
             }

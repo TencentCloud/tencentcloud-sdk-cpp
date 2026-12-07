@@ -49,7 +49,8 @@ AlertInfo::AlertInfo() :
     m_riskInvestigationHasBeenSet(false),
     m_riskTreatmentHasBeenSet(false),
     m_logTypeHasBeenSet(false),
-    m_logSearchHasBeenSet(false)
+    m_logSearchHasBeenSet(false),
+    m_nameEnHasBeenSet(false)
 {
 }
 
@@ -369,6 +370,16 @@ CoreInternalOutcome AlertInfo::Deserialize(const rapidjson::Value &value)
         m_logSearchHasBeenSet = true;
     }
 
+    if (value.HasMember("NameEn") && !value["NameEn"].IsNull())
+    {
+        if (!value["NameEn"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AlertInfo.NameEn` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nameEn = string(value["NameEn"].GetString());
+        m_nameEnHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -609,6 +620,14 @@ void AlertInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "LogSearch";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_logSearch.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nameEnHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NameEn";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nameEn.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1076,5 +1095,21 @@ void AlertInfo::SetLogSearch(const string& _logSearch)
 bool AlertInfo::LogSearchHasBeenSet() const
 {
     return m_logSearchHasBeenSet;
+}
+
+string AlertInfo::GetNameEn() const
+{
+    return m_nameEn;
+}
+
+void AlertInfo::SetNameEn(const string& _nameEn)
+{
+    m_nameEn = _nameEn;
+    m_nameEnHasBeenSet = true;
+}
+
+bool AlertInfo::NameEnHasBeenSet() const
+{
+    return m_nameEnHasBeenSet;
 }
 

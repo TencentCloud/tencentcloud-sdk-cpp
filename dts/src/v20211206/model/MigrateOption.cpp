@@ -30,7 +30,8 @@ MigrateOption::MigrateOption() :
     m_extraAttrHasBeenSet(false),
     m_migrateWayHasBeenSet(false),
     m_rateLimitHasBeenSet(false),
-    m_skipDdlOnErrorHasBeenSet(false)
+    m_skipDdlOnErrorHasBeenSet(false),
+    m_accountListHasBeenSet(false)
 {
 }
 
@@ -177,6 +178,26 @@ CoreInternalOutcome MigrateOption::Deserialize(const rapidjson::Value &value)
         m_skipDdlOnErrorHasBeenSet = true;
     }
 
+    if (value.HasMember("AccountList") && !value["AccountList"].IsNull())
+    {
+        if (!value["AccountList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `MigrateOption.AccountList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AccountList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AccountOption item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_accountList.push_back(item);
+        }
+        m_accountListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -273,6 +294,21 @@ void MigrateOption::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_skipDdlOnError.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_accountListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_accountList.begin(); itr != m_accountList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -436,5 +472,21 @@ void MigrateOption::SetSkipDdlOnError(const SkipDdlOnError& _skipDdlOnError)
 bool MigrateOption::SkipDdlOnErrorHasBeenSet() const
 {
     return m_skipDdlOnErrorHasBeenSet;
+}
+
+vector<AccountOption> MigrateOption::GetAccountList() const
+{
+    return m_accountList;
+}
+
+void MigrateOption::SetAccountList(const vector<AccountOption>& _accountList)
+{
+    m_accountList = _accountList;
+    m_accountListHasBeenSet = true;
+}
+
+bool MigrateOption::AccountListHasBeenSet() const
+{
+    return m_accountListHasBeenSet;
 }
 

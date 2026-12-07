@@ -73,6 +73,7 @@ set(hai_public_header_model
   include/tencentcloud/hai/v20230812/model/Instance.h
   include/tencentcloud/hai/v20230812/model/InquirePriceUpdateServiceConfigsRequest.h
   include/tencentcloud/hai/v20230812/model/CreateInferServiceByTemplateResponse.h
+  include/tencentcloud/hai/v20230812/model/RenewInferServiceResponse.h
   include/tencentcloud/hai/v20230812/model/CreateMuskPromptResponse.h
   include/tencentcloud/hai/v20230812/model/ServiceMetaData.h
   include/tencentcloud/hai/v20230812/model/ResetInstancesPasswordRequest.h
@@ -98,6 +99,7 @@ set(hai_public_header_model
   include/tencentcloud/hai/v20230812/model/DescribeApplicationsRequest.h
   include/tencentcloud/hai/v20230812/model/CreateApplicationRequest.h
   include/tencentcloud/hai/v20230812/model/ContainerInfo.h
+  include/tencentcloud/hai/v20230812/model/RenewInferServiceRequest.h
   include/tencentcloud/hai/v20230812/model/UpdateServiceConfigsRequest.h
   include/tencentcloud/hai/v20230812/model/COSStorage.h
   include/tencentcloud/hai/v20230812/model/DescribeScenesRequest.h
@@ -167,6 +169,7 @@ set(hai_src
   src/v20230812/model/Instance.cpp
   src/v20230812/model/InquirePriceUpdateServiceConfigsRequest.cpp
   src/v20230812/model/CreateInferServiceByTemplateResponse.cpp
+  src/v20230812/model/RenewInferServiceResponse.cpp
   src/v20230812/model/CreateMuskPromptResponse.cpp
   src/v20230812/model/ServiceMetaData.cpp
   src/v20230812/model/ResetInstancesPasswordRequest.cpp
@@ -192,6 +195,7 @@ set(hai_src
   src/v20230812/model/DescribeApplicationsRequest.cpp
   src/v20230812/model/CreateApplicationRequest.cpp
   src/v20230812/model/ContainerInfo.cpp
+  src/v20230812/model/RenewInferServiceRequest.cpp
   src/v20230812/model/UpdateServiceConfigsRequest.cpp
   src/v20230812/model/COSStorage.cpp
   src/v20230812/model/DescribeScenesRequest.cpp

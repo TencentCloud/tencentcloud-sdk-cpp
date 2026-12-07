@@ -22,7 +22,8 @@ using namespace std;
 
 HTTPServiceExtension::HTTPServiceExtension() :
     m_headersHandlerHasBeenSet(false),
-    m_cacheHasBeenSet(false)
+    m_cacheHasBeenSet(false),
+    m_securityHasBeenSet(false)
 {
 }
 
@@ -65,6 +66,23 @@ CoreInternalOutcome HTTPServiceExtension::Deserialize(const rapidjson::Value &va
         m_cacheHasBeenSet = true;
     }
 
+    if (value.HasMember("Security") && !value["Security"].IsNull())
+    {
+        if (!value["Security"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `HTTPServiceExtension.Security` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_security.Deserialize(value["Security"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_securityHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -88,6 +106,15 @@ void HTTPServiceExtension::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_cache.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_securityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Security";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_security.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -123,5 +150,21 @@ void HTTPServiceExtension::SetCache(const HTTPServiceCacheSet& _cache)
 bool HTTPServiceExtension::CacheHasBeenSet() const
 {
     return m_cacheHasBeenSet;
+}
+
+HTTPServiceSecuritySet HTTPServiceExtension::GetSecurity() const
+{
+    return m_security;
+}
+
+void HTTPServiceExtension::SetSecurity(const HTTPServiceSecuritySet& _security)
+{
+    m_security = _security;
+    m_securityHasBeenSet = true;
+}
+
+bool HTTPServiceExtension::SecurityHasBeenSet() const
+{
+    return m_securityHasBeenSet;
 }
 

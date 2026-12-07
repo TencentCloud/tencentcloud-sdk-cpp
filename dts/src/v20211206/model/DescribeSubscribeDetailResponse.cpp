@@ -55,7 +55,14 @@ DescribeSubscribeDetailResponse::DescribeSubscribeDetailResponse() :
     m_subscribeVersionHasBeenSet(false),
     m_consumerVpcIdHasBeenSet(false),
     m_consumerSubnetIdHasBeenSet(false),
-    m_instanceClassHasBeenSet(false)
+    m_instanceClassHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false),
+    m_billedShardCountHasBeenSet(false),
+    m_nextBilledShardCountHasBeenSet(false),
+    m_nextBilledShardTimeHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_pendingPaymentExpireTimeHasBeenSet(false),
+    m_hasUnpaidOrderHasBeenSet(false)
 {
 }
 
@@ -480,6 +487,76 @@ CoreInternalOutcome DescribeSubscribeDetailResponse::Deserialize(const string &p
         m_instanceClassHasBeenSet = true;
     }
 
+    if (rsp.HasMember("SrcShardCount") && !rsp["SrcShardCount"].IsNull())
+    {
+        if (!rsp["SrcShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SrcShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_srcShardCount = rsp["SrcShardCount"].GetUint64();
+        m_srcShardCountHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("BilledShardCount") && !rsp["BilledShardCount"].IsNull())
+    {
+        if (!rsp["BilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `BilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_billedShardCount = rsp["BilledShardCount"].GetUint64();
+        m_billedShardCountHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("NextBilledShardCount") && !rsp["NextBilledShardCount"].IsNull())
+    {
+        if (!rsp["NextBilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `NextBilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextBilledShardCount = rsp["NextBilledShardCount"].GetUint64();
+        m_nextBilledShardCountHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("NextBilledShardTime") && !rsp["NextBilledShardTime"].IsNull())
+    {
+        if (!rsp["NextBilledShardTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NextBilledShardTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextBilledShardTime = string(rsp["NextBilledShardTime"].GetString());
+        m_nextBilledShardTimeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("PurchaseMode") && !rsp["PurchaseMode"].IsNull())
+    {
+        if (!rsp["PurchaseMode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PurchaseMode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_purchaseMode = string(rsp["PurchaseMode"].GetString());
+        m_purchaseModeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("PendingPaymentExpireTime") && !rsp["PendingPaymentExpireTime"].IsNull())
+    {
+        if (!rsp["PendingPaymentExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PendingPaymentExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_pendingPaymentExpireTime = string(rsp["PendingPaymentExpireTime"].GetString());
+        m_pendingPaymentExpireTimeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("HasUnpaidOrder") && !rsp["HasUnpaidOrder"].IsNull())
+    {
+        if (!rsp["HasUnpaidOrder"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `HasUnpaidOrder` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_hasUnpaidOrder = rsp["HasUnpaidOrder"].GetBool();
+        m_hasUnpaidOrderHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -787,6 +864,62 @@ string DescribeSubscribeDetailResponse::ToJsonString() const
         string key = "InstanceClass";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_instanceClass.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_srcShardCount, allocator);
+    }
+
+    if (m_billedShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_billedShardCount, allocator);
+    }
+
+    if (m_nextBilledShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextBilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_nextBilledShardCount, allocator);
+    }
+
+    if (m_nextBilledShardTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextBilledShardTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nextBilledShardTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_pendingPaymentExpireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PendingPaymentExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_pendingPaymentExpireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hasUnpaidOrderHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HasUnpaidOrder";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_hasUnpaidOrder, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -1119,6 +1252,76 @@ string DescribeSubscribeDetailResponse::GetInstanceClass() const
 bool DescribeSubscribeDetailResponse::InstanceClassHasBeenSet() const
 {
     return m_instanceClassHasBeenSet;
+}
+
+uint64_t DescribeSubscribeDetailResponse::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+bool DescribeSubscribeDetailResponse::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
+}
+
+uint64_t DescribeSubscribeDetailResponse::GetBilledShardCount() const
+{
+    return m_billedShardCount;
+}
+
+bool DescribeSubscribeDetailResponse::BilledShardCountHasBeenSet() const
+{
+    return m_billedShardCountHasBeenSet;
+}
+
+uint64_t DescribeSubscribeDetailResponse::GetNextBilledShardCount() const
+{
+    return m_nextBilledShardCount;
+}
+
+bool DescribeSubscribeDetailResponse::NextBilledShardCountHasBeenSet() const
+{
+    return m_nextBilledShardCountHasBeenSet;
+}
+
+string DescribeSubscribeDetailResponse::GetNextBilledShardTime() const
+{
+    return m_nextBilledShardTime;
+}
+
+bool DescribeSubscribeDetailResponse::NextBilledShardTimeHasBeenSet() const
+{
+    return m_nextBilledShardTimeHasBeenSet;
+}
+
+string DescribeSubscribeDetailResponse::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+bool DescribeSubscribeDetailResponse::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+string DescribeSubscribeDetailResponse::GetPendingPaymentExpireTime() const
+{
+    return m_pendingPaymentExpireTime;
+}
+
+bool DescribeSubscribeDetailResponse::PendingPaymentExpireTimeHasBeenSet() const
+{
+    return m_pendingPaymentExpireTimeHasBeenSet;
+}
+
+bool DescribeSubscribeDetailResponse::GetHasUnpaidOrder() const
+{
+    return m_hasUnpaidOrder;
+}
+
+bool DescribeSubscribeDetailResponse::HasUnpaidOrderHasBeenSet() const
+{
+    return m_hasUnpaidOrderHasBeenSet;
 }
 
 

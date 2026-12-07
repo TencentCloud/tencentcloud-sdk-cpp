@@ -341,6 +341,27 @@ namespace TencentCloud
                      */
                     bool EnableDefaultHasBeenSet() const;
 
+                    /**
+                     * 获取<p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+                     * @return SupportParams <p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+                     * 
+                     */
+                    uint64_t GetSupportParams() const;
+
+                    /**
+                     * 设置<p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+                     * @param _supportParams <p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+                     * 
+                     */
+                    void SetSupportParams(const uint64_t& _supportParams);
+
+                    /**
+                     * 判断参数 SupportParams 是否已赋值
+                     * @return SupportParams 是否已赋值
+                     * 
+                     */
+                    bool SupportParamsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -426,6 +447,12 @@ namespace TencentCloud
                      */
                     uint64_t m_enableDefault;
                     bool m_enableDefaultHasBeenSet;
+
+                    /**
+                     * <p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+                     */
+                    uint64_t m_supportParams;
+                    bool m_supportParamsHasBeenSet;
 
                 };
             }

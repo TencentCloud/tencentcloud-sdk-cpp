@@ -243,6 +243,27 @@ namespace TencentCloud
                      */
                     bool IncDifferenceHasBeenSet() const;
 
+                    /**
+                     * 获取<p>增量阶段同步中表的信息</p>
+                     * @return InFlight <p>增量阶段同步中表的信息</p>
+                     * 
+                     */
+                    CompareTableInfo GetInFlight() const;
+
+                    /**
+                     * 设置<p>增量阶段同步中表的信息</p>
+                     * @param _inFlight <p>增量阶段同步中表的信息</p>
+                     * 
+                     */
+                    void SetInFlight(const CompareTableInfo& _inFlight);
+
+                    /**
+                     * 判断参数 InFlight 是否已赋值
+                     * @return InFlight 是否已赋值
+                     * 
+                     */
+                    bool InFlightHasBeenSet() const;
+
                 private:
 
                     /**
@@ -298,6 +319,12 @@ namespace TencentCloud
                      */
                     CompareTableInfo m_incDifference;
                     bool m_incDifferenceHasBeenSet;
+
+                    /**
+                     * <p>增量阶段同步中表的信息</p>
+                     */
+                    CompareTableInfo m_inFlight;
+                    bool m_inFlightHasBeenSet;
 
                 };
             }

@@ -34,7 +34,12 @@ KeyInfo::KeyInfo() :
     m_statusHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_userGroupIdHasBeenSet(false),
-    m_userGroupNameHasBeenSet(false)
+    m_userGroupNameHasBeenSet(false),
+    m_credentialsHasBeenSet(false),
+    m_isExternalHasBeenSet(false),
+    m_lastRotationTimeHasBeenSet(false),
+    m_lastRotationResultHasBeenSet(false),
+    m_nextRotationTimeHasBeenSet(false)
 {
 }
 
@@ -210,6 +215,66 @@ CoreInternalOutcome KeyInfo::Deserialize(const rapidjson::Value &value)
         m_userGroupNameHasBeenSet = true;
     }
 
+    if (value.HasMember("Credentials") && !value["Credentials"].IsNull())
+    {
+        if (!value["Credentials"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `KeyInfo.Credentials` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["Credentials"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            Credential item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_credentials.push_back(item);
+        }
+        m_credentialsHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsExternal") && !value["IsExternal"].IsNull())
+    {
+        if (!value["IsExternal"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `KeyInfo.IsExternal` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isExternal = value["IsExternal"].GetBool();
+        m_isExternalHasBeenSet = true;
+    }
+
+    if (value.HasMember("LastRotationTime") && !value["LastRotationTime"].IsNull())
+    {
+        if (!value["LastRotationTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `KeyInfo.LastRotationTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_lastRotationTime = string(value["LastRotationTime"].GetString());
+        m_lastRotationTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("LastRotationResult") && !value["LastRotationResult"].IsNull())
+    {
+        if (!value["LastRotationResult"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `KeyInfo.LastRotationResult` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_lastRotationResult = string(value["LastRotationResult"].GetString());
+        m_lastRotationResultHasBeenSet = true;
+    }
+
+    if (value.HasMember("NextRotationTime") && !value["NextRotationTime"].IsNull())
+    {
+        if (!value["NextRotationTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `KeyInfo.NextRotationTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextRotationTime = string(value["NextRotationTime"].GetString());
+        m_nextRotationTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -342,6 +407,53 @@ void KeyInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allocat
         string key = "UserGroupName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_userGroupName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_credentialsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Credentials";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_credentials.begin(); itr != m_credentials.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_isExternalHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsExternal";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isExternal, allocator);
+    }
+
+    if (m_lastRotationTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LastRotationTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_lastRotationTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_lastRotationResultHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LastRotationResult";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_lastRotationResult.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nextRotationTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextRotationTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nextRotationTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -569,5 +681,85 @@ void KeyInfo::SetUserGroupName(const string& _userGroupName)
 bool KeyInfo::UserGroupNameHasBeenSet() const
 {
     return m_userGroupNameHasBeenSet;
+}
+
+vector<Credential> KeyInfo::GetCredentials() const
+{
+    return m_credentials;
+}
+
+void KeyInfo::SetCredentials(const vector<Credential>& _credentials)
+{
+    m_credentials = _credentials;
+    m_credentialsHasBeenSet = true;
+}
+
+bool KeyInfo::CredentialsHasBeenSet() const
+{
+    return m_credentialsHasBeenSet;
+}
+
+bool KeyInfo::GetIsExternal() const
+{
+    return m_isExternal;
+}
+
+void KeyInfo::SetIsExternal(const bool& _isExternal)
+{
+    m_isExternal = _isExternal;
+    m_isExternalHasBeenSet = true;
+}
+
+bool KeyInfo::IsExternalHasBeenSet() const
+{
+    return m_isExternalHasBeenSet;
+}
+
+string KeyInfo::GetLastRotationTime() const
+{
+    return m_lastRotationTime;
+}
+
+void KeyInfo::SetLastRotationTime(const string& _lastRotationTime)
+{
+    m_lastRotationTime = _lastRotationTime;
+    m_lastRotationTimeHasBeenSet = true;
+}
+
+bool KeyInfo::LastRotationTimeHasBeenSet() const
+{
+    return m_lastRotationTimeHasBeenSet;
+}
+
+string KeyInfo::GetLastRotationResult() const
+{
+    return m_lastRotationResult;
+}
+
+void KeyInfo::SetLastRotationResult(const string& _lastRotationResult)
+{
+    m_lastRotationResult = _lastRotationResult;
+    m_lastRotationResultHasBeenSet = true;
+}
+
+bool KeyInfo::LastRotationResultHasBeenSet() const
+{
+    return m_lastRotationResultHasBeenSet;
+}
+
+string KeyInfo::GetNextRotationTime() const
+{
+    return m_nextRotationTime;
+}
+
+void KeyInfo::SetNextRotationTime(const string& _nextRotationTime)
+{
+    m_nextRotationTime = _nextRotationTime;
+    m_nextRotationTimeHasBeenSet = true;
+}
+
+bool KeyInfo::NextRotationTimeHasBeenSet() const
+{
+    return m_nextRotationTimeHasBeenSet;
 }
 

@@ -43,7 +43,14 @@ SubscribeInfo::SubscribeInfo() :
     m_tagsHasBeenSet(false),
     m_errorsHasBeenSet(false),
     m_instanceClassHasBeenSet(false),
-    m_consumerRoutePhaseHasBeenSet(false)
+    m_consumerRoutePhaseHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false),
+    m_billedShardCountHasBeenSet(false),
+    m_nextBilledShardCountHasBeenSet(false),
+    m_nextBilledShardTimeHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_pendingPaymentExpireTimeHasBeenSet(false),
+    m_hasUnpaidOrderHasBeenSet(false)
 {
 }
 
@@ -312,6 +319,76 @@ CoreInternalOutcome SubscribeInfo::Deserialize(const rapidjson::Value &value)
         m_consumerRoutePhaseHasBeenSet = true;
     }
 
+    if (value.HasMember("SrcShardCount") && !value["SrcShardCount"].IsNull())
+    {
+        if (!value["SrcShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.SrcShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_srcShardCount = value["SrcShardCount"].GetUint64();
+        m_srcShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("BilledShardCount") && !value["BilledShardCount"].IsNull())
+    {
+        if (!value["BilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.BilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_billedShardCount = value["BilledShardCount"].GetUint64();
+        m_billedShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("NextBilledShardCount") && !value["NextBilledShardCount"].IsNull())
+    {
+        if (!value["NextBilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.NextBilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextBilledShardCount = value["NextBilledShardCount"].GetUint64();
+        m_nextBilledShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("NextBilledShardTime") && !value["NextBilledShardTime"].IsNull())
+    {
+        if (!value["NextBilledShardTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.NextBilledShardTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextBilledShardTime = string(value["NextBilledShardTime"].GetString());
+        m_nextBilledShardTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("PurchaseMode") && !value["PurchaseMode"].IsNull())
+    {
+        if (!value["PurchaseMode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.PurchaseMode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_purchaseMode = string(value["PurchaseMode"].GetString());
+        m_purchaseModeHasBeenSet = true;
+    }
+
+    if (value.HasMember("PendingPaymentExpireTime") && !value["PendingPaymentExpireTime"].IsNull())
+    {
+        if (!value["PendingPaymentExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.PendingPaymentExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_pendingPaymentExpireTime = string(value["PendingPaymentExpireTime"].GetString());
+        m_pendingPaymentExpireTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("HasUnpaidOrder") && !value["HasUnpaidOrder"].IsNull())
+    {
+        if (!value["HasUnpaidOrder"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SubscribeInfo.HasUnpaidOrder` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_hasUnpaidOrder = value["HasUnpaidOrder"].GetBool();
+        m_hasUnpaidOrderHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -522,6 +599,62 @@ void SubscribeInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "ConsumerRoutePhase";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_consumerRoutePhase.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_srcShardCount, allocator);
+    }
+
+    if (m_billedShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_billedShardCount, allocator);
+    }
+
+    if (m_nextBilledShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextBilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_nextBilledShardCount, allocator);
+    }
+
+    if (m_nextBilledShardTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextBilledShardTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nextBilledShardTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_pendingPaymentExpireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PendingPaymentExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_pendingPaymentExpireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hasUnpaidOrderHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HasUnpaidOrder";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_hasUnpaidOrder, allocator);
     }
 
 }
@@ -893,5 +1026,117 @@ void SubscribeInfo::SetConsumerRoutePhase(const string& _consumerRoutePhase)
 bool SubscribeInfo::ConsumerRoutePhaseHasBeenSet() const
 {
     return m_consumerRoutePhaseHasBeenSet;
+}
+
+uint64_t SubscribeInfo::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+void SubscribeInfo::SetSrcShardCount(const uint64_t& _srcShardCount)
+{
+    m_srcShardCount = _srcShardCount;
+    m_srcShardCountHasBeenSet = true;
+}
+
+bool SubscribeInfo::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
+}
+
+uint64_t SubscribeInfo::GetBilledShardCount() const
+{
+    return m_billedShardCount;
+}
+
+void SubscribeInfo::SetBilledShardCount(const uint64_t& _billedShardCount)
+{
+    m_billedShardCount = _billedShardCount;
+    m_billedShardCountHasBeenSet = true;
+}
+
+bool SubscribeInfo::BilledShardCountHasBeenSet() const
+{
+    return m_billedShardCountHasBeenSet;
+}
+
+uint64_t SubscribeInfo::GetNextBilledShardCount() const
+{
+    return m_nextBilledShardCount;
+}
+
+void SubscribeInfo::SetNextBilledShardCount(const uint64_t& _nextBilledShardCount)
+{
+    m_nextBilledShardCount = _nextBilledShardCount;
+    m_nextBilledShardCountHasBeenSet = true;
+}
+
+bool SubscribeInfo::NextBilledShardCountHasBeenSet() const
+{
+    return m_nextBilledShardCountHasBeenSet;
+}
+
+string SubscribeInfo::GetNextBilledShardTime() const
+{
+    return m_nextBilledShardTime;
+}
+
+void SubscribeInfo::SetNextBilledShardTime(const string& _nextBilledShardTime)
+{
+    m_nextBilledShardTime = _nextBilledShardTime;
+    m_nextBilledShardTimeHasBeenSet = true;
+}
+
+bool SubscribeInfo::NextBilledShardTimeHasBeenSet() const
+{
+    return m_nextBilledShardTimeHasBeenSet;
+}
+
+string SubscribeInfo::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+void SubscribeInfo::SetPurchaseMode(const string& _purchaseMode)
+{
+    m_purchaseMode = _purchaseMode;
+    m_purchaseModeHasBeenSet = true;
+}
+
+bool SubscribeInfo::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+string SubscribeInfo::GetPendingPaymentExpireTime() const
+{
+    return m_pendingPaymentExpireTime;
+}
+
+void SubscribeInfo::SetPendingPaymentExpireTime(const string& _pendingPaymentExpireTime)
+{
+    m_pendingPaymentExpireTime = _pendingPaymentExpireTime;
+    m_pendingPaymentExpireTimeHasBeenSet = true;
+}
+
+bool SubscribeInfo::PendingPaymentExpireTimeHasBeenSet() const
+{
+    return m_pendingPaymentExpireTimeHasBeenSet;
+}
+
+bool SubscribeInfo::GetHasUnpaidOrder() const
+{
+    return m_hasUnpaidOrder;
+}
+
+void SubscribeInfo::SetHasUnpaidOrder(const bool& _hasUnpaidOrder)
+{
+    m_hasUnpaidOrder = _hasUnpaidOrder;
+    m_hasUnpaidOrderHasBeenSet = true;
+}
+
+bool SubscribeInfo::HasUnpaidOrderHasBeenSet() const
+{
+    return m_hasUnpaidOrderHasBeenSet;
 }
 

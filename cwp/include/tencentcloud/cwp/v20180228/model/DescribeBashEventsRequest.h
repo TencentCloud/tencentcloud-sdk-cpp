@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回数量，默认为10，最大值为100。
-                     * @return Limit 返回数量，默认为10，最大值为100。
+                     * 获取<p>返回数量，默认为10，最大值为100。</p>
+                     * @return Limit <p>返回数量，默认为10，最大值为100。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置返回数量，默认为10，最大值为100。
-                     * @param _limit 返回数量，默认为10，最大值为100。
+                     * 设置<p>返回数量，默认为10，最大值为100。</p>
+                     * @param _limit <p>返回数量，默认为10，最大值为100。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -65,51 +65,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取过滤条件。
-<li>HostName - String - 是否必填：否 - 主机名</li>
-<li>Hostip - String - 是否必填：否 - 主机内网IP</li>
-<li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li>
-<li>RuleName - String - 是否必填：否 - 策略名称</li>
-<li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li>
-<li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li>
-<li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li>
-<li>StartTime - String - 是否必填：否 - 开始时间</li>
-<li>EndTime - String - 是否必填：否 - 结束时间</li>
-                     * @return Filters 过滤条件。
-<li>HostName - String - 是否必填：否 - 主机名</li>
-<li>Hostip - String - 是否必填：否 - 主机内网IP</li>
-<li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li>
-<li>RuleName - String - 是否必填：否 - 策略名称</li>
-<li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li>
-<li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li>
-<li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li>
-<li>StartTime - String - 是否必填：否 - 开始时间</li>
-<li>EndTime - String - 是否必填：否 - 结束时间</li>
+                     * 获取<p>过滤条件。</p><li>HostName - String - 是否必填：否 - 主机名</li><li>Hostip - String - 是否必填：否 - 主机内网IP</li><li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li><li>RuleName - String - 是否必填：否 - 策略名称</li><li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li><li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li><li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li><li>StartTime - String - 是否必填：否 - 开始时间</li><li>EndTime - String - 是否必填：否 - 结束时间</li>
+                     * @return Filters <p>过滤条件。</p><li>HostName - String - 是否必填：否 - 主机名</li><li>Hostip - String - 是否必填：否 - 主机内网IP</li><li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li><li>RuleName - String - 是否必填：否 - 策略名称</li><li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li><li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li><li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li><li>StartTime - String - 是否必填：否 - 开始时间</li><li>EndTime - String - 是否必填：否 - 结束时间</li>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置过滤条件。
-<li>HostName - String - 是否必填：否 - 主机名</li>
-<li>Hostip - String - 是否必填：否 - 主机内网IP</li>
-<li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li>
-<li>RuleName - String - 是否必填：否 - 策略名称</li>
-<li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li>
-<li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li>
-<li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li>
-<li>StartTime - String - 是否必填：否 - 开始时间</li>
-<li>EndTime - String - 是否必填：否 - 结束时间</li>
-                     * @param _filters 过滤条件。
-<li>HostName - String - 是否必填：否 - 主机名</li>
-<li>Hostip - String - 是否必填：否 - 主机内网IP</li>
-<li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li>
-<li>RuleName - String - 是否必填：否 - 策略名称</li>
-<li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li>
-<li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li>
-<li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li>
-<li>StartTime - String - 是否必填：否 - 开始时间</li>
-<li>EndTime - String - 是否必填：否 - 结束时间</li>
+                     * 设置<p>过滤条件。</p><li>HostName - String - 是否必填：否 - 主机名</li><li>Hostip - String - 是否必填：否 - 主机内网IP</li><li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li><li>RuleName - String - 是否必填：否 - 策略名称</li><li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li><li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li><li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li><li>StartTime - String - 是否必填：否 - 开始时间</li><li>EndTime - String - 是否必填：否 - 结束时间</li>
+                     * @param _filters <p>过滤条件。</p><li>HostName - String - 是否必填：否 - 主机名</li><li>Hostip - String - 是否必填：否 - 主机内网IP</li><li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li><li>RuleName - String - 是否必填：否 - 策略名称</li><li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li><li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li><li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li><li>StartTime - String - 是否必填：否 - 开始时间</li><li>EndTime - String - 是否必填：否 - 结束时间</li>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -122,15 +86,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取偏移量，默认为0。
-                     * @return Offset 偏移量，默认为0。
+                     * 获取<p>偏移量，默认为0。</p>
+                     * @return Offset <p>偏移量，默认为0。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置偏移量，默认为0。
-                     * @param _offset 偏移量，默认为0。
+                     * 设置<p>偏移量，默认为0。</p>
+                     * @param _offset <p>偏移量，默认为0。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -143,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取排序方式：根据请求次数排序：asc-升序/desc-降序
-                     * @return Order 排序方式：根据请求次数排序：asc-升序/desc-降序
+                     * 获取<p>排序方式：根据请求次数排序：asc-升序/desc-降序</p>
+                     * @return Order <p>排序方式：根据请求次数排序：asc-升序/desc-降序</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置排序方式：根据请求次数排序：asc-升序/desc-降序
-                     * @param _order 排序方式：根据请求次数排序：asc-升序/desc-降序
+                     * 设置<p>排序方式：根据请求次数排序：asc-升序/desc-降序</p>
+                     * @param _order <p>排序方式：根据请求次数排序：asc-升序/desc-降序</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -164,15 +128,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取排序字段：CreateTime-发生时间。ModifyTime-处理时间
-                     * @return By 排序字段：CreateTime-发生时间。ModifyTime-处理时间
+                     * 获取<p>排序字段：CreateTime-发生时间。ModifyTime-处理时间</p>
+                     * @return By <p>排序字段：CreateTime-发生时间。ModifyTime-处理时间</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置排序字段：CreateTime-发生时间。ModifyTime-处理时间
-                     * @param _by 排序字段：CreateTime-发生时间。ModifyTime-处理时间
+                     * 设置<p>排序字段：CreateTime-发生时间。ModifyTime-处理时间</p>
+                     * @param _by <p>排序字段：CreateTime-发生时间。ModifyTime-处理时间</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -187,40 +151,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回数量，默认为10，最大值为100。
+                     * <p>返回数量，默认为10，最大值为100。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 过滤条件。
-<li>HostName - String - 是否必填：否 - 主机名</li>
-<li>Hostip - String - 是否必填：否 - 主机内网IP</li>
-<li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li>
-<li>RuleName - String - 是否必填：否 - 策略名称</li>
-<li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li>
-<li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li>
-<li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li>
-<li>StartTime - String - 是否必填：否 - 开始时间</li>
-<li>EndTime - String - 是否必填：否 - 结束时间</li>
+                     * <p>过滤条件。</p><li>HostName - String - 是否必填：否 - 主机名</li><li>Hostip - String - 是否必填：否 - 主机内网IP</li><li>RuleCategory - Int - 是否必填：否 - 策略类型,全部或者单选(0:系统 1:用户)</li><li>RuleName - String - 是否必填：否 - 策略名称</li><li>RuleLevel - Int - 是否必填：否 - 威胁等级,可以多选</li><li>Status - Int - 是否必填：否 - 处理状态,可多选(0:待处理 1:已处理 2:已加白  3:已忽略 4:已删除 5:已拦截)</li><li>DetectBy - Int - 是否必填：否 - 数据来源,可多选(0:bash日志 1:实时监控)</li><li>StartTime - String - 是否必填：否 - 开始时间</li><li>EndTime - String - 是否必填：否 - 结束时间</li>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 偏移量，默认为0。
+                     * <p>偏移量，默认为0。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 排序方式：根据请求次数排序：asc-升序/desc-降序
+                     * <p>排序方式：根据请求次数排序：asc-升序/desc-降序</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * 排序字段：CreateTime-发生时间。ModifyTime-处理时间
+                     * <p>排序字段：CreateTime-发生时间。ModifyTime-处理时间</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;

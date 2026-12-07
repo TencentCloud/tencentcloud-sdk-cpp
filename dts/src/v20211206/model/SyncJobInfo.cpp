@@ -56,7 +56,18 @@ SyncJobInfo::SyncJobInfo() :
     m_offlineTimeHasBeenSet(false),
     m_optObjStatusHasBeenSet(false),
     m_autoRetryTimeRangeMinutesHasBeenSet(false),
-    m_dumperResumeCtrlHasBeenSet(false)
+    m_dumperResumeCtrlHasBeenSet(false),
+    m_syncTopologyHasBeenSet(false),
+    m_groupIdHasBeenSet(false),
+    m_groupMembersHasBeenSet(false),
+    m_groupMemberTypeHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false),
+    m_billedShardCountHasBeenSet(false),
+    m_nextBilledShardCountHasBeenSet(false),
+    m_nextBilledShardTimeHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_pendingPaymentExpireTimeHasBeenSet(false),
+    m_hasUnpaidOrderHasBeenSet(false)
 {
 }
 
@@ -490,6 +501,126 @@ CoreInternalOutcome SyncJobInfo::Deserialize(const rapidjson::Value &value)
         m_dumperResumeCtrlHasBeenSet = true;
     }
 
+    if (value.HasMember("SyncTopology") && !value["SyncTopology"].IsNull())
+    {
+        if (!value["SyncTopology"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.SyncTopology` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_syncTopology = string(value["SyncTopology"].GetString());
+        m_syncTopologyHasBeenSet = true;
+    }
+
+    if (value.HasMember("GroupId") && !value["GroupId"].IsNull())
+    {
+        if (!value["GroupId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.GroupId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_groupId = string(value["GroupId"].GetString());
+        m_groupIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("GroupMembers") && !value["GroupMembers"].IsNull())
+    {
+        if (!value["GroupMembers"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.GroupMembers` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["GroupMembers"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            auto item = std::make_shared<SyncJobInfo>();
+            CoreInternalOutcome outcome = item->Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_groupMembers.push_back(item);
+        }
+        m_groupMembersHasBeenSet = true;
+    }
+
+    if (value.HasMember("GroupMemberType") && !value["GroupMemberType"].IsNull())
+    {
+        if (!value["GroupMemberType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.GroupMemberType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_groupMemberType = string(value["GroupMemberType"].GetString());
+        m_groupMemberTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SrcShardCount") && !value["SrcShardCount"].IsNull())
+    {
+        if (!value["SrcShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.SrcShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_srcShardCount = value["SrcShardCount"].GetUint64();
+        m_srcShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("BilledShardCount") && !value["BilledShardCount"].IsNull())
+    {
+        if (!value["BilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.BilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_billedShardCount = value["BilledShardCount"].GetUint64();
+        m_billedShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("NextBilledShardCount") && !value["NextBilledShardCount"].IsNull())
+    {
+        if (!value["NextBilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.NextBilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextBilledShardCount = value["NextBilledShardCount"].GetUint64();
+        m_nextBilledShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("NextBilledShardTime") && !value["NextBilledShardTime"].IsNull())
+    {
+        if (!value["NextBilledShardTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.NextBilledShardTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextBilledShardTime = string(value["NextBilledShardTime"].GetString());
+        m_nextBilledShardTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("PurchaseMode") && !value["PurchaseMode"].IsNull())
+    {
+        if (!value["PurchaseMode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.PurchaseMode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_purchaseMode = string(value["PurchaseMode"].GetString());
+        m_purchaseModeHasBeenSet = true;
+    }
+
+    if (value.HasMember("PendingPaymentExpireTime") && !value["PendingPaymentExpireTime"].IsNull())
+    {
+        if (!value["PendingPaymentExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.PendingPaymentExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_pendingPaymentExpireTime = string(value["PendingPaymentExpireTime"].GetString());
+        m_pendingPaymentExpireTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("HasUnpaidOrder") && !value["HasUnpaidOrder"].IsNull())
+    {
+        if (!value["HasUnpaidOrder"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncJobInfo.HasUnpaidOrder` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_hasUnpaidOrder = value["HasUnpaidOrder"].GetBool();
+        m_hasUnpaidOrderHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -807,6 +938,104 @@ void SyncJobInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "DumperResumeCtrl";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_dumperResumeCtrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_syncTopologyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SyncTopology";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_syncTopology.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_groupIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GroupId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_groupId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_groupMembersHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GroupMembers";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_groupMembers.begin(); itr != m_groupMembers.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            if (*itr)
+            {
+                (*itr)->ToJsonObject(value[key.c_str()][i], allocator);
+            }
+        }
+    }
+
+    if (m_groupMemberTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GroupMemberType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_groupMemberType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_srcShardCount, allocator);
+    }
+
+    if (m_billedShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_billedShardCount, allocator);
+    }
+
+    if (m_nextBilledShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextBilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_nextBilledShardCount, allocator);
+    }
+
+    if (m_nextBilledShardTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextBilledShardTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nextBilledShardTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_pendingPaymentExpireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PendingPaymentExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_pendingPaymentExpireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hasUnpaidOrderHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HasUnpaidOrder";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_hasUnpaidOrder, allocator);
     }
 
 }
@@ -1386,5 +1615,181 @@ void SyncJobInfo::SetDumperResumeCtrl(const string& _dumperResumeCtrl)
 bool SyncJobInfo::DumperResumeCtrlHasBeenSet() const
 {
     return m_dumperResumeCtrlHasBeenSet;
+}
+
+string SyncJobInfo::GetSyncTopology() const
+{
+    return m_syncTopology;
+}
+
+void SyncJobInfo::SetSyncTopology(const string& _syncTopology)
+{
+    m_syncTopology = _syncTopology;
+    m_syncTopologyHasBeenSet = true;
+}
+
+bool SyncJobInfo::SyncTopologyHasBeenSet() const
+{
+    return m_syncTopologyHasBeenSet;
+}
+
+string SyncJobInfo::GetGroupId() const
+{
+    return m_groupId;
+}
+
+void SyncJobInfo::SetGroupId(const string& _groupId)
+{
+    m_groupId = _groupId;
+    m_groupIdHasBeenSet = true;
+}
+
+bool SyncJobInfo::GroupIdHasBeenSet() const
+{
+    return m_groupIdHasBeenSet;
+}
+
+vector<shared_ptr<SyncJobInfo>> SyncJobInfo::GetGroupMembers() const
+{
+    return m_groupMembers;
+}
+
+void SyncJobInfo::SetGroupMembers(const vector<shared_ptr<SyncJobInfo>>& _groupMembers)
+{
+    m_groupMembers = _groupMembers;
+    m_groupMembersHasBeenSet = true;
+}
+
+bool SyncJobInfo::GroupMembersHasBeenSet() const
+{
+    return m_groupMembersHasBeenSet;
+}
+
+string SyncJobInfo::GetGroupMemberType() const
+{
+    return m_groupMemberType;
+}
+
+void SyncJobInfo::SetGroupMemberType(const string& _groupMemberType)
+{
+    m_groupMemberType = _groupMemberType;
+    m_groupMemberTypeHasBeenSet = true;
+}
+
+bool SyncJobInfo::GroupMemberTypeHasBeenSet() const
+{
+    return m_groupMemberTypeHasBeenSet;
+}
+
+uint64_t SyncJobInfo::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+void SyncJobInfo::SetSrcShardCount(const uint64_t& _srcShardCount)
+{
+    m_srcShardCount = _srcShardCount;
+    m_srcShardCountHasBeenSet = true;
+}
+
+bool SyncJobInfo::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
+}
+
+uint64_t SyncJobInfo::GetBilledShardCount() const
+{
+    return m_billedShardCount;
+}
+
+void SyncJobInfo::SetBilledShardCount(const uint64_t& _billedShardCount)
+{
+    m_billedShardCount = _billedShardCount;
+    m_billedShardCountHasBeenSet = true;
+}
+
+bool SyncJobInfo::BilledShardCountHasBeenSet() const
+{
+    return m_billedShardCountHasBeenSet;
+}
+
+uint64_t SyncJobInfo::GetNextBilledShardCount() const
+{
+    return m_nextBilledShardCount;
+}
+
+void SyncJobInfo::SetNextBilledShardCount(const uint64_t& _nextBilledShardCount)
+{
+    m_nextBilledShardCount = _nextBilledShardCount;
+    m_nextBilledShardCountHasBeenSet = true;
+}
+
+bool SyncJobInfo::NextBilledShardCountHasBeenSet() const
+{
+    return m_nextBilledShardCountHasBeenSet;
+}
+
+string SyncJobInfo::GetNextBilledShardTime() const
+{
+    return m_nextBilledShardTime;
+}
+
+void SyncJobInfo::SetNextBilledShardTime(const string& _nextBilledShardTime)
+{
+    m_nextBilledShardTime = _nextBilledShardTime;
+    m_nextBilledShardTimeHasBeenSet = true;
+}
+
+bool SyncJobInfo::NextBilledShardTimeHasBeenSet() const
+{
+    return m_nextBilledShardTimeHasBeenSet;
+}
+
+string SyncJobInfo::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+void SyncJobInfo::SetPurchaseMode(const string& _purchaseMode)
+{
+    m_purchaseMode = _purchaseMode;
+    m_purchaseModeHasBeenSet = true;
+}
+
+bool SyncJobInfo::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+string SyncJobInfo::GetPendingPaymentExpireTime() const
+{
+    return m_pendingPaymentExpireTime;
+}
+
+void SyncJobInfo::SetPendingPaymentExpireTime(const string& _pendingPaymentExpireTime)
+{
+    m_pendingPaymentExpireTime = _pendingPaymentExpireTime;
+    m_pendingPaymentExpireTimeHasBeenSet = true;
+}
+
+bool SyncJobInfo::PendingPaymentExpireTimeHasBeenSet() const
+{
+    return m_pendingPaymentExpireTimeHasBeenSet;
+}
+
+bool SyncJobInfo::GetHasUnpaidOrder() const
+{
+    return m_hasUnpaidOrder;
+}
+
+void SyncJobInfo::SetHasUnpaidOrder(const bool& _hasUnpaidOrder)
+{
+    m_hasUnpaidOrder = _hasUnpaidOrder;
+    m_hasUnpaidOrderHasBeenSet = true;
+}
+
+bool SyncJobInfo::HasUnpaidOrderHasBeenSet() const
+{
+    return m_hasUnpaidOrderHasBeenSet;
 }
 

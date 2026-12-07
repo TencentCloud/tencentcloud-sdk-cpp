@@ -25,6 +25,8 @@ using namespace std;
 
 DescribeCompareDiffItemsResponse::DescribeCompareDiffItemsResponse() :
     m_totalCountHasBeenSet(false),
+    m_fullCountHasBeenSet(false),
+    m_downloadUrlHasBeenSet(false),
     m_itemsHasBeenSet(false)
 {
 }
@@ -73,6 +75,26 @@ CoreInternalOutcome DescribeCompareDiffItemsResponse::Deserialize(const string &
         m_totalCountHasBeenSet = true;
     }
 
+    if (rsp.HasMember("FullCount") && !rsp["FullCount"].IsNull())
+    {
+        if (!rsp["FullCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `FullCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_fullCount = rsp["FullCount"].GetInt64();
+        m_fullCountHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("DownloadUrl") && !rsp["DownloadUrl"].IsNull())
+    {
+        if (!rsp["DownloadUrl"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `DownloadUrl` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_downloadUrl = string(rsp["DownloadUrl"].GetString());
+        m_downloadUrlHasBeenSet = true;
+    }
+
     if (rsp.HasMember("Items") && !rsp["Items"].IsNull())
     {
         if (!rsp["Items"].IsArray())
@@ -111,6 +133,22 @@ string DescribeCompareDiffItemsResponse::ToJsonString() const
         value.AddMember(iKey, m_totalCount, allocator);
     }
 
+    if (m_fullCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FullCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_fullCount, allocator);
+    }
+
+    if (m_downloadUrlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DownloadUrl";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_downloadUrl.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_itemsHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -146,6 +184,26 @@ int64_t DescribeCompareDiffItemsResponse::GetTotalCount() const
 bool DescribeCompareDiffItemsResponse::TotalCountHasBeenSet() const
 {
     return m_totalCountHasBeenSet;
+}
+
+int64_t DescribeCompareDiffItemsResponse::GetFullCount() const
+{
+    return m_fullCount;
+}
+
+bool DescribeCompareDiffItemsResponse::FullCountHasBeenSet() const
+{
+    return m_fullCountHasBeenSet;
+}
+
+string DescribeCompareDiffItemsResponse::GetDownloadUrl() const
+{
+    return m_downloadUrl;
+}
+
+bool DescribeCompareDiffItemsResponse::DownloadUrlHasBeenSet() const
+{
+    return m_downloadUrlHasBeenSet;
 }
 
 vector<DiffChunkItem> DescribeCompareDiffItemsResponse::GetItems() const

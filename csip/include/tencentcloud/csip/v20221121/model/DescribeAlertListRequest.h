@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取标签搜索筛选
-                     * @return Filter 标签搜索筛选
+                     * 获取<p>标签搜索筛选</p>
+                     * @return Filter <p>标签搜索筛选</p>
                      * 
                      */
                     Filter GetFilter() const;
 
                     /**
-                     * 设置标签搜索筛选
-                     * @param _filter 标签搜索筛选
+                     * 设置<p>标签搜索筛选</p>
+                     * @param _filter <p>标签搜索筛选</p>
                      * 
                      */
                     void SetFilter(const Filter& _filter);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool FilterHasBeenSet() const;
 
                     /**
-                     * 获取集团账号的成员id
-                     * @return MemberId 集团账号的成员id
+                     * 获取<p>集团账号的成员id</p>
+                     * @return MemberId <p>集团账号的成员id</p>
                      * 
                      */
                     std::vector<std::string> GetMemberId() const;
 
                     /**
-                     * 设置集团账号的成员id
-                     * @param _memberId 集团账号的成员id
+                     * 设置<p>集团账号的成员id</p>
+                     * @param _memberId <p>集团账号的成员id</p>
                      * 
                      */
                     void SetMemberId(const std::vector<std::string>& _memberId);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OperatedMemberIdHasBeenSet() const;
 
                     /**
-                     * 获取0:默认全部 1:资产ID 2:域名
-                     * @return AssetType 0:默认全部 1:资产ID 2:域名
+                     * 获取<p>0:默认全部 1:资产ID 2:域名</p>
+                     * @return AssetType <p>0:默认全部 1:资产ID 2:域名</p>
                      * 
                      */
                     int64_t GetAssetType() const;
 
                     /**
-                     * 设置0:默认全部 1:资产ID 2:域名
-                     * @param _assetType 0:默认全部 1:资产ID 2:域名
+                     * 设置<p>0:默认全部 1:资产ID 2:域名</p>
+                     * @param _assetType <p>0:默认全部 1:资产ID 2:域名</p>
                      * 
                      */
                     void SetAssetType(const int64_t& _assetType);
@@ -130,13 +130,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 标签搜索筛选
+                     * <p>标签搜索筛选</p>
                      */
                     Filter m_filter;
                     bool m_filterHasBeenSet;
 
                     /**
-                     * 集团账号的成员id
+                     * <p>集团账号的成员id</p>
                      */
                     std::vector<std::string> m_memberId;
                     bool m_memberIdHasBeenSet;
@@ -148,7 +148,7 @@ namespace TencentCloud
                     bool m_operatedMemberIdHasBeenSet;
 
                     /**
-                     * 0:默认全部 1:资产ID 2:域名
+                     * <p>0:默认全部 1:资产ID 2:域名</p>
                      */
                     int64_t m_assetType;
                     bool m_assetTypeHasBeenSet;

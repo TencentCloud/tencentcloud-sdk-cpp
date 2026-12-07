@@ -71,6 +71,7 @@ set(rum_public_header_model
   include/tencentcloud/rum/v20210622/model/StopInstanceResponse.h
   include/tencentcloud/rum/v20210622/model/ModifyTDEMSampleConfigRequest.h
   include/tencentcloud/rum/v20210622/model/DescribeTDEMMetricTrendRequest.h
+  include/tencentcloud/rum/v20210622/model/TDEMApmBinding.h
   include/tencentcloud/rum/v20210622/model/MetricTrendPoint.h
   include/tencentcloud/rum/v20210622/model/CreateStarProjectRequest.h
   include/tencentcloud/rum/v20210622/model/DescribeDataSetUrlStatisticsV2Request.h
@@ -481,6 +482,7 @@ set(rum_src
   src/v20210622/model/StopInstanceResponse.cpp
   src/v20210622/model/ModifyTDEMSampleConfigRequest.cpp
   src/v20210622/model/DescribeTDEMMetricTrendRequest.cpp
+  src/v20210622/model/TDEMApmBinding.cpp
   src/v20210622/model/MetricTrendPoint.cpp
   src/v20210622/model/CreateStarProjectRequest.cpp
   src/v20210622/model/DescribeDataSetUrlStatisticsV2Request.cpp

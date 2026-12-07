@@ -222,6 +222,31 @@ namespace TencentCloud
                      */
                     bool TotalPageNumberHasBeenSet() const;
 
+                    /**
+                     * 获取模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return Items 模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<SemanticModelVO> GetItems() const;
+
+                    /**
+                     * 设置模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _items 模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetItems(const std::vector<SemanticModelVO>& _items);
+
+                    /**
+                     * 判断参数 Items 是否已赋值
+                     * @return Items 是否已赋值
+                     * 
+                     */
+                    bool ItemsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -272,6 +297,13 @@ namespace TencentCloud
                      */
                     int64_t m_totalPageNumber;
                     bool m_totalPageNumberHasBeenSet;
+
+                    /**
+                     * 模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<SemanticModelVO> m_items;
+                    bool m_itemsHasBeenSet;
 
                 };
             }

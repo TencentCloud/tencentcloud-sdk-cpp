@@ -42,7 +42,8 @@ AlarmNotifyHistory::AlarmNotifyHistory() :
     m_alarmIdHasBeenSet(false),
     m_alarmNameHasBeenSet(false),
     m_alarmStatusHasBeenSet(false),
-    m_notifyTypeHasBeenSet(false)
+    m_notifyTypeHasBeenSet(false),
+    m_policyExistsHasBeenSet(false)
 {
 }
 
@@ -314,6 +315,16 @@ CoreInternalOutcome AlarmNotifyHistory::Deserialize(const rapidjson::Value &valu
         m_notifyTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("PolicyExists") && !value["PolicyExists"].IsNull())
+    {
+        if (!value["PolicyExists"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AlarmNotifyHistory.PolicyExists` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_policyExists = value["PolicyExists"].GetInt64();
+        m_policyExistsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -528,6 +539,14 @@ void AlarmNotifyHistory::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "NotifyType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_notifyType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_policyExistsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PolicyExists";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_policyExists, allocator);
     }
 
 }
@@ -883,5 +902,21 @@ void AlarmNotifyHistory::SetNotifyType(const string& _notifyType)
 bool AlarmNotifyHistory::NotifyTypeHasBeenSet() const
 {
     return m_notifyTypeHasBeenSet;
+}
+
+int64_t AlarmNotifyHistory::GetPolicyExists() const
+{
+    return m_policyExists;
+}
+
+void AlarmNotifyHistory::SetPolicyExists(const int64_t& _policyExists)
+{
+    m_policyExists = _policyExists;
+    m_policyExistsHasBeenSet = true;
+}
+
+bool AlarmNotifyHistory::PolicyExistsHasBeenSet() const
+{
+    return m_policyExistsHasBeenSet;
 }
 

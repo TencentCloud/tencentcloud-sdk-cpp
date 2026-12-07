@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取["csip-xsjdjss"]
-                     * @return TaskIDs ["csip-xsjdjss"]
+                     * 获取<p>[&quot;csip-xsjdjss&quot;]</p>
+                     * @return TaskIDs <p>[&quot;csip-xsjdjss&quot;]</p>
                      * 
                      */
                     std::vector<std::string> GetTaskIDs() const;
 
                     /**
-                     * 设置["csip-xsjdjss"]
-                     * @param _taskIDs ["csip-xsjdjss"]
+                     * 设置<p>[&quot;csip-xsjdjss&quot;]</p>
+                     * @param _taskIDs <p>[&quot;csip-xsjdjss&quot;]</p>
                      * 
                      */
                     void SetTaskIDs(const std::vector<std::string>& _taskIDs);
@@ -87,7 +87,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * ["csip-xsjdjss"]
+                     * <p>[&quot;csip-xsjdjss&quot;]</p>
                      */
                     std::vector<std::string> m_taskIDs;
                     bool m_taskIDsHasBeenSet;

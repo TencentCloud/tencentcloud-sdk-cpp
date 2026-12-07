@@ -24,7 +24,8 @@ using namespace std;
 
 DeleteSecretVersionRequest::DeleteSecretVersionRequest() :
     m_secretNameHasBeenSet(false),
-    m_versionIdHasBeenSet(false)
+    m_versionIdHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string DeleteSecretVersionRequest::ToJsonString() const
         string key = "VersionId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_versionId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +98,22 @@ void DeleteSecretVersionRequest::SetVersionId(const string& _versionId)
 bool DeleteSecretVersionRequest::VersionIdHasBeenSet() const
 {
     return m_versionIdHasBeenSet;
+}
+
+string DeleteSecretVersionRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void DeleteSecretVersionRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool DeleteSecretVersionRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

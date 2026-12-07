@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取凭据名称。
-                     * @return SecretName 凭据名称。
+                     * 获取<p>凭据名称。</p>
+                     * @return SecretName <p>凭据名称。</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取VersionId列表。
-                     * @return Versions VersionId列表。
+                     * 获取<p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
+                     * @return Versions <p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
                      * 
                      */
                     std::vector<VersionInfo> GetVersions() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 凭据名称。
+                     * <p>凭据名称。</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * VersionId列表。
+                     * <p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
                      */
                     std::vector<VersionInfo> m_versions;
                     bool m_versionsHasBeenSet;

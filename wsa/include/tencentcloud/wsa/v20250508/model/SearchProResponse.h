@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool PagesHasBeenSet() const;
 
                     /**
-                     * 获取<p>用户版本：lite/standard/flagship（极速/标准/旗舰）</p>
-                     * @return Version <p>用户版本：lite/standard/flagship（极速/标准/旗舰）</p>
+                     * 获取<p>用户版本：general/flagship（通用/旗舰）</p>
+                     * @return Version <p>用户版本：general/flagship（通用/旗舰）</p>
                      * 
                      */
                     std::string GetVersion() const;
@@ -114,7 +114,7 @@ namespace TencentCloud
                     bool m_pagesHasBeenSet;
 
                     /**
-                     * <p>用户版本：lite/standard/flagship（极速/标准/旗舰）</p>
+                     * <p>用户版本：general/flagship（通用/旗舰）</p>
                      */
                     std::string m_version;
                     bool m_versionHasBeenSet;

@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则名称
-                     * @return Name 规则名称
+                     * 获取<p>规则名称</p>
+                     * @return Name <p>规则名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置规则名称
-                     * @param _name 规则名称
+                     * 设置<p>规则名称</p>
+                     * @param _name <p>规则名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取规则内容
-                     * @return Rules 规则内容
+                     * 获取<p>规则内容</p>
+                     * @return Rules <p>规则内容</p>
                      * 
                      */
                     std::vector<FileTamperRule> GetRules() const;
 
                     /**
-                     * 设置规则内容
-                     * @param _rules 规则内容
+                     * 设置<p>规则内容</p>
+                     * @param _rules <p>规则内容</p>
                      * 
                      */
                     void SetRules(const std::vector<FileTamperRule>& _rules);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool RulesHasBeenSet() const;
 
                     /**
-                     * 获取是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
-                     * @return IsGlobal 是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
+                     * 获取<p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
+                     * @return IsGlobal <p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
                      * 
                      */
                     uint64_t GetIsGlobal() const;
 
                     /**
-                     * 设置是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
-                     * @param _isGlobal 是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
+                     * 设置<p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
+                     * @param _isGlobal <p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
                      * 
                      */
                     void SetIsGlobal(const uint64_t& _isGlobal);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool IsGlobalHasBeenSet() const;
 
                     /**
-                     * 获取启用状态 0: 启用 1: 已关闭
-                     * @return Status 启用状态 0: 启用 1: 已关闭
+                     * 获取<p>启用状态 0: 启用 1: 已关闭</p>
+                     * @return Status <p>启用状态 0: 启用 1: 已关闭</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置启用状态 0: 启用 1: 已关闭
-                     * @param _status 启用状态 0: 启用 1: 已关闭
+                     * 设置<p>启用状态 0: 启用 1: 已关闭</p>
+                     * @param _status <p>启用状态 0: 启用 1: 已关闭</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取规则id  不填或者0表示新增
-                     * @return Id 规则id  不填或者0表示新增
+                     * 获取<p>规则id  不填或者0表示新增</p>
+                     * @return Id <p>规则id  不填或者0表示新增</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置规则id  不填或者0表示新增
-                     * @param _id 规则id  不填或者0表示新增
+                     * 设置<p>规则id  不填或者0表示新增</p>
+                     * @param _id <p>规则id  不填或者0表示新增</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取影响的主机uuid集合
-                     * @return Uuids 影响的主机uuid集合
+                     * 获取<p>影响的主机uuid集合</p>
+                     * @return Uuids <p>影响的主机uuid集合</p>
                      * 
                      */
                     std::vector<std::string> GetUuids() const;
 
                     /**
-                     * 设置影响的主机uuid集合
-                     * @param _uuids 影响的主机uuid集合
+                     * 设置<p>影响的主机uuid集合</p>
+                     * @param _uuids <p>影响的主机uuid集合</p>
                      * 
                      */
                     void SetUuids(const std::vector<std::string>& _uuids);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool UuidsHasBeenSet() const;
 
                     /**
-                     * 获取风险等级 0：无， 1: 高危， 2:中危， 3: 低危
-                     * @return Level 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
+                     * 获取<p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
+                     * @return Level <p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
                      * 
                      */
                     uint64_t GetLevel() const;
 
                     /**
-                     * 设置风险等级 0：无， 1: 高危， 2:中危， 3: 低危
-                     * @param _level 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
+                     * 设置<p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
+                     * @param _level <p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
                      * 
                      */
                     void SetLevel(const uint64_t& _level);
@@ -191,23 +191,15 @@ namespace TencentCloud
                     bool LevelHasBeenSet() const;
 
                     /**
-                     * 获取加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
-                     * @return AddWhiteType 加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
+                     * 获取<p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
+                     * @return AddWhiteType <p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
                      * 
                      */
                     std::string GetAddWhiteType() const;
 
                     /**
-                     * 设置加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
-                     * @param _addWhiteType 加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
+                     * 设置<p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
+                     * @param _addWhiteType <p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
                      * 
                      */
                     void SetAddWhiteType(const std::string& _addWhiteType);
@@ -222,51 +214,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 规则名称
+                     * <p>规则名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 规则内容
+                     * <p>规则内容</p>
                      */
                     std::vector<FileTamperRule> m_rules;
                     bool m_rulesHasBeenSet;
 
                     /**
-                     * 是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
+                     * <p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
                      */
                     uint64_t m_isGlobal;
                     bool m_isGlobalHasBeenSet;
 
                     /**
-                     * 启用状态 0: 启用 1: 已关闭
+                     * <p>启用状态 0: 启用 1: 已关闭</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 规则id  不填或者0表示新增
+                     * <p>规则id  不填或者0表示新增</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 影响的主机uuid集合
+                     * <p>影响的主机uuid集合</p>
                      */
                     std::vector<std::string> m_uuids;
                     bool m_uuidsHasBeenSet;
 
                     /**
-                     * 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
+                     * <p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
                      */
                     uint64_t m_level;
                     bool m_levelHasBeenSet;
 
                     /**
-                     * 加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
+                     * <p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
                      */
                     std::string m_addWhiteType;
                     bool m_addWhiteTypeHasBeenSet;

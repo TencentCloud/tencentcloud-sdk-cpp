@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool ErrorMsgHasBeenSet() const;
 
                     /**
-                     * 获取<p>标注结果 JSON 原文，非成功状态为空</p>
-                     * @return Result <p>标注结果 JSON 原文，非成功状态为空</p>
+                     * 获取<p>标注结果文件访问清单，非成功状态为空</p>
+                     * @return Result <p>标注结果文件访问清单，非成功状态为空</p>
                      * 
                      */
                     std::string GetResult() const;
@@ -182,7 +182,7 @@ namespace TencentCloud
                     bool m_errorMsgHasBeenSet;
 
                     /**
-                     * <p>标注结果 JSON 原文，非成功状态为空</p>
+                     * <p>标注结果文件访问清单，非成功状态为空</p>
                      */
                     std::string m_result;
                     bool m_resultHasBeenSet;

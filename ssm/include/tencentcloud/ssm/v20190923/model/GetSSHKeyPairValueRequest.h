@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取凭据名称，此凭据只能为SSH密钥对凭据类型。
-                     * @return SecretName 凭据名称，此凭据只能为SSH密钥对凭据类型。
+                     * 获取<p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
+                     * @return SecretName <p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置凭据名称，此凭据只能为SSH密钥对凭据类型。
-                     * @param _secretName 凭据名称，此凭据只能为SSH密钥对凭据类型。
+                     * 设置<p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
+                     * @param _secretName <p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取密钥对ID，是云服务器中密钥对的唯一标识。
-                     * @return SSHKeyId 密钥对ID，是云服务器中密钥对的唯一标识。
+                     * 获取<p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
+                     * @return SSHKeyId <p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
                      * 
                      */
                     std::string GetSSHKeyId() const;
 
                     /**
-                     * 设置密钥对ID，是云服务器中密钥对的唯一标识。
-                     * @param _sSHKeyId 密钥对ID，是云服务器中密钥对的唯一标识。
+                     * 设置<p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
+                     * @param _sSHKeyId <p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
                      * 
                      */
                     void SetSSHKeyId(const std::string& _sSHKeyId);
@@ -84,19 +84,46 @@ namespace TencentCloud
                      */
                     bool SSHKeyIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+                     * @return SecretOwnerAppId <p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+                     * 
+                     */
+                    uint64_t GetSecretOwnerAppId() const;
+
+                    /**
+                     * 设置<p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+                     * @param _secretOwnerAppId <p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+                     * 
+                     */
+                    void SetSecretOwnerAppId(const uint64_t& _secretOwnerAppId);
+
+                    /**
+                     * 判断参数 SecretOwnerAppId 是否已赋值
+                     * @return SecretOwnerAppId 是否已赋值
+                     * 
+                     */
+                    bool SecretOwnerAppIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 凭据名称，此凭据只能为SSH密钥对凭据类型。
+                     * <p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * 密钥对ID，是云服务器中密钥对的唯一标识。
+                     * <p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
                      */
                     std::string m_sSHKeyId;
                     bool m_sSHKeyIdHasBeenSet;
+
+                    /**
+                     * <p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+                     */
+                    uint64_t m_secretOwnerAppId;
+                    bool m_secretOwnerAppIdHasBeenSet;
 
                 };
             }

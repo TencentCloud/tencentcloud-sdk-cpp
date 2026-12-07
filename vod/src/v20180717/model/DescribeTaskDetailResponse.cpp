@@ -73,7 +73,8 @@ DescribeTaskDetailResponse::DescribeTaskDetailResponse() :
     m_videoDubbingAsyncTaskHasBeenSet(false),
     m_videoDepthEstimationTaskHasBeenSet(false),
     m_dNATaskHasBeenSet(false),
-    m_searchMediaBySemanticsAsyncHasBeenSet(false)
+    m_searchMediaBySemanticsAsyncHasBeenSet(false),
+    m_cloneViralTaskHasBeenSet(false)
 {
 }
 
@@ -926,6 +927,23 @@ CoreInternalOutcome DescribeTaskDetailResponse::Deserialize(const string &payloa
         m_searchMediaBySemanticsAsyncHasBeenSet = true;
     }
 
+    if (rsp.HasMember("CloneViralTask") && !rsp["CloneViralTask"].IsNull())
+    {
+        if (!rsp["CloneViralTask"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloneViralTask` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_cloneViralTask.Deserialize(rsp["CloneViralTask"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_cloneViralTaskHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1379,6 +1397,15 @@ string DescribeTaskDetailResponse::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_searchMediaBySemanticsAsync.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_cloneViralTaskHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CloneViralTask";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_cloneViralTask.ToJsonObject(value[key.c_str()], allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -1891,6 +1918,16 @@ SearchMediaBySemanticsAsync DescribeTaskDetailResponse::GetSearchMediaBySemantic
 bool DescribeTaskDetailResponse::SearchMediaBySemanticsAsyncHasBeenSet() const
 {
     return m_searchMediaBySemanticsAsyncHasBeenSet;
+}
+
+CloneViralTask DescribeTaskDetailResponse::GetCloneViralTask() const
+{
+    return m_cloneViralTask;
+}
+
+bool DescribeTaskDetailResponse::CloneViralTaskHasBeenSet() const
+{
+    return m_cloneViralTaskHasBeenSet;
 }
 
 

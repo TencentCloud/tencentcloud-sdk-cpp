@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取全量告警列表
-                     * @return AlertList 全量告警列表
+                     * 获取<p>全量告警列表</p>
+                     * @return AlertList <p>全量告警列表</p>
                      * 
                      */
                     std::vector<AlertInfo> GetAlertList() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool AlertListHasBeenSet() const;
 
                     /**
-                     * 获取告警大类数量
-                     * @return AlertTypeCount 告警大类数量
+                     * 获取<p>告警大类数量</p>
+                     * @return AlertTypeCount <p>告警大类数量</p>
                      * 
                      */
                     std::vector<TagCount> GetAlertTypeCount() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool AlertTypeCountHasBeenSet() const;
 
                     /**
-                     * 获取告警总数
-                     * @return TotalCount 告警总数
+                     * 获取<p>告警总数</p>
+                     * @return TotalCount <p>告警总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取0：succeed 1：timeout
-                     * @return ReturnCode 0：succeed 1：timeout
+                     * 获取<p>0：succeed 1：timeout</p>
+                     * @return ReturnCode <p>0：succeed 1：timeout</p>
                      * 
                      */
                     int64_t GetReturnCode() const;
@@ -102,8 +102,8 @@ namespace TencentCloud
                     bool ReturnCodeHasBeenSet() const;
 
                     /**
-                     * 获取返回状态信息
-                     * @return ReturnMsg 返回状态信息
+                     * 获取<p>返回状态信息</p>
+                     * @return ReturnMsg <p>返回状态信息</p>
                      * 
                      */
                     std::string GetReturnMsg() const;
@@ -118,31 +118,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 全量告警列表
+                     * <p>全量告警列表</p>
                      */
                     std::vector<AlertInfo> m_alertList;
                     bool m_alertListHasBeenSet;
 
                     /**
-                     * 告警大类数量
+                     * <p>告警大类数量</p>
                      */
                     std::vector<TagCount> m_alertTypeCount;
                     bool m_alertTypeCountHasBeenSet;
 
                     /**
-                     * 告警总数
+                     * <p>告警总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 0：succeed 1：timeout
+                     * <p>0：succeed 1：timeout</p>
                      */
                     int64_t m_returnCode;
                     bool m_returnCodeHasBeenSet;
 
                     /**
-                     * 返回状态信息
+                     * <p>返回状态信息</p>
                      */
                     std::string m_returnMsg;
                     bool m_returnMsgHasBeenSet;

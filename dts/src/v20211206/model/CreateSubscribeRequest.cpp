@@ -31,7 +31,9 @@ CreateSubscribeRequest::CreateSubscribeRequest() :
     m_tagsHasBeenSet(false),
     m_nameHasBeenSet(false),
     m_subscribeVersionHasBeenSet(false),
-    m_instanceClassHasBeenSet(false)
+    m_instanceClassHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false)
 {
 }
 
@@ -119,6 +121,22 @@ string CreateSubscribeRequest::ToJsonString() const
         string key = "InstanceClass";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_instanceClass.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_srcShardCount, allocator);
     }
 
 
@@ -271,6 +289,38 @@ void CreateSubscribeRequest::SetInstanceClass(const string& _instanceClass)
 bool CreateSubscribeRequest::InstanceClassHasBeenSet() const
 {
     return m_instanceClassHasBeenSet;
+}
+
+string CreateSubscribeRequest::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+void CreateSubscribeRequest::SetPurchaseMode(const string& _purchaseMode)
+{
+    m_purchaseMode = _purchaseMode;
+    m_purchaseModeHasBeenSet = true;
+}
+
+bool CreateSubscribeRequest::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+uint64_t CreateSubscribeRequest::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+void CreateSubscribeRequest::SetSrcShardCount(const uint64_t& _srcShardCount)
+{
+    m_srcShardCount = _srcShardCount;
+    m_srcShardCountHasBeenSet = true;
+}
+
+bool CreateSubscribeRequest::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
 }
 
 

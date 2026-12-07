@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TaskIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>任务状态</p>
-                     * @return Status <p>任务状态</p>
+                     * 获取<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
+                     * @return Status <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>任务状态</p>
-                     * @param _status <p>任务状态</p>
+                     * 设置<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
+                     * @param _status <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>任务来源</p>
-                     * @return TaskSource <p>任务来源</p>
+                     * 获取<p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
+                     * @return TaskSource <p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
                      * 
                      */
                     std::string GetTaskSource() const;
 
                     /**
-                     * 设置<p>任务来源</p>
-                     * @param _taskSource <p>任务来源</p>
+                     * 设置<p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
+                     * @param _taskSource <p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
                      * 
                      */
                     void SetTaskSource(const std::string& _taskSource);
@@ -202,7 +202,7 @@ namespace TencentCloud
                     bool m_taskIDHasBeenSet;
 
                     /**
-                     * <p>任务状态</p>
+                     * <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -232,7 +232,7 @@ namespace TencentCloud
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>任务来源</p>
+                     * <p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
                      */
                     std::string m_taskSource;
                     bool m_taskSourceHasBeenSet;

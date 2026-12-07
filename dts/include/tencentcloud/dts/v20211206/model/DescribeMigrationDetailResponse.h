@@ -361,6 +361,86 @@ namespace TencentCloud
                      */
                     bool RateLimitOptionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SrcShardCount <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    uint64_t GetSrcShardCount() const;
+
+                    /**
+                     * 判断参数 SrcShardCount 是否已赋值
+                     * @return SrcShardCount 是否已赋值
+                     * 
+                     */
+                    bool SrcShardCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return BilledShardCount <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    uint64_t GetBilledShardCount() const;
+
+                    /**
+                     * 判断参数 BilledShardCount 是否已赋值
+                     * @return BilledShardCount 是否已赋值
+                     * 
+                     */
+                    bool BilledShardCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PurchaseMode <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPurchaseMode() const;
+
+                    /**
+                     * 判断参数 PurchaseMode 是否已赋值
+                     * @return PurchaseMode 是否已赋值
+                     * 
+                     */
+                    bool PurchaseModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PendingPaymentExpireTime <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPendingPaymentExpireTime() const;
+
+                    /**
+                     * 判断参数 PendingPaymentExpireTime 是否已赋值
+                     * @return PendingPaymentExpireTime 是否已赋值
+                     * 
+                     */
+                    bool PendingPaymentExpireTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return HasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetHasUnpaidOrder() const;
+
+                    /**
+                     * 判断参数 HasUnpaidOrder 是否已赋值
+                     * @return HasUnpaidOrder 是否已赋值
+                     * 
+                     */
+                    bool HasUnpaidOrderHasBeenSet() const;
+
                 private:
 
                     /**
@@ -494,6 +574,41 @@ namespace TencentCloud
                      */
                     RateLimitOption m_rateLimitOption;
                     bool m_rateLimitOptionHasBeenSet;
+
+                    /**
+                     * <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    uint64_t m_srcShardCount;
+                    bool m_srcShardCountHasBeenSet;
+
+                    /**
+                     * <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    uint64_t m_billedShardCount;
+                    bool m_billedShardCountHasBeenSet;
+
+                    /**
+                     * <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_purchaseMode;
+                    bool m_purchaseModeHasBeenSet;
+
+                    /**
+                     * <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_pendingPaymentExpireTime;
+                    bool m_pendingPaymentExpireTimeHasBeenSet;
+
+                    /**
+                     * <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_hasUnpaidOrder;
+                    bool m_hasUnpaidOrderHasBeenSet;
 
                 };
             }

@@ -188,7 +188,7 @@ namespace TencentCloud
 注意：此字段可能返回 null，表示取不到有效值。
                      * @return Reponame 镜像名，如/tsf/nginx
 注意：此字段可能返回 null，表示取不到有效值。
-                     * 
+                     * @deprecated
                      */
                     std::string GetReponame() const;
 
@@ -197,14 +197,14 @@ namespace TencentCloud
 注意：此字段可能返回 null，表示取不到有效值。
                      * @param _reponame 镜像名，如/tsf/nginx
 注意：此字段可能返回 null，表示取不到有效值。
-                     * 
+                     * @deprecated
                      */
                     void SetReponame(const std::string& _reponame);
 
                     /**
                      * 判断参数 Reponame 是否已赋值
                      * @return Reponame 是否已赋值
-                     * 
+                     * @deprecated
                      */
                     bool ReponameHasBeenSet() const;
 

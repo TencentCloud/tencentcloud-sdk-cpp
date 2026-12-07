@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取批量添加域名信息
-                     * @return DetailList 批量添加域名信息
+                     * 获取<p>批量添加域名信息</p>
+                     * @return DetailList <p>批量添加域名信息</p>
                      * 
                      */
                     std::vector<CreateRecordBatchDetail> GetDetailList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DetailListHasBeenSet() const;
 
                     /**
-                     * 获取批量任务的ID
-                     * @return JobId 批量任务的ID
+                     * 获取<p>批量任务的ID</p>
+                     * @return JobId <p>批量任务的ID</p>
                      * 
                      */
                     uint64_t GetJobId() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 批量添加域名信息
+                     * <p>批量添加域名信息</p>
                      */
                     std::vector<CreateRecordBatchDetail> m_detailList;
                     bool m_detailListHasBeenSet;
 
                     /**
-                     * 批量任务的ID
+                     * <p>批量任务的ID</p>
                      */
                     uint64_t m_jobId;
                     bool m_jobIdHasBeenSet;

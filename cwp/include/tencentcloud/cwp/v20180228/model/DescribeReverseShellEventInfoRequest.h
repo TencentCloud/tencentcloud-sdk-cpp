@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取事件id
-                     * @return Id 事件id
+                     * 获取<p>事件id</p>
+                     * @return Id <p>事件id</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置事件id
-                     * @param _id 事件id
+                     * 设置<p>事件id</p>
+                     * @param _id <p>事件id</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 事件id
+                     * <p>事件id</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;

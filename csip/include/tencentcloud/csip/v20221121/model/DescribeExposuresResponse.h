@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取云边界分析资产数量
-                     * @return TotalCount 云边界分析资产数量
+                     * 获取<p>云边界分析资产数量</p>
+                     * @return TotalCount <p>云边界分析资产数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取云边界分析资产列表
-                     * @return ExposeList 云边界分析资产列表
+                     * 获取<p>云边界分析资产列表</p>
+                     * @return ExposeList <p>云边界分析资产列表</p>
                      * 
                      */
                     std::vector<ExposesItem> GetExposeList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 云边界分析资产数量
+                     * <p>云边界分析资产数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 云边界分析资产列表
+                     * <p>云边界分析资产列表</p>
                      */
                     std::vector<ExposesItem> m_exposeList;
                     bool m_exposeListHasBeenSet;

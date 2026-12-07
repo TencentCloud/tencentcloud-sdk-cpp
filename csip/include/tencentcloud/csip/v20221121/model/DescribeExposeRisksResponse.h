@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取边界待处理风险列表
-                     * @return ExposeRiskList 边界待处理风险列表
+                     * 获取<p>边界待处理风险列表</p>
+                     * @return ExposeRiskList <p>边界待处理风险列表</p>
                      * 
                      */
                     std::vector<ExposeRiskItem> GetExposeRiskList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 边界待处理风险列表
+                     * <p>边界待处理风险列表</p>
                      */
                     std::vector<ExposeRiskItem> m_exposeRiskList;
                     bool m_exposeRiskListHasBeenSet;

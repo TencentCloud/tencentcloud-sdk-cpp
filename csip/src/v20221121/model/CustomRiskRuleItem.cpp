@@ -34,7 +34,8 @@ CustomRiskRuleItem::CustomRiskRuleItem() :
     m_checkTypeHasBeenSet(false),
     m_standardTermsHasBeenSet(false),
     m_assetTypeIconURLHasBeenSet(false),
-    m_enableDefaultHasBeenSet(false)
+    m_enableDefaultHasBeenSet(false),
+    m_supportParamsHasBeenSet(false)
 {
 }
 
@@ -193,6 +194,16 @@ CoreInternalOutcome CustomRiskRuleItem::Deserialize(const rapidjson::Value &valu
         m_enableDefaultHasBeenSet = true;
     }
 
+    if (value.HasMember("SupportParams") && !value["SupportParams"].IsNull())
+    {
+        if (!value["SupportParams"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `CustomRiskRuleItem.SupportParams` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_supportParams = value["SupportParams"].GetUint64();
+        m_supportParamsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -317,6 +328,14 @@ void CustomRiskRuleItem::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "EnableDefault";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_enableDefault, allocator);
+    }
+
+    if (m_supportParamsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SupportParams";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_supportParams, allocator);
     }
 
 }
@@ -544,5 +563,21 @@ void CustomRiskRuleItem::SetEnableDefault(const uint64_t& _enableDefault)
 bool CustomRiskRuleItem::EnableDefaultHasBeenSet() const
 {
     return m_enableDefaultHasBeenSet;
+}
+
+uint64_t CustomRiskRuleItem::GetSupportParams() const
+{
+    return m_supportParams;
+}
+
+void CustomRiskRuleItem::SetSupportParams(const uint64_t& _supportParams)
+{
+    m_supportParams = _supportParams;
+    m_supportParamsHasBeenSet = true;
+}
+
+bool CustomRiskRuleItem::SupportParamsHasBeenSet() const
+{
+    return m_supportParamsHasBeenSet;
 }
 

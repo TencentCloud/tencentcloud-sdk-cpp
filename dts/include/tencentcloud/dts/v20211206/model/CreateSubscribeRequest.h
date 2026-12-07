@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>任务名，自定义</p>
-                     * @return Name <p>任务名，自定义</p>
+                     * 获取<p>任务名，自定义，长度限制为[1,128]</p>
+                     * @return Name <p>任务名，自定义，长度限制为[1,128]</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>任务名，自定义</p>
-                     * @param _name <p>任务名，自定义</p>
+                     * 设置<p>任务名，自定义，长度限制为[1,128]</p>
+                     * @param _name <p>任务名，自定义，长度限制为[1,128]</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -232,6 +232,48 @@ namespace TencentCloud
                      */
                     bool InstanceClassHasBeenSet() const;
 
+                    /**
+                     * 获取<p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的订阅任务并返回任务id，付费模式、时长、标签等在确认购买时再指定，仅SubscribeVersion为kafkaPro时支持。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * @return PurchaseMode <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的订阅任务并返回任务id，付费模式、时长、标签等在确认购买时再指定，仅SubscribeVersion为kafkaPro时支持。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * 
+                     */
+                    std::string GetPurchaseMode() const;
+
+                    /**
+                     * 设置<p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的订阅任务并返回任务id，付费模式、时长、标签等在确认购买时再指定，仅SubscribeVersion为kafkaPro时支持。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * @param _purchaseMode <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的订阅任务并返回任务id，付费模式、时长、标签等在确认购买时再指定，仅SubscribeVersion为kafkaPro时支持。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * 
+                     */
+                    void SetPurchaseMode(const std::string& _purchaseMode);
+
+                    /**
+                     * 判断参数 PurchaseMode 是否已赋值
+                     * @return PurchaseMode 是否已赋值
+                     * 
+                     */
+                    bool PurchaseModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * @return SrcShardCount <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * 
+                     */
+                    uint64_t GetSrcShardCount() const;
+
+                    /**
+                     * 设置<p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * @param _srcShardCount <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * 
+                     */
+                    void SetSrcShardCount(const uint64_t& _srcShardCount);
+
+                    /**
+                     * 判断参数 SrcShardCount 是否已赋值
+                     * @return SrcShardCount 是否已赋值
+                     * 
+                     */
+                    bool SrcShardCountHasBeenSet() const;
+
                 private:
 
                     /**
@@ -271,7 +313,7 @@ namespace TencentCloud
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * <p>任务名，自定义</p>
+                     * <p>任务名，自定义，长度限制为[1,128]</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
@@ -287,6 +329,18 @@ namespace TencentCloud
                      */
                     std::string m_instanceClass;
                     bool m_instanceClassHasBeenSet;
+
+                    /**
+                     * <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的订阅任务并返回任务id，付费模式、时长、标签等在确认购买时再指定，仅SubscribeVersion为kafkaPro时支持。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     */
+                    std::string m_purchaseMode;
+                    bool m_purchaseModeHasBeenSet;
+
+                    /**
+                     * <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     */
+                    uint64_t m_srcShardCount;
+                    bool m_srcShardCountHasBeenSet;
 
                 };
             }

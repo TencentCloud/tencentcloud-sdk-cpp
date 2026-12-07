@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/rum/v20210622/model/TDEMApmBinding.h>
 
 
 namespace TencentCloud
@@ -147,6 +148,27 @@ namespace TencentCloud
                      */
                     bool ApmInstanceIdsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>apm实例绑定，传空数组则认为解绑</p>
+                     * @return ApmBindings <p>apm实例绑定，传空数组则认为解绑</p>
+                     * 
+                     */
+                    std::vector<TDEMApmBinding> GetApmBindings() const;
+
+                    /**
+                     * 设置<p>apm实例绑定，传空数组则认为解绑</p>
+                     * @param _apmBindings <p>apm实例绑定，传空数组则认为解绑</p>
+                     * 
+                     */
+                    void SetApmBindings(const std::vector<TDEMApmBinding>& _apmBindings);
+
+                    /**
+                     * 判断参数 ApmBindings 是否已赋值
+                     * @return ApmBindings 是否已赋值
+                     * 
+                     */
+                    bool ApmBindingsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -178,6 +200,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_apmInstanceIds;
                     bool m_apmInstanceIdsHasBeenSet;
+
+                    /**
+                     * <p>apm实例绑定，传空数组则认为解绑</p>
+                     */
+                    std::vector<TDEMApmBinding> m_apmBindings;
+                    bool m_apmBindingsHasBeenSet;
 
                 };
             }

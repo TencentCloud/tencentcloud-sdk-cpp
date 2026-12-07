@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则开启状态
-                     * @return Status 规则开启状态
+                     * 获取<p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
+                     * @return Status <p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置规则开启状态
-                     * @param _status 规则开启状态
+                     * 设置<p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
+                     * @param _status <p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取租户ID
-                     * @return AppID 租户ID
+                     * 获取<p>租户ID</p>
+                     * @return AppID <p>租户ID</p>
                      * 
                      */
                     uint64_t GetAppID() const;
 
                     /**
-                     * 设置租户ID
-                     * @param _appID 租户ID
+                     * 设置<p>租户ID</p>
+                     * @param _appID <p>租户ID</p>
                      * 
                      */
                     void SetAppID(const uint64_t& _appID);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 规则开启状态
+                     * <p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 租户ID
+                     * <p>租户ID</p>
                      */
                     uint64_t m_appID;
                     bool m_appIDHasBeenSet;

@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>单次查询返回的最大数量，0或不设置则使用默认值 20。</p>
-                     * @return Limit <p>单次查询返回的最大数量，0或不设置则使用默认值 20。</p>
+                     * 获取<p>单次查询返回的最大数量。不传或传 0 时使用默认值 10。</p><p>当 OwnerUinList 包含其他账号时，最大值为 100，超过 100 返回 InvalidParameterValue。</p>
+                     * @return Limit <p>单次查询返回的最大数量。不传或传 0 时使用默认值 10。</p><p>当 OwnerUinList 包含其他账号时，最大值为 100，超过 100 返回 InvalidParameterValue。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>单次查询返回的最大数量，0或不设置则使用默认值 20。</p>
-                     * @param _limit <p>单次查询返回的最大数量，0或不设置则使用默认值 20。</p>
+                     * 设置<p>单次查询返回的最大数量。不传或传 0 时使用默认值 10。</p><p>当 OwnerUinList 包含其他账号时，最大值为 100，超过 100 返回 InvalidParameterValue。</p>
+                     * @param _limit <p>单次查询返回的最大数量。不传或传 0 时使用默认值 10。</p><p>当 OwnerUinList 包含其他账号时，最大值为 100，超过 100 返回 InvalidParameterValue。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -253,6 +253,27 @@ namespace TencentCloud
                      */
                     bool InstanceIDHasBeenSet() const;
 
+                    /**
+                     * 获取<p>指定需要查询的凭据所属账号主账号 UIN 列表。不传或传空列表时，仅查询当前账号的凭据。传入其他账号时，仅查询列表中指定账号的凭据；如需同时查询当前账号，须在列表中显式包含当前账号 UIN。</p><p>入参限制：每项为有效的数字 UIN 字符串，列表最多 100 项，重复项也计入数量限制。查询其他账号须具备相应的多账号管理权限。</p>
+                     * @return OwnerUinList <p>指定需要查询的凭据所属账号主账号 UIN 列表。不传或传空列表时，仅查询当前账号的凭据。传入其他账号时，仅查询列表中指定账号的凭据；如需同时查询当前账号，须在列表中显式包含当前账号 UIN。</p><p>入参限制：每项为有效的数字 UIN 字符串，列表最多 100 项，重复项也计入数量限制。查询其他账号须具备相应的多账号管理权限。</p>
+                     * 
+                     */
+                    std::vector<std::string> GetOwnerUinList() const;
+
+                    /**
+                     * 设置<p>指定需要查询的凭据所属账号主账号 UIN 列表。不传或传空列表时，仅查询当前账号的凭据。传入其他账号时，仅查询列表中指定账号的凭据；如需同时查询当前账号，须在列表中显式包含当前账号 UIN。</p><p>入参限制：每项为有效的数字 UIN 字符串，列表最多 100 项，重复项也计入数量限制。查询其他账号须具备相应的多账号管理权限。</p>
+                     * @param _ownerUinList <p>指定需要查询的凭据所属账号主账号 UIN 列表。不传或传空列表时，仅查询当前账号的凭据。传入其他账号时，仅查询列表中指定账号的凭据；如需同时查询当前账号，须在列表中显式包含当前账号 UIN。</p><p>入参限制：每项为有效的数字 UIN 字符串，列表最多 100 项，重复项也计入数量限制。查询其他账号须具备相应的多账号管理权限。</p>
+                     * 
+                     */
+                    void SetOwnerUinList(const std::vector<std::string>& _ownerUinList);
+
+                    /**
+                     * 判断参数 OwnerUinList 是否已赋值
+                     * @return OwnerUinList 是否已赋值
+                     * 
+                     */
+                    bool OwnerUinListHasBeenSet() const;
+
                 private:
 
                     /**
@@ -262,7 +283,7 @@ namespace TencentCloud
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>单次查询返回的最大数量，0或不设置则使用默认值 20。</p>
+                     * <p>单次查询返回的最大数量。不传或传 0 时使用默认值 10。</p><p>当 OwnerUinList 包含其他账号时，最大值为 100，超过 100 返回 InvalidParameterValue。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
@@ -314,6 +335,12 @@ namespace TencentCloud
                      */
                     std::string m_instanceID;
                     bool m_instanceIDHasBeenSet;
+
+                    /**
+                     * <p>指定需要查询的凭据所属账号主账号 UIN 列表。不传或传空列表时，仅查询当前账号的凭据。传入其他账号时，仅查询列表中指定账号的凭据；如需同时查询当前账号，须在列表中显式包含当前账号 UIN。</p><p>入参限制：每项为有效的数字 UIN 字符串，列表最多 100 项，重复项也计入数量限制。查询其他账号须具备相应的多账号管理权限。</p>
+                     */
+                    std::vector<std::string> m_ownerUinList;
+                    bool m_ownerUinListHasBeenSet;
 
                 };
             }

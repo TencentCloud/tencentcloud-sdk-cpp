@@ -690,6 +690,56 @@ MpsClient::CreateAgentRecordTaskOutcomeCallable MpsClient::CreateAgentRecordTask
     return prom->get_future();
 }
 
+MpsClient::CreateAgentWhiteModelTaskOutcome MpsClient::CreateAgentWhiteModelTask(const CreateAgentWhiteModelTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAgentWhiteModelTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAgentWhiteModelTaskResponse rsp = CreateAgentWhiteModelTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAgentWhiteModelTaskOutcome(rsp);
+        else
+            return CreateAgentWhiteModelTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAgentWhiteModelTaskOutcome(outcome.GetError());
+    }
+}
+
+void MpsClient::CreateAgentWhiteModelTaskAsync(const CreateAgentWhiteModelTaskRequest& request, const CreateAgentWhiteModelTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAgentWhiteModelTaskRequest&;
+    using Resp = CreateAgentWhiteModelTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAgentWhiteModelTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MpsClient::CreateAgentWhiteModelTaskOutcomeCallable MpsClient::CreateAgentWhiteModelTaskCallable(const CreateAgentWhiteModelTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAgentWhiteModelTaskOutcome>>();
+    CreateAgentWhiteModelTaskAsync(
+    request,
+    [prom](
+        const MpsClient*,
+        const CreateAgentWhiteModelTaskRequest&,
+        CreateAgentWhiteModelTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MpsClient::CreateAiDramaTaskOutcome MpsClient::CreateAiDramaTask(const CreateAiDramaTaskRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateAiDramaTask");
@@ -4732,6 +4782,56 @@ MpsClient::DescribeAgentRecordTaskOutcomeCallable MpsClient::DescribeAgentRecord
         const MpsClient*,
         const DescribeAgentRecordTaskRequest&,
         DescribeAgentRecordTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MpsClient::DescribeAgentWhiteModelTaskOutcome MpsClient::DescribeAgentWhiteModelTask(const DescribeAgentWhiteModelTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAgentWhiteModelTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAgentWhiteModelTaskResponse rsp = DescribeAgentWhiteModelTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAgentWhiteModelTaskOutcome(rsp);
+        else
+            return DescribeAgentWhiteModelTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAgentWhiteModelTaskOutcome(outcome.GetError());
+    }
+}
+
+void MpsClient::DescribeAgentWhiteModelTaskAsync(const DescribeAgentWhiteModelTaskRequest& request, const DescribeAgentWhiteModelTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAgentWhiteModelTaskRequest&;
+    using Resp = DescribeAgentWhiteModelTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAgentWhiteModelTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MpsClient::DescribeAgentWhiteModelTaskOutcomeCallable MpsClient::DescribeAgentWhiteModelTaskCallable(const DescribeAgentWhiteModelTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAgentWhiteModelTaskOutcome>>();
+    DescribeAgentWhiteModelTaskAsync(
+    request,
+    [prom](
+        const MpsClient*,
+        const DescribeAgentWhiteModelTaskRequest&,
+        DescribeAgentWhiteModelTaskOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -10790,56 +10890,6 @@ MpsClient::ProcessMediaOutcomeCallable MpsClient::ProcessMediaCallable(const Pro
     return prom->get_future();
 }
 
-MpsClient::QueryHunyuan3DTaskOutcome MpsClient::QueryHunyuan3DTask(const QueryHunyuan3DTaskRequest &request)
-{
-    auto outcome = MakeRequest(request, "QueryHunyuan3DTask");
-    if (outcome.IsSuccess())
-    {
-        auto r = outcome.GetResult();
-        string payload = string(r.Body(), r.BodySize());
-        QueryHunyuan3DTaskResponse rsp = QueryHunyuan3DTaskResponse();
-        auto o = rsp.Deserialize(payload);
-        if (o.IsSuccess())
-            return QueryHunyuan3DTaskOutcome(rsp);
-        else
-            return QueryHunyuan3DTaskOutcome(o.GetError());
-    }
-    else
-    {
-        return QueryHunyuan3DTaskOutcome(outcome.GetError());
-    }
-}
-
-void MpsClient::QueryHunyuan3DTaskAsync(const QueryHunyuan3DTaskRequest& request, const QueryHunyuan3DTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
-{
-    using Req = const QueryHunyuan3DTaskRequest&;
-    using Resp = QueryHunyuan3DTaskResponse;
-
-    DoRequestAsync<Req, Resp>(
-        "QueryHunyuan3DTask", request, {{{"Content-Type", "application/json"}}},
-        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
-        {
-            handler(this, req, std::move(resp), context);
-        });
-}
-
-MpsClient::QueryHunyuan3DTaskOutcomeCallable MpsClient::QueryHunyuan3DTaskCallable(const QueryHunyuan3DTaskRequest &request)
-{
-    const auto prom = std::make_shared<std::promise<QueryHunyuan3DTaskOutcome>>();
-    QueryHunyuan3DTaskAsync(
-    request,
-    [prom](
-        const MpsClient*,
-        const QueryHunyuan3DTaskRequest&,
-        QueryHunyuan3DTaskOutcome resp,
-        const std::shared_ptr<const AsyncCallerContext>&
-    )
-    {
-        prom->set_value(resp);
-    });
-    return prom->get_future();
-}
-
 MpsClient::QueryProjectOutcome MpsClient::QueryProject(const QueryProjectRequest &request)
 {
     auto outcome = MakeRequest(request, "QueryProject");
@@ -11232,56 +11282,6 @@ MpsClient::StopStreamPackageLinearAssemblyChannelOutcomeCallable MpsClient::Stop
         const MpsClient*,
         const StopStreamPackageLinearAssemblyChannelRequest&,
         StopStreamPackageLinearAssemblyChannelOutcome resp,
-        const std::shared_ptr<const AsyncCallerContext>&
-    )
-    {
-        prom->set_value(resp);
-    });
-    return prom->get_future();
-}
-
-MpsClient::SubmitHunyuan3DTaskOutcome MpsClient::SubmitHunyuan3DTask(const SubmitHunyuan3DTaskRequest &request)
-{
-    auto outcome = MakeRequest(request, "SubmitHunyuan3DTask");
-    if (outcome.IsSuccess())
-    {
-        auto r = outcome.GetResult();
-        string payload = string(r.Body(), r.BodySize());
-        SubmitHunyuan3DTaskResponse rsp = SubmitHunyuan3DTaskResponse();
-        auto o = rsp.Deserialize(payload);
-        if (o.IsSuccess())
-            return SubmitHunyuan3DTaskOutcome(rsp);
-        else
-            return SubmitHunyuan3DTaskOutcome(o.GetError());
-    }
-    else
-    {
-        return SubmitHunyuan3DTaskOutcome(outcome.GetError());
-    }
-}
-
-void MpsClient::SubmitHunyuan3DTaskAsync(const SubmitHunyuan3DTaskRequest& request, const SubmitHunyuan3DTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
-{
-    using Req = const SubmitHunyuan3DTaskRequest&;
-    using Resp = SubmitHunyuan3DTaskResponse;
-
-    DoRequestAsync<Req, Resp>(
-        "SubmitHunyuan3DTask", request, {{{"Content-Type", "application/json"}}},
-        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
-        {
-            handler(this, req, std::move(resp), context);
-        });
-}
-
-MpsClient::SubmitHunyuan3DTaskOutcomeCallable MpsClient::SubmitHunyuan3DTaskCallable(const SubmitHunyuan3DTaskRequest &request)
-{
-    const auto prom = std::make_shared<std::promise<SubmitHunyuan3DTaskOutcome>>();
-    SubmitHunyuan3DTaskAsync(
-    request,
-    [prom](
-        const MpsClient*,
-        const SubmitHunyuan3DTaskRequest&,
-        SubmitHunyuan3DTaskOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

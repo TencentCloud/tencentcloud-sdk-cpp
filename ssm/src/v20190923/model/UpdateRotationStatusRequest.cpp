@@ -26,7 +26,8 @@ UpdateRotationStatusRequest::UpdateRotationStatusRequest() :
     m_secretNameHasBeenSet(false),
     m_enableRotationHasBeenSet(false),
     m_frequencyHasBeenSet(false),
-    m_rotationBeginTimeHasBeenSet(false)
+    m_rotationBeginTimeHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -67,6 +68,14 @@ string UpdateRotationStatusRequest::ToJsonString() const
         string key = "RotationBeginTime";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_rotationBeginTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -139,6 +148,22 @@ void UpdateRotationStatusRequest::SetRotationBeginTime(const string& _rotationBe
 bool UpdateRotationStatusRequest::RotationBeginTimeHasBeenSet() const
 {
     return m_rotationBeginTimeHasBeenSet;
+}
+
+string UpdateRotationStatusRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void UpdateRotationStatusRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool UpdateRotationStatusRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

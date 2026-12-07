@@ -27,7 +27,8 @@ ListSemanticModelsRsp::ListSemanticModelsRsp() :
     m_pageSizeHasBeenSet(false),
     m_publishTotalCountHasBeenSet(false),
     m_disableTotalCountHasBeenSet(false),
-    m_totalPageNumberHasBeenSet(false)
+    m_totalPageNumberHasBeenSet(false),
+    m_itemsHasBeenSet(false)
 {
 }
 
@@ -116,6 +117,26 @@ CoreInternalOutcome ListSemanticModelsRsp::Deserialize(const rapidjson::Value &v
         m_totalPageNumberHasBeenSet = true;
     }
 
+    if (value.HasMember("Items") && !value["Items"].IsNull())
+    {
+        if (!value["Items"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ListSemanticModelsRsp.Items` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["Items"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            SemanticModelVO item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_items.push_back(item);
+        }
+        m_itemsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -184,6 +205,21 @@ void ListSemanticModelsRsp::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "TotalPageNumber";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_totalPageNumber, allocator);
+    }
+
+    if (m_itemsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Items";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_items.begin(); itr != m_items.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -299,5 +335,21 @@ void ListSemanticModelsRsp::SetTotalPageNumber(const int64_t& _totalPageNumber)
 bool ListSemanticModelsRsp::TotalPageNumberHasBeenSet() const
 {
     return m_totalPageNumberHasBeenSet;
+}
+
+vector<SemanticModelVO> ListSemanticModelsRsp::GetItems() const
+{
+    return m_items;
+}
+
+void ListSemanticModelsRsp::SetItems(const vector<SemanticModelVO>& _items)
+{
+    m_items = _items;
+    m_itemsHasBeenSet = true;
+}
+
+bool ListSemanticModelsRsp::ItemsHasBeenSet() const
+{
+    return m_itemsHasBeenSet;
 }
 

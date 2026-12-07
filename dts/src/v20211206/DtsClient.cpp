@@ -1190,6 +1190,56 @@ DtsClient::DescribeConsumerGroupsOutcomeCallable DtsClient::DescribeConsumerGrou
     return prom->get_future();
 }
 
+DtsClient::DescribeMigrateAccountListOutcome DtsClient::DescribeMigrateAccountList(const DescribeMigrateAccountListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeMigrateAccountList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeMigrateAccountListResponse rsp = DescribeMigrateAccountListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeMigrateAccountListOutcome(rsp);
+        else
+            return DescribeMigrateAccountListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeMigrateAccountListOutcome(outcome.GetError());
+    }
+}
+
+void DtsClient::DescribeMigrateAccountListAsync(const DescribeMigrateAccountListRequest& request, const DescribeMigrateAccountListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeMigrateAccountListRequest&;
+    using Resp = DescribeMigrateAccountListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeMigrateAccountList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DtsClient::DescribeMigrateAccountListOutcomeCallable DtsClient::DescribeMigrateAccountListCallable(const DescribeMigrateAccountListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeMigrateAccountListOutcome>>();
+    DescribeMigrateAccountListAsync(
+    request,
+    [prom](
+        const DtsClient*,
+        const DescribeMigrateAccountListRequest&,
+        DescribeMigrateAccountListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DtsClient::DescribeMigrateDBInstancesOutcome DtsClient::DescribeMigrateDBInstances(const DescribeMigrateDBInstancesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeMigrateDBInstances");

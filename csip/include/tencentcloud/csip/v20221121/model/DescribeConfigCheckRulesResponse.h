@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取风险规则数量
-                     * @return TotalCount 风险规则数量
+                     * 获取<p>风险规则数量</p>
+                     * @return TotalCount <p>风险规则数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取风险规则列表
-                     * @return RuleList 风险规则列表
+                     * 获取<p>风险规则列表</p>
+                     * @return RuleList <p>风险规则列表</p>
                      * 
                      */
                     std::vector<RiskRuleInfo> GetRuleList() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool RuleListHasBeenSet() const;
 
                     /**
-                     * 获取云厂商类型选项
-                     * @return ProviderList 云厂商类型选项
+                     * 获取<p>云厂商类型选项</p>
+                     * @return ProviderList <p>云厂商类型选项</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetProviderList() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool ProviderListHasBeenSet() const;
 
                     /**
-                     * 获取风险等级类型选项
-                     * @return RiskLevelList 风险等级类型选项
+                     * 获取<p>风险等级类型选项</p>
+                     * @return RiskLevelList <p>风险等级类型选项</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetRiskLevelList() const;
@@ -102,8 +102,8 @@ namespace TencentCloud
                     bool RiskLevelListHasBeenSet() const;
 
                     /**
-                     * 获取处置分类选项
-                     * @return DispositionTypeList 处置分类选项
+                     * 获取<p>处置分类选项</p>
+                     * @return DispositionTypeList <p>处置分类选项</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetDispositionTypeList() const;
@@ -116,8 +116,8 @@ namespace TencentCloud
                     bool DispositionTypeListHasBeenSet() const;
 
                     /**
-                     * 获取检查类型选项
-                     * @return CheckTypeList 检查类型选项
+                     * 获取<p>检查类型选项</p>
+                     * @return CheckTypeList <p>检查类型选项</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetCheckTypeList() const;
@@ -132,37 +132,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 风险规则数量
+                     * <p>风险规则数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 风险规则列表
+                     * <p>风险规则列表</p>
                      */
                     std::vector<RiskRuleInfo> m_ruleList;
                     bool m_ruleListHasBeenSet;
 
                     /**
-                     * 云厂商类型选项
+                     * <p>云厂商类型选项</p>
                      */
                     std::vector<AttributeOptionSet> m_providerList;
                     bool m_providerListHasBeenSet;
 
                     /**
-                     * 风险等级类型选项
+                     * <p>风险等级类型选项</p>
                      */
                     std::vector<AttributeOptionSet> m_riskLevelList;
                     bool m_riskLevelListHasBeenSet;
 
                     /**
-                     * 处置分类选项
+                     * <p>处置分类选项</p>
                      */
                     std::vector<AttributeOptionSet> m_dispositionTypeList;
                     bool m_dispositionTypeListHasBeenSet;
 
                     /**
-                     * 检查类型选项
+                     * <p>检查类型选项</p>
                      */
                     std::vector<AttributeOptionSet> m_checkTypeList;
                     bool m_checkTypeListHasBeenSet;

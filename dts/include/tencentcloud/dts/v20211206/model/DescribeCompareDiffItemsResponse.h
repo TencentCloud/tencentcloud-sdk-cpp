@@ -59,6 +59,34 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
+                     * 获取<p>完整不一致行数</p>
+                     * @return FullCount <p>完整不一致行数</p>
+                     * 
+                     */
+                    int64_t GetFullCount() const;
+
+                    /**
+                     * 判断参数 FullCount 是否已赋值
+                     * @return FullCount 是否已赋值
+                     * 
+                     */
+                    bool FullCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>完整不一致详情下载URL，仅前端下载使用。</p>
+                     * @return DownloadUrl <p>完整不一致详情下载URL，仅前端下载使用。</p>
+                     * 
+                     */
+                    std::string GetDownloadUrl() const;
+
+                    /**
+                     * 判断参数 DownloadUrl 是否已赋值
+                     * @return DownloadUrl 是否已赋值
+                     * 
+                     */
+                    bool DownloadUrlHasBeenSet() const;
+
+                    /**
                      * 获取<p>查询结果详情</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * @return Items <p>查询结果详情</p>
@@ -81,6 +109,18 @@ namespace TencentCloud
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
+
+                    /**
+                     * <p>完整不一致行数</p>
+                     */
+                    int64_t m_fullCount;
+                    bool m_fullCountHasBeenSet;
+
+                    /**
+                     * <p>完整不一致详情下载URL，仅前端下载使用。</p>
+                     */
+                    std::string m_downloadUrl;
+                    bool m_downloadUrlHasBeenSet;
 
                     /**
                      * <p>查询结果详情</p>

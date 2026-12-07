@@ -39,7 +39,12 @@ JobItem::JobItem() :
     m_tradeInfoHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_autoRetryTimeRangeMinutesHasBeenSet(false),
-    m_dumperResumeCtrlHasBeenSet(false)
+    m_dumperResumeCtrlHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false),
+    m_billedShardCountHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_pendingPaymentExpireTimeHasBeenSet(false),
+    m_hasUnpaidOrderHasBeenSet(false)
 {
 }
 
@@ -290,6 +295,56 @@ CoreInternalOutcome JobItem::Deserialize(const rapidjson::Value &value)
         m_dumperResumeCtrlHasBeenSet = true;
     }
 
+    if (value.HasMember("SrcShardCount") && !value["SrcShardCount"].IsNull())
+    {
+        if (!value["SrcShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobItem.SrcShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_srcShardCount = value["SrcShardCount"].GetUint64();
+        m_srcShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("BilledShardCount") && !value["BilledShardCount"].IsNull())
+    {
+        if (!value["BilledShardCount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobItem.BilledShardCount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_billedShardCount = value["BilledShardCount"].GetUint64();
+        m_billedShardCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("PurchaseMode") && !value["PurchaseMode"].IsNull())
+    {
+        if (!value["PurchaseMode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobItem.PurchaseMode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_purchaseMode = string(value["PurchaseMode"].GetString());
+        m_purchaseModeHasBeenSet = true;
+    }
+
+    if (value.HasMember("PendingPaymentExpireTime") && !value["PendingPaymentExpireTime"].IsNull())
+    {
+        if (!value["PendingPaymentExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobItem.PendingPaymentExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_pendingPaymentExpireTime = string(value["PendingPaymentExpireTime"].GetString());
+        m_pendingPaymentExpireTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("HasUnpaidOrder") && !value["HasUnpaidOrder"].IsNull())
+    {
+        if (!value["HasUnpaidOrder"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobItem.HasUnpaidOrder` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_hasUnpaidOrder = value["HasUnpaidOrder"].GetBool();
+        m_hasUnpaidOrderHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -460,6 +515,46 @@ void JobItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allocat
         string key = "DumperResumeCtrl";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_dumperResumeCtrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_srcShardCount, allocator);
+    }
+
+    if (m_billedShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BilledShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_billedShardCount, allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_pendingPaymentExpireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PendingPaymentExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_pendingPaymentExpireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_hasUnpaidOrderHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HasUnpaidOrder";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_hasUnpaidOrder, allocator);
     }
 
 }
@@ -767,5 +862,85 @@ void JobItem::SetDumperResumeCtrl(const string& _dumperResumeCtrl)
 bool JobItem::DumperResumeCtrlHasBeenSet() const
 {
     return m_dumperResumeCtrlHasBeenSet;
+}
+
+uint64_t JobItem::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+void JobItem::SetSrcShardCount(const uint64_t& _srcShardCount)
+{
+    m_srcShardCount = _srcShardCount;
+    m_srcShardCountHasBeenSet = true;
+}
+
+bool JobItem::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
+}
+
+uint64_t JobItem::GetBilledShardCount() const
+{
+    return m_billedShardCount;
+}
+
+void JobItem::SetBilledShardCount(const uint64_t& _billedShardCount)
+{
+    m_billedShardCount = _billedShardCount;
+    m_billedShardCountHasBeenSet = true;
+}
+
+bool JobItem::BilledShardCountHasBeenSet() const
+{
+    return m_billedShardCountHasBeenSet;
+}
+
+string JobItem::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+void JobItem::SetPurchaseMode(const string& _purchaseMode)
+{
+    m_purchaseMode = _purchaseMode;
+    m_purchaseModeHasBeenSet = true;
+}
+
+bool JobItem::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+string JobItem::GetPendingPaymentExpireTime() const
+{
+    return m_pendingPaymentExpireTime;
+}
+
+void JobItem::SetPendingPaymentExpireTime(const string& _pendingPaymentExpireTime)
+{
+    m_pendingPaymentExpireTime = _pendingPaymentExpireTime;
+    m_pendingPaymentExpireTimeHasBeenSet = true;
+}
+
+bool JobItem::PendingPaymentExpireTimeHasBeenSet() const
+{
+    return m_pendingPaymentExpireTimeHasBeenSet;
+}
+
+bool JobItem::GetHasUnpaidOrder() const
+{
+    return m_hasUnpaidOrder;
+}
+
+void JobItem::SetHasUnpaidOrder(const bool& _hasUnpaidOrder)
+{
+    m_hasUnpaidOrder = _hasUnpaidOrder;
+    m_hasUnpaidOrderHasBeenSet = true;
+}
+
+bool JobItem::HasUnpaidOrderHasBeenSet() const
+{
+    return m_hasUnpaidOrderHasBeenSet;
 }
 

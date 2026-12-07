@@ -30,7 +30,8 @@ CreateSSHKeyPairSecretRequest::CreateSSHKeyPairSecretRequest() :
     m_tagsHasBeenSet(false),
     m_sSHKeyNameHasBeenSet(false),
     m_kmsHsmClusterIdHasBeenSet(false),
-    m_encryptTypeHasBeenSet(false)
+    m_encryptTypeHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -110,6 +111,14 @@ string CreateSSHKeyPairSecretRequest::ToJsonString() const
         string key = "EncryptType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_encryptType, allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -246,6 +255,22 @@ void CreateSSHKeyPairSecretRequest::SetEncryptType(const uint64_t& _encryptType)
 bool CreateSSHKeyPairSecretRequest::EncryptTypeHasBeenSet() const
 {
     return m_encryptTypeHasBeenSet;
+}
+
+string CreateSSHKeyPairSecretRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void CreateSSHKeyPairSecretRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool CreateSSHKeyPairSecretRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

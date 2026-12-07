@@ -142,6 +142,7 @@ set(clb_public_header_model
   include/tencentcloud/clb/v20180317/model/BatchModifyTargetWeightResponse.h
   include/tencentcloud/clb/v20180317/model/DescribeLoadBalancerOverviewResponse.h
   include/tencentcloud/clb/v20180317/model/MultiModalityAttachments.h
+  include/tencentcloud/clb/v20180317/model/Credential.h
   include/tencentcloud/clb/v20180317/model/ModifyRuleRequest.h
   include/tencentcloud/clb/v20180317/model/DescribeModelRouterResourcePackagesRequest.h
   include/tencentcloud/clb/v20180317/model/ModifyModelAttributesRequest.h
@@ -627,6 +628,7 @@ set(clb_src
   src/v20180317/model/BatchModifyTargetWeightResponse.cpp
   src/v20180317/model/DescribeLoadBalancerOverviewResponse.cpp
   src/v20180317/model/MultiModalityAttachments.cpp
+  src/v20180317/model/Credential.cpp
   src/v20180317/model/ModifyRuleRequest.cpp
   src/v20180317/model/DescribeModelRouterResourcePackagesRequest.cpp
   src/v20180317/model/ModifyModelAttributesRequest.cpp

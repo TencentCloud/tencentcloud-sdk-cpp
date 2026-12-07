@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/ssm/v20190923/model/SecretAccount.h>
 
 
 namespace TencentCloud
@@ -529,6 +530,27 @@ namespace TencentCloud
                      */
                     bool TargetUinStringHasBeenSet() const;
 
+                    /**
+                     * 获取
+                     * @return Owner 
+                     * 
+                     */
+                    SecretAccount GetOwner() const;
+
+                    /**
+                     * 设置
+                     * @param _owner 
+                     * 
+                     */
+                    void SetOwner(const SecretAccount& _owner);
+
+                    /**
+                     * 判断参数 Owner 是否已赋值
+                     * @return Owner 是否已赋值
+                     * 
+                     */
+                    bool OwnerHasBeenSet() const;
+
                 private:
 
                     /**
@@ -668,6 +690,12 @@ namespace TencentCloud
                      */
                     std::string m_targetUinString;
                     bool m_targetUinStringHasBeenSet;
+
+                    /**
+                     * 
+                     */
+                    SecretAccount m_owner;
+                    bool m_ownerHasBeenSet;
 
                 };
             }

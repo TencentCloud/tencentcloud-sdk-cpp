@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取校验内容 Name或Rule ，两个都要校验时逗号分割
-                     * @return CheckField 校验内容 Name或Rule ，两个都要校验时逗号分割
+                     * 获取<p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
+                     * @return CheckField <p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
                      * 
                      */
                     std::string GetCheckField() const;
 
                     /**
-                     * 设置校验内容 Name或Rule ，两个都要校验时逗号分割
-                     * @param _checkField 校验内容 Name或Rule ，两个都要校验时逗号分割
+                     * 设置<p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
+                     * @param _checkField <p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
                      * 
                      */
                     void SetCheckField(const std::string& _checkField);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool CheckFieldHasBeenSet() const;
 
                     /**
-                     * 获取在事件列表中新增白名时需要提交事件ID
-                     * @return EventId 在事件列表中新增白名时需要提交事件ID
+                     * 获取<p>在事件列表中新增白名时需要提交事件ID</p>
+                     * @return EventId <p>在事件列表中新增白名时需要提交事件ID</p>
                      * 
                      */
                     uint64_t GetEventId() const;
 
                     /**
-                     * 设置在事件列表中新增白名时需要提交事件ID
-                     * @param _eventId 在事件列表中新增白名时需要提交事件ID
+                     * 设置<p>在事件列表中新增白名时需要提交事件ID</p>
+                     * @param _eventId <p>在事件列表中新增白名时需要提交事件ID</p>
                      * 
                      */
                     void SetEventId(const uint64_t& _eventId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool EventIdHasBeenSet() const;
 
                     /**
-                     * 获取填入的规则名称
-                     * @return Name 填入的规则名称
+                     * 获取<p>填入的规则名称</p>
+                     * @return Name <p>填入的规则名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置填入的规则名称
-                     * @param _name 填入的规则名称
+                     * 设置<p>填入的规则名称</p>
+                     * @param _name <p>填入的规则名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
-                     * @return Rule 用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
+                     * 获取<p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
+                     * @return Rule <p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
                      * 
                      */
                     std::string GetRule() const;
 
                     /**
-                     * 设置用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
-                     * @param _rule 用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
+                     * 设置<p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
+                     * @param _rule <p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
                      * 
                      */
                     void SetRule(const std::string& _rule);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool RuleHasBeenSet() const;
 
                     /**
-                     * 获取编辑时传的规则id
-                     * @return Id 编辑时传的规则id
+                     * 获取<p>编辑时传的规则id</p>
+                     * @return Id <p>编辑时传的规则id</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置编辑时传的规则id
-                     * @param _id 编辑时传的规则id
+                     * 设置<p>编辑时传的规则id</p>
+                     * @param _id <p>编辑时传的规则id</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 校验内容 Name或Rule ，两个都要校验时逗号分割
+                     * <p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
                      */
                     std::string m_checkField;
                     bool m_checkFieldHasBeenSet;
 
                     /**
-                     * 在事件列表中新增白名时需要提交事件ID
+                     * <p>在事件列表中新增白名时需要提交事件ID</p>
                      */
                     uint64_t m_eventId;
                     bool m_eventIdHasBeenSet;
 
                     /**
-                     * 填入的规则名称
+                     * <p>填入的规则名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
+                     * <p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
                      */
                     std::string m_rule;
                     bool m_ruleHasBeenSet;
 
                     /**
-                     * 编辑时传的规则id
+                     * <p>编辑时传的规则id</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;

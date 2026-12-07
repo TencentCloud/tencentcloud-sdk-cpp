@@ -126,6 +126,27 @@ namespace TencentCloud
                      */
                     bool InputPathHasBeenSet() const;
 
+                    /**
+                     * 获取<p>任务 ID 列表</p>
+                     * @return JobIds <p>任务 ID 列表</p>
+                     * 
+                     */
+                    std::vector<std::string> GetJobIds() const;
+
+                    /**
+                     * 设置<p>任务 ID 列表</p>
+                     * @param _jobIds <p>任务 ID 列表</p>
+                     * 
+                     */
+                    void SetJobIds(const std::vector<std::string>& _jobIds);
+
+                    /**
+                     * 判断参数 JobIds 是否已赋值
+                     * @return JobIds 是否已赋值
+                     * 
+                     */
+                    bool JobIdsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -151,6 +172,12 @@ namespace TencentCloud
                      */
                     std::string m_inputPath;
                     bool m_inputPathHasBeenSet;
+
+                    /**
+                     * <p>任务 ID 列表</p>
+                     */
+                    std::vector<std::string> m_jobIds;
+                    bool m_jobIdsHasBeenSet;
 
                 };
             }

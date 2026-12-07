@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取记录类型列表
-                     * @return TypeList 记录类型列表
+                     * 获取<p>记录类型列表</p>
+                     * @return TypeList <p>记录类型列表</p>
                      * 
                      */
                     std::vector<std::string> GetTypeList() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 记录类型列表
+                     * <p>记录类型列表</p>
                      */
                     std::vector<std::string> m_typeList;
                     bool m_typeListHasBeenSet;

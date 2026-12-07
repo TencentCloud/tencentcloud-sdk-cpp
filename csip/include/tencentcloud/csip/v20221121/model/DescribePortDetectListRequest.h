@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取边界分析ID
-                     * @return ExposureID 边界分析ID
+                     * 获取<p>边界分析ID</p>
+                     * @return ExposureID <p>边界分析ID</p>
                      * 
                      */
                     uint64_t GetExposureID() const;
 
                     /**
-                     * 设置边界分析ID
-                     * @param _exposureID 边界分析ID
+                     * 设置<p>边界分析ID</p>
+                     * @param _exposureID <p>边界分析ID</p>
                      * 
                      */
                     void SetExposureID(const uint64_t& _exposureID);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取分页大小
-                     * @return Limit 分页大小
+                     * 获取<p>分页大小</p>
+                     * @return Limit <p>分页大小</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置分页大小
-                     * @param _limit 分页大小
+                     * 设置<p>分页大小</p>
+                     * @param _limit <p>分页大小</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取偏移量
-                     * @return Offset 偏移量
+                     * 获取<p>偏移量</p>
+                     * @return Offset <p>偏移量</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置偏移量
-                     * @param _offset 偏移量
+                     * 设置<p>偏移量</p>
+                     * @param _offset <p>偏移量</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -129,7 +129,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 边界分析ID
+                     * <p>边界分析ID</p>
                      */
                     uint64_t m_exposureID;
                     bool m_exposureIDHasBeenSet;
@@ -141,13 +141,13 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * 分页大小
+                     * <p>分页大小</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 偏移量
+                     * <p>偏移量</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;

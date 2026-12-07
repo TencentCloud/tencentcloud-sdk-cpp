@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PlanContentHasBeenSet() const;
 
                     /**
-                     * 获取<p>周期扫描开启状态</p>
-                     * @return CronStatus <p>周期扫描开启状态</p>
+                     * 获取<p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
+                     * @return CronStatus <p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
                      * 
                      */
                     uint64_t GetCronStatus() const;
 
                     /**
-                     * 设置<p>周期扫描开启状态</p>
-                     * @param _cronStatus <p>周期扫描开启状态</p>
+                     * 设置<p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
+                     * @param _cronStatus <p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
                      * 
                      */
                     void SetCronStatus(const uint64_t& _cronStatus);
@@ -187,7 +187,7 @@ namespace TencentCloud
                     bool m_planContentHasBeenSet;
 
                     /**
-                     * <p>周期扫描开启状态</p>
+                     * <p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
                      */
                     uint64_t m_cronStatus;
                     bool m_cronStatusHasBeenSet;

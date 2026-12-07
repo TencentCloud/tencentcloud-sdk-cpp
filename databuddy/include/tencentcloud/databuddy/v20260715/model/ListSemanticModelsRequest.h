@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/databuddy/v20260715/model/OrderBy.h>
 
 
 namespace TencentCloud
@@ -85,15 +86,15 @@ namespace TencentCloud
                     bool IdListHasBeenSet() const;
 
                     /**
-                     * 获取<p>关键词</p>
-                     * @return KeyWord <p>关键词</p>
+                     * 获取<p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
+                     * @return KeyWord <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
                      * 
                      */
                     std::string GetKeyWord() const;
 
                     /**
-                     * 设置<p>关键词</p>
-                     * @param _keyWord <p>关键词</p>
+                     * 设置<p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
+                     * @param _keyWord <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
                      * 
                      */
                     void SetKeyWord(const std::string& _keyWord);
@@ -104,6 +105,27 @@ namespace TencentCloud
                      * 
                      */
                     bool KeyWordHasBeenSet() const;
+
+                    /**
+                     * 获取<p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+                     * @return Keyword <p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+                     * 
+                     */
+                    std::string GetKeyword() const;
+
+                    /**
+                     * 设置<p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+                     * @param _keyword <p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+                     * 
+                     */
+                    void SetKeyword(const std::string& _keyword);
+
+                    /**
+                     * 判断参数 Keyword 是否已赋值
+                     * @return Keyword 是否已赋值
+                     * 
+                     */
+                    bool KeywordHasBeenSet() const;
 
                     /**
                      * 获取<p>负责人列表</p>
@@ -378,6 +400,27 @@ namespace TencentCloud
                      */
                     bool DomainIdListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+                     * @return OrderBys <p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+                     * 
+                     */
+                    std::vector<OrderBy> GetOrderBys() const;
+
+                    /**
+                     * 设置<p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+                     * @param _orderBys <p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+                     * 
+                     */
+                    void SetOrderBys(const std::vector<OrderBy>& _orderBys);
+
+                    /**
+                     * 判断参数 OrderBys 是否已赋值
+                     * @return OrderBys 是否已赋值
+                     * 
+                     */
+                    bool OrderBysHasBeenSet() const;
+
                 private:
 
                     /**
@@ -393,10 +436,16 @@ namespace TencentCloud
                     bool m_idListHasBeenSet;
 
                     /**
-                     * <p>关键词</p>
+                     * <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
                      */
                     std::string m_keyWord;
                     bool m_keyWordHasBeenSet;
+
+                    /**
+                     * <p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+                     */
+                    std::string m_keyword;
+                    bool m_keywordHasBeenSet;
 
                     /**
                      * <p>负责人列表</p>
@@ -475,6 +524,12 @@ namespace TencentCloud
                      */
                     std::vector<int64_t> m_domainIdList;
                     bool m_domainIdListHasBeenSet;
+
+                    /**
+                     * <p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+                     */
+                    std::vector<OrderBy> m_orderBys;
+                    bool m_orderBysHasBeenSet;
 
                 };
             }

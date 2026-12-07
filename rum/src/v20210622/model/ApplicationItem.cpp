@@ -31,7 +31,8 @@ ApplicationItem::ApplicationItem() :
     m_excludeIgnoredErrorsHasBeenSet(false),
     m_statusHasBeenSet(false),
     m_createdAtHasBeenSet(false),
-    m_apmInstanceIdsHasBeenSet(false)
+    m_apmInstanceIdsHasBeenSet(false),
+    m_apmBindingsHasBeenSet(false)
 {
 }
 
@@ -153,6 +154,26 @@ CoreInternalOutcome ApplicationItem::Deserialize(const rapidjson::Value &value)
         m_apmInstanceIdsHasBeenSet = true;
     }
 
+    if (value.HasMember("ApmBindings") && !value["ApmBindings"].IsNull())
+    {
+        if (!value["ApmBindings"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ApplicationItem.ApmBindings` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ApmBindings"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            TDEMApmBinding item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_apmBindings.push_back(item);
+        }
+        m_apmBindingsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -250,6 +271,21 @@ void ApplicationItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
         for (auto itr = m_apmInstanceIds.begin(); itr != m_apmInstanceIds.end(); ++itr)
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_apmBindingsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ApmBindings";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_apmBindings.begin(); itr != m_apmBindings.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
     }
 
@@ -430,5 +466,21 @@ void ApplicationItem::SetApmInstanceIds(const vector<string>& _apmInstanceIds)
 bool ApplicationItem::ApmInstanceIdsHasBeenSet() const
 {
     return m_apmInstanceIdsHasBeenSet;
+}
+
+vector<TDEMApmBinding> ApplicationItem::GetApmBindings() const
+{
+    return m_apmBindings;
+}
+
+void ApplicationItem::SetApmBindings(const vector<TDEMApmBinding>& _apmBindings)
+{
+    m_apmBindings = _apmBindings;
+    m_apmBindingsHasBeenSet = true;
+}
+
+bool ApplicationItem::ApmBindingsHasBeenSet() const
+{
+    return m_apmBindingsHasBeenSet;
 }
 

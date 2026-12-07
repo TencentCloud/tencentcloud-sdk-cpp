@@ -29,6 +29,7 @@
 #include <tencentcloud/dts/v20211206/model/KeyValuePairOption.h>
 #include <tencentcloud/dts/v20211206/model/RateLimit.h>
 #include <tencentcloud/dts/v20211206/model/SkipDdlOnError.h>
+#include <tencentcloud/dts/v20211206/model/AccountOption.h>
 
 
 namespace TencentCloud
@@ -265,6 +266,27 @@ namespace TencentCloud
                      */
                     bool SkipDdlOnErrorHasBeenSet() const;
 
+                    /**
+                     * 获取<p>账号列表</p>
+                     * @return AccountList <p>账号列表</p>
+                     * 
+                     */
+                    std::vector<AccountOption> GetAccountList() const;
+
+                    /**
+                     * 设置<p>账号列表</p>
+                     * @param _accountList <p>账号列表</p>
+                     * 
+                     */
+                    void SetAccountList(const std::vector<AccountOption>& _accountList);
+
+                    /**
+                     * 判断参数 AccountList 是否已赋值
+                     * @return AccountList 是否已赋值
+                     * 
+                     */
+                    bool AccountListHasBeenSet() const;
+
                 private:
 
                     /**
@@ -327,6 +349,12 @@ namespace TencentCloud
                      */
                     SkipDdlOnError m_skipDdlOnError;
                     bool m_skipDdlOnErrorHasBeenSet;
+
+                    /**
+                     * <p>账号列表</p>
+                     */
+                    std::vector<AccountOption> m_accountList;
+                    bool m_accountListHasBeenSet;
 
                 };
             }

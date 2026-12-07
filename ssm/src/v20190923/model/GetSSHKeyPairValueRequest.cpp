@@ -24,7 +24,8 @@ using namespace std;
 
 GetSSHKeyPairValueRequest::GetSSHKeyPairValueRequest() :
     m_secretNameHasBeenSet(false),
-    m_sSHKeyIdHasBeenSet(false)
+    m_sSHKeyIdHasBeenSet(false),
+    m_secretOwnerAppIdHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string GetSSHKeyPairValueRequest::ToJsonString() const
         string key = "SSHKeyId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_sSHKeyId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_secretOwnerAppIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SecretOwnerAppId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_secretOwnerAppId, allocator);
     }
 
 
@@ -89,6 +98,22 @@ void GetSSHKeyPairValueRequest::SetSSHKeyId(const string& _sSHKeyId)
 bool GetSSHKeyPairValueRequest::SSHKeyIdHasBeenSet() const
 {
     return m_sSHKeyIdHasBeenSet;
+}
+
+uint64_t GetSSHKeyPairValueRequest::GetSecretOwnerAppId() const
+{
+    return m_secretOwnerAppId;
+}
+
+void GetSSHKeyPairValueRequest::SetSecretOwnerAppId(const uint64_t& _secretOwnerAppId)
+{
+    m_secretOwnerAppId = _secretOwnerAppId;
+    m_secretOwnerAppIdHasBeenSet = true;
+}
+
+bool GetSSHKeyPairValueRequest::SecretOwnerAppIdHasBeenSet() const
+{
+    return m_secretOwnerAppIdHasBeenSet;
 }
 
 

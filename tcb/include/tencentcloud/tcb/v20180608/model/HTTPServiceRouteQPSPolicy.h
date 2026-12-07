@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取QPS值，每秒请求次数
-                     * @return QPSTotal QPS值，每秒请求次数
+                     * 获取<p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
+                     * @return QPSTotal <p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
                      * 
                      */
                     int64_t GetQPSTotal() const;
 
                     /**
-                     * 设置QPS值，每秒请求次数
-                     * @param _qPSTotal QPS值，每秒请求次数
+                     * 设置<p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
+                     * @param _qPSTotal <p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
                      * 
                      */
                     void SetQPSTotal(const int64_t& _qPSTotal);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool QPSTotalHasBeenSet() const;
 
                     /**
-                     * 获取客户端限频配置
-                     * @return QPSPerClient 客户端限频配置
+                     * 获取<p>客户端限频配置</p>
+                     * @return QPSPerClient <p>客户端限频配置</p>
                      * 
                      */
                     HTTPServiceQPSPerClient GetQPSPerClient() const;
 
                     /**
-                     * 设置客户端限频配置
-                     * @param _qPSPerClient 客户端限频配置
+                     * 设置<p>客户端限频配置</p>
+                     * @param _qPSPerClient <p>客户端限频配置</p>
                      * 
                      */
                     void SetQPSPerClient(const HTTPServiceQPSPerClient& _qPSPerClient);
@@ -92,13 +92,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * QPS值，每秒请求次数
+                     * <p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
                      */
                     int64_t m_qPSTotal;
                     bool m_qPSTotalHasBeenSet;
 
                     /**
-                     * 客户端限频配置
+                     * <p>客户端限频配置</p>
                      */
                     HTTPServiceQPSPerClient m_qPSPerClient;
                     bool m_qPSPerClientHasBeenSet;

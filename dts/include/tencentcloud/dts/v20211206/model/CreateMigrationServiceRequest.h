@@ -211,6 +211,48 @@ namespace TencentCloud
                      */
                     bool TagsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * @return PurchaseMode <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * 
+                     */
+                    std::string GetPurchaseMode() const;
+
+                    /**
+                     * 设置<p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * @param _purchaseMode <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     * 
+                     */
+                    void SetPurchaseMode(const std::string& _purchaseMode);
+
+                    /**
+                     * 判断参数 PurchaseMode 是否已赋值
+                     * @return PurchaseMode 是否已赋值
+                     * 
+                     */
+                    bool PurchaseModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * @return SrcShardCount <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * 
+                     */
+                    uint64_t GetSrcShardCount() const;
+
+                    /**
+                     * 设置<p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * @param _srcShardCount <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     * 
+                     */
+                    void SetSrcShardCount(const uint64_t& _srcShardCount);
+
+                    /**
+                     * 判断参数 SrcShardCount 是否已赋值
+                     * @return SrcShardCount 是否已赋值
+                     * 
+                     */
+                    bool SrcShardCountHasBeenSet() const;
+
                 private:
 
                     /**
@@ -260,6 +302,18 @@ namespace TencentCloud
                      */
                     std::vector<TagItem> m_tags;
                     bool m_tagsHasBeenSet;
+
+                    /**
+                     * <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+                     */
+                    std::string m_purchaseMode;
+                    bool m_purchaseModeHasBeenSet;
+
+                    /**
+                     * <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+                     */
+                    uint64_t m_srcShardCount;
+                    bool m_srcShardCountHasBeenSet;
 
                 };
             }

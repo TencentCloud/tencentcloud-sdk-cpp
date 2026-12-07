@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取云边界分析ID集合
-                     * @return ExposureIDs 云边界分析ID集合
+                     * 获取<p>云边界分析ID集合</p>
+                     * @return ExposureIDs <p>云边界分析ID集合</p>
                      * 
                      */
                     std::vector<uint64_t> GetExposureIDs() const;
 
                     /**
-                     * 设置云边界分析ID集合
-                     * @param _exposureIDs 云边界分析ID集合
+                     * 设置<p>云边界分析ID集合</p>
+                     * @param _exposureIDs <p>云边界分析ID集合</p>
                      * 
                      */
                     void SetExposureIDs(const std::vector<uint64_t>& _exposureIDs);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ExposureIDsHasBeenSet() const;
 
                     /**
-                     * 获取标签
-                     * @return Tag 标签
+                     * 获取<p>标签</p>
+                     * @return Tag <p>标签</p>
                      * 
                      */
                     std::string GetTag() const;
 
                     /**
-                     * 设置标签
-                     * @param _tag 标签
+                     * 设置<p>标签</p>
+                     * @param _tag <p>标签</p>
                      * 
                      */
                     void SetTag(const std::string& _tag);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return Comment 备注
+                     * 获取<p>备注</p>
+                     * @return Comment <p>备注</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置备注
-                     * @param _comment 备注
+                     * 设置<p>备注</p>
+                     * @param _comment <p>备注</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -129,13 +129,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 云边界分析ID集合
+                     * <p>云边界分析ID集合</p>
                      */
                     std::vector<uint64_t> m_exposureIDs;
                     bool m_exposureIDsHasBeenSet;
 
                     /**
-                     * 标签
+                     * <p>标签</p>
                      */
                     std::string m_tag;
                     bool m_tagHasBeenSet;
@@ -147,7 +147,7 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;

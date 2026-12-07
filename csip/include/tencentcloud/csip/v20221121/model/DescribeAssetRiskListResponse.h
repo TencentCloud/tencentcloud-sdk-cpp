@@ -47,8 +47,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资产视角下风险数量
-                     * @return TotalCount 资产视角下风险数量
+                     * 获取<p>资产视角下风险数量</p>
+                     * @return TotalCount <p>资产视角下风险数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -61,8 +61,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取资产视角下风险列表
-                     * @return AssetRiskList 资产视角下风险列表
+                     * 获取<p>资产视角下风险列表</p>
+                     * @return AssetRiskList <p>资产视角下风险列表</p>
                      * 
                      */
                     std::vector<AssetRiskItem> GetAssetRiskList() const;
@@ -75,8 +75,8 @@ namespace TencentCloud
                     bool AssetRiskListHasBeenSet() const;
 
                     /**
-                     * 获取等保规范名称集合
-                     * @return StandardNameList 等保规范名称集合
+                     * 获取<p>等保规范名称集合</p>
+                     * @return StandardNameList <p>等保规范名称集合</p>
                      * 
                      */
                     std::vector<StandardItem> GetStandardNameList() const;
@@ -89,8 +89,8 @@ namespace TencentCloud
                     bool StandardNameListHasBeenSet() const;
 
                     /**
-                     * 获取资产类型集合
-                     * @return AssetTypeList 资产类型集合
+                     * 获取<p>资产类型集合</p>
+                     * @return AssetTypeList <p>资产类型集合</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetAssetTypeList() const;
@@ -105,25 +105,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资产视角下风险数量
+                     * <p>资产视角下风险数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 资产视角下风险列表
+                     * <p>资产视角下风险列表</p>
                      */
                     std::vector<AssetRiskItem> m_assetRiskList;
                     bool m_assetRiskListHasBeenSet;
 
                     /**
-                     * 等保规范名称集合
+                     * <p>等保规范名称集合</p>
                      */
                     std::vector<StandardItem> m_standardNameList;
                     bool m_standardNameListHasBeenSet;
 
                     /**
-                     * 资产类型集合
+                     * <p>资产类型集合</p>
                      */
                     std::vector<AttributeOptionSet> m_assetTypeList;
                     bool m_assetTypeListHasBeenSet;

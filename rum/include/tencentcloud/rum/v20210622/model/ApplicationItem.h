@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/rum/v20210622/model/TDEMApmBinding.h>
 
 
 namespace TencentCloud
@@ -277,6 +278,27 @@ namespace TencentCloud
                      */
                     bool ApmInstanceIdsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>绑定的apm实例列表</p>
+                     * @return ApmBindings <p>绑定的apm实例列表</p>
+                     * 
+                     */
+                    std::vector<TDEMApmBinding> GetApmBindings() const;
+
+                    /**
+                     * 设置<p>绑定的apm实例列表</p>
+                     * @param _apmBindings <p>绑定的apm实例列表</p>
+                     * 
+                     */
+                    void SetApmBindings(const std::vector<TDEMApmBinding>& _apmBindings);
+
+                    /**
+                     * 判断参数 ApmBindings 是否已赋值
+                     * @return ApmBindings 是否已赋值
+                     * 
+                     */
+                    bool ApmBindingsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -344,6 +366,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_apmInstanceIds;
                     bool m_apmInstanceIdsHasBeenSet;
+
+                    /**
+                     * <p>绑定的apm实例列表</p>
+                     */
+                    std::vector<TDEMApmBinding> m_apmBindings;
+                    bool m_apmBindingsHasBeenSet;
 
                 };
             }

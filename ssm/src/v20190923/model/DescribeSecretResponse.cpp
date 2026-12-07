@@ -46,7 +46,8 @@ DescribeSecretResponse::DescribeSecretResponse() :
     m_createUinStringHasBeenSet(false),
     m_targetUinStringHasBeenSet(false),
     m_accountInfoListHasBeenSet(false),
-    m_nextRotationTimeHasBeenSet(false)
+    m_nextRotationTimeHasBeenSet(false),
+    m_ownerHasBeenSet(false)
 {
 }
 
@@ -327,6 +328,23 @@ CoreInternalOutcome DescribeSecretResponse::Deserialize(const string &payload)
         m_nextRotationTimeHasBeenSet = true;
     }
 
+    if (rsp.HasMember("Owner") && !rsp["Owner"].IsNull())
+    {
+        if (!rsp["Owner"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `Owner` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_owner.Deserialize(rsp["Owner"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_ownerHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -531,6 +549,15 @@ string DescribeSecretResponse::ToJsonString() const
         string key = "NextRotationTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_nextRotationTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Owner";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_owner.ToJsonObject(value[key.c_str()], allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -773,6 +800,16 @@ string DescribeSecretResponse::GetNextRotationTime() const
 bool DescribeSecretResponse::NextRotationTimeHasBeenSet() const
 {
     return m_nextRotationTimeHasBeenSet;
+}
+
+SecretAccount DescribeSecretResponse::GetOwner() const
+{
+    return m_owner;
+}
+
+bool DescribeSecretResponse::OwnerHasBeenSet() const
+{
+    return m_ownerHasBeenSet;
 }
 
 

@@ -59,7 +59,8 @@ EventContent::EventContent() :
     m_createAigcAdvancedCustomElementCompleteEventHasBeenSet(false),
     m_createAigcCustomVoiceCompleteEventHasBeenSet(false),
     m_describeAigcFaceInfoAsyncCompleteEventHasBeenSet(false),
-    m_aigcHunyuan3DCompleteEventHasBeenSet(false)
+    m_aigcHunyuan3DCompleteEventHasBeenSet(false),
+    m_cloneViralCompleteEventHasBeenSet(false)
 {
 }
 
@@ -717,6 +718,23 @@ CoreInternalOutcome EventContent::Deserialize(const rapidjson::Value &value)
         m_aigcHunyuan3DCompleteEventHasBeenSet = true;
     }
 
+    if (value.HasMember("CloneViralCompleteEvent") && !value["CloneViralCompleteEvent"].IsNull())
+    {
+        if (!value["CloneViralCompleteEvent"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `EventContent.CloneViralCompleteEvent` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_cloneViralCompleteEvent.Deserialize(value["CloneViralCompleteEvent"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_cloneViralCompleteEventHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1071,6 +1089,15 @@ void EventContent::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_aigcHunyuan3DCompleteEvent.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_cloneViralCompleteEventHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CloneViralCompleteEvent";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_cloneViralCompleteEvent.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -1698,5 +1725,21 @@ void EventContent::SetAigcHunyuan3DCompleteEvent(const AigcHunyuan3DTask& _aigcH
 bool EventContent::AigcHunyuan3DCompleteEventHasBeenSet() const
 {
     return m_aigcHunyuan3DCompleteEventHasBeenSet;
+}
+
+CloneViralTask EventContent::GetCloneViralCompleteEvent() const
+{
+    return m_cloneViralCompleteEvent;
+}
+
+void EventContent::SetCloneViralCompleteEvent(const CloneViralTask& _cloneViralCompleteEvent)
+{
+    m_cloneViralCompleteEvent = _cloneViralCompleteEvent;
+    m_cloneViralCompleteEventHasBeenSet = true;
+}
+
+bool EventContent::CloneViralCompleteEventHasBeenSet() const
+{
+    return m_cloneViralCompleteEventHasBeenSet;
 }
 

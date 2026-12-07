@@ -89,6 +89,27 @@ namespace TencentCloud
                     bool EditionHasBeenSet() const;
 
                     /**
+                     * 获取<p>产出类型清单，取值由标注模式定义</p>
+                     * @return OutputList <p>产出类型清单，取值由标注模式定义</p>
+                     * 
+                     */
+                    std::vector<std::string> GetOutputList() const;
+
+                    /**
+                     * 设置<p>产出类型清单，取值由标注模式定义</p>
+                     * @param _outputList <p>产出类型清单，取值由标注模式定义</p>
+                     * 
+                     */
+                    void SetOutputList(const std::vector<std::string>& _outputList);
+
+                    /**
+                     * 判断参数 OutputList 是否已赋值
+                     * @return OutputList 是否已赋值
+                     * 
+                     */
+                    bool OutputListHasBeenSet() const;
+
+                    /**
                      * 获取<p>通用扩展参数，json格式字符串</p>
                      * @return ExtraParams <p>通用扩展参数，json格式字符串</p>
                      * 
@@ -122,6 +143,12 @@ namespace TencentCloud
                      */
                     std::string m_edition;
                     bool m_editionHasBeenSet;
+
+                    /**
+                     * <p>产出类型清单，取值由标注模式定义</p>
+                     */
+                    std::vector<std::string> m_outputList;
+                    bool m_outputListHasBeenSet;
 
                     /**
                      * <p>通用扩展参数，json格式字符串</p>

@@ -167,6 +167,8 @@
 #include <tencentcloud/tcb/v20180608/model/DescribePlatformCreditsUsageDetailResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribePlatformEnvUsageRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribePlatformEnvUsageResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DescribePlatformHTTPServiceCachePurgeTaskRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DescribePlatformHTTPServiceCachePurgeTaskResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribePlatformHTTPServiceRouteRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribePlatformHTTPServiceRouteResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribePlatformsRequest.h>
@@ -251,6 +253,8 @@
 #include <tencentcloud/tcb/v20180608/model/PreviewPGUserMigrationsResponse.h>
 #include <tencentcloud/tcb/v20180608/model/PurgeHTTPServiceCacheRequest.h>
 #include <tencentcloud/tcb/v20180608/model/PurgeHTTPServiceCacheResponse.h>
+#include <tencentcloud/tcb/v20180608/model/PurgePlatformHTTPServiceCacheRequest.h>
+#include <tencentcloud/tcb/v20180608/model/PurgePlatformHTTPServiceCacheResponse.h>
 #include <tencentcloud/tcb/v20180608/model/PushPGUserMigrationsRequest.h>
 #include <tencentcloud/tcb/v20180608/model/PushPGUserMigrationsResponse.h>
 #include <tencentcloud/tcb/v20180608/model/ReleaseEnvRequest.h>
@@ -513,6 +517,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribePlatformEnvUsageResponse> DescribePlatformEnvUsageOutcome;
                 typedef std::future<DescribePlatformEnvUsageOutcome> DescribePlatformEnvUsageOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribePlatformEnvUsageRequest&, DescribePlatformEnvUsageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformEnvUsageAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribePlatformHTTPServiceCachePurgeTaskResponse> DescribePlatformHTTPServiceCachePurgeTaskOutcome;
+                typedef std::future<DescribePlatformHTTPServiceCachePurgeTaskOutcome> DescribePlatformHTTPServiceCachePurgeTaskOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DescribePlatformHTTPServiceCachePurgeTaskRequest&, DescribePlatformHTTPServiceCachePurgeTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformHTTPServiceCachePurgeTaskAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribePlatformHTTPServiceRouteResponse> DescribePlatformHTTPServiceRouteOutcome;
                 typedef std::future<DescribePlatformHTTPServiceRouteOutcome> DescribePlatformHTTPServiceRouteOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribePlatformHTTPServiceRouteRequest&, DescribePlatformHTTPServiceRouteOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformHTTPServiceRouteAsyncHandler;
@@ -639,6 +646,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::PurgeHTTPServiceCacheResponse> PurgeHTTPServiceCacheOutcome;
                 typedef std::future<PurgeHTTPServiceCacheOutcome> PurgeHTTPServiceCacheOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::PurgeHTTPServiceCacheRequest&, PurgeHTTPServiceCacheOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PurgeHTTPServiceCacheAsyncHandler;
+                typedef Outcome<Core::Error, Model::PurgePlatformHTTPServiceCacheResponse> PurgePlatformHTTPServiceCacheOutcome;
+                typedef std::future<PurgePlatformHTTPServiceCacheOutcome> PurgePlatformHTTPServiceCacheOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::PurgePlatformHTTPServiceCacheRequest&, PurgePlatformHTTPServiceCacheOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PurgePlatformHTTPServiceCacheAsyncHandler;
                 typedef Outcome<Core::Error, Model::PushPGUserMigrationsResponse> PushPGUserMigrationsOutcome;
                 typedef std::future<PushPGUserMigrationsOutcome> PushPGUserMigrationsOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::PushPGUserMigrationsRequest&, PushPGUserMigrationsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PushPGUserMigrationsAsyncHandler;
@@ -1468,6 +1478,15 @@ namespace TencentCloud
                 DescribePlatformEnvUsageOutcomeCallable DescribePlatformEnvUsageCallable(const Model::DescribePlatformEnvUsageRequest& request);
 
                 /**
+                 *本接口DescribePlatformHTTPServiceCachePurgeTask为只读查询，不修改任何缓存或平台资源，仅返回指定平台下域名缓存刷新任务的状态与时间等信息。通过PurgePlatformHTTPServiceCache清除域名缓存后，可通过此接口传入任务id可查询清除任务状态、时间、缓存类型等信息。也可通过此接口查询历史任务记录。
+                 * @param req DescribePlatformHTTPServiceCachePurgeTaskRequest
+                 * @return DescribePlatformHTTPServiceCachePurgeTaskOutcome
+                 */
+                DescribePlatformHTTPServiceCachePurgeTaskOutcome DescribePlatformHTTPServiceCachePurgeTask(const Model::DescribePlatformHTTPServiceCachePurgeTaskRequest &request);
+                void DescribePlatformHTTPServiceCachePurgeTaskAsync(const Model::DescribePlatformHTTPServiceCachePurgeTaskRequest& request, const DescribePlatformHTTPServiceCachePurgeTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribePlatformHTTPServiceCachePurgeTaskOutcomeCallable DescribePlatformHTTPServiceCachePurgeTaskCallable(const Model::DescribePlatformHTTPServiceCachePurgeTaskRequest& request);
+
+                /**
                  *本接口DescribeHTTPServiceRoute用于查询平台版下HTTP访问服务路由信息。可通过Filters过滤。如果不存在不会返回错误。HTTP访问服务提供了默认域名，通过本接口可直接获取默认域名。前置需已开通 HTTP 访问服务；调用CreateHTTPServiceRoute或者ModifyHTTPServiceRoute后可使用本接口查询创建或者修改结果
                  * @param req DescribePlatformHTTPServiceRouteRequest
                  * @return DescribePlatformHTTPServiceRouteOutcome
@@ -1888,6 +1907,15 @@ Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户�
                 PurgeHTTPServiceCacheOutcome PurgeHTTPServiceCache(const Model::PurgeHTTPServiceCacheRequest &request);
                 void PurgeHTTPServiceCacheAsync(const Model::PurgeHTTPServiceCacheRequest& request, const PurgeHTTPServiceCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 PurgeHTTPServiceCacheOutcomeCallable PurgeHTTPServiceCacheCallable(const Model::PurgeHTTPServiceCacheRequest& request);
+
+                /**
+                 *本接口PurgePlatformHTTPServiceCache为异步操作，清除指定平台下 HTTPService 域名的缓存，操作不可逆，仅影响指定 Domain 的缓存命中，不影响源站数据。用于清除HTTP访问服务域名缓存。支持刷新CDN和EO两种类型。清除缓存后会生成任务id，通过DescribePlatformHTTPServiceCachePurgeTask传入任务id可查询任务进度和详细信息。
+                 * @param req PurgePlatformHTTPServiceCacheRequest
+                 * @return PurgePlatformHTTPServiceCacheOutcome
+                 */
+                PurgePlatformHTTPServiceCacheOutcome PurgePlatformHTTPServiceCache(const Model::PurgePlatformHTTPServiceCacheRequest &request);
+                void PurgePlatformHTTPServiceCacheAsync(const Model::PurgePlatformHTTPServiceCacheRequest& request, const PurgePlatformHTTPServiceCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                PurgePlatformHTTPServiceCacheOutcomeCallable PurgePlatformHTTPServiceCacheCallable(const Model::PurgePlatformHTTPServiceCacheRequest& request);
 
                 /**
                  *本接口（PushPGUserMigrations）用于批量应用Migrations。

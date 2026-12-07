@@ -25,7 +25,8 @@ using namespace std;
 
 RegenerateKeysResponse::RegenerateKeysResponse() :
     m_failedKeyIdsHasBeenSet(false),
-    m_regeneratedKeysHasBeenSet(false)
+    m_regeneratedKeysHasBeenSet(false),
+    m_skippedKeyIdsHasBeenSet(false)
 {
 }
 
@@ -96,6 +97,19 @@ CoreInternalOutcome RegenerateKeysResponse::Deserialize(const string &payload)
         m_regeneratedKeysHasBeenSet = true;
     }
 
+    if (rsp.HasMember("SkippedKeyIds") && !rsp["SkippedKeyIds"].IsNull())
+    {
+        if (!rsp["SkippedKeyIds"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `SkippedKeyIds` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["SkippedKeyIds"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_skippedKeyIds.push_back((*itr).GetString());
+        }
+        m_skippedKeyIdsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -134,6 +148,19 @@ string RegenerateKeysResponse::ToJsonString() const
         }
     }
 
+    if (m_skippedKeyIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SkippedKeyIds";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_skippedKeyIds.begin(); itr != m_skippedKeyIds.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
     iKey.SetString(key.c_str(), allocator);
@@ -164,6 +191,16 @@ vector<RegeneratedKey> RegenerateKeysResponse::GetRegeneratedKeys() const
 bool RegenerateKeysResponse::RegeneratedKeysHasBeenSet() const
 {
     return m_regeneratedKeysHasBeenSet;
+}
+
+vector<string> RegenerateKeysResponse::GetSkippedKeyIds() const
+{
+    return m_skippedKeyIds;
+}
+
+bool RegenerateKeysResponse::SkippedKeyIdsHasBeenSet() const
+{
+    return m_skippedKeyIdsHasBeenSet;
 }
 
 

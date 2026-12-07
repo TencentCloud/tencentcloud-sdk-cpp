@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/tcb/v20180608/model/HTTPServiceHeadersHandler.h>
 #include <tencentcloud/tcb/v20180608/model/HTTPServiceCacheSet.h>
+#include <tencentcloud/tcb/v20180608/model/HTTPServiceSecuritySet.h>
 
 
 namespace TencentCloud
@@ -37,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * HTTPService 路由扩展字段
+                * HTTPService 路由扩展字段，支持自定义headers、缓存配置、安全防护配置
                 */
                 class HTTPServiceExtension : public AbstractModel
                 {
@@ -90,6 +91,27 @@ namespace TencentCloud
                      */
                     bool CacheHasBeenSet() const;
 
+                    /**
+                     * 获取<p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+                     * @return Security <p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+                     * 
+                     */
+                    HTTPServiceSecuritySet GetSecurity() const;
+
+                    /**
+                     * 设置<p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+                     * @param _security <p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+                     * 
+                     */
+                    void SetSecurity(const HTTPServiceSecuritySet& _security);
+
+                    /**
+                     * 判断参数 Security 是否已赋值
+                     * @return Security 是否已赋值
+                     * 
+                     */
+                    bool SecurityHasBeenSet() const;
+
                 private:
 
                     /**
@@ -103,6 +125,12 @@ namespace TencentCloud
                      */
                     HTTPServiceCacheSet m_cache;
                     bool m_cacheHasBeenSet;
+
+                    /**
+                     * <p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+                     */
+                    HTTPServiceSecuritySet m_security;
+                    bool m_securityHasBeenSet;
 
                 };
             }

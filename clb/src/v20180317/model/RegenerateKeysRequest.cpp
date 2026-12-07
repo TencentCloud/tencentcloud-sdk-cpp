@@ -24,7 +24,8 @@ using namespace std;
 
 RegenerateKeysRequest::RegenerateKeysRequest() :
     m_modelRouterIdHasBeenSet(false),
-    m_keyIdsHasBeenSet(false)
+    m_keyIdsHasBeenSet(false),
+    m_oldKeyRetentionPeriodHasBeenSet(false)
 {
 }
 
@@ -54,6 +55,14 @@ string RegenerateKeysRequest::ToJsonString() const
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_oldKeyRetentionPeriodHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OldKeyRetentionPeriod";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_oldKeyRetentionPeriod, allocator);
     }
 
 
@@ -94,6 +103,22 @@ void RegenerateKeysRequest::SetKeyIds(const vector<string>& _keyIds)
 bool RegenerateKeysRequest::KeyIdsHasBeenSet() const
 {
     return m_keyIdsHasBeenSet;
+}
+
+uint64_t RegenerateKeysRequest::GetOldKeyRetentionPeriod() const
+{
+    return m_oldKeyRetentionPeriod;
+}
+
+void RegenerateKeysRequest::SetOldKeyRetentionPeriod(const uint64_t& _oldKeyRetentionPeriod)
+{
+    m_oldKeyRetentionPeriod = _oldKeyRetentionPeriod;
+    m_oldKeyRetentionPeriodHasBeenSet = true;
+}
+
+bool RegenerateKeysRequest::OldKeyRetentionPeriodHasBeenSet() const
+{
+    return m_oldKeyRetentionPeriodHasBeenSet;
 }
 
 

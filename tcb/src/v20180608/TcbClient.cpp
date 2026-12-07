@@ -3640,6 +3640,56 @@ TcbClient::DescribePlatformEnvUsageOutcomeCallable TcbClient::DescribePlatformEn
     return prom->get_future();
 }
 
+TcbClient::DescribePlatformHTTPServiceCachePurgeTaskOutcome TcbClient::DescribePlatformHTTPServiceCachePurgeTask(const DescribePlatformHTTPServiceCachePurgeTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePlatformHTTPServiceCachePurgeTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePlatformHTTPServiceCachePurgeTaskResponse rsp = DescribePlatformHTTPServiceCachePurgeTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePlatformHTTPServiceCachePurgeTaskOutcome(rsp);
+        else
+            return DescribePlatformHTTPServiceCachePurgeTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePlatformHTTPServiceCachePurgeTaskOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DescribePlatformHTTPServiceCachePurgeTaskAsync(const DescribePlatformHTTPServiceCachePurgeTaskRequest& request, const DescribePlatformHTTPServiceCachePurgeTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePlatformHTTPServiceCachePurgeTaskRequest&;
+    using Resp = DescribePlatformHTTPServiceCachePurgeTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePlatformHTTPServiceCachePurgeTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DescribePlatformHTTPServiceCachePurgeTaskOutcomeCallable TcbClient::DescribePlatformHTTPServiceCachePurgeTaskCallable(const DescribePlatformHTTPServiceCachePurgeTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePlatformHTTPServiceCachePurgeTaskOutcome>>();
+    DescribePlatformHTTPServiceCachePurgeTaskAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DescribePlatformHTTPServiceCachePurgeTaskRequest&,
+        DescribePlatformHTTPServiceCachePurgeTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TcbClient::DescribePlatformHTTPServiceRouteOutcome TcbClient::DescribePlatformHTTPServiceRoute(const DescribePlatformHTTPServiceRouteRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribePlatformHTTPServiceRoute");
@@ -5732,6 +5782,56 @@ TcbClient::PurgeHTTPServiceCacheOutcomeCallable TcbClient::PurgeHTTPServiceCache
         const TcbClient*,
         const PurgeHTTPServiceCacheRequest&,
         PurgeHTTPServiceCacheOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::PurgePlatformHTTPServiceCacheOutcome TcbClient::PurgePlatformHTTPServiceCache(const PurgePlatformHTTPServiceCacheRequest &request)
+{
+    auto outcome = MakeRequest(request, "PurgePlatformHTTPServiceCache");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        PurgePlatformHTTPServiceCacheResponse rsp = PurgePlatformHTTPServiceCacheResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return PurgePlatformHTTPServiceCacheOutcome(rsp);
+        else
+            return PurgePlatformHTTPServiceCacheOutcome(o.GetError());
+    }
+    else
+    {
+        return PurgePlatformHTTPServiceCacheOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::PurgePlatformHTTPServiceCacheAsync(const PurgePlatformHTTPServiceCacheRequest& request, const PurgePlatformHTTPServiceCacheAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const PurgePlatformHTTPServiceCacheRequest&;
+    using Resp = PurgePlatformHTTPServiceCacheResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "PurgePlatformHTTPServiceCache", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::PurgePlatformHTTPServiceCacheOutcomeCallable TcbClient::PurgePlatformHTTPServiceCacheCallable(const PurgePlatformHTTPServiceCacheRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<PurgePlatformHTTPServiceCacheOutcome>>();
+    PurgePlatformHTTPServiceCacheAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const PurgePlatformHTTPServiceCacheRequest&,
+        PurgePlatformHTTPServiceCacheOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

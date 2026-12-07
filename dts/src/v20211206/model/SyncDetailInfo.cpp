@@ -30,7 +30,8 @@ SyncDetailInfo::SyncDetailInfo() :
     m_messageHasBeenSet(false),
     m_stepInfosHasBeenSet(false),
     m_causeOfCompareDisableHasBeenSet(false),
-    m_errInfoHasBeenSet(false)
+    m_errInfoHasBeenSet(false),
+    m_causeOfSwapDisableHasBeenSet(false)
 {
 }
 
@@ -156,6 +157,16 @@ CoreInternalOutcome SyncDetailInfo::Deserialize(const rapidjson::Value &value)
         m_errInfoHasBeenSet = true;
     }
 
+    if (value.HasMember("CauseOfSwapDisable") && !value["CauseOfSwapDisable"].IsNull())
+    {
+        if (!value["CauseOfSwapDisable"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SyncDetailInfo.CauseOfSwapDisable` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_causeOfSwapDisable = string(value["CauseOfSwapDisable"].GetString());
+        m_causeOfSwapDisableHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -249,6 +260,14 @@ void SyncDetailInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_errInfo.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_causeOfSwapDisableHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CauseOfSwapDisable";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_causeOfSwapDisable.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -412,5 +431,21 @@ void SyncDetailInfo::SetErrInfo(const ErrInfo& _errInfo)
 bool SyncDetailInfo::ErrInfoHasBeenSet() const
 {
     return m_errInfoHasBeenSet;
+}
+
+string SyncDetailInfo::GetCauseOfSwapDisable() const
+{
+    return m_causeOfSwapDisable;
+}
+
+void SyncDetailInfo::SetCauseOfSwapDisable(const string& _causeOfSwapDisable)
+{
+    m_causeOfSwapDisable = _causeOfSwapDisable;
+    m_causeOfSwapDisableHasBeenSet = true;
+}
+
+bool SyncDetailInfo::CauseOfSwapDisableHasBeenSet() const
+{
+    return m_causeOfSwapDisableHasBeenSet;
 }
 

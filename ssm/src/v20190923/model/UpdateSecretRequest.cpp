@@ -27,7 +27,8 @@ UpdateSecretRequest::UpdateSecretRequest() :
     m_versionIdHasBeenSet(false),
     m_secretBinaryHasBeenSet(false),
     m_secretStringHasBeenSet(false),
-    m_versionStageHasBeenSet(false)
+    m_versionStageHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -76,6 +77,14 @@ string UpdateSecretRequest::ToJsonString() const
         string key = "VersionStage";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_versionStage.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -164,6 +173,22 @@ void UpdateSecretRequest::SetVersionStage(const string& _versionStage)
 bool UpdateSecretRequest::VersionStageHasBeenSet() const
 {
     return m_versionStageHasBeenSet;
+}
+
+string UpdateSecretRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void UpdateSecretRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool UpdateSecretRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

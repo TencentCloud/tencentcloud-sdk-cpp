@@ -84,6 +84,27 @@ namespace TencentCloud
                      */
                     bool KeyIdsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+                     * @return OldKeyRetentionPeriod <p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+                     * 
+                     */
+                    uint64_t GetOldKeyRetentionPeriod() const;
+
+                    /**
+                     * 设置<p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+                     * @param _oldKeyRetentionPeriod <p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+                     * 
+                     */
+                    void SetOldKeyRetentionPeriod(const uint64_t& _oldKeyRetentionPeriod);
+
+                    /**
+                     * 判断参数 OldKeyRetentionPeriod 是否已赋值
+                     * @return OldKeyRetentionPeriod 是否已赋值
+                     * 
+                     */
+                    bool OldKeyRetentionPeriodHasBeenSet() const;
+
                 private:
 
                     /**
@@ -97,6 +118,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_keyIds;
                     bool m_keyIdsHasBeenSet;
+
+                    /**
+                     * <p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+                     */
+                    uint64_t m_oldKeyRetentionPeriod;
+                    bool m_oldKeyRetentionPeriodHasBeenSet;
 
                 };
             }

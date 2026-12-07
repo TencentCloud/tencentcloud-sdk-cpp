@@ -25,7 +25,9 @@ using namespace std;
 
 DescribeSyncCompareDiffItemsResponse::DescribeSyncCompareDiffItemsResponse() :
     m_totalCountHasBeenSet(false),
-    m_itemsHasBeenSet(false)
+    m_itemsHasBeenSet(false),
+    m_downloadUrlHasBeenSet(false),
+    m_fullCountHasBeenSet(false)
 {
 }
 
@@ -93,6 +95,26 @@ CoreInternalOutcome DescribeSyncCompareDiffItemsResponse::Deserialize(const stri
         m_itemsHasBeenSet = true;
     }
 
+    if (rsp.HasMember("DownloadUrl") && !rsp["DownloadUrl"].IsNull())
+    {
+        if (!rsp["DownloadUrl"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `DownloadUrl` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_downloadUrl = string(rsp["DownloadUrl"].GetString());
+        m_downloadUrlHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("FullCount") && !rsp["FullCount"].IsNull())
+    {
+        if (!rsp["FullCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `FullCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_fullCount = rsp["FullCount"].GetInt64();
+        m_fullCountHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -126,6 +148,22 @@ string DescribeSyncCompareDiffItemsResponse::ToJsonString() const
         }
     }
 
+    if (m_downloadUrlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DownloadUrl";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_downloadUrl.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_fullCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FullCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_fullCount, allocator);
+    }
+
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
     iKey.SetString(key.c_str(), allocator);
@@ -156,6 +194,26 @@ vector<DiffChunkItem> DescribeSyncCompareDiffItemsResponse::GetItems() const
 bool DescribeSyncCompareDiffItemsResponse::ItemsHasBeenSet() const
 {
     return m_itemsHasBeenSet;
+}
+
+string DescribeSyncCompareDiffItemsResponse::GetDownloadUrl() const
+{
+    return m_downloadUrl;
+}
+
+bool DescribeSyncCompareDiffItemsResponse::DownloadUrlHasBeenSet() const
+{
+    return m_downloadUrlHasBeenSet;
+}
+
+int64_t DescribeSyncCompareDiffItemsResponse::GetFullCount() const
+{
+    return m_fullCount;
+}
+
+bool DescribeSyncCompareDiffItemsResponse::FullCountHasBeenSet() const
+{
+    return m_fullCountHasBeenSet;
 }
 
 

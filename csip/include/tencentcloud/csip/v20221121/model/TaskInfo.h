@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取检测时间
-                     * @return ScanTime 检测时间
+                     * 获取<p>检测时间</p>
+                     * @return ScanTime <p>检测时间</p>
                      * 
                      */
                     std::string GetScanTime() const;
 
                     /**
-                     * 设置检测时间
-                     * @param _scanTime 检测时间
+                     * 设置<p>检测时间</p>
+                     * @param _scanTime <p>检测时间</p>
                      * 
                      */
                     void SetScanTime(const std::string& _scanTime);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ScanTimeHasBeenSet() const;
 
                     /**
-                     * 获取任务ID
-                     * @return TaskID 任务ID
+                     * 获取<p>任务ID</p>
+                     * @return TaskID <p>任务ID</p>
                      * 
                      */
                     std::string GetTaskID() const;
 
                     /**
-                     * 设置任务ID
-                     * @param _taskID 任务ID
+                     * 设置<p>任务ID</p>
+                     * @param _taskID <p>任务ID</p>
                      * 
                      */
                     void SetTaskID(const std::string& _taskID);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TaskIDHasBeenSet() const;
 
                     /**
-                     * 获取任务状态
-                     * @return Status 任务状态
+                     * 获取<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+                     * @return Status <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置任务状态
-                     * @param _status 任务状态
+                     * 设置<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+                     * @param _status <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取任务进度
-                     * @return Progress 任务进度
+                     * 获取<p>任务进度</p>
+                     * @return Progress <p>任务进度</p>
                      * 
                      */
                     uint64_t GetProgress() const;
 
                     /**
-                     * 设置任务进度
-                     * @param _progress 任务进度
+                     * 设置<p>任务进度</p>
+                     * @param _progress <p>任务进度</p>
                      * 
                      */
                     void SetProgress(const uint64_t& _progress);
@@ -130,31 +130,85 @@ namespace TencentCloud
                      */
                     bool ProgressHasBeenSet() const;
 
+                    /**
+                     * 获取<p>子任务总数量</p>
+                     * @return SubTaskTotal <p>子任务总数量</p>
+                     * 
+                     */
+                    uint64_t GetSubTaskTotal() const;
+
+                    /**
+                     * 设置<p>子任务总数量</p>
+                     * @param _subTaskTotal <p>子任务总数量</p>
+                     * 
+                     */
+                    void SetSubTaskTotal(const uint64_t& _subTaskTotal);
+
+                    /**
+                     * 判断参数 SubTaskTotal 是否已赋值
+                     * @return SubTaskTotal 是否已赋值
+                     * 
+                     */
+                    bool SubTaskTotalHasBeenSet() const;
+
+                    /**
+                     * 获取<p>已完成的子任务数量</p>
+                     * @return SubTaskFinished <p>已完成的子任务数量</p>
+                     * 
+                     */
+                    uint64_t GetSubTaskFinished() const;
+
+                    /**
+                     * 设置<p>已完成的子任务数量</p>
+                     * @param _subTaskFinished <p>已完成的子任务数量</p>
+                     * 
+                     */
+                    void SetSubTaskFinished(const uint64_t& _subTaskFinished);
+
+                    /**
+                     * 判断参数 SubTaskFinished 是否已赋值
+                     * @return SubTaskFinished 是否已赋值
+                     * 
+                     */
+                    bool SubTaskFinishedHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 检测时间
+                     * <p>检测时间</p>
                      */
                     std::string m_scanTime;
                     bool m_scanTimeHasBeenSet;
 
                     /**
-                     * 任务ID
+                     * <p>任务ID</p>
                      */
                     std::string m_taskID;
                     bool m_taskIDHasBeenSet;
 
                     /**
-                     * 任务状态
+                     * <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 任务进度
+                     * <p>任务进度</p>
                      */
                     uint64_t m_progress;
                     bool m_progressHasBeenSet;
+
+                    /**
+                     * <p>子任务总数量</p>
+                     */
+                    uint64_t m_subTaskTotal;
+                    bool m_subTaskTotalHasBeenSet;
+
+                    /**
+                     * <p>已完成的子任务数量</p>
+                     */
+                    uint64_t m_subTaskFinished;
+                    bool m_subTaskFinishedHasBeenSet;
 
                 };
             }

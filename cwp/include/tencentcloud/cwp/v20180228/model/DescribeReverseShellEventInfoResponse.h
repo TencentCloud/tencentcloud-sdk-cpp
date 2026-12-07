@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取反弹shell详情信息
-                     * @return ReverseShellEventInfo 反弹shell详情信息
+                     * 获取<p>反弹shell详情信息</p>
+                     * @return ReverseShellEventInfo <p>反弹shell详情信息</p>
                      * 
                      */
                     ReverseShellEventInfo GetReverseShellEventInfo() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 反弹shell详情信息
+                     * <p>反弹shell详情信息</p>
                      */
                     ReverseShellEventInfo m_reverseShellEventInfo;
                     bool m_reverseShellEventInfoHasBeenSet;

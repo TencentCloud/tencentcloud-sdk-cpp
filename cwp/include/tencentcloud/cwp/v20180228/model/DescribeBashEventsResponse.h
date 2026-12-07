@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取总条数
-                     * @return TotalCount 总条数
+                     * 获取<p>总条数</p>
+                     * @return TotalCount <p>总条数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取高危命令事件列表
-                     * @return List 高危命令事件列表
+                     * 获取<p>高危命令事件列表</p>
+                     * @return List <p>高危命令事件列表</p>
                      * 
                      */
                     std::vector<BashEvent> GetList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 总条数
+                     * <p>总条数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 高危命令事件列表
+                     * <p>高危命令事件列表</p>
                      */
                     std::vector<BashEvent> m_list;
                     bool m_listHasBeenSet;

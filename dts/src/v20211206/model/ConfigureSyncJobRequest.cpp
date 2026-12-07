@@ -39,7 +39,9 @@ ConfigureSyncJobRequest::ConfigureSyncJobRequest() :
     m_dstInfosHasBeenSet(false),
     m_dstNodeTypeHasBeenSet(false),
     m_optionsHasBeenSet(false),
-    m_autoRetryTimeRangeMinutesHasBeenSet(false)
+    m_reverseOptionsHasBeenSet(false),
+    m_autoRetryTimeRangeMinutesHasBeenSet(false),
+    m_syncTopologyHasBeenSet(false)
 {
 }
 
@@ -184,12 +186,29 @@ string ConfigureSyncJobRequest::ToJsonString() const
         m_options.ToJsonObject(d[key.c_str()], allocator);
     }
 
+    if (m_reverseOptionsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReverseOptions";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_reverseOptions.ToJsonObject(d[key.c_str()], allocator);
+    }
+
     if (m_autoRetryTimeRangeMinutesHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "AutoRetryTimeRangeMinutes";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_autoRetryTimeRangeMinutes, allocator);
+    }
+
+    if (m_syncTopologyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SyncTopology";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_syncTopology.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -456,6 +475,22 @@ bool ConfigureSyncJobRequest::OptionsHasBeenSet() const
     return m_optionsHasBeenSet;
 }
 
+Options ConfigureSyncJobRequest::GetReverseOptions() const
+{
+    return m_reverseOptions;
+}
+
+void ConfigureSyncJobRequest::SetReverseOptions(const Options& _reverseOptions)
+{
+    m_reverseOptions = _reverseOptions;
+    m_reverseOptionsHasBeenSet = true;
+}
+
+bool ConfigureSyncJobRequest::ReverseOptionsHasBeenSet() const
+{
+    return m_reverseOptionsHasBeenSet;
+}
+
 int64_t ConfigureSyncJobRequest::GetAutoRetryTimeRangeMinutes() const
 {
     return m_autoRetryTimeRangeMinutes;
@@ -470,6 +505,22 @@ void ConfigureSyncJobRequest::SetAutoRetryTimeRangeMinutes(const int64_t& _autoR
 bool ConfigureSyncJobRequest::AutoRetryTimeRangeMinutesHasBeenSet() const
 {
     return m_autoRetryTimeRangeMinutesHasBeenSet;
+}
+
+string ConfigureSyncJobRequest::GetSyncTopology() const
+{
+    return m_syncTopology;
+}
+
+void ConfigureSyncJobRequest::SetSyncTopology(const string& _syncTopology)
+{
+    m_syncTopology = _syncTopology;
+    m_syncTopologyHasBeenSet = true;
+}
+
+bool ConfigureSyncJobRequest::SyncTopologyHasBeenSet() const
+{
+    return m_syncTopologyHasBeenSet;
 }
 
 

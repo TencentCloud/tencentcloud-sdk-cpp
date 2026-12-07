@@ -45,18 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取检测状态
-枚举值：
-SUCCESS：检测完成，有结果
-SCANNING：检测进行中
-NOT_FOUND：无检测记录
-FAILED：检测失败
-                     * @return Status 检测状态
-枚举值：
-SUCCESS：检测完成，有结果
-SCANNING：检测进行中
-NOT_FOUND：无检测记录
-FAILED：检测失败
+                     * 获取<p>检测状态<br>枚举值：<br>SUCCESS：检测完成，有结果<br>SCANNING：检测进行中<br>NOT_FOUND：无检测记录<br>FAILED：检测失败</p>
+                     * @return Status <p>检测状态<br>枚举值：<br>SUCCESS：检测完成，有结果<br>SCANNING：检测进行中<br>NOT_FOUND：无检测记录<br>FAILED：检测失败</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -69,8 +59,8 @@ FAILED：检测失败
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取检测结果详情。Status=SUCCESS 时大部分字段有值；Status=SCANNING 时仅包含 ContentHash 和 CreatedAt；Status=FAILED 时仅包含 ContentHash、FailedAt 和 Message；Status=NOT_FOUND 时仅包含 ContentHash
-                     * @return Data 检测结果详情。Status=SUCCESS 时大部分字段有值；Status=SCANNING 时仅包含 ContentHash 和 CreatedAt；Status=FAILED 时仅包含 ContentHash、FailedAt 和 Message；Status=NOT_FOUND 时仅包含 ContentHash
+                     * 获取<p>检测结果详情。Status=SUCCESS 时大部分字段有值；Status=SCANNING 时仅包含 ContentHash 和 CreatedAt；Status=FAILED 时仅包含 ContentHash、FailedAt 和 Message；Status=NOT_FOUND 时仅包含 ContentHash</p>
+                     * @return Data <p>检测结果详情。Status=SUCCESS 时大部分字段有值；Status=SCANNING 时仅包含 ContentHash 和 CreatedAt；Status=FAILED 时仅包含 ContentHash、FailedAt 和 Message；Status=NOT_FOUND 时仅包含 ContentHash</p>
                      * 
                      */
                     SkillScanItem GetData() const;
@@ -85,18 +75,13 @@ FAILED：检测失败
                 private:
 
                     /**
-                     * 检测状态
-枚举值：
-SUCCESS：检测完成，有结果
-SCANNING：检测进行中
-NOT_FOUND：无检测记录
-FAILED：检测失败
+                     * <p>检测状态<br>枚举值：<br>SUCCESS：检测完成，有结果<br>SCANNING：检测进行中<br>NOT_FOUND：无检测记录<br>FAILED：检测失败</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 检测结果详情。Status=SUCCESS 时大部分字段有值；Status=SCANNING 时仅包含 ContentHash 和 CreatedAt；Status=FAILED 时仅包含 ContentHash、FailedAt 和 Message；Status=NOT_FOUND 时仅包含 ContentHash
+                     * <p>检测结果详情。Status=SUCCESS 时大部分字段有值；Status=SCANNING 时仅包含 ContentHash 和 CreatedAt；Status=FAILED 时仅包含 ContentHash、FailedAt 和 Message；Status=NOT_FOUND 时仅包含 ContentHash</p>
                      */
                     SkillScanItem m_data;
                     bool m_dataHasBeenSet;

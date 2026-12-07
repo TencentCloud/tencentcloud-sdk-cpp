@@ -85,6 +85,20 @@ namespace TencentCloud
                      */
                     bool ChannelIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>转推任务ID</p>
+                     * @return RelayTaskId <p>转推任务ID</p>
+                     * 
+                     */
+                    std::string GetRelayTaskId() const;
+
+                    /**
+                     * 判断参数 RelayTaskId 是否已赋值
+                     * @return RelayTaskId 是否已赋值
+                     * 
+                     */
+                    bool RelayTaskIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -104,6 +118,12 @@ namespace TencentCloud
                      */
                     std::string m_channelId;
                     bool m_channelIdHasBeenSet;
+
+                    /**
+                     * <p>转推任务ID</p>
+                     */
+                    std::string m_relayTaskId;
+                    bool m_relayTaskIdHasBeenSet;
 
                 };
             }

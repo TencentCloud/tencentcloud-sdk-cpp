@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
-                     * @return DomainId <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
+                     * 获取<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+                     * @return DomainId <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
                      * 
                      */
                     uint64_t GetDomainId() const;
 
                     /**
-                     * 设置<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
-                     * @param _domainId <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
+                     * 设置<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+                     * @param _domainId <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
                      * 
                      */
                     void SetDomainId(const uint64_t& _domainId);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool SubDomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，英文字符串，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
-                     * @return RecordLineId <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，英文字符串，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
+                     * 获取<p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
+                     * @return RecordLineId <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
                      * 
                      */
                     std::string GetRecordLineId() const;
 
                     /**
-                     * 设置<p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，英文字符串，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
-                     * @param _recordLineId <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，英文字符串，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
+                     * 设置<p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
+                     * @param _recordLineId <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
                      * 
                      */
                     void SetRecordLineId(const std::string& _recordLineId);
@@ -211,15 +211,15 @@ namespace TencentCloud
                     bool MXHasBeenSet() const;
 
                     /**
-                     * 获取<p>TTL，范围1-604800，不同套餐域名最小值不同。</p>
-                     * @return TTL <p>TTL，范围1-604800，不同套餐域名最小值不同。</p>
+                     * 获取<p>TTL，范围1-604800（单位：秒），不同套餐域名最小值不同。</p>
+                     * @return TTL <p>TTL，范围1-604800（单位：秒），不同套餐域名最小值不同。</p>
                      * 
                      */
                     uint64_t GetTTL() const;
 
                     /**
-                     * 设置<p>TTL，范围1-604800，不同套餐域名最小值不同。</p>
-                     * @param _tTL <p>TTL，范围1-604800，不同套餐域名最小值不同。</p>
+                     * 设置<p>TTL，范围1-604800（单位：秒），不同套餐域名最小值不同。</p>
+                     * @param _tTL <p>TTL，范围1-604800（单位：秒），不同套餐域名最小值不同。</p>
                      * 
                      */
                     void SetTTL(const uint64_t& _tTL);
@@ -363,7 +363,7 @@ namespace TencentCloud
                     bool m_valueHasBeenSet;
 
                     /**
-                     * <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
+                     * <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
                      */
                     uint64_t m_domainId;
                     bool m_domainIdHasBeenSet;
@@ -375,7 +375,7 @@ namespace TencentCloud
                     bool m_subDomainHasBeenSet;
 
                     /**
-                     * <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，英文字符串，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
+                     * <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
                      */
                     std::string m_recordLineId;
                     bool m_recordLineIdHasBeenSet;
@@ -387,7 +387,7 @@ namespace TencentCloud
                     bool m_mXHasBeenSet;
 
                     /**
-                     * <p>TTL，范围1-604800，不同套餐域名最小值不同。</p>
+                     * <p>TTL，范围1-604800（单位：秒），不同套餐域名最小值不同。</p>
                      */
                     uint64_t m_tTL;
                     bool m_tTLHasBeenSet;

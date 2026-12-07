@@ -990,6 +990,56 @@ HaiClient::InquirePriceUpdateServiceConfigsOutcomeCallable HaiClient::InquirePri
     return prom->get_future();
 }
 
+HaiClient::RenewInferServiceOutcome HaiClient::RenewInferService(const RenewInferServiceRequest &request)
+{
+    auto outcome = MakeRequest(request, "RenewInferService");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        RenewInferServiceResponse rsp = RenewInferServiceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return RenewInferServiceOutcome(rsp);
+        else
+            return RenewInferServiceOutcome(o.GetError());
+    }
+    else
+    {
+        return RenewInferServiceOutcome(outcome.GetError());
+    }
+}
+
+void HaiClient::RenewInferServiceAsync(const RenewInferServiceRequest& request, const RenewInferServiceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const RenewInferServiceRequest&;
+    using Resp = RenewInferServiceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "RenewInferService", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+HaiClient::RenewInferServiceOutcomeCallable HaiClient::RenewInferServiceCallable(const RenewInferServiceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<RenewInferServiceOutcome>>();
+    RenewInferServiceAsync(
+    request,
+    [prom](
+        const HaiClient*,
+        const RenewInferServiceRequest&,
+        RenewInferServiceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 HaiClient::ResetInstancesPasswordOutcome HaiClient::ResetInstancesPassword(const ResetInstancesPasswordRequest &request)
 {
     auto outcome = MakeRequest(request, "ResetInstancesPassword");

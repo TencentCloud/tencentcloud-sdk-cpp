@@ -43,11 +43,13 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/ResumeSyncJobRequest.h
   include/tencentcloud/dts/v20211206/model/ModifySubscribeObjectsRequest.h
   include/tencentcloud/dts/v20211206/model/PartitionAssignment.h
+  include/tencentcloud/dts/v20211206/model/DetailCheckItem.h
   include/tencentcloud/dts/v20211206/model/RowsCountDifference.h
   include/tencentcloud/dts/v20211206/model/DifferenceOwnerDetail.h
   include/tencentcloud/dts/v20211206/model/DescribeSyncCompareTasksRequest.h
   include/tencentcloud/dts/v20211206/model/ResizeSyncJobResponse.h
   include/tencentcloud/dts/v20211206/model/StopMigrateJobResponse.h
+  include/tencentcloud/dts/v20211206/model/DescribeMigrateAccountListResponse.h
   include/tencentcloud/dts/v20211206/model/CreateSubscribeCheckJobRequest.h
   include/tencentcloud/dts/v20211206/model/ResumeMigrateJobResponse.h
   include/tencentcloud/dts/v20211206/model/DifferenceItem.h
@@ -102,7 +104,7 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/ModifySyncJobConfigRequest.h
   include/tencentcloud/dts/v20211206/model/ContinueMigrateJobResponse.h
   include/tencentcloud/dts/v20211206/model/CreateMigrationServiceRequest.h
-  include/tencentcloud/dts/v20211206/model/DetailCheckItem.h
+  include/tencentcloud/dts/v20211206/model/CompareTableInfo.h
   include/tencentcloud/dts/v20211206/model/DescribeCompareTasksRequest.h
   include/tencentcloud/dts/v20211206/model/DestroyIsolatedSubscribeRequest.h
   include/tencentcloud/dts/v20211206/model/ResetSubscribeResponse.h
@@ -184,7 +186,7 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/ProcessStepTip.h
   include/tencentcloud/dts/v20211206/model/ModifyCompareTaskRequest.h
   include/tencentcloud/dts/v20211206/model/StopMigrateJobRequest.h
-  include/tencentcloud/dts/v20211206/model/OpFilter.h
+  include/tencentcloud/dts/v20211206/model/AccountOption.h
   include/tencentcloud/dts/v20211206/model/RecoverSyncJobRequest.h
   include/tencentcloud/dts/v20211206/model/SubscribeCheckStepTip.h
   include/tencentcloud/dts/v20211206/model/Database.h
@@ -192,6 +194,7 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/JobItem.h
   include/tencentcloud/dts/v20211206/model/DestroyIsolatedSubscribeResponse.h
   include/tencentcloud/dts/v20211206/model/ModifiedSubscribeObject.h
+  include/tencentcloud/dts/v20211206/model/SourceAccountItem.h
   include/tencentcloud/dts/v20211206/model/DescribeSyncCompareDiffItemsRequest.h
   include/tencentcloud/dts/v20211206/model/DescribeCompareTasksResponse.h
   include/tencentcloud/dts/v20211206/model/ResumeSubscribeResponse.h
@@ -211,7 +214,7 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/SubscribeObject.h
   include/tencentcloud/dts/v20211206/model/ResumeMigrateJobRequest.h
   include/tencentcloud/dts/v20211206/model/PauseSyncJobResponse.h
-  include/tencentcloud/dts/v20211206/model/CompareTableInfo.h
+  include/tencentcloud/dts/v20211206/model/DescribeMigrateAccountListRequest.h
   include/tencentcloud/dts/v20211206/model/DescribeSubscribeCheckJobRequest.h
   include/tencentcloud/dts/v20211206/model/View.h
   include/tencentcloud/dts/v20211206/model/MonitorInfo.h
@@ -230,6 +233,7 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/DescribeCompareDiffItemsRequest.h
   include/tencentcloud/dts/v20211206/model/CreateSyncJobResponse.h
   include/tencentcloud/dts/v20211206/model/RateLimit.h
+  include/tencentcloud/dts/v20211206/model/OpFilter.h
   include/tencentcloud/dts/v20211206/model/ModifySyncCompareTaskNameRequest.h
   include/tencentcloud/dts/v20211206/model/CreateCompareTaskRequest.h
   include/tencentcloud/dts/v20211206/model/ErrInfo.h
@@ -366,11 +370,13 @@ set(dts_src
   src/v20211206/model/ResumeSyncJobRequest.cpp
   src/v20211206/model/ModifySubscribeObjectsRequest.cpp
   src/v20211206/model/PartitionAssignment.cpp
+  src/v20211206/model/DetailCheckItem.cpp
   src/v20211206/model/RowsCountDifference.cpp
   src/v20211206/model/DifferenceOwnerDetail.cpp
   src/v20211206/model/DescribeSyncCompareTasksRequest.cpp
   src/v20211206/model/ResizeSyncJobResponse.cpp
   src/v20211206/model/StopMigrateJobResponse.cpp
+  src/v20211206/model/DescribeMigrateAccountListResponse.cpp
   src/v20211206/model/CreateSubscribeCheckJobRequest.cpp
   src/v20211206/model/ResumeMigrateJobResponse.cpp
   src/v20211206/model/DifferenceItem.cpp
@@ -425,7 +431,7 @@ set(dts_src
   src/v20211206/model/ModifySyncJobConfigRequest.cpp
   src/v20211206/model/ContinueMigrateJobResponse.cpp
   src/v20211206/model/CreateMigrationServiceRequest.cpp
-  src/v20211206/model/DetailCheckItem.cpp
+  src/v20211206/model/CompareTableInfo.cpp
   src/v20211206/model/DescribeCompareTasksRequest.cpp
   src/v20211206/model/DestroyIsolatedSubscribeRequest.cpp
   src/v20211206/model/ResetSubscribeResponse.cpp
@@ -507,7 +513,7 @@ set(dts_src
   src/v20211206/model/ProcessStepTip.cpp
   src/v20211206/model/ModifyCompareTaskRequest.cpp
   src/v20211206/model/StopMigrateJobRequest.cpp
-  src/v20211206/model/OpFilter.cpp
+  src/v20211206/model/AccountOption.cpp
   src/v20211206/model/RecoverSyncJobRequest.cpp
   src/v20211206/model/SubscribeCheckStepTip.cpp
   src/v20211206/model/Database.cpp
@@ -515,6 +521,7 @@ set(dts_src
   src/v20211206/model/JobItem.cpp
   src/v20211206/model/DestroyIsolatedSubscribeResponse.cpp
   src/v20211206/model/ModifiedSubscribeObject.cpp
+  src/v20211206/model/SourceAccountItem.cpp
   src/v20211206/model/DescribeSyncCompareDiffItemsRequest.cpp
   src/v20211206/model/DescribeCompareTasksResponse.cpp
   src/v20211206/model/ResumeSubscribeResponse.cpp
@@ -534,7 +541,7 @@ set(dts_src
   src/v20211206/model/SubscribeObject.cpp
   src/v20211206/model/ResumeMigrateJobRequest.cpp
   src/v20211206/model/PauseSyncJobResponse.cpp
-  src/v20211206/model/CompareTableInfo.cpp
+  src/v20211206/model/DescribeMigrateAccountListRequest.cpp
   src/v20211206/model/DescribeSubscribeCheckJobRequest.cpp
   src/v20211206/model/View.cpp
   src/v20211206/model/MonitorInfo.cpp
@@ -553,6 +560,7 @@ set(dts_src
   src/v20211206/model/DescribeCompareDiffItemsRequest.cpp
   src/v20211206/model/CreateSyncJobResponse.cpp
   src/v20211206/model/RateLimit.cpp
+  src/v20211206/model/OpFilter.cpp
   src/v20211206/model/ModifySyncCompareTaskNameRequest.cpp
   src/v20211206/model/CreateCompareTaskRequest.cpp
   src/v20211206/model/ErrInfo.cpp

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取风险标题
-                     * @return Title 风险标题
+                     * 获取<p>风险标题</p>
+                     * @return Title <p>风险标题</p>
                      * 
                      */
                     std::string GetTitle() const;
 
                     /**
-                     * 设置风险标题
-                     * @param _title 风险标题
+                     * 设置<p>风险标题</p>
+                     * @param _title <p>风险标题</p>
                      * 
                      */
                     void SetTitle(const std::string& _title);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TitleHasBeenSet() const;
 
                     /**
-                     * 获取风险等级
-                     * @return Severity 风险等级
+                     * 获取<p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+                     * @return Severity <p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
                      * 
                      */
                     std::string GetSeverity() const;
 
                     /**
-                     * 设置风险等级
-                     * @param _severity 风险等级
+                     * 设置<p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+                     * @param _severity <p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
                      * 
                      */
                     void SetSeverity(const std::string& _severity);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SeverityHasBeenSet() const;
 
                     /**
-                     * 获取风险类型
-                     * @return RuleType 风险类型
+                     * 获取<p>风险类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
+                     * @return RuleType <p>风险类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
                      * 
                      */
                     std::string GetRuleType() const;
 
                     /**
-                     * 设置风险类型
-                     * @param _ruleType 风险类型
+                     * 设置<p>风险类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
+                     * @param _ruleType <p>风险类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
                      * 
                      */
                     void SetRuleType(const std::string& _ruleType);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RuleTypeHasBeenSet() const;
 
                     /**
-                     * 获取关联风险数量
-                     * @return RiskCount 关联风险数量
+                     * 获取<p>关联风险数量</p>
+                     * @return RiskCount <p>关联风险数量</p>
                      * 
                      */
                     uint64_t GetRiskCount() const;
 
                     /**
-                     * 设置关联风险数量
-                     * @param _riskCount 关联风险数量
+                     * 设置<p>关联风险数量</p>
+                     * @param _riskCount <p>关联风险数量</p>
                      * 
                      */
                     void SetRiskCount(const uint64_t& _riskCount);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 风险标题
+                     * <p>风险标题</p>
                      */
                     std::string m_title;
                     bool m_titleHasBeenSet;
 
                     /**
-                     * 风险等级
+                     * <p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
                      */
                     std::string m_severity;
                     bool m_severityHasBeenSet;
 
                     /**
-                     * 风险类型
+                     * <p>风险类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
                      */
                     std::string m_ruleType;
                     bool m_ruleTypeHasBeenSet;
 
                     /**
-                     * 关联风险数量
+                     * <p>关联风险数量</p>
                      */
                     uint64_t m_riskCount;
                     bool m_riskCountHasBeenSet;

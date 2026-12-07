@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取客户资产的ID。
-                     * @return CustomerAssetId 客户资产的ID。
+                     * 获取<p>客户资产的ID。</p>
+                     * @return CustomerAssetId <p>客户资产的ID。</p>
                      * 
                      */
                     uint64_t GetCustomerAssetId() const;
 
                     /**
-                     * 设置客户资产的ID。
-                     * @param _customerAssetId 客户资产的ID。
+                     * 设置<p>客户资产的ID。</p>
+                     * @param _customerAssetId <p>客户资产的ID。</p>
                      * 
                      */
                     void SetCustomerAssetId(const uint64_t& _customerAssetId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool CustomerAssetIdHasBeenSet() const;
 
                     /**
-                     * 获取起始偏移量，默认为0。
-                     * @return Offset 起始偏移量，默认为0。
+                     * 获取<p>起始偏移量，默认为0。</p>
+                     * @return Offset <p>起始偏移量，默认为0。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置起始偏移量，默认为0。
-                     * @param _offset 起始偏移量，默认为0。
+                     * 设置<p>起始偏移量，默认为0。</p>
+                     * @param _offset <p>起始偏移量，默认为0。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取要获取的数据量，默认为10，最大为100。
-                     * @return Limit 要获取的数据量，默认为10，最大为100。
+                     * 获取<p>要获取的数据量，默认为10，最大为100。</p>
+                     * @return Limit <p>要获取的数据量，默认为10，最大为100。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置要获取的数据量，默认为10，最大为100。
-                     * @param _limit 要获取的数据量，默认为10，最大为100。
+                     * 设置<p>要获取的数据量，默认为10，最大为100。</p>
+                     * @param _limit <p>要获取的数据量，默认为10，最大为100。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -107,19 +107,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取过滤器列表。Name字段支持
-RiskLevel， AppId
-                     * @return Filters 过滤器列表。Name字段支持
-RiskLevel， AppId
+                     * 获取<p>过滤器列表。Name字段支持<br>RiskLevel， AppId</p>
+                     * @return Filters <p>过滤器列表。Name字段支持<br>RiskLevel， AppId</p>
                      * 
                      */
                     std::vector<ComplianceFilters> GetFilters() const;
 
                     /**
-                     * 设置过滤器列表。Name字段支持
-RiskLevel， AppId
-                     * @param _filters 过滤器列表。Name字段支持
-RiskLevel， AppId
+                     * 设置<p>过滤器列表。Name字段支持<br>RiskLevel， AppId</p>
+                     * @param _filters <p>过滤器列表。Name字段支持<br>RiskLevel， AppId</p>
                      * 
                      */
                     void SetFilters(const std::vector<ComplianceFilters>& _filters);
@@ -132,15 +128,15 @@ RiskLevel， AppId
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
-                     * @return AssetType 资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
+                     * 获取<p>资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li></p>
+                     * @return AssetType <p>资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li></p>
                      * 
                      */
                     std::string GetAssetType() const;
 
                     /**
-                     * 设置资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
-                     * @param _assetType 资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
+                     * 设置<p>资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li></p>
+                     * @param _assetType <p>资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li></p>
                      * 
                      */
                     void SetAssetType(const std::string& _assetType);
@@ -155,32 +151,31 @@ RiskLevel， AppId
                 private:
 
                     /**
-                     * 客户资产的ID。
+                     * <p>客户资产的ID。</p>
                      */
                     uint64_t m_customerAssetId;
                     bool m_customerAssetIdHasBeenSet;
 
                     /**
-                     * 起始偏移量，默认为0。
+                     * <p>起始偏移量，默认为0。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 要获取的数据量，默认为10，最大为100。
+                     * <p>要获取的数据量，默认为10，最大为100。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 过滤器列表。Name字段支持
-RiskLevel， AppId
+                     * <p>过滤器列表。Name字段支持<br>RiskLevel， AppId</p>
                      */
                     std::vector<ComplianceFilters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
+                     * <p>资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li></p>
                      */
                     std::string m_assetType;
                     bool m_assetTypeHasBeenSet;

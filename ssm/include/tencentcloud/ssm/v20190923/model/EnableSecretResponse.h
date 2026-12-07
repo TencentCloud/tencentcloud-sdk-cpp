@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取启用的凭据名称。
-                     * @return SecretName 启用的凭据名称。
+                     * 获取<p>启用的凭据名称。</p>
+                     * @return SecretName <p>启用的凭据名称。</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 启用的凭据名称。
+                     * <p>启用的凭据名称。</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

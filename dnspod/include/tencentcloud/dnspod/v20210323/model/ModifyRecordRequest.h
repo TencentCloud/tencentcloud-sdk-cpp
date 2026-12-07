@@ -232,15 +232,15 @@ namespace TencentCloud
                     bool MXHasBeenSet() const;
 
                     /**
-                     * 获取<p>TTL，范围1-604800，不同等级域名最小值不同。</p>
-                     * @return TTL <p>TTL，范围1-604800，不同等级域名最小值不同。</p>
+                     * 获取<p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
+                     * @return TTL <p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
                      * 
                      */
                     uint64_t GetTTL() const;
 
                     /**
-                     * 设置<p>TTL，范围1-604800，不同等级域名最小值不同。</p>
-                     * @param _tTL <p>TTL，范围1-604800，不同等级域名最小值不同。</p>
+                     * 设置<p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
+                     * @param _tTL <p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
                      * 
                      */
                     void SetTTL(const uint64_t& _tTL);
@@ -393,7 +393,7 @@ namespace TencentCloud
                     bool m_mXHasBeenSet;
 
                     /**
-                     * <p>TTL，范围1-604800，不同等级域名最小值不同。</p>
+                     * <p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
                      */
                     uint64_t m_tTL;
                     bool m_tTLHasBeenSet;

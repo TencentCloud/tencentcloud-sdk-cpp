@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
-                     * @return JobId <p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
+                     * 获取<p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。双向同步任务须传主任务id。</p>
+                     * @return JobId <p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。双向同步任务须传主任务id。</p>
                      * 
                      */
                     std::string GetJobId() const;
 
                     /**
-                     * 设置<p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
-                     * @param _jobId <p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
+                     * 设置<p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。双向同步任务须传主任务id。</p>
+                     * @param _jobId <p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。双向同步任务须传主任务id。</p>
                      * 
                      */
                     void SetJobId(const std::string& _jobId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool ObjectsHasBeenSet() const;
 
                     /**
-                     * 获取<p>同步任务名称</p>
-                     * @return JobName <p>同步任务名称</p>
+                     * 获取<p>同步任务名称，长度限制为[1,128]</p>
+                     * @return JobName <p>同步任务名称，长度限制为[1,128]</p>
                      * 
                      */
                     std::string GetJobName() const;
 
                     /**
-                     * 设置<p>同步任务名称</p>
-                     * @param _jobName <p>同步任务名称</p>
+                     * 设置<p>同步任务名称，长度限制为[1,128]</p>
+                     * @param _jobName <p>同步任务名称，长度限制为[1,128]</p>
                      * 
                      */
                     void SetJobName(const std::string& _jobName);
@@ -383,6 +383,27 @@ namespace TencentCloud
                     bool OptionsHasBeenSet() const;
 
                     /**
+                     * 获取<p>反向链路的同步选项，仅SyncTopology为twoWay时有效。其中仅ConflictHandleType、ConflictHandleOption对反向链路生效，InitType需不传或传None(仅增量)，其余字段传入无效、由后端按正向配置自动生成。其他入参均作用于正向链路。</p>
+                     * @return ReverseOptions <p>反向链路的同步选项，仅SyncTopology为twoWay时有效。其中仅ConflictHandleType、ConflictHandleOption对反向链路生效，InitType需不传或传None(仅增量)，其余字段传入无效、由后端按正向配置自动生成。其他入参均作用于正向链路。</p>
+                     * 
+                     */
+                    Options GetReverseOptions() const;
+
+                    /**
+                     * 设置<p>反向链路的同步选项，仅SyncTopology为twoWay时有效。其中仅ConflictHandleType、ConflictHandleOption对反向链路生效，InitType需不传或传None(仅增量)，其余字段传入无效、由后端按正向配置自动生成。其他入参均作用于正向链路。</p>
+                     * @param _reverseOptions <p>反向链路的同步选项，仅SyncTopology为twoWay时有效。其中仅ConflictHandleType、ConflictHandleOption对反向链路生效，InitType需不传或传None(仅增量)，其余字段传入无效、由后端按正向配置自动生成。其他入参均作用于正向链路。</p>
+                     * 
+                     */
+                    void SetReverseOptions(const Options& _reverseOptions);
+
+                    /**
+                     * 判断参数 ReverseOptions 是否已赋值
+                     * @return ReverseOptions 是否已赋值
+                     * 
+                     */
+                    bool ReverseOptionsHasBeenSet() const;
+
+                    /**
                      * 获取<p>自动重试的时间段、可设置5至720分钟、0表示不重试</p>
                      * @return AutoRetryTimeRangeMinutes <p>自动重试的时间段、可设置5至720分钟、0表示不重试</p>
                      * 
@@ -403,10 +424,31 @@ namespace TencentCloud
                      */
                     bool AutoRetryTimeRangeMinutesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>同步拓扑，须与任务创建时的拓扑一致，否则报错。不传视为oneWay。</p><p>枚举值：</p><ul><li>oneWay： 单向同步，默认值</li><li>twoWay： 双向同步</li></ul>
+                     * @return SyncTopology <p>同步拓扑，须与任务创建时的拓扑一致，否则报错。不传视为oneWay。</p><p>枚举值：</p><ul><li>oneWay： 单向同步，默认值</li><li>twoWay： 双向同步</li></ul>
+                     * 
+                     */
+                    std::string GetSyncTopology() const;
+
+                    /**
+                     * 设置<p>同步拓扑，须与任务创建时的拓扑一致，否则报错。不传视为oneWay。</p><p>枚举值：</p><ul><li>oneWay： 单向同步，默认值</li><li>twoWay： 双向同步</li></ul>
+                     * @param _syncTopology <p>同步拓扑，须与任务创建时的拓扑一致，否则报错。不传视为oneWay。</p><p>枚举值：</p><ul><li>oneWay： 单向同步，默认值</li><li>twoWay： 双向同步</li></ul>
+                     * 
+                     */
+                    void SetSyncTopology(const std::string& _syncTopology);
+
+                    /**
+                     * 判断参数 SyncTopology 是否已赋值
+                     * @return SyncTopology 是否已赋值
+                     * 
+                     */
+                    bool SyncTopologyHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
+                     * <p>同步实例id（即标识一个同步作业），形如sync-werwfs23，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。双向同步任务须传主任务id。</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;
@@ -430,7 +472,7 @@ namespace TencentCloud
                     bool m_objectsHasBeenSet;
 
                     /**
-                     * <p>同步任务名称</p>
+                     * <p>同步任务名称，长度限制为[1,128]</p>
                      */
                     std::string m_jobName;
                     bool m_jobNameHasBeenSet;
@@ -502,10 +544,22 @@ namespace TencentCloud
                     bool m_optionsHasBeenSet;
 
                     /**
+                     * <p>反向链路的同步选项，仅SyncTopology为twoWay时有效。其中仅ConflictHandleType、ConflictHandleOption对反向链路生效，InitType需不传或传None(仅增量)，其余字段传入无效、由后端按正向配置自动生成。其他入参均作用于正向链路。</p>
+                     */
+                    Options m_reverseOptions;
+                    bool m_reverseOptionsHasBeenSet;
+
+                    /**
                      * <p>自动重试的时间段、可设置5至720分钟、0表示不重试</p>
                      */
                     int64_t m_autoRetryTimeRangeMinutes;
                     bool m_autoRetryTimeRangeMinutesHasBeenSet;
+
+                    /**
+                     * <p>同步拓扑，须与任务创建时的拓扑一致，否则报错。不传视为oneWay。</p><p>枚举值：</p><ul><li>oneWay： 单向同步，默认值</li><li>twoWay： 双向同步</li></ul>
+                     */
+                    std::string m_syncTopology;
+                    bool m_syncTopologyHasBeenSet;
 
                 };
             }

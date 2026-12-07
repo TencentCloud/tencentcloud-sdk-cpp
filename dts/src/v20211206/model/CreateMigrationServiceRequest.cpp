@@ -30,7 +30,9 @@ CreateMigrationServiceRequest::CreateMigrationServiceRequest() :
     m_instanceClassHasBeenSet(false),
     m_countHasBeenSet(false),
     m_jobNameHasBeenSet(false),
-    m_tagsHasBeenSet(false)
+    m_tagsHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false)
 {
 }
 
@@ -110,6 +112,22 @@ string CreateMigrationServiceRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_srcShardCount, allocator);
     }
 
 
@@ -246,6 +264,38 @@ void CreateMigrationServiceRequest::SetTags(const vector<TagItem>& _tags)
 bool CreateMigrationServiceRequest::TagsHasBeenSet() const
 {
     return m_tagsHasBeenSet;
+}
+
+string CreateMigrationServiceRequest::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+void CreateMigrationServiceRequest::SetPurchaseMode(const string& _purchaseMode)
+{
+    m_purchaseMode = _purchaseMode;
+    m_purchaseModeHasBeenSet = true;
+}
+
+bool CreateMigrationServiceRequest::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+uint64_t CreateMigrationServiceRequest::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+void CreateMigrationServiceRequest::SetSrcShardCount(const uint64_t& _srcShardCount)
+{
+    m_srcShardCount = _srcShardCount;
+    m_srcShardCountHasBeenSet = true;
+}
+
+bool CreateMigrationServiceRequest::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
 }
 
 

@@ -51,42 +51,42 @@ namespace TencentCloud
                     /**
                      * 获取仓库名,含命名空间,如tsf/nginx
                      * @return Reponame 仓库名,含命名空间,如tsf/nginx
-                     * 
+                     * @deprecated
                      */
                     std::string GetReponame() const;
 
                     /**
                      * 设置仓库名,含命名空间,如tsf/nginx
                      * @param _reponame 仓库名,含命名空间,如tsf/nginx
-                     * 
+                     * @deprecated
                      */
                     void SetReponame(const std::string& _reponame);
 
                     /**
                      * 判断参数 Reponame 是否已赋值
                      * @return Reponame 是否已赋值
-                     * 
+                     * @deprecated
                      */
                     bool ReponameHasBeenSet() const;
 
                     /**
                      * 获取仓库类型
                      * @return Repotype 仓库类型
-                     * 
+                     * @deprecated
                      */
                     std::string GetRepotype() const;
 
                     /**
                      * 设置仓库类型
                      * @param _repotype 仓库类型
-                     * 
+                     * @deprecated
                      */
                     void SetRepotype(const std::string& _repotype);
 
                     /**
                      * 判断参数 Repotype 是否已赋值
                      * @return Repotype 是否已赋值
-                     * 
+                     * @deprecated
                      */
                     bool RepotypeHasBeenSet() const;
 

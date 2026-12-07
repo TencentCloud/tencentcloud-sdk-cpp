@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取否允许轮转，true表示开启轮转，false表示禁止轮转。
-                     * @return EnableRotation 否允许轮转，true表示开启轮转，false表示禁止轮转。
+                     * 获取<p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+                     * @return EnableRotation <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
                      * 
                      */
                     bool GetEnableRotation() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool EnableRotationHasBeenSet() const;
 
                     /**
-                     * 获取轮转的频率，以天为单位，默认为1天。
-                     * @return Frequency 轮转的频率，以天为单位，默认为1天。
+                     * 获取<p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
+                     * @return Frequency <p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
                      * 
                      */
                     int64_t GetFrequency() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool FrequencyHasBeenSet() const;
 
                     /**
-                     * 获取最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
-                     * @return LatestRotateTime 最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+                     * 获取<p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
+                     * @return LatestRotateTime <p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
                      * 
                      */
                     std::string GetLatestRotateTime() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool LatestRotateTimeHasBeenSet() const;
 
                     /**
-                     * 获取下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
-                     * @return NextRotateBeginTime 下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+                     * 获取<p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
+                     * @return NextRotateBeginTime <p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
                      * 
                      */
                     std::string GetNextRotateBeginTime() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 否允许轮转，true表示开启轮转，false表示禁止轮转。
+                     * <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
                      */
                     bool m_enableRotation;
                     bool m_enableRotationHasBeenSet;
 
                     /**
-                     * 轮转的频率，以天为单位，默认为1天。
+                     * <p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
                      */
                     int64_t m_frequency;
                     bool m_frequencyHasBeenSet;
 
                     /**
-                     * 最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+                     * <p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
                      */
                     std::string m_latestRotateTime;
                     bool m_latestRotateTimeHasBeenSet;
 
                     /**
-                     * 下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+                     * <p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
                      */
                     std::string m_nextRotateBeginTime;
                     bool m_nextRotateBeginTimeHasBeenSet;

@@ -24,7 +24,9 @@ TaskInfo::TaskInfo() :
     m_scanTimeHasBeenSet(false),
     m_taskIDHasBeenSet(false),
     m_statusHasBeenSet(false),
-    m_progressHasBeenSet(false)
+    m_progressHasBeenSet(false),
+    m_subTaskTotalHasBeenSet(false),
+    m_subTaskFinishedHasBeenSet(false)
 {
 }
 
@@ -73,6 +75,26 @@ CoreInternalOutcome TaskInfo::Deserialize(const rapidjson::Value &value)
         m_progressHasBeenSet = true;
     }
 
+    if (value.HasMember("SubTaskTotal") && !value["SubTaskTotal"].IsNull())
+    {
+        if (!value["SubTaskTotal"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TaskInfo.SubTaskTotal` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_subTaskTotal = value["SubTaskTotal"].GetUint64();
+        m_subTaskTotalHasBeenSet = true;
+    }
+
+    if (value.HasMember("SubTaskFinished") && !value["SubTaskFinished"].IsNull())
+    {
+        if (!value["SubTaskFinished"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TaskInfo.SubTaskFinished` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_subTaskFinished = value["SubTaskFinished"].GetUint64();
+        m_subTaskFinishedHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -110,6 +132,22 @@ void TaskInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "Progress";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_progress, allocator);
+    }
+
+    if (m_subTaskTotalHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubTaskTotal";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_subTaskTotal, allocator);
+    }
+
+    if (m_subTaskFinishedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubTaskFinished";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_subTaskFinished, allocator);
     }
 
 }
@@ -177,5 +215,37 @@ void TaskInfo::SetProgress(const uint64_t& _progress)
 bool TaskInfo::ProgressHasBeenSet() const
 {
     return m_progressHasBeenSet;
+}
+
+uint64_t TaskInfo::GetSubTaskTotal() const
+{
+    return m_subTaskTotal;
+}
+
+void TaskInfo::SetSubTaskTotal(const uint64_t& _subTaskTotal)
+{
+    m_subTaskTotal = _subTaskTotal;
+    m_subTaskTotalHasBeenSet = true;
+}
+
+bool TaskInfo::SubTaskTotalHasBeenSet() const
+{
+    return m_subTaskTotalHasBeenSet;
+}
+
+uint64_t TaskInfo::GetSubTaskFinished() const
+{
+    return m_subTaskFinished;
+}
+
+void TaskInfo::SetSubTaskFinished(const uint64_t& _subTaskFinished)
+{
+    m_subTaskFinished = _subTaskFinished;
+    m_subTaskFinishedHasBeenSet = true;
+}
+
+bool TaskInfo::SubTaskFinishedHasBeenSet() const
+{
+    return m_subTaskFinishedHasBeenSet;
 }
 

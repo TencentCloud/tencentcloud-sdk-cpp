@@ -105,6 +105,27 @@ namespace TencentCloud
                      */
                     bool EditingTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>转推给cdn的url地址</p>
+                     * @return PublishCdnUrl <p>转推给cdn的url地址</p>
+                     * 
+                     */
+                    std::string GetPublishCdnUrl() const;
+
+                    /**
+                     * 设置<p>转推给cdn的url地址</p>
+                     * @param _publishCdnUrl <p>转推给cdn的url地址</p>
+                     * 
+                     */
+                    void SetPublishCdnUrl(const std::string& _publishCdnUrl);
+
+                    /**
+                     * 判断参数 PublishCdnUrl 是否已赋值
+                     * @return PublishCdnUrl 是否已赋值
+                     * 
+                     */
+                    bool PublishCdnUrlHasBeenSet() const;
+
                 private:
 
                     /**
@@ -124,6 +145,12 @@ namespace TencentCloud
                      */
                     std::string m_editingType;
                     bool m_editingTypeHasBeenSet;
+
+                    /**
+                     * <p>转推给cdn的url地址</p>
+                     */
+                    std::string m_publishCdnUrl;
+                    bool m_publishCdnUrlHasBeenSet;
 
                 };
             }

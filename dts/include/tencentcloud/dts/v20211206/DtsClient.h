@@ -69,6 +69,8 @@
 #include <tencentcloud/dts/v20211206/model/DescribeCompareTasksResponse.h>
 #include <tencentcloud/dts/v20211206/model/DescribeConsumerGroupsRequest.h>
 #include <tencentcloud/dts/v20211206/model/DescribeConsumerGroupsResponse.h>
+#include <tencentcloud/dts/v20211206/model/DescribeMigrateAccountListRequest.h>
+#include <tencentcloud/dts/v20211206/model/DescribeMigrateAccountListResponse.h>
 #include <tencentcloud/dts/v20211206/model/DescribeMigrateDBInstancesRequest.h>
 #include <tencentcloud/dts/v20211206/model/DescribeMigrateDBInstancesResponse.h>
 #include <tencentcloud/dts/v20211206/model/DescribeMigrateGtidCompareReportRequest.h>
@@ -274,6 +276,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeConsumerGroupsResponse> DescribeConsumerGroupsOutcome;
                 typedef std::future<DescribeConsumerGroupsOutcome> DescribeConsumerGroupsOutcomeCallable;
                 typedef std::function<void(const DtsClient*, const Model::DescribeConsumerGroupsRequest&, DescribeConsumerGroupsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeConsumerGroupsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeMigrateAccountListResponse> DescribeMigrateAccountListOutcome;
+                typedef std::future<DescribeMigrateAccountListOutcome> DescribeMigrateAccountListOutcomeCallable;
+                typedef std::function<void(const DtsClient*, const Model::DescribeMigrateAccountListRequest&, DescribeMigrateAccountListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMigrateAccountListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeMigrateDBInstancesResponse> DescribeMigrateDBInstancesOutcome;
                 typedef std::future<DescribeMigrateDBInstancesOutcome> DescribeMigrateDBInstancesOutcomeCallable;
                 typedef std::function<void(const DtsClient*, const Model::DescribeMigrateDBInstancesRequest&, DescribeMigrateDBInstancesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMigrateDBInstancesAsyncHandler;
@@ -671,6 +676,15 @@ namespace TencentCloud
                 DescribeConsumerGroupsOutcome DescribeConsumerGroups(const Model::DescribeConsumerGroupsRequest &request);
                 void DescribeConsumerGroupsAsync(const Model::DescribeConsumerGroupsRequest& request, const DescribeConsumerGroupsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeConsumerGroupsOutcomeCallable DescribeConsumerGroupsCallable(const Model::DescribeConsumerGroupsRequest& request);
+
+                /**
+                 *查询实例所有的账号以及权限
+                 * @param req DescribeMigrateAccountListRequest
+                 * @return DescribeMigrateAccountListOutcome
+                 */
+                DescribeMigrateAccountListOutcome DescribeMigrateAccountList(const Model::DescribeMigrateAccountListRequest &request);
+                void DescribeMigrateAccountListAsync(const Model::DescribeMigrateAccountListRequest& request, const DescribeMigrateAccountListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeMigrateAccountListOutcomeCallable DescribeMigrateAccountListCallable(const Model::DescribeMigrateAccountListRequest& request);
 
                 /**
                  *本接口用于查询支持迁移的云数据库实例

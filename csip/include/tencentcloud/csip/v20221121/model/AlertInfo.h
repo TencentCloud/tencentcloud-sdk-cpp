@@ -697,6 +697,27 @@ CSIP:云安全中心
                      */
                     bool LogSearchHasBeenSet() const;
 
+                    /**
+                     * 获取告警名称英文（临时支持中国站英文版）
+                     * @return NameEn 告警名称英文（临时支持中国站英文版）
+                     * 
+                     */
+                    std::string GetNameEn() const;
+
+                    /**
+                     * 设置告警名称英文（临时支持中国站英文版）
+                     * @param _nameEn 告警名称英文（临时支持中国站英文版）
+                     * 
+                     */
+                    void SetNameEn(const std::string& _nameEn);
+
+                    /**
+                     * 判断参数 NameEn 是否已赋值
+                     * @return NameEn 是否已赋值
+                     * 
+                     */
+                    bool NameEnHasBeenSet() const;
+
                 private:
 
                     /**
@@ -882,6 +903,12 @@ CSIP:云安全中心
                      */
                     std::string m_logSearch;
                     bool m_logSearchHasBeenSet;
+
+                    /**
+                     * 告警名称英文（临时支持中国站英文版）
+                     */
+                    std::string m_nameEn;
+                    bool m_nameEnHasBeenSet;
 
                 };
             }

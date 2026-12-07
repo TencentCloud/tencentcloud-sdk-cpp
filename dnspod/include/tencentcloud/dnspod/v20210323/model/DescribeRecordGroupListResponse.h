@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取分组列表
-                     * @return GroupList 分组列表
+                     * 获取<p>分组列表</p>
+                     * @return GroupList <p>分组列表</p>
                      * 
                      */
                     std::vector<RecordGroupInfo> GetGroupList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 分组列表
+                     * <p>分组列表</p>
                      */
                     std::vector<RecordGroupInfo> m_groupList;
                     bool m_groupListHasBeenSet;

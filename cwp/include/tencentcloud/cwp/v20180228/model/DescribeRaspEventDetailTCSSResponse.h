@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取应用防护事件详情
-                     * @return Data 应用防护事件详情
+                     * 获取<p>应用防护事件详情</p>
+                     * @return Data <p>应用防护事件详情</p>
                      * 
                      */
                     RaspEventDetail GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 应用防护事件详情
+                     * <p>应用防护事件详情</p>
                      */
                     RaspEventDetail m_data;
                     bool m_dataHasBeenSet;

@@ -22,7 +22,8 @@ using namespace std;
 
 RegeneratedKey::RegeneratedKey() :
     m_keyHasBeenSet(false),
-    m_keyIdHasBeenSet(false)
+    m_keyIdHasBeenSet(false),
+    m_oldKeyExpireTimeHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,16 @@ CoreInternalOutcome RegeneratedKey::Deserialize(const rapidjson::Value &value)
         m_keyIdHasBeenSet = true;
     }
 
+    if (value.HasMember("OldKeyExpireTime") && !value["OldKeyExpireTime"].IsNull())
+    {
+        if (!value["OldKeyExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RegeneratedKey.OldKeyExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_oldKeyExpireTime = string(value["OldKeyExpireTime"].GetString());
+        m_oldKeyExpireTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +83,14 @@ void RegeneratedKey::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "KeyId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_keyId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_oldKeyExpireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OldKeyExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_oldKeyExpireTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +126,21 @@ void RegeneratedKey::SetKeyId(const string& _keyId)
 bool RegeneratedKey::KeyIdHasBeenSet() const
 {
     return m_keyIdHasBeenSet;
+}
+
+string RegeneratedKey::GetOldKeyExpireTime() const
+{
+    return m_oldKeyExpireTime;
+}
+
+void RegeneratedKey::SetOldKeyExpireTime(const string& _oldKeyExpireTime)
+{
+    m_oldKeyExpireTime = _oldKeyExpireTime;
+    m_oldKeyExpireTimeHasBeenSet = true;
+}
+
+bool RegeneratedKey::OldKeyExpireTimeHasBeenSet() const
+{
+    return m_oldKeyExpireTimeHasBeenSet;
 }
 

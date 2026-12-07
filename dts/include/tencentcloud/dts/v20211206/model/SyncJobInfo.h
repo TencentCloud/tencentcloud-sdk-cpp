@@ -20,6 +20,7 @@
 #include <string>
 #include <vector>
 #include <map>
+#include <memory>
 #include <tencentcloud/core/utils/rapidjson/document.h>
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
@@ -40,6 +41,7 @@ namespace TencentCloud
         {
             namespace Model
             {
+                class SyncJobInfo;
                 /**
                 * 同步任务信息
                 */
@@ -158,15 +160,15 @@ namespace TencentCloud
                     bool ExpectRunTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>支持的所有操作</p>
-                     * @return AllActions <p>支持的所有操作</p>
+                     * 获取<p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
+                     * @return AllActions <p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
                      * 
                      */
                     std::vector<std::string> GetAllActions() const;
 
                     /**
-                     * 设置<p>支持的所有操作</p>
-                     * @param _allActions <p>支持的所有操作</p>
+                     * 设置<p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
+                     * @param _allActions <p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
                      * 
                      */
                     void SetAllActions(const std::vector<std::string>& _allActions);
@@ -179,18 +181,18 @@ namespace TencentCloud
                     bool AllActionsHasBeenSet() const;
 
                     /**
-                     * 获取<p>当前状态能进行的操作</p>
+                     * 获取<p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Actions <p>当前状态能进行的操作</p>
+                     * @return Actions <p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<std::string> GetActions() const;
 
                     /**
-                     * 设置<p>当前状态能进行的操作</p>
+                     * 设置<p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _actions <p>当前状态能进行的操作</p>
+                     * @param _actions <p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -582,15 +584,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
-                     * @return Status <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+                     * 获取<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
+                     * @return Status <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
-                     * @param _status <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+                     * 设置<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
+                     * @param _status <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -666,15 +668,15 @@ namespace TencentCloud
                     bool DetailHasBeenSet() const;
 
                     /**
-                     * 获取<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
-                     * @return TradeStatus <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+                     * 获取<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
+                     * @return TradeStatus <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
                      * 
                      */
                     std::string GetTradeStatus() const;
 
                     /**
-                     * 设置<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
-                     * @param _tradeStatus <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+                     * 设置<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
+                     * @param _tradeStatus <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
                      * 
                      */
                     void SetTradeStatus(const std::string& _tradeStatus);
@@ -812,6 +814,265 @@ namespace TencentCloud
                      */
                     bool DumperResumeCtrlHasBeenSet() const;
 
+                    /**
+                     * 获取<p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+                     * @return SyncTopology <p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+                     * 
+                     */
+                    std::string GetSyncTopology() const;
+
+                    /**
+                     * 设置<p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+                     * @param _syncTopology <p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+                     * 
+                     */
+                    void SetSyncTopology(const std::string& _syncTopology);
+
+                    /**
+                     * 判断参数 SyncTopology 是否已赋值
+                     * @return SyncTopology 是否已赋值
+                     * 
+                     */
+                    bool SyncTopologyHasBeenSet() const;
+
+                    /**
+                     * 获取<p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+                     * @return GroupId <p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+                     * 
+                     */
+                    std::string GetGroupId() const;
+
+                    /**
+                     * 设置<p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+                     * @param _groupId <p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+                     * 
+                     */
+                    void SetGroupId(const std::string& _groupId);
+
+                    /**
+                     * 判断参数 GroupId 是否已赋值
+                     * @return GroupId 是否已赋值
+                     * 
+                     */
+                    bool GroupIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+                     * @return GroupMembers <p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+                     * 
+                     */
+                    std::vector<std::shared_ptr<SyncJobInfo>> GetGroupMembers() const;
+
+                    /**
+                     * 设置<p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+                     * @param _groupMembers <p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+                     * 
+                     */
+                    void SetGroupMembers(const std::vector<std::shared_ptr<SyncJobInfo>>& _groupMembers);
+
+                    /**
+                     * 判断参数 GroupMembers 是否已赋值
+                     * @return GroupMembers 是否已赋值
+                     * 
+                     */
+                    bool GroupMembersHasBeenSet() const;
+
+                    /**
+                     * 获取<p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+                     * @return GroupMemberType <p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+                     * 
+                     */
+                    std::string GetGroupMemberType() const;
+
+                    /**
+                     * 设置<p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+                     * @param _groupMemberType <p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+                     * 
+                     */
+                    void SetGroupMemberType(const std::string& _groupMemberType);
+
+                    /**
+                     * 判断参数 GroupMemberType 是否已赋值
+                     * @return GroupMemberType 是否已赋值
+                     * 
+                     */
+                    bool GroupMemberTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SrcShardCount <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    uint64_t GetSrcShardCount() const;
+
+                    /**
+                     * 设置<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _srcShardCount <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSrcShardCount(const uint64_t& _srcShardCount);
+
+                    /**
+                     * 判断参数 SrcShardCount 是否已赋值
+                     * @return SrcShardCount 是否已赋值
+                     * 
+                     */
+                    bool SrcShardCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return BilledShardCount <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    uint64_t GetBilledShardCount() const;
+
+                    /**
+                     * 设置<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _billedShardCount <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetBilledShardCount(const uint64_t& _billedShardCount);
+
+                    /**
+                     * 判断参数 BilledShardCount 是否已赋值
+                     * @return BilledShardCount 是否已赋值
+                     * 
+                     */
+                    bool BilledShardCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return NextBilledShardCount <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    uint64_t GetNextBilledShardCount() const;
+
+                    /**
+                     * 设置<p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _nextBilledShardCount <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetNextBilledShardCount(const uint64_t& _nextBilledShardCount);
+
+                    /**
+                     * 判断参数 NextBilledShardCount 是否已赋值
+                     * @return NextBilledShardCount 是否已赋值
+                     * 
+                     */
+                    bool NextBilledShardCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return NextBilledShardTime <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetNextBilledShardTime() const;
+
+                    /**
+                     * 设置<p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _nextBilledShardTime <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetNextBilledShardTime(const std::string& _nextBilledShardTime);
+
+                    /**
+                     * 判断参数 NextBilledShardTime 是否已赋值
+                     * @return NextBilledShardTime 是否已赋值
+                     * 
+                     */
+                    bool NextBilledShardTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PurchaseMode <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPurchaseMode() const;
+
+                    /**
+                     * 设置<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _purchaseMode <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPurchaseMode(const std::string& _purchaseMode);
+
+                    /**
+                     * 判断参数 PurchaseMode 是否已赋值
+                     * @return PurchaseMode 是否已赋值
+                     * 
+                     */
+                    bool PurchaseModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PendingPaymentExpireTime <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPendingPaymentExpireTime() const;
+
+                    /**
+                     * 设置<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _pendingPaymentExpireTime <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPendingPaymentExpireTime(const std::string& _pendingPaymentExpireTime);
+
+                    /**
+                     * 判断参数 PendingPaymentExpireTime 是否已赋值
+                     * @return PendingPaymentExpireTime 是否已赋值
+                     * 
+                     */
+                    bool PendingPaymentExpireTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return HasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetHasUnpaidOrder() const;
+
+                    /**
+                     * 设置<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _hasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetHasUnpaidOrder(const bool& _hasUnpaidOrder);
+
+                    /**
+                     * 判断参数 HasUnpaidOrder 是否已赋值
+                     * @return HasUnpaidOrder 是否已赋值
+                     * 
+                     */
+                    bool HasUnpaidOrderHasBeenSet() const;
+
                 private:
 
                     /**
@@ -845,13 +1106,13 @@ namespace TencentCloud
                     bool m_expectRunTimeHasBeenSet;
 
                     /**
-                     * <p>支持的所有操作</p>
+                     * <p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
                      */
                     std::vector<std::string> m_allActions;
                     bool m_allActionsHasBeenSet;
 
                     /**
-                     * <p>当前状态能进行的操作</p>
+                     * <p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<std::string> m_actions;
@@ -966,7 +1227,7 @@ namespace TencentCloud
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+                     * <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -990,7 +1251,7 @@ namespace TencentCloud
                     bool m_detailHasBeenSet;
 
                     /**
-                     * <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+                     * <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
                      */
                     std::string m_tradeStatus;
                     bool m_tradeStatusHasBeenSet;
@@ -1030,6 +1291,79 @@ namespace TencentCloud
                      */
                     std::string m_dumperResumeCtrl;
                     bool m_dumperResumeCtrlHasBeenSet;
+
+                    /**
+                     * <p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+                     */
+                    std::string m_syncTopology;
+                    bool m_syncTopologyHasBeenSet;
+
+                    /**
+                     * <p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+                     */
+                    std::string m_groupId;
+                    bool m_groupIdHasBeenSet;
+
+                    /**
+                     * <p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+                     */
+                    std::vector<std::shared_ptr<SyncJobInfo>> m_groupMembers;
+                    bool m_groupMembersHasBeenSet;
+
+                    /**
+                     * <p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+                     */
+                    std::string m_groupMemberType;
+                    bool m_groupMemberTypeHasBeenSet;
+
+                    /**
+                     * <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    uint64_t m_srcShardCount;
+                    bool m_srcShardCountHasBeenSet;
+
+                    /**
+                     * <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    uint64_t m_billedShardCount;
+                    bool m_billedShardCountHasBeenSet;
+
+                    /**
+                     * <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    uint64_t m_nextBilledShardCount;
+                    bool m_nextBilledShardCountHasBeenSet;
+
+                    /**
+                     * <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_nextBilledShardTime;
+                    bool m_nextBilledShardTimeHasBeenSet;
+
+                    /**
+                     * <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_purchaseMode;
+                    bool m_purchaseModeHasBeenSet;
+
+                    /**
+                     * <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_pendingPaymentExpireTime;
+                    bool m_pendingPaymentExpireTimeHasBeenSet;
+
+                    /**
+                     * <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_hasUnpaidOrder;
+                    bool m_hasUnpaidOrderHasBeenSet;
 
                 };
             }

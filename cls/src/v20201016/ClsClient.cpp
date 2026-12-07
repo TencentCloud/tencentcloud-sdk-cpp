@@ -640,6 +640,56 @@ ClsClient::CreateAlarmShieldOutcomeCallable ClsClient::CreateAlarmShieldCallable
     return prom->get_future();
 }
 
+ClsClient::CreateApiKeyOutcome ClsClient::CreateApiKey(const CreateApiKeyRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateApiKey");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateApiKeyResponse rsp = CreateApiKeyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateApiKeyOutcome(rsp);
+        else
+            return CreateApiKeyOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateApiKeyOutcome(outcome.GetError());
+    }
+}
+
+void ClsClient::CreateApiKeyAsync(const CreateApiKeyRequest& request, const CreateApiKeyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateApiKeyRequest&;
+    using Resp = CreateApiKeyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateApiKey", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+ClsClient::CreateApiKeyOutcomeCallable ClsClient::CreateApiKeyCallable(const CreateApiKeyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateApiKeyOutcome>>();
+    CreateApiKeyAsync(
+    request,
+    [prom](
+        const ClsClient*,
+        const CreateApiKeyRequest&,
+        CreateApiKeyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 ClsClient::CreateCLSDeliverTaskOutcome ClsClient::CreateCLSDeliverTask(const CreateCLSDeliverTaskRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateCLSDeliverTask");
@@ -2732,6 +2782,56 @@ ClsClient::DeleteAlarmShieldOutcomeCallable ClsClient::DeleteAlarmShieldCallable
         const ClsClient*,
         const DeleteAlarmShieldRequest&,
         DeleteAlarmShieldOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+ClsClient::DeleteApiKeyOutcome ClsClient::DeleteApiKey(const DeleteApiKeyRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteApiKey");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteApiKeyResponse rsp = DeleteApiKeyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteApiKeyOutcome(rsp);
+        else
+            return DeleteApiKeyOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteApiKeyOutcome(outcome.GetError());
+    }
+}
+
+void ClsClient::DeleteApiKeyAsync(const DeleteApiKeyRequest& request, const DeleteApiKeyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteApiKeyRequest&;
+    using Resp = DeleteApiKeyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteApiKey", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+ClsClient::DeleteApiKeyOutcomeCallable ClsClient::DeleteApiKeyCallable(const DeleteApiKeyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteApiKeyOutcome>>();
+    DeleteApiKeyAsync(
+    request,
+    [prom](
+        const ClsClient*,
+        const DeleteApiKeyRequest&,
+        DeleteApiKeyOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4982,6 +5082,106 @@ ClsClient::DescribeAlertRecordHistoryOutcomeCallable ClsClient::DescribeAlertRec
         const ClsClient*,
         const DescribeAlertRecordHistoryRequest&,
         DescribeAlertRecordHistoryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+ClsClient::DescribeApiKeyOutcome ClsClient::DescribeApiKey(const DescribeApiKeyRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeApiKey");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeApiKeyResponse rsp = DescribeApiKeyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeApiKeyOutcome(rsp);
+        else
+            return DescribeApiKeyOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeApiKeyOutcome(outcome.GetError());
+    }
+}
+
+void ClsClient::DescribeApiKeyAsync(const DescribeApiKeyRequest& request, const DescribeApiKeyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeApiKeyRequest&;
+    using Resp = DescribeApiKeyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeApiKey", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+ClsClient::DescribeApiKeyOutcomeCallable ClsClient::DescribeApiKeyCallable(const DescribeApiKeyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeApiKeyOutcome>>();
+    DescribeApiKeyAsync(
+    request,
+    [prom](
+        const ClsClient*,
+        const DescribeApiKeyRequest&,
+        DescribeApiKeyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+ClsClient::DescribeApiKeysOutcome ClsClient::DescribeApiKeys(const DescribeApiKeysRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeApiKeys");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeApiKeysResponse rsp = DescribeApiKeysResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeApiKeysOutcome(rsp);
+        else
+            return DescribeApiKeysOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeApiKeysOutcome(outcome.GetError());
+    }
+}
+
+void ClsClient::DescribeApiKeysAsync(const DescribeApiKeysRequest& request, const DescribeApiKeysAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeApiKeysRequest&;
+    using Resp = DescribeApiKeysResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeApiKeys", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+ClsClient::DescribeApiKeysOutcomeCallable ClsClient::DescribeApiKeysCallable(const DescribeApiKeysRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeApiKeysOutcome>>();
+    DescribeApiKeysAsync(
+    request,
+    [prom](
+        const ClsClient*,
+        const DescribeApiKeysRequest&,
+        DescribeApiKeysOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -8832,6 +9032,56 @@ ClsClient::ModifyAlarmShieldOutcomeCallable ClsClient::ModifyAlarmShieldCallable
         const ClsClient*,
         const ModifyAlarmShieldRequest&,
         ModifyAlarmShieldOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+ClsClient::ModifyApiKeyStatusOutcome ClsClient::ModifyApiKeyStatus(const ModifyApiKeyStatusRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyApiKeyStatus");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyApiKeyStatusResponse rsp = ModifyApiKeyStatusResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyApiKeyStatusOutcome(rsp);
+        else
+            return ModifyApiKeyStatusOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyApiKeyStatusOutcome(outcome.GetError());
+    }
+}
+
+void ClsClient::ModifyApiKeyStatusAsync(const ModifyApiKeyStatusRequest& request, const ModifyApiKeyStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyApiKeyStatusRequest&;
+    using Resp = ModifyApiKeyStatusResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyApiKeyStatus", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+ClsClient::ModifyApiKeyStatusOutcomeCallable ClsClient::ModifyApiKeyStatusCallable(const ModifyApiKeyStatusRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyApiKeyStatusOutcome>>();
+    ModifyApiKeyStatusAsync(
+    request,
+    [prom](
+        const ClsClient*,
+        const ModifyApiKeyStatusRequest&,
+        ModifyApiKeyStatusOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

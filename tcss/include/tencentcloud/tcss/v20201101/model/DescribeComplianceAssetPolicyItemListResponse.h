@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回检测项的总数。如果用户未启用基线检查，此处返回0。
-                     * @return TotalCount 返回检测项的总数。如果用户未启用基线检查，此处返回0。
+                     * 获取<p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
+                     * @return TotalCount <p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取返回某个资产下的检测项的列表。
-                     * @return AssetPolicyItemList 返回某个资产下的检测项的列表。
+                     * 获取<p>返回某个资产下的检测项的列表。</p>
+                     * @return AssetPolicyItemList <p>返回某个资产下的检测项的列表。</p>
                      * 
                      */
                     std::vector<ComplianceAssetPolicyItem> GetAssetPolicyItemList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回检测项的总数。如果用户未启用基线检查，此处返回0。
+                     * <p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 返回某个资产下的检测项的列表。
+                     * <p>返回某个资产下的检测项的列表。</p>
                      */
                     std::vector<ComplianceAssetPolicyItem> m_assetPolicyItemList;
                     bool m_assetPolicyItemListHasBeenSet;

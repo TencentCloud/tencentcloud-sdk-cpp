@@ -68,6 +68,7 @@ CreateClustersRequest::CreateClustersRequest() :
     m_proxyConfigHasBeenSet(false),
     m_autoArchiveHasBeenSet(false),
     m_autoArchiveDelayHoursHasBeenSet(false),
+    m_storageVersionHasBeenSet(false),
     m_clusterLevelHasBeenSet(false),
     m_cynosVersionHasBeenSet(false),
     m_syncWayHasBeenSet(false),
@@ -473,6 +474,14 @@ string CreateClustersRequest::ToJsonString() const
         string key = "AutoArchiveDelayHours";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_autoArchiveDelayHours, allocator);
+    }
+
+    if (m_storageVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StorageVersion";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_storageVersion.c_str(), allocator).Move(), allocator);
     }
 
     if (m_clusterLevelHasBeenSet)
@@ -1248,6 +1257,22 @@ void CreateClustersRequest::SetAutoArchiveDelayHours(const int64_t& _autoArchive
 bool CreateClustersRequest::AutoArchiveDelayHoursHasBeenSet() const
 {
     return m_autoArchiveDelayHoursHasBeenSet;
+}
+
+string CreateClustersRequest::GetStorageVersion() const
+{
+    return m_storageVersion;
+}
+
+void CreateClustersRequest::SetStorageVersion(const string& _storageVersion)
+{
+    m_storageVersion = _storageVersion;
+    m_storageVersionHasBeenSet = true;
+}
+
+bool CreateClustersRequest::StorageVersionHasBeenSet() const
+{
+    return m_storageVersionHasBeenSet;
 }
 
 string CreateClustersRequest::GetClusterLevel() const

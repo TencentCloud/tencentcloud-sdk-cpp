@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取边界资产ID
-                     * @return ExposureID 边界资产ID
+                     * 获取<p>边界资产ID</p>
+                     * @return ExposureID <p>边界资产ID</p>
                      * 
                      */
                     uint64_t GetExposureID() const;
 
                     /**
-                     * 设置边界资产ID
-                     * @param _exposureID 边界资产ID
+                     * 设置<p>边界资产ID</p>
+                     * @param _exposureID <p>边界资产ID</p>
                      * 
                      */
                     void SetExposureID(const uint64_t& _exposureID);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ExposureIDHasBeenSet() const;
 
                     /**
-                     * 获取过滤条件
-                     * @return Filters 过滤条件
+                     * 获取<p>过滤条件</p>
+                     * @return Filters <p>过滤条件</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置过滤条件
-                     * @param _filters 过滤条件
+                     * 设置<p>过滤条件</p>
+                     * @param _filters <p>过滤条件</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -115,13 +115,13 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * 边界资产ID
+                     * <p>边界资产ID</p>
                      */
                     uint64_t m_exposureID;
                     bool m_exposureIDHasBeenSet;
 
                     /**
-                     * 过滤条件
+                     * <p>过滤条件</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;

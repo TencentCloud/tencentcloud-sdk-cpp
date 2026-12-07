@@ -47,15 +47,40 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取错误或告警的详细信息
-                     * @return Message 错误或告警的详细信息
+                     * 获取<p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return Code <p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetCode() const;
+
+                    /**
+                     * 设置<p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _code <p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetCode(const std::string& _code);
+
+                    /**
+                     * 判断参数 Code 是否已赋值
+                     * @return Code 是否已赋值
+                     * 
+                     */
+                    bool CodeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>错误或告警的详细信息</p>
+                     * @return Message <p>错误或告警的详细信息</p>
                      * 
                      */
                     std::string GetMessage() const;
 
                     /**
-                     * 设置错误或告警的详细信息
-                     * @param _message 错误或告警的详细信息
+                     * 设置<p>错误或告警的详细信息</p>
+                     * @param _message <p>错误或告警的详细信息</p>
                      * 
                      */
                     void SetMessage(const std::string& _message);
@@ -68,15 +93,40 @@ namespace TencentCloud
                     bool MessageHasBeenSet() const;
 
                     /**
-                     * 获取帮助文档
-                     * @return HelpDoc 帮助文档
+                     * 获取<p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return Solution <p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetSolution() const;
+
+                    /**
+                     * 设置<p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _solution <p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSolution(const std::string& _solution);
+
+                    /**
+                     * 判断参数 Solution 是否已赋值
+                     * @return Solution 是否已赋值
+                     * 
+                     */
+                    bool SolutionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>帮助文档</p>
+                     * @return HelpDoc <p>帮助文档</p>
                      * 
                      */
                     std::string GetHelpDoc() const;
 
                     /**
-                     * 设置帮助文档
-                     * @param _helpDoc 帮助文档
+                     * 设置<p>帮助文档</p>
+                     * @param _helpDoc <p>帮助文档</p>
                      * 
                      */
                     void SetHelpDoc(const std::string& _helpDoc);
@@ -91,13 +141,27 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 错误或告警的详细信息
+                     * <p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_code;
+                    bool m_codeHasBeenSet;
+
+                    /**
+                     * <p>错误或告警的详细信息</p>
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;
 
                     /**
-                     * 帮助文档
+                     * <p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_solution;
+                    bool m_solutionHasBeenSet;
+
+                    /**
+                     * <p>帮助文档</p>
                      */
                     std::string m_helpDoc;
                     bool m_helpDocHasBeenSet;

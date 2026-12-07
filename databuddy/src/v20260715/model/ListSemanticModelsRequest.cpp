@@ -26,6 +26,7 @@ ListSemanticModelsRequest::ListSemanticModelsRequest() :
     m_workspaceIdHasBeenSet(false),
     m_idListHasBeenSet(false),
     m_keyWordHasBeenSet(false),
+    m_keywordHasBeenSet(false),
     m_ownerListHasBeenSet(false),
     m_updateUserListHasBeenSet(false),
     m_startUpdateTimeHasBeenSet(false),
@@ -38,7 +39,8 @@ ListSemanticModelsRequest::ListSemanticModelsRequest() :
     m_filterNullDatasourceHasBeenSet(false),
     m_catalogSourceHasBeenSet(false),
     m_orphanOnlyHasBeenSet(false),
-    m_domainIdListHasBeenSet(false)
+    m_domainIdListHasBeenSet(false),
+    m_orderBysHasBeenSet(false)
 {
 }
 
@@ -76,6 +78,14 @@ string ListSemanticModelsRequest::ToJsonString() const
         string key = "KeyWord";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_keyWord.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_keywordHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Keyword";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_keyword.c_str(), allocator).Move(), allocator);
     }
 
     if (m_ownerListHasBeenSet)
@@ -202,6 +212,21 @@ string ListSemanticModelsRequest::ToJsonString() const
         }
     }
 
+    if (m_orderBysHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OrderBys";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_orderBys.begin(); itr != m_orderBys.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
 
     rapidjson::StringBuffer buffer;
     rapidjson::Writer<rapidjson::StringBuffer> writer(buffer);
@@ -256,6 +281,22 @@ void ListSemanticModelsRequest::SetKeyWord(const string& _keyWord)
 bool ListSemanticModelsRequest::KeyWordHasBeenSet() const
 {
     return m_keyWordHasBeenSet;
+}
+
+string ListSemanticModelsRequest::GetKeyword() const
+{
+    return m_keyword;
+}
+
+void ListSemanticModelsRequest::SetKeyword(const string& _keyword)
+{
+    m_keyword = _keyword;
+    m_keywordHasBeenSet = true;
+}
+
+bool ListSemanticModelsRequest::KeywordHasBeenSet() const
+{
+    return m_keywordHasBeenSet;
 }
 
 vector<string> ListSemanticModelsRequest::GetOwnerList() const
@@ -464,6 +505,22 @@ void ListSemanticModelsRequest::SetDomainIdList(const vector<int64_t>& _domainId
 bool ListSemanticModelsRequest::DomainIdListHasBeenSet() const
 {
     return m_domainIdListHasBeenSet;
+}
+
+vector<OrderBy> ListSemanticModelsRequest::GetOrderBys() const
+{
+    return m_orderBys;
+}
+
+void ListSemanticModelsRequest::SetOrderBys(const vector<OrderBy>& _orderBys)
+{
+    m_orderBys = _orderBys;
+    m_orderBysHasBeenSet = true;
+}
+
+bool ListSemanticModelsRequest::OrderBysHasBeenSet() const
+{
+    return m_orderBysHasBeenSet;
 }
 
 

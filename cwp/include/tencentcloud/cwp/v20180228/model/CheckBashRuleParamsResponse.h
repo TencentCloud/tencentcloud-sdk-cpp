@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取0=校验通过  1=规则名称校验不通过 2=正则表达式校验不通过
-                     * @return ErrCode 0=校验通过  1=规则名称校验不通过 2=正则表达式校验不通过
+                     * 获取<p>0=校验通过  1=规则名称校验不通过 2=正则表达式校验不通过</p>
+                     * @return ErrCode <p>0=校验通过  1=规则名称校验不通过 2=正则表达式校验不通过</p>
                      * 
                      */
                     uint64_t GetErrCode() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool ErrCodeHasBeenSet() const;
 
                     /**
-                     * 获取校验信息
-                     * @return ErrMsg 校验信息
+                     * 获取<p>校验信息</p>
+                     * @return ErrMsg <p>校验信息</p>
                      * 
                      */
                     std::string GetErrMsg() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 0=校验通过  1=规则名称校验不通过 2=正则表达式校验不通过
+                     * <p>0=校验通过  1=规则名称校验不通过 2=正则表达式校验不通过</p>
                      */
                     uint64_t m_errCode;
                     bool m_errCodeHasBeenSet;
 
                     /**
-                     * 校验信息
+                     * <p>校验信息</p>
                      */
                     std::string m_errMsg;
                     bool m_errMsgHasBeenSet;

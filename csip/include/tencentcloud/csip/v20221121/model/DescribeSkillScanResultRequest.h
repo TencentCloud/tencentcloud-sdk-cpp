@@ -43,19 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取ZIP 文件的 SHA256 Hash
-参数格式：sha256:<64位hex>
-                     * @return ContentHash ZIP 文件的 SHA256 Hash
-参数格式：sha256:<64位hex>
+                     * 获取<p>ZIP 文件的 SHA256 Hash<br>参数格式：sha256:&lt;64位hex&gt;</p>
+                     * @return ContentHash <p>ZIP 文件的 SHA256 Hash<br>参数格式：sha256:&lt;64位hex&gt;</p>
                      * 
                      */
                     std::string GetContentHash() const;
 
                     /**
-                     * 设置ZIP 文件的 SHA256 Hash
-参数格式：sha256:<64位hex>
-                     * @param _contentHash ZIP 文件的 SHA256 Hash
-参数格式：sha256:<64位hex>
+                     * 设置<p>ZIP 文件的 SHA256 Hash<br>参数格式：sha256:&lt;64位hex&gt;</p>
+                     * @param _contentHash <p>ZIP 文件的 SHA256 Hash<br>参数格式：sha256:&lt;64位hex&gt;</p>
                      * 
                      */
                     void SetContentHash(const std::string& _contentHash);
@@ -68,19 +64,15 @@ namespace TencentCloud
                     bool ContentHashHasBeenSet() const;
 
                     /**
-                     * 获取指定引擎版本号
-取值参考：由 CreateSkillScan 接口返回
-                     * @return EngineVersion 指定引擎版本号
-取值参考：由 CreateSkillScan 接口返回
+                     * 获取<p>指定引擎版本号<br>取值参考：由 CreateSkillScan 接口返回</p>
+                     * @return EngineVersion <p>指定引擎版本号<br>取值参考：由 CreateSkillScan 接口返回</p>
                      * 
                      */
                     int64_t GetEngineVersion() const;
 
                     /**
-                     * 设置指定引擎版本号
-取值参考：由 CreateSkillScan 接口返回
-                     * @param _engineVersion 指定引擎版本号
-取值参考：由 CreateSkillScan 接口返回
+                     * 设置<p>指定引擎版本号<br>取值参考：由 CreateSkillScan 接口返回</p>
+                     * @param _engineVersion <p>指定引擎版本号<br>取值参考：由 CreateSkillScan 接口返回</p>
                      * 
                      */
                     void SetEngineVersion(const int64_t& _engineVersion);
@@ -93,27 +85,15 @@ namespace TencentCloud
                     bool EngineVersionHasBeenSet() const;
 
                     /**
-                     * 获取报告签名地址有效期
-单位：小时
-默认值：8760（1年）
-补充说明：对返回的 ReportURL 生效
-                     * @return ReportURLExpireHours 报告签名地址有效期
-单位：小时
-默认值：8760（1年）
-补充说明：对返回的 ReportURL 生效
+                     * 获取<p>报告签名地址有效期<br>单位：小时<br>默认值：8760（1年）<br>补充说明：对返回的 ReportURL 生效</p>
+                     * @return ReportURLExpireHours <p>报告签名地址有效期<br>单位：小时<br>默认值：8760（1年）<br>补充说明：对返回的 ReportURL 生效</p>
                      * 
                      */
                     int64_t GetReportURLExpireHours() const;
 
                     /**
-                     * 设置报告签名地址有效期
-单位：小时
-默认值：8760（1年）
-补充说明：对返回的 ReportURL 生效
-                     * @param _reportURLExpireHours 报告签名地址有效期
-单位：小时
-默认值：8760（1年）
-补充说明：对返回的 ReportURL 生效
+                     * 设置<p>报告签名地址有效期<br>单位：小时<br>默认值：8760（1年）<br>补充说明：对返回的 ReportURL 生效</p>
+                     * @param _reportURLExpireHours <p>报告签名地址有效期<br>单位：小时<br>默认值：8760（1年）<br>补充说明：对返回的 ReportURL 生效</p>
                      * 
                      */
                     void SetReportURLExpireHours(const int64_t& _reportURLExpireHours);
@@ -128,24 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * ZIP 文件的 SHA256 Hash
-参数格式：sha256:<64位hex>
+                     * <p>ZIP 文件的 SHA256 Hash<br>参数格式：sha256:&lt;64位hex&gt;</p>
                      */
                     std::string m_contentHash;
                     bool m_contentHashHasBeenSet;
 
                     /**
-                     * 指定引擎版本号
-取值参考：由 CreateSkillScan 接口返回
+                     * <p>指定引擎版本号<br>取值参考：由 CreateSkillScan 接口返回</p>
                      */
                     int64_t m_engineVersion;
                     bool m_engineVersionHasBeenSet;
 
                     /**
-                     * 报告签名地址有效期
-单位：小时
-默认值：8760（1年）
-补充说明：对返回的 ReportURL 生效
+                     * <p>报告签名地址有效期<br>单位：小时<br>默认值：8760（1年）<br>补充说明：对返回的 ReportURL 生效</p>
                      */
                     int64_t m_reportURLExpireHours;
                     bool m_reportURLExpireHoursHasBeenSet;

@@ -33,6 +33,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/CreateSearchViewRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeAgentConfigsResponse.h
   include/tencentcloud/cls/v20201016/model/CheckFunctionRequest.h
+  include/tencentcloud/cls/v20201016/model/CreateApiKeyResponse.h
   include/tencentcloud/cls/v20201016/model/ModifyNetworkApplicationResponse.h
   include/tencentcloud/cls/v20201016/model/NetInfo.h
   include/tencentcloud/cls/v20201016/model/CreateLogsetRequest.h
@@ -102,6 +103,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DeleteConfigResponse.h
   include/tencentcloud/cls/v20201016/model/CreateDeliverCloudFunctionRequest.h
   include/tencentcloud/cls/v20201016/model/ModifyDlcDeliverResponse.h
+  include/tencentcloud/cls/v20201016/model/DeleteApiKeyRequest.h
   include/tencentcloud/cls/v20201016/model/ModifyDashboardResponse.h
   include/tencentcloud/cls/v20201016/model/ModifyResourceGraphRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeMetricSubscribesResponse.h
@@ -231,7 +233,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/ModifyScheduledSqlResponse.h
   include/tencentcloud/cls/v20201016/model/QueryRangeMetricRequest.h
   include/tencentcloud/cls/v20201016/model/MetaTagInfo.h
-  include/tencentcloud/cls/v20201016/model/DescribeMachineGroupsRequest.h
+  include/tencentcloud/cls/v20201016/model/DescribeExportsRequest.h
   include/tencentcloud/cls/v20201016/model/EBPFEndpoint.h
   include/tencentcloud/cls/v20201016/model/DescribeConfigsResponse.h
   include/tencentcloud/cls/v20201016/model/ExtractRuleInfo.h
@@ -247,7 +249,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DeleteResourceGraphRequest.h
   include/tencentcloud/cls/v20201016/model/DescribePartitionsResponse.h
   include/tencentcloud/cls/v20201016/model/ModifyHostMetricConfigResponse.h
-  include/tencentcloud/cls/v20201016/model/DescribeMetricCorrectDimensionResponse.h
+  include/tencentcloud/cls/v20201016/model/DescribeConsumerOffsetsRequest.h
   include/tencentcloud/cls/v20201016/model/TopologyNode.h
   include/tencentcloud/cls/v20201016/model/ModifyAlarmNoticeRequest.h
   include/tencentcloud/cls/v20201016/model/ToolCallFunction.h
@@ -261,7 +263,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/FilterRuleInfo.h
   include/tencentcloud/cls/v20201016/model/DescribeEsRechargesResponse.h
   include/tencentcloud/cls/v20201016/model/AdvanceFilterRuleInfo.h
-  include/tencentcloud/cls/v20201016/model/ContainerFileInfo.h
+  include/tencentcloud/cls/v20201016/model/DescribeMachineGroupConfigsResponse.h
   include/tencentcloud/cls/v20201016/model/CheckRechargeKafkaServerRequest.h
   include/tencentcloud/cls/v20201016/model/DeleteDashboardSubscribeResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeLogHistogramResponse.h
@@ -280,6 +282,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/SearchS3RechargeInfoRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeConsumerResponse.h
   include/tencentcloud/cls/v20201016/model/EstimateRebuildIndexTaskRequest.h
+  include/tencentcloud/cls/v20201016/model/DescribeApiKeyResponse.h
   include/tencentcloud/cls/v20201016/model/EsTimeInfo.h
   include/tencentcloud/cls/v20201016/model/DescribeClusterBaseMetricConfigsResponse.h
   include/tencentcloud/cls/v20201016/model/TargetTopicConfig.h
@@ -328,11 +331,12 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/ModifyConsoleSharingResponse.h
   include/tencentcloud/cls/v20201016/model/EstimateRebuildIndexTaskResponse.h
   include/tencentcloud/cls/v20201016/model/LogConfigInfo.h
+  include/tencentcloud/cls/v20201016/model/ApiKeyListItem.h
   include/tencentcloud/cls/v20201016/model/DeleteDashboardRequest.h
   include/tencentcloud/cls/v20201016/model/CreateCosRechargeResponse.h
   include/tencentcloud/cls/v20201016/model/AIAnalysisDataScope.h
   include/tencentcloud/cls/v20201016/model/NoticeReceiver.h
-  include/tencentcloud/cls/v20201016/model/Ckafka.h
+  include/tencentcloud/cls/v20201016/model/Column.h
   include/tencentcloud/cls/v20201016/model/MultiCondition.h
   include/tencentcloud/cls/v20201016/model/Filter.h
   include/tencentcloud/cls/v20201016/model/SearchViewInfo.h
@@ -444,6 +448,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/ChatCompletionsRequest.h
   include/tencentcloud/cls/v20201016/model/DeleteNetworkApplicationRequest.h
   include/tencentcloud/cls/v20201016/model/CreateS3RechargeResponse.h
+  include/tencentcloud/cls/v20201016/model/ModifyApiKeyStatusRequest.h
   include/tencentcloud/cls/v20201016/model/LogsetInfo.h
   include/tencentcloud/cls/v20201016/model/CreateExportRequest.h
   include/tencentcloud/cls/v20201016/model/DashboardTemplateVariable.h
@@ -507,7 +512,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/MonitorTime.h
   include/tencentcloud/cls/v20201016/model/ModifyAgentApplicationResponse.h
   include/tencentcloud/cls/v20201016/model/ApplyConfigToMachineGroupRequest.h
-  include/tencentcloud/cls/v20201016/model/DescribeMachineGroupConfigsResponse.h
+  include/tencentcloud/cls/v20201016/model/ContainerFileInfo.h
   include/tencentcloud/cls/v20201016/model/DescribeConfigExtrasRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeMachineGroupConfigsRequest.h
   include/tencentcloud/cls/v20201016/model/RelatedTopicItem.h
@@ -541,6 +546,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/CreateAgentApplicationRequest.h
   include/tencentcloud/cls/v20201016/model/RelationLogset.h
   include/tencentcloud/cls/v20201016/model/SearchCosRechargeInfoRequest.h
+  include/tencentcloud/cls/v20201016/model/Ckafka.h
   include/tencentcloud/cls/v20201016/model/DescribeNoticeContentsRequest.h
   include/tencentcloud/cls/v20201016/model/QueryMetricRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeDlcDeliversRequest.h
@@ -557,7 +563,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/TopologyEdge.h
   include/tencentcloud/cls/v20201016/model/CreateConsoleRequest.h
   include/tencentcloud/cls/v20201016/model/DeleteMachineGroupInfoRequest.h
-  include/tencentcloud/cls/v20201016/model/ModifyNoticeContentResponse.h
+  include/tencentcloud/cls/v20201016/model/DescribeApiKeysResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeResourceGraphIngestTaskFailureDetailResponse.h
   include/tencentcloud/cls/v20201016/model/SearchLogRequest.h
   include/tencentcloud/cls/v20201016/model/ServiceLogConfigInfo.h
@@ -565,6 +571,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DescribeSearchViewsResponse.h
   include/tencentcloud/cls/v20201016/model/CreateS3RechargeRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeAlarmShieldsRequest.h
+  include/tencentcloud/cls/v20201016/model/ModifyNoticeContentResponse.h
   include/tencentcloud/cls/v20201016/model/CreateRecordingRuleYamlTaskResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeTopicsResponse.h
   include/tencentcloud/cls/v20201016/model/EBPFCollectFilters.h
@@ -572,6 +579,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/CreateRemoteWriteTaskResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeRebuildIndexTasksRequest.h
   include/tencentcloud/cls/v20201016/model/DlcDeliverInfo.h
+  include/tencentcloud/cls/v20201016/model/DeleteApiKeyResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeShippersRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeCloudProductLogTasksResponse.h
   include/tencentcloud/cls/v20201016/model/HostMetricItem.h
@@ -584,7 +592,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/Relabeling.h
   include/tencentcloud/cls/v20201016/model/GetAlarmLogResponse.h
   include/tencentcloud/cls/v20201016/model/CreateDashboardSubscribeResponse.h
-  include/tencentcloud/cls/v20201016/model/DescribeExportsRequest.h
+  include/tencentcloud/cls/v20201016/model/DescribeMachineGroupsRequest.h
   include/tencentcloud/cls/v20201016/model/AlarmTarget.h
   include/tencentcloud/cls/v20201016/model/DescribeResourceGraphDetailResponse.h
   include/tencentcloud/cls/v20201016/model/CreateKafkaRechargeResponse.h
@@ -606,6 +614,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DeleteResourceGraphResponse.h
   include/tencentcloud/cls/v20201016/model/DeleteSearchViewResponse.h
   include/tencentcloud/cls/v20201016/model/DeleteConfigRequest.h
+  include/tencentcloud/cls/v20201016/model/DescribeApiKeysRequest.h
   include/tencentcloud/cls/v20201016/model/AnalysisDimensional.h
   include/tencentcloud/cls/v20201016/model/DeleteWebCallbackRequest.h
   include/tencentcloud/cls/v20201016/model/LogRechargeRuleInfo.h
@@ -613,6 +622,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/SourceTopicInfo.h
   include/tencentcloud/cls/v20201016/model/ModifyAlarmShieldRequest.h
   include/tencentcloud/cls/v20201016/model/AlarmNoticeDeliverConfig.h
+  include/tencentcloud/cls/v20201016/model/ModifyApiKeyStatusResponse.h
   include/tencentcloud/cls/v20201016/model/DeleteConfigExtraRequest.h
   include/tencentcloud/cls/v20201016/model/CreateCLSDeliverTaskResponse.h
   include/tencentcloud/cls/v20201016/model/DeleteRemoteWriteTaskRequest.h
@@ -625,7 +635,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/ModifyCloudProductLogCollectionRequest.h
   include/tencentcloud/cls/v20201016/model/DeleteRemoteWriteTaskResponse.h
   include/tencentcloud/cls/v20201016/model/OpenClawServiceResponse.h
-  include/tencentcloud/cls/v20201016/model/Column.h
+  include/tencentcloud/cls/v20201016/model/DescribeApiKeyRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeDataTransformInfoRequest.h
   include/tencentcloud/cls/v20201016/model/AlarmShieldCount.h
   include/tencentcloud/cls/v20201016/model/CreateRebuildIndexTaskRequest.h
@@ -672,7 +682,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DescribeResourceGraphIngestTaskFailureDetailRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeResourceGraphTkeClusterStatusResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeKafkaConsumerGroupDetailRequest.h
-  include/tencentcloud/cls/v20201016/model/DescribeConsumerOffsetsRequest.h
+  include/tencentcloud/cls/v20201016/model/DescribeMetricCorrectDimensionResponse.h
   include/tencentcloud/cls/v20201016/model/DeleteConsoleRequest.h
   include/tencentcloud/cls/v20201016/model/ModifyConfigExtraRequest.h
   include/tencentcloud/cls/v20201016/model/CreateDataTransformRequest.h
@@ -691,6 +701,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/HostFileInfo.h
   include/tencentcloud/cls/v20201016/model/ModifyCLSDeliverTaskRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeSplunkPreviewResponse.h
+  include/tencentcloud/cls/v20201016/model/CreateApiKeyRequest.h
   )
 
 set(cls_src
@@ -709,6 +720,7 @@ set(cls_src
   src/v20201016/model/CreateSearchViewRequest.cpp
   src/v20201016/model/DescribeAgentConfigsResponse.cpp
   src/v20201016/model/CheckFunctionRequest.cpp
+  src/v20201016/model/CreateApiKeyResponse.cpp
   src/v20201016/model/ModifyNetworkApplicationResponse.cpp
   src/v20201016/model/NetInfo.cpp
   src/v20201016/model/CreateLogsetRequest.cpp
@@ -778,6 +790,7 @@ set(cls_src
   src/v20201016/model/DeleteConfigResponse.cpp
   src/v20201016/model/CreateDeliverCloudFunctionRequest.cpp
   src/v20201016/model/ModifyDlcDeliverResponse.cpp
+  src/v20201016/model/DeleteApiKeyRequest.cpp
   src/v20201016/model/ModifyDashboardResponse.cpp
   src/v20201016/model/ModifyResourceGraphRequest.cpp
   src/v20201016/model/DescribeMetricSubscribesResponse.cpp
@@ -907,7 +920,7 @@ set(cls_src
   src/v20201016/model/ModifyScheduledSqlResponse.cpp
   src/v20201016/model/QueryRangeMetricRequest.cpp
   src/v20201016/model/MetaTagInfo.cpp
-  src/v20201016/model/DescribeMachineGroupsRequest.cpp
+  src/v20201016/model/DescribeExportsRequest.cpp
   src/v20201016/model/EBPFEndpoint.cpp
   src/v20201016/model/DescribeConfigsResponse.cpp
   src/v20201016/model/ExtractRuleInfo.cpp
@@ -923,7 +936,7 @@ set(cls_src
   src/v20201016/model/DeleteResourceGraphRequest.cpp
   src/v20201016/model/DescribePartitionsResponse.cpp
   src/v20201016/model/ModifyHostMetricConfigResponse.cpp
-  src/v20201016/model/DescribeMetricCorrectDimensionResponse.cpp
+  src/v20201016/model/DescribeConsumerOffsetsRequest.cpp
   src/v20201016/model/TopologyNode.cpp
   src/v20201016/model/ModifyAlarmNoticeRequest.cpp
   src/v20201016/model/ToolCallFunction.cpp
@@ -937,7 +950,7 @@ set(cls_src
   src/v20201016/model/FilterRuleInfo.cpp
   src/v20201016/model/DescribeEsRechargesResponse.cpp
   src/v20201016/model/AdvanceFilterRuleInfo.cpp
-  src/v20201016/model/ContainerFileInfo.cpp
+  src/v20201016/model/DescribeMachineGroupConfigsResponse.cpp
   src/v20201016/model/CheckRechargeKafkaServerRequest.cpp
   src/v20201016/model/DeleteDashboardSubscribeResponse.cpp
   src/v20201016/model/DescribeLogHistogramResponse.cpp
@@ -956,6 +969,7 @@ set(cls_src
   src/v20201016/model/SearchS3RechargeInfoRequest.cpp
   src/v20201016/model/DescribeConsumerResponse.cpp
   src/v20201016/model/EstimateRebuildIndexTaskRequest.cpp
+  src/v20201016/model/DescribeApiKeyResponse.cpp
   src/v20201016/model/EsTimeInfo.cpp
   src/v20201016/model/DescribeClusterBaseMetricConfigsResponse.cpp
   src/v20201016/model/TargetTopicConfig.cpp
@@ -1004,11 +1018,12 @@ set(cls_src
   src/v20201016/model/ModifyConsoleSharingResponse.cpp
   src/v20201016/model/EstimateRebuildIndexTaskResponse.cpp
   src/v20201016/model/LogConfigInfo.cpp
+  src/v20201016/model/ApiKeyListItem.cpp
   src/v20201016/model/DeleteDashboardRequest.cpp
   src/v20201016/model/CreateCosRechargeResponse.cpp
   src/v20201016/model/AIAnalysisDataScope.cpp
   src/v20201016/model/NoticeReceiver.cpp
-  src/v20201016/model/Ckafka.cpp
+  src/v20201016/model/Column.cpp
   src/v20201016/model/MultiCondition.cpp
   src/v20201016/model/Filter.cpp
   src/v20201016/model/SearchViewInfo.cpp
@@ -1120,6 +1135,7 @@ set(cls_src
   src/v20201016/model/ChatCompletionsRequest.cpp
   src/v20201016/model/DeleteNetworkApplicationRequest.cpp
   src/v20201016/model/CreateS3RechargeResponse.cpp
+  src/v20201016/model/ModifyApiKeyStatusRequest.cpp
   src/v20201016/model/LogsetInfo.cpp
   src/v20201016/model/CreateExportRequest.cpp
   src/v20201016/model/DashboardTemplateVariable.cpp
@@ -1183,7 +1199,7 @@ set(cls_src
   src/v20201016/model/MonitorTime.cpp
   src/v20201016/model/ModifyAgentApplicationResponse.cpp
   src/v20201016/model/ApplyConfigToMachineGroupRequest.cpp
-  src/v20201016/model/DescribeMachineGroupConfigsResponse.cpp
+  src/v20201016/model/ContainerFileInfo.cpp
   src/v20201016/model/DescribeConfigExtrasRequest.cpp
   src/v20201016/model/DescribeMachineGroupConfigsRequest.cpp
   src/v20201016/model/RelatedTopicItem.cpp
@@ -1217,6 +1233,7 @@ set(cls_src
   src/v20201016/model/CreateAgentApplicationRequest.cpp
   src/v20201016/model/RelationLogset.cpp
   src/v20201016/model/SearchCosRechargeInfoRequest.cpp
+  src/v20201016/model/Ckafka.cpp
   src/v20201016/model/DescribeNoticeContentsRequest.cpp
   src/v20201016/model/QueryMetricRequest.cpp
   src/v20201016/model/DescribeDlcDeliversRequest.cpp
@@ -1233,7 +1250,7 @@ set(cls_src
   src/v20201016/model/TopologyEdge.cpp
   src/v20201016/model/CreateConsoleRequest.cpp
   src/v20201016/model/DeleteMachineGroupInfoRequest.cpp
-  src/v20201016/model/ModifyNoticeContentResponse.cpp
+  src/v20201016/model/DescribeApiKeysResponse.cpp
   src/v20201016/model/DescribeResourceGraphIngestTaskFailureDetailResponse.cpp
   src/v20201016/model/SearchLogRequest.cpp
   src/v20201016/model/ServiceLogConfigInfo.cpp
@@ -1241,6 +1258,7 @@ set(cls_src
   src/v20201016/model/DescribeSearchViewsResponse.cpp
   src/v20201016/model/CreateS3RechargeRequest.cpp
   src/v20201016/model/DescribeAlarmShieldsRequest.cpp
+  src/v20201016/model/ModifyNoticeContentResponse.cpp
   src/v20201016/model/CreateRecordingRuleYamlTaskResponse.cpp
   src/v20201016/model/DescribeTopicsResponse.cpp
   src/v20201016/model/EBPFCollectFilters.cpp
@@ -1248,6 +1266,7 @@ set(cls_src
   src/v20201016/model/CreateRemoteWriteTaskResponse.cpp
   src/v20201016/model/DescribeRebuildIndexTasksRequest.cpp
   src/v20201016/model/DlcDeliverInfo.cpp
+  src/v20201016/model/DeleteApiKeyResponse.cpp
   src/v20201016/model/DescribeShippersRequest.cpp
   src/v20201016/model/DescribeCloudProductLogTasksResponse.cpp
   src/v20201016/model/HostMetricItem.cpp
@@ -1260,7 +1279,7 @@ set(cls_src
   src/v20201016/model/Relabeling.cpp
   src/v20201016/model/GetAlarmLogResponse.cpp
   src/v20201016/model/CreateDashboardSubscribeResponse.cpp
-  src/v20201016/model/DescribeExportsRequest.cpp
+  src/v20201016/model/DescribeMachineGroupsRequest.cpp
   src/v20201016/model/AlarmTarget.cpp
   src/v20201016/model/DescribeResourceGraphDetailResponse.cpp
   src/v20201016/model/CreateKafkaRechargeResponse.cpp
@@ -1282,6 +1301,7 @@ set(cls_src
   src/v20201016/model/DeleteResourceGraphResponse.cpp
   src/v20201016/model/DeleteSearchViewResponse.cpp
   src/v20201016/model/DeleteConfigRequest.cpp
+  src/v20201016/model/DescribeApiKeysRequest.cpp
   src/v20201016/model/AnalysisDimensional.cpp
   src/v20201016/model/DeleteWebCallbackRequest.cpp
   src/v20201016/model/LogRechargeRuleInfo.cpp
@@ -1289,6 +1309,7 @@ set(cls_src
   src/v20201016/model/SourceTopicInfo.cpp
   src/v20201016/model/ModifyAlarmShieldRequest.cpp
   src/v20201016/model/AlarmNoticeDeliverConfig.cpp
+  src/v20201016/model/ModifyApiKeyStatusResponse.cpp
   src/v20201016/model/DeleteConfigExtraRequest.cpp
   src/v20201016/model/CreateCLSDeliverTaskResponse.cpp
   src/v20201016/model/DeleteRemoteWriteTaskRequest.cpp
@@ -1301,7 +1322,7 @@ set(cls_src
   src/v20201016/model/ModifyCloudProductLogCollectionRequest.cpp
   src/v20201016/model/DeleteRemoteWriteTaskResponse.cpp
   src/v20201016/model/OpenClawServiceResponse.cpp
-  src/v20201016/model/Column.cpp
+  src/v20201016/model/DescribeApiKeyRequest.cpp
   src/v20201016/model/DescribeDataTransformInfoRequest.cpp
   src/v20201016/model/AlarmShieldCount.cpp
   src/v20201016/model/CreateRebuildIndexTaskRequest.cpp
@@ -1348,7 +1369,7 @@ set(cls_src
   src/v20201016/model/DescribeResourceGraphIngestTaskFailureDetailRequest.cpp
   src/v20201016/model/DescribeResourceGraphTkeClusterStatusResponse.cpp
   src/v20201016/model/DescribeKafkaConsumerGroupDetailRequest.cpp
-  src/v20201016/model/DescribeConsumerOffsetsRequest.cpp
+  src/v20201016/model/DescribeMetricCorrectDimensionResponse.cpp
   src/v20201016/model/DeleteConsoleRequest.cpp
   src/v20201016/model/ModifyConfigExtraRequest.cpp
   src/v20201016/model/CreateDataTransformRequest.cpp
@@ -1367,6 +1388,7 @@ set(cls_src
   src/v20201016/model/HostFileInfo.cpp
   src/v20201016/model/ModifyCLSDeliverTaskRequest.cpp
   src/v20201016/model/DescribeSplunkPreviewResponse.cpp
+  src/v20201016/model/CreateApiKeyRequest.cpp
   )
 
 set(cls_include

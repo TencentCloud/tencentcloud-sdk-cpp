@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
-                     * @return AllDomain 搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
+                     * 获取<p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
+                     * @return AllDomain <p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
                      * 
                      */
                     std::string GetAllDomain() const;
 
                     /**
-                     * 设置搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
-                     * @param _allDomain 搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
+                     * 设置<p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
+                     * @param _allDomain <p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
                      * 
                      */
                     void SetAllDomain(const std::string& _allDomain);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool AllDomainHasBeenSet() const;
 
                     /**
-                     * 获取要搜索的域名列表。
-                     * @return DomainList 要搜索的域名列表。
+                     * 获取<p>要搜索的域名列表。</p>
+                     * @return DomainList <p>要搜索的域名列表。</p>
                      * 
                      */
                     std::vector<std::string> GetDomainList() const;
 
                     /**
-                     * 设置要搜索的域名列表。
-                     * @param _domainList 要搜索的域名列表。
+                     * 设置<p>要搜索的域名列表。</p>
+                     * @param _domainList <p>要搜索的域名列表。</p>
                      * 
                      */
                     void SetDomainList(const std::vector<std::string>& _domainList);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DomainListHasBeenSet() const;
 
                     /**
-                     * 获取要搜索的域名 ID 列表。
-                     * @return DomainIdList 要搜索的域名 ID 列表。
+                     * 获取<p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+                     * @return DomainIdList <p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
                      * 
                      */
                     std::vector<uint64_t> GetDomainIdList() const;
 
                     /**
-                     * 设置要搜索的域名 ID 列表。
-                     * @param _domainIdList 要搜索的域名 ID 列表。
+                     * 设置<p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+                     * @param _domainIdList <p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
                      * 
                      */
                     void SetDomainIdList(const std::vector<uint64_t>& _domainIdList);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DomainIdListHasBeenSet() const;
 
                     /**
-                     * 获取要搜索的域名分组 ID 列表。
-                     * @return GroupIdList 要搜索的域名分组 ID 列表。
+                     * 获取<p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
+                     * @return GroupIdList <p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
                      * 
                      */
                     std::vector<uint64_t> GetGroupIdList() const;
 
                     /**
-                     * 设置要搜索的域名分组 ID 列表。
-                     * @param _groupIdList 要搜索的域名分组 ID 列表。
+                     * 设置<p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
+                     * @param _groupIdList <p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
                      * 
                      */
                     void SetGroupIdList(const std::vector<uint64_t>& _groupIdList);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool GroupIdListHasBeenSet() const;
 
                     /**
-                     * 获取记录类型筛选
-                     * @return RecordType 记录类型筛选
+                     * 获取<p>记录类型筛选</p>
+                     * @return RecordType <p>记录类型筛选</p>
                      * 
                      */
                     std::string GetRecordType() const;
 
                     /**
-                     * 设置记录类型筛选
-                     * @param _recordType 记录类型筛选
+                     * 设置<p>记录类型筛选</p>
+                     * @param _recordType <p>记录类型筛选</p>
                      * 
                      */
                     void SetRecordType(const std::string& _recordType);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool RecordTypeHasBeenSet() const;
 
                     /**
-                     * 获取子域名筛选
-                     * @return SubKeyword 子域名筛选
+                     * 获取<p>子域名筛选</p>
+                     * @return SubKeyword <p>子域名筛选</p>
                      * 
                      */
                     std::string GetSubKeyword() const;
 
                     /**
-                     * 设置子域名筛选
-                     * @param _subKeyword 子域名筛选
+                     * 设置<p>子域名筛选</p>
+                     * @param _subKeyword <p>子域名筛选</p>
                      * 
                      */
                     void SetSubKeyword(const std::string& _subKeyword);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool SubKeywordHasBeenSet() const;
 
                     /**
-                     * 获取记录值筛选
-                     * @return ValueKeyword 记录值筛选
+                     * 获取<p>记录值筛选</p>
+                     * @return ValueKeyword <p>记录值筛选</p>
                      * 
                      */
                     std::string GetValueKeyword() const;
 
                     /**
-                     * 设置记录值筛选
-                     * @param _valueKeyword 记录值筛选
+                     * 设置<p>记录值筛选</p>
+                     * @param _valueKeyword <p>记录值筛选</p>
                      * 
                      */
                     void SetValueKeyword(const std::string& _valueKeyword);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool ValueKeywordHasBeenSet() const;
 
                     /**
-                     * 获取线路筛选
-                     * @return Area 线路筛选
+                     * 获取<p>线路筛选</p>
+                     * @return Area <p>线路筛选</p>
                      * 
                      */
                     std::string GetArea() const;
 
                     /**
-                     * 设置线路筛选
-                     * @param _area 线路筛选
+                     * 设置<p>线路筛选</p>
+                     * @param _area <p>线路筛选</p>
                      * 
                      */
                     void SetArea(const std::string& _area);
@@ -211,15 +211,15 @@ namespace TencentCloud
                     bool AreaHasBeenSet() const;
 
                     /**
-                     * 获取备注筛选
-                     * @return Remark 备注筛选
+                     * 获取<p>备注筛选</p>
+                     * @return Remark <p>备注筛选</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注筛选
-                     * @param _remark 备注筛选
+                     * 设置<p>备注筛选</p>
+                     * @param _remark <p>备注筛选</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -232,27 +232,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取记录状态筛选
-1：正常
-0：暂停
-
-                     * @return Enabled 记录状态筛选
-1：正常
-0：暂停
-
+                     * 获取<p>记录状态筛选<br>1：正常<br>0：暂停</p>
+                     * @return Enabled <p>记录状态筛选<br>1：正常<br>0：暂停</p>
                      * 
                      */
                     std::string GetEnabled() const;
 
                     /**
-                     * 设置记录状态筛选
-1：正常
-0：暂停
-
-                     * @param _enabled 记录状态筛选
-1：正常
-0：暂停
-
+                     * 设置<p>记录状态筛选<br>1：正常<br>0：暂停</p>
+                     * @param _enabled <p>记录状态筛选<br>1：正常<br>0：暂停</p>
                      * 
                      */
                     void SetEnabled(const std::string& _enabled);
@@ -267,64 +255,61 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
+                     * <p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
                      */
                     std::string m_allDomain;
                     bool m_allDomainHasBeenSet;
 
                     /**
-                     * 要搜索的域名列表。
+                     * <p>要搜索的域名列表。</p>
                      */
                     std::vector<std::string> m_domainList;
                     bool m_domainListHasBeenSet;
 
                     /**
-                     * 要搜索的域名 ID 列表。
+                     * <p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
                      */
                     std::vector<uint64_t> m_domainIdList;
                     bool m_domainIdListHasBeenSet;
 
                     /**
-                     * 要搜索的域名分组 ID 列表。
+                     * <p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
                      */
                     std::vector<uint64_t> m_groupIdList;
                     bool m_groupIdListHasBeenSet;
 
                     /**
-                     * 记录类型筛选
+                     * <p>记录类型筛选</p>
                      */
                     std::string m_recordType;
                     bool m_recordTypeHasBeenSet;
 
                     /**
-                     * 子域名筛选
+                     * <p>子域名筛选</p>
                      */
                     std::string m_subKeyword;
                     bool m_subKeywordHasBeenSet;
 
                     /**
-                     * 记录值筛选
+                     * <p>记录值筛选</p>
                      */
                     std::string m_valueKeyword;
                     bool m_valueKeywordHasBeenSet;
 
                     /**
-                     * 线路筛选
+                     * <p>线路筛选</p>
                      */
                     std::string m_area;
                     bool m_areaHasBeenSet;
 
                     /**
-                     * 备注筛选
+                     * <p>备注筛选</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 记录状态筛选
-1：正常
-0：暂停
-
+                     * <p>记录状态筛选<br>1：正常<br>0：暂停</p>
                      */
                     std::string m_enabled;
                     bool m_enabledHasBeenSet;

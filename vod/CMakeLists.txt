@@ -114,6 +114,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/MPSEmbedSubtitleTemplate.h
   include/tencentcloud/vod/v20180717/model/CreateImageSpriteTask2017.h
   include/tencentcloud/vod/v20180717/model/DescribeImageReviewUsageDataResponse.h
+  include/tencentcloud/vod/v20180717/model/ImageReviewUsageDataItem.h
   include/tencentcloud/vod/v20180717/model/TempCertificate.h
   include/tencentcloud/vod/v20180717/model/RebuildMediaRequest.h
   include/tencentcloud/vod/v20180717/model/MPSSmartEraseWatermarkConfig.h
@@ -362,7 +363,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ProcessImageAsyncRequest.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskOcrWordsResult.h
   include/tencentcloud/vod/v20180717/model/PornAsrReviewTemplateInfo.h
-  include/tencentcloud/vod/v20180717/model/AiRecognitionTaskSegmentResult.h
+  include/tencentcloud/vod/v20180717/model/CloneViralContent.h
   include/tencentcloud/vod/v20180717/model/CreateAigcImageTaskResponse.h
   include/tencentcloud/vod/v20180717/model/JitterConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/MediaSubtitleItem.h
@@ -430,6 +431,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/AsrFullTextConfigureInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskHeadTailResult.h
   include/tencentcloud/vod/v20180717/model/RebuildAudioInfo.h
+  include/tencentcloud/vod/v20180717/model/CloneViralOutputConfig.h
   include/tencentcloud/vod/v20180717/model/RemoveWatermarkResponse.h
   include/tencentcloud/vod/v20180717/model/MPSSmartEraseTemplateForUpdate.h
   include/tencentcloud/vod/v20180717/model/CreatePersonSampleResponse.h
@@ -564,6 +566,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DescribeReviewTemplatesRequest.h
   include/tencentcloud/vod/v20180717/model/CreateSuperPlayerConfigRequest.h
   include/tencentcloud/vod/v20180717/model/DesignVoiceAsyncRequest.h
+  include/tencentcloud/vod/v20180717/model/CreateAIRecognitionTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/ImageWatermarkTemplate.h
   include/tencentcloud/vod/v20180717/model/AdvancedElementInfo.h
   include/tencentcloud/vod/v20180717/model/AsrWordsConfigureInfo.h
@@ -595,7 +598,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ProductImageConfig.h
   include/tencentcloud/vod/v20180717/model/DeleteAigcQuotaResponse.h
   include/tencentcloud/vod/v20180717/model/ProcessImageAsyncTaskInput.h
-  include/tencentcloud/vod/v20180717/model/ImageReviewUsageDataItem.h
+  include/tencentcloud/vod/v20180717/model/CloneViralTaskInput.h
   include/tencentcloud/vod/v20180717/model/AnimatedGraphicsTemplate.h
   include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkRequest.h
   include/tencentcloud/vod/v20180717/model/MPSEraseTimeArea.h
@@ -760,6 +763,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/FaceRecognitionOutputFileInfo.h
   include/tencentcloud/vod/v20180717/model/MediaBasicInfo.h
   include/tencentcloud/vod/v20180717/model/AiReviewPoliticalAsrTaskInput.h
+  include/tencentcloud/vod/v20180717/model/CloneViralTaskOutputFileInfo.h
   include/tencentcloud/vod/v20180717/model/ExtractBlindWatermarkInputInfo.h
   include/tencentcloud/vod/v20180717/model/CreateQualityInspectTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/MPSSubtitleBoardConfig.h
@@ -850,6 +854,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/EventContent.h
   include/tencentcloud/vod/v20180717/model/CreateAigcAudioCloneResponse.h
   include/tencentcloud/vod/v20180717/model/HighlightsConfigureInfoForUpdate.h
+  include/tencentcloud/vod/v20180717/model/CloneViralInputFileInfo.h
   include/tencentcloud/vod/v20180717/model/IPFilterPolicy.h
   include/tencentcloud/vod/v20180717/model/UserDefineConfigureInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/TerrorismConfigureInfo.h
@@ -869,6 +874,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ModifyKnowledgeBaseResponse.h
   include/tencentcloud/vod/v20180717/model/DescribeMediaInfosRequest.h
   include/tencentcloud/vod/v20180717/model/CreateAigcApiTokenRequest.h
+  include/tencentcloud/vod/v20180717/model/CloneViralTaskOutput.h
   include/tencentcloud/vod/v20180717/model/DescribeDrmDataKeyRequest.h
   include/tencentcloud/vod/v20180717/model/AsrFullTextConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/TerrorismImageResult.h
@@ -876,7 +882,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ImageEnhanceConfig.h
   include/tencentcloud/vod/v20180717/model/DescribeDrmKeyProviderInfoResponse.h
   include/tencentcloud/vod/v20180717/model/ExtractTraceWatermarkResponse.h
-  include/tencentcloud/vod/v20180717/model/CreateAIRecognitionTemplateRequest.h
+  include/tencentcloud/vod/v20180717/model/AiRecognitionTaskSegmentResult.h
   include/tencentcloud/vod/v20180717/model/DescribeTaskDetailRequest.h
   include/tencentcloud/vod/v20180717/model/MediaAiAnalysisClassificationItem.h
   include/tencentcloud/vod/v20180717/model/AiAnalysisTaskFrameTagResult.h
@@ -951,6 +957,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ProcessImageAsyncOutputFileInfo.h
   include/tencentcloud/vod/v20180717/model/ModifyRoundPlayResponse.h
   include/tencentcloud/vod/v20180717/model/CreateProcedureTemplateResponse.h
+  include/tencentcloud/vod/v20180717/model/CloneViralPersona.h
   include/tencentcloud/vod/v20180717/model/DescribeCLSLogsetsResponse.h
   include/tencentcloud/vod/v20180717/model/DescribeMPSTemplatesResponse.h
   include/tencentcloud/vod/v20180717/model/RebuildMediaResponse.h
@@ -999,6 +1006,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/QualityInspectTimeSpotCheck.h
   include/tencentcloud/vod/v20180717/model/DeleteSnapshotByTimeOffsetTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/ProhibitedOcrReviewTemplateInfoForUpdate.h
+  include/tencentcloud/vod/v20180717/model/CloneViralReference.h
   include/tencentcloud/vod/v20180717/model/AigcVideoRedrawTaskInfo.h
   include/tencentcloud/vod/v20180717/model/DescribeCLSPushTargetsRequest.h
   include/tencentcloud/vod/v20180717/model/DescribeTasksRequest.h
@@ -1086,6 +1094,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/RebuildVideoInfo.h
   include/tencentcloud/vod/v20180717/model/MediaTranscodeItem.h
   include/tencentcloud/vod/v20180717/model/CLSLogsetInfo.h
+  include/tencentcloud/vod/v20180717/model/CloneViralTask.h
   include/tencentcloud/vod/v20180717/model/DescribePersonSamplesResponse.h
   include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkTaskOutput.h
   include/tencentcloud/vod/v20180717/model/AigcAudioReferenceVideoInfo.h
@@ -1210,8 +1219,9 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/CreateImageSpriteTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/DescribeAIRecognitionTemplatesRequest.h
   include/tencentcloud/vod/v20180717/model/HDRInfo.h
-  include/tencentcloud/vod/v20180717/model/EditMediaTEHDConfig.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionResult.h
+  include/tencentcloud/vod/v20180717/model/EditMediaTEHDConfig.h
+  include/tencentcloud/vod/v20180717/model/CloneViralProduct.h
   )
 
 set(vod_src
@@ -1311,6 +1321,7 @@ set(vod_src
   src/v20180717/model/MPSEmbedSubtitleTemplate.cpp
   src/v20180717/model/CreateImageSpriteTask2017.cpp
   src/v20180717/model/DescribeImageReviewUsageDataResponse.cpp
+  src/v20180717/model/ImageReviewUsageDataItem.cpp
   src/v20180717/model/TempCertificate.cpp
   src/v20180717/model/RebuildMediaRequest.cpp
   src/v20180717/model/MPSSmartEraseWatermarkConfig.cpp
@@ -1559,7 +1570,7 @@ set(vod_src
   src/v20180717/model/ProcessImageAsyncRequest.cpp
   src/v20180717/model/AiRecognitionTaskOcrWordsResult.cpp
   src/v20180717/model/PornAsrReviewTemplateInfo.cpp
-  src/v20180717/model/AiRecognitionTaskSegmentResult.cpp
+  src/v20180717/model/CloneViralContent.cpp
   src/v20180717/model/CreateAigcImageTaskResponse.cpp
   src/v20180717/model/JitterConfigureInfo.cpp
   src/v20180717/model/MediaSubtitleItem.cpp
@@ -1627,6 +1638,7 @@ set(vod_src
   src/v20180717/model/AsrFullTextConfigureInfoForUpdate.cpp
   src/v20180717/model/AiRecognitionTaskHeadTailResult.cpp
   src/v20180717/model/RebuildAudioInfo.cpp
+  src/v20180717/model/CloneViralOutputConfig.cpp
   src/v20180717/model/RemoveWatermarkResponse.cpp
   src/v20180717/model/MPSSmartEraseTemplateForUpdate.cpp
   src/v20180717/model/CreatePersonSampleResponse.cpp
@@ -1761,6 +1773,7 @@ set(vod_src
   src/v20180717/model/DescribeReviewTemplatesRequest.cpp
   src/v20180717/model/CreateSuperPlayerConfigRequest.cpp
   src/v20180717/model/DesignVoiceAsyncRequest.cpp
+  src/v20180717/model/CreateAIRecognitionTemplateRequest.cpp
   src/v20180717/model/ImageWatermarkTemplate.cpp
   src/v20180717/model/AdvancedElementInfo.cpp
   src/v20180717/model/AsrWordsConfigureInfo.cpp
@@ -1792,7 +1805,7 @@ set(vod_src
   src/v20180717/model/ProductImageConfig.cpp
   src/v20180717/model/DeleteAigcQuotaResponse.cpp
   src/v20180717/model/ProcessImageAsyncTaskInput.cpp
-  src/v20180717/model/ImageReviewUsageDataItem.cpp
+  src/v20180717/model/CloneViralTaskInput.cpp
   src/v20180717/model/AnimatedGraphicsTemplate.cpp
   src/v20180717/model/ExtractCopyRightWatermarkRequest.cpp
   src/v20180717/model/MPSEraseTimeArea.cpp
@@ -1957,6 +1970,7 @@ set(vod_src
   src/v20180717/model/FaceRecognitionOutputFileInfo.cpp
   src/v20180717/model/MediaBasicInfo.cpp
   src/v20180717/model/AiReviewPoliticalAsrTaskInput.cpp
+  src/v20180717/model/CloneViralTaskOutputFileInfo.cpp
   src/v20180717/model/ExtractBlindWatermarkInputInfo.cpp
   src/v20180717/model/CreateQualityInspectTemplateRequest.cpp
   src/v20180717/model/MPSSubtitleBoardConfig.cpp
@@ -2047,6 +2061,7 @@ set(vod_src
   src/v20180717/model/EventContent.cpp
   src/v20180717/model/CreateAigcAudioCloneResponse.cpp
   src/v20180717/model/HighlightsConfigureInfoForUpdate.cpp
+  src/v20180717/model/CloneViralInputFileInfo.cpp
   src/v20180717/model/IPFilterPolicy.cpp
   src/v20180717/model/UserDefineConfigureInfoForUpdate.cpp
   src/v20180717/model/TerrorismConfigureInfo.cpp
@@ -2066,6 +2081,7 @@ set(vod_src
   src/v20180717/model/ModifyKnowledgeBaseResponse.cpp
   src/v20180717/model/DescribeMediaInfosRequest.cpp
   src/v20180717/model/CreateAigcApiTokenRequest.cpp
+  src/v20180717/model/CloneViralTaskOutput.cpp
   src/v20180717/model/DescribeDrmDataKeyRequest.cpp
   src/v20180717/model/AsrFullTextConfigureInfo.cpp
   src/v20180717/model/TerrorismImageResult.cpp
@@ -2073,7 +2089,7 @@ set(vod_src
   src/v20180717/model/ImageEnhanceConfig.cpp
   src/v20180717/model/DescribeDrmKeyProviderInfoResponse.cpp
   src/v20180717/model/ExtractTraceWatermarkResponse.cpp
-  src/v20180717/model/CreateAIRecognitionTemplateRequest.cpp
+  src/v20180717/model/AiRecognitionTaskSegmentResult.cpp
   src/v20180717/model/DescribeTaskDetailRequest.cpp
   src/v20180717/model/MediaAiAnalysisClassificationItem.cpp
   src/v20180717/model/AiAnalysisTaskFrameTagResult.cpp
@@ -2148,6 +2164,7 @@ set(vod_src
   src/v20180717/model/ProcessImageAsyncOutputFileInfo.cpp
   src/v20180717/model/ModifyRoundPlayResponse.cpp
   src/v20180717/model/CreateProcedureTemplateResponse.cpp
+  src/v20180717/model/CloneViralPersona.cpp
   src/v20180717/model/DescribeCLSLogsetsResponse.cpp
   src/v20180717/model/DescribeMPSTemplatesResponse.cpp
   src/v20180717/model/RebuildMediaResponse.cpp
@@ -2196,6 +2213,7 @@ set(vod_src
   src/v20180717/model/QualityInspectTimeSpotCheck.cpp
   src/v20180717/model/DeleteSnapshotByTimeOffsetTemplateResponse.cpp
   src/v20180717/model/ProhibitedOcrReviewTemplateInfoForUpdate.cpp
+  src/v20180717/model/CloneViralReference.cpp
   src/v20180717/model/AigcVideoRedrawTaskInfo.cpp
   src/v20180717/model/DescribeCLSPushTargetsRequest.cpp
   src/v20180717/model/DescribeTasksRequest.cpp
@@ -2283,6 +2301,7 @@ set(vod_src
   src/v20180717/model/RebuildVideoInfo.cpp
   src/v20180717/model/MediaTranscodeItem.cpp
   src/v20180717/model/CLSLogsetInfo.cpp
+  src/v20180717/model/CloneViralTask.cpp
   src/v20180717/model/DescribePersonSamplesResponse.cpp
   src/v20180717/model/ExtractCopyRightWatermarkTaskOutput.cpp
   src/v20180717/model/AigcAudioReferenceVideoInfo.cpp
@@ -2407,8 +2426,9 @@ set(vod_src
   src/v20180717/model/CreateImageSpriteTemplateResponse.cpp
   src/v20180717/model/DescribeAIRecognitionTemplatesRequest.cpp
   src/v20180717/model/HDRInfo.cpp
-  src/v20180717/model/EditMediaTEHDConfig.cpp
   src/v20180717/model/AiRecognitionResult.cpp
+  src/v20180717/model/EditMediaTEHDConfig.cpp
+  src/v20180717/model/CloneViralProduct.cpp
   )
 
 set(vod_include

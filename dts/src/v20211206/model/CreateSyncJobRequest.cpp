@@ -23,11 +23,11 @@ using namespace TencentCloud::Dts::V20211206::Model;
 using namespace std;
 
 CreateSyncJobRequest::CreateSyncJobRequest() :
-    m_payModeHasBeenSet(false),
     m_srcDatabaseTypeHasBeenSet(false),
     m_srcRegionHasBeenSet(false),
     m_dstDatabaseTypeHasBeenSet(false),
     m_dstRegionHasBeenSet(false),
+    m_payModeHasBeenSet(false),
     m_specificationHasBeenSet(false),
     m_timeSpanHasBeenSet(false),
     m_tagsHasBeenSet(false),
@@ -35,7 +35,10 @@ CreateSyncJobRequest::CreateSyncJobRequest() :
     m_autoRenewHasBeenSet(false),
     m_instanceClassHasBeenSet(false),
     m_jobNameHasBeenSet(false),
-    m_existedJobIdHasBeenSet(false)
+    m_syncTopologyHasBeenSet(false),
+    m_existedJobIdHasBeenSet(false),
+    m_purchaseModeHasBeenSet(false),
+    m_srcShardCountHasBeenSet(false)
 {
 }
 
@@ -45,14 +48,6 @@ string CreateSyncJobRequest::ToJsonString() const
     d.SetObject();
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
-
-    if (m_payModeHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "PayMode";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_payMode.c_str(), allocator).Move(), allocator);
-    }
 
     if (m_srcDatabaseTypeHasBeenSet)
     {
@@ -84,6 +79,14 @@ string CreateSyncJobRequest::ToJsonString() const
         string key = "DstRegion";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_dstRegion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_payModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PayMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_payMode.c_str(), allocator).Move(), allocator);
     }
 
     if (m_specificationHasBeenSet)
@@ -149,12 +152,36 @@ string CreateSyncJobRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_jobName.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_syncTopologyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SyncTopology";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_syncTopology.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_existedJobIdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "ExistedJobId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_existedJobId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_purchaseModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PurchaseMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_purchaseMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_srcShardCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SrcShardCount";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_srcShardCount, allocator);
     }
 
 
@@ -164,22 +191,6 @@ string CreateSyncJobRequest::ToJsonString() const
     return buffer.GetString();
 }
 
-
-string CreateSyncJobRequest::GetPayMode() const
-{
-    return m_payMode;
-}
-
-void CreateSyncJobRequest::SetPayMode(const string& _payMode)
-{
-    m_payMode = _payMode;
-    m_payModeHasBeenSet = true;
-}
-
-bool CreateSyncJobRequest::PayModeHasBeenSet() const
-{
-    return m_payModeHasBeenSet;
-}
 
 string CreateSyncJobRequest::GetSrcDatabaseType() const
 {
@@ -243,6 +254,22 @@ void CreateSyncJobRequest::SetDstRegion(const string& _dstRegion)
 bool CreateSyncJobRequest::DstRegionHasBeenSet() const
 {
     return m_dstRegionHasBeenSet;
+}
+
+string CreateSyncJobRequest::GetPayMode() const
+{
+    return m_payMode;
+}
+
+void CreateSyncJobRequest::SetPayMode(const string& _payMode)
+{
+    m_payMode = _payMode;
+    m_payModeHasBeenSet = true;
+}
+
+bool CreateSyncJobRequest::PayModeHasBeenSet() const
+{
+    return m_payModeHasBeenSet;
 }
 
 string CreateSyncJobRequest::GetSpecification() const
@@ -357,6 +384,22 @@ bool CreateSyncJobRequest::JobNameHasBeenSet() const
     return m_jobNameHasBeenSet;
 }
 
+string CreateSyncJobRequest::GetSyncTopology() const
+{
+    return m_syncTopology;
+}
+
+void CreateSyncJobRequest::SetSyncTopology(const string& _syncTopology)
+{
+    m_syncTopology = _syncTopology;
+    m_syncTopologyHasBeenSet = true;
+}
+
+bool CreateSyncJobRequest::SyncTopologyHasBeenSet() const
+{
+    return m_syncTopologyHasBeenSet;
+}
+
 string CreateSyncJobRequest::GetExistedJobId() const
 {
     return m_existedJobId;
@@ -371,6 +414,38 @@ void CreateSyncJobRequest::SetExistedJobId(const string& _existedJobId)
 bool CreateSyncJobRequest::ExistedJobIdHasBeenSet() const
 {
     return m_existedJobIdHasBeenSet;
+}
+
+string CreateSyncJobRequest::GetPurchaseMode() const
+{
+    return m_purchaseMode;
+}
+
+void CreateSyncJobRequest::SetPurchaseMode(const string& _purchaseMode)
+{
+    m_purchaseMode = _purchaseMode;
+    m_purchaseModeHasBeenSet = true;
+}
+
+bool CreateSyncJobRequest::PurchaseModeHasBeenSet() const
+{
+    return m_purchaseModeHasBeenSet;
+}
+
+uint64_t CreateSyncJobRequest::GetSrcShardCount() const
+{
+    return m_srcShardCount;
+}
+
+void CreateSyncJobRequest::SetSrcShardCount(const uint64_t& _srcShardCount)
+{
+    m_srcShardCount = _srcShardCount;
+    m_srcShardCountHasBeenSet = true;
+}
+
+bool CreateSyncJobRequest::SrcShardCountHasBeenSet() const
+{
+    return m_srcShardCountHasBeenSet;
 }
 
 

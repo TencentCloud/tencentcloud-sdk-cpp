@@ -25,7 +25,8 @@ using namespace std;
 CreateAvatarEditingLiveRequest::CreateAvatarEditingLiveRequest() :
     m_channelIdHasBeenSet(false),
     m_imageUrlHasBeenSet(false),
-    m_editingTypeHasBeenSet(false)
+    m_editingTypeHasBeenSet(false),
+    m_publishCdnUrlHasBeenSet(false)
 {
 }
 
@@ -58,6 +59,14 @@ string CreateAvatarEditingLiveRequest::ToJsonString() const
         string key = "EditingType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_editingType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_publishCdnUrlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PublishCdnUrl";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_publishCdnUrl.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -114,6 +123,22 @@ void CreateAvatarEditingLiveRequest::SetEditingType(const string& _editingType)
 bool CreateAvatarEditingLiveRequest::EditingTypeHasBeenSet() const
 {
     return m_editingTypeHasBeenSet;
+}
+
+string CreateAvatarEditingLiveRequest::GetPublishCdnUrl() const
+{
+    return m_publishCdnUrl;
+}
+
+void CreateAvatarEditingLiveRequest::SetPublishCdnUrl(const string& _publishCdnUrl)
+{
+    m_publishCdnUrl = _publishCdnUrl;
+    m_publishCdnUrlHasBeenSet = true;
+}
+
+bool CreateAvatarEditingLiveRequest::PublishCdnUrlHasBeenSet() const
+{
+    return m_publishCdnUrlHasBeenSet;
 }
 
 

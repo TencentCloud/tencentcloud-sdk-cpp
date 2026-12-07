@@ -23,7 +23,8 @@ using namespace TencentCloud::Ssm::V20190923::Model;
 using namespace std;
 
 EnableSecretRequest::EnableSecretRequest() :
-    m_secretNameHasBeenSet(false)
+    m_secretNameHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -40,6 +41,14 @@ string EnableSecretRequest::ToJsonString() const
         string key = "SecretName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_secretName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -64,6 +73,22 @@ void EnableSecretRequest::SetSecretName(const string& _secretName)
 bool EnableSecretRequest::SecretNameHasBeenSet() const
 {
     return m_secretNameHasBeenSet;
+}
+
+string EnableSecretRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void EnableSecretRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool EnableSecretRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

@@ -43,7 +43,8 @@ SecretMetadata::SecretMetadata() :
     m_encryptTypeHasBeenSet(false),
     m_encryptSwitchingHasBeenSet(false),
     m_createUinStringHasBeenSet(false),
-    m_targetUinStringHasBeenSet(false)
+    m_targetUinStringHasBeenSet(false),
+    m_ownerHasBeenSet(false)
 {
 }
 
@@ -285,6 +286,23 @@ CoreInternalOutcome SecretMetadata::Deserialize(const rapidjson::Value &value)
         m_targetUinStringHasBeenSet = true;
     }
 
+    if (value.HasMember("Owner") && !value["Owner"].IsNull())
+    {
+        if (!value["Owner"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `SecretMetadata.Owner` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_owner.Deserialize(value["Owner"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_ownerHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -479,6 +497,15 @@ void SecretMetadata::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "TargetUinString";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_targetUinString.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Owner";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_owner.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -850,5 +877,21 @@ void SecretMetadata::SetTargetUinString(const string& _targetUinString)
 bool SecretMetadata::TargetUinStringHasBeenSet() const
 {
     return m_targetUinStringHasBeenSet;
+}
+
+SecretAccount SecretMetadata::GetOwner() const
+{
+    return m_owner;
+}
+
+void SecretMetadata::SetOwner(const SecretAccount& _owner)
+{
+    m_owner = _owner;
+    m_ownerHasBeenSet = true;
+}
+
+bool SecretMetadata::OwnerHasBeenSet() const
+{
+    return m_ownerHasBeenSet;
 }
 

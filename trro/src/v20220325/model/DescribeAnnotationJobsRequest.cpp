@@ -26,7 +26,8 @@ DescribeAnnotationJobsRequest::DescribeAnnotationJobsRequest() :
     m_offsetHasBeenSet(false),
     m_limitHasBeenSet(false),
     m_statusHasBeenSet(false),
-    m_inputPathHasBeenSet(false)
+    m_inputPathHasBeenSet(false),
+    m_jobIdsHasBeenSet(false)
 {
 }
 
@@ -67,6 +68,19 @@ string DescribeAnnotationJobsRequest::ToJsonString() const
         string key = "InputPath";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_inputPath.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_jobIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobIds";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_jobIds.begin(); itr != m_jobIds.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
     }
 
 
@@ -139,6 +153,22 @@ void DescribeAnnotationJobsRequest::SetInputPath(const string& _inputPath)
 bool DescribeAnnotationJobsRequest::InputPathHasBeenSet() const
 {
     return m_inputPathHasBeenSet;
+}
+
+vector<string> DescribeAnnotationJobsRequest::GetJobIds() const
+{
+    return m_jobIds;
+}
+
+void DescribeAnnotationJobsRequest::SetJobIds(const vector<string>& _jobIds)
+{
+    m_jobIds = _jobIds;
+    m_jobIdsHasBeenSet = true;
+}
+
+bool DescribeAnnotationJobsRequest::JobIdsHasBeenSet() const
+{
+    return m_jobIdsHasBeenSet;
 }
 
 

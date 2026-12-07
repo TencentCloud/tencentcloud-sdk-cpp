@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取0:处理中，1:处理成功，2:处理失败
-                     * @return TaskStatus 0:处理中，1:处理成功，2:处理失败
+                     * 获取<p>0:处理中，1:处理成功，2:处理失败</p>
+                     * @return TaskStatus <p>0:处理中，1:处理成功，2:处理失败</p>
                      * 
                      */
                     int64_t GetTaskStatus() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool TaskStatusHasBeenSet() const;
 
                     /**
-                     * 获取任务描述信息。
-                     * @return Description 任务描述信息。
+                     * 获取<p>任务描述信息。</p>
+                     * @return Description <p>任务描述信息。</p>
                      * 
                      */
                     std::string GetDescription() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 0:处理中，1:处理成功，2:处理失败
+                     * <p>0:处理中，1:处理成功，2:处理失败</p>
                      */
                     int64_t m_taskStatus;
                     bool m_taskStatusHasBeenSet;
 
                     /**
-                     * 任务描述信息。
+                     * <p>任务描述信息。</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

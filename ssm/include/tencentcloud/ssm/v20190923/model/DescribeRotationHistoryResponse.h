@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>凭据对应账号相关信息</p>
-                     * @return AccountInfoList <p>凭据对应账号相关信息</p>
+                     * 获取<p>凭据对应账号相关信息</p><p>云产品凭据可返回当前、上一及历史轮转版本对应的账号信息。个别版本的账号信息获取失败时可能被跳过；无账号信息时该字段可能不返回。该列表与 VersionIDs 的数量不一定相同。</p>
+                     * @return AccountInfoList <p>凭据对应账号相关信息</p><p>云产品凭据可返回当前、上一及历史轮转版本对应的账号信息。个别版本的账号信息获取失败时可能被跳过；无账号信息时该字段可能不返回。该列表与 VersionIDs 的数量不一定相同。</p>
                      * 
                      */
                     std::vector<SecretAccountInfo> GetAccountInfoList() const;
@@ -101,7 +101,7 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>凭据对应账号相关信息</p>
+                     * <p>凭据对应账号相关信息</p><p>云产品凭据可返回当前、上一及历史轮转版本对应的账号信息。个别版本的账号信息获取失败时可能被跳过；无账号信息时该字段可能不返回。该列表与 VersionIDs 的数量不一定相同。</p>
                      */
                     std::vector<SecretAccountInfo> m_accountInfoList;
                     bool m_accountInfoListHasBeenSet;

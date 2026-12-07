@@ -27,6 +27,7 @@
 #include <tencentcloud/clb/v20180317/model/CreditUsage.h>
 #include <tencentcloud/clb/v20180317/model/RateLimitConfigForKey.h>
 #include <tencentcloud/clb/v20180317/model/TagInfo.h>
+#include <tencentcloud/clb/v20180317/model/Credential.h>
 
 
 namespace TencentCloud
@@ -268,15 +269,15 @@ namespace TencentCloud
                     bool RateLimitConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
-                     * @return Status <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
+                     * 获取<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
+                     * @return Status <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
-                     * @param _status <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
+                     * 设置<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
+                     * @param _status <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -351,6 +352,111 @@ namespace TencentCloud
                      */
                     bool UserGroupNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Key信息</p>
+                     * @return Credentials <p>Key信息</p>
+                     * 
+                     */
+                    std::vector<Credential> GetCredentials() const;
+
+                    /**
+                     * 设置<p>Key信息</p>
+                     * @param _credentials <p>Key信息</p>
+                     * 
+                     */
+                    void SetCredentials(const std::vector<Credential>& _credentials);
+
+                    /**
+                     * 判断参数 Credentials 是否已赋值
+                     * @return Credentials 是否已赋值
+                     * 
+                     */
+                    bool CredentialsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否为导入的Key，导入的Key不支持轮换</p>
+                     * @return IsExternal <p>是否为导入的Key，导入的Key不支持轮换</p>
+                     * 
+                     */
+                    bool GetIsExternal() const;
+
+                    /**
+                     * 设置<p>是否为导入的Key，导入的Key不支持轮换</p>
+                     * @param _isExternal <p>是否为导入的Key，导入的Key不支持轮换</p>
+                     * 
+                     */
+                    void SetIsExternal(const bool& _isExternal);
+
+                    /**
+                     * 判断参数 IsExternal 是否已赋值
+                     * @return IsExternal 是否已赋值
+                     * 
+                     */
+                    bool IsExternalHasBeenSet() const;
+
+                    /**
+                     * 获取<p>上次轮换时间</p>
+                     * @return LastRotationTime <p>上次轮换时间</p>
+                     * 
+                     */
+                    std::string GetLastRotationTime() const;
+
+                    /**
+                     * 设置<p>上次轮换时间</p>
+                     * @param _lastRotationTime <p>上次轮换时间</p>
+                     * 
+                     */
+                    void SetLastRotationTime(const std::string& _lastRotationTime);
+
+                    /**
+                     * 判断参数 LastRotationTime 是否已赋值
+                     * @return LastRotationTime 是否已赋值
+                     * 
+                     */
+                    bool LastRotationTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>上次轮换结果</p>
+                     * @return LastRotationResult <p>上次轮换结果</p>
+                     * 
+                     */
+                    std::string GetLastRotationResult() const;
+
+                    /**
+                     * 设置<p>上次轮换结果</p>
+                     * @param _lastRotationResult <p>上次轮换结果</p>
+                     * 
+                     */
+                    void SetLastRotationResult(const std::string& _lastRotationResult);
+
+                    /**
+                     * 判断参数 LastRotationResult 是否已赋值
+                     * @return LastRotationResult 是否已赋值
+                     * 
+                     */
+                    bool LastRotationResultHasBeenSet() const;
+
+                    /**
+                     * 获取<p>下次轮换时间</p>
+                     * @return NextRotationTime <p>下次轮换时间</p>
+                     * 
+                     */
+                    std::string GetNextRotationTime() const;
+
+                    /**
+                     * 设置<p>下次轮换时间</p>
+                     * @param _nextRotationTime <p>下次轮换时间</p>
+                     * 
+                     */
+                    void SetNextRotationTime(const std::string& _nextRotationTime);
+
+                    /**
+                     * 判断参数 NextRotationTime 是否已赋值
+                     * @return NextRotationTime 是否已赋值
+                     * 
+                     */
+                    bool NextRotationTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -416,7 +522,7 @@ namespace TencentCloud
                     bool m_rateLimitConfigHasBeenSet;
 
                     /**
-                     * <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
+                     * <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -438,6 +544,36 @@ namespace TencentCloud
                      */
                     std::string m_userGroupName;
                     bool m_userGroupNameHasBeenSet;
+
+                    /**
+                     * <p>Key信息</p>
+                     */
+                    std::vector<Credential> m_credentials;
+                    bool m_credentialsHasBeenSet;
+
+                    /**
+                     * <p>是否为导入的Key，导入的Key不支持轮换</p>
+                     */
+                    bool m_isExternal;
+                    bool m_isExternalHasBeenSet;
+
+                    /**
+                     * <p>上次轮换时间</p>
+                     */
+                    std::string m_lastRotationTime;
+                    bool m_lastRotationTimeHasBeenSet;
+
+                    /**
+                     * <p>上次轮换结果</p>
+                     */
+                    std::string m_lastRotationResult;
+                    bool m_lastRotationResultHasBeenSet;
+
+                    /**
+                     * <p>下次轮换时间</p>
+                     */
+                    std::string m_nextRotationTime;
+                    bool m_nextRotationTimeHasBeenSet;
 
                 };
             }

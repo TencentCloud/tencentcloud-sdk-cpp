@@ -66,6 +66,7 @@
 #include <tencentcloud/vod/v20180717/model/VideoDepthEstimationTask.h>
 #include <tencentcloud/vod/v20180717/model/DNATask.h>
 #include <tencentcloud/vod/v20180717/model/SearchMediaBySemanticsAsync.h>
+#include <tencentcloud/vod/v20180717/model/CloneViralTask.h>
 
 
 namespace TencentCloud
@@ -832,6 +833,20 @@ namespace TencentCloud
                      */
                     bool SearchMediaBySemanticsAsyncHasBeenSet() const;
 
+                    /**
+                     * 获取<p>爆款复刻信息，仅当 TaskType 为 CloneViral 时，该字段有值。</p>
+                     * @return CloneViralTask <p>爆款复刻信息，仅当 TaskType 为 CloneViral 时，该字段有值。</p>
+                     * 
+                     */
+                    CloneViralTask GetCloneViralTask() const;
+
+                    /**
+                     * 判断参数 CloneViralTask 是否已赋值
+                     * @return CloneViralTask 是否已赋值
+                     * 
+                     */
+                    bool CloneViralTaskHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1155,6 +1170,12 @@ namespace TencentCloud
                      */
                     SearchMediaBySemanticsAsync m_searchMediaBySemanticsAsync;
                     bool m_searchMediaBySemanticsAsyncHasBeenSet;
+
+                    /**
+                     * <p>爆款复刻信息，仅当 TaskType 为 CloneViral 时，该字段有值。</p>
+                     */
+                    CloneViralTask m_cloneViralTask;
+                    bool m_cloneViralTaskHasBeenSet;
 
                 };
             }

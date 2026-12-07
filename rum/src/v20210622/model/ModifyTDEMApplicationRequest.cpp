@@ -27,7 +27,8 @@ ModifyTDEMApplicationRequest::ModifyTDEMApplicationRequest() :
     m_nameHasBeenSet(false),
     m_descHasBeenSet(false),
     m_excludeIgnoredErrorsHasBeenSet(false),
-    m_apmInstanceIdsHasBeenSet(false)
+    m_apmInstanceIdsHasBeenSet(false),
+    m_apmBindingsHasBeenSet(false)
 {
 }
 
@@ -80,6 +81,21 @@ string ModifyTDEMApplicationRequest::ToJsonString() const
         for (auto itr = m_apmInstanceIds.begin(); itr != m_apmInstanceIds.end(); ++itr)
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_apmBindingsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ApmBindings";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_apmBindings.begin(); itr != m_apmBindings.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
     }
 
@@ -169,6 +185,22 @@ void ModifyTDEMApplicationRequest::SetApmInstanceIds(const vector<string>& _apmI
 bool ModifyTDEMApplicationRequest::ApmInstanceIdsHasBeenSet() const
 {
     return m_apmInstanceIdsHasBeenSet;
+}
+
+vector<TDEMApmBinding> ModifyTDEMApplicationRequest::GetApmBindings() const
+{
+    return m_apmBindings;
+}
+
+void ModifyTDEMApplicationRequest::SetApmBindings(const vector<TDEMApmBinding>& _apmBindings)
+{
+    m_apmBindings = _apmBindings;
+    m_apmBindingsHasBeenSet = true;
+}
+
+bool ModifyTDEMApplicationRequest::ApmBindingsHasBeenSet() const
+{
+    return m_apmBindingsHasBeenSet;
 }
 
 

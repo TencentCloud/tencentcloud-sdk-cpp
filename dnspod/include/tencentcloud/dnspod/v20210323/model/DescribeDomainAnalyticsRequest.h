@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool EndDateHasBeenSet() const;
 
                     /**
-                     * 获取<p>DATE:按天维度统计 HOUR:按小时维度统计</p>
-                     * @return DnsFormat <p>DATE:按天维度统计 HOUR:按小时维度统计</p>
+                     * 获取<p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
+                     * @return DnsFormat <p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
                      * @deprecated
                      */
                     std::string GetDnsFormat() const;
 
                     /**
-                     * 设置<p>DATE:按天维度统计 HOUR:按小时维度统计</p>
-                     * @param _dnsFormat <p>DATE:按天维度统计 HOUR:按小时维度统计</p>
+                     * 设置<p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
+                     * @param _dnsFormat <p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
                      * @deprecated
                      */
                     void SetDnsFormat(const std::string& _dnsFormat);
@@ -189,7 +189,7 @@ namespace TencentCloud
                     bool m_endDateHasBeenSet;
 
                     /**
-                     * <p>DATE:按天维度统计 HOUR:按小时维度统计</p>
+                     * <p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
                      */
                     std::string m_dnsFormat;
                     bool m_dnsFormatHasBeenSet;

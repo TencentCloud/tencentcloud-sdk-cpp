@@ -45,7 +45,7 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/PostPaidQuota.h
   include/tencentcloud/cvm/v20170312/model/ResetInstancesTypeRequest.h
   include/tencentcloud/cvm/v20170312/model/ChcHost.h
-  include/tencentcloud/cvm/v20170312/model/RepairTaskInfo.h
+  include/tencentcloud/cvm/v20170312/model/ModifyInstancesVpcAttributeRequest.h
   include/tencentcloud/cvm/v20170312/model/DeleteLaunchTemplateVersionsRequest.h
   include/tencentcloud/cvm/v20170312/model/DeleteImagesRequest.h
   include/tencentcloud/cvm/v20170312/model/DeleteLaunchTemplateRequest.h
@@ -61,6 +61,7 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/InstanceTypeConfig.h
   include/tencentcloud/cvm/v20170312/model/RepairTaskControlRequest.h
   include/tencentcloud/cvm/v20170312/model/AllocateHostsRequest.h
+  include/tencentcloud/cvm/v20170312/model/RemoveChcDeployVpcResponse.h
   include/tencentcloud/cvm/v20170312/model/DescribeImageFromFamilyRequest.h
   include/tencentcloud/cvm/v20170312/model/ResourcePoolPack.h
   include/tencentcloud/cvm/v20170312/model/DescribeRegionsResponse.h
@@ -96,11 +97,14 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/DescribeInstancesOperationLimitRequest.h
   include/tencentcloud/cvm/v20170312/model/ResetInstancesPasswordResponse.h
   include/tencentcloud/cvm/v20170312/model/ModifyImageAttributeRequest.h
+  include/tencentcloud/cvm/v20170312/model/RepairTaskInfo.h
   include/tencentcloud/cvm/v20170312/model/EnterRescueModeRequest.h
   include/tencentcloud/cvm/v20170312/model/DescribeInstanceVncUrlRequest.h
   include/tencentcloud/cvm/v20170312/model/StopInstancesResponse.h
   include/tencentcloud/cvm/v20170312/model/ModifyImageSharePermissionRequest.h
   include/tencentcloud/cvm/v20170312/model/TerminateResourcePoolPacksResponse.h
+  include/tencentcloud/cvm/v20170312/model/DescribeChcImportTaskRequest.h
+  include/tencentcloud/cvm/v20170312/model/ImportChcHostsRequest.h
   include/tencentcloud/cvm/v20170312/model/DisassociateInstancesKeyPairsResponse.h
   include/tencentcloud/cvm/v20170312/model/DescribeLaunchTemplateVersionsRequest.h
   include/tencentcloud/cvm/v20170312/model/InquiryPriceResizeInstanceDisksRequest.h
@@ -141,7 +145,7 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/DescribeInstancesModificationRequest.h
   include/tencentcloud/cvm/v20170312/model/InstanceMarketOptionsRequest.h
   include/tencentcloud/cvm/v20170312/model/DescribeImageSharePermissionResponse.h
-  include/tencentcloud/cvm/v20170312/model/DescribeInstancesAttributesResponse.h
+  include/tencentcloud/cvm/v20170312/model/DeleteLaunchTemplateVersionsResponse.h
   include/tencentcloud/cvm/v20170312/model/DescribeTaskInfoRequest.h
   include/tencentcloud/cvm/v20170312/model/InquiryPriceRunInstancesRequest.h
   include/tencentcloud/cvm/v20170312/model/Image.h
@@ -182,9 +186,10 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/CreateLaunchTemplateRequest.h
   include/tencentcloud/cvm/v20170312/model/InquiryPriceResetInstanceRequest.h
   include/tencentcloud/cvm/v20170312/model/DescribeLaunchTemplatesRequest.h
+  include/tencentcloud/cvm/v20170312/model/ChcImportResult.h
   include/tencentcloud/cvm/v20170312/model/ResetInstancesInternetMaxBandwidthRequest.h
   include/tencentcloud/cvm/v20170312/model/InstanceFamilyConfig.h
-  include/tencentcloud/cvm/v20170312/model/RemoveChcDeployVpcResponse.h
+  include/tencentcloud/cvm/v20170312/model/ImportChcHostsResponse.h
   include/tencentcloud/cvm/v20170312/model/AssociateSecurityGroupsResponse.h
   include/tencentcloud/cvm/v20170312/model/ImportImageRequest.h
   include/tencentcloud/cvm/v20170312/model/SpotMarketOptions.h
@@ -210,9 +215,9 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/EnterRescueModeResponse.h
   include/tencentcloud/cvm/v20170312/model/DescribeTaskInfoResponse.h
   include/tencentcloud/cvm/v20170312/model/DescribeDisasterRecoverGroupQuotaRequest.h
-  include/tencentcloud/cvm/v20170312/model/DeleteLaunchTemplateVersionsResponse.h
+  include/tencentcloud/cvm/v20170312/model/DescribeInstancesAttributesResponse.h
   include/tencentcloud/cvm/v20170312/model/StartInstancesResponse.h
-  include/tencentcloud/cvm/v20170312/model/ModifyInstancesVpcAttributeRequest.h
+  include/tencentcloud/cvm/v20170312/model/ImportChcHost.h
   include/tencentcloud/cvm/v20170312/model/DeleteInstancesDisasterRecoverGroupsResponse.h
   include/tencentcloud/cvm/v20170312/model/ChargePrepaid.h
   include/tencentcloud/cvm/v20170312/model/ModifyInstancesChargeTypeRequest.h
@@ -273,6 +278,7 @@ set(cvm_public_header_model
   include/tencentcloud/cvm/v20170312/model/DescribeResourcePoolPackInstancesRequest.h
   include/tencentcloud/cvm/v20170312/model/ImportKeyPairRequest.h
   include/tencentcloud/cvm/v20170312/model/SyncImage.h
+  include/tencentcloud/cvm/v20170312/model/DescribeChcImportTaskResponse.h
   include/tencentcloud/cvm/v20170312/model/KeyPair.h
   include/tencentcloud/cvm/v20170312/model/DescribeInstancesModificationResponse.h
   include/tencentcloud/cvm/v20170312/model/RenewInstancesResponse.h
@@ -335,7 +341,7 @@ set(cvm_src
   src/v20170312/model/PostPaidQuota.cpp
   src/v20170312/model/ResetInstancesTypeRequest.cpp
   src/v20170312/model/ChcHost.cpp
-  src/v20170312/model/RepairTaskInfo.cpp
+  src/v20170312/model/ModifyInstancesVpcAttributeRequest.cpp
   src/v20170312/model/DeleteLaunchTemplateVersionsRequest.cpp
   src/v20170312/model/DeleteImagesRequest.cpp
   src/v20170312/model/DeleteLaunchTemplateRequest.cpp
@@ -351,6 +357,7 @@ set(cvm_src
   src/v20170312/model/InstanceTypeConfig.cpp
   src/v20170312/model/RepairTaskControlRequest.cpp
   src/v20170312/model/AllocateHostsRequest.cpp
+  src/v20170312/model/RemoveChcDeployVpcResponse.cpp
   src/v20170312/model/DescribeImageFromFamilyRequest.cpp
   src/v20170312/model/ResourcePoolPack.cpp
   src/v20170312/model/DescribeRegionsResponse.cpp
@@ -386,11 +393,14 @@ set(cvm_src
   src/v20170312/model/DescribeInstancesOperationLimitRequest.cpp
   src/v20170312/model/ResetInstancesPasswordResponse.cpp
   src/v20170312/model/ModifyImageAttributeRequest.cpp
+  src/v20170312/model/RepairTaskInfo.cpp
   src/v20170312/model/EnterRescueModeRequest.cpp
   src/v20170312/model/DescribeInstanceVncUrlRequest.cpp
   src/v20170312/model/StopInstancesResponse.cpp
   src/v20170312/model/ModifyImageSharePermissionRequest.cpp
   src/v20170312/model/TerminateResourcePoolPacksResponse.cpp
+  src/v20170312/model/DescribeChcImportTaskRequest.cpp
+  src/v20170312/model/ImportChcHostsRequest.cpp
   src/v20170312/model/DisassociateInstancesKeyPairsResponse.cpp
   src/v20170312/model/DescribeLaunchTemplateVersionsRequest.cpp
   src/v20170312/model/InquiryPriceResizeInstanceDisksRequest.cpp
@@ -431,7 +441,7 @@ set(cvm_src
   src/v20170312/model/DescribeInstancesModificationRequest.cpp
   src/v20170312/model/InstanceMarketOptionsRequest.cpp
   src/v20170312/model/DescribeImageSharePermissionResponse.cpp
-  src/v20170312/model/DescribeInstancesAttributesResponse.cpp
+  src/v20170312/model/DeleteLaunchTemplateVersionsResponse.cpp
   src/v20170312/model/DescribeTaskInfoRequest.cpp
   src/v20170312/model/InquiryPriceRunInstancesRequest.cpp
   src/v20170312/model/Image.cpp
@@ -472,9 +482,10 @@ set(cvm_src
   src/v20170312/model/CreateLaunchTemplateRequest.cpp
   src/v20170312/model/InquiryPriceResetInstanceRequest.cpp
   src/v20170312/model/DescribeLaunchTemplatesRequest.cpp
+  src/v20170312/model/ChcImportResult.cpp
   src/v20170312/model/ResetInstancesInternetMaxBandwidthRequest.cpp
   src/v20170312/model/InstanceFamilyConfig.cpp
-  src/v20170312/model/RemoveChcDeployVpcResponse.cpp
+  src/v20170312/model/ImportChcHostsResponse.cpp
   src/v20170312/model/AssociateSecurityGroupsResponse.cpp
   src/v20170312/model/ImportImageRequest.cpp
   src/v20170312/model/SpotMarketOptions.cpp
@@ -500,9 +511,9 @@ set(cvm_src
   src/v20170312/model/EnterRescueModeResponse.cpp
   src/v20170312/model/DescribeTaskInfoResponse.cpp
   src/v20170312/model/DescribeDisasterRecoverGroupQuotaRequest.cpp
-  src/v20170312/model/DeleteLaunchTemplateVersionsResponse.cpp
+  src/v20170312/model/DescribeInstancesAttributesResponse.cpp
   src/v20170312/model/StartInstancesResponse.cpp
-  src/v20170312/model/ModifyInstancesVpcAttributeRequest.cpp
+  src/v20170312/model/ImportChcHost.cpp
   src/v20170312/model/DeleteInstancesDisasterRecoverGroupsResponse.cpp
   src/v20170312/model/ChargePrepaid.cpp
   src/v20170312/model/ModifyInstancesChargeTypeRequest.cpp
@@ -563,6 +574,7 @@ set(cvm_src
   src/v20170312/model/DescribeResourcePoolPackInstancesRequest.cpp
   src/v20170312/model/ImportKeyPairRequest.cpp
   src/v20170312/model/SyncImage.cpp
+  src/v20170312/model/DescribeChcImportTaskResponse.cpp
   src/v20170312/model/KeyPair.cpp
   src/v20170312/model/DescribeInstancesModificationResponse.cpp
   src/v20170312/model/RenewInstancesResponse.cpp

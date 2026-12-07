@@ -24,7 +24,8 @@ using namespace std;
 
 UpdateDescriptionRequest::UpdateDescriptionRequest() :
     m_secretNameHasBeenSet(false),
-    m_descriptionHasBeenSet(false)
+    m_descriptionHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string UpdateDescriptionRequest::ToJsonString() const
         string key = "Description";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +98,22 @@ void UpdateDescriptionRequest::SetDescription(const string& _description)
 bool UpdateDescriptionRequest::DescriptionHasBeenSet() const
 {
     return m_descriptionHasBeenSet;
+}
+
+string UpdateDescriptionRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void UpdateDescriptionRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool UpdateDescriptionRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

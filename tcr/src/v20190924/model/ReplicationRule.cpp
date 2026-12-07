@@ -25,7 +25,8 @@ ReplicationRule::ReplicationRule() :
     m_destNamespaceHasBeenSet(false),
     m_overrideHasBeenSet(false),
     m_filtersHasBeenSet(false),
-    m_deletionHasBeenSet(false)
+    m_deletionHasBeenSet(false),
+    m_enabledHasBeenSet(false)
 {
 }
 
@@ -94,6 +95,16 @@ CoreInternalOutcome ReplicationRule::Deserialize(const rapidjson::Value &value)
         m_deletionHasBeenSet = true;
     }
 
+    if (value.HasMember("Enabled") && !value["Enabled"].IsNull())
+    {
+        if (!value["Enabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ReplicationRule.Enabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_enabled = value["Enabled"].GetBool();
+        m_enabledHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -146,6 +157,14 @@ void ReplicationRule::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
         string key = "Deletion";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_deletion, allocator);
+    }
+
+    if (m_enabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Enabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_enabled, allocator);
     }
 
 }
@@ -229,5 +248,21 @@ void ReplicationRule::SetDeletion(const bool& _deletion)
 bool ReplicationRule::DeletionHasBeenSet() const
 {
     return m_deletionHasBeenSet;
+}
+
+bool ReplicationRule::GetEnabled() const
+{
+    return m_enabled;
+}
+
+void ReplicationRule::SetEnabled(const bool& _enabled)
+{
+    m_enabled = _enabled;
+    m_enabledHasBeenSet = true;
+}
+
+bool ReplicationRule::EnabledHasBeenSet() const
+{
+    return m_enabledHasBeenSet;
 }
 

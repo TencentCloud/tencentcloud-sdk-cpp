@@ -29,7 +29,8 @@ CompareDetailInfo::CompareDetailInfo() :
     m_differenceSchemaHasBeenSet(false),
     m_differenceOwnerHasBeenSet(false),
     m_fullProgressHasBeenSet(false),
-    m_incDifferenceHasBeenSet(false)
+    m_incDifferenceHasBeenSet(false),
+    m_inFlightHasBeenSet(false)
 {
 }
 
@@ -191,6 +192,23 @@ CoreInternalOutcome CompareDetailInfo::Deserialize(const rapidjson::Value &value
         m_incDifferenceHasBeenSet = true;
     }
 
+    if (value.HasMember("InFlight") && !value["InFlight"].IsNull())
+    {
+        if (!value["InFlight"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CompareDetailInfo.InFlight` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_inFlight.Deserialize(value["InFlight"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_inFlightHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -277,6 +295,15 @@ void CompareDetailInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Documen
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_incDifference.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_inFlightHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InFlight";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_inFlight.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -424,5 +451,21 @@ void CompareDetailInfo::SetIncDifference(const CompareTableInfo& _incDifference)
 bool CompareDetailInfo::IncDifferenceHasBeenSet() const
 {
     return m_incDifferenceHasBeenSet;
+}
+
+CompareTableInfo CompareDetailInfo::GetInFlight() const
+{
+    return m_inFlight;
+}
+
+void CompareDetailInfo::SetInFlight(const CompareTableInfo& _inFlight)
+{
+    m_inFlight = _inFlight;
+    m_inFlightHasBeenSet = true;
+}
+
+bool CompareDetailInfo::InFlightHasBeenSet() const
+{
+    return m_inFlightHasBeenSet;
 }
 

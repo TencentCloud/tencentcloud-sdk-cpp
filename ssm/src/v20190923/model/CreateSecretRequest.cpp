@@ -33,7 +33,8 @@ CreateSecretRequest::CreateSecretRequest() :
     m_additionalConfigHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_kmsHsmClusterIdHasBeenSet(false),
-    m_encryptTypeHasBeenSet(false)
+    m_encryptTypeHasBeenSet(false),
+    m_ownerUinHasBeenSet(false)
 {
 }
 
@@ -137,6 +138,14 @@ string CreateSecretRequest::ToJsonString() const
         string key = "EncryptType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_encryptType, allocator);
+    }
+
+    if (m_ownerUinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OwnerUin";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ownerUin.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -321,6 +330,22 @@ void CreateSecretRequest::SetEncryptType(const uint64_t& _encryptType)
 bool CreateSecretRequest::EncryptTypeHasBeenSet() const
 {
     return m_encryptTypeHasBeenSet;
+}
+
+string CreateSecretRequest::GetOwnerUin() const
+{
+    return m_ownerUin;
+}
+
+void CreateSecretRequest::SetOwnerUin(const string& _ownerUin)
+{
+    m_ownerUin = _ownerUin;
+    m_ownerUinHasBeenSet = true;
+}
+
+bool CreateSecretRequest::OwnerUinHasBeenSet() const
+{
+    return m_ownerUinHasBeenSet;
 }
 
 

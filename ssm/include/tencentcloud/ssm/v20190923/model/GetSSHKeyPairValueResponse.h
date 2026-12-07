@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取SSH密钥对ID。
-                     * @return SSHKeyID SSH密钥对ID。
+                     * 获取<p>SSH密钥对ID。</p>
+                     * @return SSHKeyID <p>SSH密钥对ID。</p>
                      * 
                      */
                     std::string GetSSHKeyID() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SSHKeyIDHasBeenSet() const;
 
                     /**
-                     * 获取公钥明文，使用base64编码。
-                     * @return PublicKey 公钥明文，使用base64编码。
+                     * 获取<p>公钥明文，使用base64编码。</p>
+                     * @return PublicKey <p>公钥明文，使用base64编码。</p>
                      * 
                      */
                     std::string GetPublicKey() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool PublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取私钥明文，使用base64编码
-                     * @return PrivateKey 私钥明文，使用base64编码
+                     * 获取<p>私钥明文，使用base64编码</p>
+                     * @return PrivateKey <p>私钥明文，使用base64编码</p>
                      * 
                      */
                     std::string GetPrivateKey() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool PrivateKeyHasBeenSet() const;
 
                     /**
-                     * 获取此密钥对所属的项目ID。
-                     * @return ProjectID 此密钥对所属的项目ID。
+                     * 获取<p>此密钥对所属的项目ID。</p>
+                     * @return ProjectID <p>此密钥对所属的项目ID。</p>
                      * 
                      */
                     int64_t GetProjectID() const;
@@ -100,10 +100,8 @@ namespace TencentCloud
                     bool ProjectIDHasBeenSet() const;
 
                     /**
-                     * 获取SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
-                     * @return SSHKeyDescription SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
+                     * 获取<p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
+                     * @return SSHKeyDescription <p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
                      * 
                      */
                     std::string GetSSHKeyDescription() const;
@@ -116,10 +114,8 @@ namespace TencentCloud
                     bool SSHKeyDescriptionHasBeenSet() const;
 
                     /**
-                     * 获取SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
-                     * @return SSHKeyName SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
+                     * 获取<p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
+                     * @return SSHKeyName <p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
                      * 
                      */
                     std::string GetSSHKeyName() const;
@@ -134,39 +130,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * SSH密钥对ID。
+                     * <p>SSH密钥对ID。</p>
                      */
                     std::string m_sSHKeyID;
                     bool m_sSHKeyIDHasBeenSet;
 
                     /**
-                     * 公钥明文，使用base64编码。
+                     * <p>公钥明文，使用base64编码。</p>
                      */
                     std::string m_publicKey;
                     bool m_publicKeyHasBeenSet;
 
                     /**
-                     * 私钥明文，使用base64编码
+                     * <p>私钥明文，使用base64编码</p>
                      */
                     std::string m_privateKey;
                     bool m_privateKeyHasBeenSet;
 
                     /**
-                     * 此密钥对所属的项目ID。
+                     * <p>此密钥对所属的项目ID。</p>
                      */
                     int64_t m_projectID;
                     bool m_projectIDHasBeenSet;
 
                     /**
-                     * SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
+                     * <p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
                      */
                     std::string m_sSHKeyDescription;
                     bool m_sSHKeyDescriptionHasBeenSet;
 
                     /**
-                     * SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
+                     * <p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
                      */
                     std::string m_sSHKeyName;
                     bool m_sSHKeyNameHasBeenSet;

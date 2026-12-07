@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
-                     * @return DomainIdList 域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
+                     * 获取<p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+                     * @return DomainIdList <p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
                      * 
                      */
                     std::vector<std::string> GetDomainIdList() const;
 
                     /**
-                     * 设置域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
-                     * @param _domainIdList 域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
+                     * 设置<p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+                     * @param _domainIdList <p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
                      * 
                      */
                     void SetDomainIdList(const std::vector<std::string>& _domainIdList);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool DomainIdListHasBeenSet() const;
 
                     /**
-                     * 获取记录数组
-                     * @return RecordList 记录数组
+                     * 获取<p>记录数组</p>
+                     * @return RecordList <p>记录数组</p>
                      * 
                      */
                     std::vector<AddRecordBatch> GetRecordList() const;
 
                     /**
-                     * 设置记录数组
-                     * @param _recordList 记录数组
+                     * 设置<p>记录数组</p>
+                     * @param _recordList <p>记录数组</p>
                      * 
                      */
                     void SetRecordList(const std::vector<AddRecordBatch>& _recordList);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
+                     * <p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
                      */
                     std::vector<std::string> m_domainIdList;
                     bool m_domainIdListHasBeenSet;
 
                     /**
-                     * 记录数组
+                     * <p>记录数组</p>
                      */
                     std::vector<AddRecordBatch> m_recordList;
                     bool m_recordListHasBeenSet;

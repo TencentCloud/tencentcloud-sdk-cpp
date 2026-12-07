@@ -72,6 +72,20 @@ namespace TencentCloud
                      */
                     bool RegeneratedKeysHasBeenSet() const;
 
+                    /**
+                     * 获取<p>跳过的Key</p>
+                     * @return SkippedKeyIds <p>跳过的Key</p>
+                     * 
+                     */
+                    std::vector<std::string> GetSkippedKeyIds() const;
+
+                    /**
+                     * 判断参数 SkippedKeyIds 是否已赋值
+                     * @return SkippedKeyIds 是否已赋值
+                     * 
+                     */
+                    bool SkippedKeyIdsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -85,6 +99,12 @@ namespace TencentCloud
                      */
                     std::vector<RegeneratedKey> m_regeneratedKeys;
                     bool m_regeneratedKeysHasBeenSet;
+
+                    /**
+                     * <p>跳过的Key</p>
+                     */
+                    std::vector<std::string> m_skippedKeyIds;
+                    bool m_skippedKeyIdsHasBeenSet;
 
                 };
             }
