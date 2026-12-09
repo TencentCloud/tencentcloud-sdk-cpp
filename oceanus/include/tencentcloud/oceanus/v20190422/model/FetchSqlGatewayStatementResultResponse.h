@@ -45,9 +45,9 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取错误信息
+                     * 获取<p>错误信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ErrorMessage 错误信息
+                     * @return ErrorMessage <p>错误信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -61,9 +61,9 @@ namespace TencentCloud
                     bool ErrorMessageHasBeenSet() const;
 
                     /**
-                     * 获取返回类型
+                     * 获取<p>返回类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ResultType 返回类型
+                     * @return ResultType <p>返回类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -77,9 +77,9 @@ namespace TencentCloud
                     bool ResultTypeHasBeenSet() const;
 
                     /**
-                     * 获取是否DQL结果
+                     * 获取<p>是否DQL结果</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IsQueryResult 是否DQL结果
+                     * @return IsQueryResult <p>是否DQL结果</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -93,9 +93,9 @@ namespace TencentCloud
                     bool IsQueryResultHasBeenSet() const;
 
                     /**
-                     * 获取结果类型
+                     * 获取<p>结果类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ResultKind 结果类型
+                     * @return ResultKind <p>结果类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -109,9 +109,9 @@ namespace TencentCloud
                     bool ResultKindHasBeenSet() const;
 
                     /**
-                     * 获取结果
+                     * 获取<p>结果</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Results 结果
+                     * @return Results <p>结果</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -125,9 +125,9 @@ namespace TencentCloud
                     bool ResultsHasBeenSet() const;
 
                     /**
-                     * 获取下一次请求的uri
+                     * 获取<p>下一次请求的uri</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return NextResultUri 下一次请求的uri
+                     * @return NextResultUri <p>下一次请求的uri</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -140,49 +140,72 @@ namespace TencentCloud
                      */
                     bool NextResultUriHasBeenSet() const;
 
+                    /**
+                     * 获取<p>jobId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return JobID <p>jobId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetJobID() const;
+
+                    /**
+                     * 判断参数 JobID 是否已赋值
+                     * @return JobID 是否已赋值
+                     * 
+                     */
+                    bool JobIDHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 错误信息
+                     * <p>错误信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<std::string> m_errorMessage;
                     bool m_errorMessageHasBeenSet;
 
                     /**
-                     * 返回类型
+                     * <p>返回类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_resultType;
                     bool m_resultTypeHasBeenSet;
 
                     /**
-                     * 是否DQL结果
+                     * <p>是否DQL结果</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     bool m_isQueryResult;
                     bool m_isQueryResultHasBeenSet;
 
                     /**
-                     * 结果类型
+                     * <p>结果类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_resultKind;
                     bool m_resultKindHasBeenSet;
 
                     /**
-                     * 结果
+                     * <p>结果</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     StatementResult m_results;
                     bool m_resultsHasBeenSet;
 
                     /**
-                     * 下一次请求的uri
+                     * <p>下一次请求的uri</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_nextResultUri;
                     bool m_nextResultUriHasBeenSet;
+
+                    /**
+                     * <p>jobId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_jobID;
+                    bool m_jobIDHasBeenSet;
 
                 };
             }

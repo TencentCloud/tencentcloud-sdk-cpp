@@ -490,6 +490,56 @@ TcbClient::CreateAuthDomainOutcomeCallable TcbClient::CreateAuthDomainCallable(c
     return prom->get_future();
 }
 
+TcbClient::CreateAuthUserOutcome TcbClient::CreateAuthUser(const CreateAuthUserRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAuthUser");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAuthUserResponse rsp = CreateAuthUserResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAuthUserOutcome(rsp);
+        else
+            return CreateAuthUserOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAuthUserOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::CreateAuthUserAsync(const CreateAuthUserRequest& request, const CreateAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAuthUserRequest&;
+    using Resp = CreateAuthUserResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAuthUser", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::CreateAuthUserOutcomeCallable TcbClient::CreateAuthUserCallable(const CreateAuthUserRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAuthUserOutcome>>();
+    CreateAuthUserAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const CreateAuthUserRequest&,
+        CreateAuthUserOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TcbClient::CreateBillDealOutcome TcbClient::CreateBillDeal(const CreateBillDealRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateBillDeal");
@@ -582,6 +632,56 @@ TcbClient::CreateCloudAppOutcomeCallable TcbClient::CreateCloudAppCallable(const
         const TcbClient*,
         const CreateCloudAppRequest&,
         CreateCloudAppOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::CreateCustomAuthProviderOutcome TcbClient::CreateCustomAuthProvider(const CreateCustomAuthProviderRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateCustomAuthProvider");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateCustomAuthProviderResponse rsp = CreateCustomAuthProviderResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateCustomAuthProviderOutcome(rsp);
+        else
+            return CreateCustomAuthProviderOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateCustomAuthProviderOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::CreateCustomAuthProviderAsync(const CreateCustomAuthProviderRequest& request, const CreateCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateCustomAuthProviderRequest&;
+    using Resp = CreateCustomAuthProviderResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateCustomAuthProvider", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::CreateCustomAuthProviderOutcomeCallable TcbClient::CreateCustomAuthProviderCallable(const CreateCustomAuthProviderRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateCustomAuthProviderOutcome>>();
+    CreateCustomAuthProviderAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const CreateCustomAuthProviderRequest&,
+        CreateCustomAuthProviderOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1340,6 +1440,56 @@ TcbClient::DeleteAuthDomainOutcomeCallable TcbClient::DeleteAuthDomainCallable(c
     return prom->get_future();
 }
 
+TcbClient::DeleteAuthUserOutcome TcbClient::DeleteAuthUser(const DeleteAuthUserRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteAuthUser");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteAuthUserResponse rsp = DeleteAuthUserResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteAuthUserOutcome(rsp);
+        else
+            return DeleteAuthUserOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteAuthUserOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DeleteAuthUserAsync(const DeleteAuthUserRequest& request, const DeleteAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteAuthUserRequest&;
+    using Resp = DeleteAuthUserResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteAuthUser", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DeleteAuthUserOutcomeCallable TcbClient::DeleteAuthUserCallable(const DeleteAuthUserRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteAuthUserOutcome>>();
+    DeleteAuthUserAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DeleteAuthUserRequest&,
+        DeleteAuthUserOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TcbClient::DeleteCloudAppOutcome TcbClient::DeleteCloudApp(const DeleteCloudAppRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteCloudApp");
@@ -1432,6 +1582,56 @@ TcbClient::DeleteCloudAppVersionOutcomeCallable TcbClient::DeleteCloudAppVersion
         const TcbClient*,
         const DeleteCloudAppVersionRequest&,
         DeleteCloudAppVersionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::DeleteCustomAuthProviderOutcome TcbClient::DeleteCustomAuthProvider(const DeleteCustomAuthProviderRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteCustomAuthProvider");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteCustomAuthProviderResponse rsp = DeleteCustomAuthProviderResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteCustomAuthProviderOutcome(rsp);
+        else
+            return DeleteCustomAuthProviderOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteCustomAuthProviderOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DeleteCustomAuthProviderAsync(const DeleteCustomAuthProviderRequest& request, const DeleteCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteCustomAuthProviderRequest&;
+    using Resp = DeleteCustomAuthProviderResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteCustomAuthProvider", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DeleteCustomAuthProviderOutcomeCallable TcbClient::DeleteCustomAuthProviderCallable(const DeleteCustomAuthProviderRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteCustomAuthProviderOutcome>>();
+    DeleteCustomAuthProviderAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DeleteCustomAuthProviderRequest&,
+        DeleteCustomAuthProviderOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1840,6 +2040,56 @@ TcbClient::DescribeApiKeyListOutcomeCallable TcbClient::DescribeApiKeyListCallab
     return prom->get_future();
 }
 
+TcbClient::DescribeAuthConfigOutcome TcbClient::DescribeAuthConfig(const DescribeAuthConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAuthConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAuthConfigResponse rsp = DescribeAuthConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAuthConfigOutcome(rsp);
+        else
+            return DescribeAuthConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAuthConfigOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DescribeAuthConfigAsync(const DescribeAuthConfigRequest& request, const DescribeAuthConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAuthConfigRequest&;
+    using Resp = DescribeAuthConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAuthConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DescribeAuthConfigOutcomeCallable TcbClient::DescribeAuthConfigCallable(const DescribeAuthConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAuthConfigOutcome>>();
+    DescribeAuthConfigAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DescribeAuthConfigRequest&,
+        DescribeAuthConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TcbClient::DescribeAuthDomainsOutcome TcbClient::DescribeAuthDomains(const DescribeAuthDomainsRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeAuthDomains");
@@ -1882,6 +2132,106 @@ TcbClient::DescribeAuthDomainsOutcomeCallable TcbClient::DescribeAuthDomainsCall
         const TcbClient*,
         const DescribeAuthDomainsRequest&,
         DescribeAuthDomainsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::DescribeAuthUserOutcome TcbClient::DescribeAuthUser(const DescribeAuthUserRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAuthUser");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAuthUserResponse rsp = DescribeAuthUserResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAuthUserOutcome(rsp);
+        else
+            return DescribeAuthUserOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAuthUserOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DescribeAuthUserAsync(const DescribeAuthUserRequest& request, const DescribeAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAuthUserRequest&;
+    using Resp = DescribeAuthUserResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAuthUser", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DescribeAuthUserOutcomeCallable TcbClient::DescribeAuthUserCallable(const DescribeAuthUserRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAuthUserOutcome>>();
+    DescribeAuthUserAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DescribeAuthUserRequest&,
+        DescribeAuthUserOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::DescribeAuthUsersOutcome TcbClient::DescribeAuthUsers(const DescribeAuthUsersRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAuthUsers");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAuthUsersResponse rsp = DescribeAuthUsersResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAuthUsersOutcome(rsp);
+        else
+            return DescribeAuthUsersOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAuthUsersOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DescribeAuthUsersAsync(const DescribeAuthUsersRequest& request, const DescribeAuthUsersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAuthUsersRequest&;
+    using Resp = DescribeAuthUsersResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAuthUsers", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DescribeAuthUsersOutcomeCallable TcbClient::DescribeAuthUsersCallable(const DescribeAuthUsersRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAuthUsersOutcome>>();
+    DescribeAuthUsersAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DescribeAuthUsersRequest&,
+        DescribeAuthUsersOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2632,6 +2982,106 @@ TcbClient::DescribeCurveDataOutcomeCallable TcbClient::DescribeCurveDataCallable
         const TcbClient*,
         const DescribeCurveDataRequest&,
         DescribeCurveDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::DescribeCustomAuthProviderOutcome TcbClient::DescribeCustomAuthProvider(const DescribeCustomAuthProviderRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomAuthProvider");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomAuthProviderResponse rsp = DescribeCustomAuthProviderResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomAuthProviderOutcome(rsp);
+        else
+            return DescribeCustomAuthProviderOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomAuthProviderOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DescribeCustomAuthProviderAsync(const DescribeCustomAuthProviderRequest& request, const DescribeCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomAuthProviderRequest&;
+    using Resp = DescribeCustomAuthProviderResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomAuthProvider", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DescribeCustomAuthProviderOutcomeCallable TcbClient::DescribeCustomAuthProviderCallable(const DescribeCustomAuthProviderRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomAuthProviderOutcome>>();
+    DescribeCustomAuthProviderAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DescribeCustomAuthProviderRequest&,
+        DescribeCustomAuthProviderOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::DescribeCustomAuthProvidersOutcome TcbClient::DescribeCustomAuthProviders(const DescribeCustomAuthProvidersRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomAuthProviders");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomAuthProvidersResponse rsp = DescribeCustomAuthProvidersResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomAuthProvidersOutcome(rsp);
+        else
+            return DescribeCustomAuthProvidersOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomAuthProvidersOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::DescribeCustomAuthProvidersAsync(const DescribeCustomAuthProvidersRequest& request, const DescribeCustomAuthProvidersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomAuthProvidersRequest&;
+    using Resp = DescribeCustomAuthProvidersResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomAuthProviders", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::DescribeCustomAuthProvidersOutcomeCallable TcbClient::DescribeCustomAuthProvidersCallable(const DescribeCustomAuthProvidersRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomAuthProvidersOutcome>>();
+    DescribeCustomAuthProvidersAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const DescribeCustomAuthProvidersRequest&,
+        DescribeCustomAuthProvidersOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4840,6 +5290,156 @@ TcbClient::ModifyAIModelStatusOutcomeCallable TcbClient::ModifyAIModelStatusCall
     return prom->get_future();
 }
 
+TcbClient::ModifyAuthConfigOutcome TcbClient::ModifyAuthConfig(const ModifyAuthConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyAuthConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyAuthConfigResponse rsp = ModifyAuthConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyAuthConfigOutcome(rsp);
+        else
+            return ModifyAuthConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyAuthConfigOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::ModifyAuthConfigAsync(const ModifyAuthConfigRequest& request, const ModifyAuthConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyAuthConfigRequest&;
+    using Resp = ModifyAuthConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyAuthConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::ModifyAuthConfigOutcomeCallable TcbClient::ModifyAuthConfigCallable(const ModifyAuthConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyAuthConfigOutcome>>();
+    ModifyAuthConfigAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const ModifyAuthConfigRequest&,
+        ModifyAuthConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::ModifyAuthEmailTemplateOutcome TcbClient::ModifyAuthEmailTemplate(const ModifyAuthEmailTemplateRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyAuthEmailTemplate");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyAuthEmailTemplateResponse rsp = ModifyAuthEmailTemplateResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyAuthEmailTemplateOutcome(rsp);
+        else
+            return ModifyAuthEmailTemplateOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyAuthEmailTemplateOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::ModifyAuthEmailTemplateAsync(const ModifyAuthEmailTemplateRequest& request, const ModifyAuthEmailTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyAuthEmailTemplateRequest&;
+    using Resp = ModifyAuthEmailTemplateResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyAuthEmailTemplate", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::ModifyAuthEmailTemplateOutcomeCallable TcbClient::ModifyAuthEmailTemplateCallable(const ModifyAuthEmailTemplateRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyAuthEmailTemplateOutcome>>();
+    ModifyAuthEmailTemplateAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const ModifyAuthEmailTemplateRequest&,
+        ModifyAuthEmailTemplateOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::ModifyAuthUserOutcome TcbClient::ModifyAuthUser(const ModifyAuthUserRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyAuthUser");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyAuthUserResponse rsp = ModifyAuthUserResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyAuthUserOutcome(rsp);
+        else
+            return ModifyAuthUserOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyAuthUserOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::ModifyAuthUserAsync(const ModifyAuthUserRequest& request, const ModifyAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyAuthUserRequest&;
+    using Resp = ModifyAuthUserResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyAuthUser", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::ModifyAuthUserOutcomeCallable TcbClient::ModifyAuthUserCallable(const ModifyAuthUserRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyAuthUserOutcome>>();
+    ModifyAuthUserAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const ModifyAuthUserRequest&,
+        ModifyAuthUserOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TcbClient::ModifyClientOutcome TcbClient::ModifyClient(const ModifyClientRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyClient");
@@ -4932,6 +5532,56 @@ TcbClient::ModifyClsTopicOutcomeCallable TcbClient::ModifyClsTopicCallable(const
         const TcbClient*,
         const ModifyClsTopicRequest&,
         ModifyClsTopicOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcbClient::ModifyCustomAuthProviderOutcome TcbClient::ModifyCustomAuthProvider(const ModifyCustomAuthProviderRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyCustomAuthProvider");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyCustomAuthProviderResponse rsp = ModifyCustomAuthProviderResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyCustomAuthProviderOutcome(rsp);
+        else
+            return ModifyCustomAuthProviderOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyCustomAuthProviderOutcome(outcome.GetError());
+    }
+}
+
+void TcbClient::ModifyCustomAuthProviderAsync(const ModifyCustomAuthProviderRequest& request, const ModifyCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyCustomAuthProviderRequest&;
+    using Resp = ModifyCustomAuthProviderResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyCustomAuthProvider", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcbClient::ModifyCustomAuthProviderOutcomeCallable TcbClient::ModifyCustomAuthProviderCallable(const ModifyCustomAuthProviderRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyCustomAuthProviderOutcome>>();
+    ModifyCustomAuthProviderAsync(
+    request,
+    [prom](
+        const TcbClient*,
+        const ModifyCustomAuthProviderRequest&,
+        ModifyCustomAuthProviderOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

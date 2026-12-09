@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回数据长度，默认值为 20
-                     * @return Limit 返回数据长度，默认值为 20
+                     * 获取<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
+                     * @return Limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置返回数据长度，默认值为 20
-                     * @param _limit 返回数据长度，默认值为 20
+                     * 设置<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
+                     * @param _limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -151,7 +151,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回数据长度，默认值为 20
+                     * <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

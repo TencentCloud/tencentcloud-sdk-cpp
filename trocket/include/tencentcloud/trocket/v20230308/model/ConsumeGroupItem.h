@@ -404,6 +404,81 @@ namespace TencentCloud
                      */
                     bool DeadLetterTargetTopicHasBeenSet() const;
 
+                    /**
+                     * 获取<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return UpdateTime <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetUpdateTime() const;
+
+                    /**
+                     * 设置<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _updateTime <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetUpdateTime(const int64_t& _updateTime);
+
+                    /**
+                     * 判断参数 UpdateTime 是否已赋值
+                     * @return UpdateTime 是否已赋值
+                     * 
+                     */
+                    bool UpdateTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return LiteSubModel <p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetLiteSubModel() const;
+
+                    /**
+                     * 设置<p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _liteSubModel <p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetLiteSubModel(const std::string& _liteSubModel);
+
+                    /**
+                     * 判断参数 LiteSubModel 是否已赋值
+                     * @return LiteSubModel 是否已赋值
+                     * 
+                     */
+                    bool LiteSubModelHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return LiteSubWildcard <p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetLiteSubWildcard() const;
+
+                    /**
+                     * 设置<p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _liteSubWildcard <p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetLiteSubWildcard(const bool& _liteSubWildcard);
+
+                    /**
+                     * 判断参数 LiteSubWildcard 是否已赋值
+                     * @return LiteSubWildcard 是否已赋值
+                     * 
+                     */
+                    bool LiteSubWildcardHasBeenSet() const;
+
                 private:
 
                     /**
@@ -506,6 +581,27 @@ namespace TencentCloud
                      */
                     std::string m_deadLetterTargetTopic;
                     bool m_deadLetterTargetTopicHasBeenSet;
+
+                    /**
+                     * <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_updateTime;
+                    bool m_updateTimeHasBeenSet;
+
+                    /**
+                     * <p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_liteSubModel;
+                    bool m_liteSubModelHasBeenSet;
+
+                    /**
+                     * <p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_liteSubWildcard;
+                    bool m_liteSubWildcardHasBeenSet;
 
                 };
             }

@@ -42,7 +42,17 @@ AIGWQuotaDetail::AIGWQuotaDetail() :
     m_usedExactHasBeenSet(false),
     m_consumerGroupPathHasBeenSet(false),
     m_consumerGroupActiveHasBeenSet(false),
-    m_subResourcesHasBeenSet(false)
+    m_subResourcesHasBeenSet(false),
+    m_quotaCarryOverEnabledHasBeenSet(false),
+    m_quotaCarryOverLimitHasBeenSet(false),
+    m_quotaCarryInAmountHasBeenSet(false),
+    m_effectiveLimitHasBeenSet(false),
+    m_scopeHasBeenSet(false),
+    m_subResourceTypeHasBeenSet(false),
+    m_subResourceCountHasBeenSet(false),
+    m_usageStatusHasBeenSet(false),
+    m_userScopeHasBeenSet(false),
+    m_userIdHasBeenSet(false)
 {
 }
 
@@ -281,6 +291,106 @@ CoreInternalOutcome AIGWQuotaDetail::Deserialize(const rapidjson::Value &value)
         m_subResourcesHasBeenSet = true;
     }
 
+    if (value.HasMember("QuotaCarryOverEnabled") && !value["QuotaCarryOverEnabled"].IsNull())
+    {
+        if (!value["QuotaCarryOverEnabled"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.QuotaCarryOverEnabled` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_quotaCarryOverEnabled = value["QuotaCarryOverEnabled"].GetBool();
+        m_quotaCarryOverEnabledHasBeenSet = true;
+    }
+
+    if (value.HasMember("QuotaCarryOverLimit") && !value["QuotaCarryOverLimit"].IsNull())
+    {
+        if (!value["QuotaCarryOverLimit"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.QuotaCarryOverLimit` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_quotaCarryOverLimit = value["QuotaCarryOverLimit"].GetUint64();
+        m_quotaCarryOverLimitHasBeenSet = true;
+    }
+
+    if (value.HasMember("QuotaCarryInAmount") && !value["QuotaCarryInAmount"].IsNull())
+    {
+        if (!value["QuotaCarryInAmount"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.QuotaCarryInAmount` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_quotaCarryInAmount = value["QuotaCarryInAmount"].GetUint64();
+        m_quotaCarryInAmountHasBeenSet = true;
+    }
+
+    if (value.HasMember("EffectiveLimit") && !value["EffectiveLimit"].IsNull())
+    {
+        if (!value["EffectiveLimit"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.EffectiveLimit` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_effectiveLimit = value["EffectiveLimit"].GetUint64();
+        m_effectiveLimitHasBeenSet = true;
+    }
+
+    if (value.HasMember("Scope") && !value["Scope"].IsNull())
+    {
+        if (!value["Scope"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.Scope` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_scope = string(value["Scope"].GetString());
+        m_scopeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SubResourceType") && !value["SubResourceType"].IsNull())
+    {
+        if (!value["SubResourceType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.SubResourceType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_subResourceType = string(value["SubResourceType"].GetString());
+        m_subResourceTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SubResourceCount") && !value["SubResourceCount"].IsNull())
+    {
+        if (!value["SubResourceCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.SubResourceCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_subResourceCount = value["SubResourceCount"].GetInt64();
+        m_subResourceCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("UsageStatus") && !value["UsageStatus"].IsNull())
+    {
+        if (!value["UsageStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.UsageStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_usageStatus = string(value["UsageStatus"].GetString());
+        m_usageStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("UserScope") && !value["UserScope"].IsNull())
+    {
+        if (!value["UserScope"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.UserScope` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_userScope = string(value["UserScope"].GetString());
+        m_userScopeHasBeenSet = true;
+    }
+
+    if (value.HasMember("UserId") && !value["UserId"].IsNull())
+    {
+        if (!value["UserId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWQuotaDetail.UserId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_userId = string(value["UserId"].GetString());
+        m_userIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -469,6 +579,86 @@ void AIGWQuotaDetail::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_quotaCarryOverEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryOverEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_quotaCarryOverEnabled, allocator);
+    }
+
+    if (m_quotaCarryOverLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryOverLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_quotaCarryOverLimit, allocator);
+    }
+
+    if (m_quotaCarryInAmountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryInAmount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_quotaCarryInAmount, allocator);
+    }
+
+    if (m_effectiveLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EffectiveLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_effectiveLimit, allocator);
+    }
+
+    if (m_scopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Scope";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_scope.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subResourceTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubResourceType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_subResourceType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subResourceCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubResourceCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_subResourceCount, allocator);
+    }
+
+    if (m_usageStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UsageStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_usageStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userScopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserScope";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_userScope.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_userId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -824,5 +1014,165 @@ void AIGWQuotaDetail::SetSubResources(const vector<AIGWQuotaSubItem>& _subResour
 bool AIGWQuotaDetail::SubResourcesHasBeenSet() const
 {
     return m_subResourcesHasBeenSet;
+}
+
+bool AIGWQuotaDetail::GetQuotaCarryOverEnabled() const
+{
+    return m_quotaCarryOverEnabled;
+}
+
+void AIGWQuotaDetail::SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled)
+{
+    m_quotaCarryOverEnabled = _quotaCarryOverEnabled;
+    m_quotaCarryOverEnabledHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::QuotaCarryOverEnabledHasBeenSet() const
+{
+    return m_quotaCarryOverEnabledHasBeenSet;
+}
+
+uint64_t AIGWQuotaDetail::GetQuotaCarryOverLimit() const
+{
+    return m_quotaCarryOverLimit;
+}
+
+void AIGWQuotaDetail::SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit)
+{
+    m_quotaCarryOverLimit = _quotaCarryOverLimit;
+    m_quotaCarryOverLimitHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::QuotaCarryOverLimitHasBeenSet() const
+{
+    return m_quotaCarryOverLimitHasBeenSet;
+}
+
+uint64_t AIGWQuotaDetail::GetQuotaCarryInAmount() const
+{
+    return m_quotaCarryInAmount;
+}
+
+void AIGWQuotaDetail::SetQuotaCarryInAmount(const uint64_t& _quotaCarryInAmount)
+{
+    m_quotaCarryInAmount = _quotaCarryInAmount;
+    m_quotaCarryInAmountHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::QuotaCarryInAmountHasBeenSet() const
+{
+    return m_quotaCarryInAmountHasBeenSet;
+}
+
+uint64_t AIGWQuotaDetail::GetEffectiveLimit() const
+{
+    return m_effectiveLimit;
+}
+
+void AIGWQuotaDetail::SetEffectiveLimit(const uint64_t& _effectiveLimit)
+{
+    m_effectiveLimit = _effectiveLimit;
+    m_effectiveLimitHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::EffectiveLimitHasBeenSet() const
+{
+    return m_effectiveLimitHasBeenSet;
+}
+
+string AIGWQuotaDetail::GetScope() const
+{
+    return m_scope;
+}
+
+void AIGWQuotaDetail::SetScope(const string& _scope)
+{
+    m_scope = _scope;
+    m_scopeHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::ScopeHasBeenSet() const
+{
+    return m_scopeHasBeenSet;
+}
+
+string AIGWQuotaDetail::GetSubResourceType() const
+{
+    return m_subResourceType;
+}
+
+void AIGWQuotaDetail::SetSubResourceType(const string& _subResourceType)
+{
+    m_subResourceType = _subResourceType;
+    m_subResourceTypeHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::SubResourceTypeHasBeenSet() const
+{
+    return m_subResourceTypeHasBeenSet;
+}
+
+int64_t AIGWQuotaDetail::GetSubResourceCount() const
+{
+    return m_subResourceCount;
+}
+
+void AIGWQuotaDetail::SetSubResourceCount(const int64_t& _subResourceCount)
+{
+    m_subResourceCount = _subResourceCount;
+    m_subResourceCountHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::SubResourceCountHasBeenSet() const
+{
+    return m_subResourceCountHasBeenSet;
+}
+
+string AIGWQuotaDetail::GetUsageStatus() const
+{
+    return m_usageStatus;
+}
+
+void AIGWQuotaDetail::SetUsageStatus(const string& _usageStatus)
+{
+    m_usageStatus = _usageStatus;
+    m_usageStatusHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::UsageStatusHasBeenSet() const
+{
+    return m_usageStatusHasBeenSet;
+}
+
+string AIGWQuotaDetail::GetUserScope() const
+{
+    return m_userScope;
+}
+
+void AIGWQuotaDetail::SetUserScope(const string& _userScope)
+{
+    m_userScope = _userScope;
+    m_userScopeHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::UserScopeHasBeenSet() const
+{
+    return m_userScopeHasBeenSet;
+}
+
+string AIGWQuotaDetail::GetUserId() const
+{
+    return m_userId;
+}
+
+void AIGWQuotaDetail::SetUserId(const string& _userId)
+{
+    m_userId = _userId;
+    m_userIdHasBeenSet = true;
+}
+
+bool AIGWQuotaDetail::UserIdHasBeenSet() const
+{
+    return m_userIdHasBeenSet;
 }
 

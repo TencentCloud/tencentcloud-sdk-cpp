@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWModelScope.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWAllowedModel.h>
 
 
 namespace TencentCloud
@@ -131,6 +132,31 @@ namespace TencentCloud
                      */
                     bool EffectiveModelNamesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return EffectiveAllowedModels <p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<AIGWAllowedModel> GetEffectiveAllowedModels() const;
+
+                    /**
+                     * 设置<p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _effectiveAllowedModels <p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetEffectiveAllowedModels(const std::vector<AIGWAllowedModel>& _effectiveAllowedModels);
+
+                    /**
+                     * 判断参数 EffectiveAllowedModels 是否已赋值
+                     * @return EffectiveAllowedModels 是否已赋值
+                     * 
+                     */
+                    bool EffectiveAllowedModelsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -156,6 +182,13 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_effectiveModelNames;
                     bool m_effectiveModelNamesHasBeenSet;
+
+                    /**
+                     * <p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<AIGWAllowedModel> m_effectiveAllowedModels;
+                    bool m_effectiveAllowedModelsHasBeenSet;
 
                 };
             }

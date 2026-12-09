@@ -35,7 +35,9 @@ ModifyCloudNativeAPIGatewayAIQuotaRequest::ModifyCloudNativeAPIGatewayAIQuotaReq
     m_subResourceTypeHasBeenSet(false),
     m_subResourcesHasBeenSet(false),
     m_setExceedPercentageHasBeenSet(false),
-    m_exceedPercentageHasBeenSet(false)
+    m_exceedPercentageHasBeenSet(false),
+    m_quotaCarryOverEnabledHasBeenSet(false),
+    m_quotaCarryOverLimitHasBeenSet(false)
 {
 }
 
@@ -155,6 +157,22 @@ string ModifyCloudNativeAPIGatewayAIQuotaRequest::ToJsonString() const
         string key = "ExceedPercentage";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_exceedPercentage, allocator);
+    }
+
+    if (m_quotaCarryOverEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryOverEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_quotaCarryOverEnabled, allocator);
+    }
+
+    if (m_quotaCarryOverLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryOverLimit";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_quotaCarryOverLimit, allocator);
     }
 
 
@@ -371,6 +389,38 @@ void ModifyCloudNativeAPIGatewayAIQuotaRequest::SetExceedPercentage(const uint64
 bool ModifyCloudNativeAPIGatewayAIQuotaRequest::ExceedPercentageHasBeenSet() const
 {
     return m_exceedPercentageHasBeenSet;
+}
+
+bool ModifyCloudNativeAPIGatewayAIQuotaRequest::GetQuotaCarryOverEnabled() const
+{
+    return m_quotaCarryOverEnabled;
+}
+
+void ModifyCloudNativeAPIGatewayAIQuotaRequest::SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled)
+{
+    m_quotaCarryOverEnabled = _quotaCarryOverEnabled;
+    m_quotaCarryOverEnabledHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewayAIQuotaRequest::QuotaCarryOverEnabledHasBeenSet() const
+{
+    return m_quotaCarryOverEnabledHasBeenSet;
+}
+
+uint64_t ModifyCloudNativeAPIGatewayAIQuotaRequest::GetQuotaCarryOverLimit() const
+{
+    return m_quotaCarryOverLimit;
+}
+
+void ModifyCloudNativeAPIGatewayAIQuotaRequest::SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit)
+{
+    m_quotaCarryOverLimit = _quotaCarryOverLimit;
+    m_quotaCarryOverLimitHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewayAIQuotaRequest::QuotaCarryOverLimitHasBeenSet() const
+{
+    return m_quotaCarryOverLimitHasBeenSet;
 }
 
 

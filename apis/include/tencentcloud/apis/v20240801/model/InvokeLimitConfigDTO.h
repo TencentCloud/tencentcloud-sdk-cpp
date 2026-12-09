@@ -201,18 +201,18 @@ namespace TencentCloud
                     bool SlidingWindowMaxNumHasBeenSet() const;
 
                     /**
-                     * 获取滑动窗口长度
+                     * 获取<p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SlidingWindowSize 滑动窗口长度
+                     * @return SlidingWindowSize <p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetSlidingWindowSize() const;
 
                     /**
-                     * 设置滑动窗口长度
+                     * 设置<p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _slidingWindowSize 滑动窗口长度
+                     * @param _slidingWindowSize <p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -251,18 +251,18 @@ namespace TencentCloud
                     bool TimeWindowHasBeenSet() const;
 
                     /**
-                     * 获取时间窗口长度
+                     * 获取<p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TimeWindowInterval 时间窗口长度
+                     * @return TimeWindowInterval <p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetTimeWindowInterval() const;
 
                     /**
-                     * 设置时间窗口长度
+                     * 设置<p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _timeWindowInterval 时间窗口长度
+                     * @param _timeWindowInterval <p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -276,18 +276,18 @@ namespace TencentCloud
                     bool TimeWindowIntervalHasBeenSet() const;
 
                     /**
-                     * 获取请求的超时时间
+                     * 获取<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Timeout 请求的超时时间
+                     * @return Timeout <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetTimeout() const;
 
                     /**
-                     * 设置请求的超时时间
+                     * 设置<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _timeout 请求的超时时间
+                     * @param _timeout <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -346,7 +346,7 @@ namespace TencentCloud
                     bool m_slidingWindowMaxNumHasBeenSet;
 
                     /**
-                     * 滑动窗口长度
+                     * <p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_slidingWindowSize;
@@ -360,14 +360,14 @@ namespace TencentCloud
                     bool m_timeWindowHasBeenSet;
 
                     /**
-                     * 时间窗口长度
+                     * <p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_timeWindowInterval;
                     bool m_timeWindowIntervalHasBeenSet;
 
                     /**
-                     * 请求的超时时间
+                     * <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_timeout;

@@ -215,6 +215,69 @@ namespace TencentCloud
                     bool EnabledHasBeenSet() const;
 
                     /**
+                     * 获取<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+                     * @return Scope <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+                     * 
+                     */
+                    std::string GetScope() const;
+
+                    /**
+                     * 设置<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+                     * @param _scope <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+                     * 
+                     */
+                    void SetScope(const std::string& _scope);
+
+                    /**
+                     * 判断参数 Scope 是否已赋值
+                     * @return Scope 是否已赋值
+                     * 
+                     */
+                    bool ScopeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * @return SubResourceType <p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * 
+                     */
+                    std::string GetSubResourceType() const;
+
+                    /**
+                     * 设置<p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * @param _subResourceType <p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * 
+                     */
+                    void SetSubResourceType(const std::string& _subResourceType);
+
+                    /**
+                     * 判断参数 SubResourceType 是否已赋值
+                     * @return SubResourceType 是否已赋值
+                     * 
+                     */
+                    bool SubResourceTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * @return SubResourceCount <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * 
+                     */
+                    uint64_t GetSubResourceCount() const;
+
+                    /**
+                     * 设置<p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * @param _subResourceCount <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * 
+                     */
+                    void SetSubResourceCount(const uint64_t& _subResourceCount);
+
+                    /**
+                     * 判断参数 SubResourceCount 是否已赋值
+                     * @return SubResourceCount 是否已赋值
+                     * 
+                     */
+                    bool SubResourceCountHasBeenSet() const;
+
+                    /**
                      * 获取<p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
                      * @return CreateTime <p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
                      * 
@@ -320,6 +383,48 @@ namespace TencentCloud
                     bool CacheHitStatHasBeenSet() const;
 
                     /**
+                     * 获取<p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+                     * @return ExceedPercentage <p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+                     * 
+                     */
+                    uint64_t GetExceedPercentage() const;
+
+                    /**
+                     * 设置<p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+                     * @param _exceedPercentage <p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+                     * 
+                     */
+                    void SetExceedPercentage(const uint64_t& _exceedPercentage);
+
+                    /**
+                     * 判断参数 ExceedPercentage 是否已赋值
+                     * @return ExceedPercentage 是否已赋值
+                     * 
+                     */
+                    bool ExceedPercentageHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+                     * @return SetExceedPercentage <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+                     * 
+                     */
+                    bool GetSetExceedPercentage() const;
+
+                    /**
+                     * 设置<p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+                     * @param _setExceedPercentage <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+                     * 
+                     */
+                    void SetSetExceedPercentage(const bool& _setExceedPercentage);
+
+                    /**
+                     * 判断参数 SetExceedPercentage 是否已赋值
+                     * @return SetExceedPercentage 是否已赋值
+                     * 
+                     */
+                    bool SetExceedPercentageHasBeenSet() const;
+
+                    /**
                      * 获取<p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
                      * @return ConsumerGroupPath <p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
                      * 
@@ -383,18 +488,18 @@ namespace TencentCloud
                     bool UsedHasBeenSet() const;
 
                     /**
-                     * 获取<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+                     * 获取<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return UsedExact <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+                     * @return UsedExact <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetUsedExact() const;
 
                     /**
-                     * 设置<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+                     * 设置<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _usedExact <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+                     * @param _usedExact <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -512,6 +617,90 @@ namespace TencentCloud
                      */
                     bool DepthHasBeenSet() const;
 
+                    /**
+                     * 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @return QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    bool GetQuotaCarryOverEnabled() const;
+
+                    /**
+                     * 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @param _quotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled);
+
+                    /**
+                     * 判断参数 QuotaCarryOverEnabled 是否已赋值
+                     * @return QuotaCarryOverEnabled 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * @return QuotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * 
+                     */
+                    uint64_t GetQuotaCarryOverLimit() const;
+
+                    /**
+                     * 设置<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * @param _quotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit);
+
+                    /**
+                     * 判断参数 QuotaCarryOverLimit 是否已赋值
+                     * @return QuotaCarryOverLimit 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverLimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * @return QuotaCarryInAmount <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * 
+                     */
+                    uint64_t GetQuotaCarryInAmount() const;
+
+                    /**
+                     * 设置<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * @param _quotaCarryInAmount <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * 
+                     */
+                    void SetQuotaCarryInAmount(const uint64_t& _quotaCarryInAmount);
+
+                    /**
+                     * 判断参数 QuotaCarryInAmount 是否已赋值
+                     * @return QuotaCarryInAmount 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryInAmountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * @return EffectiveLimit <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * 
+                     */
+                    uint64_t GetEffectiveLimit() const;
+
+                    /**
+                     * 设置<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * @param _effectiveLimit <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * 
+                     */
+                    void SetEffectiveLimit(const uint64_t& _effectiveLimit);
+
+                    /**
+                     * 判断参数 EffectiveLimit 是否已赋值
+                     * @return EffectiveLimit 是否已赋值
+                     * 
+                     */
+                    bool EffectiveLimitHasBeenSet() const;
+
                 private:
 
                     /**
@@ -563,6 +752,24 @@ namespace TencentCloud
                     bool m_enabledHasBeenSet;
 
                     /**
+                     * <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+                     */
+                    std::string m_scope;
+                    bool m_scopeHasBeenSet;
+
+                    /**
+                     * <p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     */
+                    std::string m_subResourceType;
+                    bool m_subResourceTypeHasBeenSet;
+
+                    /**
+                     * <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     */
+                    uint64_t m_subResourceCount;
+                    bool m_subResourceCountHasBeenSet;
+
+                    /**
                      * <p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
                      */
                     std::string m_createTime;
@@ -593,6 +800,18 @@ namespace TencentCloud
                     bool m_cacheHitStatHasBeenSet;
 
                     /**
+                     * <p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+                     */
+                    uint64_t m_exceedPercentage;
+                    bool m_exceedPercentageHasBeenSet;
+
+                    /**
+                     * <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+                     */
+                    bool m_setExceedPercentage;
+                    bool m_setExceedPercentageHasBeenSet;
+
+                    /**
                      * <p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
                      */
                     std::string m_consumerGroupPath;
@@ -611,7 +830,7 @@ namespace TencentCloud
                     bool m_usedHasBeenSet;
 
                     /**
-                     * <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+                     * <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_usedExact;
@@ -646,6 +865,30 @@ namespace TencentCloud
                      */
                     int64_t m_depth;
                     bool m_depthHasBeenSet;
+
+                    /**
+                     * <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     */
+                    bool m_quotaCarryOverEnabled;
+                    bool m_quotaCarryOverEnabledHasBeenSet;
+
+                    /**
+                     * <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     */
+                    uint64_t m_quotaCarryOverLimit;
+                    bool m_quotaCarryOverLimitHasBeenSet;
+
+                    /**
+                     * <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     */
+                    uint64_t m_quotaCarryInAmount;
+                    bool m_quotaCarryInAmountHasBeenSet;
+
+                    /**
+                     * <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     */
+                    uint64_t m_effectiveLimit;
+                    bool m_effectiveLimitHasBeenSet;
 
                 };
             }

@@ -36,7 +36,10 @@ CNAPIGwConsumer::CNAPIGwConsumer() :
     m_statusHasBeenSet(false),
     m_originHasBeenSet(false),
     m_syncSourceIdHasBeenSet(false),
-    m_externalIdHasBeenSet(false)
+    m_externalIdHasBeenSet(false),
+    m_modelScopeHasBeenSet(false),
+    m_effectiveAllowedModelsHasBeenSet(false),
+    m_consumerInheritModelScopeHasBeenSet(false)
 {
 }
 
@@ -215,6 +218,60 @@ CoreInternalOutcome CNAPIGwConsumer::Deserialize(const rapidjson::Value &value)
         m_externalIdHasBeenSet = true;
     }
 
+    if (value.HasMember("ModelScope") && !value["ModelScope"].IsNull())
+    {
+        if (!value["ModelScope"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwConsumer.ModelScope` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_modelScope.Deserialize(value["ModelScope"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_modelScopeHasBeenSet = true;
+    }
+
+    if (value.HasMember("EffectiveAllowedModels") && !value["EffectiveAllowedModels"].IsNull())
+    {
+        if (!value["EffectiveAllowedModels"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwConsumer.EffectiveAllowedModels` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["EffectiveAllowedModels"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AIGWAllowedModel item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_effectiveAllowedModels.push_back(item);
+        }
+        m_effectiveAllowedModelsHasBeenSet = true;
+    }
+
+    if (value.HasMember("ConsumerInheritModelScope") && !value["ConsumerInheritModelScope"].IsNull())
+    {
+        if (!value["ConsumerInheritModelScope"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwConsumer.ConsumerInheritModelScope` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_consumerInheritModelScope.Deserialize(value["ConsumerInheritModelScope"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_consumerInheritModelScopeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -355,6 +412,39 @@ void CNAPIGwConsumer::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
         string key = "ExternalId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_externalId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_modelScopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ModelScope";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_modelScope.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_effectiveAllowedModelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EffectiveAllowedModels";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_effectiveAllowedModels.begin(); itr != m_effectiveAllowedModels.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_consumerInheritModelScopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConsumerInheritModelScope";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_consumerInheritModelScope.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -614,5 +704,53 @@ void CNAPIGwConsumer::SetExternalId(const string& _externalId)
 bool CNAPIGwConsumer::ExternalIdHasBeenSet() const
 {
     return m_externalIdHasBeenSet;
+}
+
+AIGWModelScope CNAPIGwConsumer::GetModelScope() const
+{
+    return m_modelScope;
+}
+
+void CNAPIGwConsumer::SetModelScope(const AIGWModelScope& _modelScope)
+{
+    m_modelScope = _modelScope;
+    m_modelScopeHasBeenSet = true;
+}
+
+bool CNAPIGwConsumer::ModelScopeHasBeenSet() const
+{
+    return m_modelScopeHasBeenSet;
+}
+
+vector<AIGWAllowedModel> CNAPIGwConsumer::GetEffectiveAllowedModels() const
+{
+    return m_effectiveAllowedModels;
+}
+
+void CNAPIGwConsumer::SetEffectiveAllowedModels(const vector<AIGWAllowedModel>& _effectiveAllowedModels)
+{
+    m_effectiveAllowedModels = _effectiveAllowedModels;
+    m_effectiveAllowedModelsHasBeenSet = true;
+}
+
+bool CNAPIGwConsumer::EffectiveAllowedModelsHasBeenSet() const
+{
+    return m_effectiveAllowedModelsHasBeenSet;
+}
+
+AIGWConsumerModelScope CNAPIGwConsumer::GetConsumerInheritModelScope() const
+{
+    return m_consumerInheritModelScope;
+}
+
+void CNAPIGwConsumer::SetConsumerInheritModelScope(const AIGWConsumerModelScope& _consumerInheritModelScope)
+{
+    m_consumerInheritModelScope = _consumerInheritModelScope;
+    m_consumerInheritModelScopeHasBeenSet = true;
+}
+
+bool CNAPIGwConsumer::ConsumerInheritModelScopeHasBeenSet() const
+{
+    return m_consumerInheritModelScopeHasBeenSet;
 }
 

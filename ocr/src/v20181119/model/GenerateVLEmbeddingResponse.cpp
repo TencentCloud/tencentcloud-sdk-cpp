@@ -26,7 +26,8 @@ using namespace std;
 GenerateVLEmbeddingResponse::GenerateVLEmbeddingResponse() :
     m_dataHasBeenSet(false),
     m_inputTokensHasBeenSet(false),
-    m_totalTokensHasBeenSet(false)
+    m_totalTokensHasBeenSet(false),
+    m_inputTokensDetailsHasBeenSet(false)
 {
 }
 
@@ -104,6 +105,23 @@ CoreInternalOutcome GenerateVLEmbeddingResponse::Deserialize(const string &paylo
         m_totalTokensHasBeenSet = true;
     }
 
+    if (rsp.HasMember("InputTokensDetails") && !rsp["InputTokensDetails"].IsNull())
+    {
+        if (!rsp["InputTokensDetails"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `InputTokensDetails` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_inputTokensDetails.Deserialize(rsp["InputTokensDetails"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_inputTokensDetailsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -143,6 +161,15 @@ string GenerateVLEmbeddingResponse::ToJsonString() const
         string key = "TotalTokens";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_totalTokens, allocator);
+    }
+
+    if (m_inputTokensDetailsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InputTokensDetails";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_inputTokensDetails.ToJsonObject(value[key.c_str()], allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -185,6 +212,16 @@ int64_t GenerateVLEmbeddingResponse::GetTotalTokens() const
 bool GenerateVLEmbeddingResponse::TotalTokensHasBeenSet() const
 {
     return m_totalTokensHasBeenSet;
+}
+
+InputTokensDetailsObject GenerateVLEmbeddingResponse::GetInputTokensDetails() const
+{
+    return m_inputTokensDetails;
+}
+
+bool GenerateVLEmbeddingResponse::InputTokensDetailsHasBeenSet() const
+{
+    return m_inputTokensDetailsHasBeenSet;
 }
 
 

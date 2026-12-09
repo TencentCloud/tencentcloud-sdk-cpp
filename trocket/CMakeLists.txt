@@ -50,6 +50,7 @@ set(trocket_public_header_model
   include/tencentcloud/trocket/v20230308/model/PutConsumerRouteConfigsResponse.h
   include/tencentcloud/trocket/v20230308/model/DescribeSmoothMigrationTaskListResponse.h
   include/tencentcloud/trocket/v20230308/model/DescribeMigrationTaskListResponse.h
+  include/tencentcloud/trocket/v20230308/model/DuplicateMessageItem.h
   include/tencentcloud/trocket/v20230308/model/VpcInfo.h
   include/tencentcloud/trocket/v20230308/model/PutConsumerRouteConfigItem.h
   include/tencentcloud/trocket/v20230308/model/DeleteConsumerRouteConfigResponse.h
@@ -143,6 +144,7 @@ set(trocket_public_header_model
   include/tencentcloud/trocket/v20230308/model/DescribeTopicListByGroupRequest.h
   include/tencentcloud/trocket/v20230308/model/DescribeConsumerLabelListsResponse.h
   include/tencentcloud/trocket/v20230308/model/DescribeMigratingTopicListRequest.h
+  include/tencentcloud/trocket/v20230308/model/ResourcePermVo.h
   include/tencentcloud/trocket/v20230308/model/Filter.h
   include/tencentcloud/trocket/v20230308/model/ModifyTopicRequest.h
   include/tencentcloud/trocket/v20230308/model/RollbackMigratingTopicStageRequest.h
@@ -230,6 +232,7 @@ set(trocket_src
   src/v20230308/model/PutConsumerRouteConfigsResponse.cpp
   src/v20230308/model/DescribeSmoothMigrationTaskListResponse.cpp
   src/v20230308/model/DescribeMigrationTaskListResponse.cpp
+  src/v20230308/model/DuplicateMessageItem.cpp
   src/v20230308/model/VpcInfo.cpp
   src/v20230308/model/PutConsumerRouteConfigItem.cpp
   src/v20230308/model/DeleteConsumerRouteConfigResponse.cpp
@@ -323,6 +326,7 @@ set(trocket_src
   src/v20230308/model/DescribeTopicListByGroupRequest.cpp
   src/v20230308/model/DescribeConsumerLabelListsResponse.cpp
   src/v20230308/model/DescribeMigratingTopicListRequest.cpp
+  src/v20230308/model/ResourcePermVo.cpp
   src/v20230308/model/Filter.cpp
   src/v20230308/model/ModifyTopicRequest.cpp
   src/v20230308/model/RollbackMigratingTopicStageRequest.cpp

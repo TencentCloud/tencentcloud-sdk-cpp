@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool ValidHealthCheckStatusCodeHasBeenSet() const;
 
                     /**
-                     * 获取请求的超时时间
+                     * 获取<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return HealthCheckTimeout 请求的超时时间
+                     * @return HealthCheckTimeout <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetHealthCheckTimeout() const;
 
                     /**
-                     * 设置请求的超时时间
+                     * 设置<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _healthCheckTimeout 请求的超时时间
+                     * @param _healthCheckTimeout <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -138,7 +138,7 @@ namespace TencentCloud
                     bool m_validHealthCheckStatusCodeHasBeenSet;
 
                     /**
-                     * 请求的超时时间
+                     * <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_healthCheckTimeout;

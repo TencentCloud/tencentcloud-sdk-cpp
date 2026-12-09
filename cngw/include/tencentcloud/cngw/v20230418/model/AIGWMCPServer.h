@@ -30,6 +30,7 @@
 #include <tencentcloud/cngw/v20230418/model/AIGWLogConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWMCPServerParamRewriteConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWGatewayVerifyConfig.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWDBMappingConfig.h>
 
 
 namespace TencentCloud
@@ -568,6 +569,48 @@ namespace TencentCloud
                      */
                     bool GatewayVerifyConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * @return ResponseContentType <p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * 
+                     */
+                    std::string GetResponseContentType() const;
+
+                    /**
+                     * 设置<p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * @param _responseContentType <p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * 
+                     */
+                    void SetResponseContentType(const std::string& _responseContentType);
+
+                    /**
+                     * 判断参数 ResponseContentType 是否已赋值
+                     * @return ResponseContentType 是否已赋值
+                     * 
+                     */
+                    bool ResponseContentTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据库映射配置</p>
+                     * @return MappingConfig <p>数据库映射配置</p>
+                     * 
+                     */
+                    AIGWDBMappingConfig GetMappingConfig() const;
+
+                    /**
+                     * 设置<p>数据库映射配置</p>
+                     * @param _mappingConfig <p>数据库映射配置</p>
+                     * 
+                     */
+                    void SetMappingConfig(const AIGWDBMappingConfig& _mappingConfig);
+
+                    /**
+                     * 判断参数 MappingConfig 是否已赋值
+                     * @return MappingConfig 是否已赋值
+                     * 
+                     */
+                    bool MappingConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -716,6 +759,18 @@ namespace TencentCloud
                      */
                     AIGWGatewayVerifyConfig m_gatewayVerifyConfig;
                     bool m_gatewayVerifyConfigHasBeenSet;
+
+                    /**
+                     * <p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     */
+                    std::string m_responseContentType;
+                    bool m_responseContentTypeHasBeenSet;
+
+                    /**
+                     * <p>数据库映射配置</p>
+                     */
+                    AIGWDBMappingConfig m_mappingConfig;
+                    bool m_mappingConfigHasBeenSet;
 
                 };
             }

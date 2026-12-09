@@ -25,7 +25,8 @@ AIGWIntentRouteRule::AIGWIntentRouteRule() :
     m_modelServiceIdHasBeenSet(false),
     m_intentIdHasBeenSet(false),
     m_intentNameHasBeenSet(false),
-    m_standardModelNameHasBeenSet(false)
+    m_standardModelNameHasBeenSet(false),
+    m_targetHasBeenSet(false)
 {
 }
 
@@ -84,6 +85,23 @@ CoreInternalOutcome AIGWIntentRouteRule::Deserialize(const rapidjson::Value &val
         m_standardModelNameHasBeenSet = true;
     }
 
+    if (value.HasMember("Target") && !value["Target"].IsNull())
+    {
+        if (!value["Target"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWIntentRouteRule.Target` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_target.Deserialize(value["Target"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_targetHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -129,6 +147,15 @@ void AIGWIntentRouteRule::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         string key = "StandardModelName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_standardModelName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_targetHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Target";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_target.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -212,5 +239,21 @@ void AIGWIntentRouteRule::SetStandardModelName(const string& _standardModelName)
 bool AIGWIntentRouteRule::StandardModelNameHasBeenSet() const
 {
     return m_standardModelNameHasBeenSet;
+}
+
+AIGWIntentRouteTarget AIGWIntentRouteRule::GetTarget() const
+{
+    return m_target;
+}
+
+void AIGWIntentRouteRule::SetTarget(const AIGWIntentRouteTarget& _target)
+{
+    m_target = _target;
+    m_targetHasBeenSet = true;
+}
+
+bool AIGWIntentRouteRule::TargetHasBeenSet() const
+{
+    return m_targetHasBeenSet;
 }
 

@@ -65,7 +65,8 @@ CloudNativeAPIGatewayLLMModelService::CloudNativeAPIGatewayLLMModelService() :
     m_enableHealthCheckHasBeenSet(false),
     m_healthCheckHasBeenSet(false),
     m_lengthLimitConfigHasBeenSet(false),
-    m_smartBalanceHasBeenSet(false)
+    m_smartBalanceHasBeenSet(false),
+    m_customProviderIdHasBeenSet(false)
 {
 }
 
@@ -596,6 +597,16 @@ CoreInternalOutcome CloudNativeAPIGatewayLLMModelService::Deserialize(const rapi
         m_smartBalanceHasBeenSet = true;
     }
 
+    if (value.HasMember("CustomProviderId") && !value["CustomProviderId"].IsNull())
+    {
+        if (!value["CustomProviderId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelService.CustomProviderId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_customProviderId = string(value["CustomProviderId"].GetString());
+        m_customProviderIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -987,6 +998,14 @@ void CloudNativeAPIGatewayLLMModelService::ToJsonObject(rapidjson::Value &value,
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_smartBalance.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_customProviderIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_customProviderId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1710,5 +1729,21 @@ void CloudNativeAPIGatewayLLMModelService::SetSmartBalance(const AIGWSmartBalanc
 bool CloudNativeAPIGatewayLLMModelService::SmartBalanceHasBeenSet() const
 {
     return m_smartBalanceHasBeenSet;
+}
+
+string CloudNativeAPIGatewayLLMModelService::GetCustomProviderId() const
+{
+    return m_customProviderId;
+}
+
+void CloudNativeAPIGatewayLLMModelService::SetCustomProviderId(const string& _customProviderId)
+{
+    m_customProviderId = _customProviderId;
+    m_customProviderIdHasBeenSet = true;
+}
+
+bool CloudNativeAPIGatewayLLMModelService::CustomProviderIdHasBeenSet() const
+{
+    return m_customProviderIdHasBeenSet;
 }
 

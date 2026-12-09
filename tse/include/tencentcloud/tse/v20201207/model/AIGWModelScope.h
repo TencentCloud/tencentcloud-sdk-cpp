@@ -24,6 +24,9 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tse/v20201207/model/AIGWAllowedModel.h>
+#include <tencentcloud/tse/v20201207/model/AIGWTimeWindowConfig.h>
+#include <tencentcloud/tse/v20201207/model/AIGWModelTimeWindow.h>
 
 
 namespace TencentCloud
@@ -109,6 +112,69 @@ namespace TencentCloud
                      */
                     bool MagRefsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>允许访问的模型与供应商列表；设置后以该列表作为模型范围。</p>
+                     * @return AllowedModels <p>允许访问的模型与供应商列表；设置后以该列表作为模型范围。</p>
+                     * 
+                     */
+                    std::vector<AIGWAllowedModel> GetAllowedModels() const;
+
+                    /**
+                     * 设置<p>允许访问的模型与供应商列表；设置后以该列表作为模型范围。</p>
+                     * @param _allowedModels <p>允许访问的模型与供应商列表；设置后以该列表作为模型范围。</p>
+                     * 
+                     */
+                    void SetAllowedModels(const std::vector<AIGWAllowedModel>& _allowedModels);
+
+                    /**
+                     * 判断参数 AllowedModels 是否已赋值
+                     * @return AllowedModels 是否已赋值
+                     * 
+                     */
+                    bool AllowedModelsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>ALL 或 MAG 范围的统一时间窗，与 ModelTimeWindows 互斥。</p>
+                     * @return TimeWindow <p>ALL 或 MAG 范围的统一时间窗，与 ModelTimeWindows 互斥。</p>
+                     * 
+                     */
+                    AIGWTimeWindowConfig GetTimeWindow() const;
+
+                    /**
+                     * 设置<p>ALL 或 MAG 范围的统一时间窗，与 ModelTimeWindows 互斥。</p>
+                     * @param _timeWindow <p>ALL 或 MAG 范围的统一时间窗，与 ModelTimeWindows 互斥。</p>
+                     * 
+                     */
+                    void SetTimeWindow(const AIGWTimeWindowConfig& _timeWindow);
+
+                    /**
+                     * 判断参数 TimeWindow 是否已赋值
+                     * @return TimeWindow 是否已赋值
+                     * 
+                     */
+                    bool TimeWindowHasBeenSet() const;
+
+                    /**
+                     * 获取<p>ALLOWLIST 范围内各模型与供应商组合的时间窗。</p>
+                     * @return ModelTimeWindows <p>ALLOWLIST 范围内各模型与供应商组合的时间窗。</p>
+                     * 
+                     */
+                    std::vector<AIGWModelTimeWindow> GetModelTimeWindows() const;
+
+                    /**
+                     * 设置<p>ALLOWLIST 范围内各模型与供应商组合的时间窗。</p>
+                     * @param _modelTimeWindows <p>ALLOWLIST 范围内各模型与供应商组合的时间窗。</p>
+                     * 
+                     */
+                    void SetModelTimeWindows(const std::vector<AIGWModelTimeWindow>& _modelTimeWindows);
+
+                    /**
+                     * 判断参数 ModelTimeWindows 是否已赋值
+                     * @return ModelTimeWindows 是否已赋值
+                     * 
+                     */
+                    bool ModelTimeWindowsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -128,6 +194,24 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_magRefs;
                     bool m_magRefsHasBeenSet;
+
+                    /**
+                     * <p>允许访问的模型与供应商列表；设置后以该列表作为模型范围。</p>
+                     */
+                    std::vector<AIGWAllowedModel> m_allowedModels;
+                    bool m_allowedModelsHasBeenSet;
+
+                    /**
+                     * <p>ALL 或 MAG 范围的统一时间窗，与 ModelTimeWindows 互斥。</p>
+                     */
+                    AIGWTimeWindowConfig m_timeWindow;
+                    bool m_timeWindowHasBeenSet;
+
+                    /**
+                     * <p>ALLOWLIST 范围内各模型与供应商组合的时间窗。</p>
+                     */
+                    std::vector<AIGWModelTimeWindow> m_modelTimeWindows;
+                    bool m_modelTimeWindowsHasBeenSet;
 
                 };
             }

@@ -215,6 +215,27 @@ namespace TencentCloud
                      */
                     bool UpdateTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>连接探测版本号</p>
+                     * @return ProbeVersion <p>连接探测版本号</p>
+                     * 
+                     */
+                    std::string GetProbeVersion() const;
+
+                    /**
+                     * 设置<p>连接探测版本号</p>
+                     * @param _probeVersion <p>连接探测版本号</p>
+                     * 
+                     */
+                    void SetProbeVersion(const std::string& _probeVersion);
+
+                    /**
+                     * 判断参数 ProbeVersion 是否已赋值
+                     * @return ProbeVersion 是否已赋值
+                     * 
+                     */
+                    bool ProbeVersionHasBeenSet() const;
+
                 private:
 
                     /**
@@ -264,6 +285,12 @@ namespace TencentCloud
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
+
+                    /**
+                     * <p>连接探测版本号</p>
+                     */
+                    std::string m_probeVersion;
+                    bool m_probeVersionHasBeenSet;
 
                 };
             }

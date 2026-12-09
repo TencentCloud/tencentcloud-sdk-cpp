@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/trocket/v20230308/model/DetailedRolePerm.h>
+#include <tencentcloud/trocket/v20230308/model/ResourcePermVo.h>
 
 
 namespace TencentCloud
@@ -48,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取角色名称
-                     * @return RoleName 角色名称
+                     * 获取<p>角色名称</p>
+                     * @return RoleName <p>角色名称</p>
                      * 
                      */
                     std::string GetRoleName() const;
 
                     /**
-                     * 设置角色名称
-                     * @param _roleName 角色名称
+                     * 设置<p>角色名称</p>
+                     * @param _roleName <p>角色名称</p>
                      * 
                      */
                     void SetRoleName(const std::string& _roleName);
@@ -69,15 +70,15 @@ namespace TencentCloud
                     bool RoleNameHasBeenSet() const;
 
                     /**
-                     * 获取是否开启消费
-                     * @return PermRead 是否开启消费
+                     * 获取<p>是否开启消费</p>
+                     * @return PermRead <p>是否开启消费</p>
                      * 
                      */
                     bool GetPermRead() const;
 
                     /**
-                     * 设置是否开启消费
-                     * @param _permRead 是否开启消费
+                     * 设置<p>是否开启消费</p>
+                     * @param _permRead <p>是否开启消费</p>
                      * 
                      */
                     void SetPermRead(const bool& _permRead);
@@ -90,15 +91,15 @@ namespace TencentCloud
                     bool PermReadHasBeenSet() const;
 
                     /**
-                     * 获取是否开启生产
-                     * @return PermWrite 是否开启生产
+                     * 获取<p>是否开启生产</p>
+                     * @return PermWrite <p>是否开启生产</p>
                      * 
                      */
                     bool GetPermWrite() const;
 
                     /**
-                     * 设置是否开启生产
-                     * @param _permWrite 是否开启生产
+                     * 设置<p>是否开启生产</p>
+                     * @param _permWrite <p>是否开启生产</p>
                      * 
                      */
                     void SetPermWrite(const bool& _permWrite);
@@ -111,15 +112,15 @@ namespace TencentCloud
                     bool PermWriteHasBeenSet() const;
 
                     /**
-                     * 获取Access Key
-                     * @return AccessKey Access Key
+                     * 获取<p>Access Key</p>
+                     * @return AccessKey <p>Access Key</p>
                      * 
                      */
                     std::string GetAccessKey() const;
 
                     /**
-                     * 设置Access Key
-                     * @param _accessKey Access Key
+                     * 设置<p>Access Key</p>
+                     * @param _accessKey <p>Access Key</p>
                      * 
                      */
                     void SetAccessKey(const std::string& _accessKey);
@@ -132,15 +133,15 @@ namespace TencentCloud
                     bool AccessKeyHasBeenSet() const;
 
                     /**
-                     * 获取Secret Key
-                     * @return SecretKey Secret Key
+                     * 获取<p>Secret Key</p>
+                     * @return SecretKey <p>Secret Key</p>
                      * 
                      */
                     std::string GetSecretKey() const;
 
                     /**
-                     * 设置Secret Key
-                     * @param _secretKey Secret Key
+                     * 设置<p>Secret Key</p>
+                     * @param _secretKey <p>Secret Key</p>
                      * 
                      */
                     void SetSecretKey(const std::string& _secretKey);
@@ -153,15 +154,15 @@ namespace TencentCloud
                     bool SecretKeyHasBeenSet() const;
 
                     /**
-                     * 获取备注信息
-                     * @return Remark 备注信息
+                     * 获取<p>备注信息</p>
+                     * @return Remark <p>备注信息</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注信息
-                     * @param _remark 备注信息
+                     * 设置<p>备注信息</p>
+                     * @param _remark <p>备注信息</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -174,15 +175,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取角色的创建时间，**Unix时间戳（毫秒）**
-                     * @return CreatedTime 角色的创建时间，**Unix时间戳（毫秒）**
+                     * 获取<p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
+                     * @return CreatedTime <p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
                      * 
                      */
                     int64_t GetCreatedTime() const;
 
                     /**
-                     * 设置角色的创建时间，**Unix时间戳（毫秒）**
-                     * @param _createdTime 角色的创建时间，**Unix时间戳（毫秒）**
+                     * 设置<p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
+                     * @param _createdTime <p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
                      * 
                      */
                     void SetCreatedTime(const int64_t& _createdTime);
@@ -195,15 +196,15 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取角色的更新时间，**Unix时间戳（毫秒）**
-                     * @return ModifiedTime 角色的更新时间，**Unix时间戳（毫秒）**
+                     * 获取<p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
+                     * @return ModifiedTime <p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
                      * 
                      */
                     int64_t GetModifiedTime() const;
 
                     /**
-                     * 设置角色的更新时间，**Unix时间戳（毫秒）**
-                     * @param _modifiedTime 角色的更新时间，**Unix时间戳（毫秒）**
+                     * 设置<p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
+                     * @param _modifiedTime <p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
                      * 
                      */
                     void SetModifiedTime(const int64_t& _modifiedTime);
@@ -216,15 +217,15 @@ namespace TencentCloud
                     bool ModifiedTimeHasBeenSet() const;
 
                     /**
-                     * 获取权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
-                     * @return PermType 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
+                     * 获取<p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
+                     * @return PermType <p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
                      * 
                      */
                     std::string GetPermType() const;
 
                     /**
-                     * 设置权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
-                     * @param _permType 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
+                     * 设置<p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
+                     * @param _permType <p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
                      * 
                      */
                     void SetPermType(const std::string& _permType);
@@ -237,18 +238,18 @@ namespace TencentCloud
                     bool PermTypeHasBeenSet() const;
 
                     /**
-                     * 获取Topic和Group维度权限配置
+                     * 获取<p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DetailedRolePerms Topic和Group维度权限配置
+                     * @return DetailedRolePerms <p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<DetailedRolePerm> GetDetailedRolePerms() const;
 
                     /**
-                     * 设置Topic和Group维度权限配置
+                     * 设置<p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _detailedRolePerms Topic和Group维度权限配置
+                     * @param _detailedRolePerms <p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -261,68 +262,132 @@ namespace TencentCloud
                      */
                     bool DetailedRolePermsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return TopicPerm <p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ResourcePermVo GetTopicPerm() const;
+
+                    /**
+                     * 设置<p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _topicPerm <p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetTopicPerm(const ResourcePermVo& _topicPerm);
+
+                    /**
+                     * 判断参数 TopicPerm 是否已赋值
+                     * @return TopicPerm 是否已赋值
+                     * 
+                     */
+                    bool TopicPermHasBeenSet() const;
+
+                    /**
+                     * 获取<p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return GroupPerm <p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    ResourcePermVo GetGroupPerm() const;
+
+                    /**
+                     * 设置<p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _groupPerm <p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetGroupPerm(const ResourcePermVo& _groupPerm);
+
+                    /**
+                     * 判断参数 GroupPerm 是否已赋值
+                     * @return GroupPerm 是否已赋值
+                     * 
+                     */
+                    bool GroupPermHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 角色名称
+                     * <p>角色名称</p>
                      */
                     std::string m_roleName;
                     bool m_roleNameHasBeenSet;
 
                     /**
-                     * 是否开启消费
+                     * <p>是否开启消费</p>
                      */
                     bool m_permRead;
                     bool m_permReadHasBeenSet;
 
                     /**
-                     * 是否开启生产
+                     * <p>是否开启生产</p>
                      */
                     bool m_permWrite;
                     bool m_permWriteHasBeenSet;
 
                     /**
-                     * Access Key
+                     * <p>Access Key</p>
                      */
                     std::string m_accessKey;
                     bool m_accessKeyHasBeenSet;
 
                     /**
-                     * Secret Key
+                     * <p>Secret Key</p>
                      */
                     std::string m_secretKey;
                     bool m_secretKeyHasBeenSet;
 
                     /**
-                     * 备注信息
+                     * <p>备注信息</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 角色的创建时间，**Unix时间戳（毫秒）**
+                     * <p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
                      */
                     int64_t m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 角色的更新时间，**Unix时间戳（毫秒）**
+                     * <p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
                      */
                     int64_t m_modifiedTime;
                     bool m_modifiedTimeHasBeenSet;
 
                     /**
-                     * 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
+                     * <p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
                      */
                     std::string m_permType;
                     bool m_permTypeHasBeenSet;
 
                     /**
-                     * Topic和Group维度权限配置
+                     * <p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<DetailedRolePerm> m_detailedRolePerms;
                     bool m_detailedRolePermsHasBeenSet;
+
+                    /**
+                     * <p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ResourcePermVo m_topicPerm;
+                    bool m_topicPermHasBeenSet;
+
+                    /**
+                     * <p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    ResourcePermVo m_groupPerm;
+                    bool m_groupPermHasBeenSet;
 
                 };
             }

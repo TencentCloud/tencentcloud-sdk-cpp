@@ -25,7 +25,9 @@ HasAuthOrganization::HasAuthOrganization() :
     m_organizationNameHasBeenSet(false),
     m_authorizedOrganizationOpenIdHasBeenSet(false),
     m_authorizedOrganizationNameHasBeenSet(false),
-    m_authorizeTimeHasBeenSet(false)
+    m_authorizeTimeHasBeenSet(false),
+    m_sealIdsHasBeenSet(false),
+    m_sealTypesHasBeenSet(false)
 {
 }
 
@@ -84,6 +86,32 @@ CoreInternalOutcome HasAuthOrganization::Deserialize(const rapidjson::Value &val
         m_authorizeTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("SealIds") && !value["SealIds"].IsNull())
+    {
+        if (!value["SealIds"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `HasAuthOrganization.SealIds` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["SealIds"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_sealIds.push_back((*itr).GetString());
+        }
+        m_sealIdsHasBeenSet = true;
+    }
+
+    if (value.HasMember("SealTypes") && !value["SealTypes"].IsNull())
+    {
+        if (!value["SealTypes"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `HasAuthOrganization.SealTypes` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["SealTypes"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_sealTypes.push_back((*itr).GetString());
+        }
+        m_sealTypesHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -129,6 +157,32 @@ void HasAuthOrganization::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         string key = "AuthorizeTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_authorizeTime, allocator);
+    }
+
+    if (m_sealIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SealIds";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_sealIds.begin(); itr != m_sealIds.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_sealTypesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SealTypes";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_sealTypes.begin(); itr != m_sealTypes.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
     }
 
 }
@@ -212,5 +266,37 @@ void HasAuthOrganization::SetAuthorizeTime(const int64_t& _authorizeTime)
 bool HasAuthOrganization::AuthorizeTimeHasBeenSet() const
 {
     return m_authorizeTimeHasBeenSet;
+}
+
+vector<string> HasAuthOrganization::GetSealIds() const
+{
+    return m_sealIds;
+}
+
+void HasAuthOrganization::SetSealIds(const vector<string>& _sealIds)
+{
+    m_sealIds = _sealIds;
+    m_sealIdsHasBeenSet = true;
+}
+
+bool HasAuthOrganization::SealIdsHasBeenSet() const
+{
+    return m_sealIdsHasBeenSet;
+}
+
+vector<string> HasAuthOrganization::GetSealTypes() const
+{
+    return m_sealTypes;
+}
+
+void HasAuthOrganization::SetSealTypes(const vector<string>& _sealTypes)
+{
+    m_sealTypes = _sealTypes;
+    m_sealTypesHasBeenSet = true;
+}
+
+bool HasAuthOrganization::SealTypesHasBeenSet() const
+{
+    return m_sealTypesHasBeenSet;
 }
 

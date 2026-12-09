@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资源位置
-                     * @return ResourceLoc 资源位置
+                     * 获取<p>资源位置</p>
+                     * @return ResourceLoc <p>资源位置</p>
                      * 
                      */
                     ResourceLoc GetResourceLoc() const;
 
                     /**
-                     * 设置资源位置
-                     * @param _resourceLoc 资源位置
+                     * 设置<p>资源位置</p>
+                     * @param _resourceLoc <p>资源位置</p>
                      * 
                      */
                     void SetResourceLoc(const ResourceLoc& _resourceLoc);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ResourceLocHasBeenSet() const;
 
                     /**
-                     * 获取资源类型。目前只支持 JAR，取值为 1
-                     * @return ResourceType 资源类型。目前只支持 JAR，取值为 1
+                     * 获取<p>资源类型。目前只支持 JAR，取值为 1</p>
+                     * @return ResourceType <p>资源类型。目前只支持 JAR，取值为 1</p>
                      * 
                      */
                     int64_t GetResourceType() const;
 
                     /**
-                     * 设置资源类型。目前只支持 JAR，取值为 1
-                     * @param _resourceType 资源类型。目前只支持 JAR，取值为 1
+                     * 设置<p>资源类型。目前只支持 JAR，取值为 1</p>
+                     * @param _resourceType <p>资源类型。目前只支持 JAR，取值为 1</p>
                      * 
                      */
                     void SetResourceType(const int64_t& _resourceType);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ResourceTypeHasBeenSet() const;
 
                     /**
-                     * 获取资源描述
-                     * @return Remark 资源描述
+                     * 获取<p>资源描述</p>
+                     * @return Remark <p>资源描述</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置资源描述
-                     * @param _remark 资源描述
+                     * 设置<p>资源描述</p>
+                     * @param _remark <p>资源描述</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取资源名称
-                     * @return Name 资源名称
+                     * 获取<p>资源名称</p>
+                     * @return Name <p>资源名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置资源名称
-                     * @param _name 资源名称
+                     * 设置<p>资源名称</p>
+                     * @param _name <p>资源名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取资源版本描述
-                     * @return ResourceConfigRemark 资源版本描述
+                     * 获取<p>资源版本描述</p>
+                     * @return ResourceConfigRemark <p>资源版本描述</p>
                      * 
                      */
                     std::string GetResourceConfigRemark() const;
 
                     /**
-                     * 设置资源版本描述
-                     * @param _resourceConfigRemark 资源版本描述
+                     * 设置<p>资源版本描述</p>
+                     * @param _resourceConfigRemark <p>资源版本描述</p>
                      * 
                      */
                     void SetResourceConfigRemark(const std::string& _resourceConfigRemark);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool ResourceConfigRemarkHasBeenSet() const;
 
                     /**
-                     * 获取目录ID
-                     * @return FolderId 目录ID
+                     * 获取<p>目录ID</p>
+                     * @return FolderId <p>目录ID</p>
                      * 
                      */
                     std::string GetFolderId() const;
 
                     /**
-                     * 设置目录ID
-                     * @param _folderId 目录ID
+                     * 设置<p>目录ID</p>
+                     * @param _folderId <p>目录ID</p>
                      * 
                      */
                     void SetFolderId(const std::string& _folderId);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool FolderIdHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -193,43 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资源位置
+                     * <p>资源位置</p>
                      */
                     ResourceLoc m_resourceLoc;
                     bool m_resourceLocHasBeenSet;
 
                     /**
-                     * 资源类型。目前只支持 JAR，取值为 1
+                     * <p>资源类型。目前只支持 JAR，取值为 1</p>
                      */
                     int64_t m_resourceType;
                     bool m_resourceTypeHasBeenSet;
 
                     /**
-                     * 资源描述
+                     * <p>资源描述</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 资源名称
+                     * <p>资源名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 资源版本描述
+                     * <p>资源版本描述</p>
                      */
                     std::string m_resourceConfigRemark;
                     bool m_resourceConfigRemarkHasBeenSet;
 
                     /**
-                     * 目录ID
+                     * <p>目录ID</p>
                      */
                     std::string m_folderId;
                     bool m_folderIdHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;

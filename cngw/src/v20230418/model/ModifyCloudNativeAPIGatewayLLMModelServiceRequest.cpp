@@ -52,6 +52,7 @@ ModifyCloudNativeAPIGatewayLLMModelServiceRequest::ModifyCloudNativeAPIGatewayLL
     m_serviceNameHasBeenSet(false),
     m_protocolHasBeenSet(false),
     m_customProviderNameHasBeenSet(false),
+    m_customProviderIdHasBeenSet(false),
     m_loadBalanceConfigHasBeenSet(false),
     m_smartBalanceHasBeenSet(false),
     m_lengthLimitConfigHasBeenSet(false)
@@ -317,6 +318,14 @@ string ModifyCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         string key = "CustomProviderName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_customProviderName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_customProviderIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_customProviderId.c_str(), allocator).Move(), allocator);
     }
 
     if (m_loadBalanceConfigHasBeenSet)
@@ -816,6 +825,22 @@ void ModifyCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderName(co
 bool ModifyCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderNameHasBeenSet() const
 {
     return m_customProviderNameHasBeenSet;
+}
+
+string ModifyCloudNativeAPIGatewayLLMModelServiceRequest::GetCustomProviderId() const
+{
+    return m_customProviderId;
+}
+
+void ModifyCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderId(const string& _customProviderId)
+{
+    m_customProviderId = _customProviderId;
+    m_customProviderIdHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderIdHasBeenSet() const
+{
+    return m_customProviderIdHasBeenSet;
 }
 
 AIGWLoadBalanceConfig ModifyCloudNativeAPIGatewayLLMModelServiceRequest::GetLoadBalanceConfig() const

@@ -744,6 +744,216 @@ namespace TencentCloud
                      */
                     bool BatchIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+                     * @return ExpireTime <p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+                     * 
+                     */
+                    std::string GetExpireTime() const;
+
+                    /**
+                     * 设置<p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+                     * @param _expireTime <p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+                     * 
+                     */
+                    void SetExpireTime(const std::string& _expireTime);
+
+                    /**
+                     * 判断参数 ExpireTime 是否已赋值
+                     * @return ExpireTime 是否已赋值
+                     * 
+                     */
+                    bool ExpireTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+                     * @return ExpireDate <p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+                     * 
+                     */
+                    std::string GetExpireDate() const;
+
+                    /**
+                     * 设置<p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+                     * @param _expireDate <p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+                     * 
+                     */
+                    void SetExpireDate(const std::string& _expireDate);
+
+                    /**
+                     * 判断参数 ExpireDate 是否已赋值
+                     * @return ExpireDate 是否已赋值
+                     * 
+                     */
+                    bool ExpireDateHasBeenSet() const;
+
+                    /**
+                     * 获取<p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+                     * @return ExpireTimeZone <p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+                     * 
+                     */
+                    std::string GetExpireTimeZone() const;
+
+                    /**
+                     * 设置<p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+                     * @param _expireTimeZone <p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+                     * 
+                     */
+                    void SetExpireTimeZone(const std::string& _expireTimeZone);
+
+                    /**
+                     * 判断参数 ExpireTimeZone 是否已赋值
+                     * @return ExpireTimeZone 是否已赋值
+                     * 
+                     */
+                    bool ExpireTimeZoneHasBeenSet() const;
+
+                    /**
+                     * 获取<p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+                     * @return ReminderDays <p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+                     * 
+                     */
+                    std::vector<int64_t> GetReminderDays() const;
+
+                    /**
+                     * 设置<p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+                     * @param _reminderDays <p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+                     * 
+                     */
+                    void SetReminderDays(const std::vector<int64_t>& _reminderDays);
+
+                    /**
+                     * 判断参数 ReminderDays 是否已赋值
+                     * @return ReminderDays 是否已赋值
+                     * 
+                     */
+                    bool ReminderDaysHasBeenSet() const;
+
+                    /**
+                     * 获取<p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+                     * @return ExpireVersion <p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+                     * 
+                     */
+                    int64_t GetExpireVersion() const;
+
+                    /**
+                     * 设置<p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+                     * @param _expireVersion <p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+                     * 
+                     */
+                    void SetExpireVersion(const int64_t& _expireVersion);
+
+                    /**
+                     * 判断参数 ExpireVersion 是否已赋值
+                     * @return ExpireVersion 是否已赋值
+                     * 
+                     */
+                    bool ExpireVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+                     * @return ExpirationStatus <p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+                     * 
+                     */
+                    std::string GetExpirationStatus() const;
+
+                    /**
+                     * 设置<p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+                     * @param _expirationStatus <p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+                     * 
+                     */
+                    void SetExpirationStatus(const std::string& _expirationStatus);
+
+                    /**
+                     * 判断参数 ExpirationStatus 是否已赋值
+                     * @return ExpirationStatus 是否已赋值
+                     * 
+                     */
+                    bool ExpirationStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+                     * @return ExpirationSyncStatus <p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+                     * 
+                     */
+                    std::string GetExpirationSyncStatus() const;
+
+                    /**
+                     * 设置<p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+                     * @param _expirationSyncStatus <p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+                     * 
+                     */
+                    void SetExpirationSyncStatus(const std::string& _expirationSyncStatus);
+
+                    /**
+                     * 判断参数 ExpirationSyncStatus 是否已赋值
+                     * @return ExpirationSyncStatus 是否已赋值
+                     * 
+                     */
+                    bool ExpirationSyncStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+                     * @return DisableReason <p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+                     * 
+                     */
+                    std::string GetDisableReason() const;
+
+                    /**
+                     * 设置<p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+                     * @param _disableReason <p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+                     * 
+                     */
+                    void SetDisableReason(const std::string& _disableReason);
+
+                    /**
+                     * 判断参数 DisableReason 是否已赋值
+                     * @return DisableReason 是否已赋值
+                     * 
+                     */
+                    bool DisableReasonHasBeenSet() const;
+
+                    /**
+                     * 获取<p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+                     * @return RecoveryTime <p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+                     * 
+                     */
+                    std::string GetRecoveryTime() const;
+
+                    /**
+                     * 设置<p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+                     * @param _recoveryTime <p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+                     * 
+                     */
+                    void SetRecoveryTime(const std::string& _recoveryTime);
+
+                    /**
+                     * 判断参数 RecoveryTime 是否已赋值
+                     * @return RecoveryTime 是否已赋值
+                     * 
+                     */
+                    bool RecoveryTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+                     * @return CanRevealSecretValue <p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+                     * 
+                     */
+                    bool GetCanRevealSecretValue() const;
+
+                    /**
+                     * 设置<p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+                     * @param _canRevealSecretValue <p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+                     * 
+                     */
+                    void SetCanRevealSecretValue(const bool& _canRevealSecretValue);
+
+                    /**
+                     * 判断参数 CanRevealSecretValue 是否已赋值
+                     * @return CanRevealSecretValue 是否已赋值
+                     * 
+                     */
+                    bool CanRevealSecretValueHasBeenSet() const;
+
                 private:
 
                     /**
@@ -941,6 +1151,66 @@ namespace TencentCloud
                      */
                     std::string m_batchId;
                     bool m_batchIdHasBeenSet;
+
+                    /**
+                     * <p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+                     */
+                    std::string m_expireTime;
+                    bool m_expireTimeHasBeenSet;
+
+                    /**
+                     * <p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+                     */
+                    std::string m_expireDate;
+                    bool m_expireDateHasBeenSet;
+
+                    /**
+                     * <p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+                     */
+                    std::string m_expireTimeZone;
+                    bool m_expireTimeZoneHasBeenSet;
+
+                    /**
+                     * <p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+                     */
+                    std::vector<int64_t> m_reminderDays;
+                    bool m_reminderDaysHasBeenSet;
+
+                    /**
+                     * <p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+                     */
+                    int64_t m_expireVersion;
+                    bool m_expireVersionHasBeenSet;
+
+                    /**
+                     * <p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+                     */
+                    std::string m_expirationStatus;
+                    bool m_expirationStatusHasBeenSet;
+
+                    /**
+                     * <p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+                     */
+                    std::string m_expirationSyncStatus;
+                    bool m_expirationSyncStatusHasBeenSet;
+
+                    /**
+                     * <p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+                     */
+                    std::string m_disableReason;
+                    bool m_disableReasonHasBeenSet;
+
+                    /**
+                     * <p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+                     */
+                    std::string m_recoveryTime;
+                    bool m_recoveryTimeHasBeenSet;
+
+                    /**
+                     * <p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+                     */
+                    bool m_canRevealSecretValue;
+                    bool m_canRevealSecretValueHasBeenSet;
 
                 };
             }

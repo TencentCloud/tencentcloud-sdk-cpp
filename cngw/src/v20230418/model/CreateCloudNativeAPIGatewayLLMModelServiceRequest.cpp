@@ -47,6 +47,7 @@ CreateCloudNativeAPIGatewayLLMModelServiceRequest::CreateCloudNativeAPIGatewayLL
     m_tagsHasBeenSet(false),
     m_modelRewriteRulesHasBeenSet(false),
     m_customProviderNameHasBeenSet(false),
+    m_customProviderIdHasBeenSet(false),
     m_externalInstanceIdHasBeenSet(false),
     m_extParamsHasBeenSet(false),
     m_keyRotationEnabledHasBeenSet(false),
@@ -278,6 +279,14 @@ string CreateCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         string key = "CustomProviderName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_customProviderName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_customProviderIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_customProviderId.c_str(), allocator).Move(), allocator);
     }
 
     if (m_externalInstanceIdHasBeenSet)
@@ -768,6 +777,22 @@ void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderName(co
 bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderNameHasBeenSet() const
 {
     return m_customProviderNameHasBeenSet;
+}
+
+string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetCustomProviderId() const
+{
+    return m_customProviderId;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderId(const string& _customProviderId)
+{
+    m_customProviderId = _customProviderId;
+    m_customProviderIdHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderIdHasBeenSet() const
+{
+    return m_customProviderIdHasBeenSet;
 }
 
 string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetExternalInstanceId() const

@@ -39,6 +39,8 @@
 #include <tencentcloud/ocr/v20181119/model/BusinessCardOCRResponse.h>
 #include <tencentcloud/ocr/v20181119/model/CarInvoiceOCRRequest.h>
 #include <tencentcloud/ocr/v20181119/model/CarInvoiceOCRResponse.h>
+#include <tencentcloud/ocr/v20181119/model/ChatMultimodalOCRRequest.h>
+#include <tencentcloud/ocr/v20181119/model/ChatMultimodalOCRResponse.h>
 #include <tencentcloud/ocr/v20181119/model/ClassifyDetectOCRRequest.h>
 #include <tencentcloud/ocr/v20181119/model/ClassifyDetectOCRResponse.h>
 #include <tencentcloud/ocr/v20181119/model/ClassifyStoreNameRequest.h>
@@ -237,6 +239,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CarInvoiceOCRResponse> CarInvoiceOCROutcome;
                 typedef std::future<CarInvoiceOCROutcome> CarInvoiceOCROutcomeCallable;
                 typedef std::function<void(const OcrClient*, const Model::CarInvoiceOCRRequest&, CarInvoiceOCROutcome, const std::shared_ptr<const AsyncCallerContext>&)> CarInvoiceOCRAsyncHandler;
+                typedef Outcome<Core::Error, Model::ChatMultimodalOCRResponse> ChatMultimodalOCROutcome;
+                typedef std::future<ChatMultimodalOCROutcome> ChatMultimodalOCROutcomeCallable;
+                typedef std::function<void(const OcrClient*, const Model::ChatMultimodalOCRRequest&, ChatMultimodalOCROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ChatMultimodalOCRAsyncHandler;
                 typedef Outcome<Core::Error, Model::ClassifyDetectOCRResponse> ClassifyDetectOCROutcome;
                 typedef std::future<ClassifyDetectOCROutcome> ClassifyDetectOCROutcomeCallable;
                 typedef std::function<void(const OcrClient*, const Model::ClassifyDetectOCRRequest&, ClassifyDetectOCROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ClassifyDetectOCRAsyncHandler;
@@ -565,6 +570,21 @@ namespace TencentCloud
                 CarInvoiceOCROutcome CarInvoiceOCR(const Model::CarInvoiceOCRRequest &request);
                 void CarInvoiceOCRAsync(const Model::CarInvoiceOCRRequest& request, const CarInvoiceOCRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CarInvoiceOCROutcomeCallable CarInvoiceOCRCallable(const Model::CarInvoiceOCRRequest& request);
+
+                /**
+                 *多模态 OCR 接口，基于视觉语言大模型（youtu-vl-ocr）提供通用文字识别、结构化信息抽取、文档版面解析和深度图像理解四类能力。
+
+输入遵循 OpenAI Chat Completions 的多模态消息结构（Messages[].Contents[]），输出结果通过 Choices[0].Message.Content 承载一个 OCRContent 的 JSON 字符串，顶层 type 字段决定具体任务类型：general / structured / parsing / deepthink。
+
+支持同步 JSON（Stream=false）与流式 SSE（Stream=true）两种响应模式。对于端到端耗时可能超过云网关 30 秒同步超时的任务（例如文档版面解析），建议使用流式模式，服务端每 15 秒发送一次心跳帧保活连接。
+
+默认接口请求频率限制：按 AppId 维度做并发名额管控，超限返回 FailedOperation.EngineServerLimitExceeded。
+                 * @param req ChatMultimodalOCRRequest
+                 * @return ChatMultimodalOCROutcome
+                 */
+                ChatMultimodalOCROutcome ChatMultimodalOCR(const Model::ChatMultimodalOCRRequest &request);
+                void ChatMultimodalOCRAsync(const Model::ChatMultimodalOCRRequest& request, const ChatMultimodalOCRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ChatMultimodalOCROutcomeCallable ChatMultimodalOCRCallable(const Model::ChatMultimodalOCRRequest& request);
 
                 /**
                  *支持身份证、护照、名片、银行卡、行驶证、驾驶证、港澳台通行证、户口本、港澳台来往内地通行证、港澳台居住证、不动产证、营业执照的智能分类。

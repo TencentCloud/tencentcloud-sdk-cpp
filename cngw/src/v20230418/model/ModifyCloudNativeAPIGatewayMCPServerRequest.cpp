@@ -36,7 +36,9 @@ ModifyCloudNativeAPIGatewayMCPServerRequest::ModifyCloudNativeAPIGatewayMCPServe
     m_healthCheckHasBeenSet(false),
     m_preserveHostHasBeenSet(false),
     m_logConfigHasBeenSet(false),
-    m_paramRewriteConfigHasBeenSet(false)
+    m_paramRewriteConfigHasBeenSet(false),
+    m_responseContentTypeHasBeenSet(false),
+    m_mappingConfigHasBeenSet(false)
 {
 }
 
@@ -162,6 +164,23 @@ string ModifyCloudNativeAPIGatewayMCPServerRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_paramRewriteConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_responseContentTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResponseContentType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_responseContentType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_mappingConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MappingConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_mappingConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -394,6 +413,38 @@ void ModifyCloudNativeAPIGatewayMCPServerRequest::SetParamRewriteConfig(const AI
 bool ModifyCloudNativeAPIGatewayMCPServerRequest::ParamRewriteConfigHasBeenSet() const
 {
     return m_paramRewriteConfigHasBeenSet;
+}
+
+string ModifyCloudNativeAPIGatewayMCPServerRequest::GetResponseContentType() const
+{
+    return m_responseContentType;
+}
+
+void ModifyCloudNativeAPIGatewayMCPServerRequest::SetResponseContentType(const string& _responseContentType)
+{
+    m_responseContentType = _responseContentType;
+    m_responseContentTypeHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewayMCPServerRequest::ResponseContentTypeHasBeenSet() const
+{
+    return m_responseContentTypeHasBeenSet;
+}
+
+AIGWDBMappingConfig ModifyCloudNativeAPIGatewayMCPServerRequest::GetMappingConfig() const
+{
+    return m_mappingConfig;
+}
+
+void ModifyCloudNativeAPIGatewayMCPServerRequest::SetMappingConfig(const AIGWDBMappingConfig& _mappingConfig)
+{
+    m_mappingConfig = _mappingConfig;
+    m_mappingConfigHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewayMCPServerRequest::MappingConfigHasBeenSet() const
+{
+    return m_mappingConfigHasBeenSet;
 }
 
 

@@ -25,7 +25,9 @@ AgentAppModelServiceDTO::AgentAppModelServiceDTO() :
     m_invokeLimitConfigStatusHasBeenSet(false),
     m_invokeLimitConfigHasBeenSet(false),
     m_tokenLimitStatusHasBeenSet(false),
-    m_tokenLimitConfigHasBeenSet(false)
+    m_tokenLimitConfigHasBeenSet(false),
+    m_allowedModelsHasBeenSet(false),
+    m_agentCredentialIDHasBeenSet(false)
 {
 }
 
@@ -98,6 +100,29 @@ CoreInternalOutcome AgentAppModelServiceDTO::Deserialize(const rapidjson::Value 
         m_tokenLimitConfigHasBeenSet = true;
     }
 
+    if (value.HasMember("AllowedModels") && !value["AllowedModels"].IsNull())
+    {
+        if (!value["AllowedModels"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AgentAppModelServiceDTO.AllowedModels` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AllowedModels"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_allowedModels.push_back((*itr).GetString());
+        }
+        m_allowedModelsHasBeenSet = true;
+    }
+
+    if (value.HasMember("AgentCredentialID") && !value["AgentCredentialID"].IsNull())
+    {
+        if (!value["AgentCredentialID"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AgentAppModelServiceDTO.AgentCredentialID` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_agentCredentialID = string(value["AgentCredentialID"].GetString());
+        m_agentCredentialIDHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -145,6 +170,27 @@ void AgentAppModelServiceDTO::ToJsonObject(rapidjson::Value &value, rapidjson::D
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_tokenLimitConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_allowedModelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AllowedModels";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_allowedModels.begin(); itr != m_allowedModels.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_agentCredentialIDHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AgentCredentialID";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_agentCredentialID.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -228,5 +274,37 @@ void AgentAppModelServiceDTO::SetTokenLimitConfig(const TokenLimitConfigDTO& _to
 bool AgentAppModelServiceDTO::TokenLimitConfigHasBeenSet() const
 {
     return m_tokenLimitConfigHasBeenSet;
+}
+
+vector<string> AgentAppModelServiceDTO::GetAllowedModels() const
+{
+    return m_allowedModels;
+}
+
+void AgentAppModelServiceDTO::SetAllowedModels(const vector<string>& _allowedModels)
+{
+    m_allowedModels = _allowedModels;
+    m_allowedModelsHasBeenSet = true;
+}
+
+bool AgentAppModelServiceDTO::AllowedModelsHasBeenSet() const
+{
+    return m_allowedModelsHasBeenSet;
+}
+
+string AgentAppModelServiceDTO::GetAgentCredentialID() const
+{
+    return m_agentCredentialID;
+}
+
+void AgentAppModelServiceDTO::SetAgentCredentialID(const string& _agentCredentialID)
+{
+    m_agentCredentialID = _agentCredentialID;
+    m_agentCredentialIDHasBeenSet = true;
+}
+
+bool AgentAppModelServiceDTO::AgentCredentialIDHasBeenSet() const
+{
+    return m_agentCredentialIDHasBeenSet;
 }
 

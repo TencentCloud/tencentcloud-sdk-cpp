@@ -36,7 +36,9 @@ CreateJobRequest::CreateJobRequest() :
     m_descriptionHasBeenSet(false),
     m_openJobDefaultAlarmHasBeenSet(false),
     m_uidHasBeenSet(false),
-    m_jdkVersionHasBeenSet(false)
+    m_jdkVersionHasBeenSet(false),
+    m_runningModeHasBeenSet(false),
+    m_scheduleEnabledHasBeenSet(false)
 {
 }
 
@@ -164,6 +166,22 @@ string CreateJobRequest::ToJsonString() const
         string key = "JdkVersion";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_jdkVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_runningModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RunningMode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_runningMode, allocator);
+    }
+
+    if (m_scheduleEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_scheduleEnabled, allocator);
     }
 
 
@@ -396,6 +414,38 @@ void CreateJobRequest::SetJdkVersion(const string& _jdkVersion)
 bool CreateJobRequest::JdkVersionHasBeenSet() const
 {
     return m_jdkVersionHasBeenSet;
+}
+
+int64_t CreateJobRequest::GetRunningMode() const
+{
+    return m_runningMode;
+}
+
+void CreateJobRequest::SetRunningMode(const int64_t& _runningMode)
+{
+    m_runningMode = _runningMode;
+    m_runningModeHasBeenSet = true;
+}
+
+bool CreateJobRequest::RunningModeHasBeenSet() const
+{
+    return m_runningModeHasBeenSet;
+}
+
+int64_t CreateJobRequest::GetScheduleEnabled() const
+{
+    return m_scheduleEnabled;
+}
+
+void CreateJobRequest::SetScheduleEnabled(const int64_t& _scheduleEnabled)
+{
+    m_scheduleEnabled = _scheduleEnabled;
+    m_scheduleEnabledHasBeenSet = true;
+}
+
+bool CreateJobRequest::ScheduleEnabledHasBeenSet() const
+{
+    return m_scheduleEnabledHasBeenSet;
 }
 
 

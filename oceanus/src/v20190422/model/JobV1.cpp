@@ -74,7 +74,17 @@ JobV1::JobV1() :
     m_managerUinHasBeenSet(false),
     m_startupPointHasBeenSet(false),
     m_isEventHasBeenSet(false),
-    m_isAlarmHasBeenSet(false)
+    m_isAlarmHasBeenSet(false),
+    m_sessionNameHasBeenSet(false),
+    m_sessionClusterSerialIdHasBeenSet(false),
+    m_runningModeHasBeenSet(false),
+    m_recentStatusesHasBeenSet(false),
+    m_jobInstanceCountHasBeenSet(false),
+    m_scheduleIntervalHasBeenSet(false),
+    m_nextRunTimeHasBeenSet(false),
+    m_scheduleEnabledHasBeenSet(false),
+    m_recentInstancesHasBeenSet(false),
+    m_sessionClusterStatusHasBeenSet(false)
 {
 }
 
@@ -640,6 +650,119 @@ CoreInternalOutcome JobV1::Deserialize(const rapidjson::Value &value)
         m_isAlarmHasBeenSet = true;
     }
 
+    if (value.HasMember("SessionName") && !value["SessionName"].IsNull())
+    {
+        if (!value["SessionName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.SessionName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_sessionName = string(value["SessionName"].GetString());
+        m_sessionNameHasBeenSet = true;
+    }
+
+    if (value.HasMember("SessionClusterSerialId") && !value["SessionClusterSerialId"].IsNull())
+    {
+        if (!value["SessionClusterSerialId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.SessionClusterSerialId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_sessionClusterSerialId = string(value["SessionClusterSerialId"].GetString());
+        m_sessionClusterSerialIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("RunningMode") && !value["RunningMode"].IsNull())
+    {
+        if (!value["RunningMode"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.RunningMode` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_runningMode = value["RunningMode"].GetInt64();
+        m_runningModeHasBeenSet = true;
+    }
+
+    if (value.HasMember("RecentStatuses") && !value["RecentStatuses"].IsNull())
+    {
+        if (!value["RecentStatuses"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `JobV1.RecentStatuses` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["RecentStatuses"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_recentStatuses.push_back((*itr).GetInt64());
+        }
+        m_recentStatusesHasBeenSet = true;
+    }
+
+    if (value.HasMember("JobInstanceCount") && !value["JobInstanceCount"].IsNull())
+    {
+        if (!value["JobInstanceCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.JobInstanceCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_jobInstanceCount = value["JobInstanceCount"].GetInt64();
+        m_jobInstanceCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("ScheduleInterval") && !value["ScheduleInterval"].IsNull())
+    {
+        if (!value["ScheduleInterval"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.ScheduleInterval` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_scheduleInterval = value["ScheduleInterval"].GetInt64();
+        m_scheduleIntervalHasBeenSet = true;
+    }
+
+    if (value.HasMember("NextRunTime") && !value["NextRunTime"].IsNull())
+    {
+        if (!value["NextRunTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.NextRunTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_nextRunTime = string(value["NextRunTime"].GetString());
+        m_nextRunTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("ScheduleEnabled") && !value["ScheduleEnabled"].IsNull())
+    {
+        if (!value["ScheduleEnabled"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.ScheduleEnabled` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_scheduleEnabled = value["ScheduleEnabled"].GetInt64();
+        m_scheduleEnabledHasBeenSet = true;
+    }
+
+    if (value.HasMember("RecentInstances") && !value["RecentInstances"].IsNull())
+    {
+        if (!value["RecentInstances"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `JobV1.RecentInstances` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["RecentInstances"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            RecentInstance item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_recentInstances.push_back(item);
+        }
+        m_recentInstancesHasBeenSet = true;
+    }
+
+    if (value.HasMember("SessionClusterStatus") && !value["SessionClusterStatus"].IsNull())
+    {
+        if (!value["SessionClusterStatus"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobV1.SessionClusterStatus` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_sessionClusterStatus = value["SessionClusterStatus"].GetInt64();
+        m_sessionClusterStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1085,6 +1208,98 @@ void JobV1::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allocator
         string key = "IsAlarm";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_isAlarm, allocator);
+    }
+
+    if (m_sessionNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SessionName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_sessionName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sessionClusterSerialIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SessionClusterSerialId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_sessionClusterSerialId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_runningModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RunningMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_runningMode, allocator);
+    }
+
+    if (m_recentStatusesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RecentStatuses";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_recentStatuses.begin(); itr != m_recentStatuses.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
+        }
+    }
+
+    if (m_jobInstanceCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobInstanceCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_jobInstanceCount, allocator);
+    }
+
+    if (m_scheduleIntervalHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleInterval";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_scheduleInterval, allocator);
+    }
+
+    if (m_nextRunTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextRunTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_nextRunTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_scheduleEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_scheduleEnabled, allocator);
+    }
+
+    if (m_recentInstancesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RecentInstances";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_recentInstances.begin(); itr != m_recentInstances.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_sessionClusterStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SessionClusterStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_sessionClusterStatus, allocator);
     }
 
 }
@@ -1952,5 +2167,165 @@ void JobV1::SetIsAlarm(const bool& _isAlarm)
 bool JobV1::IsAlarmHasBeenSet() const
 {
     return m_isAlarmHasBeenSet;
+}
+
+string JobV1::GetSessionName() const
+{
+    return m_sessionName;
+}
+
+void JobV1::SetSessionName(const string& _sessionName)
+{
+    m_sessionName = _sessionName;
+    m_sessionNameHasBeenSet = true;
+}
+
+bool JobV1::SessionNameHasBeenSet() const
+{
+    return m_sessionNameHasBeenSet;
+}
+
+string JobV1::GetSessionClusterSerialId() const
+{
+    return m_sessionClusterSerialId;
+}
+
+void JobV1::SetSessionClusterSerialId(const string& _sessionClusterSerialId)
+{
+    m_sessionClusterSerialId = _sessionClusterSerialId;
+    m_sessionClusterSerialIdHasBeenSet = true;
+}
+
+bool JobV1::SessionClusterSerialIdHasBeenSet() const
+{
+    return m_sessionClusterSerialIdHasBeenSet;
+}
+
+int64_t JobV1::GetRunningMode() const
+{
+    return m_runningMode;
+}
+
+void JobV1::SetRunningMode(const int64_t& _runningMode)
+{
+    m_runningMode = _runningMode;
+    m_runningModeHasBeenSet = true;
+}
+
+bool JobV1::RunningModeHasBeenSet() const
+{
+    return m_runningModeHasBeenSet;
+}
+
+vector<int64_t> JobV1::GetRecentStatuses() const
+{
+    return m_recentStatuses;
+}
+
+void JobV1::SetRecentStatuses(const vector<int64_t>& _recentStatuses)
+{
+    m_recentStatuses = _recentStatuses;
+    m_recentStatusesHasBeenSet = true;
+}
+
+bool JobV1::RecentStatusesHasBeenSet() const
+{
+    return m_recentStatusesHasBeenSet;
+}
+
+int64_t JobV1::GetJobInstanceCount() const
+{
+    return m_jobInstanceCount;
+}
+
+void JobV1::SetJobInstanceCount(const int64_t& _jobInstanceCount)
+{
+    m_jobInstanceCount = _jobInstanceCount;
+    m_jobInstanceCountHasBeenSet = true;
+}
+
+bool JobV1::JobInstanceCountHasBeenSet() const
+{
+    return m_jobInstanceCountHasBeenSet;
+}
+
+int64_t JobV1::GetScheduleInterval() const
+{
+    return m_scheduleInterval;
+}
+
+void JobV1::SetScheduleInterval(const int64_t& _scheduleInterval)
+{
+    m_scheduleInterval = _scheduleInterval;
+    m_scheduleIntervalHasBeenSet = true;
+}
+
+bool JobV1::ScheduleIntervalHasBeenSet() const
+{
+    return m_scheduleIntervalHasBeenSet;
+}
+
+string JobV1::GetNextRunTime() const
+{
+    return m_nextRunTime;
+}
+
+void JobV1::SetNextRunTime(const string& _nextRunTime)
+{
+    m_nextRunTime = _nextRunTime;
+    m_nextRunTimeHasBeenSet = true;
+}
+
+bool JobV1::NextRunTimeHasBeenSet() const
+{
+    return m_nextRunTimeHasBeenSet;
+}
+
+int64_t JobV1::GetScheduleEnabled() const
+{
+    return m_scheduleEnabled;
+}
+
+void JobV1::SetScheduleEnabled(const int64_t& _scheduleEnabled)
+{
+    m_scheduleEnabled = _scheduleEnabled;
+    m_scheduleEnabledHasBeenSet = true;
+}
+
+bool JobV1::ScheduleEnabledHasBeenSet() const
+{
+    return m_scheduleEnabledHasBeenSet;
+}
+
+vector<RecentInstance> JobV1::GetRecentInstances() const
+{
+    return m_recentInstances;
+}
+
+void JobV1::SetRecentInstances(const vector<RecentInstance>& _recentInstances)
+{
+    m_recentInstances = _recentInstances;
+    m_recentInstancesHasBeenSet = true;
+}
+
+bool JobV1::RecentInstancesHasBeenSet() const
+{
+    return m_recentInstancesHasBeenSet;
+}
+
+int64_t JobV1::GetSessionClusterStatus() const
+{
+    return m_sessionClusterStatus;
+}
+
+void JobV1::SetSessionClusterStatus(const int64_t& _sessionClusterStatus)
+{
+    m_sessionClusterStatus = _sessionClusterStatus;
+    m_sessionClusterStatusHasBeenSet = true;
+}
+
+bool JobV1::SessionClusterStatusHasBeenSet() const
+{
+    return m_sessionClusterStatusHasBeenSet;
 }
 

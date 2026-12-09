@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GatewayIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>每页条数，范围 [1, 100]，默认 10。</p>
-                     * @return Limit <p>每页条数，范围 [1, 100]，默认 10。</p>
+                     * 获取<p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
+                     * @return Limit <p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>每页条数，范围 [1, 100]，默认 10。</p>
-                     * @param _limit <p>每页条数，范围 [1, 100]，默认 10。</p>
+                     * 设置<p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
+                     * @param _limit <p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>起始位置，从 0 开始。</p>
-                     * @return Offset <p>起始位置，从 0 开始。</p>
+                     * 获取<p>整个合并列表的起始位置，从 0 开始。</p>
+                     * @return Offset <p>整个合并列表的起始位置，从 0 开始。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>起始位置，从 0 开始。</p>
-                     * @param _offset <p>起始位置，从 0 开始。</p>
+                     * 设置<p>整个合并列表的起始位置，从 0 开始。</p>
+                     * @param _offset <p>整个合并列表的起始位置，从 0 开始。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -114,13 +114,13 @@ namespace TencentCloud
                     bool m_gatewayIdHasBeenSet;
 
                     /**
-                     * <p>每页条数，范围 [1, 100]，默认 10。</p>
+                     * <p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>起始位置，从 0 开始。</p>
+                     * <p>整个合并列表的起始位置，从 0 开始。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;

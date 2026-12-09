@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串
-                     * @return TopicId 客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串
+                     * 获取<p>客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+                     * @return TopicId <p>客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串
-                     * @param _topicId 客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串
+                     * 设置<p>客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+                     * @param _topicId <p>客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取要查询的日志的起始时间，Unix时间戳，单位ms
-                     * @return From 要查询的日志的起始时间，Unix时间戳，单位ms
+                     * 获取<p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+                     * @return From <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     int64_t GetFrom() const;
 
                     /**
-                     * 设置要查询的日志的起始时间，Unix时间戳，单位ms
-                     * @param _from 要查询的日志的起始时间，Unix时间戳，单位ms
+                     * 设置<p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+                     * @param _from <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     void SetFrom(const int64_t& _from);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool FromHasBeenSet() const;
 
                     /**
-                     * 获取要查询的日志的结束时间，Unix时间戳，单位ms
-                     * @return To 要查询的日志的结束时间，Unix时间戳，单位ms
+                     * 获取<p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+                     * @return To <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     int64_t GetTo() const;
 
                     /**
-                     * 设置要查询的日志的结束时间，Unix时间戳，单位ms
-                     * @param _to 要查询的日志的结束时间，Unix时间戳，单位ms
+                     * 设置<p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+                     * @param _to <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     void SetTo(const int64_t& _to);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ToHasBeenSet() const;
 
                     /**
-                     * 获取查询语句，语句长度最大为4096
-                     * @return Query 查询语句，语句长度最大为4096
+                     * 获取<p>查询语句，语句长度最大为4096</p>
+                     * @return Query <p>查询语句，语句长度最大为4096</p>
                      * 
                      */
                     std::string GetQuery() const;
 
                     /**
-                     * 设置查询语句，语句长度最大为4096
-                     * @param _query 查询语句，语句长度最大为4096
+                     * 设置<p>查询语句，语句长度最大为4096</p>
+                     * @param _query <p>查询语句，语句长度最大为4096</p>
                      * 
                      */
                     void SetQuery(const std::string& _query);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool QueryHasBeenSet() const;
 
                     /**
-                     * 获取单次查询返回的日志条数，最大值为100
-                     * @return Limit 单次查询返回的日志条数，最大值为100
+                     * 获取<p>单次查询返回的日志条数，最大值为100</p>
+                     * @return Limit <p>单次查询返回的日志条数，最大值为100</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置单次查询返回的日志条数，最大值为100
-                     * @param _limit 单次查询返回的日志条数，最大值为100
+                     * 设置<p>单次查询返回的日志条数，最大值为100</p>
+                     * @param _limit <p>单次查询返回的日志条数，最大值为100</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取新版本此字段失效，填空字符串，翻页使用Page
-                     * @return Context 新版本此字段失效，填空字符串，翻页使用Page
+                     * 获取<p>新版本此字段失效，填空字符串，翻页使用Page</p>
+                     * @return Context <p>新版本此字段失效，填空字符串，翻页使用Page</p>
                      * 
                      */
                     std::string GetContext() const;
 
                     /**
-                     * 设置新版本此字段失效，填空字符串，翻页使用Page
-                     * @param _context 新版本此字段失效，填空字符串，翻页使用Page
+                     * 设置<p>新版本此字段失效，填空字符串，翻页使用Page</p>
+                     * @param _context <p>新版本此字段失效，填空字符串，翻页使用Page</p>
                      * 
                      */
                     void SetContext(const std::string& _context);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool ContextHasBeenSet() const;
 
                     /**
-                     * 获取日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc
-                     * @return Sort 日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc
+                     * 获取<p>日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc</p>
+                     * @return Sort <p>日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc</p>
                      * 
                      */
                     std::string GetSort() const;
 
                     /**
-                     * 设置日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc
-                     * @param _sort 日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc
+                     * 设置<p>日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc</p>
+                     * @param _sort <p>日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc</p>
                      * 
                      */
                     void SetSort(const std::string& _sort);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool SortHasBeenSet() const;
 
                     /**
-                     * 获取第几页，从0开始。新版本接口字段
-                     * @return Page 第几页，从0开始。新版本接口字段
+                     * 获取<p>第几页，从0开始。新版本接口字段</p>
+                     * @return Page <p>第几页，从0开始。新版本接口字段</p>
                      * 
                      */
                     int64_t GetPage() const;
 
                     /**
-                     * 设置第几页，从0开始。新版本接口字段
-                     * @param _page 第几页，从0开始。新版本接口字段
+                     * 设置<p>第几页，从0开始。新版本接口字段</p>
+                     * @param _page <p>第几页，从0开始。新版本接口字段</p>
                      * 
                      */
                     void SetPage(const int64_t& _page);
@@ -213,49 +213,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串
+                     * <p>客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * 要查询的日志的起始时间，Unix时间戳，单位ms
+                     * <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
                      */
                     int64_t m_from;
                     bool m_fromHasBeenSet;
 
                     /**
-                     * 要查询的日志的结束时间，Unix时间戳，单位ms
+                     * <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
                      */
                     int64_t m_to;
                     bool m_toHasBeenSet;
 
                     /**
-                     * 查询语句，语句长度最大为4096
+                     * <p>查询语句，语句长度最大为4096</p>
                      */
                     std::string m_query;
                     bool m_queryHasBeenSet;
 
                     /**
-                     * 单次查询返回的日志条数，最大值为100
+                     * <p>单次查询返回的日志条数，最大值为100</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 新版本此字段失效，填空字符串，翻页使用Page
+                     * <p>新版本此字段失效，填空字符串，翻页使用Page</p>
                      */
                     std::string m_context;
                     bool m_contextHasBeenSet;
 
                     /**
-                     * 日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc
+                     * <p>日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc</p>
                      */
                     std::string m_sort;
                     bool m_sortHasBeenSet;
 
                     /**
-                     * 第几页，从0开始。新版本接口字段
+                     * <p>第几页，从0开始。新版本接口字段</p>
                      */
                     int64_t m_page;
                     bool m_pageHasBeenSet;

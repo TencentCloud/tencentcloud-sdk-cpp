@@ -26,7 +26,8 @@ using namespace std;
 TextToSpeechResponse::TextToSpeechResponse() :
     m_audioHasBeenSet(false),
     m_alignmentsHasBeenSet(false),
-    m_totalDurationMsHasBeenSet(false)
+    m_totalDurationMsHasBeenSet(false),
+    m_extraInfoHasBeenSet(false)
 {
 }
 
@@ -104,6 +105,16 @@ CoreInternalOutcome TextToSpeechResponse::Deserialize(const string &payload)
         m_totalDurationMsHasBeenSet = true;
     }
 
+    if (rsp.HasMember("ExtraInfo") && !rsp["ExtraInfo"].IsNull())
+    {
+        if (!rsp["ExtraInfo"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ExtraInfo` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_extraInfo = string(rsp["ExtraInfo"].GetString());
+        m_extraInfoHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -143,6 +154,14 @@ string TextToSpeechResponse::ToJsonString() const
         string key = "TotalDurationMs";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_totalDurationMs, allocator);
+    }
+
+    if (m_extraInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExtraInfo";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_extraInfo.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -185,6 +204,16 @@ uint64_t TextToSpeechResponse::GetTotalDurationMs() const
 bool TextToSpeechResponse::TotalDurationMsHasBeenSet() const
 {
     return m_totalDurationMsHasBeenSet;
+}
+
+string TextToSpeechResponse::GetExtraInfo() const
+{
+    return m_extraInfo;
+}
+
+bool TextToSpeechResponse::ExtraInfoHasBeenSet() const
+{
+    return m_extraInfoHasBeenSet;
 }
 
 

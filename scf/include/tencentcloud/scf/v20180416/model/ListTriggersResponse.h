@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取触发器总数
-                     * @return TotalCount 触发器总数
+                     * 获取<p>触发器总数</p>
+                     * @return TotalCount <p>触发器总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取触发器列表
-                     * @return Triggers 触发器列表
+                     * 获取<p>触发器列表</p>
+                     * @return Triggers <p>触发器列表</p>
                      * 
                      */
                     std::vector<TriggerInfo> GetTriggers() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 触发器总数
+                     * <p>触发器总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 触发器列表
+                     * <p>触发器列表</p>
                      */
                     std::vector<TriggerInfo> m_triggers;
                     bool m_triggersHasBeenSet;

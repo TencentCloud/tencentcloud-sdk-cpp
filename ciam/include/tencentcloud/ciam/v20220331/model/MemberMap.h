@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取健
-                     * @return Name 健
+                     * 获取<p>键</p>
+                     * @return Name <p>键</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置健
-                     * @param _name 健
+                     * 设置<p>键</p>
+                     * @param _name <p>键</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -112,7 +112,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 健
+                     * <p>键</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

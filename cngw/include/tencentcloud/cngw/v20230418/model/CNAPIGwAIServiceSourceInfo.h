@@ -110,6 +110,27 @@ namespace TencentCloud
                      */
                     bool AddressesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>地域</p>
+                     * @return Region <p>地域</p>
+                     * 
+                     */
+                    std::string GetRegion() const;
+
+                    /**
+                     * 设置<p>地域</p>
+                     * @param _region <p>地域</p>
+                     * 
+                     */
+                    void SetRegion(const std::string& _region);
+
+                    /**
+                     * 判断参数 Region 是否已赋值
+                     * @return Region 是否已赋值
+                     * 
+                     */
+                    bool RegionHasBeenSet() const;
+
                 private:
 
                     /**
@@ -129,6 +150,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_addresses;
                     bool m_addressesHasBeenSet;
+
+                    /**
+                     * <p>地域</p>
+                     */
+                    std::string m_region;
+                    bool m_regionHasBeenSet;
 
                 };
             }

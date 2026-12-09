@@ -30,7 +30,9 @@ RoleItem::RoleItem() :
     m_createdTimeHasBeenSet(false),
     m_modifiedTimeHasBeenSet(false),
     m_permTypeHasBeenSet(false),
-    m_detailedRolePermsHasBeenSet(false)
+    m_detailedRolePermsHasBeenSet(false),
+    m_topicPermHasBeenSet(false),
+    m_groupPermHasBeenSet(false)
 {
 }
 
@@ -149,6 +151,40 @@ CoreInternalOutcome RoleItem::Deserialize(const rapidjson::Value &value)
         m_detailedRolePermsHasBeenSet = true;
     }
 
+    if (value.HasMember("TopicPerm") && !value["TopicPerm"].IsNull())
+    {
+        if (!value["TopicPerm"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RoleItem.TopicPerm` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_topicPerm.Deserialize(value["TopicPerm"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_topicPermHasBeenSet = true;
+    }
+
+    if (value.HasMember("GroupPerm") && !value["GroupPerm"].IsNull())
+    {
+        if (!value["GroupPerm"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RoleItem.GroupPerm` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_groupPerm.Deserialize(value["GroupPerm"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_groupPermHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -241,6 +277,24 @@ void RoleItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_topicPermHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TopicPerm";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_topicPerm.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_groupPermHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GroupPerm";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_groupPerm.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -404,5 +458,37 @@ void RoleItem::SetDetailedRolePerms(const vector<DetailedRolePerm>& _detailedRol
 bool RoleItem::DetailedRolePermsHasBeenSet() const
 {
     return m_detailedRolePermsHasBeenSet;
+}
+
+ResourcePermVo RoleItem::GetTopicPerm() const
+{
+    return m_topicPerm;
+}
+
+void RoleItem::SetTopicPerm(const ResourcePermVo& _topicPerm)
+{
+    m_topicPerm = _topicPerm;
+    m_topicPermHasBeenSet = true;
+}
+
+bool RoleItem::TopicPermHasBeenSet() const
+{
+    return m_topicPermHasBeenSet;
+}
+
+ResourcePermVo RoleItem::GetGroupPerm() const
+{
+    return m_groupPerm;
+}
+
+void RoleItem::SetGroupPerm(const ResourcePermVo& _groupPerm)
+{
+    m_groupPerm = _groupPerm;
+    m_groupPermHasBeenSet = true;
+}
+
+bool RoleItem::GroupPermHasBeenSet() const
+{
+    return m_groupPermHasBeenSet;
 }
 

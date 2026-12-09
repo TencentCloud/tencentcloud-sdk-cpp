@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/oceanus/v20190422/model/RuntimeVar.h>
 
 
 namespace TencentCloud
@@ -47,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业Id
-                     * @return JobId 作业Id
+                     * 获取<p>作业Id</p>
+                     * @return JobId <p>作业Id</p>
                      * 
                      */
                     std::string GetJobId() const;
 
                     /**
-                     * 设置作业Id
-                     * @param _jobId 作业Id
+                     * 设置<p>作业Id</p>
+                     * @param _jobId <p>作业Id</p>
                      * 
                      */
                     void SetJobId(const std::string& _jobId);
@@ -68,15 +69,15 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取运行类型，1：启动，2：恢复
-                     * @return RunType 运行类型，1：启动，2：恢复
+                     * 获取<p>运行类型，1：启动，2：恢复</p>
+                     * @return RunType <p>运行类型，1：启动，2：恢复</p>
                      * 
                      */
                     int64_t GetRunType() const;
 
                     /**
-                     * 设置运行类型，1：启动，2：恢复
-                     * @param _runType 运行类型，1：启动，2：恢复
+                     * 设置<p>运行类型，1：启动，2：恢复</p>
+                     * @param _runType <p>运行类型，1：启动，2：恢复</p>
                      * 
                      */
                     void SetRunType(const int64_t& _runType);
@@ -89,19 +90,15 @@ namespace TencentCloud
                     bool RunTypeHasBeenSet() const;
 
                     /**
-                     * 获取兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
-                     * @return StartMode 兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
+                     * 获取<p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
+                     * @return StartMode <p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
                      * 
                      */
                     std::string GetStartMode() const;
 
                     /**
-                     * 设置兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
-                     * @param _startMode 兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
+                     * 设置<p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
+                     * @param _startMode <p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
                      * 
                      */
                     void SetStartMode(const std::string& _startMode);
@@ -114,19 +111,15 @@ namespace TencentCloud
                     bool StartModeHasBeenSet() const;
 
                     /**
-                     * 获取当前作业的某个版本
-（不传默认为非草稿的作业版本）
-                     * @return JobConfigVersion 当前作业的某个版本
-（不传默认为非草稿的作业版本）
+                     * 获取<p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
+                     * @return JobConfigVersion <p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
                      * 
                      */
                     uint64_t GetJobConfigVersion() const;
 
                     /**
-                     * 设置当前作业的某个版本
-（不传默认为非草稿的作业版本）
-                     * @param _jobConfigVersion 当前作业的某个版本
-（不传默认为非草稿的作业版本）
+                     * 设置<p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
+                     * @param _jobConfigVersion <p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
                      * 
                      */
                     void SetJobConfigVersion(const uint64_t& _jobConfigVersion);
@@ -139,15 +132,15 @@ namespace TencentCloud
                     bool JobConfigVersionHasBeenSet() const;
 
                     /**
-                     * 获取Savepoint路径
-                     * @return SavepointPath Savepoint路径
+                     * 获取<p>Savepoint路径</p>
+                     * @return SavepointPath <p>Savepoint路径</p>
                      * 
                      */
                     std::string GetSavepointPath() const;
 
                     /**
-                     * 设置Savepoint路径
-                     * @param _savepointPath Savepoint路径
+                     * 设置<p>Savepoint路径</p>
+                     * @param _savepointPath <p>Savepoint路径</p>
                      * 
                      */
                     void SetSavepointPath(const std::string& _savepointPath);
@@ -160,15 +153,15 @@ namespace TencentCloud
                     bool SavepointPathHasBeenSet() const;
 
                     /**
-                     * 获取Savepoint的Id
-                     * @return SavepointId Savepoint的Id
+                     * 获取<p>Savepoint的Id</p>
+                     * @return SavepointId <p>Savepoint的Id</p>
                      * 
                      */
                     std::string GetSavepointId() const;
 
                     /**
-                     * 设置Savepoint的Id
-                     * @param _savepointId Savepoint的Id
+                     * 设置<p>Savepoint的Id</p>
+                     * @param _savepointId <p>Savepoint的Id</p>
                      * 
                      */
                     void SetSavepointId(const std::string& _savepointId);
@@ -181,15 +174,15 @@ namespace TencentCloud
                     bool SavepointIdHasBeenSet() const;
 
                     /**
-                     * 获取使用历史版本系统依赖
-                     * @return UseOldSystemConnector 使用历史版本系统依赖
+                     * 获取<p>使用历史版本系统依赖</p>
+                     * @return UseOldSystemConnector <p>使用历史版本系统依赖</p>
                      * 
                      */
                     bool GetUseOldSystemConnector() const;
 
                     /**
-                     * 设置使用历史版本系统依赖
-                     * @param _useOldSystemConnector 使用历史版本系统依赖
+                     * 设置<p>使用历史版本系统依赖</p>
+                     * @param _useOldSystemConnector <p>使用历史版本系统依赖</p>
                      * 
                      */
                     void SetUseOldSystemConnector(const bool& _useOldSystemConnector);
@@ -202,15 +195,15 @@ namespace TencentCloud
                     bool UseOldSystemConnectorHasBeenSet() const;
 
                     /**
-                     * 获取自定义时间戳
-                     * @return CustomTimestamp 自定义时间戳
+                     * 获取<p>自定义时间戳</p>
+                     * @return CustomTimestamp <p>自定义时间戳</p>
                      * 
                      */
                     int64_t GetCustomTimestamp() const;
 
                     /**
-                     * 设置自定义时间戳
-                     * @param _customTimestamp 自定义时间戳
+                     * 设置<p>自定义时间戳</p>
+                     * @param _customTimestamp <p>自定义时间戳</p>
                      * 
                      */
                     void SetCustomTimestamp(const int64_t& _customTimestamp);
@@ -223,15 +216,15 @@ namespace TencentCloud
                     bool CustomTimestampHasBeenSet() const;
 
                     /**
-                     * 获取timestamp; latest-offset;  earliest-offset; 任选一种
-                     * @return KafkaScanMode timestamp; latest-offset;  earliest-offset; 任选一种
+                     * 获取<p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
+                     * @return KafkaScanMode <p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
                      * 
                      */
                     std::string GetKafkaScanMode() const;
 
                     /**
-                     * 设置timestamp; latest-offset;  earliest-offset; 任选一种
-                     * @param _kafkaScanMode timestamp; latest-offset;  earliest-offset; 任选一种
+                     * 设置<p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
+                     * @param _kafkaScanMode <p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
                      * 
                      */
                     void SetKafkaScanMode(const std::string& _kafkaScanMode);
@@ -243,63 +236,88 @@ namespace TencentCloud
                      */
                     bool KafkaScanModeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>变量</p>
+                     * @return RuntimeVars <p>变量</p>
+                     * 
+                     */
+                    std::vector<RuntimeVar> GetRuntimeVars() const;
+
+                    /**
+                     * 设置<p>变量</p>
+                     * @param _runtimeVars <p>变量</p>
+                     * 
+                     */
+                    void SetRuntimeVars(const std::vector<RuntimeVar>& _runtimeVars);
+
+                    /**
+                     * 判断参数 RuntimeVars 是否已赋值
+                     * @return RuntimeVars 是否已赋值
+                     * 
+                     */
+                    bool RuntimeVarsHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 作业Id
+                     * <p>作业Id</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * 运行类型，1：启动，2：恢复
+                     * <p>运行类型，1：启动，2：恢复</p>
                      */
                     int64_t m_runType;
                     bool m_runTypeHasBeenSet;
 
                     /**
-                     * 兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
+                     * <p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
                      */
                     std::string m_startMode;
                     bool m_startModeHasBeenSet;
 
                     /**
-                     * 当前作业的某个版本
-（不传默认为非草稿的作业版本）
+                     * <p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
                      */
                     uint64_t m_jobConfigVersion;
                     bool m_jobConfigVersionHasBeenSet;
 
                     /**
-                     * Savepoint路径
+                     * <p>Savepoint路径</p>
                      */
                     std::string m_savepointPath;
                     bool m_savepointPathHasBeenSet;
 
                     /**
-                     * Savepoint的Id
+                     * <p>Savepoint的Id</p>
                      */
                     std::string m_savepointId;
                     bool m_savepointIdHasBeenSet;
 
                     /**
-                     * 使用历史版本系统依赖
+                     * <p>使用历史版本系统依赖</p>
                      */
                     bool m_useOldSystemConnector;
                     bool m_useOldSystemConnectorHasBeenSet;
 
                     /**
-                     * 自定义时间戳
+                     * <p>自定义时间戳</p>
                      */
                     int64_t m_customTimestamp;
                     bool m_customTimestampHasBeenSet;
 
                     /**
-                     * timestamp; latest-offset;  earliest-offset; 任选一种
+                     * <p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
                      */
                     std::string m_kafkaScanMode;
                     bool m_kafkaScanModeHasBeenSet;
+
+                    /**
+                     * <p>变量</p>
+                     */
+                    std::vector<RuntimeVar> m_runtimeVars;
+                    bool m_runtimeVarsHasBeenSet;
 
                 };
             }

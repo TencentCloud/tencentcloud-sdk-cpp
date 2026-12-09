@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业ID
-                     * @return JobId 作业ID
+                     * 获取<p>作业ID</p>
+                     * @return JobId <p>作业ID</p>
                      * 
                      */
                     std::string GetJobId() const;
 
                     /**
-                     * 设置作业ID
-                     * @param _jobId 作业ID
+                     * 设置<p>作业ID</p>
+                     * @param _jobId <p>作业ID</p>
                      * 
                      */
                     void SetJobId(const std::string& _jobId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取工作空间ID
-                     * @return WorkSpaceId 工作空间ID
+                     * 获取<p>工作空间ID</p>
+                     * @return WorkSpaceId <p>工作空间ID</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间ID
-                     * @param _workSpaceId 工作空间ID
+                     * 设置<p>工作空间ID</p>
+                     * @param _workSpaceId <p>工作空间ID</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WorkSpaceIdHasBeenSet() const;
 
                     /**
-                     * 获取作业运行信息 key
-                     * @return IncludeInfo 作业运行信息 key
+                     * 获取<p>作业运行信息 key</p>
+                     * @return IncludeInfo <p>作业运行信息 key</p>
                      * 
                      */
                     std::vector<std::string> GetIncludeInfo() const;
 
                     /**
-                     * 设置作业运行信息 key
-                     * @param _includeInfo 作业运行信息 key
+                     * 设置<p>作业运行信息 key</p>
+                     * @param _includeInfo <p>作业运行信息 key</p>
                      * 
                      */
                     void SetIncludeInfo(const std::vector<std::string>& _includeInfo);
@@ -105,25 +105,52 @@ namespace TencentCloud
                      */
                     bool IncludeInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return JobInstanceSerialId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetJobInstanceSerialId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _jobInstanceSerialId <p>实例id</p>
+                     * 
+                     */
+                    void SetJobInstanceSerialId(const std::string& _jobInstanceSerialId);
+
+                    /**
+                     * 判断参数 JobInstanceSerialId 是否已赋值
+                     * @return JobInstanceSerialId 是否已赋值
+                     * 
+                     */
+                    bool JobInstanceSerialIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 作业ID
+                     * <p>作业ID</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * 工作空间ID
+                     * <p>工作空间ID</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;
 
                     /**
-                     * 作业运行信息 key
+                     * <p>作业运行信息 key</p>
                      */
                     std::vector<std::string> m_includeInfo;
                     bool m_includeInfoHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_jobInstanceSerialId;
+                    bool m_jobInstanceSerialIdHasBeenSet;
 
                 };
             }

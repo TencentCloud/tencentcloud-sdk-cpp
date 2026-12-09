@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool ModeHasBeenSet() const;
 
                     /**
-                     * 获取<p>版本号：2024-11-05 2025-03-26</p>
-                     * @return McpVersion <p>版本号：2024-11-05 2025-03-26</p>
+                     * 获取<p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
+                     * @return McpVersion <p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
                      * 
                      */
                     std::string GetMcpVersion() const;
 
                     /**
-                     * 设置<p>版本号：2024-11-05 2025-03-26</p>
-                     * @param _mcpVersion <p>版本号：2024-11-05 2025-03-26</p>
+                     * 设置<p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
+                     * @param _mcpVersion <p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
                      * 
                      */
                     void SetMcpVersion(const std::string& _mcpVersion);
@@ -448,15 +448,15 @@ namespace TencentCloud
                     bool HttpHostTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>请求的超时时间</p>
-                     * @return Timeout <p>请求的超时时间</p>
+                     * 获取<p>请求的超时时间</p><p>单位：秒</p>
+                     * @return Timeout <p>请求的超时时间</p><p>单位：秒</p>
                      * 
                      */
                     uint64_t GetTimeout() const;
 
                     /**
-                     * 设置<p>请求的超时时间</p>
-                     * @param _timeout <p>请求的超时时间</p>
+                     * 设置<p>请求的超时时间</p><p>单位：秒</p>
+                     * @param _timeout <p>请求的超时时间</p><p>单位：秒</p>
                      * 
                      */
                     void SetTimeout(const uint64_t& _timeout);
@@ -645,7 +645,7 @@ namespace TencentCloud
                     bool m_modeHasBeenSet;
 
                     /**
-                     * <p>版本号：2024-11-05 2025-03-26</p>
+                     * <p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
                      */
                     std::string m_mcpVersion;
                     bool m_mcpVersionHasBeenSet;
@@ -753,7 +753,7 @@ namespace TencentCloud
                     bool m_httpHostTypeHasBeenSet;
 
                     /**
-                     * <p>请求的超时时间</p>
+                     * <p>请求的超时时间</p><p>单位：秒</p>
                      */
                     uint64_t m_timeout;
                     bool m_timeoutHasBeenSet;

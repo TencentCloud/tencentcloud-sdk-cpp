@@ -193,6 +193,69 @@ namespace TencentCloud
                      */
                     bool HealthCheckMethodHasBeenSet() const;
 
+                    /**
+                     * 获取<p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+                     * @return HealthyHttpStatusRanges <p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+                     * 
+                     */
+                    std::vector<std::string> GetHealthyHttpStatusRanges() const;
+
+                    /**
+                     * 设置<p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+                     * @param _healthyHttpStatusRanges <p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+                     * 
+                     */
+                    void SetHealthyHttpStatusRanges(const std::vector<std::string>& _healthyHttpStatusRanges);
+
+                    /**
+                     * 判断参数 HealthyHttpStatusRanges 是否已赋值
+                     * @return HealthyHttpStatusRanges 是否已赋值
+                     * 
+                     */
+                    bool HealthyHttpStatusRangesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+                     * @return HealthyHttpStatuses <p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+                     * 
+                     */
+                    std::vector<int64_t> GetHealthyHttpStatuses() const;
+
+                    /**
+                     * 设置<p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+                     * @param _healthyHttpStatuses <p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+                     * 
+                     */
+                    void SetHealthyHttpStatuses(const std::vector<int64_t>& _healthyHttpStatuses);
+
+                    /**
+                     * 判断参数 HealthyHttpStatuses 是否已赋值
+                     * @return HealthyHttpStatuses 是否已赋值
+                     * 
+                     */
+                    bool HealthyHttpStatusesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+                     * @return HealthyStatusMode <p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+                     * 
+                     */
+                    std::string GetHealthyStatusMode() const;
+
+                    /**
+                     * 设置<p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+                     * @param _healthyStatusMode <p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+                     * 
+                     */
+                    void SetHealthyStatusMode(const std::string& _healthyStatusMode);
+
+                    /**
+                     * 判断参数 HealthyStatusMode 是否已赋值
+                     * @return HealthyStatusMode 是否已赋值
+                     * 
+                     */
+                    bool HealthyStatusModeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -236,6 +299,24 @@ namespace TencentCloud
                      */
                     std::string m_healthCheckMethod;
                     bool m_healthCheckMethodHasBeenSet;
+
+                    /**
+                     * <p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+                     */
+                    std::vector<std::string> m_healthyHttpStatusRanges;
+                    bool m_healthyHttpStatusRangesHasBeenSet;
+
+                    /**
+                     * <p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+                     */
+                    std::vector<int64_t> m_healthyHttpStatuses;
+                    bool m_healthyHttpStatusesHasBeenSet;
+
+                    /**
+                     * <p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+                     */
+                    std::string m_healthyStatusMode;
+                    bool m_healthyStatusModeHasBeenSet;
 
                 };
             }

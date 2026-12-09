@@ -24,7 +24,8 @@ using namespace std;
 
 DescribeConflictQARequest::DescribeConflictQARequest() :
     m_conflictGroupIdHasBeenSet(false),
-    m_kbIdHasBeenSet(false)
+    m_kbIdHasBeenSet(false),
+    m_spaceIdHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string DescribeConflictQARequest::ToJsonString() const
         string key = "KbId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_kbId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +98,22 @@ void DescribeConflictQARequest::SetKbId(const string& _kbId)
 bool DescribeConflictQARequest::KbIdHasBeenSet() const
 {
     return m_kbIdHasBeenSet;
+}
+
+string DescribeConflictQARequest::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void DescribeConflictQARequest::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool DescribeConflictQARequest::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
 }
 
 

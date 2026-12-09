@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool HttpProtocolVersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>model ID</p>
-                     * @return ModelID <p>model ID</p>
+                     * 获取<p>模型提供方给出的模型标识</p>
+                     * @return ModelID <p>模型提供方给出的模型标识</p>
                      * 
                      */
                     std::string GetModelID() const;
 
                     /**
-                     * 设置<p>model ID</p>
-                     * @param _modelID <p>model ID</p>
+                     * 设置<p>模型提供方给出的模型标识</p>
+                     * @param _modelID <p>模型提供方给出的模型标识</p>
                      * 
                      */
                     void SetModelID(const std::string& _modelID);
@@ -331,7 +331,7 @@ namespace TencentCloud
                     bool m_httpProtocolVersionHasBeenSet;
 
                     /**
-                     * <p>model ID</p>
+                     * <p>模型提供方给出的模型标识</p>
                      */
                     std::string m_modelID;
                     bool m_modelIDHasBeenSet;

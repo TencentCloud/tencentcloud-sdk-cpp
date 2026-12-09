@@ -890,6 +890,56 @@ HaiClient::GetServicePodLogsOutcomeCallable HaiClient::GetServicePodLogsCallable
     return prom->get_future();
 }
 
+HaiClient::InquirePriceDeleteServiceOutcome HaiClient::InquirePriceDeleteService(const InquirePriceDeleteServiceRequest &request)
+{
+    auto outcome = MakeRequest(request, "InquirePriceDeleteService");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        InquirePriceDeleteServiceResponse rsp = InquirePriceDeleteServiceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return InquirePriceDeleteServiceOutcome(rsp);
+        else
+            return InquirePriceDeleteServiceOutcome(o.GetError());
+    }
+    else
+    {
+        return InquirePriceDeleteServiceOutcome(outcome.GetError());
+    }
+}
+
+void HaiClient::InquirePriceDeleteServiceAsync(const InquirePriceDeleteServiceRequest& request, const InquirePriceDeleteServiceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const InquirePriceDeleteServiceRequest&;
+    using Resp = InquirePriceDeleteServiceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "InquirePriceDeleteService", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+HaiClient::InquirePriceDeleteServiceOutcomeCallable HaiClient::InquirePriceDeleteServiceCallable(const InquirePriceDeleteServiceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<InquirePriceDeleteServiceOutcome>>();
+    InquirePriceDeleteServiceAsync(
+    request,
+    [prom](
+        const HaiClient*,
+        const InquirePriceDeleteServiceRequest&,
+        InquirePriceDeleteServiceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 HaiClient::InquirePriceRunInstancesOutcome HaiClient::InquirePriceRunInstances(const InquirePriceRunInstancesRequest &request)
 {
     auto outcome = MakeRequest(request, "InquirePriceRunInstances");

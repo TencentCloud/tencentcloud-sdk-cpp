@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool GroupHasBeenSet() const;
 
                     /**
-                     * 获取<p>路由规则</p>
-                     * @return Rules <p>路由规则</p>
+                     * 获取<p>路由规则</p><p>覆盖式写入</p>
+                     * @return Rules <p>路由规则</p><p>覆盖式写入</p>
                      * 
                      */
                     std::vector<RouteRule> GetRules() const;
 
                     /**
-                     * 设置<p>路由规则</p>
-                     * @param _rules <p>路由规则</p>
+                     * 设置<p>路由规则</p><p>覆盖式写入</p>
+                     * @param _rules <p>路由规则</p><p>覆盖式写入</p>
                      * 
                      */
                     void SetRules(const std::vector<RouteRule>& _rules);
@@ -148,7 +148,7 @@ namespace TencentCloud
                     bool m_groupHasBeenSet;
 
                     /**
-                     * <p>路由规则</p>
+                     * <p>路由规则</p><p>覆盖式写入</p>
                      */
                     std::vector<RouteRule> m_rules;
                     bool m_rulesHasBeenSet;

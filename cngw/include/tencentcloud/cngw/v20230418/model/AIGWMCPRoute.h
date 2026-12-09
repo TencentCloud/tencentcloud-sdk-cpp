@@ -299,6 +299,27 @@ namespace TencentCloud
                      */
                     bool PreserveHostHasBeenSet() const;
 
+                    /**
+                     * 获取<p>路由描述</p>
+                     * @return Description <p>路由描述</p>
+                     * 
+                     */
+                    std::string GetDescription() const;
+
+                    /**
+                     * 设置<p>路由描述</p>
+                     * @param _description <p>路由描述</p>
+                     * 
+                     */
+                    void SetDescription(const std::string& _description);
+
+                    /**
+                     * 判断参数 Description 是否已赋值
+                     * @return Description 是否已赋值
+                     * 
+                     */
+                    bool DescriptionHasBeenSet() const;
+
                 private:
 
                     /**
@@ -372,6 +393,12 @@ namespace TencentCloud
                      */
                     bool m_preserveHost;
                     bool m_preserveHostHasBeenSet;
+
+                    /**
+                     * <p>路由描述</p>
+                     */
+                    std::string m_description;
+                    bool m_descriptionHasBeenSet;
 
                 };
             }

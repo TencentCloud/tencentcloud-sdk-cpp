@@ -23,11 +23,11 @@ using namespace TencentCloud::Tcb::V20180608::Model;
 using namespace std;
 
 DescribeCreditsUsageDetailRequest::DescribeCreditsUsageDetailRequest() :
-    m_modulesHasBeenSet(false),
     m_startDateHasBeenSet(false),
     m_endDateHasBeenSet(false),
     m_needUsageDetailsHasBeenSet(false),
-    m_envIdHasBeenSet(false)
+    m_envIdHasBeenSet(false),
+    m_modulesHasBeenSet(false)
 {
 }
 
@@ -37,19 +37,6 @@ string DescribeCreditsUsageDetailRequest::ToJsonString() const
     d.SetObject();
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
-
-    if (m_modulesHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Modules";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
-
-        for (auto itr = m_modules.begin(); itr != m_modules.end(); ++itr)
-        {
-            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
-        }
-    }
 
     if (m_startDateHasBeenSet)
     {
@@ -83,6 +70,19 @@ string DescribeCreditsUsageDetailRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_envId.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_modulesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Modules";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_modules.begin(); itr != m_modules.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
 
     rapidjson::StringBuffer buffer;
     rapidjson::Writer<rapidjson::StringBuffer> writer(buffer);
@@ -90,22 +90,6 @@ string DescribeCreditsUsageDetailRequest::ToJsonString() const
     return buffer.GetString();
 }
 
-
-vector<string> DescribeCreditsUsageDetailRequest::GetModules() const
-{
-    return m_modules;
-}
-
-void DescribeCreditsUsageDetailRequest::SetModules(const vector<string>& _modules)
-{
-    m_modules = _modules;
-    m_modulesHasBeenSet = true;
-}
-
-bool DescribeCreditsUsageDetailRequest::ModulesHasBeenSet() const
-{
-    return m_modulesHasBeenSet;
-}
 
 string DescribeCreditsUsageDetailRequest::GetStartDate() const
 {
@@ -169,6 +153,22 @@ void DescribeCreditsUsageDetailRequest::SetEnvId(const string& _envId)
 bool DescribeCreditsUsageDetailRequest::EnvIdHasBeenSet() const
 {
     return m_envIdHasBeenSet;
+}
+
+vector<string> DescribeCreditsUsageDetailRequest::GetModules() const
+{
+    return m_modules;
+}
+
+void DescribeCreditsUsageDetailRequest::SetModules(const vector<string>& _modules)
+{
+    m_modules = _modules;
+    m_modulesHasBeenSet = true;
+}
+
+bool DescribeCreditsUsageDetailRequest::ModulesHasBeenSet() const
+{
+    return m_modulesHasBeenSet;
 }
 
 

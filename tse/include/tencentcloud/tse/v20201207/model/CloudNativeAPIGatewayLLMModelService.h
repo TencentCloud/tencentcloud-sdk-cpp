@@ -581,15 +581,15 @@ namespace TencentCloud
                     bool ModelRewriteRulesHasBeenSet() const;
 
                     /**
-                     * 获取<p>服务来源ID</p>
-                     * @return SourceId <p>服务来源ID</p>
+                     * 获取<p>服务来源</p>
+                     * @return SourceId <p>服务来源</p>
                      * 
                      */
                     std::string GetSourceId() const;
 
                     /**
-                     * 设置<p>服务来源ID</p>
-                     * @param _sourceId <p>服务来源ID</p>
+                     * 设置<p>服务来源</p>
+                     * @param _sourceId <p>服务来源</p>
                      * 
                      */
                     void SetSourceId(const std::string& _sourceId);
@@ -644,15 +644,15 @@ namespace TencentCloud
                     bool ServiceNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>协议</p>
-                     * @return Protocol <p>协议</p>
+                     * 获取<p>命名空间</p>
+                     * @return Protocol <p>命名空间</p>
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置<p>协议</p>
-                     * @param _protocol <p>协议</p>
+                     * 设置<p>命名空间</p>
+                     * @param _protocol <p>命名空间</p>
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -686,15 +686,15 @@ namespace TencentCloud
                     bool ExtParamsHasBeenSet() const;
 
                     /**
-                     * 获取<p>自定义供应商名称</p>
-                     * @return CustomProviderName <p>自定义供应商名称</p>
+                     * 获取<p>模型自定义供应商名称</p>
+                     * @return CustomProviderName <p>模型自定义供应商名称</p>
                      * 
                      */
                     std::string GetCustomProviderName() const;
 
                     /**
-                     * 设置<p>自定义供应商名称</p>
-                     * @param _customProviderName <p>自定义供应商名称</p>
+                     * 设置<p>模型自定义供应商名称</p>
+                     * @param _customProviderName <p>模型自定义供应商名称</p>
                      * 
                      */
                     void SetCustomProviderName(const std::string& _customProviderName);
@@ -728,15 +728,15 @@ namespace TencentCloud
                     bool KeyRotationEnabledHasBeenSet() const;
 
                     /**
-                     * 获取<p>密钥轮转周期</p><p>单位：天数</p>
-                     * @return KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
+                     * 获取<p>密钥轮转周期</p><p>单位：天</p>
+                     * @return KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天</p>
                      * 
                      */
                     uint64_t GetKeyRotationPeriodDays() const;
 
                     /**
-                     * 设置<p>密钥轮转周期</p><p>单位：天数</p>
-                     * @param _keyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
+                     * 设置<p>密钥轮转周期</p><p>单位：天</p>
+                     * @param _keyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天</p>
                      * 
                      */
                     void SetKeyRotationPeriodDays(const uint64_t& _keyRotationPeriodDays);
@@ -770,15 +770,15 @@ namespace TencentCloud
                     bool ExternalInstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>负载均衡配置</p>
-                     * @return LoadBalanceConfig <p>负载均衡配置</p>
+                     * 获取<p>负载均衡配置。</p>
+                     * @return LoadBalanceConfig <p>负载均衡配置。</p>
                      * 
                      */
                     AIGWLoadBalanceConfig GetLoadBalanceConfig() const;
 
                     /**
-                     * 设置<p>负载均衡配置</p>
-                     * @param _loadBalanceConfig <p>负载均衡配置</p>
+                     * 设置<p>负载均衡配置。</p>
+                     * @param _loadBalanceConfig <p>负载均衡配置。</p>
                      * 
                      */
                     void SetLoadBalanceConfig(const AIGWLoadBalanceConfig& _loadBalanceConfig);
@@ -791,36 +791,15 @@ namespace TencentCloud
                     bool LoadBalanceConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-                     * @return PublishStatus <p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-                     * 
-                     */
-                    std::string GetPublishStatus() const;
-
-                    /**
-                     * 设置<p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-                     * @param _publishStatus <p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-                     * 
-                     */
-                    void SetPublishStatus(const std::string& _publishStatus);
-
-                    /**
-                     * 判断参数 PublishStatus 是否已赋值
-                     * @return PublishStatus 是否已赋值
-                     * 
-                     */
-                    bool PublishStatusHasBeenSet() const;
-
-                    /**
-                     * 获取<p>模型服务是否可以发布</p>
-                     * @return CanPublish <p>模型服务是否可以发布</p>
+                     * 获取<p>是否可以发布到广场</p>
+                     * @return CanPublish <p>是否可以发布到广场</p>
                      * 
                      */
                     bool GetCanPublish() const;
 
                     /**
-                     * 设置<p>模型服务是否可以发布</p>
-                     * @param _canPublish <p>模型服务是否可以发布</p>
+                     * 设置<p>是否可以发布到广场</p>
+                     * @param _canPublish <p>是否可以发布到广场</p>
                      * 
                      */
                     void SetCanPublish(const bool& _canPublish);
@@ -833,15 +812,36 @@ namespace TencentCloud
                     bool CanPublishHasBeenSet() const;
 
                     /**
-                     * 获取<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
-                     * @return SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
+                     * 获取<p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+                     * @return PublishStatus <p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+                     * 
+                     */
+                    std::string GetPublishStatus() const;
+
+                    /**
+                     * 设置<p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+                     * @param _publishStatus <p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+                     * 
+                     */
+                    void SetPublishStatus(const std::string& _publishStatus);
+
+                    /**
+                     * 判断参数 PublishStatus 是否已赋值
+                     * @return PublishStatus 是否已赋值
+                     * 
+                     */
+                    bool PublishStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
+                     * @return SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
                      * 
                      */
                     std::string GetSyncStatus() const;
 
                     /**
-                     * 设置<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
-                     * @param _syncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
+                     * 设置<p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
+                     * @param _syncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
                      * 
                      */
                     void SetSyncStatus(const std::string& _syncStatus);
@@ -854,15 +854,15 @@ namespace TencentCloud
                     bool SyncStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
-                     * @return SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
+                     * 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
+                     * @return SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
                      * 
                      */
                     std::string GetSourceType() const;
 
                     /**
-                     * 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
-                     * @param _sourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
+                     * 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
+                     * @param _sourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
                      * 
                      */
                     void SetSourceType(const std::string& _sourceType);
@@ -896,15 +896,15 @@ namespace TencentCloud
                     bool SyncedVersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
-                     * @return Status <p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
+                     * 获取<p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
+                     * @return Status <p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
-                     * @param _status <p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
+                     * 设置<p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
+                     * @param _status <p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -917,15 +917,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否开启健康检查</p>
-                     * @return EnableHealthCheck <p>是否开启健康检查</p>
+                     * 获取<p>是否启用健康检查</p>
+                     * @return EnableHealthCheck <p>是否启用健康检查</p>
                      * 
                      */
                     bool GetEnableHealthCheck() const;
 
                     /**
-                     * 设置<p>是否开启健康检查</p>
-                     * @param _enableHealthCheck <p>是否开启健康检查</p>
+                     * 设置<p>是否启用健康检查</p>
+                     * @param _enableHealthCheck <p>是否启用健康检查</p>
                      * 
                      */
                     void SetEnableHealthCheck(const bool& _enableHealthCheck);
@@ -999,6 +999,27 @@ namespace TencentCloud
                      * 
                      */
                     bool SmartBalanceHasBeenSet() const;
+
+                    /**
+                     * 获取<p>模型自定义供应商 ID</p>
+                     * @return CustomProviderId <p>模型自定义供应商 ID</p>
+                     * 
+                     */
+                    std::string GetCustomProviderId() const;
+
+                    /**
+                     * 设置<p>模型自定义供应商 ID</p>
+                     * @param _customProviderId <p>模型自定义供应商 ID</p>
+                     * 
+                     */
+                    void SetCustomProviderId(const std::string& _customProviderId);
+
+                    /**
+                     * 判断参数 CustomProviderId 是否已赋值
+                     * @return CustomProviderId 是否已赋值
+                     * 
+                     */
+                    bool CustomProviderIdHasBeenSet() const;
 
                 private:
 
@@ -1153,7 +1174,7 @@ namespace TencentCloud
                     bool m_modelRewriteRulesHasBeenSet;
 
                     /**
-                     * <p>服务来源ID</p>
+                     * <p>服务来源</p>
                      */
                     std::string m_sourceId;
                     bool m_sourceIdHasBeenSet;
@@ -1171,7 +1192,7 @@ namespace TencentCloud
                     bool m_serviceNameHasBeenSet;
 
                     /**
-                     * <p>协议</p>
+                     * <p>命名空间</p>
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;
@@ -1183,7 +1204,7 @@ namespace TencentCloud
                     bool m_extParamsHasBeenSet;
 
                     /**
-                     * <p>自定义供应商名称</p>
+                     * <p>模型自定义供应商名称</p>
                      */
                     std::string m_customProviderName;
                     bool m_customProviderNameHasBeenSet;
@@ -1195,7 +1216,7 @@ namespace TencentCloud
                     bool m_keyRotationEnabledHasBeenSet;
 
                     /**
-                     * <p>密钥轮转周期</p><p>单位：天数</p>
+                     * <p>密钥轮转周期</p><p>单位：天</p>
                      */
                     uint64_t m_keyRotationPeriodDays;
                     bool m_keyRotationPeriodDaysHasBeenSet;
@@ -1207,31 +1228,31 @@ namespace TencentCloud
                     bool m_externalInstanceIdHasBeenSet;
 
                     /**
-                     * <p>负载均衡配置</p>
+                     * <p>负载均衡配置。</p>
                      */
                     AIGWLoadBalanceConfig m_loadBalanceConfig;
                     bool m_loadBalanceConfigHasBeenSet;
 
                     /**
-                     * <p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-                     */
-                    std::string m_publishStatus;
-                    bool m_publishStatusHasBeenSet;
-
-                    /**
-                     * <p>模型服务是否可以发布</p>
+                     * <p>是否可以发布到广场</p>
                      */
                     bool m_canPublish;
                     bool m_canPublishHasBeenSet;
 
                     /**
-                     * <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
+                     * <p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+                     */
+                    std::string m_publishStatus;
+                    bool m_publishStatusHasBeenSet;
+
+                    /**
+                     * <p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
                      */
                     std::string m_syncStatus;
                     bool m_syncStatusHasBeenSet;
 
                     /**
-                     * <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
+                     * <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
                      */
                     std::string m_sourceType;
                     bool m_sourceTypeHasBeenSet;
@@ -1243,13 +1264,13 @@ namespace TencentCloud
                     bool m_syncedVersionHasBeenSet;
 
                     /**
-                     * <p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
+                     * <p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>是否开启健康检查</p>
+                     * <p>是否启用健康检查</p>
                      */
                     bool m_enableHealthCheck;
                     bool m_enableHealthCheckHasBeenSet;
@@ -1271,6 +1292,12 @@ namespace TencentCloud
                      */
                     AIGWSmartBalanceConfig m_smartBalance;
                     bool m_smartBalanceHasBeenSet;
+
+                    /**
+                     * <p>模型自定义供应商 ID</p>
+                     */
+                    std::string m_customProviderId;
+                    bool m_customProviderIdHasBeenSet;
 
                 };
             }

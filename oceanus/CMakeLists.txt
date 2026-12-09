@@ -86,6 +86,7 @@ set(oceanus_public_header_model
   include/tencentcloud/oceanus/v20190422/model/SlotSharingGroupSpec.h
   include/tencentcloud/oceanus/v20190422/model/Tag.h
   include/tencentcloud/oceanus/v20190422/model/GetMetaTableResponse.h
+  include/tencentcloud/oceanus/v20190422/model/RecentInstance.h
   include/tencentcloud/oceanus/v20190422/model/FetchSqlGatewayStatementResultResponse.h
   include/tencentcloud/oceanus/v20190422/model/DescribeVariablesResponse.h
   include/tencentcloud/oceanus/v20190422/model/JobGraphNode.h
@@ -97,6 +98,7 @@ set(oceanus_public_header_model
   include/tencentcloud/oceanus/v20190422/model/DeleteWorkSpaceRequest.h
   include/tencentcloud/oceanus/v20190422/model/DescribeJobRuntimeInfoRequest.h
   include/tencentcloud/oceanus/v20190422/model/DescribeWorkSpacesResponse.h
+  include/tencentcloud/oceanus/v20190422/model/DeletedTag.h
   include/tencentcloud/oceanus/v20190422/model/GatewayRefItem.h
   include/tencentcloud/oceanus/v20190422/model/CreateOceanusClusterRequest.h
   include/tencentcloud/oceanus/v20190422/model/CreateResourceResponse.h
@@ -184,6 +186,7 @@ set(oceanus_public_header_model
   include/tencentcloud/oceanus/v20190422/model/DescribeJobEventsRequest.h
   include/tencentcloud/oceanus/v20190422/model/FlinkJdkVersion.h
   include/tencentcloud/oceanus/v20190422/model/CheckSavepointResponse.h
+  include/tencentcloud/oceanus/v20190422/model/RuntimeVar.h
   include/tencentcloud/oceanus/v20190422/model/DeleteOceanusClusterResponse.h
   include/tencentcloud/oceanus/v20190422/model/DescribeJobsResponse.h
   include/tencentcloud/oceanus/v20190422/model/CreateMetaDatabaseResponse.h
@@ -195,6 +198,7 @@ set(oceanus_public_header_model
   include/tencentcloud/oceanus/v20190422/model/DescribeTreeJobsRequest.h
   include/tencentcloud/oceanus/v20190422/model/DescribeJobConfigsResponse.h
   include/tencentcloud/oceanus/v20190422/model/FetchSqlGatewayStatementResultRequest.h
+  include/tencentcloud/oceanus/v20190422/model/JobRunningOrder.h
   include/tencentcloud/oceanus/v20190422/model/SessionClusterRefItem.h
   include/tencentcloud/oceanus/v20190422/model/DescribeJobEventsResponse.h
   )
@@ -268,6 +272,7 @@ set(oceanus_src
   src/v20190422/model/SlotSharingGroupSpec.cpp
   src/v20190422/model/Tag.cpp
   src/v20190422/model/GetMetaTableResponse.cpp
+  src/v20190422/model/RecentInstance.cpp
   src/v20190422/model/FetchSqlGatewayStatementResultResponse.cpp
   src/v20190422/model/DescribeVariablesResponse.cpp
   src/v20190422/model/JobGraphNode.cpp
@@ -279,6 +284,7 @@ set(oceanus_src
   src/v20190422/model/DeleteWorkSpaceRequest.cpp
   src/v20190422/model/DescribeJobRuntimeInfoRequest.cpp
   src/v20190422/model/DescribeWorkSpacesResponse.cpp
+  src/v20190422/model/DeletedTag.cpp
   src/v20190422/model/GatewayRefItem.cpp
   src/v20190422/model/CreateOceanusClusterRequest.cpp
   src/v20190422/model/CreateResourceResponse.cpp
@@ -366,6 +372,7 @@ set(oceanus_src
   src/v20190422/model/DescribeJobEventsRequest.cpp
   src/v20190422/model/FlinkJdkVersion.cpp
   src/v20190422/model/CheckSavepointResponse.cpp
+  src/v20190422/model/RuntimeVar.cpp
   src/v20190422/model/DeleteOceanusClusterResponse.cpp
   src/v20190422/model/DescribeJobsResponse.cpp
   src/v20190422/model/CreateMetaDatabaseResponse.cpp
@@ -377,6 +384,7 @@ set(oceanus_src
   src/v20190422/model/DescribeTreeJobsRequest.cpp
   src/v20190422/model/DescribeJobConfigsResponse.cpp
   src/v20190422/model/FetchSqlGatewayStatementResultRequest.cpp
+  src/v20190422/model/JobRunningOrder.cpp
   src/v20190422/model/SessionClusterRefItem.cpp
   src/v20190422/model/DescribeJobEventsResponse.cpp
   )

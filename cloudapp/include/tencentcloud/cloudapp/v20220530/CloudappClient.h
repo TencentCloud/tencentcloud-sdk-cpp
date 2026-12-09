@@ -23,10 +23,14 @@
 #include <tencentcloud/core/Credential.h>
 #include <tencentcloud/core/profile/ClientProfile.h>
 #include <tencentcloud/core/AsyncCallerContext.h>
+#include <tencentcloud/cloudapp/v20220530/model/DescribeCloudappLicenseRequest.h>
+#include <tencentcloud/cloudapp/v20220530/model/DescribeCloudappLicenseResponse.h>
 #include <tencentcloud/cloudapp/v20220530/model/DescribeLicenseRequest.h>
 #include <tencentcloud/cloudapp/v20220530/model/DescribeLicenseResponse.h>
 #include <tencentcloud/cloudapp/v20220530/model/IssueLicenseRequest.h>
 #include <tencentcloud/cloudapp/v20220530/model/IssueLicenseResponse.h>
+#include <tencentcloud/cloudapp/v20220530/model/SendMeasuresRequest.h>
+#include <tencentcloud/cloudapp/v20220530/model/SendMeasuresResponse.h>
 #include <tencentcloud/cloudapp/v20220530/model/VerifyLicenseRequest.h>
 #include <tencentcloud/cloudapp/v20220530/model/VerifyLicenseResponse.h>
 
@@ -43,17 +47,32 @@ namespace TencentCloud
                 CloudappClient(const Credential &credential, const std::string &region);
                 CloudappClient(const Credential &credential, const std::string &region, const ClientProfile &profile);
 
+                typedef Outcome<Core::Error, Model::DescribeCloudappLicenseResponse> DescribeCloudappLicenseOutcome;
+                typedef std::future<DescribeCloudappLicenseOutcome> DescribeCloudappLicenseOutcomeCallable;
+                typedef std::function<void(const CloudappClient*, const Model::DescribeCloudappLicenseRequest&, DescribeCloudappLicenseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudappLicenseAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLicenseResponse> DescribeLicenseOutcome;
                 typedef std::future<DescribeLicenseOutcome> DescribeLicenseOutcomeCallable;
                 typedef std::function<void(const CloudappClient*, const Model::DescribeLicenseRequest&, DescribeLicenseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLicenseAsyncHandler;
                 typedef Outcome<Core::Error, Model::IssueLicenseResponse> IssueLicenseOutcome;
                 typedef std::future<IssueLicenseOutcome> IssueLicenseOutcomeCallable;
                 typedef std::function<void(const CloudappClient*, const Model::IssueLicenseRequest&, IssueLicenseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> IssueLicenseAsyncHandler;
+                typedef Outcome<Core::Error, Model::SendMeasuresResponse> SendMeasuresOutcome;
+                typedef std::future<SendMeasuresOutcome> SendMeasuresOutcomeCallable;
+                typedef std::function<void(const CloudappClient*, const Model::SendMeasuresRequest&, SendMeasuresOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SendMeasuresAsyncHandler;
                 typedef Outcome<Core::Error, Model::VerifyLicenseResponse> VerifyLicenseOutcome;
                 typedef std::future<VerifyLicenseOutcome> VerifyLicenseOutcomeCallable;
                 typedef std::function<void(const CloudappClient*, const Model::VerifyLicenseRequest&, VerifyLicenseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VerifyLicenseAsyncHandler;
 
 
+
+                /**
+                 *查询云应用 License 信息
+                 * @param req DescribeCloudappLicenseRequest
+                 * @return DescribeCloudappLicenseOutcome
+                 */
+                DescribeCloudappLicenseOutcome DescribeCloudappLicense(const Model::DescribeCloudappLicenseRequest &request);
+                void DescribeCloudappLicenseAsync(const Model::DescribeCloudappLicenseRequest& request, const DescribeCloudappLicenseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudappLicenseOutcomeCallable DescribeCloudappLicenseCallable(const Model::DescribeCloudappLicenseRequest& request);
 
                 /**
                  *# DescribeLicense
@@ -185,6 +204,36 @@ namespace TencentCloud
                 IssueLicenseOutcome IssueLicense(const Model::IssueLicenseRequest &request);
                 void IssueLicenseAsync(const Model::IssueLicenseRequest& request, const IssueLicenseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 IssueLicenseOutcomeCallable IssueLicenseCallable(const Model::IssueLicenseRequest& request);
+
+                /**
+                 *按量计费项使用量推送，用于结算费用。
+
+## 调用前提
+- 已存在一条后付费资源记录（购买后付费商品后由系统创建）。
+- 该资源的 pay_mode = 0（后付费）。
+- 调用方 UIN 与该资源的服务商 UIN 一致。
+
+## 注意事项
+1. 上报存在时间窗口，如果 EndTime 超过时间窗口，上报时数据会被丢弃并报错。接入时可以联系确认时间窗口大小。
+2. 需要在每月1号8点之前将上月用量尽数上报，否则可能会导致上月用量在下月结算情况。
+3. 若用量跨月且用量结束时间为0点，则用量默认归属于上个月的账单中，如需归属当月可联系对接人修改配置。例如：用量开始时间11月30日0点，用量结束时间12月1日0点，系统根据用量结束时间所在月份归属账单，针对0点临界值默认归属于11月份的账单中。
+4. 若用量跨月且结束时间非0点，则基于结束时间所在月份归属到对应月的账单中。例如：用量开始时间11月30日23:10:10，用量结束时间12月1日0:10:10，因结束时间为12月份，则该笔用量将在12月份出账。
+
+
+## 常见错误处理
+| 错误信息 | 原因 | 排查方向 |
+|---|---|---|
+| resource not found | 未找到匹配的后付费资源 | 检查 CloudappId 是否正确，资源是否已销毁 |
+| dosage type not found | 同一 CloudappId 下存在多个后付费资源且未指定 DosageType | 请求中传入 DosageType 参数 |
+| goods config invalid | 商品配置中缺少 dosage_attributes | 联系运营确认后付费商品配置是否正确 |
+| invalid report date format | 时间格式不符合 RFC3339 规范 | 确保时间格式为 YYYY-MM-DDTHH:mm:ss+08:00 |
+| data time exceeds the processing window | 用量时间超出计费处理窗口 | 使用当前时间附近的时间窗口（建议不超过 24 小时） |
+                 * @param req SendMeasuresRequest
+                 * @return SendMeasuresOutcome
+                 */
+                SendMeasuresOutcome SendMeasures(const Model::SendMeasuresRequest &request);
+                void SendMeasuresAsync(const Model::SendMeasuresRequest& request, const SendMeasuresAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                SendMeasuresOutcomeCallable SendMeasuresCallable(const Model::SendMeasuresRequest& request);
 
                 /**
                  *从软件进程读取 LICENSE。

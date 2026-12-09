@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取客户端ID
-                     * @return ClientId 客户端ID
+                     * 获取<p>客户端ID</p>
+                     * @return ClientId <p>客户端ID</p>
                      * 
                      */
                     std::string GetClientId() const;
 
                     /**
-                     * 设置客户端ID
-                     * @param _clientId 客户端ID
+                     * 设置<p>客户端ID</p>
+                     * @param _clientId <p>客户端ID</p>
                      * 
                      */
                     void SetClientId(const std::string& _clientId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ClientIdHasBeenSet() const;
 
                     /**
-                     * 获取客户端地址
-                     * @return ClientAddr 客户端地址
+                     * 获取<p>客户端地址</p>
+                     * @return ClientAddr <p>客户端地址</p>
                      * 
                      */
                     std::string GetClientAddr() const;
 
                     /**
-                     * 设置客户端地址
-                     * @param _clientAddr 客户端地址
+                     * 设置<p>客户端地址</p>
+                     * @param _clientAddr <p>客户端地址</p>
                      * 
                      */
                     void SetClientAddr(const std::string& _clientAddr);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ClientAddrHasBeenSet() const;
 
                     /**
-                     * 获取客户端SDK语言
-                     * @return Language 客户端SDK语言
+                     * 获取<p>客户端SDK语言</p>
+                     * @return Language <p>客户端SDK语言</p>
                      * 
                      */
                     std::string GetLanguage() const;
 
                     /**
-                     * 设置客户端SDK语言
-                     * @param _language 客户端SDK语言
+                     * 设置<p>客户端SDK语言</p>
+                     * @param _language <p>客户端SDK语言</p>
                      * 
                      */
                     void SetLanguage(const std::string& _language);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool LanguageHasBeenSet() const;
 
                     /**
-                     * 获取客户端SDK版本
-                     * @return Version 客户端SDK版本
+                     * 获取<p>客户端SDK版本</p>
+                     * @return Version <p>客户端SDK版本</p>
                      * 
                      */
                     std::string GetVersion() const;
 
                     /**
-                     * 设置客户端SDK版本
-                     * @param _version 客户端SDK版本
+                     * 设置<p>客户端SDK版本</p>
+                     * @param _version <p>客户端SDK版本</p>
                      * 
                      */
                     void SetVersion(const std::string& _version);
@@ -131,18 +131,18 @@ namespace TencentCloud
                     bool VersionHasBeenSet() const;
 
                     /**
-                     * 获取客户端消费堆积
+                     * 获取<p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ConsumerLag 客户端消费堆积
+                     * @return ConsumerLag <p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetConsumerLag() const;
 
                     /**
-                     * 设置客户端消费堆积
+                     * 设置<p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _consumerLag 客户端消费堆积
+                     * @param _consumerLag <p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -156,34 +156,18 @@ namespace TencentCloud
                     bool ConsumerLagHasBeenSet() const;
 
                     /**
-                     * 获取消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+                     * 获取<p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ChannelProtocol 消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+                     * @return ChannelProtocol <p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetChannelProtocol() const;
 
                     /**
-                     * 设置消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+                     * 设置<p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _channelProtocol 消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+                     * @param _channelProtocol <p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -196,49 +180,77 @@ namespace TencentCloud
                      */
                     bool ChannelProtocolHasBeenSet() const;
 
+                    /**
+                     * 获取<p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ConsumerLabel <p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetConsumerLabel() const;
+
+                    /**
+                     * 设置<p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _consumerLabel <p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetConsumerLabel(const std::string& _consumerLabel);
+
+                    /**
+                     * 判断参数 ConsumerLabel 是否已赋值
+                     * @return ConsumerLabel 是否已赋值
+                     * 
+                     */
+                    bool ConsumerLabelHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 客户端ID
+                     * <p>客户端ID</p>
                      */
                     std::string m_clientId;
                     bool m_clientIdHasBeenSet;
 
                     /**
-                     * 客户端地址
+                     * <p>客户端地址</p>
                      */
                     std::string m_clientAddr;
                     bool m_clientAddrHasBeenSet;
 
                     /**
-                     * 客户端SDK语言
+                     * <p>客户端SDK语言</p>
                      */
                     std::string m_language;
                     bool m_languageHasBeenSet;
 
                     /**
-                     * 客户端SDK版本
+                     * <p>客户端SDK版本</p>
                      */
                     std::string m_version;
                     bool m_versionHasBeenSet;
 
                     /**
-                     * 客户端消费堆积
+                     * <p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_consumerLag;
                     bool m_consumerLagHasBeenSet;
 
                     /**
-                     * 消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+                     * <p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_channelProtocol;
                     bool m_channelProtocolHasBeenSet;
+
+                    /**
+                     * <p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_consumerLabel;
+                    bool m_consumerLabelHasBeenSet;
 
                 };
             }

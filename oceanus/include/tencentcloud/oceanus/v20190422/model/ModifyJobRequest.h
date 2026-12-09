@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业Id
-                     * @return JobId 作业Id
+                     * 获取<p>作业Id</p>
+                     * @return JobId <p>作业Id</p>
                      * 
                      */
                     std::string GetJobId() const;
 
                     /**
-                     * 设置作业Id
-                     * @param _jobId 作业Id
+                     * 设置<p>作业Id</p>
+                     * @param _jobId <p>作业Id</p>
                      * 
                      */
                     void SetJobId(const std::string& _jobId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
-                     * @return Name 作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
+                     * 获取<p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
+                     * @return Name <p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
-                     * @param _name 作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
+                     * 设置<p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
+                     * @param _name <p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取描述
-                     * @return Remark 描述
+                     * 获取<p>描述</p>
+                     * @return Remark <p>描述</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置描述
-                     * @param _remark 描述
+                     * 设置<p>描述</p>
+                     * @param _remark <p>描述</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取拖拽文件需传入此参数
-                     * @return TargetFolderId 拖拽文件需传入此参数
+                     * 获取<p>拖拽文件需传入此参数</p>
+                     * @return TargetFolderId <p>拖拽文件需传入此参数</p>
                      * 
                      */
                     std::string GetTargetFolderId() const;
 
                     /**
-                     * 设置拖拽文件需传入此参数
-                     * @param _targetFolderId 拖拽文件需传入此参数
+                     * 设置<p>拖拽文件需传入此参数</p>
+                     * @param _targetFolderId <p>拖拽文件需传入此参数</p>
                      * 
                      */
                     void SetTargetFolderId(const std::string& _targetFolderId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool TargetFolderIdHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool WorkSpaceIdHasBeenSet() const;
 
                     /**
-                     * 获取作业描述
-                     * @return Description 作业描述
+                     * 获取<p>作业描述</p>
+                     * @return Description <p>作业描述</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置作业描述
-                     * @param _description 作业描述
+                     * 设置<p>作业描述</p>
+                     * @param _description <p>作业描述</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取停止持续告警
-                     * @return ContinueAlarm 停止持续告警
+                     * 获取<p>停止持续告警</p>
+                     * @return ContinueAlarm <p>停止持续告警</p>
                      * 
                      */
                     int64_t GetContinueAlarm() const;
 
                     /**
-                     * 设置停止持续告警
-                     * @param _continueAlarm 停止持续告警
+                     * 设置<p>停止持续告警</p>
+                     * @param _continueAlarm <p>停止持续告警</p>
                      * 
                      */
                     void SetContinueAlarm(const int64_t& _continueAlarm);
@@ -189,49 +189,76 @@ namespace TencentCloud
                      */
                     bool ContinueAlarmHasBeenSet() const;
 
+                    /**
+                     * 获取<p>增量作业调度开关</p>
+                     * @return ScheduleEnabled <p>增量作业调度开关</p>
+                     * 
+                     */
+                    int64_t GetScheduleEnabled() const;
+
+                    /**
+                     * 设置<p>增量作业调度开关</p>
+                     * @param _scheduleEnabled <p>增量作业调度开关</p>
+                     * 
+                     */
+                    void SetScheduleEnabled(const int64_t& _scheduleEnabled);
+
+                    /**
+                     * 判断参数 ScheduleEnabled 是否已赋值
+                     * @return ScheduleEnabled 是否已赋值
+                     * 
+                     */
+                    bool ScheduleEnabledHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 作业Id
+                     * <p>作业Id</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * 作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
+                     * <p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 描述
+                     * <p>描述</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 拖拽文件需传入此参数
+                     * <p>拖拽文件需传入此参数</p>
                      */
                     std::string m_targetFolderId;
                     bool m_targetFolderIdHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;
 
                     /**
-                     * 作业描述
+                     * <p>作业描述</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 停止持续告警
+                     * <p>停止持续告警</p>
                      */
                     int64_t m_continueAlarm;
                     bool m_continueAlarmHasBeenSet;
+
+                    /**
+                     * <p>增量作业调度开关</p>
+                     */
+                    int64_t m_scheduleEnabled;
+                    bool m_scheduleEnabledHasBeenSet;
 
                 };
             }

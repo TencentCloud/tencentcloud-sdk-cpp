@@ -45,7 +45,8 @@ CreateModelRouterRequest::CreateModelRouterRequest() :
     m_rerankConfigHasBeenSet(false),
     m_decisionsConfigHasBeenSet(false),
     m_imageConfigHasBeenSet(false),
-    m_realtimeConfigHasBeenSet(false)
+    m_realtimeConfigHasBeenSet(false),
+    m_inferenceTimeoutSecondsHasBeenSet(false)
 {
 }
 
@@ -255,6 +256,14 @@ string CreateModelRouterRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_realtimeConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_inferenceTimeoutSecondsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InferenceTimeoutSeconds";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_inferenceTimeoutSeconds, allocator);
     }
 
 
@@ -631,6 +640,22 @@ void CreateModelRouterRequest::SetRealtimeConfig(const RealtimeConfig& _realtime
 bool CreateModelRouterRequest::RealtimeConfigHasBeenSet() const
 {
     return m_realtimeConfigHasBeenSet;
+}
+
+int64_t CreateModelRouterRequest::GetInferenceTimeoutSeconds() const
+{
+    return m_inferenceTimeoutSeconds;
+}
+
+void CreateModelRouterRequest::SetInferenceTimeoutSeconds(const int64_t& _inferenceTimeoutSeconds)
+{
+    m_inferenceTimeoutSeconds = _inferenceTimeoutSeconds;
+    m_inferenceTimeoutSecondsHasBeenSet = true;
+}
+
+bool CreateModelRouterRequest::InferenceTimeoutSecondsHasBeenSet() const
+{
+    return m_inferenceTimeoutSecondsHasBeenSet;
 }
 
 

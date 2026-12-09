@@ -23,7 +23,8 @@ using TencentCloud::CoreInternalOutcome;
 using namespace TencentCloud::Oceanus::V20190422::Model;
 using namespace std;
 
-RunJobsResponse::RunJobsResponse()
+RunJobsResponse::RunJobsResponse() :
+    m_jobRunningOrdersHasBeenSet(false)
 {
 }
 
@@ -61,6 +62,26 @@ CoreInternalOutcome RunJobsResponse::Deserialize(const string &payload)
     }
 
 
+    if (rsp.HasMember("JobRunningOrders") && !rsp["JobRunningOrders"].IsNull())
+    {
+        if (!rsp["JobRunningOrders"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `JobRunningOrders` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["JobRunningOrders"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            JobRunningOrder item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_jobRunningOrders.push_back(item);
+        }
+        m_jobRunningOrdersHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -70,6 +91,21 @@ string RunJobsResponse::ToJsonString() const
     rapidjson::Document value;
     value.SetObject();
     rapidjson::Document::AllocatorType& allocator = value.GetAllocator();
+
+    if (m_jobRunningOrdersHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobRunningOrders";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_jobRunningOrders.begin(); itr != m_jobRunningOrders.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
 
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
@@ -82,5 +118,15 @@ string RunJobsResponse::ToJsonString() const
     return buffer.GetString();
 }
 
+
+vector<JobRunningOrder> RunJobsResponse::GetJobRunningOrders() const
+{
+    return m_jobRunningOrders;
+}
+
+bool RunJobsResponse::JobRunningOrdersHasBeenSet() const
+{
+    return m_jobRunningOrdersHasBeenSet;
+}
 
 

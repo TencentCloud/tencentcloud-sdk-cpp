@@ -36,7 +36,10 @@ ConsumeGroupItem::ConsumeGroupItem() :
     m_tagListHasBeenSet(false),
     m_retryPolicyHasBeenSet(false),
     m_consumeModelHasBeenSet(false),
-    m_deadLetterTargetTopicHasBeenSet(false)
+    m_deadLetterTargetTopicHasBeenSet(false),
+    m_updateTimeHasBeenSet(false),
+    m_liteSubModelHasBeenSet(false),
+    m_liteSubWildcardHasBeenSet(false)
 {
 }
 
@@ -222,6 +225,36 @@ CoreInternalOutcome ConsumeGroupItem::Deserialize(const rapidjson::Value &value)
         m_deadLetterTargetTopicHasBeenSet = true;
     }
 
+    if (value.HasMember("UpdateTime") && !value["UpdateTime"].IsNull())
+    {
+        if (!value["UpdateTime"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumeGroupItem.UpdateTime` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_updateTime = value["UpdateTime"].GetInt64();
+        m_updateTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("LiteSubModel") && !value["LiteSubModel"].IsNull())
+    {
+        if (!value["LiteSubModel"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumeGroupItem.LiteSubModel` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_liteSubModel = string(value["LiteSubModel"].GetString());
+        m_liteSubModelHasBeenSet = true;
+    }
+
+    if (value.HasMember("LiteSubWildcard") && !value["LiteSubWildcard"].IsNull())
+    {
+        if (!value["LiteSubWildcard"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumeGroupItem.LiteSubWildcard` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_liteSubWildcard = value["LiteSubWildcard"].GetBool();
+        m_liteSubWildcardHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -363,6 +396,30 @@ void ConsumeGroupItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "DeadLetterTargetTopic";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_deadLetterTargetTopic.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_updateTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UpdateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_updateTime, allocator);
+    }
+
+    if (m_liteSubModelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LiteSubModel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_liteSubModel.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_liteSubWildcardHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LiteSubWildcard";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_liteSubWildcard, allocator);
     }
 
 }
@@ -622,5 +679,53 @@ void ConsumeGroupItem::SetDeadLetterTargetTopic(const string& _deadLetterTargetT
 bool ConsumeGroupItem::DeadLetterTargetTopicHasBeenSet() const
 {
     return m_deadLetterTargetTopicHasBeenSet;
+}
+
+int64_t ConsumeGroupItem::GetUpdateTime() const
+{
+    return m_updateTime;
+}
+
+void ConsumeGroupItem::SetUpdateTime(const int64_t& _updateTime)
+{
+    m_updateTime = _updateTime;
+    m_updateTimeHasBeenSet = true;
+}
+
+bool ConsumeGroupItem::UpdateTimeHasBeenSet() const
+{
+    return m_updateTimeHasBeenSet;
+}
+
+string ConsumeGroupItem::GetLiteSubModel() const
+{
+    return m_liteSubModel;
+}
+
+void ConsumeGroupItem::SetLiteSubModel(const string& _liteSubModel)
+{
+    m_liteSubModel = _liteSubModel;
+    m_liteSubModelHasBeenSet = true;
+}
+
+bool ConsumeGroupItem::LiteSubModelHasBeenSet() const
+{
+    return m_liteSubModelHasBeenSet;
+}
+
+bool ConsumeGroupItem::GetLiteSubWildcard() const
+{
+    return m_liteSubWildcard;
+}
+
+void ConsumeGroupItem::SetLiteSubWildcard(const bool& _liteSubWildcard)
+{
+    m_liteSubWildcard = _liteSubWildcard;
+    m_liteSubWildcardHasBeenSet = true;
+}
+
+bool ConsumeGroupItem::LiteSubWildcardHasBeenSet() const
+{
+    return m_liteSubWildcardHasBeenSet;
 }
 

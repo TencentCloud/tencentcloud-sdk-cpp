@@ -40,6 +40,56 @@ CloudappClient::CloudappClient(const Credential &credential, const string &regio
 }
 
 
+CloudappClient::DescribeCloudappLicenseOutcome CloudappClient::DescribeCloudappLicense(const DescribeCloudappLicenseRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudappLicense");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudappLicenseResponse rsp = DescribeCloudappLicenseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudappLicenseOutcome(rsp);
+        else
+            return DescribeCloudappLicenseOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudappLicenseOutcome(outcome.GetError());
+    }
+}
+
+void CloudappClient::DescribeCloudappLicenseAsync(const DescribeCloudappLicenseRequest& request, const DescribeCloudappLicenseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudappLicenseRequest&;
+    using Resp = DescribeCloudappLicenseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudappLicense", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CloudappClient::DescribeCloudappLicenseOutcomeCallable CloudappClient::DescribeCloudappLicenseCallable(const DescribeCloudappLicenseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudappLicenseOutcome>>();
+    DescribeCloudappLicenseAsync(
+    request,
+    [prom](
+        const CloudappClient*,
+        const DescribeCloudappLicenseRequest&,
+        DescribeCloudappLicenseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CloudappClient::DescribeLicenseOutcome CloudappClient::DescribeLicense(const DescribeLicenseRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeLicense");
@@ -132,6 +182,56 @@ CloudappClient::IssueLicenseOutcomeCallable CloudappClient::IssueLicenseCallable
         const CloudappClient*,
         const IssueLicenseRequest&,
         IssueLicenseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CloudappClient::SendMeasuresOutcome CloudappClient::SendMeasures(const SendMeasuresRequest &request)
+{
+    auto outcome = MakeRequest(request, "SendMeasures");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        SendMeasuresResponse rsp = SendMeasuresResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return SendMeasuresOutcome(rsp);
+        else
+            return SendMeasuresOutcome(o.GetError());
+    }
+    else
+    {
+        return SendMeasuresOutcome(outcome.GetError());
+    }
+}
+
+void CloudappClient::SendMeasuresAsync(const SendMeasuresRequest& request, const SendMeasuresAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const SendMeasuresRequest&;
+    using Resp = SendMeasuresResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "SendMeasures", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CloudappClient::SendMeasuresOutcomeCallable CloudappClient::SendMeasuresCallable(const SendMeasuresRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<SendMeasuresOutcome>>();
+    SendMeasuresAsync(
+    request,
+    [prom](
+        const CloudappClient*,
+        const SendMeasuresRequest&,
+        SendMeasuresOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

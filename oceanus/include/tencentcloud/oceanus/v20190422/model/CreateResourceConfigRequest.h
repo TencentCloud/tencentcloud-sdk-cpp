@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资源ID
-                     * @return ResourceId 资源ID
+                     * 获取<p>资源ID</p>
+                     * @return ResourceId <p>资源ID</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置资源ID
-                     * @param _resourceId 资源ID
+                     * 设置<p>资源ID</p>
+                     * @param _resourceId <p>资源ID</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取位置信息
-                     * @return ResourceLoc 位置信息
+                     * 获取<p>位置信息</p>
+                     * @return ResourceLoc <p>位置信息</p>
                      * 
                      */
                     ResourceLoc GetResourceLoc() const;
 
                     /**
-                     * 设置位置信息
-                     * @param _resourceLoc 位置信息
+                     * 设置<p>位置信息</p>
+                     * @param _resourceLoc <p>位置信息</p>
                      * 
                      */
                     void SetResourceLoc(const ResourceLoc& _resourceLoc);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ResourceLocHasBeenSet() const;
 
                     /**
-                     * 获取资源描述信息
-                     * @return Remark 资源描述信息
+                     * 获取<p>资源描述信息</p>
+                     * @return Remark <p>资源描述信息</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置资源描述信息
-                     * @param _remark 资源描述信息
+                     * 设置<p>资源描述信息</p>
+                     * @param _remark <p>资源描述信息</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取1： 资源版本达到上限，自动删除最早可删除的版本
-                     * @return AutoDelete 1： 资源版本达到上限，自动删除最早可删除的版本
+                     * 获取<p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
+                     * @return AutoDelete <p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
                      * 
                      */
                     int64_t GetAutoDelete() const;
 
                     /**
-                     * 设置1： 资源版本达到上限，自动删除最早可删除的版本
-                     * @param _autoDelete 1： 资源版本达到上限，自动删除最早可删除的版本
+                     * 设置<p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
+                     * @param _autoDelete <p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
                      * 
                      */
                     void SetAutoDelete(const int64_t& _autoDelete);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool AutoDeleteHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -151,31 +151,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资源ID
+                     * <p>资源ID</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * 位置信息
+                     * <p>位置信息</p>
                      */
                     ResourceLoc m_resourceLoc;
                     bool m_resourceLocHasBeenSet;
 
                     /**
-                     * 资源描述信息
+                     * <p>资源描述信息</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 1： 资源版本达到上限，自动删除最早可删除的版本
+                     * <p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
                      */
                     int64_t m_autoDelete;
                     bool m_autoDeleteHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;

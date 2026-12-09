@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tse/v20201207/model/AIGWIntentRouteTarget.h>
 
 
 namespace TencentCloud
@@ -151,6 +152,27 @@ namespace TencentCloud
                      */
                     bool StandardModelNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>意图路由的二级路由配置</p>
+                     * @return Target <p>意图路由的二级路由配置</p>
+                     * 
+                     */
+                    AIGWIntentRouteTarget GetTarget() const;
+
+                    /**
+                     * 设置<p>意图路由的二级路由配置</p>
+                     * @param _target <p>意图路由的二级路由配置</p>
+                     * 
+                     */
+                    void SetTarget(const AIGWIntentRouteTarget& _target);
+
+                    /**
+                     * 判断参数 Target 是否已赋值
+                     * @return Target 是否已赋值
+                     * 
+                     */
+                    bool TargetHasBeenSet() const;
+
                 private:
 
                     /**
@@ -182,6 +204,12 @@ namespace TencentCloud
                      */
                     std::string m_standardModelName;
                     bool m_standardModelNameHasBeenSet;
+
+                    /**
+                     * <p>意图路由的二级路由配置</p>
+                     */
+                    AIGWIntentRouteTarget m_target;
+                    bool m_targetHasBeenSet;
 
                 };
             }

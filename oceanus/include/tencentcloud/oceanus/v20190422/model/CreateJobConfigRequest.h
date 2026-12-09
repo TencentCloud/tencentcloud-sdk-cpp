@@ -930,6 +930,48 @@ namespace TencentCloud
                      */
                     bool StateCOSBucketHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Session集群SerialId</p>
+                     * @return SessionClusterSerialId <p>Session集群SerialId</p>
+                     * 
+                     */
+                    std::string GetSessionClusterSerialId() const;
+
+                    /**
+                     * 设置<p>Session集群SerialId</p>
+                     * @param _sessionClusterSerialId <p>Session集群SerialId</p>
+                     * 
+                     */
+                    void SetSessionClusterSerialId(const std::string& _sessionClusterSerialId);
+
+                    /**
+                     * 判断参数 SessionClusterSerialId 是否已赋值
+                     * @return SessionClusterSerialId 是否已赋值
+                     * 
+                     */
+                    bool SessionClusterSerialIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>增量作业调度间隔(秒)</p>
+                     * @return ScheduleInterval <p>增量作业调度间隔(秒)</p>
+                     * 
+                     */
+                    int64_t GetScheduleInterval() const;
+
+                    /**
+                     * 设置<p>增量作业调度间隔(秒)</p>
+                     * @param _scheduleInterval <p>增量作业调度间隔(秒)</p>
+                     * 
+                     */
+                    void SetScheduleInterval(const int64_t& _scheduleInterval);
+
+                    /**
+                     * 判断参数 ScheduleInterval 是否已赋值
+                     * @return ScheduleInterval 是否已赋值
+                     * 
+                     */
+                    bool ScheduleIntervalHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1183,6 +1225,18 @@ namespace TencentCloud
                      */
                     std::string m_stateCOSBucket;
                     bool m_stateCOSBucketHasBeenSet;
+
+                    /**
+                     * <p>Session集群SerialId</p>
+                     */
+                    std::string m_sessionClusterSerialId;
+                    bool m_sessionClusterSerialIdHasBeenSet;
+
+                    /**
+                     * <p>增量作业调度间隔(秒)</p>
+                     */
+                    int64_t m_scheduleInterval;
+                    bool m_scheduleIntervalHasBeenSet;
 
                 };
             }

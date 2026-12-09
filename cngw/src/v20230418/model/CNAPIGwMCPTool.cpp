@@ -33,7 +33,9 @@ CNAPIGwMCPTool::CNAPIGwMCPTool() :
     m_createTimeHasBeenSet(false),
     m_updateTimeHasBeenSet(false),
     m_statusHasBeenSet(false),
-    m_currentVersionHasBeenSet(false)
+    m_currentVersionHasBeenSet(false),
+    m_typeHasBeenSet(false),
+    m_databaseConfigHasBeenSet(false)
 {
 }
 
@@ -182,6 +184,33 @@ CoreInternalOutcome CNAPIGwMCPTool::Deserialize(const rapidjson::Value &value)
         m_currentVersionHasBeenSet = true;
     }
 
+    if (value.HasMember("Type") && !value["Type"].IsNull())
+    {
+        if (!value["Type"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwMCPTool.Type` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_type = string(value["Type"].GetString());
+        m_typeHasBeenSet = true;
+    }
+
+    if (value.HasMember("DatabaseConfig") && !value["DatabaseConfig"].IsNull())
+    {
+        if (!value["DatabaseConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwMCPTool.DatabaseConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_databaseConfig.Deserialize(value["DatabaseConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_databaseConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -298,6 +327,23 @@ void CNAPIGwMCPTool::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "CurrentVersion";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_currentVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_typeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Type";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_type.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_databaseConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DatabaseConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_databaseConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -509,5 +555,37 @@ void CNAPIGwMCPTool::SetCurrentVersion(const string& _currentVersion)
 bool CNAPIGwMCPTool::CurrentVersionHasBeenSet() const
 {
     return m_currentVersionHasBeenSet;
+}
+
+string CNAPIGwMCPTool::GetType() const
+{
+    return m_type;
+}
+
+void CNAPIGwMCPTool::SetType(const string& _type)
+{
+    m_type = _type;
+    m_typeHasBeenSet = true;
+}
+
+bool CNAPIGwMCPTool::TypeHasBeenSet() const
+{
+    return m_typeHasBeenSet;
+}
+
+AIGWMCPToolDBConfig CNAPIGwMCPTool::GetDatabaseConfig() const
+{
+    return m_databaseConfig;
+}
+
+void CNAPIGwMCPTool::SetDatabaseConfig(const AIGWMCPToolDBConfig& _databaseConfig)
+{
+    m_databaseConfig = _databaseConfig;
+    m_databaseConfigHasBeenSet = true;
+}
+
+bool CNAPIGwMCPTool::DatabaseConfigHasBeenSet() const
+{
+    return m_databaseConfigHasBeenSet;
 }
 

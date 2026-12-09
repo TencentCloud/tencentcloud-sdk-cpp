@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取符合查询条件的实时日志投递任务个数。
-                     * @return TotalCount 符合查询条件的实时日志投递任务个数。
+                     * 获取<p>符合查询条件的实时日志投递任务个数。</p>
+                     * @return TotalCount <p>符合查询条件的实时日志投递任务个数。</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取符合查询条件的所有实时日志投递任务列表。
-                     * @return RealtimeLogDeliveryTasks 符合查询条件的所有实时日志投递任务列表。
+                     * 获取<p>符合查询条件的所有实时日志投递任务列表。</p>
+                     * @return RealtimeLogDeliveryTasks <p>符合查询条件的所有实时日志投递任务列表。</p>
                      * 
                      */
                     std::vector<RealtimeLogDeliveryTask> GetRealtimeLogDeliveryTasks() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 符合查询条件的实时日志投递任务个数。
+                     * <p>符合查询条件的实时日志投递任务个数。</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 符合查询条件的所有实时日志投递任务列表。
+                     * <p>符合查询条件的所有实时日志投递任务列表。</p>
                      */
                     std::vector<RealtimeLogDeliveryTask> m_realtimeLogDeliveryTasks;
                     bool m_realtimeLogDeliveryTasksHasBeenSet;

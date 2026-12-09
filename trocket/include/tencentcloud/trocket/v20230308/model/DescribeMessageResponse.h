@@ -22,6 +22,7 @@
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/trocket/v20230308/model/MessageTrackItem.h>
+#include <tencentcloud/trocket/v20230308/model/DuplicateMessageItem.h>
 
 
 namespace TencentCloud
@@ -192,6 +193,38 @@ namespace TencentCloud
                      */
                     bool DelayMessageStatusHasBeenSet() const;
 
+                    /**
+                     * 获取<p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DuplicateMessagesCount <p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetDuplicateMessagesCount() const;
+
+                    /**
+                     * 判断参数 DuplicateMessagesCount 是否已赋值
+                     * @return DuplicateMessagesCount 是否已赋值
+                     * 
+                     */
+                    bool DuplicateMessagesCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>同 UniqKey/MsgId 命中的其它消息列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DuplicateMessages <p>同 UniqKey/MsgId 命中的其它消息列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<DuplicateMessageItem> GetDuplicateMessages() const;
+
+                    /**
+                     * 判断参数 DuplicateMessages 是否已赋值
+                     * @return DuplicateMessages 是否已赋值
+                     * 
+                     */
+                    bool DuplicateMessagesHasBeenSet() const;
+
                 private:
 
                     /**
@@ -257,6 +290,20 @@ namespace TencentCloud
                      */
                     std::string m_delayMessageStatus;
                     bool m_delayMessageStatusHasBeenSet;
+
+                    /**
+                     * <p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_duplicateMessagesCount;
+                    bool m_duplicateMessagesCountHasBeenSet;
+
+                    /**
+                     * <p>同 UniqKey/MsgId 命中的其它消息列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<DuplicateMessageItem> m_duplicateMessages;
+                    bool m_duplicateMessagesHasBeenSet;
 
                 };
             }

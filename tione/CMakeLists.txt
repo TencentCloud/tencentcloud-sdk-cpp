@@ -606,6 +606,7 @@ set(tione_public_header_model
   include/tencentcloud/tione/v20211111/model/DescribeJudgedDatumRequest.h
   include/tencentcloud/tione/v20211111/model/ClsFilter.h
   include/tencentcloud/tione/v20211111/model/CreateNotebookResponse.h
+  include/tencentcloud/tione/v20211111/model/ResourceReservationConfig.h
   include/tencentcloud/tione/v20211111/model/DescribeBillingSpecsResponse.h
   include/tencentcloud/tione/v20211111/model/DescribeEvaluationJudgeAdjustmentAsyncResponseRequest.h
   include/tencentcloud/tione/v20211111/model/SubmitEvaluationScoreRequest.h
@@ -1348,6 +1349,7 @@ set(tione_src
   src/v20211111/model/DescribeJudgedDatumRequest.cpp
   src/v20211111/model/ClsFilter.cpp
   src/v20211111/model/CreateNotebookResponse.cpp
+  src/v20211111/model/ResourceReservationConfig.cpp
   src/v20211111/model/DescribeBillingSpecsResponse.cpp
   src/v20211111/model/DescribeEvaluationJudgeAdjustmentAsyncResponseRequest.cpp
   src/v20211111/model/SubmitEvaluationScoreRequest.cpp

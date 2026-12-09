@@ -212,6 +212,22 @@ namespace TencentCloud
                      */
                     bool AutoExpireTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>主题的更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return UpdateTime <p>主题的更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetUpdateTime() const;
+
+                    /**
+                     * 判断参数 UpdateTime 是否已赋值
+                     * @return UpdateTime 是否已赋值
+                     * 
+                     */
+                    bool UpdateTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -285,6 +301,13 @@ namespace TencentCloud
                      */
                     int64_t m_autoExpireTime;
                     bool m_autoExpireTimeHasBeenSet;
+
+                    /**
+                     * <p>主题的更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_updateTime;
+                    bool m_updateTimeHasBeenSet;
 
                 };
             }

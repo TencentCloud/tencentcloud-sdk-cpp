@@ -27,7 +27,10 @@ CloudNativeAPIGatewayLLMModelServiceRoute::CloudNativeAPIGatewayLLMModelServiceR
     m_intentRouteConfigHasBeenSet(false),
     m_latencyPriorityConfigHasBeenSet(false),
     m_cacheAwareRouteConfigHasBeenSet(false),
-    m_tokenLengthRouteConfigHasBeenSet(false)
+    m_tokenLengthRouteConfigHasBeenSet(false),
+    m_routeSessionAffinityConfigHasBeenSet(false),
+    m_autoRouteConfigHasBeenSet(false),
+    m_caseInsensitiveHasBeenSet(false)
 {
 }
 
@@ -157,6 +160,50 @@ CoreInternalOutcome CloudNativeAPIGatewayLLMModelServiceRoute::Deserialize(const
         m_tokenLengthRouteConfigHasBeenSet = true;
     }
 
+    if (value.HasMember("RouteSessionAffinityConfig") && !value["RouteSessionAffinityConfig"].IsNull())
+    {
+        if (!value["RouteSessionAffinityConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelServiceRoute.RouteSessionAffinityConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_routeSessionAffinityConfig.Deserialize(value["RouteSessionAffinityConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_routeSessionAffinityConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("AutoRouteConfig") && !value["AutoRouteConfig"].IsNull())
+    {
+        if (!value["AutoRouteConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelServiceRoute.AutoRouteConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_autoRouteConfig.Deserialize(value["AutoRouteConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_autoRouteConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("CaseInsensitive") && !value["CaseInsensitive"].IsNull())
+    {
+        if (!value["CaseInsensitive"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelServiceRoute.CaseInsensitive` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_caseInsensitive = value["CaseInsensitive"].GetBool();
+        m_caseInsensitiveHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -241,6 +288,32 @@ void CloudNativeAPIGatewayLLMModelServiceRoute::ToJsonObject(rapidjson::Value &v
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_tokenLengthRouteConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_routeSessionAffinityConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RouteSessionAffinityConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_routeSessionAffinityConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_autoRouteConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AutoRouteConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_autoRouteConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_caseInsensitiveHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CaseInsensitive";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_caseInsensitive, allocator);
     }
 
 }
@@ -356,5 +429,53 @@ void CloudNativeAPIGatewayLLMModelServiceRoute::SetTokenLengthRouteConfig(const 
 bool CloudNativeAPIGatewayLLMModelServiceRoute::TokenLengthRouteConfigHasBeenSet() const
 {
     return m_tokenLengthRouteConfigHasBeenSet;
+}
+
+AIGWRouteSessionAffinityConfig CloudNativeAPIGatewayLLMModelServiceRoute::GetRouteSessionAffinityConfig() const
+{
+    return m_routeSessionAffinityConfig;
+}
+
+void CloudNativeAPIGatewayLLMModelServiceRoute::SetRouteSessionAffinityConfig(const AIGWRouteSessionAffinityConfig& _routeSessionAffinityConfig)
+{
+    m_routeSessionAffinityConfig = _routeSessionAffinityConfig;
+    m_routeSessionAffinityConfigHasBeenSet = true;
+}
+
+bool CloudNativeAPIGatewayLLMModelServiceRoute::RouteSessionAffinityConfigHasBeenSet() const
+{
+    return m_routeSessionAffinityConfigHasBeenSet;
+}
+
+AIGWAutoRouteConfig CloudNativeAPIGatewayLLMModelServiceRoute::GetAutoRouteConfig() const
+{
+    return m_autoRouteConfig;
+}
+
+void CloudNativeAPIGatewayLLMModelServiceRoute::SetAutoRouteConfig(const AIGWAutoRouteConfig& _autoRouteConfig)
+{
+    m_autoRouteConfig = _autoRouteConfig;
+    m_autoRouteConfigHasBeenSet = true;
+}
+
+bool CloudNativeAPIGatewayLLMModelServiceRoute::AutoRouteConfigHasBeenSet() const
+{
+    return m_autoRouteConfigHasBeenSet;
+}
+
+bool CloudNativeAPIGatewayLLMModelServiceRoute::GetCaseInsensitive() const
+{
+    return m_caseInsensitive;
+}
+
+void CloudNativeAPIGatewayLLMModelServiceRoute::SetCaseInsensitive(const bool& _caseInsensitive)
+{
+    m_caseInsensitive = _caseInsensitive;
+    m_caseInsensitiveHasBeenSet = true;
+}
+
+bool CloudNativeAPIGatewayLLMModelServiceRoute::CaseInsensitiveHasBeenSet() const
+{
+    return m_caseInsensitiveHasBeenSet;
 }
 

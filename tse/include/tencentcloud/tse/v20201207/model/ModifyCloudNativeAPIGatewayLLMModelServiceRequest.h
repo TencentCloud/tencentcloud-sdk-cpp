@@ -722,6 +722,27 @@ namespace TencentCloud
                      */
                     bool SmartBalanceHasBeenSet() const;
 
+                    /**
+                     * 获取<p>模型自定义供应商 ID</p>
+                     * @return CustomProviderId <p>模型自定义供应商 ID</p>
+                     * 
+                     */
+                    std::string GetCustomProviderId() const;
+
+                    /**
+                     * 设置<p>模型自定义供应商 ID</p>
+                     * @param _customProviderId <p>模型自定义供应商 ID</p>
+                     * 
+                     */
+                    void SetCustomProviderId(const std::string& _customProviderId);
+
+                    /**
+                     * 判断参数 CustomProviderId 是否已赋值
+                     * @return CustomProviderId 是否已赋值
+                     * 
+                     */
+                    bool CustomProviderIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -915,6 +936,12 @@ namespace TencentCloud
                      */
                     AIGWSmartBalanceConfig m_smartBalance;
                     bool m_smartBalanceHasBeenSet;
+
+                    /**
+                     * <p>模型自定义供应商 ID</p>
+                     */
+                    std::string m_customProviderId;
+                    bool m_customProviderIdHasBeenSet;
 
                 };
             }

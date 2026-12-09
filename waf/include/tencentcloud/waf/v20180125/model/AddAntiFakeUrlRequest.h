@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取uri
-                     * @return Uri uri
+                     * 获取需要防护的 URL 路径
+                     * @return Uri 需要防护的 URL 路径
                      * 
                      */
                     std::string GetUri() const;
 
                     /**
-                     * 设置uri
-                     * @param _uri uri
+                     * 设置需要防护的 URL 路径
+                     * @param _uri 需要防护的 URL 路径
                      * 
                      */
                     void SetUri(const std::string& _uri);
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * uri
+                     * 需要防护的 URL 路径
                      */
                     std::string m_uri;
                     bool m_uriHasBeenSet;

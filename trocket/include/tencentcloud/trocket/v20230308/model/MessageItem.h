@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取消息ID
+                     * 获取<p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MsgId 消息ID
+                     * @return MsgId <p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetMsgId() const;
 
                     /**
-                     * 设置消息ID
+                     * 设置<p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _msgId 消息ID
+                     * @param _msgId <p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool MsgIdHasBeenSet() const;
 
                     /**
-                     * 获取消息tag
+                     * 获取<p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Tags 消息tag
+                     * @return Tags <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetTags() const;
 
                     /**
-                     * 设置消息tag
+                     * 设置<p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tags 消息tag
+                     * @param _tags <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取消息key
+                     * 获取<p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Keys 消息key
+                     * @return Keys <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetKeys() const;
 
                     /**
-                     * 设置消息key
+                     * 设置<p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _keys 消息key
+                     * @param _keys <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,18 +122,18 @@ namespace TencentCloud
                     bool KeysHasBeenSet() const;
 
                     /**
-                     * 获取客户端地址	
+                     * 获取<p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ProducerAddr 客户端地址	
+                     * @return ProducerAddr <p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetProducerAddr() const;
 
                     /**
-                     * 设置客户端地址	
+                     * 设置<p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _producerAddr 客户端地址	
+                     * @param _producerAddr <p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -147,18 +147,18 @@ namespace TencentCloud
                     bool ProducerAddrHasBeenSet() const;
 
                     /**
-                     * 获取消息发送时间	
+                     * 获取<p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ProduceTime 消息发送时间	
+                     * @return ProduceTime <p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetProduceTime() const;
 
                     /**
-                     * 设置消息发送时间	
+                     * 设置<p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _produceTime 消息发送时间	
+                     * @param _produceTime <p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -172,18 +172,18 @@ namespace TencentCloud
                     bool ProduceTimeHasBeenSet() const;
 
                     /**
-                     * 获取死信重发次数	
+                     * 获取<p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DeadLetterResendTimes 死信重发次数	
+                     * @return DeadLetterResendTimes <p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetDeadLetterResendTimes() const;
 
                     /**
-                     * 设置死信重发次数	
+                     * 设置<p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _deadLetterResendTimes 死信重发次数	
+                     * @param _deadLetterResendTimes <p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -197,18 +197,18 @@ namespace TencentCloud
                     bool DeadLetterResendTimesHasBeenSet() const;
 
                     /**
-                     * 获取死信重发成功次数
+                     * 获取<p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DeadLetterResendSuccessTimes 死信重发成功次数
+                     * @return DeadLetterResendSuccessTimes <p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetDeadLetterResendSuccessTimes() const;
 
                     /**
-                     * 设置死信重发成功次数
+                     * 设置<p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _deadLetterResendSuccessTimes 死信重发成功次数
+                     * @param _deadLetterResendSuccessTimes <p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -221,56 +221,88 @@ namespace TencentCloud
                      */
                     bool DeadLetterResendSuccessTimesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return EnterDeadLetterTime <p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetEnterDeadLetterTime() const;
+
+                    /**
+                     * 设置<p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _enterDeadLetterTime <p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetEnterDeadLetterTime(const std::string& _enterDeadLetterTime);
+
+                    /**
+                     * 判断参数 EnterDeadLetterTime 是否已赋值
+                     * @return EnterDeadLetterTime 是否已赋值
+                     * 
+                     */
+                    bool EnterDeadLetterTimeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 消息ID
+                     * <p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_msgId;
                     bool m_msgIdHasBeenSet;
 
                     /**
-                     * 消息tag
+                     * <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * 消息key
+                     * <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_keys;
                     bool m_keysHasBeenSet;
 
                     /**
-                     * 客户端地址	
+                     * <p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_producerAddr;
                     bool m_producerAddrHasBeenSet;
 
                     /**
-                     * 消息发送时间	
+                     * <p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_produceTime;
                     bool m_produceTimeHasBeenSet;
 
                     /**
-                     * 死信重发次数	
+                     * <p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_deadLetterResendTimes;
                     bool m_deadLetterResendTimesHasBeenSet;
 
                     /**
-                     * 死信重发成功次数
+                     * <p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_deadLetterResendSuccessTimes;
                     bool m_deadLetterResendSuccessTimesHasBeenSet;
+
+                    /**
+                     * <p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_enterDeadLetterTime;
+                    bool m_enterDeadLetterTimeHasBeenSet;
 
                 };
             }

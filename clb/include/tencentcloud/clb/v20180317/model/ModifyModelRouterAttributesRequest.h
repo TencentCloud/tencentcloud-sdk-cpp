@@ -409,6 +409,27 @@ namespace TencentCloud
                      */
                     bool QoSConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * @return InferenceTimeoutSeconds <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * 
+                     */
+                    int64_t GetInferenceTimeoutSeconds() const;
+
+                    /**
+                     * 设置<p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * @param _inferenceTimeoutSeconds <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * 
+                     */
+                    void SetInferenceTimeoutSeconds(const int64_t& _inferenceTimeoutSeconds);
+
+                    /**
+                     * 判断参数 InferenceTimeoutSeconds 是否已赋值
+                     * @return InferenceTimeoutSeconds 是否已赋值
+                     * 
+                     */
+                    bool InferenceTimeoutSecondsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -512,6 +533,12 @@ namespace TencentCloud
                      */
                     QoSConfig m_qoSConfig;
                     bool m_qoSConfigHasBeenSet;
+
+                    /**
+                     * <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     */
+                    int64_t m_inferenceTimeoutSeconds;
+                    bool m_inferenceTimeoutSecondsHasBeenSet;
 
                 };
             }

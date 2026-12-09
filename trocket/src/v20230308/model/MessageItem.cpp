@@ -27,7 +27,8 @@ MessageItem::MessageItem() :
     m_producerAddrHasBeenSet(false),
     m_produceTimeHasBeenSet(false),
     m_deadLetterResendTimesHasBeenSet(false),
-    m_deadLetterResendSuccessTimesHasBeenSet(false)
+    m_deadLetterResendSuccessTimesHasBeenSet(false),
+    m_enterDeadLetterTimeHasBeenSet(false)
 {
 }
 
@@ -106,6 +107,16 @@ CoreInternalOutcome MessageItem::Deserialize(const rapidjson::Value &value)
         m_deadLetterResendSuccessTimesHasBeenSet = true;
     }
 
+    if (value.HasMember("EnterDeadLetterTime") && !value["EnterDeadLetterTime"].IsNull())
+    {
+        if (!value["EnterDeadLetterTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `MessageItem.EnterDeadLetterTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_enterDeadLetterTime = string(value["EnterDeadLetterTime"].GetString());
+        m_enterDeadLetterTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -167,6 +178,14 @@ void MessageItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "DeadLetterResendSuccessTimes";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_deadLetterResendSuccessTimes, allocator);
+    }
+
+    if (m_enterDeadLetterTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnterDeadLetterTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_enterDeadLetterTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -282,5 +301,21 @@ void MessageItem::SetDeadLetterResendSuccessTimes(const int64_t& _deadLetterRese
 bool MessageItem::DeadLetterResendSuccessTimesHasBeenSet() const
 {
     return m_deadLetterResendSuccessTimesHasBeenSet;
+}
+
+string MessageItem::GetEnterDeadLetterTime() const
+{
+    return m_enterDeadLetterTime;
+}
+
+void MessageItem::SetEnterDeadLetterTime(const string& _enterDeadLetterTime)
+{
+    m_enterDeadLetterTime = _enterDeadLetterTime;
+    m_enterDeadLetterTimeHasBeenSet = true;
+}
+
+bool MessageItem::EnterDeadLetterTimeHasBeenSet() const
+{
+    return m_enterDeadLetterTimeHasBeenSet;
 }
 

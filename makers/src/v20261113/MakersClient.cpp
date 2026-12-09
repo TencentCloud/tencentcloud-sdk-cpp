@@ -40,6 +40,56 @@ MakersClient::MakersClient(const Credential &credential, const string &region, c
 }
 
 
+MakersClient::BindDatabaseOutcome MakersClient::BindDatabase(const BindDatabaseRequest &request)
+{
+    auto outcome = MakeRequest(request, "BindDatabase");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BindDatabaseResponse rsp = BindDatabaseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BindDatabaseOutcome(rsp);
+        else
+            return BindDatabaseOutcome(o.GetError());
+    }
+    else
+    {
+        return BindDatabaseOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::BindDatabaseAsync(const BindDatabaseRequest& request, const BindDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BindDatabaseRequest&;
+    using Resp = BindDatabaseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BindDatabase", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::BindDatabaseOutcomeCallable MakersClient::BindDatabaseCallable(const BindDatabaseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BindDatabaseOutcome>>();
+    BindDatabaseAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const BindDatabaseRequest&,
+        BindDatabaseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::BlockProjectOutcome MakersClient::BlockProject(const BlockProjectRequest &request)
 {
     auto outcome = MakeRequest(request, "BlockProject");
@@ -132,6 +182,56 @@ MakersClient::CancelDeploymentOutcomeCallable MakersClient::CancelDeploymentCall
         const MakersClient*,
         const CancelDeploymentRequest&,
         CancelDeploymentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::CreateDatabaseOutcome MakersClient::CreateDatabase(const CreateDatabaseRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateDatabase");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateDatabaseResponse rsp = CreateDatabaseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateDatabaseOutcome(rsp);
+        else
+            return CreateDatabaseOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateDatabaseOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::CreateDatabaseAsync(const CreateDatabaseRequest& request, const CreateDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateDatabaseRequest&;
+    using Resp = CreateDatabaseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateDatabase", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::CreateDatabaseOutcomeCallable MakersClient::CreateDatabaseCallable(const CreateDatabaseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateDatabaseOutcome>>();
+    CreateDatabaseAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const CreateDatabaseRequest&,
+        CreateDatabaseOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -340,6 +440,56 @@ MakersClient::CreateZoneCustomDomainOutcomeCallable MakersClient::CreateZoneCust
     return prom->get_future();
 }
 
+MakersClient::DeleteDatabaseOutcome MakersClient::DeleteDatabase(const DeleteDatabaseRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteDatabase");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteDatabaseResponse rsp = DeleteDatabaseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteDatabaseOutcome(rsp);
+        else
+            return DeleteDatabaseOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteDatabaseOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DeleteDatabaseAsync(const DeleteDatabaseRequest& request, const DeleteDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteDatabaseRequest&;
+    using Resp = DeleteDatabaseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteDatabase", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DeleteDatabaseOutcomeCallable MakersClient::DeleteDatabaseCallable(const DeleteDatabaseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteDatabaseOutcome>>();
+    DeleteDatabaseAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DeleteDatabaseRequest&,
+        DeleteDatabaseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DeleteProjectOutcome MakersClient::DeleteProject(const DeleteProjectRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteProject");
@@ -540,6 +690,206 @@ MakersClient::DeleteTokensOutcomeCallable MakersClient::DeleteTokensCallable(con
     return prom->get_future();
 }
 
+MakersClient::DescribeAgentMetricsByZoneOutcome MakersClient::DescribeAgentMetricsByZone(const DescribeAgentMetricsByZoneRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAgentMetricsByZone");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAgentMetricsByZoneResponse rsp = DescribeAgentMetricsByZoneResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAgentMetricsByZoneOutcome(rsp);
+        else
+            return DescribeAgentMetricsByZoneOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAgentMetricsByZoneOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeAgentMetricsByZoneAsync(const DescribeAgentMetricsByZoneRequest& request, const DescribeAgentMetricsByZoneAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAgentMetricsByZoneRequest&;
+    using Resp = DescribeAgentMetricsByZoneResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAgentMetricsByZone", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeAgentMetricsByZoneOutcomeCallable MakersClient::DescribeAgentMetricsByZoneCallable(const DescribeAgentMetricsByZoneRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAgentMetricsByZoneOutcome>>();
+    DescribeAgentMetricsByZoneAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeAgentMetricsByZoneRequest&,
+        DescribeAgentMetricsByZoneOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeBlobStatsOutcome MakersClient::DescribeBlobStats(const DescribeBlobStatsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeBlobStats");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeBlobStatsResponse rsp = DescribeBlobStatsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeBlobStatsOutcome(rsp);
+        else
+            return DescribeBlobStatsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeBlobStatsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeBlobStatsAsync(const DescribeBlobStatsRequest& request, const DescribeBlobStatsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeBlobStatsRequest&;
+    using Resp = DescribeBlobStatsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeBlobStats", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeBlobStatsOutcomeCallable MakersClient::DescribeBlobStatsCallable(const DescribeBlobStatsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeBlobStatsOutcome>>();
+    DescribeBlobStatsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeBlobStatsRequest&,
+        DescribeBlobStatsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeCloudFunctionMetricsOutcome MakersClient::DescribeCloudFunctionMetrics(const DescribeCloudFunctionMetricsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudFunctionMetrics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudFunctionMetricsResponse rsp = DescribeCloudFunctionMetricsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudFunctionMetricsOutcome(rsp);
+        else
+            return DescribeCloudFunctionMetricsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudFunctionMetricsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeCloudFunctionMetricsAsync(const DescribeCloudFunctionMetricsRequest& request, const DescribeCloudFunctionMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudFunctionMetricsRequest&;
+    using Resp = DescribeCloudFunctionMetricsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudFunctionMetrics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeCloudFunctionMetricsOutcomeCallable MakersClient::DescribeCloudFunctionMetricsCallable(const DescribeCloudFunctionMetricsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudFunctionMetricsOutcome>>();
+    DescribeCloudFunctionMetricsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeCloudFunctionMetricsRequest&,
+        DescribeCloudFunctionMetricsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeCloudFunctionProjectRequestCountOutcome MakersClient::DescribeCloudFunctionProjectRequestCount(const DescribeCloudFunctionProjectRequestCountRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudFunctionProjectRequestCount");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudFunctionProjectRequestCountResponse rsp = DescribeCloudFunctionProjectRequestCountResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudFunctionProjectRequestCountOutcome(rsp);
+        else
+            return DescribeCloudFunctionProjectRequestCountOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudFunctionProjectRequestCountOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeCloudFunctionProjectRequestCountAsync(const DescribeCloudFunctionProjectRequestCountRequest& request, const DescribeCloudFunctionProjectRequestCountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudFunctionProjectRequestCountRequest&;
+    using Resp = DescribeCloudFunctionProjectRequestCountResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudFunctionProjectRequestCount", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeCloudFunctionProjectRequestCountOutcomeCallable MakersClient::DescribeCloudFunctionProjectRequestCountCallable(const DescribeCloudFunctionProjectRequestCountRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudFunctionProjectRequestCountOutcome>>();
+    DescribeCloudFunctionProjectRequestCountAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeCloudFunctionProjectRequestCountRequest&,
+        DescribeCloudFunctionProjectRequestCountOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DescribeCosTempTokenOutcome MakersClient::DescribeCosTempToken(const DescribeCosTempTokenRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCosTempToken");
@@ -582,6 +932,256 @@ MakersClient::DescribeCosTempTokenOutcomeCallable MakersClient::DescribeCosTempT
         const MakersClient*,
         const DescribeCosTempTokenRequest&,
         DescribeCosTempTokenOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeDatabaseBindingsOutcome MakersClient::DescribeDatabaseBindings(const DescribeDatabaseBindingsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDatabaseBindings");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDatabaseBindingsResponse rsp = DescribeDatabaseBindingsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDatabaseBindingsOutcome(rsp);
+        else
+            return DescribeDatabaseBindingsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDatabaseBindingsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeDatabaseBindingsAsync(const DescribeDatabaseBindingsRequest& request, const DescribeDatabaseBindingsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDatabaseBindingsRequest&;
+    using Resp = DescribeDatabaseBindingsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDatabaseBindings", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeDatabaseBindingsOutcomeCallable MakersClient::DescribeDatabaseBindingsCallable(const DescribeDatabaseBindingsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDatabaseBindingsOutcome>>();
+    DescribeDatabaseBindingsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeDatabaseBindingsRequest&,
+        DescribeDatabaseBindingsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeDatabaseDetailOutcome MakersClient::DescribeDatabaseDetail(const DescribeDatabaseDetailRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDatabaseDetail");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDatabaseDetailResponse rsp = DescribeDatabaseDetailResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDatabaseDetailOutcome(rsp);
+        else
+            return DescribeDatabaseDetailOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDatabaseDetailOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeDatabaseDetailAsync(const DescribeDatabaseDetailRequest& request, const DescribeDatabaseDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDatabaseDetailRequest&;
+    using Resp = DescribeDatabaseDetailResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDatabaseDetail", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeDatabaseDetailOutcomeCallable MakersClient::DescribeDatabaseDetailCallable(const DescribeDatabaseDetailRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDatabaseDetailOutcome>>();
+    DescribeDatabaseDetailAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeDatabaseDetailRequest&,
+        DescribeDatabaseDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeDatabaseObjectsOutcome MakersClient::DescribeDatabaseObjects(const DescribeDatabaseObjectsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDatabaseObjects");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDatabaseObjectsResponse rsp = DescribeDatabaseObjectsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDatabaseObjectsOutcome(rsp);
+        else
+            return DescribeDatabaseObjectsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDatabaseObjectsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeDatabaseObjectsAsync(const DescribeDatabaseObjectsRequest& request, const DescribeDatabaseObjectsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDatabaseObjectsRequest&;
+    using Resp = DescribeDatabaseObjectsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDatabaseObjects", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeDatabaseObjectsOutcomeCallable MakersClient::DescribeDatabaseObjectsCallable(const DescribeDatabaseObjectsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDatabaseObjectsOutcome>>();
+    DescribeDatabaseObjectsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeDatabaseObjectsRequest&,
+        DescribeDatabaseObjectsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeDatabaseQuotaOutcome MakersClient::DescribeDatabaseQuota(const DescribeDatabaseQuotaRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDatabaseQuota");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDatabaseQuotaResponse rsp = DescribeDatabaseQuotaResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDatabaseQuotaOutcome(rsp);
+        else
+            return DescribeDatabaseQuotaOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDatabaseQuotaOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeDatabaseQuotaAsync(const DescribeDatabaseQuotaRequest& request, const DescribeDatabaseQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDatabaseQuotaRequest&;
+    using Resp = DescribeDatabaseQuotaResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDatabaseQuota", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeDatabaseQuotaOutcomeCallable MakersClient::DescribeDatabaseQuotaCallable(const DescribeDatabaseQuotaRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDatabaseQuotaOutcome>>();
+    DescribeDatabaseQuotaAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeDatabaseQuotaRequest&,
+        DescribeDatabaseQuotaOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeDatabasesOutcome MakersClient::DescribeDatabases(const DescribeDatabasesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDatabases");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDatabasesResponse rsp = DescribeDatabasesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDatabasesOutcome(rsp);
+        else
+            return DescribeDatabasesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDatabasesOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeDatabasesAsync(const DescribeDatabasesRequest& request, const DescribeDatabasesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDatabasesRequest&;
+    using Resp = DescribeDatabasesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDatabases", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeDatabasesOutcomeCallable MakersClient::DescribeDatabasesCallable(const DescribeDatabasesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDatabasesOutcome>>();
+    DescribeDatabasesAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeDatabasesRequest&,
+        DescribeDatabasesOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -740,6 +1340,56 @@ MakersClient::DescribeEnvironmentsOutcomeCallable MakersClient::DescribeEnvironm
     return prom->get_future();
 }
 
+MakersClient::DescribeProjectDatabasesOutcome MakersClient::DescribeProjectDatabases(const DescribeProjectDatabasesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeProjectDatabases");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeProjectDatabasesResponse rsp = DescribeProjectDatabasesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeProjectDatabasesOutcome(rsp);
+        else
+            return DescribeProjectDatabasesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeProjectDatabasesOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeProjectDatabasesAsync(const DescribeProjectDatabasesRequest& request, const DescribeProjectDatabasesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeProjectDatabasesRequest&;
+    using Resp = DescribeProjectDatabasesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeProjectDatabases", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeProjectDatabasesOutcomeCallable MakersClient::DescribeProjectDatabasesCallable(const DescribeProjectDatabasesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeProjectDatabasesOutcome>>();
+    DescribeProjectDatabasesAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeProjectDatabasesRequest&,
+        DescribeProjectDatabasesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DescribeProjectEnvsOutcome MakersClient::DescribeProjectEnvs(const DescribeProjectEnvsRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeProjectEnvs");
@@ -840,6 +1490,156 @@ MakersClient::DescribeProjectsOutcomeCallable MakersClient::DescribeProjectsCall
     return prom->get_future();
 }
 
+MakersClient::DescribeTimingFunctionAnalysisDataOutcome MakersClient::DescribeTimingFunctionAnalysisData(const DescribeTimingFunctionAnalysisDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeTimingFunctionAnalysisData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeTimingFunctionAnalysisDataResponse rsp = DescribeTimingFunctionAnalysisDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeTimingFunctionAnalysisDataOutcome(rsp);
+        else
+            return DescribeTimingFunctionAnalysisDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeTimingFunctionAnalysisDataOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeTimingFunctionAnalysisDataAsync(const DescribeTimingFunctionAnalysisDataRequest& request, const DescribeTimingFunctionAnalysisDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeTimingFunctionAnalysisDataRequest&;
+    using Resp = DescribeTimingFunctionAnalysisDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeTimingFunctionAnalysisData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeTimingFunctionAnalysisDataOutcomeCallable MakersClient::DescribeTimingFunctionAnalysisDataCallable(const DescribeTimingFunctionAnalysisDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeTimingFunctionAnalysisDataOutcome>>();
+    DescribeTimingFunctionAnalysisDataAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeTimingFunctionAnalysisDataRequest&,
+        DescribeTimingFunctionAnalysisDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeTimingFunctionRequestCountDataOutcome MakersClient::DescribeTimingFunctionRequestCountData(const DescribeTimingFunctionRequestCountDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeTimingFunctionRequestCountData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeTimingFunctionRequestCountDataResponse rsp = DescribeTimingFunctionRequestCountDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeTimingFunctionRequestCountDataOutcome(rsp);
+        else
+            return DescribeTimingFunctionRequestCountDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeTimingFunctionRequestCountDataOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeTimingFunctionRequestCountDataAsync(const DescribeTimingFunctionRequestCountDataRequest& request, const DescribeTimingFunctionRequestCountDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeTimingFunctionRequestCountDataRequest&;
+    using Resp = DescribeTimingFunctionRequestCountDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeTimingFunctionRequestCountData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeTimingFunctionRequestCountDataOutcomeCallable MakersClient::DescribeTimingFunctionRequestCountDataCallable(const DescribeTimingFunctionRequestCountDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeTimingFunctionRequestCountDataOutcome>>();
+    DescribeTimingFunctionRequestCountDataAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeTimingFunctionRequestCountDataRequest&,
+        DescribeTimingFunctionRequestCountDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeTimingL7StatusCategoryDataOutcome MakersClient::DescribeTimingL7StatusCategoryData(const DescribeTimingL7StatusCategoryDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeTimingL7StatusCategoryData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeTimingL7StatusCategoryDataResponse rsp = DescribeTimingL7StatusCategoryDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeTimingL7StatusCategoryDataOutcome(rsp);
+        else
+            return DescribeTimingL7StatusCategoryDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeTimingL7StatusCategoryDataOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeTimingL7StatusCategoryDataAsync(const DescribeTimingL7StatusCategoryDataRequest& request, const DescribeTimingL7StatusCategoryDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeTimingL7StatusCategoryDataRequest&;
+    using Resp = DescribeTimingL7StatusCategoryDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeTimingL7StatusCategoryData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeTimingL7StatusCategoryDataOutcomeCallable MakersClient::DescribeTimingL7StatusCategoryDataCallable(const DescribeTimingL7StatusCategoryDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeTimingL7StatusCategoryDataOutcome>>();
+    DescribeTimingL7StatusCategoryDataAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeTimingL7StatusCategoryDataRequest&,
+        DescribeTimingL7StatusCategoryDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DescribeZoneCustomDomainsOutcome MakersClient::DescribeZoneCustomDomains(const DescribeZoneCustomDomainsRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeZoneCustomDomains");
@@ -882,6 +1682,156 @@ MakersClient::DescribeZoneCustomDomainsOutcomeCallable MakersClient::DescribeZon
         const MakersClient*,
         const DescribeZoneCustomDomainsRequest&,
         DescribeZoneCustomDomainsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeZoneL7AnalysisDataOutcome MakersClient::DescribeZoneL7AnalysisData(const DescribeZoneL7AnalysisDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeZoneL7AnalysisData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeZoneL7AnalysisDataResponse rsp = DescribeZoneL7AnalysisDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeZoneL7AnalysisDataOutcome(rsp);
+        else
+            return DescribeZoneL7AnalysisDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeZoneL7AnalysisDataOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeZoneL7AnalysisDataAsync(const DescribeZoneL7AnalysisDataRequest& request, const DescribeZoneL7AnalysisDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeZoneL7AnalysisDataRequest&;
+    using Resp = DescribeZoneL7AnalysisDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeZoneL7AnalysisData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeZoneL7AnalysisDataOutcomeCallable MakersClient::DescribeZoneL7AnalysisDataCallable(const DescribeZoneL7AnalysisDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeZoneL7AnalysisDataOutcome>>();
+    DescribeZoneL7AnalysisDataAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeZoneL7AnalysisDataRequest&,
+        DescribeZoneL7AnalysisDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::ExecuteDatabaseStatementOutcome MakersClient::ExecuteDatabaseStatement(const ExecuteDatabaseStatementRequest &request)
+{
+    auto outcome = MakeRequest(request, "ExecuteDatabaseStatement");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ExecuteDatabaseStatementResponse rsp = ExecuteDatabaseStatementResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ExecuteDatabaseStatementOutcome(rsp);
+        else
+            return ExecuteDatabaseStatementOutcome(o.GetError());
+    }
+    else
+    {
+        return ExecuteDatabaseStatementOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ExecuteDatabaseStatementAsync(const ExecuteDatabaseStatementRequest& request, const ExecuteDatabaseStatementAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ExecuteDatabaseStatementRequest&;
+    using Resp = ExecuteDatabaseStatementResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ExecuteDatabaseStatement", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ExecuteDatabaseStatementOutcomeCallable MakersClient::ExecuteDatabaseStatementCallable(const ExecuteDatabaseStatementRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ExecuteDatabaseStatementOutcome>>();
+    ExecuteDatabaseStatementAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ExecuteDatabaseStatementRequest&,
+        ExecuteDatabaseStatementOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::ModifyDatabaseBindingOutcome MakersClient::ModifyDatabaseBinding(const ModifyDatabaseBindingRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyDatabaseBinding");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyDatabaseBindingResponse rsp = ModifyDatabaseBindingResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyDatabaseBindingOutcome(rsp);
+        else
+            return ModifyDatabaseBindingOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyDatabaseBindingOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ModifyDatabaseBindingAsync(const ModifyDatabaseBindingRequest& request, const ModifyDatabaseBindingAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyDatabaseBindingRequest&;
+    using Resp = ModifyDatabaseBindingResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyDatabaseBinding", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ModifyDatabaseBindingOutcomeCallable MakersClient::ModifyDatabaseBindingCallable(const ModifyDatabaseBindingRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyDatabaseBindingOutcome>>();
+    ModifyDatabaseBindingAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ModifyDatabaseBindingRequest&,
+        ModifyDatabaseBindingOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1040,6 +1990,56 @@ MakersClient::ModifyZoneCustomDomainEnvOutcomeCallable MakersClient::ModifyZoneC
     return prom->get_future();
 }
 
+MakersClient::RevealDatabaseCredentialOutcome MakersClient::RevealDatabaseCredential(const RevealDatabaseCredentialRequest &request)
+{
+    auto outcome = MakeRequest(request, "RevealDatabaseCredential");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        RevealDatabaseCredentialResponse rsp = RevealDatabaseCredentialResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return RevealDatabaseCredentialOutcome(rsp);
+        else
+            return RevealDatabaseCredentialOutcome(o.GetError());
+    }
+    else
+    {
+        return RevealDatabaseCredentialOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::RevealDatabaseCredentialAsync(const RevealDatabaseCredentialRequest& request, const RevealDatabaseCredentialAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const RevealDatabaseCredentialRequest&;
+    using Resp = RevealDatabaseCredentialResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "RevealDatabaseCredential", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::RevealDatabaseCredentialOutcomeCallable MakersClient::RevealDatabaseCredentialCallable(const RevealDatabaseCredentialRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<RevealDatabaseCredentialOutcome>>();
+    RevealDatabaseCredentialAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const RevealDatabaseCredentialRequest&,
+        RevealDatabaseCredentialOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::RevertDeploymentOutcome MakersClient::RevertDeployment(const RevertDeploymentRequest &request)
 {
     auto outcome = MakeRequest(request, "RevertDeployment");
@@ -1082,6 +2082,106 @@ MakersClient::RevertDeploymentOutcomeCallable MakersClient::RevertDeploymentCall
         const MakersClient*,
         const RevertDeploymentRequest&,
         RevertDeploymentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::RotateDatabaseCredentialOutcome MakersClient::RotateDatabaseCredential(const RotateDatabaseCredentialRequest &request)
+{
+    auto outcome = MakeRequest(request, "RotateDatabaseCredential");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        RotateDatabaseCredentialResponse rsp = RotateDatabaseCredentialResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return RotateDatabaseCredentialOutcome(rsp);
+        else
+            return RotateDatabaseCredentialOutcome(o.GetError());
+    }
+    else
+    {
+        return RotateDatabaseCredentialOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::RotateDatabaseCredentialAsync(const RotateDatabaseCredentialRequest& request, const RotateDatabaseCredentialAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const RotateDatabaseCredentialRequest&;
+    using Resp = RotateDatabaseCredentialResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "RotateDatabaseCredential", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::RotateDatabaseCredentialOutcomeCallable MakersClient::RotateDatabaseCredentialCallable(const RotateDatabaseCredentialRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<RotateDatabaseCredentialOutcome>>();
+    RotateDatabaseCredentialAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const RotateDatabaseCredentialRequest&,
+        RotateDatabaseCredentialOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::UnbindDatabaseOutcome MakersClient::UnbindDatabase(const UnbindDatabaseRequest &request)
+{
+    auto outcome = MakeRequest(request, "UnbindDatabase");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UnbindDatabaseResponse rsp = UnbindDatabaseResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UnbindDatabaseOutcome(rsp);
+        else
+            return UnbindDatabaseOutcome(o.GetError());
+    }
+    else
+    {
+        return UnbindDatabaseOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::UnbindDatabaseAsync(const UnbindDatabaseRequest& request, const UnbindDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UnbindDatabaseRequest&;
+    using Resp = UnbindDatabaseResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UnbindDatabase", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::UnbindDatabaseOutcomeCallable MakersClient::UnbindDatabaseCallable(const UnbindDatabaseRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UnbindDatabaseOutcome>>();
+    UnbindDatabaseAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const UnbindDatabaseRequest&,
+        UnbindDatabaseOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

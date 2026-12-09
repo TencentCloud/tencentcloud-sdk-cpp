@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取新接口此字段失效，默认返回空字符串
-                     * @return Context 新接口此字段失效，默认返回空字符串
+                     * 获取<p>新接口此字段失效，默认返回空字符串</p>
+                     * @return Context <p>新接口此字段失效，默认返回空字符串</p>
                      * 
                      */
                     std::string GetContext() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool ContextHasBeenSet() const;
 
                     /**
-                     * 获取日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
-                     * @return ListOver 日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
+                     * 获取<p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
+                     * @return ListOver <p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
                      * 
                      */
                     bool GetListOver() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool ListOverHasBeenSet() const;
 
                     /**
-                     * 获取返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
-                     * @return Analysis 返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
+                     * 获取<p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
+                     * @return Analysis <p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
                      * 
                      */
                     bool GetAnalysis() const;
@@ -88,10 +88,8 @@ namespace TencentCloud
                     bool AnalysisHasBeenSet() const;
 
                     /**
-                     * 获取如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ColNames 如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+                     * @return ColNames <p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
                      * @deprecated
                      */
                     std::vector<std::string> GetColNames() const;
@@ -104,10 +102,8 @@ namespace TencentCloud
                     bool ColNamesHasBeenSet() const;
 
                     /**
-                     * 获取日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
-                     * @return Results 日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+                     * 获取<p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
+                     * @return Results <p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
                      * 
                      */
                     std::vector<AccessLogInfo> GetResults() const;
@@ -120,10 +116,8 @@ namespace TencentCloud
                     bool ResultsHasBeenSet() const;
 
                     /**
-                     * 获取日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
-                     * @return AnalysisResults 日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+                     * 获取<p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
+                     * @return AnalysisResults <p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
                      * @deprecated
                      */
                     std::vector<AccessLogItems> GetAnalysisResults() const;
@@ -138,40 +132,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 新接口此字段失效，默认返回空字符串
+                     * <p>新接口此字段失效，默认返回空字符串</p>
                      */
                     std::string m_context;
                     bool m_contextHasBeenSet;
 
                     /**
-                     * 日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
+                     * <p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
                      */
                     bool m_listOver;
                     bool m_listOverHasBeenSet;
 
                     /**
-                     * 返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
+                     * <p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
                      */
                     bool m_analysis;
                     bool m_analysisHasBeenSet;
 
                     /**
-                     * 如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
                      */
                     std::vector<std::string> m_colNames;
                     bool m_colNamesHasBeenSet;
 
                     /**
-                     * 日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+                     * <p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
                      */
                     std::vector<AccessLogInfo> m_results;
                     bool m_resultsHasBeenSet;
 
                     /**
-                     * 日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+                     * <p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
                      */
                     std::vector<AccessLogItems> m_analysisResults;
                     bool m_analysisResultsHasBeenSet;

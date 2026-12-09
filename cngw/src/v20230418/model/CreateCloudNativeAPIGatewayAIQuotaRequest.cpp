@@ -36,7 +36,11 @@ CreateCloudNativeAPIGatewayAIQuotaRequest::CreateCloudNativeAPIGatewayAIQuotaReq
     m_subResourceTypeHasBeenSet(false),
     m_subResourcesHasBeenSet(false),
     m_setExceedPercentageHasBeenSet(false),
-    m_exceedPercentageHasBeenSet(false)
+    m_exceedPercentageHasBeenSet(false),
+    m_quotaCarryOverEnabledHasBeenSet(false),
+    m_quotaCarryOverLimitHasBeenSet(false),
+    m_userScopeHasBeenSet(false),
+    m_userIdHasBeenSet(false)
 {
 }
 
@@ -164,6 +168,38 @@ string CreateCloudNativeAPIGatewayAIQuotaRequest::ToJsonString() const
         string key = "ExceedPercentage";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_exceedPercentage, allocator);
+    }
+
+    if (m_quotaCarryOverEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryOverEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_quotaCarryOverEnabled, allocator);
+    }
+
+    if (m_quotaCarryOverLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QuotaCarryOverLimit";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_quotaCarryOverLimit, allocator);
+    }
+
+    if (m_userScopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserScope";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_userScope.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_userId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -396,6 +432,70 @@ void CreateCloudNativeAPIGatewayAIQuotaRequest::SetExceedPercentage(const uint64
 bool CreateCloudNativeAPIGatewayAIQuotaRequest::ExceedPercentageHasBeenSet() const
 {
     return m_exceedPercentageHasBeenSet;
+}
+
+bool CreateCloudNativeAPIGatewayAIQuotaRequest::GetQuotaCarryOverEnabled() const
+{
+    return m_quotaCarryOverEnabled;
+}
+
+void CreateCloudNativeAPIGatewayAIQuotaRequest::SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled)
+{
+    m_quotaCarryOverEnabled = _quotaCarryOverEnabled;
+    m_quotaCarryOverEnabledHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayAIQuotaRequest::QuotaCarryOverEnabledHasBeenSet() const
+{
+    return m_quotaCarryOverEnabledHasBeenSet;
+}
+
+uint64_t CreateCloudNativeAPIGatewayAIQuotaRequest::GetQuotaCarryOverLimit() const
+{
+    return m_quotaCarryOverLimit;
+}
+
+void CreateCloudNativeAPIGatewayAIQuotaRequest::SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit)
+{
+    m_quotaCarryOverLimit = _quotaCarryOverLimit;
+    m_quotaCarryOverLimitHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayAIQuotaRequest::QuotaCarryOverLimitHasBeenSet() const
+{
+    return m_quotaCarryOverLimitHasBeenSet;
+}
+
+string CreateCloudNativeAPIGatewayAIQuotaRequest::GetUserScope() const
+{
+    return m_userScope;
+}
+
+void CreateCloudNativeAPIGatewayAIQuotaRequest::SetUserScope(const string& _userScope)
+{
+    m_userScope = _userScope;
+    m_userScopeHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayAIQuotaRequest::UserScopeHasBeenSet() const
+{
+    return m_userScopeHasBeenSet;
+}
+
+string CreateCloudNativeAPIGatewayAIQuotaRequest::GetUserId() const
+{
+    return m_userId;
+}
+
+void CreateCloudNativeAPIGatewayAIQuotaRequest::SetUserId(const string& _userId)
+{
+    m_userId = _userId;
+    m_userIdHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayAIQuotaRequest::UserIdHasBeenSet() const
+{
+    return m_userIdHasBeenSet;
 }
 
 

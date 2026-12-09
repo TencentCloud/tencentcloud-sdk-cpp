@@ -36,7 +36,9 @@ UserGroupInfo::UserGroupInfo() :
     m_keyCountHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_createdTimeHasBeenSet(false),
-    m_modifiedTimeHasBeenSet(false)
+    m_modifiedTimeHasBeenSet(false),
+    m_rotationConfigHasBeenSet(false),
+    m_qoSPriorityHasBeenSet(false)
 {
 }
 
@@ -231,6 +233,33 @@ CoreInternalOutcome UserGroupInfo::Deserialize(const rapidjson::Value &value)
         m_modifiedTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("RotationConfig") && !value["RotationConfig"].IsNull())
+    {
+        if (!value["RotationConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserGroupInfo.RotationConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_rotationConfig.Deserialize(value["RotationConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_rotationConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("QoSPriority") && !value["QoSPriority"].IsNull())
+    {
+        if (!value["QoSPriority"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserGroupInfo.QoSPriority` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_qoSPriority = value["QoSPriority"].GetUint64();
+        m_qoSPriorityHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -388,6 +417,23 @@ void UserGroupInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "ModifiedTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_modifiedTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_rotationConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RotationConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_rotationConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_qoSPriorityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QoSPriority";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_qoSPriority, allocator);
     }
 
 }
@@ -647,5 +693,37 @@ void UserGroupInfo::SetModifiedTime(const string& _modifiedTime)
 bool UserGroupInfo::ModifiedTimeHasBeenSet() const
 {
     return m_modifiedTimeHasBeenSet;
+}
+
+RotationConfig UserGroupInfo::GetRotationConfig() const
+{
+    return m_rotationConfig;
+}
+
+void UserGroupInfo::SetRotationConfig(const RotationConfig& _rotationConfig)
+{
+    m_rotationConfig = _rotationConfig;
+    m_rotationConfigHasBeenSet = true;
+}
+
+bool UserGroupInfo::RotationConfigHasBeenSet() const
+{
+    return m_rotationConfigHasBeenSet;
+}
+
+uint64_t UserGroupInfo::GetQoSPriority() const
+{
+    return m_qoSPriority;
+}
+
+void UserGroupInfo::SetQoSPriority(const uint64_t& _qoSPriority)
+{
+    m_qoSPriority = _qoSPriority;
+    m_qoSPriorityHasBeenSet = true;
+}
+
+bool UserGroupInfo::QoSPriorityHasBeenSet() const
+{
+    return m_qoSPriorityHasBeenSet;
 }
 

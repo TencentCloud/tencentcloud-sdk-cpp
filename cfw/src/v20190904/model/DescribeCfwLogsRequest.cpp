@@ -23,12 +23,12 @@ using namespace TencentCloud::Cfw::V20190904::Model;
 using namespace std;
 
 DescribeCfwLogsRequest::DescribeCfwLogsRequest() :
+    m_limitHasBeenSet(false),
     m_logTypeHasBeenSet(false),
+    m_nextTokenHasBeenSet(false),
     m_queryHasBeenSet(false),
     m_startTimeHasBeenSet(false),
-    m_timeRangeHasBeenSet(false),
-    m_limitHasBeenSet(false),
-    m_nextTokenHasBeenSet(false)
+    m_timeRangeHasBeenSet(false)
 {
 }
 
@@ -39,12 +39,28 @@ string DescribeCfwLogsRequest::ToJsonString() const
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
 
+    if (m_limitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Limit";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_limit, allocator);
+    }
+
     if (m_logTypeHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "LogType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_logType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nextTokenHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NextToken";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_nextToken.c_str(), allocator).Move(), allocator);
     }
 
     if (m_queryHasBeenSet)
@@ -71,22 +87,6 @@ string DescribeCfwLogsRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_timeRange.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_limitHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Limit";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_limit, allocator);
-    }
-
-    if (m_nextTokenHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "NextToken";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_nextToken.c_str(), allocator).Move(), allocator);
-    }
-
 
     rapidjson::StringBuffer buffer;
     rapidjson::Writer<rapidjson::StringBuffer> writer(buffer);
@@ -94,6 +94,22 @@ string DescribeCfwLogsRequest::ToJsonString() const
     return buffer.GetString();
 }
 
+
+int64_t DescribeCfwLogsRequest::GetLimit() const
+{
+    return m_limit;
+}
+
+void DescribeCfwLogsRequest::SetLimit(const int64_t& _limit)
+{
+    m_limit = _limit;
+    m_limitHasBeenSet = true;
+}
+
+bool DescribeCfwLogsRequest::LimitHasBeenSet() const
+{
+    return m_limitHasBeenSet;
+}
 
 string DescribeCfwLogsRequest::GetLogType() const
 {
@@ -109,6 +125,22 @@ void DescribeCfwLogsRequest::SetLogType(const string& _logType)
 bool DescribeCfwLogsRequest::LogTypeHasBeenSet() const
 {
     return m_logTypeHasBeenSet;
+}
+
+string DescribeCfwLogsRequest::GetNextToken() const
+{
+    return m_nextToken;
+}
+
+void DescribeCfwLogsRequest::SetNextToken(const string& _nextToken)
+{
+    m_nextToken = _nextToken;
+    m_nextTokenHasBeenSet = true;
+}
+
+bool DescribeCfwLogsRequest::NextTokenHasBeenSet() const
+{
+    return m_nextTokenHasBeenSet;
 }
 
 string DescribeCfwLogsRequest::GetQuery() const
@@ -157,38 +189,6 @@ void DescribeCfwLogsRequest::SetTimeRange(const string& _timeRange)
 bool DescribeCfwLogsRequest::TimeRangeHasBeenSet() const
 {
     return m_timeRangeHasBeenSet;
-}
-
-int64_t DescribeCfwLogsRequest::GetLimit() const
-{
-    return m_limit;
-}
-
-void DescribeCfwLogsRequest::SetLimit(const int64_t& _limit)
-{
-    m_limit = _limit;
-    m_limitHasBeenSet = true;
-}
-
-bool DescribeCfwLogsRequest::LimitHasBeenSet() const
-{
-    return m_limitHasBeenSet;
-}
-
-string DescribeCfwLogsRequest::GetNextToken() const
-{
-    return m_nextToken;
-}
-
-void DescribeCfwLogsRequest::SetNextToken(const string& _nextToken)
-{
-    m_nextToken = _nextToken;
-    m_nextTokenHasBeenSet = true;
-}
-
-bool DescribeCfwLogsRequest::NextTokenHasBeenSet() const
-{
-    return m_nextTokenHasBeenSet;
 }
 
 

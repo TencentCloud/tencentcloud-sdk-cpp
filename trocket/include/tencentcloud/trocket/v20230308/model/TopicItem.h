@@ -344,6 +344,56 @@ namespace TencentCloud
                      */
                     bool AutoExpireTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return CreateTime <p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetCreateTime() const;
+
+                    /**
+                     * 设置<p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _createTime <p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetCreateTime(const int64_t& _createTime);
+
+                    /**
+                     * 判断参数 CreateTime 是否已赋值
+                     * @return CreateTime 是否已赋值
+                     * 
+                     */
+                    bool CreateTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return UpdateTime <p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetUpdateTime() const;
+
+                    /**
+                     * 设置<p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _updateTime <p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetUpdateTime(const int64_t& _updateTime);
+
+                    /**
+                     * 判断参数 UpdateTime 是否已赋值
+                     * @return UpdateTime 是否已赋值
+                     * 
+                     */
+                    bool UpdateTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -429,6 +479,20 @@ namespace TencentCloud
                      */
                     uint64_t m_autoExpireTime;
                     bool m_autoExpireTimeHasBeenSet;
+
+                    /**
+                     * <p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_createTime;
+                    bool m_createTimeHasBeenSet;
+
+                    /**
+                     * <p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_updateTime;
+                    bool m_updateTimeHasBeenSet;
 
                 };
             }

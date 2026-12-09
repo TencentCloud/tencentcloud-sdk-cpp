@@ -41,6 +41,7 @@ set(hai_public_header_model
   include/tencentcloud/hai/v20230812/model/DeleteServiceRequest.h
   include/tencentcloud/hai/v20230812/model/DeploymentConfig.h
   include/tencentcloud/hai/v20230812/model/StartInstanceResponse.h
+  include/tencentcloud/hai/v20230812/model/InquirePriceDeleteServiceRequest.h
   include/tencentcloud/hai/v20230812/model/DescribeInstanceNetworkStatusResponse.h
   include/tencentcloud/hai/v20230812/model/DescribeApplicationsResponse.h
   include/tencentcloud/hai/v20230812/model/NetworkStatus.h
@@ -92,7 +93,9 @@ set(hai_public_header_model
   include/tencentcloud/hai/v20230812/model/TerminateInstancesRequest.h
   include/tencentcloud/hai/v20230812/model/StorageInfo.h
   include/tencentcloud/hai/v20230812/model/DescribeServicesResponse.h
+  include/tencentcloud/hai/v20230812/model/InquirePriceDeleteServiceResponse.h
   include/tencentcloud/hai/v20230812/model/HiCacheInfo.h
+  include/tencentcloud/hai/v20230812/model/ServiceRefundDetail.h
   include/tencentcloud/hai/v20230812/model/Price.h
   include/tencentcloud/hai/v20230812/model/DescribeMuskPromptsRequest.h
   include/tencentcloud/hai/v20230812/model/DescribeInstancesRequest.h
@@ -137,6 +140,7 @@ set(hai_src
   src/v20230812/model/DeleteServiceRequest.cpp
   src/v20230812/model/DeploymentConfig.cpp
   src/v20230812/model/StartInstanceResponse.cpp
+  src/v20230812/model/InquirePriceDeleteServiceRequest.cpp
   src/v20230812/model/DescribeInstanceNetworkStatusResponse.cpp
   src/v20230812/model/DescribeApplicationsResponse.cpp
   src/v20230812/model/NetworkStatus.cpp
@@ -188,7 +192,9 @@ set(hai_src
   src/v20230812/model/TerminateInstancesRequest.cpp
   src/v20230812/model/StorageInfo.cpp
   src/v20230812/model/DescribeServicesResponse.cpp
+  src/v20230812/model/InquirePriceDeleteServiceResponse.cpp
   src/v20230812/model/HiCacheInfo.cpp
+  src/v20230812/model/ServiceRefundDetail.cpp
   src/v20230812/model/Price.cpp
   src/v20230812/model/DescribeMuskPromptsRequest.cpp
   src/v20230812/model/DescribeInstancesRequest.cpp

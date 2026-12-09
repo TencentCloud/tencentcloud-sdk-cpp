@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取授权企业openid，
-                     * @return OrganizationOpenId 授权企业openid，
+                     * 获取<p>授权企业openid，</p>
+                     * @return OrganizationOpenId <p>授权企业openid，</p>
                      * 
                      */
                     std::string GetOrganizationOpenId() const;
 
                     /**
-                     * 设置授权企业openid，
-                     * @param _organizationOpenId 授权企业openid，
+                     * 设置<p>授权企业openid，</p>
+                     * @param _organizationOpenId <p>授权企业openid，</p>
                      * 
                      */
                     void SetOrganizationOpenId(const std::string& _organizationOpenId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool OrganizationOpenIdHasBeenSet() const;
 
                     /**
-                     * 获取授权企业名称	
-                     * @return OrganizationName 授权企业名称	
+                     * 获取<p>授权企业名称</p>
+                     * @return OrganizationName <p>授权企业名称</p>
                      * 
                      */
                     std::string GetOrganizationName() const;
 
                     /**
-                     * 设置授权企业名称	
-                     * @param _organizationName 授权企业名称	
+                     * 设置<p>授权企业名称</p>
+                     * @param _organizationName <p>授权企业名称</p>
                      * 
                      */
                     void SetOrganizationName(const std::string& _organizationName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool OrganizationNameHasBeenSet() const;
 
                     /**
-                     * 获取被授权企业openid，
-                     * @return AuthorizedOrganizationOpenId 被授权企业openid，
+                     * 获取<p>被授权企业openid，</p>
+                     * @return AuthorizedOrganizationOpenId <p>被授权企业openid，</p>
                      * 
                      */
                     std::string GetAuthorizedOrganizationOpenId() const;
 
                     /**
-                     * 设置被授权企业openid，
-                     * @param _authorizedOrganizationOpenId 被授权企业openid，
+                     * 设置<p>被授权企业openid，</p>
+                     * @param _authorizedOrganizationOpenId <p>被授权企业openid，</p>
                      * 
                      */
                     void SetAuthorizedOrganizationOpenId(const std::string& _authorizedOrganizationOpenId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AuthorizedOrganizationOpenIdHasBeenSet() const;
 
                     /**
-                     * 获取被授权企业名称	
-                     * @return AuthorizedOrganizationName 被授权企业名称	
+                     * 获取<p>被授权企业名称</p>
+                     * @return AuthorizedOrganizationName <p>被授权企业名称</p>
                      * 
                      */
                     std::string GetAuthorizedOrganizationName() const;
 
                     /**
-                     * 设置被授权企业名称	
-                     * @param _authorizedOrganizationName 被授权企业名称	
+                     * 设置<p>被授权企业名称</p>
+                     * @param _authorizedOrganizationName <p>被授权企业名称</p>
                      * 
                      */
                     void SetAuthorizedOrganizationName(const std::string& _authorizedOrganizationName);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool AuthorizedOrganizationNameHasBeenSet() const;
 
                     /**
-                     * 获取授权时间，格式为时间戳，单位s	
-                     * @return AuthorizeTime 授权时间，格式为时间戳，单位s	
+                     * 获取<p>授权时间，格式为时间戳，单位s</p>
+                     * @return AuthorizeTime <p>授权时间，格式为时间戳，单位s</p>
                      * 
                      */
                     int64_t GetAuthorizeTime() const;
 
                     /**
-                     * 设置授权时间，格式为时间戳，单位s	
-                     * @param _authorizeTime 授权时间，格式为时间戳，单位s	
+                     * 设置<p>授权时间，格式为时间戳，单位s</p>
+                     * @param _authorizeTime <p>授权时间，格式为时间戳，单位s</p>
                      * 
                      */
                     void SetAuthorizeTime(const int64_t& _authorizeTime);
@@ -151,37 +151,91 @@ namespace TencentCloud
                      */
                     bool AuthorizeTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>授权印章id（仅当授权方式为印章授权时有值）</p>
+                     * @return SealIds <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+                     * 
+                     */
+                    std::vector<std::string> GetSealIds() const;
+
+                    /**
+                     * 设置<p>授权印章id（仅当授权方式为印章授权时有值）</p>
+                     * @param _sealIds <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+                     * 
+                     */
+                    void SetSealIds(const std::vector<std::string>& _sealIds);
+
+                    /**
+                     * 判断参数 SealIds 是否已赋值
+                     * @return SealIds 是否已赋值
+                     * 
+                     */
+                    bool SealIdsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+                     * @return SealTypes <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+                     * 
+                     */
+                    std::vector<std::string> GetSealTypes() const;
+
+                    /**
+                     * 设置<p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+                     * @param _sealTypes <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+                     * 
+                     */
+                    void SetSealTypes(const std::vector<std::string>& _sealTypes);
+
+                    /**
+                     * 判断参数 SealTypes 是否已赋值
+                     * @return SealTypes 是否已赋值
+                     * 
+                     */
+                    bool SealTypesHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 授权企业openid，
+                     * <p>授权企业openid，</p>
                      */
                     std::string m_organizationOpenId;
                     bool m_organizationOpenIdHasBeenSet;
 
                     /**
-                     * 授权企业名称	
+                     * <p>授权企业名称</p>
                      */
                     std::string m_organizationName;
                     bool m_organizationNameHasBeenSet;
 
                     /**
-                     * 被授权企业openid，
+                     * <p>被授权企业openid，</p>
                      */
                     std::string m_authorizedOrganizationOpenId;
                     bool m_authorizedOrganizationOpenIdHasBeenSet;
 
                     /**
-                     * 被授权企业名称	
+                     * <p>被授权企业名称</p>
                      */
                     std::string m_authorizedOrganizationName;
                     bool m_authorizedOrganizationNameHasBeenSet;
 
                     /**
-                     * 授权时间，格式为时间戳，单位s	
+                     * <p>授权时间，格式为时间戳，单位s</p>
                      */
                     int64_t m_authorizeTime;
                     bool m_authorizeTimeHasBeenSet;
+
+                    /**
+                     * <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+                     */
+                    std::vector<std::string> m_sealIds;
+                    bool m_sealIdsHasBeenSet;
+
+                    /**
+                     * <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+                     */
+                    std::vector<std::string> m_sealTypes;
+                    bool m_sealTypesHasBeenSet;
 
                 };
             }

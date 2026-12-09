@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取老版本查询的日志主题ID，新版本传空字符串即可
-                     * @return TopicId 老版本查询的日志主题ID，新版本传空字符串即可
+                     * 获取<p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+                     * @return TopicId <p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置老版本查询的日志主题ID，新版本传空字符串即可
-                     * @param _topicId 老版本查询的日志主题ID，新版本传空字符串即可
+                     * 设置<p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+                     * @param _topicId <p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取要查询的日志的起始时间，Unix时间戳，单位ms
-                     * @return From 要查询的日志的起始时间，Unix时间戳，单位ms
+                     * 获取<p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+                     * @return From <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     int64_t GetFrom() const;
 
                     /**
-                     * 设置要查询的日志的起始时间，Unix时间戳，单位ms
-                     * @param _from 要查询的日志的起始时间，Unix时间戳，单位ms
+                     * 设置<p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+                     * @param _from <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     void SetFrom(const int64_t& _from);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool FromHasBeenSet() const;
 
                     /**
-                     * 获取要查询的日志的结束时间，Unix时间戳，单位ms
-                     * @return To 要查询的日志的结束时间，Unix时间戳，单位ms
+                     * 获取<p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+                     * @return To <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     int64_t GetTo() const;
 
                     /**
-                     * 设置要查询的日志的结束时间，Unix时间戳，单位ms
-                     * @param _to 要查询的日志的结束时间，Unix时间戳，单位ms
+                     * 设置<p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+                     * @param _to <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
                      * 
                      */
                     void SetTo(const int64_t& _to);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ToHasBeenSet() const;
 
                     /**
-                     * 获取查询语句，语句长度最大为4096
-                     * @return Query 查询语句，语句长度最大为4096
+                     * 获取<p>查询语句，语句长度最大为4096</p>
+                     * @return Query <p>查询语句，语句长度最大为4096</p>
                      * 
                      */
                     std::string GetQuery() const;
 
                     /**
-                     * 设置查询语句，语句长度最大为4096
-                     * @param _query 查询语句，语句长度最大为4096
+                     * 设置<p>查询语句，语句长度最大为4096</p>
+                     * @param _query <p>查询语句，语句长度最大为4096</p>
                      * 
                      */
                     void SetQuery(const std::string& _query);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool QueryHasBeenSet() const;
 
                     /**
-                     * 获取柱状图间隔时间差，单位ms
-                     * @return Interval 柱状图间隔时间差，单位ms
+                     * 获取<p>柱状图间隔时间差，单位ms</p>
+                     * @return Interval <p>柱状图间隔时间差，单位ms</p>
                      * 
                      */
                     int64_t GetInterval() const;
 
                     /**
-                     * 设置柱状图间隔时间差，单位ms
-                     * @param _interval 柱状图间隔时间差，单位ms
+                     * 设置<p>柱状图间隔时间差，单位ms</p>
+                     * @param _interval <p>柱状图间隔时间差，单位ms</p>
                      * 
                      */
                     void SetInterval(const int64_t& _interval);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 老版本查询的日志主题ID，新版本传空字符串即可
+                     * <p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * 要查询的日志的起始时间，Unix时间戳，单位ms
+                     * <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
                      */
                     int64_t m_from;
                     bool m_fromHasBeenSet;
 
                     /**
-                     * 要查询的日志的结束时间，Unix时间戳，单位ms
+                     * <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
                      */
                     int64_t m_to;
                     bool m_toHasBeenSet;
 
                     /**
-                     * 查询语句，语句长度最大为4096
+                     * <p>查询语句，语句长度最大为4096</p>
                      */
                     std::string m_query;
                     bool m_queryHasBeenSet;
 
                     /**
-                     * 柱状图间隔时间差，单位ms
+                     * <p>柱状图间隔时间差，单位ms</p>
                      */
                     int64_t m_interval;
                     bool m_intervalHasBeenSet;

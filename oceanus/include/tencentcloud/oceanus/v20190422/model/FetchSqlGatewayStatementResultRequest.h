@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群ID
-                     * @return ClusterId 集群ID
+                     * 获取<p>集群ID</p>
+                     * @return ClusterId <p>集群ID</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群ID
-                     * @param _clusterId 集群ID
+                     * 设置<p>集群ID</p>
+                     * @param _clusterId <p>集群ID</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Sql Gateway会话ID
-                     * @return SessionId Sql Gateway会话ID
+                     * 获取<p>Sql Gateway会话ID</p>
+                     * @return SessionId <p>Sql Gateway会话ID</p>
                      * 
                      */
                     std::string GetSessionId() const;
 
                     /**
-                     * 设置Sql Gateway会话ID
-                     * @param _sessionId Sql Gateway会话ID
+                     * 设置<p>Sql Gateway会话ID</p>
+                     * @param _sessionId <p>Sql Gateway会话ID</p>
                      * 
                      */
                     void SetSessionId(const std::string& _sessionId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool SessionIdHasBeenSet() const;
 
                     /**
-                     * 获取sql的查询id
-                     * @return OperationHandleId sql的查询id
+                     * 获取<p>sql的查询id</p>
+                     * @return OperationHandleId <p>sql的查询id</p>
                      * 
                      */
                     std::string GetOperationHandleId() const;
 
                     /**
-                     * 设置sql的查询id
-                     * @param _operationHandleId sql的查询id
+                     * 设置<p>sql的查询id</p>
+                     * @param _operationHandleId <p>sql的查询id</p>
                      * 
                      */
                     void SetOperationHandleId(const std::string& _operationHandleId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool OperationHandleIdHasBeenSet() const;
 
                     /**
-                     * 获取下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
-                     * @return ResultUri 下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+                     * 获取<p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
+                     * @return ResultUri <p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
                      * 
                      */
                     std::string GetResultUri() const;
 
                     /**
-                     * 设置下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
-                     * @param _resultUri 下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+                     * 设置<p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
+                     * @param _resultUri <p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
                      * 
                      */
                     void SetResultUri(const std::string& _resultUri);
@@ -126,31 +126,58 @@ namespace TencentCloud
                      */
                     bool ResultUriHasBeenSet() const;
 
+                    /**
+                     * 获取<p>flink version</p>
+                     * @return FlinkVersion <p>flink version</p>
+                     * 
+                     */
+                    std::string GetFlinkVersion() const;
+
+                    /**
+                     * 设置<p>flink version</p>
+                     * @param _flinkVersion <p>flink version</p>
+                     * 
+                     */
+                    void SetFlinkVersion(const std::string& _flinkVersion);
+
+                    /**
+                     * 判断参数 FlinkVersion 是否已赋值
+                     * @return FlinkVersion 是否已赋值
+                     * 
+                     */
+                    bool FlinkVersionHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 集群ID
+                     * <p>集群ID</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * Sql Gateway会话ID
+                     * <p>Sql Gateway会话ID</p>
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;
 
                     /**
-                     * sql的查询id
+                     * <p>sql的查询id</p>
                      */
                     std::string m_operationHandleId;
                     bool m_operationHandleIdHasBeenSet;
 
                     /**
-                     * 下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+                     * <p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
                      */
                     std::string m_resultUri;
                     bool m_resultUriHasBeenSet;
+
+                    /**
+                     * <p>flink version</p>
+                     */
+                    std::string m_flinkVersion;
+                    bool m_flinkVersionHasBeenSet;
 
                 };
             }

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取函数列表
-                     * @return Functions 函数列表
+                     * 获取<p>函数列表</p>
+                     * @return Functions <p>函数列表</p>
                      * 
                      */
                     std::vector<Function> GetFunctions() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool FunctionsHasBeenSet() const;
 
                     /**
-                     * 获取总数
-                     * @return TotalCount 总数
+                     * 获取<p>总数</p>
+                     * @return TotalCount <p>总数</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 函数列表
+                     * <p>函数列表</p>
                      */
                     std::vector<Function> m_functions;
                     bool m_functionsHasBeenSet;
 
                     /**
-                     * 总数
+                     * <p>总数</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

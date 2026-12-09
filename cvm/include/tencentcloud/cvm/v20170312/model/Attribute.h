@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例的自定义数据。
-                     * @return UserData 实例的自定义数据。
+                     * 获取<p>实例的自定义数据。</p>
+                     * @return UserData <p>实例的自定义数据。</p>
                      * 
                      */
                     std::string GetUserData() const;
 
                     /**
-                     * 设置实例的自定义数据。
-                     * @param _userData 实例的自定义数据。
+                     * 设置<p>实例的自定义数据。</p>
+                     * @param _userData <p>实例的自定义数据。</p>
                      * 
                      */
                     void SetUserData(const std::string& _userData);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 实例的自定义数据。
+                     * <p>实例的自定义数据。</p>
                      */
                     std::string m_userData;
                     bool m_userDataHasBeenSet;

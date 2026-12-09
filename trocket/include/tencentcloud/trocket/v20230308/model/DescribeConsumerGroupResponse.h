@@ -214,7 +214,9 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return LiteTopic <p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetLiteTopic() const;
@@ -228,7 +230,9 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return DeadLetterTargetTopic <p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDeadLetterTargetTopic() const;
@@ -239,6 +243,54 @@ namespace TencentCloud
                      * 
                      */
                     bool DeadLetterTargetTopicHasBeenSet() const;
+
+                    /**
+                     * 获取<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return UpdateTime <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetUpdateTime() const;
+
+                    /**
+                     * 判断参数 UpdateTime 是否已赋值
+                     * @return UpdateTime 是否已赋值
+                     * 
+                     */
+                    bool UpdateTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return LiteSubWildcard <p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetLiteSubWildcard() const;
+
+                    /**
+                     * 判断参数 LiteSubWildcard 是否已赋值
+                     * @return LiteSubWildcard 是否已赋值
+                     * 
+                     */
+                    bool LiteSubWildcardHasBeenSet() const;
+
+                    /**
+                     * 获取<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return LiteSubModel <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetLiteSubModel() const;
+
+                    /**
+                     * 判断参数 LiteSubModel 是否已赋值
+                     * @return LiteSubModel 是否已赋值
+                     * 
+                     */
+                    bool LiteSubModelHasBeenSet() const;
 
                 private:
 
@@ -316,15 +368,38 @@ namespace TencentCloud
 
                     /**
                      * <p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_liteTopic;
                     bool m_liteTopicHasBeenSet;
 
                     /**
                      * <p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_deadLetterTargetTopic;
                     bool m_deadLetterTargetTopicHasBeenSet;
+
+                    /**
+                     * <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_updateTime;
+                    bool m_updateTimeHasBeenSet;
+
+                    /**
+                     * <p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_liteSubWildcard;
+                    bool m_liteSubWildcardHasBeenSet;
+
+                    /**
+                     * <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_liteSubModel;
+                    bool m_liteSubModelHasBeenSet;
 
                 };
             }

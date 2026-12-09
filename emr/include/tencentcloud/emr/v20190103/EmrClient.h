@@ -57,6 +57,8 @@
 #include <tencentcloud/emr/v20190103/model/DeleteUserManagerUserListResponse.h>
 #include <tencentcloud/emr/v20190103/model/DeployYarnConfRequest.h>
 #include <tencentcloud/emr/v20190103/model/DeployYarnConfResponse.h>
+#include <tencentcloud/emr/v20190103/model/DescribeAirflowDagSourceRequest.h>
+#include <tencentcloud/emr/v20190103/model/DescribeAirflowDagSourceResponse.h>
 #include <tencentcloud/emr/v20190103/model/DescribeAutoScaleGroupGlobalConfRequest.h>
 #include <tencentcloud/emr/v20190103/model/DescribeAutoScaleGroupGlobalConfResponse.h>
 #include <tencentcloud/emr/v20190103/model/DescribeAutoScaleRecordsRequest.h>
@@ -165,6 +167,8 @@
 #include <tencentcloud/emr/v20190103/model/InquiryPriceUpdateInstanceResponse.h>
 #include <tencentcloud/emr/v20190103/model/InstallSoftwareRequest.h>
 #include <tencentcloud/emr/v20190103/model/InstallSoftwareResponse.h>
+#include <tencentcloud/emr/v20190103/model/ModifyAirflowDagSourceRequest.h>
+#include <tencentcloud/emr/v20190103/model/ModifyAirflowDagSourceResponse.h>
 #include <tencentcloud/emr/v20190103/model/ModifyAutoRenewFlagRequest.h>
 #include <tencentcloud/emr/v20190103/model/ModifyAutoRenewFlagResponse.h>
 #include <tencentcloud/emr/v20190103/model/ModifyAutoScaleStrategyRequest.h>
@@ -298,6 +302,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeployYarnConfResponse> DeployYarnConfOutcome;
                 typedef std::future<DeployYarnConfOutcome> DeployYarnConfOutcomeCallable;
                 typedef std::function<void(const EmrClient*, const Model::DeployYarnConfRequest&, DeployYarnConfOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeployYarnConfAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAirflowDagSourceResponse> DescribeAirflowDagSourceOutcome;
+                typedef std::future<DescribeAirflowDagSourceOutcome> DescribeAirflowDagSourceOutcomeCallable;
+                typedef std::function<void(const EmrClient*, const Model::DescribeAirflowDagSourceRequest&, DescribeAirflowDagSourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAirflowDagSourceAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAutoScaleGroupGlobalConfResponse> DescribeAutoScaleGroupGlobalConfOutcome;
                 typedef std::future<DescribeAutoScaleGroupGlobalConfOutcome> DescribeAutoScaleGroupGlobalConfOutcomeCallable;
                 typedef std::function<void(const EmrClient*, const Model::DescribeAutoScaleGroupGlobalConfRequest&, DescribeAutoScaleGroupGlobalConfOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAutoScaleGroupGlobalConfAsyncHandler;
@@ -460,6 +467,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::InstallSoftwareResponse> InstallSoftwareOutcome;
                 typedef std::future<InstallSoftwareOutcome> InstallSoftwareOutcomeCallable;
                 typedef std::function<void(const EmrClient*, const Model::InstallSoftwareRequest&, InstallSoftwareOutcome, const std::shared_ptr<const AsyncCallerContext>&)> InstallSoftwareAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAirflowDagSourceResponse> ModifyAirflowDagSourceOutcome;
+                typedef std::future<ModifyAirflowDagSourceOutcome> ModifyAirflowDagSourceOutcomeCallable;
+                typedef std::function<void(const EmrClient*, const Model::ModifyAirflowDagSourceRequest&, ModifyAirflowDagSourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAirflowDagSourceAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAutoRenewFlagResponse> ModifyAutoRenewFlagOutcome;
                 typedef std::future<ModifyAutoRenewFlagOutcome> ModifyAutoRenewFlagOutcomeCallable;
                 typedef std::function<void(const EmrClient*, const Model::ModifyAutoRenewFlagRequest&, ModifyAutoRenewFlagOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAutoRenewFlagAsyncHandler;
@@ -720,6 +730,15 @@ namespace TencentCloud
                 DeployYarnConfOutcome DeployYarnConf(const Model::DeployYarnConfRequest &request);
                 void DeployYarnConfAsync(const Model::DeployYarnConfRequest& request, const DeployYarnConfAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeployYarnConfOutcomeCallable DeployYarnConfCallable(const Model::DeployYarnConfRequest& request);
+
+                /**
+                 *查询Airflow Dag目录源
+                 * @param req DescribeAirflowDagSourceRequest
+                 * @return DescribeAirflowDagSourceOutcome
+                 */
+                DescribeAirflowDagSourceOutcome DescribeAirflowDagSource(const Model::DescribeAirflowDagSourceRequest &request);
+                void DescribeAirflowDagSourceAsync(const Model::DescribeAirflowDagSourceRequest& request, const DescribeAirflowDagSourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAirflowDagSourceOutcomeCallable DescribeAirflowDagSourceCallable(const Model::DescribeAirflowDagSourceRequest& request);
 
                 /**
                  *获取自动扩缩容全局配置
@@ -1207,6 +1226,15 @@ namespace TencentCloud
                 InstallSoftwareOutcome InstallSoftware(const Model::InstallSoftwareRequest &request);
                 void InstallSoftwareAsync(const Model::InstallSoftwareRequest& request, const InstallSoftwareAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 InstallSoftwareOutcomeCallable InstallSoftwareCallable(const Model::InstallSoftwareRequest& request);
+
+                /**
+                 *测试Airflow Dag源是否可达
+                 * @param req ModifyAirflowDagSourceRequest
+                 * @return ModifyAirflowDagSourceOutcome
+                 */
+                ModifyAirflowDagSourceOutcome ModifyAirflowDagSource(const Model::ModifyAirflowDagSourceRequest &request);
+                void ModifyAirflowDagSourceAsync(const Model::ModifyAirflowDagSourceRequest& request, const ModifyAirflowDagSourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAirflowDagSourceOutcomeCallable ModifyAirflowDagSourceCallable(const Model::ModifyAirflowDagSourceRequest& request);
 
                 /**
                  *前提：预付费集群

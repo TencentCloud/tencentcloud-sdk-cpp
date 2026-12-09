@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取起始时间点，格式为yyyy-mm-dd HH:MM:SS。
-                     * @return StartTime 起始时间点，格式为yyyy-mm-dd HH:MM:SS。
+                     * 获取<p>起始时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
+                     * @return StartTime <p>起始时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置起始时间点，格式为yyyy-mm-dd HH:MM:SS。
-                     * @param _startTime 起始时间点，格式为yyyy-mm-dd HH:MM:SS。
+                     * 设置<p>起始时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
+                     * @param _startTime <p>起始时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取结束时间点，格式为yyyy-mm-dd HH:MM:SS，起始和结束时间跨度不支持超过1天。
-                     * @return EndTime 结束时间点，格式为yyyy-mm-dd HH:MM:SS，起始和结束时间跨度不支持超过1天。
+                     * 获取<p>结束时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。起始和结束时间跨度不支持超过1天。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
+                     * @return EndTime <p>结束时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。起始和结束时间跨度不支持超过1天。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置结束时间点，格式为yyyy-mm-dd HH:MM:SS，起始和结束时间跨度不支持超过1天。
-                     * @param _endTime 结束时间点，格式为yyyy-mm-dd HH:MM:SS，起始和结束时间跨度不支持超过1天。
+                     * 设置<p>结束时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。起始和结束时间跨度不支持超过1天。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
+                     * @param _endTime <p>结束时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。起始和结束时间跨度不支持超过1天。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取直播播放域名，若不填，表示总体数据。
-                     * @return PlayDomains 直播播放域名，若不填，表示总体数据。
+                     * 获取<p>直播播放域名，若不填，表示总体数据。</p>
+                     * @return PlayDomains <p>直播播放域名，若不填，表示总体数据。</p>
                      * 
                      */
                     std::vector<std::string> GetPlayDomains() const;
 
                     /**
-                     * 设置直播播放域名，若不填，表示总体数据。
-                     * @param _playDomains 直播播放域名，若不填，表示总体数据。
+                     * 设置<p>直播播放域名，若不填，表示总体数据。</p>
+                     * @param _playDomains <p>直播播放域名，若不填，表示总体数据。</p>
                      * 
                      */
                     void SetPlayDomains(const std::vector<std::string>& _playDomains);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 起始时间点，格式为yyyy-mm-dd HH:MM:SS。
+                     * <p>起始时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * 结束时间点，格式为yyyy-mm-dd HH:MM:SS，起始和结束时间跨度不支持超过1天。
+                     * <p>结束时间点，使用UTC格式时间，例如：2019-01-08T10:00:00+08:00。注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式说明</a>。起始和结束时间跨度不支持超过1天。</p><p>参数格式：2019-01-08T10:00:00+08:00</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * 直播播放域名，若不填，表示总体数据。
+                     * <p>直播播放域名，若不填，表示总体数据。</p>
                      */
                     std::vector<std::string> m_playDomains;
                     bool m_playDomainsHasBeenSet;

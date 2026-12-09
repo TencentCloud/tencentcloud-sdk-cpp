@@ -22,7 +22,9 @@ using namespace std;
 
 SavingPlanCoverageRate::SavingPlanCoverageRate() :
     m_datePointHasBeenSet(false),
-    m_rateHasBeenSet(false)
+    m_rateHasBeenSet(false),
+    m_spCoveredAmountHasBeenSet(false),
+    m_spUncoveredAmountHasBeenSet(false)
 {
 }
 
@@ -51,6 +53,26 @@ CoreInternalOutcome SavingPlanCoverageRate::Deserialize(const rapidjson::Value &
         m_rateHasBeenSet = true;
     }
 
+    if (value.HasMember("SpCoveredAmount") && !value["SpCoveredAmount"].IsNull())
+    {
+        if (!value["SpCoveredAmount"].IsLosslessDouble())
+        {
+            return CoreInternalOutcome(Core::Error("response `SavingPlanCoverageRate.SpCoveredAmount` IsLosslessDouble=false incorrectly").SetRequestId(requestId));
+        }
+        m_spCoveredAmount = value["SpCoveredAmount"].GetDouble();
+        m_spCoveredAmountHasBeenSet = true;
+    }
+
+    if (value.HasMember("SpUncoveredAmount") && !value["SpUncoveredAmount"].IsNull())
+    {
+        if (!value["SpUncoveredAmount"].IsLosslessDouble())
+        {
+            return CoreInternalOutcome(Core::Error("response `SavingPlanCoverageRate.SpUncoveredAmount` IsLosslessDouble=false incorrectly").SetRequestId(requestId));
+        }
+        m_spUncoveredAmount = value["SpUncoveredAmount"].GetDouble();
+        m_spUncoveredAmountHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +94,22 @@ void SavingPlanCoverageRate::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         string key = "Rate";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_rate, allocator);
+    }
+
+    if (m_spCoveredAmountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpCoveredAmount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_spCoveredAmount, allocator);
+    }
+
+    if (m_spUncoveredAmountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpUncoveredAmount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_spUncoveredAmount, allocator);
     }
 
 }
@@ -107,5 +145,37 @@ void SavingPlanCoverageRate::SetRate(const double& _rate)
 bool SavingPlanCoverageRate::RateHasBeenSet() const
 {
     return m_rateHasBeenSet;
+}
+
+double SavingPlanCoverageRate::GetSpCoveredAmount() const
+{
+    return m_spCoveredAmount;
+}
+
+void SavingPlanCoverageRate::SetSpCoveredAmount(const double& _spCoveredAmount)
+{
+    m_spCoveredAmount = _spCoveredAmount;
+    m_spCoveredAmountHasBeenSet = true;
+}
+
+bool SavingPlanCoverageRate::SpCoveredAmountHasBeenSet() const
+{
+    return m_spCoveredAmountHasBeenSet;
+}
+
+double SavingPlanCoverageRate::GetSpUncoveredAmount() const
+{
+    return m_spUncoveredAmount;
+}
+
+void SavingPlanCoverageRate::SetSpUncoveredAmount(const double& _spUncoveredAmount)
+{
+    m_spUncoveredAmount = _spUncoveredAmount;
+    m_spUncoveredAmountHasBeenSet = true;
+}
+
+bool SavingPlanCoverageRate::SpUncoveredAmountHasBeenSet() const
+{
+    return m_spUncoveredAmountHasBeenSet;
 }
 

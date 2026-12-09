@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资源ID
-                     * @return ResourceId 资源ID
+                     * 获取<p>资源ID</p>
+                     * @return ResourceId <p>资源ID</p>
                      * 
                      */
                     std::string GetResourceId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取资源版本
-                     * @return Version 资源版本
+                     * 获取<p>资源版本</p>
+                     * @return Version <p>资源版本</p>
                      * 
                      */
                     int64_t GetVersion() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资源ID
+                     * <p>资源ID</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * 资源版本
+                     * <p>资源版本</p>
                      */
                     int64_t m_version;
                     bool m_versionHasBeenSet;

@@ -25,7 +25,8 @@ using namespace std;
 DescribeJobRuntimeInfoRequest::DescribeJobRuntimeInfoRequest() :
     m_jobIdHasBeenSet(false),
     m_workSpaceIdHasBeenSet(false),
-    m_includeInfoHasBeenSet(false)
+    m_includeInfoHasBeenSet(false),
+    m_jobInstanceSerialIdHasBeenSet(false)
 {
 }
 
@@ -63,6 +64,14 @@ string DescribeJobRuntimeInfoRequest::ToJsonString() const
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_jobInstanceSerialIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobInstanceSerialId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_jobInstanceSerialId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -119,6 +128,22 @@ void DescribeJobRuntimeInfoRequest::SetIncludeInfo(const vector<string>& _includ
 bool DescribeJobRuntimeInfoRequest::IncludeInfoHasBeenSet() const
 {
     return m_includeInfoHasBeenSet;
+}
+
+string DescribeJobRuntimeInfoRequest::GetJobInstanceSerialId() const
+{
+    return m_jobInstanceSerialId;
+}
+
+void DescribeJobRuntimeInfoRequest::SetJobInstanceSerialId(const string& _jobInstanceSerialId)
+{
+    m_jobInstanceSerialId = _jobInstanceSerialId;
+    m_jobInstanceSerialIdHasBeenSet = true;
+}
+
+bool DescribeJobRuntimeInfoRequest::JobInstanceSerialIdHasBeenSet() const
+{
+    return m_jobInstanceSerialIdHasBeenSet;
 }
 
 

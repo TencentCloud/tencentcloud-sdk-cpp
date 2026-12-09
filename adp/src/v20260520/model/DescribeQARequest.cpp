@@ -24,7 +24,8 @@ using namespace std;
 
 DescribeQARequest::DescribeQARequest() :
     m_kbIdHasBeenSet(false),
-    m_qaIdHasBeenSet(false)
+    m_qaIdHasBeenSet(false),
+    m_spaceIdHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string DescribeQARequest::ToJsonString() const
         string key = "QaId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_qaId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +98,22 @@ void DescribeQARequest::SetQaId(const string& _qaId)
 bool DescribeQARequest::QaIdHasBeenSet() const
 {
     return m_qaIdHasBeenSet;
+}
+
+string DescribeQARequest::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void DescribeQARequest::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool DescribeQARequest::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
 }
 
 

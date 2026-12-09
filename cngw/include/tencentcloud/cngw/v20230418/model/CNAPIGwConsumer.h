@@ -25,6 +25,9 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/cngw/v20230418/model/CNAPIGwConsumerGroup.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWModelScope.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWAllowedModel.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWConsumerModelScope.h>
 
 
 namespace TencentCloud
@@ -391,6 +394,69 @@ namespace TencentCloud
                      */
                     bool ExternalIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>模型可用范围</p>
+                     * @return ModelScope <p>模型可用范围</p>
+                     * 
+                     */
+                    AIGWModelScope GetModelScope() const;
+
+                    /**
+                     * 设置<p>模型可用范围</p>
+                     * @param _modelScope <p>模型可用范围</p>
+                     * 
+                     */
+                    void SetModelScope(const AIGWModelScope& _modelScope);
+
+                    /**
+                     * 判断参数 ModelScope 是否已赋值
+                     * @return ModelScope 是否已赋值
+                     * 
+                     */
+                    bool ModelScopeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>生效的模型 + 供应商明细</p>
+                     * @return EffectiveAllowedModels <p>生效的模型 + 供应商明细</p>
+                     * 
+                     */
+                    std::vector<AIGWAllowedModel> GetEffectiveAllowedModels() const;
+
+                    /**
+                     * 设置<p>生效的模型 + 供应商明细</p>
+                     * @param _effectiveAllowedModels <p>生效的模型 + 供应商明细</p>
+                     * 
+                     */
+                    void SetEffectiveAllowedModels(const std::vector<AIGWAllowedModel>& _effectiveAllowedModels);
+
+                    /**
+                     * 判断参数 EffectiveAllowedModels 是否已赋值
+                     * @return EffectiveAllowedModels 是否已赋值
+                     * 
+                     */
+                    bool EffectiveAllowedModelsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>从消费者组继承的模型范围</p>
+                     * @return ConsumerInheritModelScope <p>从消费者组继承的模型范围</p>
+                     * 
+                     */
+                    AIGWConsumerModelScope GetConsumerInheritModelScope() const;
+
+                    /**
+                     * 设置<p>从消费者组继承的模型范围</p>
+                     * @param _consumerInheritModelScope <p>从消费者组继承的模型范围</p>
+                     * 
+                     */
+                    void SetConsumerInheritModelScope(const AIGWConsumerModelScope& _consumerInheritModelScope);
+
+                    /**
+                     * 判断参数 ConsumerInheritModelScope 是否已赋值
+                     * @return ConsumerInheritModelScope 是否已赋值
+                     * 
+                     */
+                    bool ConsumerInheritModelScopeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -490,6 +556,24 @@ namespace TencentCloud
                      */
                     std::string m_externalId;
                     bool m_externalIdHasBeenSet;
+
+                    /**
+                     * <p>模型可用范围</p>
+                     */
+                    AIGWModelScope m_modelScope;
+                    bool m_modelScopeHasBeenSet;
+
+                    /**
+                     * <p>生效的模型 + 供应商明细</p>
+                     */
+                    std::vector<AIGWAllowedModel> m_effectiveAllowedModels;
+                    bool m_effectiveAllowedModelsHasBeenSet;
+
+                    /**
+                     * <p>从消费者组继承的模型范围</p>
+                     */
+                    AIGWConsumerModelScope m_consumerInheritModelScope;
+                    bool m_consumerInheritModelScopeHasBeenSet;
 
                 };
             }

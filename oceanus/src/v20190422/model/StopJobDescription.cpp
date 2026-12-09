@@ -22,7 +22,8 @@ using namespace std;
 
 StopJobDescription::StopJobDescription() :
     m_jobIdHasBeenSet(false),
-    m_stopTypeHasBeenSet(false)
+    m_stopTypeHasBeenSet(false),
+    m_jobInstanceSerialIdHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,16 @@ CoreInternalOutcome StopJobDescription::Deserialize(const rapidjson::Value &valu
         m_stopTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("JobInstanceSerialId") && !value["JobInstanceSerialId"].IsNull())
+    {
+        if (!value["JobInstanceSerialId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `StopJobDescription.JobInstanceSerialId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_jobInstanceSerialId = string(value["JobInstanceSerialId"].GetString());
+        m_jobInstanceSerialIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +83,14 @@ void StopJobDescription::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "StopType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_stopType, allocator);
+    }
+
+    if (m_jobInstanceSerialIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobInstanceSerialId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_jobInstanceSerialId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +126,21 @@ void StopJobDescription::SetStopType(const int64_t& _stopType)
 bool StopJobDescription::StopTypeHasBeenSet() const
 {
     return m_stopTypeHasBeenSet;
+}
+
+string StopJobDescription::GetJobInstanceSerialId() const
+{
+    return m_jobInstanceSerialId;
+}
+
+void StopJobDescription::SetJobInstanceSerialId(const string& _jobInstanceSerialId)
+{
+    m_jobInstanceSerialId = _jobInstanceSerialId;
+    m_jobInstanceSerialIdHasBeenSet = true;
+}
+
+bool StopJobDescription::JobInstanceSerialIdHasBeenSet() const
+{
+    return m_jobInstanceSerialIdHasBeenSet;
 }
 

@@ -37,7 +37,10 @@ DescribeConsumerGroupResponse::DescribeConsumerGroupResponse() :
     m_retryPolicyHasBeenSet(false),
     m_consumeModelHasBeenSet(false),
     m_liteTopicHasBeenSet(false),
-    m_deadLetterTargetTopicHasBeenSet(false)
+    m_deadLetterTargetTopicHasBeenSet(false),
+    m_updateTimeHasBeenSet(false),
+    m_liteSubWildcardHasBeenSet(false),
+    m_liteSubModelHasBeenSet(false)
 {
 }
 
@@ -222,6 +225,36 @@ CoreInternalOutcome DescribeConsumerGroupResponse::Deserialize(const string &pay
         m_deadLetterTargetTopicHasBeenSet = true;
     }
 
+    if (rsp.HasMember("UpdateTime") && !rsp["UpdateTime"].IsNull())
+    {
+        if (!rsp["UpdateTime"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UpdateTime` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_updateTime = rsp["UpdateTime"].GetInt64();
+        m_updateTimeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("LiteSubWildcard") && !rsp["LiteSubWildcard"].IsNull())
+    {
+        if (!rsp["LiteSubWildcard"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `LiteSubWildcard` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_liteSubWildcard = rsp["LiteSubWildcard"].GetBool();
+        m_liteSubWildcardHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("LiteSubModel") && !rsp["LiteSubModel"].IsNull())
+    {
+        if (!rsp["LiteSubModel"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `LiteSubModel` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_liteSubModel = string(rsp["LiteSubModel"].GetString());
+        m_liteSubModelHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -343,6 +376,30 @@ string DescribeConsumerGroupResponse::ToJsonString() const
         string key = "DeadLetterTargetTopic";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_deadLetterTargetTopic.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_updateTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UpdateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_updateTime, allocator);
+    }
+
+    if (m_liteSubWildcardHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LiteSubWildcard";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_liteSubWildcard, allocator);
+    }
+
+    if (m_liteSubModelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LiteSubModel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_liteSubModel.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -495,6 +552,36 @@ string DescribeConsumerGroupResponse::GetDeadLetterTargetTopic() const
 bool DescribeConsumerGroupResponse::DeadLetterTargetTopicHasBeenSet() const
 {
     return m_deadLetterTargetTopicHasBeenSet;
+}
+
+int64_t DescribeConsumerGroupResponse::GetUpdateTime() const
+{
+    return m_updateTime;
+}
+
+bool DescribeConsumerGroupResponse::UpdateTimeHasBeenSet() const
+{
+    return m_updateTimeHasBeenSet;
+}
+
+bool DescribeConsumerGroupResponse::GetLiteSubWildcard() const
+{
+    return m_liteSubWildcard;
+}
+
+bool DescribeConsumerGroupResponse::LiteSubWildcardHasBeenSet() const
+{
+    return m_liteSubWildcardHasBeenSet;
+}
+
+string DescribeConsumerGroupResponse::GetLiteSubModel() const
+{
+    return m_liteSubModel;
+}
+
+bool DescribeConsumerGroupResponse::LiteSubModelHasBeenSet() const
+{
+    return m_liteSubModelHasBeenSet;
 }
 
 

@@ -22,6 +22,7 @@
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/clb/v20180317/model/TagInfo.h>
+#include <tencentcloud/clb/v20180317/model/RotationConfig.h>
 
 
 namespace TencentCloud
@@ -232,6 +233,48 @@ namespace TencentCloud
                      */
                     bool TagsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Key轮转设置</p>
+                     * @return RotationConfig <p>Key轮转设置</p>
+                     * 
+                     */
+                    RotationConfig GetRotationConfig() const;
+
+                    /**
+                     * 设置<p>Key轮转设置</p>
+                     * @param _rotationConfig <p>Key轮转设置</p>
+                     * 
+                     */
+                    void SetRotationConfig(const RotationConfig& _rotationConfig);
+
+                    /**
+                     * 判断参数 RotationConfig 是否已赋值
+                     * @return RotationConfig 是否已赋值
+                     * 
+                     */
+                    bool RotationConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+                     * @return QoSPriority <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+                     * 
+                     */
+                    uint64_t GetQoSPriority() const;
+
+                    /**
+                     * 设置<p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+                     * @param _qoSPriority <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+                     * 
+                     */
+                    void SetQoSPriority(const uint64_t& _qoSPriority);
+
+                    /**
+                     * 判断参数 QoSPriority 是否已赋值
+                     * @return QoSPriority 是否已赋值
+                     * 
+                     */
+                    bool QoSPriorityHasBeenSet() const;
+
                 private:
 
                     /**
@@ -287,6 +330,18 @@ namespace TencentCloud
                      */
                     std::vector<TagInfo> m_tags;
                     bool m_tagsHasBeenSet;
+
+                    /**
+                     * <p>Key轮转设置</p>
+                     */
+                    RotationConfig m_rotationConfig;
+                    bool m_rotationConfigHasBeenSet;
+
+                    /**
+                     * <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+                     */
+                    uint64_t m_qoSPriority;
+                    bool m_qoSPriorityHasBeenSet;
 
                 };
             }

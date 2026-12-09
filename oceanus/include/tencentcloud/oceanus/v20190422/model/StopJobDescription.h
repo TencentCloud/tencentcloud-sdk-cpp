@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业Id
-                     * @return JobId 作业Id
+                     * 获取<p>作业Id</p>
+                     * @return JobId <p>作业Id</p>
                      * 
                      */
                     std::string GetJobId() const;
 
                     /**
-                     * 设置作业Id
-                     * @param _jobId 作业Id
+                     * 设置<p>作业Id</p>
+                     * @param _jobId <p>作业Id</p>
                      * 
                      */
                     void SetJobId(const std::string& _jobId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取停止类型，1 停止 2 暂停
-                     * @return StopType 停止类型，1 停止 2 暂停
+                     * 获取<p>停止类型，1 停止 2 暂停</p>
+                     * @return StopType <p>停止类型，1 停止 2 暂停</p>
                      * 
                      */
                     int64_t GetStopType() const;
 
                     /**
-                     * 设置停止类型，1 停止 2 暂停
-                     * @param _stopType 停止类型，1 停止 2 暂停
+                     * 设置<p>停止类型，1 停止 2 暂停</p>
+                     * @param _stopType <p>停止类型，1 停止 2 暂停</p>
                      * 
                      */
                     void SetStopType(const int64_t& _stopType);
@@ -88,19 +88,46 @@ namespace TencentCloud
                      */
                     bool StopTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return JobInstanceSerialId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetJobInstanceSerialId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _jobInstanceSerialId <p>实例id</p>
+                     * 
+                     */
+                    void SetJobInstanceSerialId(const std::string& _jobInstanceSerialId);
+
+                    /**
+                     * 判断参数 JobInstanceSerialId 是否已赋值
+                     * @return JobInstanceSerialId 是否已赋值
+                     * 
+                     */
+                    bool JobInstanceSerialIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 作业Id
+                     * <p>作业Id</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * 停止类型，1 停止 2 暂停
+                     * <p>停止类型，1 停止 2 暂停</p>
                      */
                     int64_t m_stopType;
                     bool m_stopTypeHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_jobInstanceSerialId;
+                    bool m_jobInstanceSerialIdHasBeenSet;
 
                 };
             }

@@ -22,6 +22,7 @@
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/ocr/v20181119/model/EmbeddingObject.h>
+#include <tencentcloud/ocr/v20181119/model/InputTokensDetailsObject.h>
 
 
 namespace TencentCloud
@@ -86,6 +87,20 @@ namespace TencentCloud
                      */
                     bool TotalTokensHasBeenSet() const;
 
+                    /**
+                     * 获取<p>输入 token 用量明细，按输入模态拆分，某模态无输入时对应字段为 0。</p>
+                     * @return InputTokensDetails <p>输入 token 用量明细，按输入模态拆分，某模态无输入时对应字段为 0。</p>
+                     * 
+                     */
+                    InputTokensDetailsObject GetInputTokensDetails() const;
+
+                    /**
+                     * 判断参数 InputTokensDetails 是否已赋值
+                     * @return InputTokensDetails 是否已赋值
+                     * 
+                     */
+                    bool InputTokensDetailsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -105,6 +120,12 @@ namespace TencentCloud
                      */
                     int64_t m_totalTokens;
                     bool m_totalTokensHasBeenSet;
+
+                    /**
+                     * <p>输入 token 用量明细，按输入模态拆分，某模态无输入时对应字段为 0。</p>
+                     */
+                    InputTokensDetailsObject m_inputTokensDetails;
+                    bool m_inputTokensDetailsHasBeenSet;
 
                 };
             }

@@ -36,9 +36,9 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * HTTPServiceSecuritySet 安全防控配置（域名维度）。
-承载三类安全能力：RefererControl 防盗链 / IPControl IP 黑白名单 / UAControl UA 过滤。
-仅支持自定义域名；Rules 按数组顺序为优先级顺序，Rules[n-1] 优先级最高（命中即短路后续规则）。
+                * HTTPServiceSecuritySet 安全防控配置（域名维度）。仅支持自定义域名。
+BASIC 支持 Referer、客户端 IP、UA 防护；PRECISE 支持 URL 路径、完整 URI、请求方法、Host、客户端 IP、Referer、UA 及自定义请求头条件。
+规则优先级说明：仅 PRECISE 支持 Priority，数值越小优先级越高，未设置按 0 处理；同优先级按 OBSERVE → ALLOW → DENY 顺序评估。OBSERVE 命中后继续评估，ALLOW/DENY 命中后终止。
                 */
                 class HTTPServiceSecuritySet : public AbstractModel
                 {
@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>安全规则列表</p><p>入参限制：基础最多 50 条，精确最多 5 条</p>
-                     * @return Rules <p>安全规则列表</p><p>入参限制：基础最多 50 条，精确最多 5 条</p>
+                     * 获取<p>安全规则列表</p><p>入参限制：基础防护默认最多 100 条，精确匹配最多 5 条；精确匹配实际可用数量受环境套餐限制</p>
+                     * @return Rules <p>安全规则列表</p><p>入参限制：基础防护默认最多 100 条，精确匹配最多 5 条；精确匹配实际可用数量受环境套餐限制</p>
                      * 
                      */
                     std::vector<HTTPServiceSecurityRule> GetRules() const;
 
                     /**
-                     * 设置<p>安全规则列表</p><p>入参限制：基础最多 50 条，精确最多 5 条</p>
-                     * @param _rules <p>安全规则列表</p><p>入参限制：基础最多 50 条，精确最多 5 条</p>
+                     * 设置<p>安全规则列表</p><p>入参限制：基础防护默认最多 100 条，精确匹配最多 5 条；精确匹配实际可用数量受环境套餐限制</p>
+                     * @param _rules <p>安全规则列表</p><p>入参限制：基础防护默认最多 100 条，精确匹配最多 5 条；精确匹配实际可用数量受环境套餐限制</p>
                      * 
                      */
                     void SetRules(const std::vector<HTTPServiceSecurityRule>& _rules);
@@ -73,7 +73,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>安全规则列表</p><p>入参限制：基础最多 50 条，精确最多 5 条</p>
+                     * <p>安全规则列表</p><p>入参限制：基础防护默认最多 100 条，精确匹配最多 5 条；精确匹配实际可用数量受环境套餐限制</p>
                      */
                     std::vector<HTTPServiceSecurityRule> m_rules;
                     bool m_rulesHasBeenSet;

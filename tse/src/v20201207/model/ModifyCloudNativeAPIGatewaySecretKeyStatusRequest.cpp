@@ -24,8 +24,8 @@ using namespace std;
 
 ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::ModifyCloudNativeAPIGatewaySecretKeyStatusRequest() :
     m_gatewayIdHasBeenSet(false),
-    m_statusHasBeenSet(false),
-    m_secretKeyIdHasBeenSet(false)
+    m_secretKeyIdHasBeenSet(false),
+    m_statusHasBeenSet(false)
 {
 }
 
@@ -44,20 +44,20 @@ string ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_gatewayId.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_statusHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Status";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
-    }
-
     if (m_secretKeyIdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "SecretKeyId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_secretKeyId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_statusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Status";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -84,22 +84,6 @@ bool ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::GatewayIdHasBeenSet() co
     return m_gatewayIdHasBeenSet;
 }
 
-string ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::GetStatus() const
-{
-    return m_status;
-}
-
-void ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::SetStatus(const string& _status)
-{
-    m_status = _status;
-    m_statusHasBeenSet = true;
-}
-
-bool ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::StatusHasBeenSet() const
-{
-    return m_statusHasBeenSet;
-}
-
 string ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::GetSecretKeyId() const
 {
     return m_secretKeyId;
@@ -114,6 +98,22 @@ void ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::SetSecretKeyId(const str
 bool ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::SecretKeyIdHasBeenSet() const
 {
     return m_secretKeyIdHasBeenSet;
+}
+
+string ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::GetStatus() const
+{
+    return m_status;
+}
+
+void ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::SetStatus(const string& _status)
+{
+    m_status = _status;
+    m_statusHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewaySecretKeyStatusRequest::StatusHasBeenSet() const
+{
+    return m_statusHasBeenSet;
 }
 
 

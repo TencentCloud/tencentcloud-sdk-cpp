@@ -34,7 +34,8 @@ StartSandboxInstanceRequest::StartSandboxInstanceRequest() :
     m_authModeHasBeenSet(false),
     m_metadataHasBeenSet(false),
     m_storageMountsHasBeenSet(false),
-    m_startModeHasBeenSet(false)
+    m_startModeHasBeenSet(false),
+    m_computerConfigurationHasBeenSet(false)
 {
 }
 
@@ -161,6 +162,15 @@ string StartSandboxInstanceRequest::ToJsonString() const
         string key = "StartMode";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_startMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_computerConfigurationHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ComputerConfiguration";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_computerConfiguration.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -361,6 +371,22 @@ void StartSandboxInstanceRequest::SetStartMode(const string& _startMode)
 bool StartSandboxInstanceRequest::StartModeHasBeenSet() const
 {
     return m_startModeHasBeenSet;
+}
+
+ComputerConfiguration StartSandboxInstanceRequest::GetComputerConfiguration() const
+{
+    return m_computerConfiguration;
+}
+
+void StartSandboxInstanceRequest::SetComputerConfiguration(const ComputerConfiguration& _computerConfiguration)
+{
+    m_computerConfiguration = _computerConfiguration;
+    m_computerConfigurationHasBeenSet = true;
+}
+
+bool StartSandboxInstanceRequest::ComputerConfigurationHasBeenSet() const
+{
+    return m_computerConfigurationHasBeenSet;
 }
 
 

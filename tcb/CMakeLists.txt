@@ -31,6 +31,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/HTTPServiceCacheRule.h
   include/tencentcloud/tcb/v20180608/model/DescribeHTTPServiceRouteRequest.h
   include/tencentcloud/tcb/v20180608/model/ClsInfo.h
+  include/tencentcloud/tcb/v20180608/model/AuthConfig.h
   include/tencentcloud/tcb/v20180608/model/ModifyClsTopicRequest.h
   include/tencentcloud/tcb/v20180608/model/CreateHTTPServiceRouteRequest.h
   include/tencentcloud/tcb/v20180608/model/CreatePlatformEnvRequest.h
@@ -39,6 +40,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/ModifyDatabaseACLRequest.h
   include/tencentcloud/tcb/v20180608/model/DestroyStaticStoreRequest.h
   include/tencentcloud/tcb/v20180608/model/OwnershipVerificationFileInfo.h
+  include/tencentcloud/tcb/v20180608/model/ModifyAuthUserRequest.h
   include/tencentcloud/tcb/v20180608/model/MySQLTaskStatus.h
   include/tencentcloud/tcb/v20180608/model/DescribePlatformEnvUsageResponse.h
   include/tencentcloud/tcb/v20180608/model/BaasPackageInfo.h
@@ -46,6 +48,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/GetFunctionRequest.h
   include/tencentcloud/tcb/v20180608/model/ModifyPlatformEnvResponse.h
   include/tencentcloud/tcb/v20180608/model/RunCommandsResponse.h
+  include/tencentcloud/tcb/v20180608/model/CustomSamlProvider.h
   include/tencentcloud/tcb/v20180608/model/RunSqlResponse.h
   include/tencentcloud/tcb/v20180608/model/RenewEnvResponse.h
   include/tencentcloud/tcb/v20180608/model/UpdateFunctionCodeRequest.h
@@ -55,15 +58,18 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/DestroyMySQLResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyProviderResponse.h
   include/tencentcloud/tcb/v20180608/model/CreateAIModelResponse.h
+  include/tencentcloud/tcb/v20180608/model/ModifyAuthConfigRequest.h
   include/tencentcloud/tcb/v20180608/model/EmailTemplateConfig.h
   include/tencentcloud/tcb/v20180608/model/DeleteUsersResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeLoginConfigResponse.h
   include/tencentcloud/tcb/v20180608/model/DeleteApiKeyRequest.h
   include/tencentcloud/tcb/v20180608/model/ModifyProviderRequest.h
+  include/tencentcloud/tcb/v20180608/model/DescribeAuthConfigRequest.h
   include/tencentcloud/tcb/v20180608/model/EnvInfo.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudAppVersionResponse.h
   include/tencentcloud/tcb/v20180608/model/DeleteTableResponse.h
   include/tencentcloud/tcb/v20180608/model/PlanInfo.h
+  include/tencentcloud/tcb/v20180608/model/DescribeCustomAuthProvidersRequest.h
   include/tencentcloud/tcb/v20180608/model/DestroyMySQLRequest.h
   include/tencentcloud/tcb/v20180608/model/SMSCloudFunctionConfig.h
   include/tencentcloud/tcb/v20180608/model/ValueDetail.h
@@ -78,6 +84,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/PushPGUserMigrationsRequest.h
   include/tencentcloud/tcb/v20180608/model/CustomLogConfig.h
   include/tencentcloud/tcb/v20180608/model/DescribeApiKeyListRequest.h
+  include/tencentcloud/tcb/v20180608/model/CreateCustomAuthProviderRequest.h
   include/tencentcloud/tcb/v20180608/model/MgoIndexKeys.h
   include/tencentcloud/tcb/v20180608/model/DescribeStaticStoreRequest.h
   include/tencentcloud/tcb/v20180608/model/AssumeRoleForAllocatedEnvResponse.h
@@ -86,6 +93,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/ProviderRequestParametersMap.h
   include/tencentcloud/tcb/v20180608/model/PreviewPGUserMigrationsRequest.h
   include/tencentcloud/tcb/v20180608/model/DatabasesInfo.h
+  include/tencentcloud/tcb/v20180608/model/DeleteAuthUserResponse.h
   include/tencentcloud/tcb/v20180608/model/GetFunctionResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeDatabaseACLRequest.h
   include/tencentcloud/tcb/v20180608/model/VerifyHTTPServiceRouteResponse.h
@@ -112,6 +120,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/FunctionEipConfig.h
   include/tencentcloud/tcb/v20180608/model/CheckTcbServiceRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribeManagedAIModelListResponse.h
+  include/tencentcloud/tcb/v20180608/model/ModifyAuthConfigResponse.h
   include/tencentcloud/tcb/v20180608/model/VPCInfo.h
   include/tencentcloud/tcb/v20180608/model/DownloadFunctionRequest.h
   include/tencentcloud/tcb/v20180608/model/PushPGUserMigrationsResponse.h
@@ -128,6 +137,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/CheckTcbServiceResponse.h
   include/tencentcloud/tcb/v20180608/model/DeleteCloudAppVersionResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudBaseRunServerVersionRequest.h
+  include/tencentcloud/tcb/v20180608/model/DescribeAuthUsersResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyAIModelStatusResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyEnvPlanRequest.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceRuleCondition.h
@@ -143,6 +153,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/DescribeCurveDataResponse.h
   include/tencentcloud/tcb/v20180608/model/OwnershipVerificationDnsInfo.h
   include/tencentcloud/tcb/v20180608/model/GatewayVersionItem.h
+  include/tencentcloud/tcb/v20180608/model/DescribeAuthUserRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribePGUserMigrationResponse.h
   include/tencentcloud/tcb/v20180608/model/MySQLNetDetail.h
   include/tencentcloud/tcb/v20180608/model/ListPGUserMigrationsRequest.h
@@ -177,6 +188,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/DescribeUserListResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyResourcePermissionRequest.h
   include/tencentcloud/tcb/v20180608/model/UpdateTableRequest.h
+  include/tencentcloud/tcb/v20180608/model/DeleteAuthUserRequest.h
   include/tencentcloud/tcb/v20180608/model/AddProviderResponse.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceHeadersHandler.h
   include/tencentcloud/tcb/v20180608/model/EnvironmentOut.h
@@ -187,6 +199,8 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/DeleteUsersRequest.h
   include/tencentcloud/tcb/v20180608/model/SearchClsLogResponse.h
   include/tencentcloud/tcb/v20180608/model/BuildRunner.h
+  include/tencentcloud/tcb/v20180608/model/DescribeAuthConfigResponse.h
+  include/tencentcloud/tcb/v20180608/model/ModifyAuthUserResponse.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceCachePurgeTask.h
   include/tencentcloud/tcb/v20180608/model/PreviewPGUserMigrationsResponse.h
   include/tencentcloud/tcb/v20180608/model/CreateMySQLRequest.h
@@ -212,10 +226,10 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/EnvBillingInfoItem.h
   include/tencentcloud/tcb/v20180608/model/CreateHTTPServiceRouteResponse.h
   include/tencentcloud/tcb/v20180608/model/IndexInfo.h
+  include/tencentcloud/tcb/v20180608/model/ModifyCustomAuthProviderRequest.h
   include/tencentcloud/tcb/v20180608/model/ListFunctionsResponse.h
-  include/tencentcloud/tcb/v20180608/model/Filter.h
   include/tencentcloud/tcb/v20180608/model/CreateEnvRequest.h
-  include/tencentcloud/tcb/v20180608/model/BuildSource.h
+  include/tencentcloud/tcb/v20180608/model/ModifyAuthEmailTemplateResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribePlatformAccountCircleResponse.h
   include/tencentcloud/tcb/v20180608/model/EipOutConfig.h
   include/tencentcloud/tcb/v20180608/model/DescribeEnvPlansResponse.h
@@ -244,10 +258,12 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/Indexkey.h
   include/tencentcloud/tcb/v20180608/model/ManagedAIModelGroup.h
   include/tencentcloud/tcb/v20180608/model/UpdateFunctionConfigurationResponse.h
+  include/tencentcloud/tcb/v20180608/model/UpdateAIModelRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribeBaasPackageListRequest.h
   include/tencentcloud/tcb/v20180608/model/CloudAppLinkService.h
   include/tencentcloud/tcb/v20180608/model/DescribeEnvAccessControlResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeLoginConfigRequest.h
+  include/tencentcloud/tcb/v20180608/model/AuthUser.h
   include/tencentcloud/tcb/v20180608/model/DeleteCloudAppResponse.h
   include/tencentcloud/tcb/v20180608/model/PlatFormResourceInfo.h
   include/tencentcloud/tcb/v20180608/model/DescribeGatewayVersionsResponse.h
@@ -267,12 +283,14 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/MessageLocalized.h
   include/tencentcloud/tcb/v20180608/model/UpdateFunctionConfigurationRequest.h
   include/tencentcloud/tcb/v20180608/model/VerifyPlatformHTTPServiceRouteResponse.h
+  include/tencentcloud/tcb/v20180608/model/DescribeAuthUserResponse.h
   include/tencentcloud/tcb/v20180608/model/AIModelStatus.h
-  include/tencentcloud/tcb/v20180608/model/UpdateAIModelRequest.h
+  include/tencentcloud/tcb/v20180608/model/ModifyStorageSourceResponse.h
   include/tencentcloud/tcb/v20180608/model/AccessSourceSetting.h
   include/tencentcloud/tcb/v20180608/model/DailyUsageList.h
   include/tencentcloud/tcb/v20180608/model/RenewEnvRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribeClientResponse.h
+  include/tencentcloud/tcb/v20180608/model/CreateCustomAuthProviderResponse.h
   include/tencentcloud/tcb/v20180608/model/UpdateAIModelResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyEnvPlanResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeCreditsUsageDetailResponse.h
@@ -303,6 +321,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/OwnershipVerificationInfo.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceQPSPerClient.h
   include/tencentcloud/tcb/v20180608/model/DescribeSafeRuleResponse.h
+  include/tencentcloud/tcb/v20180608/model/DeleteCustomAuthProviderResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeEnvAccountCircleResponse.h
   include/tencentcloud/tcb/v20180608/model/MFALoginConfig.h
   include/tencentcloud/tcb/v20180608/model/PurgeHTTPServiceCacheRequest.h
@@ -310,6 +329,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/HTTPServiceDomain.h
   include/tencentcloud/tcb/v20180608/model/BuildSecret.h
   include/tencentcloud/tcb/v20180608/model/RepairPGUserMigrationHistoryResponse.h
+  include/tencentcloud/tcb/v20180608/model/DescribeCustomAuthProvidersResponse.h
   include/tencentcloud/tcb/v20180608/model/VerifyPlatformHTTPServiceRouteRequest.h
   include/tencentcloud/tcb/v20180608/model/CreateUserRequest.h
   include/tencentcloud/tcb/v20180608/model/CreateApiKeyResponse.h
@@ -336,18 +356,20 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/DescribeCloudAppVersionRequest.h
   include/tencentcloud/tcb/v20180608/model/DestroyPlatformEnvResponse.h
   include/tencentcloud/tcb/v20180608/model/VariableValueFrom.h
+  include/tencentcloud/tcb/v20180608/model/DescribeCustomAuthProviderRequest.h
   include/tencentcloud/tcb/v20180608/model/FunctionPublicNetConfig.h
   include/tencentcloud/tcb/v20180608/model/PrivateConfig.h
   include/tencentcloud/tcb/v20180608/model/AIModelSecret.h
   include/tencentcloud/tcb/v20180608/model/ModifyEnvAccessControlResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeEnvLimitResponse.h
+  include/tencentcloud/tcb/v20180608/model/CreateAuthUserRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribeTaskResultResponse.h
   include/tencentcloud/tcb/v20180608/model/ReleaseEnvResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudBaseRunServerVersionResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyClsTopicResponse.h
   include/tencentcloud/tcb/v20180608/model/CreateIndex.h
   include/tencentcloud/tcb/v20180608/model/DescribeMySQLClusterDetailResponse.h
-  include/tencentcloud/tcb/v20180608/model/ModifyStorageSourceResponse.h
+  include/tencentcloud/tcb/v20180608/model/Filter.h
   include/tencentcloud/tcb/v20180608/model/CloudAppVersionItem.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudAppListResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeMySQLTaskStatusRequest.h
@@ -359,6 +381,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/PurgePlatformHTTPServiceCacheResponse.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceHeaderToAdd.h
   include/tencentcloud/tcb/v20180608/model/DescribeAuthDomainsResponse.h
+  include/tencentcloud/tcb/v20180608/model/CustomAuthProvider.h
   include/tencentcloud/tcb/v20180608/model/UpgradePGInstanceToDedicatedRequest.h
   include/tencentcloud/tcb/v20180608/model/CreateHostingDomainRequest.h
   include/tencentcloud/tcb/v20180608/model/BuildArtifactInfo.h
@@ -366,7 +389,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/SMSTemplateParams.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudAppInfoRequest.h
   include/tencentcloud/tcb/v20180608/model/CreateEnvResourceRequest.h
-  include/tencentcloud/tcb/v20180608/model/ManagedAIModelSpec.h
+  include/tencentcloud/tcb/v20180608/model/DeleteCustomAuthProviderRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribePlatformsResponse.h
   include/tencentcloud/tcb/v20180608/model/FunctionVpcConfig.h
   include/tencentcloud/tcb/v20180608/model/CreateMySQLResult.h
@@ -374,17 +397,23 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/KVPair.h
   include/tencentcloud/tcb/v20180608/model/DeleteAIModelResponse.h
   include/tencentcloud/tcb/v20180608/model/DescribeEnvAccountCircleRequest.h
+  include/tencentcloud/tcb/v20180608/model/DescribeAuthUsersRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribePlatformHTTPServiceCachePurgeTaskResponse.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceExtension.h
+  include/tencentcloud/tcb/v20180608/model/ModifyCustomAuthProviderResponse.h
   include/tencentcloud/tcb/v20180608/model/DeleteApiKeyResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyClientResponse.h
+  include/tencentcloud/tcb/v20180608/model/AuthIdentity.h
   include/tencentcloud/tcb/v20180608/model/PlatformInfo.h
   include/tencentcloud/tcb/v20180608/model/DeleteHTTPServiceRouteResponse.h
+  include/tencentcloud/tcb/v20180608/model/BuildSource.h
   include/tencentcloud/tcb/v20180608/model/UpdateTableResponse.h
+  include/tencentcloud/tcb/v20180608/model/DescribeCustomAuthProviderResponse.h
   include/tencentcloud/tcb/v20180608/model/HpaPolicy.h
   include/tencentcloud/tcb/v20180608/model/UnbindStorageSourceRequest.h
   include/tencentcloud/tcb/v20180608/model/ListFunctionsRequest.h
   include/tencentcloud/tcb/v20180608/model/VerifyHTTPServiceRouteRequest.h
+  include/tencentcloud/tcb/v20180608/model/ManagedAIModelSpec.h
   include/tencentcloud/tcb/v20180608/model/MigrationSummary.h
   include/tencentcloud/tcb/v20180608/model/EnablePGDocumentExtRequest.h
   include/tencentcloud/tcb/v20180608/model/DeleteFunctionResponse.h
@@ -407,6 +436,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/PlatformMetricUsageItem.h
   include/tencentcloud/tcb/v20180608/model/ExecutePGSqlRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribeStaticStoreResponse.h
+  include/tencentcloud/tcb/v20180608/model/CreateAuthUserResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyHTTPServiceRouteResponse.h
   include/tencentcloud/tcb/v20180608/model/ListTablesRequest.h
   include/tencentcloud/tcb/v20180608/model/DescribeHTTPServiceCachePurgeTaskResponse.h
@@ -414,6 +444,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/DescribePGUserMigrationRequest.h
   include/tencentcloud/tcb/v20180608/model/ApiKeyToken.h
   include/tencentcloud/tcb/v20180608/model/DescribePlatformHTTPServiceRouteResponse.h
+  include/tencentcloud/tcb/v20180608/model/ModifyAuthEmailTemplateRequest.h
   include/tencentcloud/tcb/v20180608/model/PlatformResUsageItem.h
   include/tencentcloud/tcb/v20180608/model/DescribeClientRequest.h
   include/tencentcloud/tcb/v20180608/model/MigrationConflict.h
@@ -458,6 +489,7 @@ set(tcb_src
   src/v20180608/model/HTTPServiceCacheRule.cpp
   src/v20180608/model/DescribeHTTPServiceRouteRequest.cpp
   src/v20180608/model/ClsInfo.cpp
+  src/v20180608/model/AuthConfig.cpp
   src/v20180608/model/ModifyClsTopicRequest.cpp
   src/v20180608/model/CreateHTTPServiceRouteRequest.cpp
   src/v20180608/model/CreatePlatformEnvRequest.cpp
@@ -466,6 +498,7 @@ set(tcb_src
   src/v20180608/model/ModifyDatabaseACLRequest.cpp
   src/v20180608/model/DestroyStaticStoreRequest.cpp
   src/v20180608/model/OwnershipVerificationFileInfo.cpp
+  src/v20180608/model/ModifyAuthUserRequest.cpp
   src/v20180608/model/MySQLTaskStatus.cpp
   src/v20180608/model/DescribePlatformEnvUsageResponse.cpp
   src/v20180608/model/BaasPackageInfo.cpp
@@ -473,6 +506,7 @@ set(tcb_src
   src/v20180608/model/GetFunctionRequest.cpp
   src/v20180608/model/ModifyPlatformEnvResponse.cpp
   src/v20180608/model/RunCommandsResponse.cpp
+  src/v20180608/model/CustomSamlProvider.cpp
   src/v20180608/model/RunSqlResponse.cpp
   src/v20180608/model/RenewEnvResponse.cpp
   src/v20180608/model/UpdateFunctionCodeRequest.cpp
@@ -482,15 +516,18 @@ set(tcb_src
   src/v20180608/model/DestroyMySQLResponse.cpp
   src/v20180608/model/ModifyProviderResponse.cpp
   src/v20180608/model/CreateAIModelResponse.cpp
+  src/v20180608/model/ModifyAuthConfigRequest.cpp
   src/v20180608/model/EmailTemplateConfig.cpp
   src/v20180608/model/DeleteUsersResponse.cpp
   src/v20180608/model/DescribeLoginConfigResponse.cpp
   src/v20180608/model/DeleteApiKeyRequest.cpp
   src/v20180608/model/ModifyProviderRequest.cpp
+  src/v20180608/model/DescribeAuthConfigRequest.cpp
   src/v20180608/model/EnvInfo.cpp
   src/v20180608/model/DescribeCloudAppVersionResponse.cpp
   src/v20180608/model/DeleteTableResponse.cpp
   src/v20180608/model/PlanInfo.cpp
+  src/v20180608/model/DescribeCustomAuthProvidersRequest.cpp
   src/v20180608/model/DestroyMySQLRequest.cpp
   src/v20180608/model/SMSCloudFunctionConfig.cpp
   src/v20180608/model/ValueDetail.cpp
@@ -505,6 +542,7 @@ set(tcb_src
   src/v20180608/model/PushPGUserMigrationsRequest.cpp
   src/v20180608/model/CustomLogConfig.cpp
   src/v20180608/model/DescribeApiKeyListRequest.cpp
+  src/v20180608/model/CreateCustomAuthProviderRequest.cpp
   src/v20180608/model/MgoIndexKeys.cpp
   src/v20180608/model/DescribeStaticStoreRequest.cpp
   src/v20180608/model/AssumeRoleForAllocatedEnvResponse.cpp
@@ -513,6 +551,7 @@ set(tcb_src
   src/v20180608/model/ProviderRequestParametersMap.cpp
   src/v20180608/model/PreviewPGUserMigrationsRequest.cpp
   src/v20180608/model/DatabasesInfo.cpp
+  src/v20180608/model/DeleteAuthUserResponse.cpp
   src/v20180608/model/GetFunctionResponse.cpp
   src/v20180608/model/DescribeDatabaseACLRequest.cpp
   src/v20180608/model/VerifyHTTPServiceRouteResponse.cpp
@@ -539,6 +578,7 @@ set(tcb_src
   src/v20180608/model/FunctionEipConfig.cpp
   src/v20180608/model/CheckTcbServiceRequest.cpp
   src/v20180608/model/DescribeManagedAIModelListResponse.cpp
+  src/v20180608/model/ModifyAuthConfigResponse.cpp
   src/v20180608/model/VPCInfo.cpp
   src/v20180608/model/DownloadFunctionRequest.cpp
   src/v20180608/model/PushPGUserMigrationsResponse.cpp
@@ -555,6 +595,7 @@ set(tcb_src
   src/v20180608/model/CheckTcbServiceResponse.cpp
   src/v20180608/model/DeleteCloudAppVersionResponse.cpp
   src/v20180608/model/DescribeCloudBaseRunServerVersionRequest.cpp
+  src/v20180608/model/DescribeAuthUsersResponse.cpp
   src/v20180608/model/ModifyAIModelStatusResponse.cpp
   src/v20180608/model/ModifyEnvPlanRequest.cpp
   src/v20180608/model/HTTPServiceRuleCondition.cpp
@@ -570,6 +611,7 @@ set(tcb_src
   src/v20180608/model/DescribeCurveDataResponse.cpp
   src/v20180608/model/OwnershipVerificationDnsInfo.cpp
   src/v20180608/model/GatewayVersionItem.cpp
+  src/v20180608/model/DescribeAuthUserRequest.cpp
   src/v20180608/model/DescribePGUserMigrationResponse.cpp
   src/v20180608/model/MySQLNetDetail.cpp
   src/v20180608/model/ListPGUserMigrationsRequest.cpp
@@ -604,6 +646,7 @@ set(tcb_src
   src/v20180608/model/DescribeUserListResponse.cpp
   src/v20180608/model/ModifyResourcePermissionRequest.cpp
   src/v20180608/model/UpdateTableRequest.cpp
+  src/v20180608/model/DeleteAuthUserRequest.cpp
   src/v20180608/model/AddProviderResponse.cpp
   src/v20180608/model/HTTPServiceHeadersHandler.cpp
   src/v20180608/model/EnvironmentOut.cpp
@@ -614,6 +657,8 @@ set(tcb_src
   src/v20180608/model/DeleteUsersRequest.cpp
   src/v20180608/model/SearchClsLogResponse.cpp
   src/v20180608/model/BuildRunner.cpp
+  src/v20180608/model/DescribeAuthConfigResponse.cpp
+  src/v20180608/model/ModifyAuthUserResponse.cpp
   src/v20180608/model/HTTPServiceCachePurgeTask.cpp
   src/v20180608/model/PreviewPGUserMigrationsResponse.cpp
   src/v20180608/model/CreateMySQLRequest.cpp
@@ -639,10 +684,10 @@ set(tcb_src
   src/v20180608/model/EnvBillingInfoItem.cpp
   src/v20180608/model/CreateHTTPServiceRouteResponse.cpp
   src/v20180608/model/IndexInfo.cpp
+  src/v20180608/model/ModifyCustomAuthProviderRequest.cpp
   src/v20180608/model/ListFunctionsResponse.cpp
-  src/v20180608/model/Filter.cpp
   src/v20180608/model/CreateEnvRequest.cpp
-  src/v20180608/model/BuildSource.cpp
+  src/v20180608/model/ModifyAuthEmailTemplateResponse.cpp
   src/v20180608/model/DescribePlatformAccountCircleResponse.cpp
   src/v20180608/model/EipOutConfig.cpp
   src/v20180608/model/DescribeEnvPlansResponse.cpp
@@ -671,10 +716,12 @@ set(tcb_src
   src/v20180608/model/Indexkey.cpp
   src/v20180608/model/ManagedAIModelGroup.cpp
   src/v20180608/model/UpdateFunctionConfigurationResponse.cpp
+  src/v20180608/model/UpdateAIModelRequest.cpp
   src/v20180608/model/DescribeBaasPackageListRequest.cpp
   src/v20180608/model/CloudAppLinkService.cpp
   src/v20180608/model/DescribeEnvAccessControlResponse.cpp
   src/v20180608/model/DescribeLoginConfigRequest.cpp
+  src/v20180608/model/AuthUser.cpp
   src/v20180608/model/DeleteCloudAppResponse.cpp
   src/v20180608/model/PlatFormResourceInfo.cpp
   src/v20180608/model/DescribeGatewayVersionsResponse.cpp
@@ -694,12 +741,14 @@ set(tcb_src
   src/v20180608/model/MessageLocalized.cpp
   src/v20180608/model/UpdateFunctionConfigurationRequest.cpp
   src/v20180608/model/VerifyPlatformHTTPServiceRouteResponse.cpp
+  src/v20180608/model/DescribeAuthUserResponse.cpp
   src/v20180608/model/AIModelStatus.cpp
-  src/v20180608/model/UpdateAIModelRequest.cpp
+  src/v20180608/model/ModifyStorageSourceResponse.cpp
   src/v20180608/model/AccessSourceSetting.cpp
   src/v20180608/model/DailyUsageList.cpp
   src/v20180608/model/RenewEnvRequest.cpp
   src/v20180608/model/DescribeClientResponse.cpp
+  src/v20180608/model/CreateCustomAuthProviderResponse.cpp
   src/v20180608/model/UpdateAIModelResponse.cpp
   src/v20180608/model/ModifyEnvPlanResponse.cpp
   src/v20180608/model/DescribeCreditsUsageDetailResponse.cpp
@@ -730,6 +779,7 @@ set(tcb_src
   src/v20180608/model/OwnershipVerificationInfo.cpp
   src/v20180608/model/HTTPServiceQPSPerClient.cpp
   src/v20180608/model/DescribeSafeRuleResponse.cpp
+  src/v20180608/model/DeleteCustomAuthProviderResponse.cpp
   src/v20180608/model/DescribeEnvAccountCircleResponse.cpp
   src/v20180608/model/MFALoginConfig.cpp
   src/v20180608/model/PurgeHTTPServiceCacheRequest.cpp
@@ -737,6 +787,7 @@ set(tcb_src
   src/v20180608/model/HTTPServiceDomain.cpp
   src/v20180608/model/BuildSecret.cpp
   src/v20180608/model/RepairPGUserMigrationHistoryResponse.cpp
+  src/v20180608/model/DescribeCustomAuthProvidersResponse.cpp
   src/v20180608/model/VerifyPlatformHTTPServiceRouteRequest.cpp
   src/v20180608/model/CreateUserRequest.cpp
   src/v20180608/model/CreateApiKeyResponse.cpp
@@ -763,18 +814,20 @@ set(tcb_src
   src/v20180608/model/DescribeCloudAppVersionRequest.cpp
   src/v20180608/model/DestroyPlatformEnvResponse.cpp
   src/v20180608/model/VariableValueFrom.cpp
+  src/v20180608/model/DescribeCustomAuthProviderRequest.cpp
   src/v20180608/model/FunctionPublicNetConfig.cpp
   src/v20180608/model/PrivateConfig.cpp
   src/v20180608/model/AIModelSecret.cpp
   src/v20180608/model/ModifyEnvAccessControlResponse.cpp
   src/v20180608/model/DescribeEnvLimitResponse.cpp
+  src/v20180608/model/CreateAuthUserRequest.cpp
   src/v20180608/model/DescribeTaskResultResponse.cpp
   src/v20180608/model/ReleaseEnvResponse.cpp
   src/v20180608/model/DescribeCloudBaseRunServerVersionResponse.cpp
   src/v20180608/model/ModifyClsTopicResponse.cpp
   src/v20180608/model/CreateIndex.cpp
   src/v20180608/model/DescribeMySQLClusterDetailResponse.cpp
-  src/v20180608/model/ModifyStorageSourceResponse.cpp
+  src/v20180608/model/Filter.cpp
   src/v20180608/model/CloudAppVersionItem.cpp
   src/v20180608/model/DescribeCloudAppListResponse.cpp
   src/v20180608/model/DescribeMySQLTaskStatusRequest.cpp
@@ -786,6 +839,7 @@ set(tcb_src
   src/v20180608/model/PurgePlatformHTTPServiceCacheResponse.cpp
   src/v20180608/model/HTTPServiceHeaderToAdd.cpp
   src/v20180608/model/DescribeAuthDomainsResponse.cpp
+  src/v20180608/model/CustomAuthProvider.cpp
   src/v20180608/model/UpgradePGInstanceToDedicatedRequest.cpp
   src/v20180608/model/CreateHostingDomainRequest.cpp
   src/v20180608/model/BuildArtifactInfo.cpp
@@ -793,7 +847,7 @@ set(tcb_src
   src/v20180608/model/SMSTemplateParams.cpp
   src/v20180608/model/DescribeCloudAppInfoRequest.cpp
   src/v20180608/model/CreateEnvResourceRequest.cpp
-  src/v20180608/model/ManagedAIModelSpec.cpp
+  src/v20180608/model/DeleteCustomAuthProviderRequest.cpp
   src/v20180608/model/DescribePlatformsResponse.cpp
   src/v20180608/model/FunctionVpcConfig.cpp
   src/v20180608/model/CreateMySQLResult.cpp
@@ -801,17 +855,23 @@ set(tcb_src
   src/v20180608/model/KVPair.cpp
   src/v20180608/model/DeleteAIModelResponse.cpp
   src/v20180608/model/DescribeEnvAccountCircleRequest.cpp
+  src/v20180608/model/DescribeAuthUsersRequest.cpp
   src/v20180608/model/DescribePlatformHTTPServiceCachePurgeTaskResponse.cpp
   src/v20180608/model/HTTPServiceExtension.cpp
+  src/v20180608/model/ModifyCustomAuthProviderResponse.cpp
   src/v20180608/model/DeleteApiKeyResponse.cpp
   src/v20180608/model/ModifyClientResponse.cpp
+  src/v20180608/model/AuthIdentity.cpp
   src/v20180608/model/PlatformInfo.cpp
   src/v20180608/model/DeleteHTTPServiceRouteResponse.cpp
+  src/v20180608/model/BuildSource.cpp
   src/v20180608/model/UpdateTableResponse.cpp
+  src/v20180608/model/DescribeCustomAuthProviderResponse.cpp
   src/v20180608/model/HpaPolicy.cpp
   src/v20180608/model/UnbindStorageSourceRequest.cpp
   src/v20180608/model/ListFunctionsRequest.cpp
   src/v20180608/model/VerifyHTTPServiceRouteRequest.cpp
+  src/v20180608/model/ManagedAIModelSpec.cpp
   src/v20180608/model/MigrationSummary.cpp
   src/v20180608/model/EnablePGDocumentExtRequest.cpp
   src/v20180608/model/DeleteFunctionResponse.cpp
@@ -834,6 +894,7 @@ set(tcb_src
   src/v20180608/model/PlatformMetricUsageItem.cpp
   src/v20180608/model/ExecutePGSqlRequest.cpp
   src/v20180608/model/DescribeStaticStoreResponse.cpp
+  src/v20180608/model/CreateAuthUserResponse.cpp
   src/v20180608/model/ModifyHTTPServiceRouteResponse.cpp
   src/v20180608/model/ListTablesRequest.cpp
   src/v20180608/model/DescribeHTTPServiceCachePurgeTaskResponse.cpp
@@ -841,6 +902,7 @@ set(tcb_src
   src/v20180608/model/DescribePGUserMigrationRequest.cpp
   src/v20180608/model/ApiKeyToken.cpp
   src/v20180608/model/DescribePlatformHTTPServiceRouteResponse.cpp
+  src/v20180608/model/ModifyAuthEmailTemplateRequest.cpp
   src/v20180608/model/PlatformResUsageItem.cpp
   src/v20180608/model/DescribeClientRequest.cpp
   src/v20180608/model/MigrationConflict.cpp

@@ -22,7 +22,8 @@ using namespace std;
 
 CNAPIGwSecretKeyList::CNAPIGwSecretKeyList() :
     m_secretKeysHasBeenSet(false),
-    m_totalCountHasBeenSet(false)
+    m_totalCountHasBeenSet(false),
+    m_expiringSoonCountHasBeenSet(false)
 {
 }
 
@@ -61,6 +62,16 @@ CoreInternalOutcome CNAPIGwSecretKeyList::Deserialize(const rapidjson::Value &va
         m_totalCountHasBeenSet = true;
     }
 
+    if (value.HasMember("ExpiringSoonCount") && !value["ExpiringSoonCount"].IsNull())
+    {
+        if (!value["ExpiringSoonCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKeyList.ExpiringSoonCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_expiringSoonCount = value["ExpiringSoonCount"].GetInt64();
+        m_expiringSoonCountHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -89,6 +100,14 @@ void CNAPIGwSecretKeyList::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "TotalCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_totalCount, allocator);
+    }
+
+    if (m_expiringSoonCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpiringSoonCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_expiringSoonCount, allocator);
     }
 
 }
@@ -124,5 +143,21 @@ void CNAPIGwSecretKeyList::SetTotalCount(const int64_t& _totalCount)
 bool CNAPIGwSecretKeyList::TotalCountHasBeenSet() const
 {
     return m_totalCountHasBeenSet;
+}
+
+int64_t CNAPIGwSecretKeyList::GetExpiringSoonCount() const
+{
+    return m_expiringSoonCount;
+}
+
+void CNAPIGwSecretKeyList::SetExpiringSoonCount(const int64_t& _expiringSoonCount)
+{
+    m_expiringSoonCount = _expiringSoonCount;
+    m_expiringSoonCountHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKeyList::ExpiringSoonCountHasBeenSet() const
+{
+    return m_expiringSoonCountHasBeenSet;
 }
 

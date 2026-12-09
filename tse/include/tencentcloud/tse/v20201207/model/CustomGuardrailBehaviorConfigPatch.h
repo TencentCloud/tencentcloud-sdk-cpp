@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
-                     * @return Direction <p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
+                     * 获取<p>检测方向支持 input、output 和 both。</p>
+                     * @return Direction <p>检测方向支持 input、output 和 both。</p>
                      * 
                      */
                     std::string GetDirection() const;
 
                     /**
-                     * 设置<p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
-                     * @param _direction <p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
+                     * 设置<p>检测方向支持 input、output 和 both。</p>
+                     * @param _direction <p>检测方向支持 input、output 和 both。</p>
                      * 
                      */
                     void SetDirection(const std::string& _direction);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TimeoutMsHasBeenSet() const;
 
                     /**
-                     * 获取<p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
-                     * @return FailureMode <p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
+                     * 获取<p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
+                     * @return FailureMode <p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
                      * 
                      */
                     std::string GetFailureMode() const;
 
                     /**
-                     * 设置<p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
-                     * @param _failureMode <p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
+                     * 设置<p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
+                     * @param _failureMode <p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
                      * 
                      */
                     void SetFailureMode(const std::string& _failureMode);
@@ -133,7 +133,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
+                     * <p>检测方向支持 input、output 和 both。</p>
                      */
                     std::string m_direction;
                     bool m_directionHasBeenSet;
@@ -151,7 +151,7 @@ namespace TencentCloud
                     bool m_timeoutMsHasBeenSet;
 
                     /**
-                     * <p>局部更新：省略本字段保留原值；显式填写须满足枚举及条件必填约束。必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
+                     * <p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
                      */
                     std::string m_failureMode;
                     bool m_failureModeHasBeenSet;

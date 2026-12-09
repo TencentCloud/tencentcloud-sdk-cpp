@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业Id
-                     * @return JobId 作业Id
+                     * 获取<p>作业Id</p>
+                     * @return JobId <p>作业Id</p>
                      * 
                      */
                     std::string GetJobId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 作业Id
+                     * <p>作业Id</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;

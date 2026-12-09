@@ -27,7 +27,11 @@ DescribeSavingPlanCoverageRequest::DescribeSavingPlanCoverageRequest() :
     m_endDateHasBeenSet(false),
     m_offsetHasBeenSet(false),
     m_limitHasBeenSet(false),
-    m_periodTypeHasBeenSet(false)
+    m_periodTypeHasBeenSet(false),
+    m_productCodeHasBeenSet(false),
+    m_subProductCodeHasBeenSet(false),
+    m_regionIdHasBeenSet(false),
+    m_actionTypeHasBeenSet(false)
 {
 }
 
@@ -76,6 +80,38 @@ string DescribeSavingPlanCoverageRequest::ToJsonString() const
         string key = "PeriodType";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_periodType, allocator);
+    }
+
+    if (m_productCodeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProductCode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_productCode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subProductCodeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubProductCode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_subProductCode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_regionIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RegionId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_regionId, allocator);
+    }
+
+    if (m_actionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ActionType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_actionType.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -164,6 +200,70 @@ void DescribeSavingPlanCoverageRequest::SetPeriodType(const uint64_t& _periodTyp
 bool DescribeSavingPlanCoverageRequest::PeriodTypeHasBeenSet() const
 {
     return m_periodTypeHasBeenSet;
+}
+
+string DescribeSavingPlanCoverageRequest::GetProductCode() const
+{
+    return m_productCode;
+}
+
+void DescribeSavingPlanCoverageRequest::SetProductCode(const string& _productCode)
+{
+    m_productCode = _productCode;
+    m_productCodeHasBeenSet = true;
+}
+
+bool DescribeSavingPlanCoverageRequest::ProductCodeHasBeenSet() const
+{
+    return m_productCodeHasBeenSet;
+}
+
+string DescribeSavingPlanCoverageRequest::GetSubProductCode() const
+{
+    return m_subProductCode;
+}
+
+void DescribeSavingPlanCoverageRequest::SetSubProductCode(const string& _subProductCode)
+{
+    m_subProductCode = _subProductCode;
+    m_subProductCodeHasBeenSet = true;
+}
+
+bool DescribeSavingPlanCoverageRequest::SubProductCodeHasBeenSet() const
+{
+    return m_subProductCodeHasBeenSet;
+}
+
+uint64_t DescribeSavingPlanCoverageRequest::GetRegionId() const
+{
+    return m_regionId;
+}
+
+void DescribeSavingPlanCoverageRequest::SetRegionId(const uint64_t& _regionId)
+{
+    m_regionId = _regionId;
+    m_regionIdHasBeenSet = true;
+}
+
+bool DescribeSavingPlanCoverageRequest::RegionIdHasBeenSet() const
+{
+    return m_regionIdHasBeenSet;
+}
+
+string DescribeSavingPlanCoverageRequest::GetActionType() const
+{
+    return m_actionType;
+}
+
+void DescribeSavingPlanCoverageRequest::SetActionType(const string& _actionType)
+{
+    m_actionType = _actionType;
+    m_actionTypeHasBeenSet = true;
+}
+
+bool DescribeSavingPlanCoverageRequest::ActionTypeHasBeenSet() const
+{
+    return m_actionTypeHasBeenSet;
 }
 
 

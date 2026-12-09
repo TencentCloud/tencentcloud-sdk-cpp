@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取函数名称
-                     * @return FunctionName 函数名称
+                     * 获取<p>函数名称</p>
+                     * @return FunctionName <p>函数名称</p>
                      * 
                      */
                     std::string GetFunctionName() const;
 
                     /**
-                     * 设置函数名称
-                     * @param _functionName 函数名称
+                     * 设置<p>函数名称</p>
+                     * @param _functionName <p>函数名称</p>
                      * 
                      */
                     void SetFunctionName(const std::string& _functionName);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool FunctionNameHasBeenSet() const;
 
                     /**
-                     * 获取命名空间，默认是default
-                     * @return Namespace 命名空间，默认是default
+                     * 获取<p>命名空间，默认是default</p>
+                     * @return Namespace <p>命名空间，默认是default</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置命名空间，默认是default
-                     * @param _namespace 命名空间，默认是default
+                     * 设置<p>命名空间，默认是default</p>
+                     * @param _namespace <p>命名空间，默认是default</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取数据偏移量，默认值为 0
-                     * @return Offset 数据偏移量，默认值为 0
+                     * 获取<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+                     * @return Offset <p>数据偏移量，取值为非负整数，默认值为 0。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置数据偏移量，默认值为 0
-                     * @param _offset 数据偏移量，默认值为 0
+                     * 设置<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+                     * @param _offset <p>数据偏移量，取值为非负整数，默认值为 0。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取返回数据长度，默认值为 20
-                     * @return Limit 返回数据长度，默认值为 20
+                     * 获取<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
+                     * @return Limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置返回数据长度，默认值为 20
-                     * @param _limit 返回数据长度，默认值为 20
+                     * 设置<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
+                     * @param _limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
-                     * @return OrderBy 根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
+                     * 获取<p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
+                     * @return OrderBy <p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
                      * 
                      */
                     std::string GetOrderBy() const;
 
                     /**
-                     * 设置根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
-                     * @param _orderBy 根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
+                     * 设置<p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
+                     * @param _orderBy <p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
                      * 
                      */
                     void SetOrderBy(const std::string& _orderBy);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool OrderByHasBeenSet() const;
 
                     /**
-                     * 获取以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
-                     * @return Order 以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
+                     * 获取<p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
+                     * @return Order <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
-                     * @param _order 以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
+                     * 设置<p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
+                     * @param _order <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -170,23 +170,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取* Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
-                     * @return Filters * Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
+                     * 获取<ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
+                     * @return Filters <ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置* Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
-                     * @param _filters * Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
+                     * 设置<ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
+                     * @param _filters <ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -201,45 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 函数名称
+                     * <p>函数名称</p>
                      */
                     std::string m_functionName;
                     bool m_functionNameHasBeenSet;
 
                     /**
-                     * 命名空间，默认是default
+                     * <p>命名空间，默认是default</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 数据偏移量，默认值为 0
+                     * <p>数据偏移量，取值为非负整数，默认值为 0。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 返回数据长度，默认值为 20
+                     * <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
+                     * <p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
                      */
                     std::string m_orderBy;
                     bool m_orderByHasBeenSet;
 
                     /**
-                     * 以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
+                     * <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * * Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
+                     * <ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;

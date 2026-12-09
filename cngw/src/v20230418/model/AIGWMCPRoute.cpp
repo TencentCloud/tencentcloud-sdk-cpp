@@ -32,7 +32,8 @@ AIGWMCPRoute::AIGWMCPRoute() :
     m_priorityHasBeenSet(false),
     m_routeIdHasBeenSet(false),
     m_statusHasBeenSet(false),
-    m_preserveHostHasBeenSet(false)
+    m_preserveHostHasBeenSet(false),
+    m_descriptionHasBeenSet(false)
 {
 }
 
@@ -174,6 +175,16 @@ CoreInternalOutcome AIGWMCPRoute::Deserialize(const rapidjson::Value &value)
         m_preserveHostHasBeenSet = true;
     }
 
+    if (value.HasMember("Description") && !value["Description"].IsNull())
+    {
+        if (!value["Description"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWMCPRoute.Description` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_description = string(value["Description"].GetString());
+        m_descriptionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -287,6 +298,14 @@ void AIGWMCPRoute::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         string key = "PreserveHost";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_preserveHost, allocator);
+    }
+
+    if (m_descriptionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Description";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -482,5 +501,21 @@ void AIGWMCPRoute::SetPreserveHost(const bool& _preserveHost)
 bool AIGWMCPRoute::PreserveHostHasBeenSet() const
 {
     return m_preserveHostHasBeenSet;
+}
+
+string AIGWMCPRoute::GetDescription() const
+{
+    return m_description;
+}
+
+void AIGWMCPRoute::SetDescription(const string& _description)
+{
+    m_description = _description;
+    m_descriptionHasBeenSet = true;
+}
+
+bool AIGWMCPRoute::DescriptionHasBeenSet() const
+{
+    return m_descriptionHasBeenSet;
 }
 

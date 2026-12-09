@@ -44,7 +44,9 @@ AIGWMCPServer::AIGWMCPServer() :
     m_preserveHostHasBeenSet(false),
     m_logConfigHasBeenSet(false),
     m_paramRewriteConfigHasBeenSet(false),
-    m_gatewayVerifyConfigHasBeenSet(false)
+    m_gatewayVerifyConfigHasBeenSet(false),
+    m_responseContentTypeHasBeenSet(false),
+    m_mappingConfigHasBeenSet(false)
 {
 }
 
@@ -335,6 +337,33 @@ CoreInternalOutcome AIGWMCPServer::Deserialize(const rapidjson::Value &value)
         m_gatewayVerifyConfigHasBeenSet = true;
     }
 
+    if (value.HasMember("ResponseContentType") && !value["ResponseContentType"].IsNull())
+    {
+        if (!value["ResponseContentType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWMCPServer.ResponseContentType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_responseContentType = string(value["ResponseContentType"].GetString());
+        m_responseContentTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("MappingConfig") && !value["MappingConfig"].IsNull())
+    {
+        if (!value["MappingConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWMCPServer.MappingConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_mappingConfig.Deserialize(value["MappingConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_mappingConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -538,6 +567,23 @@ void AIGWMCPServer::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_gatewayVerifyConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_responseContentTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResponseContentType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_responseContentType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_mappingConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MappingConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_mappingConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -925,5 +971,37 @@ void AIGWMCPServer::SetGatewayVerifyConfig(const AIGWGatewayVerifyConfig& _gatew
 bool AIGWMCPServer::GatewayVerifyConfigHasBeenSet() const
 {
     return m_gatewayVerifyConfigHasBeenSet;
+}
+
+string AIGWMCPServer::GetResponseContentType() const
+{
+    return m_responseContentType;
+}
+
+void AIGWMCPServer::SetResponseContentType(const string& _responseContentType)
+{
+    m_responseContentType = _responseContentType;
+    m_responseContentTypeHasBeenSet = true;
+}
+
+bool AIGWMCPServer::ResponseContentTypeHasBeenSet() const
+{
+    return m_responseContentTypeHasBeenSet;
+}
+
+AIGWDBMappingConfig AIGWMCPServer::GetMappingConfig() const
+{
+    return m_mappingConfig;
+}
+
+void AIGWMCPServer::SetMappingConfig(const AIGWDBMappingConfig& _mappingConfig)
+{
+    m_mappingConfig = _mappingConfig;
+    m_mappingConfigHasBeenSet = true;
+}
+
+bool AIGWMCPServer::MappingConfigHasBeenSet() const
+{
+    return m_mappingConfigHasBeenSet;
 }
 

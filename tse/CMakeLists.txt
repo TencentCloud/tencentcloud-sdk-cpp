@@ -30,7 +30,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/CustomGuardrailBindableResource.h
   include/tencentcloud/tse/v20201207/model/AIGWIntentRoute.h
   include/tencentcloud/tse/v20201207/model/Metadata.h
-  include/tencentcloud/tse/v20201207/model/ServiceGovernanceInfo.h
+  include/tencentcloud/tse/v20201207/model/AIGWTimeWindowConfig.h
   include/tencentcloud/tse/v20201207/model/ZookeeperReplica.h
   include/tencentcloud/tse/v20201207/model/AIGWBasicCredentialConfig.h
   include/tencentcloud/tse/v20201207/model/RemoveCloudNativeAPIGatewayConsumerGroupAuthResponse.h
@@ -111,6 +111,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/ModifyGovernanceServicesRequest.h
   include/tencentcloud/tse/v20201207/model/DescribeConfigFileReleasesResponse.h
   include/tencentcloud/tse/v20201207/model/DescribeGovernanceAliasesResponse.h
+  include/tencentcloud/tse/v20201207/model/AIGWIntentRouteTarget.h
   include/tencentcloud/tse/v20201207/model/DeleteCloudNativeAPIGatewayServiceRateLimitResponse.h
   include/tencentcloud/tse/v20201207/model/CreateGovernanceServicesRequest.h
   include/tencentcloud/tse/v20201207/model/CustomGuardrailFilterConfigPatch.h
@@ -160,6 +161,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/CreateWafDomainsRequest.h
   include/tencentcloud/tse/v20201207/model/CreateCloudNativeAPIGatewayServiceRateLimitRequest.h
   include/tencentcloud/tse/v20201207/model/AIGWLLMModelServiceSubRoute.h
+  include/tencentcloud/tse/v20201207/model/ServiceGovernanceInfo.h
   include/tencentcloud/tse/v20201207/model/ModifyNativeGatewayServerGroupRequest.h
   include/tencentcloud/tse/v20201207/model/AIGWForwardDesensitizeConfig.h
   include/tencentcloud/tse/v20201207/model/ModifyConsoleNetworkResponse.h
@@ -182,6 +184,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/UpdateEngineInternetAccessRequest.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayConsumerGroupListResponse.h
   include/tencentcloud/tse/v20201207/model/DeleteNativeGatewayServerGroupResponse.h
+  include/tencentcloud/tse/v20201207/model/AIGWRouteSessionAffinityConfig.h
   include/tencentcloud/tse/v20201207/model/ModifyCloudNativeAPIGatewayCertificateResponse.h
   include/tencentcloud/tse/v20201207/model/AIGWFallbackServiceItem.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayIPRestrictionRequest.h
@@ -217,6 +220,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/DescribeGovernanceServiceContractVersionsRequest.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayCertificatesResponse.h
   include/tencentcloud/tse/v20201207/model/DeleteEngineRequest.h
+  include/tencentcloud/tse/v20201207/model/KongUpstreamInfo.h
   include/tencentcloud/tse/v20201207/model/KongUpstreamPreview.h
   include/tencentcloud/tse/v20201207/model/ModifyCloudNativeAPIGatewaySecretKeyStatusResponse.h
   include/tencentcloud/tse/v20201207/model/CustomGuardrailPolicy.h
@@ -256,6 +260,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/AIGWSensitiveWordRoute.h
   include/tencentcloud/tse/v20201207/model/DescribeConfigFileResponse.h
   include/tencentcloud/tse/v20201207/model/NacosReplica.h
+  include/tencentcloud/tse/v20201207/model/AIGWAutoRouteRule.h
   include/tencentcloud/tse/v20201207/model/AccurateQpsThreshold.h
   include/tencentcloud/tse/v20201207/model/CreateCloudNativeAPIGatewaySecretKeyRequest.h
   include/tencentcloud/tse/v20201207/model/ModifyAIGWCustomGuardrailPolicyRequest.h
@@ -278,6 +283,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/DeleteCloudNativeAPIGatewayResponse.h
   include/tencentcloud/tse/v20201207/model/CreateCloudNativeAPIGatewayCertificateRequest.h
   include/tencentcloud/tse/v20201207/model/ModifyCloudNativeAPIGatewayResponse.h
+  include/tencentcloud/tse/v20201207/model/AIGWAllowedModel.h
   include/tencentcloud/tse/v20201207/model/CreateCloudNativeAPIGatewayPublicNetworkRequest.h
   include/tencentcloud/tse/v20201207/model/UpdateCloudNativeAPIGatewayResult.h
   include/tencentcloud/tse/v20201207/model/ServiceSelector.h
@@ -436,7 +442,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayCORSResponse.h
   include/tencentcloud/tse/v20201207/model/RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest.h
   include/tencentcloud/tse/v20201207/model/AIGWLatencyPriorityConfig.h
-  include/tencentcloud/tse/v20201207/model/KongUpstreamInfo.h
+  include/tencentcloud/tse/v20201207/model/AIGWAISourceProbeInfo.h
   include/tencentcloud/tse/v20201207/model/DescribeSREInstancesRequest.h
   include/tencentcloud/tse/v20201207/model/LaneTrafficEntry.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayInfoByIpRequest.h
@@ -476,6 +482,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/DeleteCloudNativeAPIGatewayConsumerGroupRequest.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayLLMModelServiceRequest.h
   include/tencentcloud/tse/v20201207/model/DescribeGovernanceAliasesRequest.h
+  include/tencentcloud/tse/v20201207/model/APIKeyValidity.h
   include/tencentcloud/tse/v20201207/model/ModifyCloudNativeAPIGatewayServiceResponse.h
   include/tencentcloud/tse/v20201207/model/ExtendedMetadata.h
   include/tencentcloud/tse/v20201207/model/NacosServerInterface.h
@@ -546,6 +553,7 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/CustomGuardrailServiceConfigPatch.h
   include/tencentcloud/tse/v20201207/model/NativeGatewayServerGroup.h
   include/tencentcloud/tse/v20201207/model/AIGWCrossServiceFallbackConfig.h
+  include/tencentcloud/tse/v20201207/model/AIGWModelTimeWindow.h
   include/tencentcloud/tse/v20201207/model/DescribeZookeeperServerInterfacesResponse.h
   include/tencentcloud/tse/v20201207/model/AddCloudNativeAPIGatewayConsumerInGroupRequest.h
   include/tencentcloud/tse/v20201207/model/DescribeConfigFileReleaseVersionsResponse.h
@@ -578,11 +586,13 @@ set(tse_public_header_model
   include/tencentcloud/tse/v20201207/model/CreateAIGWCustomGuardrailPolicyResult.h
   include/tencentcloud/tse/v20201207/model/KongServices.h
   include/tencentcloud/tse/v20201207/model/ModifyNativeGatewayServiceSourceResponse.h
+  include/tencentcloud/tse/v20201207/model/AIGWAutoRouteConfig.h
   include/tencentcloud/tse/v20201207/model/DeleteAIGWCustomGuardrailPolicyResult.h
   include/tencentcloud/tse/v20201207/model/CreateCloudNativeAPIGatewayServerGroupResult.h
   include/tencentcloud/tse/v20201207/model/DescribeGovernanceServiceContractsResponse.h
   include/tencentcloud/tse/v20201207/model/UpdateUpstreamHealthCheckConfigResponse.h
   include/tencentcloud/tse/v20201207/model/KongServiceDetail.h
+  include/tencentcloud/tse/v20201207/model/AIGWTimeWindowRule.h
   include/tencentcloud/tse/v20201207/model/ZookeeperServerInterface.h
   include/tencentcloud/tse/v20201207/model/DescribeCloudNativeAPIGatewayConsumerRequest.h
   include/tencentcloud/tse/v20201207/model/GovernanceInterfaceDescription.h
@@ -623,7 +633,7 @@ set(tse_src
   src/v20201207/model/CustomGuardrailBindableResource.cpp
   src/v20201207/model/AIGWIntentRoute.cpp
   src/v20201207/model/Metadata.cpp
-  src/v20201207/model/ServiceGovernanceInfo.cpp
+  src/v20201207/model/AIGWTimeWindowConfig.cpp
   src/v20201207/model/ZookeeperReplica.cpp
   src/v20201207/model/AIGWBasicCredentialConfig.cpp
   src/v20201207/model/RemoveCloudNativeAPIGatewayConsumerGroupAuthResponse.cpp
@@ -704,6 +714,7 @@ set(tse_src
   src/v20201207/model/ModifyGovernanceServicesRequest.cpp
   src/v20201207/model/DescribeConfigFileReleasesResponse.cpp
   src/v20201207/model/DescribeGovernanceAliasesResponse.cpp
+  src/v20201207/model/AIGWIntentRouteTarget.cpp
   src/v20201207/model/DeleteCloudNativeAPIGatewayServiceRateLimitResponse.cpp
   src/v20201207/model/CreateGovernanceServicesRequest.cpp
   src/v20201207/model/CustomGuardrailFilterConfigPatch.cpp
@@ -753,6 +764,7 @@ set(tse_src
   src/v20201207/model/CreateWafDomainsRequest.cpp
   src/v20201207/model/CreateCloudNativeAPIGatewayServiceRateLimitRequest.cpp
   src/v20201207/model/AIGWLLMModelServiceSubRoute.cpp
+  src/v20201207/model/ServiceGovernanceInfo.cpp
   src/v20201207/model/ModifyNativeGatewayServerGroupRequest.cpp
   src/v20201207/model/AIGWForwardDesensitizeConfig.cpp
   src/v20201207/model/ModifyConsoleNetworkResponse.cpp
@@ -775,6 +787,7 @@ set(tse_src
   src/v20201207/model/UpdateEngineInternetAccessRequest.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayConsumerGroupListResponse.cpp
   src/v20201207/model/DeleteNativeGatewayServerGroupResponse.cpp
+  src/v20201207/model/AIGWRouteSessionAffinityConfig.cpp
   src/v20201207/model/ModifyCloudNativeAPIGatewayCertificateResponse.cpp
   src/v20201207/model/AIGWFallbackServiceItem.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayIPRestrictionRequest.cpp
@@ -810,6 +823,7 @@ set(tse_src
   src/v20201207/model/DescribeGovernanceServiceContractVersionsRequest.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayCertificatesResponse.cpp
   src/v20201207/model/DeleteEngineRequest.cpp
+  src/v20201207/model/KongUpstreamInfo.cpp
   src/v20201207/model/KongUpstreamPreview.cpp
   src/v20201207/model/ModifyCloudNativeAPIGatewaySecretKeyStatusResponse.cpp
   src/v20201207/model/CustomGuardrailPolicy.cpp
@@ -849,6 +863,7 @@ set(tse_src
   src/v20201207/model/AIGWSensitiveWordRoute.cpp
   src/v20201207/model/DescribeConfigFileResponse.cpp
   src/v20201207/model/NacosReplica.cpp
+  src/v20201207/model/AIGWAutoRouteRule.cpp
   src/v20201207/model/AccurateQpsThreshold.cpp
   src/v20201207/model/CreateCloudNativeAPIGatewaySecretKeyRequest.cpp
   src/v20201207/model/ModifyAIGWCustomGuardrailPolicyRequest.cpp
@@ -871,6 +886,7 @@ set(tse_src
   src/v20201207/model/DeleteCloudNativeAPIGatewayResponse.cpp
   src/v20201207/model/CreateCloudNativeAPIGatewayCertificateRequest.cpp
   src/v20201207/model/ModifyCloudNativeAPIGatewayResponse.cpp
+  src/v20201207/model/AIGWAllowedModel.cpp
   src/v20201207/model/CreateCloudNativeAPIGatewayPublicNetworkRequest.cpp
   src/v20201207/model/UpdateCloudNativeAPIGatewayResult.cpp
   src/v20201207/model/ServiceSelector.cpp
@@ -1029,7 +1045,7 @@ set(tse_src
   src/v20201207/model/DescribeCloudNativeAPIGatewayCORSResponse.cpp
   src/v20201207/model/RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest.cpp
   src/v20201207/model/AIGWLatencyPriorityConfig.cpp
-  src/v20201207/model/KongUpstreamInfo.cpp
+  src/v20201207/model/AIGWAISourceProbeInfo.cpp
   src/v20201207/model/DescribeSREInstancesRequest.cpp
   src/v20201207/model/LaneTrafficEntry.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayInfoByIpRequest.cpp
@@ -1069,6 +1085,7 @@ set(tse_src
   src/v20201207/model/DeleteCloudNativeAPIGatewayConsumerGroupRequest.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayLLMModelServiceRequest.cpp
   src/v20201207/model/DescribeGovernanceAliasesRequest.cpp
+  src/v20201207/model/APIKeyValidity.cpp
   src/v20201207/model/ModifyCloudNativeAPIGatewayServiceResponse.cpp
   src/v20201207/model/ExtendedMetadata.cpp
   src/v20201207/model/NacosServerInterface.cpp
@@ -1139,6 +1156,7 @@ set(tse_src
   src/v20201207/model/CustomGuardrailServiceConfigPatch.cpp
   src/v20201207/model/NativeGatewayServerGroup.cpp
   src/v20201207/model/AIGWCrossServiceFallbackConfig.cpp
+  src/v20201207/model/AIGWModelTimeWindow.cpp
   src/v20201207/model/DescribeZookeeperServerInterfacesResponse.cpp
   src/v20201207/model/AddCloudNativeAPIGatewayConsumerInGroupRequest.cpp
   src/v20201207/model/DescribeConfigFileReleaseVersionsResponse.cpp
@@ -1171,11 +1189,13 @@ set(tse_src
   src/v20201207/model/CreateAIGWCustomGuardrailPolicyResult.cpp
   src/v20201207/model/KongServices.cpp
   src/v20201207/model/ModifyNativeGatewayServiceSourceResponse.cpp
+  src/v20201207/model/AIGWAutoRouteConfig.cpp
   src/v20201207/model/DeleteAIGWCustomGuardrailPolicyResult.cpp
   src/v20201207/model/CreateCloudNativeAPIGatewayServerGroupResult.cpp
   src/v20201207/model/DescribeGovernanceServiceContractsResponse.cpp
   src/v20201207/model/UpdateUpstreamHealthCheckConfigResponse.cpp
   src/v20201207/model/KongServiceDetail.cpp
+  src/v20201207/model/AIGWTimeWindowRule.cpp
   src/v20201207/model/ZookeeperServerInterface.cpp
   src/v20201207/model/DescribeCloudNativeAPIGatewayConsumerRequest.cpp
   src/v20201207/model/GovernanceInterfaceDescription.cpp

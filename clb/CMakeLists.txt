@@ -98,6 +98,7 @@ set(clb_public_header_model
   include/tencentcloud/clb/v20180317/model/IntentRouterTierItem.h
   include/tencentcloud/clb/v20180317/model/BatchDeregisterTargetsRequest.h
   include/tencentcloud/clb/v20180317/model/ModelRouterModelToDisassociate.h
+  include/tencentcloud/clb/v20180317/model/RotationConfig.h
   include/tencentcloud/clb/v20180317/model/ModifyListenerResponse.h
   include/tencentcloud/clb/v20180317/model/DescribeTargetHealthResponse.h
   include/tencentcloud/clb/v20180317/model/GuardrailConfig.h
@@ -584,6 +585,7 @@ set(clb_src
   src/v20180317/model/IntentRouterTierItem.cpp
   src/v20180317/model/BatchDeregisterTargetsRequest.cpp
   src/v20180317/model/ModelRouterModelToDisassociate.cpp
+  src/v20180317/model/RotationConfig.cpp
   src/v20180317/model/ModifyListenerResponse.cpp
   src/v20180317/model/DescribeTargetHealthResponse.cpp
   src/v20180317/model/GuardrailConfig.cpp

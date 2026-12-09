@@ -300,15 +300,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
-                     * @return ExceedAction <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
+                     * 获取<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
+                     * @return ExceedAction <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
                      * 
                      */
                     std::string GetExceedAction() const;
 
                     /**
-                     * 设置<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
-                     * @param _exceedAction <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
+                     * 设置<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
+                     * @param _exceedAction <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
                      * 
                      */
                     void SetExceedAction(const std::string& _exceedAction);
@@ -392,15 +392,15 @@ namespace TencentCloud
                     bool CacheHitStatHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
-                     * @return SetExceedPercentage <p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
+                     * 获取<p>是否超限</p>
+                     * @return SetExceedPercentage <p>是否超限</p>
                      * 
                      */
                     bool GetSetExceedPercentage() const;
 
                     /**
-                     * 设置<p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
-                     * @param _setExceedPercentage <p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
+                     * 设置<p>是否超限</p>
+                     * @param _setExceedPercentage <p>是否超限</p>
                      * 
                      */
                     void SetSetExceedPercentage(const bool& _setExceedPercentage);
@@ -413,15 +413,15 @@ namespace TencentCloud
                     bool SetExceedPercentageHasBeenSet() const;
 
                     /**
-                     * 获取<p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
-                     * @return ExceedPercentage <p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
+                     * 获取<p>超限比例</p>
+                     * @return ExceedPercentage <p>超限比例</p>
                      * 
                      */
                     uint64_t GetExceedPercentage() const;
 
                     /**
-                     * 设置<p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
-                     * @param _exceedPercentage <p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
+                     * 设置<p>超限比例</p>
+                     * @param _exceedPercentage <p>超限比例</p>
                      * 
                      */
                     void SetExceedPercentage(const uint64_t& _exceedPercentage);
@@ -521,6 +521,216 @@ namespace TencentCloud
                      */
                     bool SubResourcesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @return QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    bool GetQuotaCarryOverEnabled() const;
+
+                    /**
+                     * 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @param _quotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled);
+
+                    /**
+                     * 判断参数 QuotaCarryOverEnabled 是否已赋值
+                     * @return QuotaCarryOverEnabled 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * @return QuotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * 
+                     */
+                    uint64_t GetQuotaCarryOverLimit() const;
+
+                    /**
+                     * 设置<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * @param _quotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit);
+
+                    /**
+                     * 判断参数 QuotaCarryOverLimit 是否已赋值
+                     * @return QuotaCarryOverLimit 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverLimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * @return QuotaCarryInAmount <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * 
+                     */
+                    uint64_t GetQuotaCarryInAmount() const;
+
+                    /**
+                     * 设置<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * @param _quotaCarryInAmount <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     * 
+                     */
+                    void SetQuotaCarryInAmount(const uint64_t& _quotaCarryInAmount);
+
+                    /**
+                     * 判断参数 QuotaCarryInAmount 是否已赋值
+                     * @return QuotaCarryInAmount 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryInAmountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * @return EffectiveLimit <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * 
+                     */
+                    uint64_t GetEffectiveLimit() const;
+
+                    /**
+                     * 设置<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * @param _effectiveLimit <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     * 
+                     */
+                    void SetEffectiveLimit(const uint64_t& _effectiveLimit);
+
+                    /**
+                     * 判断参数 EffectiveLimit 是否已赋值
+                     * @return EffectiveLimit 是否已赋值
+                     * 
+                     */
+                    bool EffectiveLimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p><p>用户配额中，Scope 表示模型范围，UserScope 表示用户范围。</p>
+                     * @return Scope <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p><p>用户配额中，Scope 表示模型范围，UserScope 表示用户范围。</p>
+                     * 
+                     */
+                    std::string GetScope() const;
+
+                    /**
+                     * 设置<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p><p>用户配额中，Scope 表示模型范围，UserScope 表示用户范围。</p>
+                     * @param _scope <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p><p>用户配额中，Scope 表示模型范围，UserScope 表示用户范围。</p>
+                     * 
+                     */
+                    void SetScope(const std::string& _scope);
+
+                    /**
+                     * 判断参数 Scope 是否已赋值
+                     * @return Scope 是否已赋值
+                     * 
+                     */
+                    bool ScopeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * @return SubResourceType <p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * 
+                     */
+                    std::string GetSubResourceType() const;
+
+                    /**
+                     * 设置<p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * @param _subResourceType <p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     * 
+                     */
+                    void SetSubResourceType(const std::string& _subResourceType);
+
+                    /**
+                     * 判断参数 SubResourceType 是否已赋值
+                     * @return SubResourceType 是否已赋值
+                     * 
+                     */
+                    bool SubResourceTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * @return SubResourceCount <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * 
+                     */
+                    int64_t GetSubResourceCount() const;
+
+                    /**
+                     * 设置<p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * @param _subResourceCount <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     * 
+                     */
+                    void SetSubResourceCount(const int64_t& _subResourceCount);
+
+                    /**
+                     * 判断参数 SubResourceCount 是否已赋值
+                     * @return SubResourceCount 是否已赋值
+                     * 
+                     */
+                    bool SubResourceCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+                     * @return UsageStatus <p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+                     * 
+                     */
+                    std::string GetUsageStatus() const;
+
+                    /**
+                     * 设置<p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+                     * @param _usageStatus <p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+                     * 
+                     */
+                    void SetUsageStatus(const std::string& _usageStatus);
+
+                    /**
+                     * 判断参数 UsageStatus 是否已赋值
+                     * @return UsageStatus 是否已赋值
+                     * 
+                     */
+                    bool UsageStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+                     * @return UserScope <p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+                     * 
+                     */
+                    std::string GetUserScope() const;
+
+                    /**
+                     * 设置<p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+                     * @param _userScope <p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+                     * 
+                     */
+                    void SetUserScope(const std::string& _userScope);
+
+                    /**
+                     * 判断参数 UserScope 是否已赋值
+                     * @return UserScope 是否已赋值
+                     * 
+                     */
+                    bool UserScopeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+                     * @return UserId <p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+                     * 
+                     */
+                    std::string GetUserId() const;
+
+                    /**
+                     * 设置<p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+                     * @param _userId <p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+                     * 
+                     */
+                    void SetUserId(const std::string& _userId);
+
+                    /**
+                     * 判断参数 UserId 是否已赋值
+                     * @return UserId 是否已赋值
+                     * 
+                     */
+                    bool UserIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -596,7 +806,7 @@ namespace TencentCloud
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
+                     * <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
                      */
                     std::string m_exceedAction;
                     bool m_exceedActionHasBeenSet;
@@ -622,13 +832,13 @@ namespace TencentCloud
                     bool m_cacheHitStatHasBeenSet;
 
                     /**
-                     * <p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
+                     * <p>是否超限</p>
                      */
                     bool m_setExceedPercentage;
                     bool m_setExceedPercentageHasBeenSet;
 
                     /**
-                     * <p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
+                     * <p>超限比例</p>
                      */
                     uint64_t m_exceedPercentage;
                     bool m_exceedPercentageHasBeenSet;
@@ -657,6 +867,66 @@ namespace TencentCloud
                      */
                     std::vector<AIGWQuotaSubItem> m_subResources;
                     bool m_subResourcesHasBeenSet;
+
+                    /**
+                     * <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     */
+                    bool m_quotaCarryOverEnabled;
+                    bool m_quotaCarryOverEnabledHasBeenSet;
+
+                    /**
+                     * <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     */
+                    uint64_t m_quotaCarryOverLimit;
+                    bool m_quotaCarryOverLimitHasBeenSet;
+
+                    /**
+                     * <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+                     */
+                    uint64_t m_quotaCarryInAmount;
+                    bool m_quotaCarryInAmountHasBeenSet;
+
+                    /**
+                     * <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+                     */
+                    uint64_t m_effectiveLimit;
+                    bool m_effectiveLimitHasBeenSet;
+
+                    /**
+                     * <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p><p>用户配额中，Scope 表示模型范围，UserScope 表示用户范围。</p>
+                     */
+                    std::string m_scope;
+                    bool m_scopeHasBeenSet;
+
+                    /**
+                     * <p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+                     */
+                    std::string m_subResourceType;
+                    bool m_subResourceTypeHasBeenSet;
+
+                    /**
+                     * <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+                     */
+                    int64_t m_subResourceCount;
+                    bool m_subResourceCountHasBeenSet;
+
+                    /**
+                     * <p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+                     */
+                    std::string m_usageStatus;
+                    bool m_usageStatusHasBeenSet;
+
+                    /**
+                     * <p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+                     */
+                    std::string m_userScope;
+                    bool m_userScopeHasBeenSet;
+
+                    /**
+                     * <p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+                     */
+                    std::string m_userId;
+                    bool m_userIdHasBeenSet;
 
                 };
             }

@@ -30,7 +30,10 @@ CNAPIGwConsumerGroup::CNAPIGwConsumerGroup() :
     m_bindCountHasBeenSet(false),
     m_syncStatusHasBeenSet(false),
     m_sourceTypeHasBeenSet(false),
-    m_syncedVersionHasBeenSet(false)
+    m_syncedVersionHasBeenSet(false),
+    m_externalIdHasBeenSet(false),
+    m_modelScopeHasBeenSet(false),
+    m_effectiveAllowedModelsHasBeenSet(false)
 {
 }
 
@@ -139,6 +142,53 @@ CoreInternalOutcome CNAPIGwConsumerGroup::Deserialize(const rapidjson::Value &va
         m_syncedVersionHasBeenSet = true;
     }
 
+    if (value.HasMember("ExternalId") && !value["ExternalId"].IsNull())
+    {
+        if (!value["ExternalId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwConsumerGroup.ExternalId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_externalId = string(value["ExternalId"].GetString());
+        m_externalIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("ModelScope") && !value["ModelScope"].IsNull())
+    {
+        if (!value["ModelScope"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwConsumerGroup.ModelScope` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_modelScope.Deserialize(value["ModelScope"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_modelScopeHasBeenSet = true;
+    }
+
+    if (value.HasMember("EffectiveAllowedModels") && !value["EffectiveAllowedModels"].IsNull())
+    {
+        if (!value["EffectiveAllowedModels"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwConsumerGroup.EffectiveAllowedModels` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["EffectiveAllowedModels"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AIGWAllowedModel item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_effectiveAllowedModels.push_back(item);
+        }
+        m_effectiveAllowedModelsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -224,6 +274,38 @@ void CNAPIGwConsumerGroup::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "SyncedVersion";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_syncedVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_externalIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExternalId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_externalId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_modelScopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ModelScope";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_modelScope.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_effectiveAllowedModelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EffectiveAllowedModels";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_effectiveAllowedModels.begin(); itr != m_effectiveAllowedModels.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -387,5 +469,53 @@ void CNAPIGwConsumerGroup::SetSyncedVersion(const string& _syncedVersion)
 bool CNAPIGwConsumerGroup::SyncedVersionHasBeenSet() const
 {
     return m_syncedVersionHasBeenSet;
+}
+
+string CNAPIGwConsumerGroup::GetExternalId() const
+{
+    return m_externalId;
+}
+
+void CNAPIGwConsumerGroup::SetExternalId(const string& _externalId)
+{
+    m_externalId = _externalId;
+    m_externalIdHasBeenSet = true;
+}
+
+bool CNAPIGwConsumerGroup::ExternalIdHasBeenSet() const
+{
+    return m_externalIdHasBeenSet;
+}
+
+AIGWModelScope CNAPIGwConsumerGroup::GetModelScope() const
+{
+    return m_modelScope;
+}
+
+void CNAPIGwConsumerGroup::SetModelScope(const AIGWModelScope& _modelScope)
+{
+    m_modelScope = _modelScope;
+    m_modelScopeHasBeenSet = true;
+}
+
+bool CNAPIGwConsumerGroup::ModelScopeHasBeenSet() const
+{
+    return m_modelScopeHasBeenSet;
+}
+
+vector<AIGWAllowedModel> CNAPIGwConsumerGroup::GetEffectiveAllowedModels() const
+{
+    return m_effectiveAllowedModels;
+}
+
+void CNAPIGwConsumerGroup::SetEffectiveAllowedModels(const vector<AIGWAllowedModel>& _effectiveAllowedModels)
+{
+    m_effectiveAllowedModels = _effectiveAllowedModels;
+    m_effectiveAllowedModelsHasBeenSet = true;
+}
+
+bool CNAPIGwConsumerGroup::EffectiveAllowedModelsHasBeenSet() const
+{
+    return m_effectiveAllowedModelsHasBeenSet;
 }
 

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
-                     * @return ModelNames <p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
+                     * 获取<p>模型名称和别名列表；对象存在即启用</p>
+                     * @return ModelNames <p>模型名称和别名列表；对象存在即启用</p>
                      * 
                      */
                     std::vector<std::string> GetModelNames() const;
 
                     /**
-                     * 设置<p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
-                     * @param _modelNames <p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
+                     * 设置<p>模型名称和别名列表；对象存在即启用</p>
+                     * @param _modelNames <p>模型名称和别名列表；对象存在即启用</p>
                      * 
                      */
                     void SetModelNames(const std::vector<std::string>& _modelNames);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
+                     * <p>模型名称和别名列表；对象存在即启用</p>
                      */
                     std::vector<std::string> m_modelNames;
                     bool m_modelNamesHasBeenSet;

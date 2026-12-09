@@ -32,7 +32,9 @@ CreateConsumerGroupRequest::CreateConsumerGroupRequest() :
     m_tagListHasBeenSet(false),
     m_retryPolicyHasBeenSet(false),
     m_liteTopicHasBeenSet(false),
-    m_deadLetterTargetTopicHasBeenSet(false)
+    m_deadLetterTargetTopicHasBeenSet(false),
+    m_liteSubWildcardHasBeenSet(false),
+    m_liteSubModelHasBeenSet(false)
 {
 }
 
@@ -129,6 +131,22 @@ string CreateConsumerGroupRequest::ToJsonString() const
         string key = "DeadLetterTargetTopic";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_deadLetterTargetTopic.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_liteSubWildcardHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LiteSubWildcard";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_liteSubWildcard, allocator);
+    }
+
+    if (m_liteSubModelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LiteSubModel";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_liteSubModel.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -297,6 +315,38 @@ void CreateConsumerGroupRequest::SetDeadLetterTargetTopic(const string& _deadLet
 bool CreateConsumerGroupRequest::DeadLetterTargetTopicHasBeenSet() const
 {
     return m_deadLetterTargetTopicHasBeenSet;
+}
+
+bool CreateConsumerGroupRequest::GetLiteSubWildcard() const
+{
+    return m_liteSubWildcard;
+}
+
+void CreateConsumerGroupRequest::SetLiteSubWildcard(const bool& _liteSubWildcard)
+{
+    m_liteSubWildcard = _liteSubWildcard;
+    m_liteSubWildcardHasBeenSet = true;
+}
+
+bool CreateConsumerGroupRequest::LiteSubWildcardHasBeenSet() const
+{
+    return m_liteSubWildcardHasBeenSet;
+}
+
+string CreateConsumerGroupRequest::GetLiteSubModel() const
+{
+    return m_liteSubModel;
+}
+
+void CreateConsumerGroupRequest::SetLiteSubModel(const string& _liteSubModel)
+{
+    m_liteSubModel = _liteSubModel;
+    m_liteSubModelHasBeenSet = true;
+}
+
+bool CreateConsumerGroupRequest::LiteSubModelHasBeenSet() const
+{
+    return m_liteSubModelHasBeenSet;
 }
 
 

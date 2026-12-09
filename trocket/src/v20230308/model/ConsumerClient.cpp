@@ -26,7 +26,8 @@ ConsumerClient::ConsumerClient() :
     m_languageHasBeenSet(false),
     m_versionHasBeenSet(false),
     m_consumerLagHasBeenSet(false),
-    m_channelProtocolHasBeenSet(false)
+    m_channelProtocolHasBeenSet(false),
+    m_consumerLabelHasBeenSet(false)
 {
 }
 
@@ -95,6 +96,16 @@ CoreInternalOutcome ConsumerClient::Deserialize(const rapidjson::Value &value)
         m_channelProtocolHasBeenSet = true;
     }
 
+    if (value.HasMember("ConsumerLabel") && !value["ConsumerLabel"].IsNull())
+    {
+        if (!value["ConsumerLabel"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumerClient.ConsumerLabel` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_consumerLabel = string(value["ConsumerLabel"].GetString());
+        m_consumerLabelHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -148,6 +159,14 @@ void ConsumerClient::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "ChannelProtocol";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_channelProtocol.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_consumerLabelHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConsumerLabel";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_consumerLabel.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -247,5 +266,21 @@ void ConsumerClient::SetChannelProtocol(const string& _channelProtocol)
 bool ConsumerClient::ChannelProtocolHasBeenSet() const
 {
     return m_channelProtocolHasBeenSet;
+}
+
+string ConsumerClient::GetConsumerLabel() const
+{
+    return m_consumerLabel;
+}
+
+void ConsumerClient::SetConsumerLabel(const string& _consumerLabel)
+{
+    m_consumerLabel = _consumerLabel;
+    m_consumerLabelHasBeenSet = true;
+}
+
+bool ConsumerClient::ConsumerLabelHasBeenSet() const
+{
+    return m_consumerLabelHasBeenSet;
 }
 

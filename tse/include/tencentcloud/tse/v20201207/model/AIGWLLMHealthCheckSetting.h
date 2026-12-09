@@ -47,48 +47,6 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>检查间隔</p>
-                     * @return HealthCheckIntervalSecond <p>检查间隔</p>
-                     * 
-                     */
-                    uint64_t GetHealthCheckIntervalSecond() const;
-
-                    /**
-                     * 设置<p>检查间隔</p>
-                     * @param _healthCheckIntervalSecond <p>检查间隔</p>
-                     * 
-                     */
-                    void SetHealthCheckIntervalSecond(const uint64_t& _healthCheckIntervalSecond);
-
-                    /**
-                     * 判断参数 HealthCheckIntervalSecond 是否已赋值
-                     * @return HealthCheckIntervalSecond 是否已赋值
-                     * 
-                     */
-                    bool HealthCheckIntervalSecondHasBeenSet() const;
-
-                    /**
-                     * 获取<p>检查超时时间</p>
-                     * @return HealthCheckTimeout <p>检查超时时间</p>
-                     * 
-                     */
-                    uint64_t GetHealthCheckTimeout() const;
-
-                    /**
-                     * 设置<p>检查超时时间</p>
-                     * @param _healthCheckTimeout <p>检查超时时间</p>
-                     * 
-                     */
-                    void SetHealthCheckTimeout(const uint64_t& _healthCheckTimeout);
-
-                    /**
-                     * 判断参数 HealthCheckTimeout 是否已赋值
-                     * @return HealthCheckTimeout 是否已赋值
-                     * 
-                     */
-                    bool HealthCheckTimeoutHasBeenSet() const;
-
-                    /**
                      * 获取<p>检查失败阈值</p>
                      * @return HealthCheckFailThreshold <p>检查失败阈值</p>
                      * 
@@ -110,6 +68,27 @@ namespace TencentCloud
                     bool HealthCheckFailThresholdHasBeenSet() const;
 
                     /**
+                     * 获取<p>检查间隔</p>
+                     * @return HealthCheckIntervalSecond <p>检查间隔</p>
+                     * 
+                     */
+                    uint64_t GetHealthCheckIntervalSecond() const;
+
+                    /**
+                     * 设置<p>检查间隔</p>
+                     * @param _healthCheckIntervalSecond <p>检查间隔</p>
+                     * 
+                     */
+                    void SetHealthCheckIntervalSecond(const uint64_t& _healthCheckIntervalSecond);
+
+                    /**
+                     * 判断参数 HealthCheckIntervalSecond 是否已赋值
+                     * @return HealthCheckIntervalSecond 是否已赋值
+                     * 
+                     */
+                    bool HealthCheckIntervalSecondHasBeenSet() const;
+
+                    /**
                      * 获取<p>检查恢复阈值</p>
                      * @return HealthCheckRecoverThreshold <p>检查恢复阈值</p>
                      * 
@@ -129,6 +108,27 @@ namespace TencentCloud
                      * 
                      */
                     bool HealthCheckRecoverThresholdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>检查超时时间</p>
+                     * @return HealthCheckTimeout <p>检查超时时间</p>
+                     * 
+                     */
+                    uint64_t GetHealthCheckTimeout() const;
+
+                    /**
+                     * 设置<p>检查超时时间</p>
+                     * @param _healthCheckTimeout <p>检查超时时间</p>
+                     * 
+                     */
+                    void SetHealthCheckTimeout(const uint64_t& _healthCheckTimeout);
+
+                    /**
+                     * 判断参数 HealthCheckTimeout 是否已赋值
+                     * @return HealthCheckTimeout 是否已赋值
+                     * 
+                     */
+                    bool HealthCheckTimeoutHasBeenSet() const;
 
                     /**
                      * 获取<p>检查路径</p>
@@ -154,28 +154,28 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>检查间隔</p>
-                     */
-                    uint64_t m_healthCheckIntervalSecond;
-                    bool m_healthCheckIntervalSecondHasBeenSet;
-
-                    /**
-                     * <p>检查超时时间</p>
-                     */
-                    uint64_t m_healthCheckTimeout;
-                    bool m_healthCheckTimeoutHasBeenSet;
-
-                    /**
                      * <p>检查失败阈值</p>
                      */
                     uint64_t m_healthCheckFailThreshold;
                     bool m_healthCheckFailThresholdHasBeenSet;
 
                     /**
+                     * <p>检查间隔</p>
+                     */
+                    uint64_t m_healthCheckIntervalSecond;
+                    bool m_healthCheckIntervalSecondHasBeenSet;
+
+                    /**
                      * <p>检查恢复阈值</p>
                      */
                     uint64_t m_healthCheckRecoverThreshold;
                     bool m_healthCheckRecoverThresholdHasBeenSet;
+
+                    /**
+                     * <p>检查超时时间</p>
+                     */
+                    uint64_t m_healthCheckTimeout;
+                    bool m_healthCheckTimeoutHasBeenSet;
 
                     /**
                      * <p>检查路径</p>

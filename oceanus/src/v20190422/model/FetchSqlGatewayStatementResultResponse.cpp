@@ -29,7 +29,8 @@ FetchSqlGatewayStatementResultResponse::FetchSqlGatewayStatementResultResponse()
     m_isQueryResultHasBeenSet(false),
     m_resultKindHasBeenSet(false),
     m_resultsHasBeenSet(false),
-    m_nextResultUriHasBeenSet(false)
+    m_nextResultUriHasBeenSet(false),
+    m_jobIDHasBeenSet(false)
 {
 }
 
@@ -137,6 +138,16 @@ CoreInternalOutcome FetchSqlGatewayStatementResultResponse::Deserialize(const st
         m_nextResultUriHasBeenSet = true;
     }
 
+    if (rsp.HasMember("JobID") && !rsp["JobID"].IsNull())
+    {
+        if (!rsp["JobID"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `JobID` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_jobID = string(rsp["JobID"].GetString());
+        m_jobIDHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -199,6 +210,14 @@ string FetchSqlGatewayStatementResultResponse::ToJsonString() const
         string key = "NextResultUri";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_nextResultUri.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_jobIDHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobID";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_jobID.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -271,6 +290,16 @@ string FetchSqlGatewayStatementResultResponse::GetNextResultUri() const
 bool FetchSqlGatewayStatementResultResponse::NextResultUriHasBeenSet() const
 {
     return m_nextResultUriHasBeenSet;
+}
+
+string FetchSqlGatewayStatementResultResponse::GetJobID() const
+{
+    return m_jobID;
+}
+
+bool FetchSqlGatewayStatementResultResponse::JobIDHasBeenSet() const
+{
+    return m_jobIDHasBeenSet;
 }
 
 

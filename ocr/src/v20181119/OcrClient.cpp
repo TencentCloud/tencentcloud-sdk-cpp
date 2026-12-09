@@ -440,6 +440,56 @@ OcrClient::CarInvoiceOCROutcomeCallable OcrClient::CarInvoiceOCRCallable(const C
     return prom->get_future();
 }
 
+OcrClient::ChatMultimodalOCROutcome OcrClient::ChatMultimodalOCR(const ChatMultimodalOCRRequest &request)
+{
+    auto outcome = MakeRequest(request, "ChatMultimodalOCR");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ChatMultimodalOCRResponse rsp = ChatMultimodalOCRResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ChatMultimodalOCROutcome(rsp);
+        else
+            return ChatMultimodalOCROutcome(o.GetError());
+    }
+    else
+    {
+        return ChatMultimodalOCROutcome(outcome.GetError());
+    }
+}
+
+void OcrClient::ChatMultimodalOCRAsync(const ChatMultimodalOCRRequest& request, const ChatMultimodalOCRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ChatMultimodalOCRRequest&;
+    using Resp = ChatMultimodalOCRResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ChatMultimodalOCR", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+OcrClient::ChatMultimodalOCROutcomeCallable OcrClient::ChatMultimodalOCRCallable(const ChatMultimodalOCRRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ChatMultimodalOCROutcome>>();
+    ChatMultimodalOCRAsync(
+    request,
+    [prom](
+        const OcrClient*,
+        const ChatMultimodalOCRRequest&,
+        ChatMultimodalOCROutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 OcrClient::ClassifyDetectOCROutcome OcrClient::ClassifyDetectOCR(const ClassifyDetectOCRRequest &request)
 {
     auto outcome = MakeRequest(request, "ClassifyDetectOCR");

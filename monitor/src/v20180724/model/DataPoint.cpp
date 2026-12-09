@@ -26,7 +26,11 @@ DataPoint::DataPoint() :
     m_valuesHasBeenSet(false),
     m_maxValuesHasBeenSet(false),
     m_minValuesHasBeenSet(false),
-    m_avgValuesHasBeenSet(false)
+    m_avgValuesHasBeenSet(false),
+    m_p50ValuesHasBeenSet(false),
+    m_p90ValuesHasBeenSet(false),
+    m_p95ValuesHasBeenSet(false),
+    m_p99ValuesHasBeenSet(false)
 {
 }
 
@@ -120,6 +124,58 @@ CoreInternalOutcome DataPoint::Deserialize(const rapidjson::Value &value)
         m_avgValuesHasBeenSet = true;
     }
 
+    if (value.HasMember("P50Values") && !value["P50Values"].IsNull())
+    {
+        if (!value["P50Values"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `DataPoint.P50Values` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["P50Values"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_p50Values.push_back((*itr).GetDouble());
+        }
+        m_p50ValuesHasBeenSet = true;
+    }
+
+    if (value.HasMember("P90Values") && !value["P90Values"].IsNull())
+    {
+        if (!value["P90Values"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `DataPoint.P90Values` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["P90Values"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_p90Values.push_back((*itr).GetDouble());
+        }
+        m_p90ValuesHasBeenSet = true;
+    }
+
+    if (value.HasMember("P95Values") && !value["P95Values"].IsNull())
+    {
+        if (!value["P95Values"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `DataPoint.P95Values` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["P95Values"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_p95Values.push_back((*itr).GetDouble());
+        }
+        m_p95ValuesHasBeenSet = true;
+    }
+
+    if (value.HasMember("P99Values") && !value["P99Values"].IsNull())
+    {
+        if (!value["P99Values"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `DataPoint.P99Values` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["P99Values"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_p99Values.push_back((*itr).GetDouble());
+        }
+        m_p99ValuesHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -202,6 +258,58 @@ void DataPoint::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
 
         for (auto itr = m_avgValues.begin(); itr != m_avgValues.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetDouble(*itr), allocator);
+        }
+    }
+
+    if (m_p50ValuesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "P50Values";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_p50Values.begin(); itr != m_p50Values.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetDouble(*itr), allocator);
+        }
+    }
+
+    if (m_p90ValuesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "P90Values";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_p90Values.begin(); itr != m_p90Values.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetDouble(*itr), allocator);
+        }
+    }
+
+    if (m_p95ValuesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "P95Values";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_p95Values.begin(); itr != m_p95Values.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetDouble(*itr), allocator);
+        }
+    }
+
+    if (m_p99ValuesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "P99Values";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_p99Values.begin(); itr != m_p99Values.end(); ++itr)
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetDouble(*itr), allocator);
         }
@@ -304,5 +412,69 @@ void DataPoint::SetAvgValues(const vector<double>& _avgValues)
 bool DataPoint::AvgValuesHasBeenSet() const
 {
     return m_avgValuesHasBeenSet;
+}
+
+vector<double> DataPoint::GetP50Values() const
+{
+    return m_p50Values;
+}
+
+void DataPoint::SetP50Values(const vector<double>& _p50Values)
+{
+    m_p50Values = _p50Values;
+    m_p50ValuesHasBeenSet = true;
+}
+
+bool DataPoint::P50ValuesHasBeenSet() const
+{
+    return m_p50ValuesHasBeenSet;
+}
+
+vector<double> DataPoint::GetP90Values() const
+{
+    return m_p90Values;
+}
+
+void DataPoint::SetP90Values(const vector<double>& _p90Values)
+{
+    m_p90Values = _p90Values;
+    m_p90ValuesHasBeenSet = true;
+}
+
+bool DataPoint::P90ValuesHasBeenSet() const
+{
+    return m_p90ValuesHasBeenSet;
+}
+
+vector<double> DataPoint::GetP95Values() const
+{
+    return m_p95Values;
+}
+
+void DataPoint::SetP95Values(const vector<double>& _p95Values)
+{
+    m_p95Values = _p95Values;
+    m_p95ValuesHasBeenSet = true;
+}
+
+bool DataPoint::P95ValuesHasBeenSet() const
+{
+    return m_p95ValuesHasBeenSet;
+}
+
+vector<double> DataPoint::GetP99Values() const
+{
+    return m_p99Values;
+}
+
+void DataPoint::SetP99Values(const vector<double>& _p99Values)
+{
+    m_p99Values = _p99Values;
+    m_p99ValuesHasBeenSet = true;
+}
+
+bool DataPoint::P99ValuesHasBeenSet() const
+{
+    return m_p99ValuesHasBeenSet;
 }
 

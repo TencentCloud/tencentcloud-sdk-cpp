@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取模型服务ID
-                     * @return ID 模型服务ID
+                     * 获取<p>模型服务ID</p>
+                     * @return ID <p>模型服务ID</p>
                      * 
                      */
                     std::string GetID() const;
 
                     /**
-                     * 设置模型服务ID
-                     * @param _iD 模型服务ID
+                     * 设置<p>模型服务ID</p>
+                     * @param _iD <p>模型服务ID</p>
                      * 
                      */
                     void SetID(const std::string& _iD);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool IDHasBeenSet() const;
 
                     /**
-                     * 获取是否开启流量控制
-                     * @return InvokeLimitConfigStatus 是否开启流量控制
+                     * 获取<p>是否开启流量控制</p>
+                     * @return InvokeLimitConfigStatus <p>是否开启流量控制</p>
                      * @deprecated
                      */
                     bool GetInvokeLimitConfigStatus() const;
 
                     /**
-                     * 设置是否开启流量控制
-                     * @param _invokeLimitConfigStatus 是否开启流量控制
+                     * 设置<p>是否开启流量控制</p>
+                     * @param _invokeLimitConfigStatus <p>是否开启流量控制</p>
                      * @deprecated
                      */
                     void SetInvokeLimitConfigStatus(const bool& _invokeLimitConfigStatus);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool InvokeLimitConfigStatusHasBeenSet() const;
 
                     /**
-                     * 获取流量控制
-                     * @return InvokeLimitConfig 流量控制
+                     * 获取<p>流量控制</p>
+                     * @return InvokeLimitConfig <p>流量控制</p>
                      * @deprecated
                      */
                     InvokeLimitConfigDTO GetInvokeLimitConfig() const;
 
                     /**
-                     * 设置流量控制
-                     * @param _invokeLimitConfig 流量控制
+                     * 设置<p>流量控制</p>
+                     * @param _invokeLimitConfig <p>流量控制</p>
                      * @deprecated
                      */
                     void SetInvokeLimitConfig(const InvokeLimitConfigDTO& _invokeLimitConfig);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool InvokeLimitConfigHasBeenSet() const;
 
                     /**
-                     * 获取是否开启token控制
-                     * @return TokenLimitStatus 是否开启token控制
+                     * 获取<p>是否开启token控制</p>
+                     * @return TokenLimitStatus <p>是否开启token控制</p>
                      * @deprecated
                      */
                     bool GetTokenLimitStatus() const;
 
                     /**
-                     * 设置是否开启token控制
-                     * @param _tokenLimitStatus 是否开启token控制
+                     * 设置<p>是否开启token控制</p>
+                     * @param _tokenLimitStatus <p>是否开启token控制</p>
                      * @deprecated
                      */
                     void SetTokenLimitStatus(const bool& _tokenLimitStatus);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool TokenLimitStatusHasBeenSet() const;
 
                     /**
-                     * 获取token控制
-                     * @return TokenLimitConfig token控制
+                     * 获取<p>token控制</p>
+                     * @return TokenLimitConfig <p>token控制</p>
                      * @deprecated
                      */
                     TokenLimitConfigDTO GetTokenLimitConfig() const;
 
                     /**
-                     * 设置token控制
-                     * @param _tokenLimitConfig token控制
+                     * 设置<p>token控制</p>
+                     * @param _tokenLimitConfig <p>token控制</p>
                      * @deprecated
                      */
                     void SetTokenLimitConfig(const TokenLimitConfigDTO& _tokenLimitConfig);
@@ -153,37 +153,91 @@ namespace TencentCloud
                      */
                     bool TokenLimitConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>允许访问的模型列表</p>
+                     * @return AllowedModels <p>允许访问的模型列表</p>
+                     * 
+                     */
+                    std::vector<std::string> GetAllowedModels() const;
+
+                    /**
+                     * 设置<p>允许访问的模型列表</p>
+                     * @param _allowedModels <p>允许访问的模型列表</p>
+                     * 
+                     */
+                    void SetAllowedModels(const std::vector<std::string>& _allowedModels);
+
+                    /**
+                     * 判断参数 AllowedModels 是否已赋值
+                     * @return AllowedModels 是否已赋值
+                     * 
+                     */
+                    bool AllowedModelsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>凭据ID</p>
+                     * @return AgentCredentialID <p>凭据ID</p>
+                     * 
+                     */
+                    std::string GetAgentCredentialID() const;
+
+                    /**
+                     * 设置<p>凭据ID</p>
+                     * @param _agentCredentialID <p>凭据ID</p>
+                     * 
+                     */
+                    void SetAgentCredentialID(const std::string& _agentCredentialID);
+
+                    /**
+                     * 判断参数 AgentCredentialID 是否已赋值
+                     * @return AgentCredentialID 是否已赋值
+                     * 
+                     */
+                    bool AgentCredentialIDHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 模型服务ID
+                     * <p>模型服务ID</p>
                      */
                     std::string m_iD;
                     bool m_iDHasBeenSet;
 
                     /**
-                     * 是否开启流量控制
+                     * <p>是否开启流量控制</p>
                      */
                     bool m_invokeLimitConfigStatus;
                     bool m_invokeLimitConfigStatusHasBeenSet;
 
                     /**
-                     * 流量控制
+                     * <p>流量控制</p>
                      */
                     InvokeLimitConfigDTO m_invokeLimitConfig;
                     bool m_invokeLimitConfigHasBeenSet;
 
                     /**
-                     * 是否开启token控制
+                     * <p>是否开启token控制</p>
                      */
                     bool m_tokenLimitStatus;
                     bool m_tokenLimitStatusHasBeenSet;
 
                     /**
-                     * token控制
+                     * <p>token控制</p>
                      */
                     TokenLimitConfigDTO m_tokenLimitConfig;
                     bool m_tokenLimitConfigHasBeenSet;
+
+                    /**
+                     * <p>允许访问的模型列表</p>
+                     */
+                    std::vector<std::string> m_allowedModels;
+                    bool m_allowedModelsHasBeenSet;
+
+                    /**
+                     * <p>凭据ID</p>
+                     */
+                    std::string m_agentCredentialID;
+                    bool m_agentCredentialIDHasBeenSet;
 
                 };
             }

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业运行时信息
-                     * @return JobRuntimeInfo 作业运行时信息
+                     * 获取<p>作业运行时信息</p>
+                     * @return JobRuntimeInfo <p>作业运行时信息</p>
                      * 
                      */
                     std::vector<JobRuntimeInfo> GetJobRuntimeInfo() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 作业运行时信息
+                     * <p>作业运行时信息</p>
                      */
                     std::vector<JobRuntimeInfo> m_jobRuntimeInfo;
                     bool m_jobRuntimeInfoHasBeenSet;

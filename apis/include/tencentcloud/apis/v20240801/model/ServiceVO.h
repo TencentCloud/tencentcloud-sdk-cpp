@@ -1687,18 +1687,18 @@ namespace TencentCloud
                     bool CustomMatchHasBeenSet() const;
 
                     /**
-                     * 获取<p>请求的超时时间</p>
+                     * 获取<p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Timeout <p>请求的超时时间</p>
+                     * @return Timeout <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     uint64_t GetTimeout() const;
 
                     /**
-                     * 设置<p>请求的超时时间</p>
+                     * 设置<p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _timeout <p>请求的超时时间</p>
+                     * @param _timeout <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -2303,7 +2303,7 @@ namespace TencentCloud
                     bool m_customMatchHasBeenSet;
 
                     /**
-                     * <p>请求的超时时间</p>
+                     * <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     uint64_t m_timeout;

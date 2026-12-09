@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWAISourceProbeInfo.h>
 
 
 namespace TencentCloud
@@ -88,6 +89,27 @@ namespace TencentCloud
                      */
                     bool SuccessHasBeenSet() const;
 
+                    /**
+                     * 获取<p>数据库来源创建/修改时的连通性复测结果</p>
+                     * @return Probe <p>数据库来源创建/修改时的连通性复测结果</p>
+                     * 
+                     */
+                    AIGWAISourceProbeInfo GetProbe() const;
+
+                    /**
+                     * 设置<p>数据库来源创建/修改时的连通性复测结果</p>
+                     * @param _probe <p>数据库来源创建/修改时的连通性复测结果</p>
+                     * 
+                     */
+                    void SetProbe(const AIGWAISourceProbeInfo& _probe);
+
+                    /**
+                     * 判断参数 Probe 是否已赋值
+                     * @return Probe 是否已赋值
+                     * 
+                     */
+                    bool ProbeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -101,6 +123,12 @@ namespace TencentCloud
                      */
                     bool m_success;
                     bool m_successHasBeenSet;
+
+                    /**
+                     * <p>数据库来源创建/修改时的连通性复测结果</p>
+                     */
+                    AIGWAISourceProbeInfo m_probe;
+                    bool m_probeHasBeenSet;
 
                 };
             }

@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取密钥列表
-                     * @return SecretKeys 密钥列表
+                     * 获取<p>密钥列表</p>
+                     * @return SecretKeys <p>密钥列表</p>
                      * 
                      */
                     std::vector<CNAPIGwSecretKey> GetSecretKeys() const;
 
                     /**
-                     * 设置密钥列表
-                     * @param _secretKeys 密钥列表
+                     * 设置<p>密钥列表</p>
+                     * @param _secretKeys <p>密钥列表</p>
                      * 
                      */
                     void SetSecretKeys(const std::vector<CNAPIGwSecretKey>& _secretKeys);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool SecretKeysHasBeenSet() const;
 
                     /**
-                     * 获取总数
-                     * @return TotalCount 总数
+                     * 获取<p>总数</p>
+                     * @return TotalCount <p>总数</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
 
                     /**
-                     * 设置总数
-                     * @param _totalCount 总数
+                     * 设置<p>总数</p>
+                     * @param _totalCount <p>总数</p>
                      * 
                      */
                     void SetTotalCount(const int64_t& _totalCount);
@@ -89,19 +89,46 @@ namespace TencentCloud
                      */
                     bool TotalCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+                     * @return ExpiringSoonCount <p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+                     * 
+                     */
+                    int64_t GetExpiringSoonCount() const;
+
+                    /**
+                     * 设置<p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+                     * @param _expiringSoonCount <p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+                     * 
+                     */
+                    void SetExpiringSoonCount(const int64_t& _expiringSoonCount);
+
+                    /**
+                     * 判断参数 ExpiringSoonCount 是否已赋值
+                     * @return ExpiringSoonCount 是否已赋值
+                     * 
+                     */
+                    bool ExpiringSoonCountHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 密钥列表
+                     * <p>密钥列表</p>
                      */
                     std::vector<CNAPIGwSecretKey> m_secretKeys;
                     bool m_secretKeysHasBeenSet;
 
                     /**
-                     * 总数
+                     * <p>总数</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
+
+                    /**
+                     * <p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+                     */
+                    int64_t m_expiringSoonCount;
+                    bool m_expiringSoonCountHasBeenSet;
 
                 };
             }

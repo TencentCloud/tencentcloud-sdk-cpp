@@ -54,7 +54,8 @@ ModifyCloudNativeAPIGatewayLLMModelServiceRequest::ModifyCloudNativeAPIGatewayLL
     m_customProviderNameHasBeenSet(false),
     m_loadBalanceConfigHasBeenSet(false),
     m_lengthLimitConfigHasBeenSet(false),
-    m_smartBalanceHasBeenSet(false)
+    m_smartBalanceHasBeenSet(false),
+    m_customProviderIdHasBeenSet(false)
 {
 }
 
@@ -344,6 +345,14 @@ string ModifyCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_smartBalance.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_customProviderIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_customProviderId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -864,6 +873,22 @@ void ModifyCloudNativeAPIGatewayLLMModelServiceRequest::SetSmartBalance(const AI
 bool ModifyCloudNativeAPIGatewayLLMModelServiceRequest::SmartBalanceHasBeenSet() const
 {
     return m_smartBalanceHasBeenSet;
+}
+
+string ModifyCloudNativeAPIGatewayLLMModelServiceRequest::GetCustomProviderId() const
+{
+    return m_customProviderId;
+}
+
+void ModifyCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderId(const string& _customProviderId)
+{
+    m_customProviderId = _customProviderId;
+    m_customProviderIdHasBeenSet = true;
+}
+
+bool ModifyCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderIdHasBeenSet() const
+{
+    return m_customProviderIdHasBeenSet;
 }
 
 

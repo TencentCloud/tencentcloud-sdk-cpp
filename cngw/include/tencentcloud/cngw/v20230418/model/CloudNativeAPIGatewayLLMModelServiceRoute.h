@@ -30,6 +30,8 @@
 #include <tencentcloud/cngw/v20230418/model/AIGWLatencyPriorityConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWCacheAwareRouteConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWTokenLengthRoute.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWRouteSessionAffinityConfig.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWAutoRouteConfig.h>
 
 
 namespace TencentCloud
@@ -53,15 +55,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>生效的路由算法类型：权重路由，模型名称路由、参数路由等Weighted/ModelName/Query (预留多个，暂时只能填写一个)</p>
-                     * @return SelectedTypes <p>生效的路由算法类型：权重路由，模型名称路由、参数路由等Weighted/ModelName/Query (预留多个，暂时只能填写一个)</p>
+                     * 获取<p>生效的路由策略，数组中必须恰好填写一项。顶层支持 Weighted（权重）、ModelName（模型名称）、IntentRoute（意图识别）、LatencyPriority（延迟优先）、TokenLengthRoute（Token 长度）、CacheAwareRoute（缓存感知）和 Auto（智能路由）。TokenLengthRoute 的二级目标支持 ModelService（固定模型服务）、Weighted 和 LatencyPriority。选择 Auto 时须填写 AutoRouteConfig，网关版本须为 3.9.9 或更高并支持智能路由。开启 AUTO 智能压缩时，场景须为文本生成（Chat）。</p>
+                     * @return SelectedTypes <p>生效的路由策略，数组中必须恰好填写一项。顶层支持 Weighted（权重）、ModelName（模型名称）、IntentRoute（意图识别）、LatencyPriority（延迟优先）、TokenLengthRoute（Token 长度）、CacheAwareRoute（缓存感知）和 Auto（智能路由）。TokenLengthRoute 的二级目标支持 ModelService（固定模型服务）、Weighted 和 LatencyPriority。选择 Auto 时须填写 AutoRouteConfig，网关版本须为 3.9.9 或更高并支持智能路由。开启 AUTO 智能压缩时，场景须为文本生成（Chat）。</p>
                      * 
                      */
                     std::vector<std::string> GetSelectedTypes() const;
 
                     /**
-                     * 设置<p>生效的路由算法类型：权重路由，模型名称路由、参数路由等Weighted/ModelName/Query (预留多个，暂时只能填写一个)</p>
-                     * @param _selectedTypes <p>生效的路由算法类型：权重路由，模型名称路由、参数路由等Weighted/ModelName/Query (预留多个，暂时只能填写一个)</p>
+                     * 设置<p>生效的路由策略，数组中必须恰好填写一项。顶层支持 Weighted（权重）、ModelName（模型名称）、IntentRoute（意图识别）、LatencyPriority（延迟优先）、TokenLengthRoute（Token 长度）、CacheAwareRoute（缓存感知）和 Auto（智能路由）。TokenLengthRoute 的二级目标支持 ModelService（固定模型服务）、Weighted 和 LatencyPriority。选择 Auto 时须填写 AutoRouteConfig，网关版本须为 3.9.9 或更高并支持智能路由。开启 AUTO 智能压缩时，场景须为文本生成（Chat）。</p>
+                     * @param _selectedTypes <p>生效的路由策略，数组中必须恰好填写一项。顶层支持 Weighted（权重）、ModelName（模型名称）、IntentRoute（意图识别）、LatencyPriority（延迟优先）、TokenLengthRoute（Token 长度）、CacheAwareRoute（缓存感知）和 Auto（智能路由）。TokenLengthRoute 的二级目标支持 ModelService（固定模型服务）、Weighted 和 LatencyPriority。选择 Auto 时须填写 AutoRouteConfig，网关版本须为 3.9.9 或更高并支持智能路由。开启 AUTO 智能压缩时，场景须为文本生成（Chat）。</p>
                      * 
                      */
                     void SetSelectedTypes(const std::vector<std::string>& _selectedTypes);
@@ -199,10 +201,77 @@ namespace TencentCloud
                      */
                     bool TokenLengthRouteConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>路由会话亲和配置</p>
+                     * @return RouteSessionAffinityConfig <p>路由会话亲和配置</p>
+                     * 
+                     */
+                    AIGWRouteSessionAffinityConfig GetRouteSessionAffinityConfig() const;
+
+                    /**
+                     * 设置<p>路由会话亲和配置</p>
+                     * @param _routeSessionAffinityConfig <p>路由会话亲和配置</p>
+                     * 
+                     */
+                    void SetRouteSessionAffinityConfig(const AIGWRouteSessionAffinityConfig& _routeSessionAffinityConfig);
+
+                    /**
+                     * 判断参数 RouteSessionAffinityConfig 是否已赋值
+                     * @return RouteSessionAffinityConfig 是否已赋值
+                     * 
+                     */
+                    bool RouteSessionAffinityConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>AUTO 智能路由配置。SelectedTypes 为 Auto 时必填。</p>
+                     * @return AutoRouteConfig <p>AUTO 智能路由配置。SelectedTypes 为 Auto 时必填。</p>
+                     * 
+                     */
+                    AIGWAutoRouteConfig GetAutoRouteConfig() const;
+
+                    /**
+                     * 设置<p>AUTO 智能路由配置。SelectedTypes 为 Auto 时必填。</p>
+                     * @param _autoRouteConfig <p>AUTO 智能路由配置。SelectedTypes 为 Auto 时必填。</p>
+                     * 
+                     */
+                    void SetAutoRouteConfig(const AIGWAutoRouteConfig& _autoRouteConfig);
+
+                    /**
+                     * 判断参数 AutoRouteConfig 是否已赋值
+                     * @return AutoRouteConfig 是否已赋值
+                     * 
+                     */
+                    bool AutoRouteConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>模型名称匹配是否忽略大小写。开启后按 ModelName 路由时，请求模型名与 MatchModelName 规则比较不区分大小写。仅网关版本 &gt;= 3.9.9 支持，低版本返回该字段为 null。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return CaseInsensitive <p>模型名称匹配是否忽略大小写。开启后按 ModelName 路由时，请求模型名与 MatchModelName 规则比较不区分大小写。仅网关版本 &gt;= 3.9.9 支持，低版本返回该字段为 null。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetCaseInsensitive() const;
+
+                    /**
+                     * 设置<p>模型名称匹配是否忽略大小写。开启后按 ModelName 路由时，请求模型名与 MatchModelName 规则比较不区分大小写。仅网关版本 &gt;= 3.9.9 支持，低版本返回该字段为 null。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _caseInsensitive <p>模型名称匹配是否忽略大小写。开启后按 ModelName 路由时，请求模型名与 MatchModelName 规则比较不区分大小写。仅网关版本 &gt;= 3.9.9 支持，低版本返回该字段为 null。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetCaseInsensitive(const bool& _caseInsensitive);
+
+                    /**
+                     * 判断参数 CaseInsensitive 是否已赋值
+                     * @return CaseInsensitive 是否已赋值
+                     * 
+                     */
+                    bool CaseInsensitiveHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>生效的路由算法类型：权重路由，模型名称路由、参数路由等Weighted/ModelName/Query (预留多个，暂时只能填写一个)</p>
+                     * <p>生效的路由策略，数组中必须恰好填写一项。顶层支持 Weighted（权重）、ModelName（模型名称）、IntentRoute（意图识别）、LatencyPriority（延迟优先）、TokenLengthRoute（Token 长度）、CacheAwareRoute（缓存感知）和 Auto（智能路由）。TokenLengthRoute 的二级目标支持 ModelService（固定模型服务）、Weighted 和 LatencyPriority。选择 Auto 时须填写 AutoRouteConfig，网关版本须为 3.9.9 或更高并支持智能路由。开启 AUTO 智能压缩时，场景须为文本生成（Chat）。</p>
                      */
                     std::vector<std::string> m_selectedTypes;
                     bool m_selectedTypesHasBeenSet;
@@ -242,6 +311,25 @@ namespace TencentCloud
                      */
                     AIGWTokenLengthRoute m_tokenLengthRouteConfig;
                     bool m_tokenLengthRouteConfigHasBeenSet;
+
+                    /**
+                     * <p>路由会话亲和配置</p>
+                     */
+                    AIGWRouteSessionAffinityConfig m_routeSessionAffinityConfig;
+                    bool m_routeSessionAffinityConfigHasBeenSet;
+
+                    /**
+                     * <p>AUTO 智能路由配置。SelectedTypes 为 Auto 时必填。</p>
+                     */
+                    AIGWAutoRouteConfig m_autoRouteConfig;
+                    bool m_autoRouteConfigHasBeenSet;
+
+                    /**
+                     * <p>模型名称匹配是否忽略大小写。开启后按 ModelName 路由时，请求模型名与 MatchModelName 规则比较不区分大小写。仅网关版本 &gt;= 3.9.9 支持，低版本返回该字段为 null。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_caseInsensitive;
+                    bool m_caseInsensitiveHasBeenSet;
 
                 };
             }

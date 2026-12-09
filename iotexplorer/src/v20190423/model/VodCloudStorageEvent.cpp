@@ -26,7 +26,9 @@ VodCloudStorageEvent::VodCloudStorageEvent() :
     m_eventStartTimeHasBeenSet(false),
     m_eventEndTimeHasBeenSet(false),
     m_videoListHasBeenSet(false),
-    m_isStaticEventHasBeenSet(false)
+    m_isStaticEventHasBeenSet(false),
+    m_dataHasBeenSet(false),
+    m_uploadStatusHasBeenSet(false)
 {
 }
 
@@ -105,6 +107,26 @@ CoreInternalOutcome VodCloudStorageEvent::Deserialize(const rapidjson::Value &va
         m_isStaticEventHasBeenSet = true;
     }
 
+    if (value.HasMember("Data") && !value["Data"].IsNull())
+    {
+        if (!value["Data"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `VodCloudStorageEvent.Data` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_data = string(value["Data"].GetString());
+        m_dataHasBeenSet = true;
+    }
+
+    if (value.HasMember("UploadStatus") && !value["UploadStatus"].IsNull())
+    {
+        if (!value["UploadStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `VodCloudStorageEvent.UploadStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_uploadStatus = string(value["UploadStatus"].GetString());
+        m_uploadStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -165,6 +187,22 @@ void VodCloudStorageEvent::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "IsStaticEvent";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_isStaticEvent, allocator);
+    }
+
+    if (m_dataHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Data";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_data.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_uploadStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UploadStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_uploadStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -264,5 +302,37 @@ void VodCloudStorageEvent::SetIsStaticEvent(const bool& _isStaticEvent)
 bool VodCloudStorageEvent::IsStaticEventHasBeenSet() const
 {
     return m_isStaticEventHasBeenSet;
+}
+
+string VodCloudStorageEvent::GetData() const
+{
+    return m_data;
+}
+
+void VodCloudStorageEvent::SetData(const string& _data)
+{
+    m_data = _data;
+    m_dataHasBeenSet = true;
+}
+
+bool VodCloudStorageEvent::DataHasBeenSet() const
+{
+    return m_dataHasBeenSet;
+}
+
+string VodCloudStorageEvent::GetUploadStatus() const
+{
+    return m_uploadStatus;
+}
+
+void VodCloudStorageEvent::SetUploadStatus(const string& _uploadStatus)
+{
+    m_uploadStatus = _uploadStatus;
+    m_uploadStatusHasBeenSet = true;
+}
+
+bool VodCloudStorageEvent::UploadStatusHasBeenSet() const
+{
+    return m_uploadStatusHasBeenSet;
 }
 

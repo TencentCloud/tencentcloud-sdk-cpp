@@ -56,8 +56,8 @@ CloudNativeAPIGatewayLLMModelService::CloudNativeAPIGatewayLLMModelService() :
     m_keyRotationPeriodDaysHasBeenSet(false),
     m_externalInstanceIdHasBeenSet(false),
     m_loadBalanceConfigHasBeenSet(false),
-    m_publishStatusHasBeenSet(false),
     m_canPublishHasBeenSet(false),
+    m_publishStatusHasBeenSet(false),
     m_syncStatusHasBeenSet(false),
     m_sourceTypeHasBeenSet(false),
     m_syncedVersionHasBeenSet(false),
@@ -65,7 +65,8 @@ CloudNativeAPIGatewayLLMModelService::CloudNativeAPIGatewayLLMModelService() :
     m_enableHealthCheckHasBeenSet(false),
     m_healthCheckHasBeenSet(false),
     m_lengthLimitConfigHasBeenSet(false),
-    m_smartBalanceHasBeenSet(false)
+    m_smartBalanceHasBeenSet(false),
+    m_customProviderIdHasBeenSet(false)
 {
 }
 
@@ -475,16 +476,6 @@ CoreInternalOutcome CloudNativeAPIGatewayLLMModelService::Deserialize(const rapi
         m_loadBalanceConfigHasBeenSet = true;
     }
 
-    if (value.HasMember("PublishStatus") && !value["PublishStatus"].IsNull())
-    {
-        if (!value["PublishStatus"].IsString())
-        {
-            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelService.PublishStatus` IsString=false incorrectly").SetRequestId(requestId));
-        }
-        m_publishStatus = string(value["PublishStatus"].GetString());
-        m_publishStatusHasBeenSet = true;
-    }
-
     if (value.HasMember("CanPublish") && !value["CanPublish"].IsNull())
     {
         if (!value["CanPublish"].IsBool())
@@ -493,6 +484,16 @@ CoreInternalOutcome CloudNativeAPIGatewayLLMModelService::Deserialize(const rapi
         }
         m_canPublish = value["CanPublish"].GetBool();
         m_canPublishHasBeenSet = true;
+    }
+
+    if (value.HasMember("PublishStatus") && !value["PublishStatus"].IsNull())
+    {
+        if (!value["PublishStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelService.PublishStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_publishStatus = string(value["PublishStatus"].GetString());
+        m_publishStatusHasBeenSet = true;
     }
 
     if (value.HasMember("SyncStatus") && !value["SyncStatus"].IsNull())
@@ -594,6 +595,16 @@ CoreInternalOutcome CloudNativeAPIGatewayLLMModelService::Deserialize(const rapi
         }
 
         m_smartBalanceHasBeenSet = true;
+    }
+
+    if (value.HasMember("CustomProviderId") && !value["CustomProviderId"].IsNull())
+    {
+        if (!value["CustomProviderId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CloudNativeAPIGatewayLLMModelService.CustomProviderId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_customProviderId = string(value["CustomProviderId"].GetString());
+        m_customProviderIdHasBeenSet = true;
     }
 
 
@@ -906,20 +917,20 @@ void CloudNativeAPIGatewayLLMModelService::ToJsonObject(rapidjson::Value &value,
         m_loadBalanceConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
-    if (m_publishStatusHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "PublishStatus";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, rapidjson::Value(m_publishStatus.c_str(), allocator).Move(), allocator);
-    }
-
     if (m_canPublishHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "CanPublish";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_canPublish, allocator);
+    }
+
+    if (m_publishStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PublishStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_publishStatus.c_str(), allocator).Move(), allocator);
     }
 
     if (m_syncStatusHasBeenSet)
@@ -987,6 +998,14 @@ void CloudNativeAPIGatewayLLMModelService::ToJsonObject(rapidjson::Value &value,
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_smartBalance.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_customProviderIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_customProviderId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1552,22 +1571,6 @@ bool CloudNativeAPIGatewayLLMModelService::LoadBalanceConfigHasBeenSet() const
     return m_loadBalanceConfigHasBeenSet;
 }
 
-string CloudNativeAPIGatewayLLMModelService::GetPublishStatus() const
-{
-    return m_publishStatus;
-}
-
-void CloudNativeAPIGatewayLLMModelService::SetPublishStatus(const string& _publishStatus)
-{
-    m_publishStatus = _publishStatus;
-    m_publishStatusHasBeenSet = true;
-}
-
-bool CloudNativeAPIGatewayLLMModelService::PublishStatusHasBeenSet() const
-{
-    return m_publishStatusHasBeenSet;
-}
-
 bool CloudNativeAPIGatewayLLMModelService::GetCanPublish() const
 {
     return m_canPublish;
@@ -1582,6 +1585,22 @@ void CloudNativeAPIGatewayLLMModelService::SetCanPublish(const bool& _canPublish
 bool CloudNativeAPIGatewayLLMModelService::CanPublishHasBeenSet() const
 {
     return m_canPublishHasBeenSet;
+}
+
+string CloudNativeAPIGatewayLLMModelService::GetPublishStatus() const
+{
+    return m_publishStatus;
+}
+
+void CloudNativeAPIGatewayLLMModelService::SetPublishStatus(const string& _publishStatus)
+{
+    m_publishStatus = _publishStatus;
+    m_publishStatusHasBeenSet = true;
+}
+
+bool CloudNativeAPIGatewayLLMModelService::PublishStatusHasBeenSet() const
+{
+    return m_publishStatusHasBeenSet;
 }
 
 string CloudNativeAPIGatewayLLMModelService::GetSyncStatus() const
@@ -1710,5 +1729,21 @@ void CloudNativeAPIGatewayLLMModelService::SetSmartBalance(const AIGWSmartBalanc
 bool CloudNativeAPIGatewayLLMModelService::SmartBalanceHasBeenSet() const
 {
     return m_smartBalanceHasBeenSet;
+}
+
+string CloudNativeAPIGatewayLLMModelService::GetCustomProviderId() const
+{
+    return m_customProviderId;
+}
+
+void CloudNativeAPIGatewayLLMModelService::SetCustomProviderId(const string& _customProviderId)
+{
+    m_customProviderId = _customProviderId;
+    m_customProviderIdHasBeenSet = true;
+}
+
+bool CloudNativeAPIGatewayLLMModelService::CustomProviderIdHasBeenSet() const
+{
+    return m_customProviderIdHasBeenSet;
 }
 

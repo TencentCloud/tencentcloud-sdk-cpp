@@ -46,18 +46,19 @@ CreateCloudNativeAPIGatewayLLMModelServiceRequest::CreateCloudNativeAPIGatewayLL
     m_quotaLimitHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_modelRewriteRulesHasBeenSet(false),
+    m_customProviderNameHasBeenSet(false),
+    m_customProviderIdHasBeenSet(false),
+    m_externalInstanceIdHasBeenSet(false),
+    m_extParamsHasBeenSet(false),
+    m_keyRotationEnabledHasBeenSet(false),
+    m_keyRotationPeriodDaysHasBeenSet(false),
     m_sourceIdHasBeenSet(false),
     m_namespaceHasBeenSet(false),
     m_serviceNameHasBeenSet(false),
     m_protocolHasBeenSet(false),
-    m_extParamsHasBeenSet(false),
-    m_customProviderNameHasBeenSet(false),
-    m_keyRotationEnabledHasBeenSet(false),
-    m_keyRotationPeriodDaysHasBeenSet(false),
-    m_externalInstanceIdHasBeenSet(false),
     m_loadBalanceConfigHasBeenSet(false),
-    m_lengthLimitConfigHasBeenSet(false),
-    m_smartBalanceHasBeenSet(false)
+    m_smartBalanceHasBeenSet(false),
+    m_lengthLimitConfigHasBeenSet(false)
 {
 }
 
@@ -272,6 +273,61 @@ string CreateCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         }
     }
 
+    if (m_customProviderNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderName";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_customProviderName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_customProviderIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CustomProviderId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_customProviderId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_externalInstanceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExternalInstanceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_externalInstanceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_extParamsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExtParams";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_extParams.begin(); itr != m_extParams.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_keyRotationEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KeyRotationEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_keyRotationEnabled, allocator);
+    }
+
+    if (m_keyRotationPeriodDaysHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KeyRotationPeriodDays";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_keyRotationPeriodDays, allocator);
+    }
+
     if (m_sourceIdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -304,53 +360,6 @@ string CreateCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_protocol.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_extParamsHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ExtParams";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
-
-        int i=0;
-        for (auto itr = m_extParams.begin(); itr != m_extParams.end(); ++itr, ++i)
-        {
-            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
-            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
-        }
-    }
-
-    if (m_customProviderNameHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "CustomProviderName";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_customProviderName.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_keyRotationEnabledHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "KeyRotationEnabled";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_keyRotationEnabled, allocator);
-    }
-
-    if (m_keyRotationPeriodDaysHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "KeyRotationPeriodDays";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_keyRotationPeriodDays, allocator);
-    }
-
-    if (m_externalInstanceIdHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ExternalInstanceId";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_externalInstanceId.c_str(), allocator).Move(), allocator);
-    }
-
     if (m_loadBalanceConfigHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -360,15 +369,6 @@ string CreateCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         m_loadBalanceConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
-    if (m_lengthLimitConfigHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "LengthLimitConfig";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
-        m_lengthLimitConfig.ToJsonObject(d[key.c_str()], allocator);
-    }
-
     if (m_smartBalanceHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -376,6 +376,15 @@ string CreateCloudNativeAPIGatewayLLMModelServiceRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_smartBalance.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_lengthLimitConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LengthLimitConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_lengthLimitConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -754,6 +763,102 @@ bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::ModelRewriteRulesHasBeen
     return m_modelRewriteRulesHasBeenSet;
 }
 
+string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetCustomProviderName() const
+{
+    return m_customProviderName;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderName(const string& _customProviderName)
+{
+    m_customProviderName = _customProviderName;
+    m_customProviderNameHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderNameHasBeenSet() const
+{
+    return m_customProviderNameHasBeenSet;
+}
+
+string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetCustomProviderId() const
+{
+    return m_customProviderId;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderId(const string& _customProviderId)
+{
+    m_customProviderId = _customProviderId;
+    m_customProviderIdHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderIdHasBeenSet() const
+{
+    return m_customProviderIdHasBeenSet;
+}
+
+string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetExternalInstanceId() const
+{
+    return m_externalInstanceId;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetExternalInstanceId(const string& _externalInstanceId)
+{
+    m_externalInstanceId = _externalInstanceId;
+    m_externalInstanceIdHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::ExternalInstanceIdHasBeenSet() const
+{
+    return m_externalInstanceIdHasBeenSet;
+}
+
+vector<KeyValue> CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetExtParams() const
+{
+    return m_extParams;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetExtParams(const vector<KeyValue>& _extParams)
+{
+    m_extParams = _extParams;
+    m_extParamsHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::ExtParamsHasBeenSet() const
+{
+    return m_extParamsHasBeenSet;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetKeyRotationEnabled() const
+{
+    return m_keyRotationEnabled;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetKeyRotationEnabled(const bool& _keyRotationEnabled)
+{
+    m_keyRotationEnabled = _keyRotationEnabled;
+    m_keyRotationEnabledHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::KeyRotationEnabledHasBeenSet() const
+{
+    return m_keyRotationEnabledHasBeenSet;
+}
+
+uint64_t CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetKeyRotationPeriodDays() const
+{
+    return m_keyRotationPeriodDays;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetKeyRotationPeriodDays(const uint64_t& _keyRotationPeriodDays)
+{
+    m_keyRotationPeriodDays = _keyRotationPeriodDays;
+    m_keyRotationPeriodDaysHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::KeyRotationPeriodDaysHasBeenSet() const
+{
+    return m_keyRotationPeriodDaysHasBeenSet;
+}
+
 string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetSourceId() const
 {
     return m_sourceId;
@@ -818,86 +923,6 @@ bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::ProtocolHasBeenSet() con
     return m_protocolHasBeenSet;
 }
 
-vector<KeyValue> CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetExtParams() const
-{
-    return m_extParams;
-}
-
-void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetExtParams(const vector<KeyValue>& _extParams)
-{
-    m_extParams = _extParams;
-    m_extParamsHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::ExtParamsHasBeenSet() const
-{
-    return m_extParamsHasBeenSet;
-}
-
-string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetCustomProviderName() const
-{
-    return m_customProviderName;
-}
-
-void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetCustomProviderName(const string& _customProviderName)
-{
-    m_customProviderName = _customProviderName;
-    m_customProviderNameHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::CustomProviderNameHasBeenSet() const
-{
-    return m_customProviderNameHasBeenSet;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetKeyRotationEnabled() const
-{
-    return m_keyRotationEnabled;
-}
-
-void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetKeyRotationEnabled(const bool& _keyRotationEnabled)
-{
-    m_keyRotationEnabled = _keyRotationEnabled;
-    m_keyRotationEnabledHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::KeyRotationEnabledHasBeenSet() const
-{
-    return m_keyRotationEnabledHasBeenSet;
-}
-
-uint64_t CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetKeyRotationPeriodDays() const
-{
-    return m_keyRotationPeriodDays;
-}
-
-void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetKeyRotationPeriodDays(const uint64_t& _keyRotationPeriodDays)
-{
-    m_keyRotationPeriodDays = _keyRotationPeriodDays;
-    m_keyRotationPeriodDaysHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::KeyRotationPeriodDaysHasBeenSet() const
-{
-    return m_keyRotationPeriodDaysHasBeenSet;
-}
-
-string CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetExternalInstanceId() const
-{
-    return m_externalInstanceId;
-}
-
-void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetExternalInstanceId(const string& _externalInstanceId)
-{
-    m_externalInstanceId = _externalInstanceId;
-    m_externalInstanceIdHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::ExternalInstanceIdHasBeenSet() const
-{
-    return m_externalInstanceIdHasBeenSet;
-}
-
 AIGWLoadBalanceConfig CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetLoadBalanceConfig() const
 {
     return m_loadBalanceConfig;
@@ -914,22 +939,6 @@ bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::LoadBalanceConfigHasBeen
     return m_loadBalanceConfigHasBeenSet;
 }
 
-AIGWLengthLimitConfig CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetLengthLimitConfig() const
-{
-    return m_lengthLimitConfig;
-}
-
-void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetLengthLimitConfig(const AIGWLengthLimitConfig& _lengthLimitConfig)
-{
-    m_lengthLimitConfig = _lengthLimitConfig;
-    m_lengthLimitConfigHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::LengthLimitConfigHasBeenSet() const
-{
-    return m_lengthLimitConfigHasBeenSet;
-}
-
 AIGWSmartBalanceConfig CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetSmartBalance() const
 {
     return m_smartBalance;
@@ -944,6 +953,22 @@ void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetSmartBalance(const AI
 bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::SmartBalanceHasBeenSet() const
 {
     return m_smartBalanceHasBeenSet;
+}
+
+AIGWLengthLimitConfig CreateCloudNativeAPIGatewayLLMModelServiceRequest::GetLengthLimitConfig() const
+{
+    return m_lengthLimitConfig;
+}
+
+void CreateCloudNativeAPIGatewayLLMModelServiceRequest::SetLengthLimitConfig(const AIGWLengthLimitConfig& _lengthLimitConfig)
+{
+    m_lengthLimitConfig = _lengthLimitConfig;
+    m_lengthLimitConfigHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayLLMModelServiceRequest::LengthLimitConfigHasBeenSet() const
+{
+    return m_lengthLimitConfigHasBeenSet;
 }
 
 

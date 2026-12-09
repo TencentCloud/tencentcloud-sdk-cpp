@@ -327,6 +327,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/CosAkAssetInfo.h
   include/tencentcloud/csip/v20221121/model/DspmRiskStrategyGroup.h
   include/tencentcloud/csip/v20221121/model/CloudFunctionItem.h
+  include/tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeRiskCenterAssetViewWeakPasswordRiskListRequest.h
   include/tencentcloud/csip/v20221121/model/CancelEdrAlertIgnoreRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeCWPMachinePlanTasksResponse.h
@@ -1542,6 +1543,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/VulComponentSummary.h
   include/tencentcloud/csip/v20221121/model/DeleteDspmAuditFilterStrategyResponse.h
   include/tencentcloud/csip/v20221121/model/DeleteDspmPersonalIdentifyResponse.h
+  include/tencentcloud/csip/v20221121/model/LogAnalysisDeliveryRuleGroup.h
   include/tencentcloud/csip/v20221121/model/DescribeHostVulOverviewResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeCWPMachineWebAppsResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeVulFixedHostDetailRequest.h
@@ -1811,6 +1813,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeIaCFileReportRequest.h
   include/tencentcloud/csip/v20221121/model/DeleteAssetTagResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeAIScheduleTaskListResponse.h
+  include/tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h
   include/tencentcloud/csip/v20221121/model/ModifyVulWhitelistConfigRequest.h
   include/tencentcloud/csip/v20221121/model/LicenseStatusItem.h
   include/tencentcloud/csip/v20221121/model/RuleContentMemShellScan.h
@@ -2039,6 +2042,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeImageVirusWhitelistResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeDspmWhitelistStrategyRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeWebhookPolicyListRequest.h
+  include/tencentcloud/csip/v20221121/model/LogAnalysisDeliveryCategory.h
   include/tencentcloud/csip/v20221121/model/DescribeClusterNodeListResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeBaselineUserWeakPasswordConfRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeCosRiskEvidenceResponse.h
@@ -2506,6 +2510,7 @@ set(csip_src
   src/v20221121/model/CosAkAssetInfo.cpp
   src/v20221121/model/DspmRiskStrategyGroup.cpp
   src/v20221121/model/CloudFunctionItem.cpp
+  src/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.cpp
   src/v20221121/model/DescribeRiskCenterAssetViewWeakPasswordRiskListRequest.cpp
   src/v20221121/model/CancelEdrAlertIgnoreRequest.cpp
   src/v20221121/model/DescribeCWPMachinePlanTasksResponse.cpp
@@ -3721,6 +3726,7 @@ set(csip_src
   src/v20221121/model/VulComponentSummary.cpp
   src/v20221121/model/DeleteDspmAuditFilterStrategyResponse.cpp
   src/v20221121/model/DeleteDspmPersonalIdentifyResponse.cpp
+  src/v20221121/model/LogAnalysisDeliveryRuleGroup.cpp
   src/v20221121/model/DescribeHostVulOverviewResponse.cpp
   src/v20221121/model/DescribeCWPMachineWebAppsResponse.cpp
   src/v20221121/model/DescribeVulFixedHostDetailRequest.cpp
@@ -3990,6 +3996,7 @@ set(csip_src
   src/v20221121/model/DescribeIaCFileReportRequest.cpp
   src/v20221121/model/DeleteAssetTagResponse.cpp
   src/v20221121/model/DescribeAIScheduleTaskListResponse.cpp
+  src/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.cpp
   src/v20221121/model/ModifyVulWhitelistConfigRequest.cpp
   src/v20221121/model/LicenseStatusItem.cpp
   src/v20221121/model/RuleContentMemShellScan.cpp
@@ -4218,6 +4225,7 @@ set(csip_src
   src/v20221121/model/DescribeImageVirusWhitelistResponse.cpp
   src/v20221121/model/DescribeDspmWhitelistStrategyRequest.cpp
   src/v20221121/model/DescribeWebhookPolicyListRequest.cpp
+  src/v20221121/model/LogAnalysisDeliveryCategory.cpp
   src/v20221121/model/DescribeClusterNodeListResponse.cpp
   src/v20221121/model/DescribeBaselineUserWeakPasswordConfRequest.cpp
   src/v20221121/model/DescribeCosRiskEvidenceResponse.cpp

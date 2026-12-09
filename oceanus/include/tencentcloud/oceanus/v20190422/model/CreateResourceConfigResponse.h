@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资源版本ID
-                     * @return Version 资源版本ID
+                     * 获取<p>资源版本ID</p>
+                     * @return Version <p>资源版本ID</p>
                      * 
                      */
                     int64_t GetVersion() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资源版本ID
+                     * <p>资源版本ID</p>
                      */
                     int64_t m_version;
                     bool m_versionHasBeenSet;

@@ -25,7 +25,8 @@ using namespace std;
 DescribeDocRequest::DescribeDocRequest() :
     m_docIdHasBeenSet(false),
     m_kbIdHasBeenSet(false),
-    m_readMaskHasBeenSet(false)
+    m_readMaskHasBeenSet(false),
+    m_spaceIdHasBeenSet(false)
 {
 }
 
@@ -59,6 +60,14 @@ string DescribeDocRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_readMask.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -115,6 +124,22 @@ void DescribeDocRequest::SetReadMask(const FieldMask& _readMask)
 bool DescribeDocRequest::ReadMaskHasBeenSet() const
 {
     return m_readMaskHasBeenSet;
+}
+
+string DescribeDocRequest::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void DescribeDocRequest::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool DescribeDocRequest::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
 }
 
 

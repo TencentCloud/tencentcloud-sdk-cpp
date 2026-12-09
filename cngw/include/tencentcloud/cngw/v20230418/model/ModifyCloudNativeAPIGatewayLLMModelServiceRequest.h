@@ -282,15 +282,15 @@ namespace TencentCloud
                     bool UpstreamURLHasBeenSet() const;
 
                     /**
-                     * 获取<p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
-                     * @return ConnectTimeout <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+                     * 获取<p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+                     * @return ConnectTimeout <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
                      * 
                      */
                     int64_t GetConnectTimeout() const;
 
                     /**
-                     * 设置<p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
-                     * @param _connectTimeout <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+                     * 设置<p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+                     * @param _connectTimeout <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
                      * 
                      */
                     void SetConnectTimeout(const int64_t& _connectTimeout);
@@ -303,15 +303,15 @@ namespace TencentCloud
                     bool ConnectTimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @return WriteTimeout <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 获取<p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @return WriteTimeout <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     int64_t GetWriteTimeout() const;
 
                     /**
-                     * 设置<p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @param _writeTimeout <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 设置<p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @param _writeTimeout <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     void SetWriteTimeout(const int64_t& _writeTimeout);
@@ -324,15 +324,15 @@ namespace TencentCloud
                     bool WriteTimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @return ReadTimeout <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 获取<p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @return ReadTimeout <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     int64_t GetReadTimeout() const;
 
                     /**
-                     * 设置<p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @param _readTimeout <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 设置<p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @param _readTimeout <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     void SetReadTimeout(const int64_t& _readTimeout);
@@ -345,15 +345,15 @@ namespace TencentCloud
                     bool ReadTimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
-                     * @return Retries <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+                     * 获取<p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+                     * @return Retries <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
                      * 
                      */
                     int64_t GetRetries() const;
 
                     /**
-                     * 设置<p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
-                     * @param _retries <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+                     * 设置<p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+                     * @param _retries <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
                      * 
                      */
                     void SetRetries(const int64_t& _retries);
@@ -366,15 +366,15 @@ namespace TencentCloud
                     bool RetriesHasBeenSet() const;
 
                     /**
-                     * 获取<p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定路径</li><li>AutoConcat： 自动拼接</li></ul>
-                     * @return UpstreamUrlMode <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定路径</li><li>AutoConcat： 自动拼接</li></ul>
+                     * 获取<p>路径拼接模式枚举值：FixedPath： 固定路径AutoConcat： 自动拼接</p>
+                     * @return UpstreamUrlMode <p>路径拼接模式枚举值：FixedPath： 固定路径AutoConcat： 自动拼接</p>
                      * 
                      */
                     std::string GetUpstreamUrlMode() const;
 
                     /**
-                     * 设置<p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定路径</li><li>AutoConcat： 自动拼接</li></ul>
-                     * @param _upstreamUrlMode <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定路径</li><li>AutoConcat： 自动拼接</li></ul>
+                     * 设置<p>路径拼接模式枚举值：FixedPath： 固定路径AutoConcat： 自动拼接</p>
+                     * @param _upstreamUrlMode <p>路径拼接模式枚举值：FixedPath： 固定路径AutoConcat： 自动拼接</p>
                      * 
                      */
                     void SetUpstreamUrlMode(const std::string& _upstreamUrlMode);
@@ -534,15 +534,15 @@ namespace TencentCloud
                     bool KeyRotationEnabledHasBeenSet() const;
 
                     /**
-                     * 获取<p>密钥轮转周期</p><p>单位：天数</p>
-                     * @return KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
+                     * 获取<p>密钥轮转周期单位：天数</p>
+                     * @return KeyRotationPeriodDays <p>密钥轮转周期单位：天数</p>
                      * 
                      */
                     uint64_t GetKeyRotationPeriodDays() const;
 
                     /**
-                     * 设置<p>密钥轮转周期</p><p>单位：天数</p>
-                     * @param _keyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
+                     * 设置<p>密钥轮转周期单位：天数</p>
+                     * @param _keyRotationPeriodDays <p>密钥轮转周期单位：天数</p>
                      * 
                      */
                     void SetKeyRotationPeriodDays(const uint64_t& _keyRotationPeriodDays);
@@ -658,6 +658,27 @@ namespace TencentCloud
                      * 
                      */
                     bool CustomProviderNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>模型自定义供应商 ID</p>
+                     * @return CustomProviderId <p>模型自定义供应商 ID</p>
+                     * 
+                     */
+                    std::string GetCustomProviderId() const;
+
+                    /**
+                     * 设置<p>模型自定义供应商 ID</p>
+                     * @param _customProviderId <p>模型自定义供应商 ID</p>
+                     * 
+                     */
+                    void SetCustomProviderId(const std::string& _customProviderId);
+
+                    /**
+                     * 判断参数 CustomProviderId 是否已赋值
+                     * @return CustomProviderId 是否已赋值
+                     * 
+                     */
+                    bool CustomProviderIdHasBeenSet() const;
 
                     /**
                      * 获取<p>负载均衡配置</p>
@@ -791,31 +812,31 @@ namespace TencentCloud
                     bool m_upstreamURLHasBeenSet;
 
                     /**
-                     * <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+                     * <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
                      */
                     int64_t m_connectTimeout;
                     bool m_connectTimeoutHasBeenSet;
 
                     /**
-                     * <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      */
                     int64_t m_writeTimeout;
                     bool m_writeTimeoutHasBeenSet;
 
                     /**
-                     * <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      */
                     int64_t m_readTimeout;
                     bool m_readTimeoutHasBeenSet;
 
                     /**
-                     * <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+                     * <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
                      */
                     int64_t m_retries;
                     bool m_retriesHasBeenSet;
 
                     /**
-                     * <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定路径</li><li>AutoConcat： 自动拼接</li></ul>
+                     * <p>路径拼接模式枚举值：FixedPath： 固定路径AutoConcat： 自动拼接</p>
                      */
                     std::string m_upstreamUrlMode;
                     bool m_upstreamUrlModeHasBeenSet;
@@ -863,7 +884,7 @@ namespace TencentCloud
                     bool m_keyRotationEnabledHasBeenSet;
 
                     /**
-                     * <p>密钥轮转周期</p><p>单位：天数</p>
+                     * <p>密钥轮转周期单位：天数</p>
                      */
                     uint64_t m_keyRotationPeriodDays;
                     bool m_keyRotationPeriodDaysHasBeenSet;
@@ -897,6 +918,12 @@ namespace TencentCloud
                      */
                     std::string m_customProviderName;
                     bool m_customProviderNameHasBeenSet;
+
+                    /**
+                     * <p>模型自定义供应商 ID</p>
+                     */
+                    std::string m_customProviderId;
+                    bool m_customProviderIdHasBeenSet;
 
                     /**
                      * <p>负载均衡配置</p>

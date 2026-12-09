@@ -22,7 +22,8 @@ using namespace std;
 
 AutoSecretKey::AutoSecretKey() :
     m_nameHasBeenSet(false),
-    m_descriptionHasBeenSet(false)
+    m_descriptionHasBeenSet(false),
+    m_validityHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,23 @@ CoreInternalOutcome AutoSecretKey::Deserialize(const rapidjson::Value &value)
         m_descriptionHasBeenSet = true;
     }
 
+    if (value.HasMember("Validity") && !value["Validity"].IsNull())
+    {
+        if (!value["Validity"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AutoSecretKey.Validity` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_validity.Deserialize(value["Validity"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_validityHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +90,15 @@ void AutoSecretKey::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "Description";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_validityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Validity";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_validity.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -107,5 +134,21 @@ void AutoSecretKey::SetDescription(const string& _description)
 bool AutoSecretKey::DescriptionHasBeenSet() const
 {
     return m_descriptionHasBeenSet;
+}
+
+APIKeyValidity AutoSecretKey::GetValidity() const
+{
+    return m_validity;
+}
+
+void AutoSecretKey::SetValidity(const APIKeyValidity& _validity)
+{
+    m_validity = _validity;
+    m_validityHasBeenSet = true;
+}
+
+bool AutoSecretKey::ValidityHasBeenSet() const
+{
+    return m_validityHasBeenSet;
 }
 

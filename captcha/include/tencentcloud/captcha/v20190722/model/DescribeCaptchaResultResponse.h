@@ -145,20 +145,6 @@ namespace TencentCloud
                      */
                     bool DeviceRiskCategoryHasBeenSet() const;
 
-                    /**
-                     * 获取<p>验证码评分</p><p>取值0-100，分值越高，风险越大</p>
-                     * @return Score <p>验证码评分</p><p>取值0-100，分值越高，风险越大</p>
-                     * 
-                     */
-                    int64_t GetScore() const;
-
-                    /**
-                     * 判断参数 Score 是否已赋值
-                     * @return Score 是否已赋值
-                     * 
-                     */
-                    bool ScoreHasBeenSet() const;
-
                 private:
 
                     /**
@@ -204,12 +190,6 @@ namespace TencentCloud
                      */
                     std::string m_deviceRiskCategory;
                     bool m_deviceRiskCategoryHasBeenSet;
-
-                    /**
-                     * <p>验证码评分</p><p>取值0-100，分值越高，风险越大</p>
-                     */
-                    int64_t m_score;
-                    bool m_scoreHasBeenSet;
 
                 };
             }

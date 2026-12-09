@@ -21,6 +21,8 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/oceanus/v20190422/model/Tag.h>
+#include <tencentcloud/oceanus/v20190422/model/DeletedTag.h>
 
 
 namespace TencentCloud
@@ -43,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -64,15 +66,15 @@ namespace TencentCloud
                     bool WorkSpaceIdHasBeenSet() const;
 
                     /**
-                     * 获取待修改的工作空间名称
-                     * @return WorkSpaceName 待修改的工作空间名称
+                     * 获取<p>待修改的工作空间名称</p>
+                     * @return WorkSpaceName <p>待修改的工作空间名称</p>
                      * 
                      */
                     std::string GetWorkSpaceName() const;
 
                     /**
-                     * 设置待修改的工作空间名称
-                     * @param _workSpaceName 待修改的工作空间名称
+                     * 设置<p>待修改的工作空间名称</p>
+                     * @param _workSpaceName <p>待修改的工作空间名称</p>
                      * 
                      */
                     void SetWorkSpaceName(const std::string& _workSpaceName);
@@ -85,15 +87,15 @@ namespace TencentCloud
                     bool WorkSpaceNameHasBeenSet() const;
 
                     /**
-                     * 获取待修改的工作空间备注
-                     * @return Description 待修改的工作空间备注
+                     * 获取<p>待修改的工作空间备注</p>
+                     * @return Description <p>待修改的工作空间备注</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置待修改的工作空间备注
-                     * @param _description 待修改的工作空间备注
+                     * 设置<p>待修改的工作空间备注</p>
+                     * @param _description <p>待修改的工作空间备注</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -105,25 +107,79 @@ namespace TencentCloud
                      */
                     bool DescriptionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>可替换标签</p>
+                     * @return ReplaceTags <p>可替换标签</p>
+                     * 
+                     */
+                    std::vector<Tag> GetReplaceTags() const;
+
+                    /**
+                     * 设置<p>可替换标签</p>
+                     * @param _replaceTags <p>可替换标签</p>
+                     * 
+                     */
+                    void SetReplaceTags(const std::vector<Tag>& _replaceTags);
+
+                    /**
+                     * 判断参数 ReplaceTags 是否已赋值
+                     * @return ReplaceTags 是否已赋值
+                     * 
+                     */
+                    bool ReplaceTagsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>需删除标签</p>
+                     * @return DeleteTags <p>需删除标签</p>
+                     * 
+                     */
+                    std::vector<DeletedTag> GetDeleteTags() const;
+
+                    /**
+                     * 设置<p>需删除标签</p>
+                     * @param _deleteTags <p>需删除标签</p>
+                     * 
+                     */
+                    void SetDeleteTags(const std::vector<DeletedTag>& _deleteTags);
+
+                    /**
+                     * 判断参数 DeleteTags 是否已赋值
+                     * @return DeleteTags 是否已赋值
+                     * 
+                     */
+                    bool DeleteTagsHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;
 
                     /**
-                     * 待修改的工作空间名称
+                     * <p>待修改的工作空间名称</p>
                      */
                     std::string m_workSpaceName;
                     bool m_workSpaceNameHasBeenSet;
 
                     /**
-                     * 待修改的工作空间备注
+                     * <p>待修改的工作空间备注</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
+
+                    /**
+                     * <p>可替换标签</p>
+                     */
+                    std::vector<Tag> m_replaceTags;
+                    bool m_replaceTagsHasBeenSet;
+
+                    /**
+                     * <p>需删除标签</p>
+                     */
+                    std::vector<DeletedTag> m_deleteTags;
+                    bool m_deleteTagsHasBeenSet;
 
                 };
             }

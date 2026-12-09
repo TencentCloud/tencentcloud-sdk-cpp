@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取需要设置最大独占配额的函数的名称
-                     * @return FunctionName 需要设置最大独占配额的函数的名称
+                     * 获取<p>需要设置最大独占配额的函数的名称</p>
+                     * @return FunctionName <p>需要设置最大独占配额的函数的名称</p>
                      * 
                      */
                     std::string GetFunctionName() const;
 
                     /**
-                     * 设置需要设置最大独占配额的函数的名称
-                     * @param _functionName 需要设置最大独占配额的函数的名称
+                     * 设置<p>需要设置最大独占配额的函数的名称</p>
+                     * @param _functionName <p>需要设置最大独占配额的函数的名称</p>
                      * 
                      */
                     void SetFunctionName(const std::string& _functionName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FunctionNameHasBeenSet() const;
 
                     /**
-                     * 获取函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
-                     * @return ReservedConcurrencyMem 函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
+                     * 获取<p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
+                     * @return ReservedConcurrencyMem <p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
                      * 
                      */
                     uint64_t GetReservedConcurrencyMem() const;
 
                     /**
-                     * 设置函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
-                     * @param _reservedConcurrencyMem 函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
+                     * 设置<p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
+                     * @param _reservedConcurrencyMem <p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
                      * 
                      */
                     void SetReservedConcurrencyMem(const uint64_t& _reservedConcurrencyMem);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ReservedConcurrencyMemHasBeenSet() const;
 
                     /**
-                     * 获取函数所属命名空间，默认为default
-                     * @return Namespace 函数所属命名空间，默认为default
+                     * 获取<p>函数所属命名空间，默认为default</p>
+                     * @return Namespace <p>函数所属命名空间，默认为default</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置函数所属命名空间，默认为default
-                     * @param _namespace 函数所属命名空间，默认为default
+                     * 设置<p>函数所属命名空间，默认为default</p>
+                     * @param _namespace <p>函数所属命名空间，默认为default</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 需要设置最大独占配额的函数的名称
+                     * <p>需要设置最大独占配额的函数的名称</p>
                      */
                     std::string m_functionName;
                     bool m_functionNameHasBeenSet;
 
                     /**
-                     * 函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
+                     * <p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
                      */
                     uint64_t m_reservedConcurrencyMem;
                     bool m_reservedConcurrencyMemHasBeenSet;
 
                     /**
-                     * 函数所属命名空间，默认为default
+                     * <p>函数所属命名空间，默认为default</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;

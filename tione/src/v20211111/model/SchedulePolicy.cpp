@@ -22,7 +22,11 @@ using namespace std;
 
 SchedulePolicy::SchedulePolicy() :
     m_priorityClassHasBeenSet(false),
-    m_backOffLimitHasBeenSet(false)
+    m_backOffLimitHasBeenSet(false),
+    m_crossResourceGroupSchedulingHasBeenSet(false),
+    m_disableTaskFailureAsRestartTriggerHasBeenSet(false),
+    m_checkNodeFailureAsRestartTriggerHasBeenSet(false),
+    m_resourceReservationConfigHasBeenSet(false)
 {
 }
 
@@ -51,6 +55,53 @@ CoreInternalOutcome SchedulePolicy::Deserialize(const rapidjson::Value &value)
         m_backOffLimitHasBeenSet = true;
     }
 
+    if (value.HasMember("CrossResourceGroupScheduling") && !value["CrossResourceGroupScheduling"].IsNull())
+    {
+        if (!value["CrossResourceGroupScheduling"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SchedulePolicy.CrossResourceGroupScheduling` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_crossResourceGroupScheduling = value["CrossResourceGroupScheduling"].GetBool();
+        m_crossResourceGroupSchedulingHasBeenSet = true;
+    }
+
+    if (value.HasMember("DisableTaskFailureAsRestartTrigger") && !value["DisableTaskFailureAsRestartTrigger"].IsNull())
+    {
+        if (!value["DisableTaskFailureAsRestartTrigger"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SchedulePolicy.DisableTaskFailureAsRestartTrigger` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_disableTaskFailureAsRestartTrigger = value["DisableTaskFailureAsRestartTrigger"].GetBool();
+        m_disableTaskFailureAsRestartTriggerHasBeenSet = true;
+    }
+
+    if (value.HasMember("CheckNodeFailureAsRestartTrigger") && !value["CheckNodeFailureAsRestartTrigger"].IsNull())
+    {
+        if (!value["CheckNodeFailureAsRestartTrigger"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SchedulePolicy.CheckNodeFailureAsRestartTrigger` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_checkNodeFailureAsRestartTrigger = value["CheckNodeFailureAsRestartTrigger"].GetBool();
+        m_checkNodeFailureAsRestartTriggerHasBeenSet = true;
+    }
+
+    if (value.HasMember("ResourceReservationConfig") && !value["ResourceReservationConfig"].IsNull())
+    {
+        if (!value["ResourceReservationConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `SchedulePolicy.ResourceReservationConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_resourceReservationConfig.Deserialize(value["ResourceReservationConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_resourceReservationConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +123,39 @@ void SchedulePolicy::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "BackOffLimit";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_backOffLimit, allocator);
+    }
+
+    if (m_crossResourceGroupSchedulingHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CrossResourceGroupScheduling";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_crossResourceGroupScheduling, allocator);
+    }
+
+    if (m_disableTaskFailureAsRestartTriggerHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DisableTaskFailureAsRestartTrigger";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_disableTaskFailureAsRestartTrigger, allocator);
+    }
+
+    if (m_checkNodeFailureAsRestartTriggerHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CheckNodeFailureAsRestartTrigger";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_checkNodeFailureAsRestartTrigger, allocator);
+    }
+
+    if (m_resourceReservationConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResourceReservationConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_resourceReservationConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -107,5 +191,69 @@ void SchedulePolicy::SetBackOffLimit(const int64_t& _backOffLimit)
 bool SchedulePolicy::BackOffLimitHasBeenSet() const
 {
     return m_backOffLimitHasBeenSet;
+}
+
+bool SchedulePolicy::GetCrossResourceGroupScheduling() const
+{
+    return m_crossResourceGroupScheduling;
+}
+
+void SchedulePolicy::SetCrossResourceGroupScheduling(const bool& _crossResourceGroupScheduling)
+{
+    m_crossResourceGroupScheduling = _crossResourceGroupScheduling;
+    m_crossResourceGroupSchedulingHasBeenSet = true;
+}
+
+bool SchedulePolicy::CrossResourceGroupSchedulingHasBeenSet() const
+{
+    return m_crossResourceGroupSchedulingHasBeenSet;
+}
+
+bool SchedulePolicy::GetDisableTaskFailureAsRestartTrigger() const
+{
+    return m_disableTaskFailureAsRestartTrigger;
+}
+
+void SchedulePolicy::SetDisableTaskFailureAsRestartTrigger(const bool& _disableTaskFailureAsRestartTrigger)
+{
+    m_disableTaskFailureAsRestartTrigger = _disableTaskFailureAsRestartTrigger;
+    m_disableTaskFailureAsRestartTriggerHasBeenSet = true;
+}
+
+bool SchedulePolicy::DisableTaskFailureAsRestartTriggerHasBeenSet() const
+{
+    return m_disableTaskFailureAsRestartTriggerHasBeenSet;
+}
+
+bool SchedulePolicy::GetCheckNodeFailureAsRestartTrigger() const
+{
+    return m_checkNodeFailureAsRestartTrigger;
+}
+
+void SchedulePolicy::SetCheckNodeFailureAsRestartTrigger(const bool& _checkNodeFailureAsRestartTrigger)
+{
+    m_checkNodeFailureAsRestartTrigger = _checkNodeFailureAsRestartTrigger;
+    m_checkNodeFailureAsRestartTriggerHasBeenSet = true;
+}
+
+bool SchedulePolicy::CheckNodeFailureAsRestartTriggerHasBeenSet() const
+{
+    return m_checkNodeFailureAsRestartTriggerHasBeenSet;
+}
+
+ResourceReservationConfig SchedulePolicy::GetResourceReservationConfig() const
+{
+    return m_resourceReservationConfig;
+}
+
+void SchedulePolicy::SetResourceReservationConfig(const ResourceReservationConfig& _resourceReservationConfig)
+{
+    m_resourceReservationConfig = _resourceReservationConfig;
+    m_resourceReservationConfigHasBeenSet = true;
+}
+
+bool SchedulePolicy::ResourceReservationConfigHasBeenSet() const
+{
+    return m_resourceReservationConfigHasBeenSet;
 }
 

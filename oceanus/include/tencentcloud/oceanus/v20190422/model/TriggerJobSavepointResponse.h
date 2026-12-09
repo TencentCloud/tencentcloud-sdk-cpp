@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取是否成功
-                     * @return SavepointTrigger 是否成功
+                     * 获取<p>是否成功</p>
+                     * @return SavepointTrigger <p>是否成功</p>
                      * 
                      */
                     bool GetSavepointTrigger() const;
@@ -58,9 +58,9 @@ namespace TencentCloud
                     bool SavepointTriggerHasBeenSet() const;
 
                     /**
-                     * 获取错误消息
+                     * 获取<p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ErrorMsg 错误消息
+                     * @return ErrorMsg <p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -74,9 +74,9 @@ namespace TencentCloud
                     bool ErrorMsgHasBeenSet() const;
 
                     /**
-                     * 获取快照路径
+                     * 获取<p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return FinalSavepointPath 快照路径
+                     * @return FinalSavepointPath <p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -90,9 +90,9 @@ namespace TencentCloud
                     bool FinalSavepointPathHasBeenSet() const;
 
                     /**
-                     * 获取快照 ID
+                     * 获取<p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return SavepointId 快照 ID
+                     * @return SavepointId <p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -108,27 +108,27 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 是否成功
+                     * <p>是否成功</p>
                      */
                     bool m_savepointTrigger;
                     bool m_savepointTriggerHasBeenSet;
 
                     /**
-                     * 错误消息
+                     * <p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_errorMsg;
                     bool m_errorMsgHasBeenSet;
 
                     /**
-                     * 快照路径
+                     * <p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_finalSavepointPath;
                     bool m_finalSavepointPathHasBeenSet;
 
                     /**
-                     * 快照 ID
+                     * <p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_savepointId;

@@ -23,7 +23,8 @@ using namespace std;
 CNAPIGwAIServiceSourceInfo::CNAPIGwAIServiceSourceInfo() :
     m_instanceIdHasBeenSet(false),
     m_authHasBeenSet(false),
-    m_addressesHasBeenSet(false)
+    m_addressesHasBeenSet(false),
+    m_regionHasBeenSet(false)
 {
 }
 
@@ -72,6 +73,16 @@ CoreInternalOutcome CNAPIGwAIServiceSourceInfo::Deserialize(const rapidjson::Val
         m_addressesHasBeenSet = true;
     }
 
+    if (value.HasMember("Region") && !value["Region"].IsNull())
+    {
+        if (!value["Region"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwAIServiceSourceInfo.Region` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_region = string(value["Region"].GetString());
+        m_regionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -107,6 +118,14 @@ void CNAPIGwAIServiceSourceInfo::ToJsonObject(rapidjson::Value &value, rapidjson
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_regionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Region";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_region.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -158,5 +177,21 @@ void CNAPIGwAIServiceSourceInfo::SetAddresses(const vector<string>& _addresses)
 bool CNAPIGwAIServiceSourceInfo::AddressesHasBeenSet() const
 {
     return m_addressesHasBeenSet;
+}
+
+string CNAPIGwAIServiceSourceInfo::GetRegion() const
+{
+    return m_region;
+}
+
+void CNAPIGwAIServiceSourceInfo::SetRegion(const string& _region)
+{
+    m_region = _region;
+    m_regionHasBeenSet = true;
+}
+
+bool CNAPIGwAIServiceSourceInfo::RegionHasBeenSet() const
+{
+    return m_regionHasBeenSet;
 }
 

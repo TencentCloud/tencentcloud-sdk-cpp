@@ -52,6 +52,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/OtherInvoiceList.h
   include/tencentcloud/ocr/v20181119/model/DriverLicenseOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/WaybillOCRResponse.h
+  include/tencentcloud/ocr/v20181119/model/VehicleLicenseOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/Words.h
   include/tencentcloud/ocr/v20181119/model/TextDetectionEn.h
   include/tencentcloud/ocr/v20181119/model/ElectronicFlightTicketFull.h
@@ -72,7 +73,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/EnterpriseLicenseOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/BankSlip.h
   include/tencentcloud/ocr/v20181119/model/QuestionOCRResponse.h
-  include/tencentcloud/ocr/v20181119/model/SealInfo.h
+  include/tencentcloud/ocr/v20181119/model/ChatMultimodalOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/TextArithmetic.h
   include/tencentcloud/ocr/v20181119/model/TextVatInvoice.h
   include/tencentcloud/ocr/v20181119/model/VehicleInvoiceInfo.h
@@ -125,17 +126,19 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/RecognizeGeneralInvoiceRequest.h
   include/tencentcloud/ocr/v20181119/model/GeneralBasicOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/ItemNames.h
+  include/tencentcloud/ocr/v20181119/model/Usage.h
   include/tencentcloud/ocr/v20181119/model/OtherInvoice.h
   include/tencentcloud/ocr/v20181119/model/CellContent.h
   include/tencentcloud/ocr/v20181119/model/RecognizeMedicalInvoiceOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/RecognizeValidIDCardOCRRequest.h
-  include/tencentcloud/ocr/v20181119/model/MixedInvoiceOCRResponse.h
+  include/tencentcloud/ocr/v20181119/model/ChatMultimodalOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/BankCardOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/MultimodalDocParseResponse.h
+  include/tencentcloud/ocr/v20181119/model/Choice.h
   include/tencentcloud/ocr/v20181119/model/ExtractDocAgentResponse.h
   include/tencentcloud/ocr/v20181119/model/RecognizeStoreNameResponse.h
   include/tencentcloud/ocr/v20181119/model/OCRResult.h
-  include/tencentcloud/ocr/v20181119/model/VehicleLicenseOCRResponse.h
+  include/tencentcloud/ocr/v20181119/model/MixedInvoiceOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/VatInvoiceOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/ElectronicTollSummaryList.h
   include/tencentcloud/ocr/v20181119/model/ElectronicAirTransport.h
@@ -202,6 +205,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/VatInvoiceItemInfo.h
   include/tencentcloud/ocr/v20181119/model/VatElectronicInfo.h
   include/tencentcloud/ocr/v20181119/model/DetectedWords.h
+  include/tencentcloud/ocr/v20181119/model/RecognizeGeneralInvoiceResponse.h
   include/tencentcloud/ocr/v20181119/model/IDCardInfo.h
   include/tencentcloud/ocr/v20181119/model/MedicalInvoiceItem.h
   include/tencentcloud/ocr/v20181119/model/GeneralAccurateOCRRequest.h
@@ -211,13 +215,14 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/StoreInfo.h
   include/tencentcloud/ocr/v20181119/model/VatInvoiceVerifyNewRequest.h
   include/tencentcloud/ocr/v20181119/model/CarInvoiceInfo.h
-  include/tencentcloud/ocr/v20181119/model/RecognizeGeneralInvoiceResponse.h
+  include/tencentcloud/ocr/v20181119/model/ChoiceMessage.h
   include/tencentcloud/ocr/v20181119/model/VehicleRegCertOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/TableCellInfo.h
   include/tencentcloud/ocr/v20181119/model/DetailInformationOfAirTicketTupleList.h
   include/tencentcloud/ocr/v20181119/model/TextVehicleFront.h
   include/tencentcloud/ocr/v20181119/model/AdvertiseTextDetection.h
   include/tencentcloud/ocr/v20181119/model/GenerateTextEmbeddingRequest.h
+  include/tencentcloud/ocr/v20181119/model/SubmitQuestionMarkAgentJobRequest.h
   include/tencentcloud/ocr/v20181119/model/PermanentResidencePermitInfo.h
   include/tencentcloud/ocr/v20181119/model/EraseHandwrittenImageOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/ElectronicTrainTicket.h
@@ -230,7 +235,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/ClassifyStoreNameResponse.h
   include/tencentcloud/ocr/v20181119/model/SingleInvoiceItem.h
   include/tencentcloud/ocr/v20181119/model/DescribeExtractDocAgentJobRequest.h
-  include/tencentcloud/ocr/v20181119/model/ElectronicTollSummaryItem.h
+  include/tencentcloud/ocr/v20181119/model/AirTransport.h
   include/tencentcloud/ocr/v20181119/model/ContentInfo.h
   include/tencentcloud/ocr/v20181119/model/MarkEssaySuggestions.h
   include/tencentcloud/ocr/v20181119/model/TableTitle.h
@@ -264,6 +269,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/DescribeExtractDocAgentJobResponse.h
   include/tencentcloud/ocr/v20181119/model/ResidenceBookletOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/SaleInventory.h
+  include/tencentcloud/ocr/v20181119/model/MessageContent.h
   include/tencentcloud/ocr/v20181119/model/RedLetterInvoiceItem.h
   include/tencentcloud/ocr/v20181119/model/VerifyScenePhotoResponse.h
   include/tencentcloud/ocr/v20181119/model/CarInvoiceOCRResponse.h
@@ -290,7 +296,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/RecognizeTableAccurateOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/ResidenceBookletOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/GetOCRResultRequest.h
-  include/tencentcloud/ocr/v20181119/model/TableCell.h
+  include/tencentcloud/ocr/v20181119/model/InputTokensDetailsObject.h
   include/tencentcloud/ocr/v20181119/model/SubItemGroup.h
   include/tencentcloud/ocr/v20181119/model/EraseHandwrittenImageOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/GetOCRResultResponse.h
@@ -298,7 +304,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/VatInvoice.h
   include/tencentcloud/ocr/v20181119/model/PermitOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/SubmitQuestionSplitJobResponse.h
-  include/tencentcloud/ocr/v20181119/model/AirTransport.h
+  include/tencentcloud/ocr/v20181119/model/ElectronicTollSummaryItem.h
   include/tencentcloud/ocr/v20181119/model/QuestionInfo.h
   include/tencentcloud/ocr/v20181119/model/TaxiTicket.h
   include/tencentcloud/ocr/v20181119/model/EnglishOCRResponse.h
@@ -315,6 +321,8 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/EnterpriseLicenseInfo.h
   include/tencentcloud/ocr/v20181119/model/QrcodeOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/IDCardResult.h
+  include/tencentcloud/ocr/v20181119/model/TableCell.h
+  include/tencentcloud/ocr/v20181119/model/MessageImageUrl.h
   include/tencentcloud/ocr/v20181119/model/LicensePlateInfo.h
   include/tencentcloud/ocr/v20181119/model/DetectedWordCoordPoint.h
   include/tencentcloud/ocr/v20181119/model/Element.h
@@ -327,6 +335,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/IDCardOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/MixedInvoiceDetectRequest.h
   include/tencentcloud/ocr/v20181119/model/VatRollItem.h
+  include/tencentcloud/ocr/v20181119/model/Message.h
   include/tencentcloud/ocr/v20181119/model/QrcodeResultsInfo.h
   include/tencentcloud/ocr/v20181119/model/BusinessCertificateInfo.h
   include/tencentcloud/ocr/v20181119/model/WaybillOCRRequest.h
@@ -341,7 +350,7 @@ set(ocr_public_header_model
   include/tencentcloud/ocr/v20181119/model/DescribeQuestionSplitJobRequest.h
   include/tencentcloud/ocr/v20181119/model/InvoiceSealInfo.h
   include/tencentcloud/ocr/v20181119/model/BankCardOCRResponse.h
-  include/tencentcloud/ocr/v20181119/model/SubmitQuestionMarkAgentJobRequest.h
+  include/tencentcloud/ocr/v20181119/model/SealInfo.h
   include/tencentcloud/ocr/v20181119/model/BusinessCardOCRRequest.h
   include/tencentcloud/ocr/v20181119/model/VatInvoiceOCRResponse.h
   include/tencentcloud/ocr/v20181119/model/AuditMaterialAgentResponse.h
@@ -387,6 +396,7 @@ set(ocr_src
   src/v20181119/model/OtherInvoiceList.cpp
   src/v20181119/model/DriverLicenseOCRResponse.cpp
   src/v20181119/model/WaybillOCRResponse.cpp
+  src/v20181119/model/VehicleLicenseOCRResponse.cpp
   src/v20181119/model/Words.cpp
   src/v20181119/model/TextDetectionEn.cpp
   src/v20181119/model/ElectronicFlightTicketFull.cpp
@@ -407,7 +417,7 @@ set(ocr_src
   src/v20181119/model/EnterpriseLicenseOCRResponse.cpp
   src/v20181119/model/BankSlip.cpp
   src/v20181119/model/QuestionOCRResponse.cpp
-  src/v20181119/model/SealInfo.cpp
+  src/v20181119/model/ChatMultimodalOCRRequest.cpp
   src/v20181119/model/TextArithmetic.cpp
   src/v20181119/model/TextVatInvoice.cpp
   src/v20181119/model/VehicleInvoiceInfo.cpp
@@ -460,17 +470,19 @@ set(ocr_src
   src/v20181119/model/RecognizeGeneralInvoiceRequest.cpp
   src/v20181119/model/GeneralBasicOCRResponse.cpp
   src/v20181119/model/ItemNames.cpp
+  src/v20181119/model/Usage.cpp
   src/v20181119/model/OtherInvoice.cpp
   src/v20181119/model/CellContent.cpp
   src/v20181119/model/RecognizeMedicalInvoiceOCRResponse.cpp
   src/v20181119/model/RecognizeValidIDCardOCRRequest.cpp
-  src/v20181119/model/MixedInvoiceOCRResponse.cpp
+  src/v20181119/model/ChatMultimodalOCRResponse.cpp
   src/v20181119/model/BankCardOCRRequest.cpp
   src/v20181119/model/MultimodalDocParseResponse.cpp
+  src/v20181119/model/Choice.cpp
   src/v20181119/model/ExtractDocAgentResponse.cpp
   src/v20181119/model/RecognizeStoreNameResponse.cpp
   src/v20181119/model/OCRResult.cpp
-  src/v20181119/model/VehicleLicenseOCRResponse.cpp
+  src/v20181119/model/MixedInvoiceOCRResponse.cpp
   src/v20181119/model/VatInvoiceOCRRequest.cpp
   src/v20181119/model/ElectronicTollSummaryList.cpp
   src/v20181119/model/ElectronicAirTransport.cpp
@@ -537,6 +549,7 @@ set(ocr_src
   src/v20181119/model/VatInvoiceItemInfo.cpp
   src/v20181119/model/VatElectronicInfo.cpp
   src/v20181119/model/DetectedWords.cpp
+  src/v20181119/model/RecognizeGeneralInvoiceResponse.cpp
   src/v20181119/model/IDCardInfo.cpp
   src/v20181119/model/MedicalInvoiceItem.cpp
   src/v20181119/model/GeneralAccurateOCRRequest.cpp
@@ -546,13 +559,14 @@ set(ocr_src
   src/v20181119/model/StoreInfo.cpp
   src/v20181119/model/VatInvoiceVerifyNewRequest.cpp
   src/v20181119/model/CarInvoiceInfo.cpp
-  src/v20181119/model/RecognizeGeneralInvoiceResponse.cpp
+  src/v20181119/model/ChoiceMessage.cpp
   src/v20181119/model/VehicleRegCertOCRResponse.cpp
   src/v20181119/model/TableCellInfo.cpp
   src/v20181119/model/DetailInformationOfAirTicketTupleList.cpp
   src/v20181119/model/TextVehicleFront.cpp
   src/v20181119/model/AdvertiseTextDetection.cpp
   src/v20181119/model/GenerateTextEmbeddingRequest.cpp
+  src/v20181119/model/SubmitQuestionMarkAgentJobRequest.cpp
   src/v20181119/model/PermanentResidencePermitInfo.cpp
   src/v20181119/model/EraseHandwrittenImageOCRResponse.cpp
   src/v20181119/model/ElectronicTrainTicket.cpp
@@ -565,7 +579,7 @@ set(ocr_src
   src/v20181119/model/ClassifyStoreNameResponse.cpp
   src/v20181119/model/SingleInvoiceItem.cpp
   src/v20181119/model/DescribeExtractDocAgentJobRequest.cpp
-  src/v20181119/model/ElectronicTollSummaryItem.cpp
+  src/v20181119/model/AirTransport.cpp
   src/v20181119/model/ContentInfo.cpp
   src/v20181119/model/MarkEssaySuggestions.cpp
   src/v20181119/model/TableTitle.cpp
@@ -599,6 +613,7 @@ set(ocr_src
   src/v20181119/model/DescribeExtractDocAgentJobResponse.cpp
   src/v20181119/model/ResidenceBookletOCRResponse.cpp
   src/v20181119/model/SaleInventory.cpp
+  src/v20181119/model/MessageContent.cpp
   src/v20181119/model/RedLetterInvoiceItem.cpp
   src/v20181119/model/VerifyScenePhotoResponse.cpp
   src/v20181119/model/CarInvoiceOCRResponse.cpp
@@ -625,7 +640,7 @@ set(ocr_src
   src/v20181119/model/RecognizeTableAccurateOCRResponse.cpp
   src/v20181119/model/ResidenceBookletOCRRequest.cpp
   src/v20181119/model/GetOCRResultRequest.cpp
-  src/v20181119/model/TableCell.cpp
+  src/v20181119/model/InputTokensDetailsObject.cpp
   src/v20181119/model/SubItemGroup.cpp
   src/v20181119/model/EraseHandwrittenImageOCRRequest.cpp
   src/v20181119/model/GetOCRResultResponse.cpp
@@ -633,7 +648,7 @@ set(ocr_src
   src/v20181119/model/VatInvoice.cpp
   src/v20181119/model/PermitOCRRequest.cpp
   src/v20181119/model/SubmitQuestionSplitJobResponse.cpp
-  src/v20181119/model/AirTransport.cpp
+  src/v20181119/model/ElectronicTollSummaryItem.cpp
   src/v20181119/model/QuestionInfo.cpp
   src/v20181119/model/TaxiTicket.cpp
   src/v20181119/model/EnglishOCRResponse.cpp
@@ -650,6 +665,8 @@ set(ocr_src
   src/v20181119/model/EnterpriseLicenseInfo.cpp
   src/v20181119/model/QrcodeOCRRequest.cpp
   src/v20181119/model/IDCardResult.cpp
+  src/v20181119/model/TableCell.cpp
+  src/v20181119/model/MessageImageUrl.cpp
   src/v20181119/model/LicensePlateInfo.cpp
   src/v20181119/model/DetectedWordCoordPoint.cpp
   src/v20181119/model/Element.cpp
@@ -662,6 +679,7 @@ set(ocr_src
   src/v20181119/model/IDCardOCRRequest.cpp
   src/v20181119/model/MixedInvoiceDetectRequest.cpp
   src/v20181119/model/VatRollItem.cpp
+  src/v20181119/model/Message.cpp
   src/v20181119/model/QrcodeResultsInfo.cpp
   src/v20181119/model/BusinessCertificateInfo.cpp
   src/v20181119/model/WaybillOCRRequest.cpp
@@ -676,7 +694,7 @@ set(ocr_src
   src/v20181119/model/DescribeQuestionSplitJobRequest.cpp
   src/v20181119/model/InvoiceSealInfo.cpp
   src/v20181119/model/BankCardOCRResponse.cpp
-  src/v20181119/model/SubmitQuestionMarkAgentJobRequest.cpp
+  src/v20181119/model/SealInfo.cpp
   src/v20181119/model/BusinessCardOCRRequest.cpp
   src/v20181119/model/VatInvoiceOCRResponse.cpp
   src/v20181119/model/AuditMaterialAgentResponse.cpp

@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tse/v20201207/model/AIGWModelScope.h>
 
 
 namespace TencentCloud
@@ -126,6 +127,27 @@ namespace TencentCloud
                      */
                     bool ConsumerGroupIdsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>AI网关模型可用范围</p>
+                     * @return ModelScopes <p>AI网关模型可用范围</p>
+                     * 
+                     */
+                    std::vector<AIGWModelScope> GetModelScopes() const;
+
+                    /**
+                     * 设置<p>AI网关模型可用范围</p>
+                     * @param _modelScopes <p>AI网关模型可用范围</p>
+                     * 
+                     */
+                    void SetModelScopes(const std::vector<AIGWModelScope>& _modelScopes);
+
+                    /**
+                     * 判断参数 ModelScopes 是否已赋值
+                     * @return ModelScopes 是否已赋值
+                     * 
+                     */
+                    bool ModelScopesHasBeenSet() const;
+
                 private:
 
                     /**
@@ -151,6 +173,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_consumerGroupIds;
                     bool m_consumerGroupIdsHasBeenSet;
+
+                    /**
+                     * <p>AI网关模型可用范围</p>
+                     */
+                    std::vector<AIGWModelScope> m_modelScopes;
+                    bool m_modelScopesHasBeenSet;
 
                 };
             }

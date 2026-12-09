@@ -26,7 +26,8 @@ AddCloudNativeAPIGatewayConsumerGroupAuthRequest::AddCloudNativeAPIGatewayConsum
     m_gatewayIdHasBeenSet(false),
     m_resourceTypeHasBeenSet(false),
     m_resourceIdHasBeenSet(false),
-    m_consumerGroupIdsHasBeenSet(false)
+    m_consumerGroupIdsHasBeenSet(false),
+    m_modelScopesHasBeenSet(false)
 {
 }
 
@@ -71,6 +72,21 @@ string AddCloudNativeAPIGatewayConsumerGroupAuthRequest::ToJsonString() const
         for (auto itr = m_consumerGroupIds.begin(); itr != m_consumerGroupIds.end(); ++itr)
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_modelScopesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ModelScopes";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_modelScopes.begin(); itr != m_modelScopes.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
     }
 
@@ -144,6 +160,22 @@ void AddCloudNativeAPIGatewayConsumerGroupAuthRequest::SetConsumerGroupIds(const
 bool AddCloudNativeAPIGatewayConsumerGroupAuthRequest::ConsumerGroupIdsHasBeenSet() const
 {
     return m_consumerGroupIdsHasBeenSet;
+}
+
+vector<AIGWModelScope> AddCloudNativeAPIGatewayConsumerGroupAuthRequest::GetModelScopes() const
+{
+    return m_modelScopes;
+}
+
+void AddCloudNativeAPIGatewayConsumerGroupAuthRequest::SetModelScopes(const vector<AIGWModelScope>& _modelScopes)
+{
+    m_modelScopes = _modelScopes;
+    m_modelScopesHasBeenSet = true;
+}
+
+bool AddCloudNativeAPIGatewayConsumerGroupAuthRequest::ModelScopesHasBeenSet() const
+{
+    return m_modelScopesHasBeenSet;
 }
 
 

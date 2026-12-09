@@ -32,7 +32,8 @@ ReleaseRecord::ReleaseRecord() :
     m_statusDescriptionHasBeenSet(false),
     m_successCountHasBeenSet(false),
     m_updateTimeHasBeenSet(false),
-    m_updaterHasBeenSet(false)
+    m_updaterHasBeenSet(false),
+    m_compareModeHasBeenSet(false)
 {
 }
 
@@ -161,6 +162,16 @@ CoreInternalOutcome ReleaseRecord::Deserialize(const rapidjson::Value &value)
         m_updaterHasBeenSet = true;
     }
 
+    if (value.HasMember("CompareMode") && !value["CompareMode"].IsNull())
+    {
+        if (!value["CompareMode"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ReleaseRecord.CompareMode` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_compareMode = value["CompareMode"].GetInt64();
+        m_compareModeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -262,6 +273,14 @@ void ReleaseRecord::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "Updater";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_updater.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_compareModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CompareMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_compareMode, allocator);
     }
 
 }
@@ -457,5 +476,21 @@ void ReleaseRecord::SetUpdater(const string& _updater)
 bool ReleaseRecord::UpdaterHasBeenSet() const
 {
     return m_updaterHasBeenSet;
+}
+
+int64_t ReleaseRecord::GetCompareMode() const
+{
+    return m_compareMode;
+}
+
+void ReleaseRecord::SetCompareMode(const int64_t& _compareMode)
+{
+    m_compareMode = _compareMode;
+    m_compareModeHasBeenSet = true;
+}
+
+bool ReleaseRecord::CompareModeHasBeenSet() const
+{
+    return m_compareModeHasBeenSet;
 }
 

@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool GatewayIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
-                     * @return SourceType <p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
+                     * 获取<p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
+                     * @return SourceType <p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
                      * 
                      */
                     std::string GetSourceType() const;
 
                     /**
-                     * 设置<p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
-                     * @param _sourceType <p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
+                     * 设置<p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
+                     * @param _sourceType <p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
                      * 
                      */
                     void SetSourceType(const std::string& _sourceType);
@@ -178,7 +178,7 @@ namespace TencentCloud
                     bool m_gatewayIdHasBeenSet;
 
                     /**
-                     * <p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
+                     * <p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
                      */
                     std::string m_sourceType;
                     bool m_sourceTypeHasBeenSet;

@@ -30,6 +30,7 @@
 #include <tencentcloud/cngw/v20230418/model/AIGWCustomHeaderCredentialConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWQueryParamCredentialConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWBasicCredentialConfig.h>
+#include <tencentcloud/cngw/v20230418/model/APIKeyValidity.h>
 
 
 namespace TencentCloud
@@ -450,6 +451,27 @@ namespace TencentCloud
                      */
                     bool BasicCredentialConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+                     * @return Validity <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+                     * 
+                     */
+                    APIKeyValidity GetValidity() const;
+
+                    /**
+                     * 设置<p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+                     * @param _validity <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+                     * 
+                     */
+                    void SetValidity(const APIKeyValidity& _validity);
+
+                    /**
+                     * 判断参数 Validity 是否已赋值
+                     * @return Validity 是否已赋值
+                     * 
+                     */
+                    bool ValidityHasBeenSet() const;
+
                 private:
 
                     /**
@@ -565,6 +587,12 @@ namespace TencentCloud
                      */
                     AIGWBasicCredentialConfig m_basicCredentialConfig;
                     bool m_basicCredentialConfigHasBeenSet;
+
+                    /**
+                     * <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+                     */
+                    APIKeyValidity m_validity;
+                    bool m_validityHasBeenSet;
 
                 };
             }

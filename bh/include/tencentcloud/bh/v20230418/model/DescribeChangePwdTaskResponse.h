@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取任务详情
-                     * @return Tasks 任务详情
+                     * 获取<p>任务详情</p>
+                     * @return Tasks <p>任务详情</p>
                      * 
                      */
                     std::vector<ChangePwdTaskInfo> GetTasks() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TasksHasBeenSet() const;
 
                     /**
-                     * 获取任务总数
-                     * @return TotalCount 任务总数
+                     * 获取<p>任务总数</p>
+                     * @return TotalCount <p>任务总数</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 任务详情
+                     * <p>任务详情</p>
                      */
                     std::vector<ChangePwdTaskInfo> m_tasks;
                     bool m_tasksHasBeenSet;
 
                     /**
-                     * 任务总数
+                     * <p>任务总数</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

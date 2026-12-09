@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取费用起始日期，格式yyyy-MM-dd
-                     * @return StartDate 费用起始日期，格式yyyy-MM-dd
+                     * 获取<p>费用起始日期，格式yyyy-MM-dd</p>
+                     * @return StartDate <p>费用起始日期，格式yyyy-MM-dd</p>
                      * 
                      */
                     std::string GetStartDate() const;
 
                     /**
-                     * 设置费用起始日期，格式yyyy-MM-dd
-                     * @param _startDate 费用起始日期，格式yyyy-MM-dd
+                     * 设置<p>费用起始日期，格式yyyy-MM-dd</p>
+                     * @param _startDate <p>费用起始日期，格式yyyy-MM-dd</p>
                      * 
                      */
                     void SetStartDate(const std::string& _startDate);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool StartDateHasBeenSet() const;
 
                     /**
-                     * 获取费用结束日期，格式yyyy-MM-dd
-                     * @return EndDate 费用结束日期，格式yyyy-MM-dd
+                     * 获取<p>费用结束日期，格式yyyy-MM-dd</p>
+                     * @return EndDate <p>费用结束日期，格式yyyy-MM-dd</p>
                      * 
                      */
                     std::string GetEndDate() const;
 
                     /**
-                     * 设置费用结束日期，格式yyyy-MM-dd
-                     * @param _endDate 费用结束日期，格式yyyy-MM-dd
+                     * 设置<p>费用结束日期，格式yyyy-MM-dd</p>
+                     * @param _endDate <p>费用结束日期，格式yyyy-MM-dd</p>
                      * 
                      */
                     void SetEndDate(const std::string& _endDate);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool EndDateHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
-                     * @return Offset 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
+                     * 获取<p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
+                     * @return Offset <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
-                     * @param _offset 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
+                     * 设置<p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
+                     * @param _offset <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取数量，最大值为200
-                     * @return Limit 数量，最大值为200
+                     * 获取<p>数量，最大值为200</p>
+                     * @return Limit <p>数量，最大值为200</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置数量，最大值为200
-                     * @param _limit 数量，最大值为200
+                     * 设置<p>数量，最大值为200</p>
+                     * @param _limit <p>数量，最大值为200</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
-                     * @return PeriodType 取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+                     * 获取<p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
+                     * @return PeriodType <p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
                      * 
                      */
                     uint64_t GetPeriodType() const;
 
                     /**
-                     * 设置取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
-                     * @param _periodType 取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+                     * 设置<p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
+                     * @param _periodType <p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
                      * 
                      */
                     void SetPeriodType(const uint64_t& _periodType);
@@ -147,37 +147,145 @@ namespace TencentCloud
                      */
                     bool PeriodTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>产品编码</p>
+                     * @return ProductCode <p>产品编码</p>
+                     * 
+                     */
+                    std::string GetProductCode() const;
+
+                    /**
+                     * 设置<p>产品编码</p>
+                     * @param _productCode <p>产品编码</p>
+                     * 
+                     */
+                    void SetProductCode(const std::string& _productCode);
+
+                    /**
+                     * 判断参数 ProductCode 是否已赋值
+                     * @return ProductCode 是否已赋值
+                     * 
+                     */
+                    bool ProductCodeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>子产品编码</p>
+                     * @return SubProductCode <p>子产品编码</p>
+                     * 
+                     */
+                    std::string GetSubProductCode() const;
+
+                    /**
+                     * 设置<p>子产品编码</p>
+                     * @param _subProductCode <p>子产品编码</p>
+                     * 
+                     */
+                    void SetSubProductCode(const std::string& _subProductCode);
+
+                    /**
+                     * 判断参数 SubProductCode 是否已赋值
+                     * @return SubProductCode 是否已赋值
+                     * 
+                     */
+                    bool SubProductCodeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>地域id</p>
+                     * @return RegionId <p>地域id</p>
+                     * 
+                     */
+                    uint64_t GetRegionId() const;
+
+                    /**
+                     * 设置<p>地域id</p>
+                     * @param _regionId <p>地域id</p>
+                     * 
+                     */
+                    void SetRegionId(const uint64_t& _regionId);
+
+                    /**
+                     * 判断参数 RegionId 是否已赋值
+                     * @return RegionId 是否已赋值
+                     * 
+                     */
+                    bool RegionIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+                     * @return ActionType <p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+                     * 
+                     */
+                    std::string GetActionType() const;
+
+                    /**
+                     * 设置<p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+                     * @param _actionType <p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+                     * 
+                     */
+                    void SetActionType(const std::string& _actionType);
+
+                    /**
+                     * 判断参数 ActionType 是否已赋值
+                     * @return ActionType 是否已赋值
+                     * 
+                     */
+                    bool ActionTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 费用起始日期，格式yyyy-MM-dd
+                     * <p>费用起始日期，格式yyyy-MM-dd</p>
                      */
                     std::string m_startDate;
                     bool m_startDateHasBeenSet;
 
                     /**
-                     * 费用结束日期，格式yyyy-MM-dd
+                     * <p>费用结束日期，格式yyyy-MM-dd</p>
                      */
                     std::string m_endDate;
                     bool m_endDateHasBeenSet;
 
                     /**
-                     * 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
+                     * <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 数量，最大值为200
+                     * <p>数量，最大值为200</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+                     * <p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
                      */
                     uint64_t m_periodType;
                     bool m_periodTypeHasBeenSet;
+
+                    /**
+                     * <p>产品编码</p>
+                     */
+                    std::string m_productCode;
+                    bool m_productCodeHasBeenSet;
+
+                    /**
+                     * <p>子产品编码</p>
+                     */
+                    std::string m_subProductCode;
+                    bool m_subProductCodeHasBeenSet;
+
+                    /**
+                     * <p>地域id</p>
+                     */
+                    uint64_t m_regionId;
+                    bool m_regionIdHasBeenSet;
+
+                    /**
+                     * <p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+                     */
+                    std::string m_actionType;
+                    bool m_actionTypeHasBeenSet;
 
                 };
             }

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取统计数据
-                     * @return Histogram 统计数据
+                     * 获取<p>统计数据</p>
+                     * @return Histogram <p>统计数据</p>
                      * 
                      */
                     std::vector<std::string> GetHistogram() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 统计数据
+                     * <p>统计数据</p>
                      */
                     std::vector<std::string> m_histogram;
                     bool m_histogramHasBeenSet;

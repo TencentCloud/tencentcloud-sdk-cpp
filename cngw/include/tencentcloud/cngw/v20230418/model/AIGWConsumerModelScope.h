@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWAllowedModel.h>
 
 
 namespace TencentCloud
@@ -88,6 +89,27 @@ namespace TencentCloud
                      */
                     bool AllowListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>模型和供应商明细</p>
+                     * @return AllowedModels <p>模型和供应商明细</p>
+                     * 
+                     */
+                    std::vector<AIGWAllowedModel> GetAllowedModels() const;
+
+                    /**
+                     * 设置<p>模型和供应商明细</p>
+                     * @param _allowedModels <p>模型和供应商明细</p>
+                     * 
+                     */
+                    void SetAllowedModels(const std::vector<AIGWAllowedModel>& _allowedModels);
+
+                    /**
+                     * 判断参数 AllowedModels 是否已赋值
+                     * @return AllowedModels 是否已赋值
+                     * 
+                     */
+                    bool AllowedModelsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -101,6 +123,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_allowList;
                     bool m_allowListHasBeenSet;
+
+                    /**
+                     * <p>模型和供应商明细</p>
+                     */
+                    std::vector<AIGWAllowedModel> m_allowedModels;
+                    bool m_allowedModelsHasBeenSet;
 
                 };
             }

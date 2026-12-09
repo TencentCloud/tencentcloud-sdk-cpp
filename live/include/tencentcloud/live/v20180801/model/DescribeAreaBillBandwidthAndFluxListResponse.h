@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取明细数据信息。
-                     * @return DataInfoList 明细数据信息。
+                     * 获取<p>明细数据信息。</p>
+                     * @return DataInfoList <p>明细数据信息。</p>
                      * 
                      */
                     std::vector<BillAreaInfo> GetDataInfoList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 明细数据信息。
+                     * <p>明细数据信息。</p>
                      */
                     std::vector<BillAreaInfo> m_dataInfoList;
                     bool m_dataInfoListHasBeenSet;

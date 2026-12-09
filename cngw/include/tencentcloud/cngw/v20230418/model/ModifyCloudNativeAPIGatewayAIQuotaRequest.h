@@ -316,6 +316,48 @@ namespace TencentCloud
                      */
                     bool ExceedPercentageHasBeenSet() const;
 
+                    /**
+                     * 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @return QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    bool GetQuotaCarryOverEnabled() const;
+
+                    /**
+                     * 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @param _quotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled);
+
+                    /**
+                     * 判断参数 QuotaCarryOverEnabled 是否已赋值
+                     * @return QuotaCarryOverEnabled 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @return QuotaCarryOverLimit <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    uint64_t GetQuotaCarryOverLimit() const;
+
+                    /**
+                     * 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @param _quotaCarryOverLimit <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit);
+
+                    /**
+                     * 判断参数 QuotaCarryOverLimit 是否已赋值
+                     * @return QuotaCarryOverLimit 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverLimitHasBeenSet() const;
+
                 private:
 
                     /**
@@ -395,6 +437,18 @@ namespace TencentCloud
                      */
                     uint64_t m_exceedPercentage;
                     bool m_exceedPercentageHasBeenSet;
+
+                    /**
+                     * <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     */
+                    bool m_quotaCarryOverEnabled;
+                    bool m_quotaCarryOverEnabledHasBeenSet;
+
+                    /**
+                     * <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     */
+                    uint64_t m_quotaCarryOverLimit;
+                    bool m_quotaCarryOverLimitHasBeenSet;
 
                 };
             }

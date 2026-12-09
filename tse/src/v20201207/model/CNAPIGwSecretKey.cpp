@@ -52,7 +52,17 @@ CNAPIGwSecretKey::CNAPIGwSecretKey() :
     m_boundConsumerSecretKeysHasBeenSet(false),
     m_credentialGenerateTypeHasBeenSet(false),
     m_creationSourceHasBeenSet(false),
-    m_batchIdHasBeenSet(false)
+    m_batchIdHasBeenSet(false),
+    m_expireTimeHasBeenSet(false),
+    m_expireDateHasBeenSet(false),
+    m_expireTimeZoneHasBeenSet(false),
+    m_reminderDaysHasBeenSet(false),
+    m_expireVersionHasBeenSet(false),
+    m_expirationStatusHasBeenSet(false),
+    m_expirationSyncStatusHasBeenSet(false),
+    m_disableReasonHasBeenSet(false),
+    m_recoveryTimeHasBeenSet(false),
+    m_canRevealSecretValueHasBeenSet(false)
 {
 }
 
@@ -464,6 +474,109 @@ CoreInternalOutcome CNAPIGwSecretKey::Deserialize(const rapidjson::Value &value)
         m_batchIdHasBeenSet = true;
     }
 
+    if (value.HasMember("ExpireTime") && !value["ExpireTime"].IsNull())
+    {
+        if (!value["ExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expireTime = string(value["ExpireTime"].GetString());
+        m_expireTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpireDate") && !value["ExpireDate"].IsNull())
+    {
+        if (!value["ExpireDate"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ExpireDate` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expireDate = string(value["ExpireDate"].GetString());
+        m_expireDateHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpireTimeZone") && !value["ExpireTimeZone"].IsNull())
+    {
+        if (!value["ExpireTimeZone"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ExpireTimeZone` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expireTimeZone = string(value["ExpireTimeZone"].GetString());
+        m_expireTimeZoneHasBeenSet = true;
+    }
+
+    if (value.HasMember("ReminderDays") && !value["ReminderDays"].IsNull())
+    {
+        if (!value["ReminderDays"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ReminderDays` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ReminderDays"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_reminderDays.push_back((*itr).GetInt64());
+        }
+        m_reminderDaysHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpireVersion") && !value["ExpireVersion"].IsNull())
+    {
+        if (!value["ExpireVersion"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ExpireVersion` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_expireVersion = value["ExpireVersion"].GetInt64();
+        m_expireVersionHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpirationStatus") && !value["ExpirationStatus"].IsNull())
+    {
+        if (!value["ExpirationStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ExpirationStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expirationStatus = string(value["ExpirationStatus"].GetString());
+        m_expirationStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpirationSyncStatus") && !value["ExpirationSyncStatus"].IsNull())
+    {
+        if (!value["ExpirationSyncStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.ExpirationSyncStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expirationSyncStatus = string(value["ExpirationSyncStatus"].GetString());
+        m_expirationSyncStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("DisableReason") && !value["DisableReason"].IsNull())
+    {
+        if (!value["DisableReason"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.DisableReason` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_disableReason = string(value["DisableReason"].GetString());
+        m_disableReasonHasBeenSet = true;
+    }
+
+    if (value.HasMember("RecoveryTime") && !value["RecoveryTime"].IsNull())
+    {
+        if (!value["RecoveryTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.RecoveryTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_recoveryTime = string(value["RecoveryTime"].GetString());
+        m_recoveryTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("CanRevealSecretValue") && !value["CanRevealSecretValue"].IsNull())
+    {
+        if (!value["CanRevealSecretValue"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKey.CanRevealSecretValue` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_canRevealSecretValue = value["CanRevealSecretValue"].GetBool();
+        m_canRevealSecretValueHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -748,6 +861,91 @@ void CNAPIGwSecretKey::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "BatchId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_batchId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_expireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_expireDateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpireDate";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expireDate.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_expireTimeZoneHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpireTimeZone";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expireTimeZone.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_reminderDaysHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReminderDays";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_reminderDays.begin(); itr != m_reminderDays.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
+        }
+    }
+
+    if (m_expireVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpireVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_expireVersion, allocator);
+    }
+
+    if (m_expirationStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpirationStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expirationStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_expirationSyncStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpirationSyncStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expirationSyncStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_disableReasonHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DisableReason";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_disableReason.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_recoveryTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RecoveryTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_recoveryTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_canRevealSecretValueHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CanRevealSecretValue";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_canRevealSecretValue, allocator);
     }
 
 }
@@ -1263,5 +1461,165 @@ void CNAPIGwSecretKey::SetBatchId(const string& _batchId)
 bool CNAPIGwSecretKey::BatchIdHasBeenSet() const
 {
     return m_batchIdHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetExpireTime() const
+{
+    return m_expireTime;
+}
+
+void CNAPIGwSecretKey::SetExpireTime(const string& _expireTime)
+{
+    m_expireTime = _expireTime;
+    m_expireTimeHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ExpireTimeHasBeenSet() const
+{
+    return m_expireTimeHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetExpireDate() const
+{
+    return m_expireDate;
+}
+
+void CNAPIGwSecretKey::SetExpireDate(const string& _expireDate)
+{
+    m_expireDate = _expireDate;
+    m_expireDateHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ExpireDateHasBeenSet() const
+{
+    return m_expireDateHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetExpireTimeZone() const
+{
+    return m_expireTimeZone;
+}
+
+void CNAPIGwSecretKey::SetExpireTimeZone(const string& _expireTimeZone)
+{
+    m_expireTimeZone = _expireTimeZone;
+    m_expireTimeZoneHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ExpireTimeZoneHasBeenSet() const
+{
+    return m_expireTimeZoneHasBeenSet;
+}
+
+vector<int64_t> CNAPIGwSecretKey::GetReminderDays() const
+{
+    return m_reminderDays;
+}
+
+void CNAPIGwSecretKey::SetReminderDays(const vector<int64_t>& _reminderDays)
+{
+    m_reminderDays = _reminderDays;
+    m_reminderDaysHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ReminderDaysHasBeenSet() const
+{
+    return m_reminderDaysHasBeenSet;
+}
+
+int64_t CNAPIGwSecretKey::GetExpireVersion() const
+{
+    return m_expireVersion;
+}
+
+void CNAPIGwSecretKey::SetExpireVersion(const int64_t& _expireVersion)
+{
+    m_expireVersion = _expireVersion;
+    m_expireVersionHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ExpireVersionHasBeenSet() const
+{
+    return m_expireVersionHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetExpirationStatus() const
+{
+    return m_expirationStatus;
+}
+
+void CNAPIGwSecretKey::SetExpirationStatus(const string& _expirationStatus)
+{
+    m_expirationStatus = _expirationStatus;
+    m_expirationStatusHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ExpirationStatusHasBeenSet() const
+{
+    return m_expirationStatusHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetExpirationSyncStatus() const
+{
+    return m_expirationSyncStatus;
+}
+
+void CNAPIGwSecretKey::SetExpirationSyncStatus(const string& _expirationSyncStatus)
+{
+    m_expirationSyncStatus = _expirationSyncStatus;
+    m_expirationSyncStatusHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::ExpirationSyncStatusHasBeenSet() const
+{
+    return m_expirationSyncStatusHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetDisableReason() const
+{
+    return m_disableReason;
+}
+
+void CNAPIGwSecretKey::SetDisableReason(const string& _disableReason)
+{
+    m_disableReason = _disableReason;
+    m_disableReasonHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::DisableReasonHasBeenSet() const
+{
+    return m_disableReasonHasBeenSet;
+}
+
+string CNAPIGwSecretKey::GetRecoveryTime() const
+{
+    return m_recoveryTime;
+}
+
+void CNAPIGwSecretKey::SetRecoveryTime(const string& _recoveryTime)
+{
+    m_recoveryTime = _recoveryTime;
+    m_recoveryTimeHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::RecoveryTimeHasBeenSet() const
+{
+    return m_recoveryTimeHasBeenSet;
+}
+
+bool CNAPIGwSecretKey::GetCanRevealSecretValue() const
+{
+    return m_canRevealSecretValue;
+}
+
+void CNAPIGwSecretKey::SetCanRevealSecretValue(const bool& _canRevealSecretValue)
+{
+    m_canRevealSecretValue = _canRevealSecretValue;
+    m_canRevealSecretValueHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKey::CanRevealSecretValueHasBeenSet() const
+{
+    return m_canRevealSecretValueHasBeenSet;
 }
 

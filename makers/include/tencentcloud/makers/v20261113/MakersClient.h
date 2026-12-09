@@ -23,10 +23,14 @@
 #include <tencentcloud/core/Credential.h>
 #include <tencentcloud/core/profile/ClientProfile.h>
 #include <tencentcloud/core/AsyncCallerContext.h>
+#include <tencentcloud/makers/v20261113/model/BindDatabaseRequest.h>
+#include <tencentcloud/makers/v20261113/model/BindDatabaseResponse.h>
 #include <tencentcloud/makers/v20261113/model/BlockProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/BlockProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/CancelDeploymentRequest.h>
 #include <tencentcloud/makers/v20261113/model/CancelDeploymentResponse.h>
+#include <tencentcloud/makers/v20261113/model/CreateDatabaseRequest.h>
+#include <tencentcloud/makers/v20261113/model/CreateDatabaseResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateDeploymentRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateDeploymentResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectRequest.h>
@@ -35,6 +39,8 @@
 #include <tencentcloud/makers/v20261113/model/CreateTenantTokenResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateZoneCustomDomainRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateZoneCustomDomainResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeleteDatabaseRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeleteDatabaseResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectCustomDomainsRequest.h>
@@ -43,28 +49,66 @@
 #include <tencentcloud/makers/v20261113/model/DeleteProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteTokensRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteTokensResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeAgentMetricsByZoneRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeAgentMetricsByZoneResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeBlobStatsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeBlobStatsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionMetricsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionMetricsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionProjectRequestCountRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionProjectRequestCountResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeCosTempTokenRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeCosTempTokenResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseBindingsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseBindingsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseDetailRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseDetailResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseObjectsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseObjectsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseQuotaRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabaseQuotaResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabasesRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeDatabasesResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeDeploymentLogRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeDeploymentLogResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeDeploymentsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeDeploymentsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeEnvironmentsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeEnvironmentsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectEnvsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionAnalysisDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionAnalysisDataResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionRequestCountDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionRequestCountDataResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingL7StatusCategoryDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingL7StatusCategoryDataResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeZoneCustomDomainsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeZoneCustomDomainsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeZoneL7AnalysisDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeZoneL7AnalysisDataResponse.h>
+#include <tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementRequest.h>
+#include <tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvResponse.h>
+#include <tencentcloud/makers/v20261113/model/RevealDatabaseCredentialRequest.h>
+#include <tencentcloud/makers/v20261113/model/RevealDatabaseCredentialResponse.h>
 #include <tencentcloud/makers/v20261113/model/RevertDeploymentRequest.h>
 #include <tencentcloud/makers/v20261113/model/RevertDeploymentResponse.h>
+#include <tencentcloud/makers/v20261113/model/RotateDatabaseCredentialRequest.h>
+#include <tencentcloud/makers/v20261113/model/RotateDatabaseCredentialResponse.h>
+#include <tencentcloud/makers/v20261113/model/UnbindDatabaseRequest.h>
+#include <tencentcloud/makers/v20261113/model/UnbindDatabaseResponse.h>
 
 
 namespace TencentCloud
@@ -79,12 +123,18 @@ namespace TencentCloud
                 MakersClient(const Credential &credential, const std::string &region);
                 MakersClient(const Credential &credential, const std::string &region, const ClientProfile &profile);
 
+                typedef Outcome<Core::Error, Model::BindDatabaseResponse> BindDatabaseOutcome;
+                typedef std::future<BindDatabaseOutcome> BindDatabaseOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::BindDatabaseRequest&, BindDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BindDatabaseAsyncHandler;
                 typedef Outcome<Core::Error, Model::BlockProjectResponse> BlockProjectOutcome;
                 typedef std::future<BlockProjectOutcome> BlockProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::BlockProjectRequest&, BlockProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BlockProjectAsyncHandler;
                 typedef Outcome<Core::Error, Model::CancelDeploymentResponse> CancelDeploymentOutcome;
                 typedef std::future<CancelDeploymentOutcome> CancelDeploymentOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CancelDeploymentRequest&, CancelDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CancelDeploymentAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateDatabaseResponse> CreateDatabaseOutcome;
+                typedef std::future<CreateDatabaseOutcome> CreateDatabaseOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::CreateDatabaseRequest&, CreateDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateDatabaseAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateDeploymentResponse> CreateDeploymentOutcome;
                 typedef std::future<CreateDeploymentOutcome> CreateDeploymentOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateDeploymentRequest&, CreateDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateDeploymentAsyncHandler;
@@ -97,6 +147,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateZoneCustomDomainResponse> CreateZoneCustomDomainOutcome;
                 typedef std::future<CreateZoneCustomDomainOutcome> CreateZoneCustomDomainOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateZoneCustomDomainRequest&, CreateZoneCustomDomainOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateZoneCustomDomainAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteDatabaseResponse> DeleteDatabaseOutcome;
+                typedef std::future<DeleteDatabaseOutcome> DeleteDatabaseOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeleteDatabaseRequest&, DeleteDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteDatabaseAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteProjectResponse> DeleteProjectOutcome;
                 typedef std::future<DeleteProjectOutcome> DeleteProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteProjectRequest&, DeleteProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteProjectAsyncHandler;
@@ -109,9 +162,36 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteTokensResponse> DeleteTokensOutcome;
                 typedef std::future<DeleteTokensOutcome> DeleteTokensOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteTokensRequest&, DeleteTokensOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteTokensAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentMetricsByZoneResponse> DescribeAgentMetricsByZoneOutcome;
+                typedef std::future<DescribeAgentMetricsByZoneOutcome> DescribeAgentMetricsByZoneOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeAgentMetricsByZoneRequest&, DescribeAgentMetricsByZoneOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentMetricsByZoneAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeBlobStatsResponse> DescribeBlobStatsOutcome;
+                typedef std::future<DescribeBlobStatsOutcome> DescribeBlobStatsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeBlobStatsRequest&, DescribeBlobStatsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBlobStatsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudFunctionMetricsResponse> DescribeCloudFunctionMetricsOutcome;
+                typedef std::future<DescribeCloudFunctionMetricsOutcome> DescribeCloudFunctionMetricsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeCloudFunctionMetricsRequest&, DescribeCloudFunctionMetricsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudFunctionMetricsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudFunctionProjectRequestCountResponse> DescribeCloudFunctionProjectRequestCountOutcome;
+                typedef std::future<DescribeCloudFunctionProjectRequestCountOutcome> DescribeCloudFunctionProjectRequestCountOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeCloudFunctionProjectRequestCountRequest&, DescribeCloudFunctionProjectRequestCountOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudFunctionProjectRequestCountAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCosTempTokenResponse> DescribeCosTempTokenOutcome;
                 typedef std::future<DescribeCosTempTokenOutcome> DescribeCosTempTokenOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeCosTempTokenRequest&, DescribeCosTempTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCosTempTokenAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDatabaseBindingsResponse> DescribeDatabaseBindingsOutcome;
+                typedef std::future<DescribeDatabaseBindingsOutcome> DescribeDatabaseBindingsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeDatabaseBindingsRequest&, DescribeDatabaseBindingsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDatabaseBindingsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDatabaseDetailResponse> DescribeDatabaseDetailOutcome;
+                typedef std::future<DescribeDatabaseDetailOutcome> DescribeDatabaseDetailOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeDatabaseDetailRequest&, DescribeDatabaseDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDatabaseDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDatabaseObjectsResponse> DescribeDatabaseObjectsOutcome;
+                typedef std::future<DescribeDatabaseObjectsOutcome> DescribeDatabaseObjectsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeDatabaseObjectsRequest&, DescribeDatabaseObjectsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDatabaseObjectsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDatabaseQuotaResponse> DescribeDatabaseQuotaOutcome;
+                typedef std::future<DescribeDatabaseQuotaOutcome> DescribeDatabaseQuotaOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeDatabaseQuotaRequest&, DescribeDatabaseQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDatabaseQuotaAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDatabasesResponse> DescribeDatabasesOutcome;
+                typedef std::future<DescribeDatabasesOutcome> DescribeDatabasesOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeDatabasesRequest&, DescribeDatabasesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDatabasesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeDeploymentLogResponse> DescribeDeploymentLogOutcome;
                 typedef std::future<DescribeDeploymentLogOutcome> DescribeDeploymentLogOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeDeploymentLogRequest&, DescribeDeploymentLogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDeploymentLogAsyncHandler;
@@ -121,15 +201,36 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeEnvironmentsResponse> DescribeEnvironmentsOutcome;
                 typedef std::future<DescribeEnvironmentsOutcome> DescribeEnvironmentsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeEnvironmentsRequest&, DescribeEnvironmentsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeEnvironmentsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeProjectDatabasesResponse> DescribeProjectDatabasesOutcome;
+                typedef std::future<DescribeProjectDatabasesOutcome> DescribeProjectDatabasesOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeProjectDatabasesRequest&, DescribeProjectDatabasesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectDatabasesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeProjectEnvsResponse> DescribeProjectEnvsOutcome;
                 typedef std::future<DescribeProjectEnvsOutcome> DescribeProjectEnvsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeProjectEnvsRequest&, DescribeProjectEnvsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectEnvsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeProjectsResponse> DescribeProjectsOutcome;
                 typedef std::future<DescribeProjectsOutcome> DescribeProjectsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeProjectsRequest&, DescribeProjectsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTimingFunctionAnalysisDataResponse> DescribeTimingFunctionAnalysisDataOutcome;
+                typedef std::future<DescribeTimingFunctionAnalysisDataOutcome> DescribeTimingFunctionAnalysisDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeTimingFunctionAnalysisDataRequest&, DescribeTimingFunctionAnalysisDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimingFunctionAnalysisDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTimingFunctionRequestCountDataResponse> DescribeTimingFunctionRequestCountDataOutcome;
+                typedef std::future<DescribeTimingFunctionRequestCountDataOutcome> DescribeTimingFunctionRequestCountDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeTimingFunctionRequestCountDataRequest&, DescribeTimingFunctionRequestCountDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimingFunctionRequestCountDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTimingL7StatusCategoryDataResponse> DescribeTimingL7StatusCategoryDataOutcome;
+                typedef std::future<DescribeTimingL7StatusCategoryDataOutcome> DescribeTimingL7StatusCategoryDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeTimingL7StatusCategoryDataRequest&, DescribeTimingL7StatusCategoryDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimingL7StatusCategoryDataAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeZoneCustomDomainsResponse> DescribeZoneCustomDomainsOutcome;
                 typedef std::future<DescribeZoneCustomDomainsOutcome> DescribeZoneCustomDomainsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeZoneCustomDomainsRequest&, DescribeZoneCustomDomainsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeZoneCustomDomainsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeZoneL7AnalysisDataResponse> DescribeZoneL7AnalysisDataOutcome;
+                typedef std::future<DescribeZoneL7AnalysisDataOutcome> DescribeZoneL7AnalysisDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeZoneL7AnalysisDataRequest&, DescribeZoneL7AnalysisDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeZoneL7AnalysisDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::ExecuteDatabaseStatementResponse> ExecuteDatabaseStatementOutcome;
+                typedef std::future<ExecuteDatabaseStatementOutcome> ExecuteDatabaseStatementOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ExecuteDatabaseStatementRequest&, ExecuteDatabaseStatementOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ExecuteDatabaseStatementAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyDatabaseBindingResponse> ModifyDatabaseBindingOutcome;
+                typedef std::future<ModifyDatabaseBindingOutcome> ModifyDatabaseBindingOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyDatabaseBindingRequest&, ModifyDatabaseBindingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDatabaseBindingAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyProjectResponse> ModifyProjectOutcome;
                 typedef std::future<ModifyProjectOutcome> ModifyProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyProjectRequest&, ModifyProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyProjectAsyncHandler;
@@ -139,11 +240,29 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyZoneCustomDomainEnvResponse> ModifyZoneCustomDomainEnvOutcome;
                 typedef std::future<ModifyZoneCustomDomainEnvOutcome> ModifyZoneCustomDomainEnvOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyZoneCustomDomainEnvRequest&, ModifyZoneCustomDomainEnvOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyZoneCustomDomainEnvAsyncHandler;
+                typedef Outcome<Core::Error, Model::RevealDatabaseCredentialResponse> RevealDatabaseCredentialOutcome;
+                typedef std::future<RevealDatabaseCredentialOutcome> RevealDatabaseCredentialOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::RevealDatabaseCredentialRequest&, RevealDatabaseCredentialOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RevealDatabaseCredentialAsyncHandler;
                 typedef Outcome<Core::Error, Model::RevertDeploymentResponse> RevertDeploymentOutcome;
                 typedef std::future<RevertDeploymentOutcome> RevertDeploymentOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::RevertDeploymentRequest&, RevertDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RevertDeploymentAsyncHandler;
+                typedef Outcome<Core::Error, Model::RotateDatabaseCredentialResponse> RotateDatabaseCredentialOutcome;
+                typedef std::future<RotateDatabaseCredentialOutcome> RotateDatabaseCredentialOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::RotateDatabaseCredentialRequest&, RotateDatabaseCredentialOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RotateDatabaseCredentialAsyncHandler;
+                typedef Outcome<Core::Error, Model::UnbindDatabaseResponse> UnbindDatabaseOutcome;
+                typedef std::future<UnbindDatabaseOutcome> UnbindDatabaseOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::UnbindDatabaseRequest&, UnbindDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindDatabaseAsyncHandler;
 
 
+
+                /**
+                 *把 READY 的库绑到同站点项目。下次部署按别名注入 {Alias}_URL、{Alias}_PUBLISHABLE_KEY、{Alias}_SECRET_KEY。别名缺省 MY_PG。
+                 * @param req BindDatabaseRequest
+                 * @return BindDatabaseOutcome
+                 */
+                BindDatabaseOutcome BindDatabase(const Model::BindDatabaseRequest &request);
+                void BindDatabaseAsync(const Model::BindDatabaseRequest& request, const BindDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BindDatabaseOutcomeCallable BindDatabaseCallable(const Model::BindDatabaseRequest& request);
 
                 /**
                  *封禁或解封当前账号指定站点下的项目及域名。Status 支持 Ban或Normal。
@@ -162,6 +281,15 @@ namespace TencentCloud
                 CancelDeploymentOutcome CancelDeployment(const Model::CancelDeploymentRequest &request);
                 void CancelDeploymentAsync(const Model::CancelDeploymentRequest& request, const CancelDeploymentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CancelDeploymentOutcomeCallable CancelDeploymentCallable(const Model::CancelDeploymentRequest& request);
+
+                /**
+                 *创建平台托管 PostgreSQL。同步完成，成功时 Status 为 READY。库地域用 DatabaseRegion，不能用公共参数 Region。可选在就绪后绑定到项目。
+                 * @param req CreateDatabaseRequest
+                 * @return CreateDatabaseOutcome
+                 */
+                CreateDatabaseOutcome CreateDatabase(const Model::CreateDatabaseRequest &request);
+                void CreateDatabaseAsync(const Model::CreateDatabaseRequest& request, const CreateDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateDatabaseOutcomeCallable CreateDatabaseCallable(const Model::CreateDatabaseRequest& request);
 
                 /**
                  *创建部署。上传制品时 ViaMeta 和 Provider 传 Upload，TempBucketPath 传已上传对象的路径。
@@ -200,6 +328,15 @@ namespace TencentCloud
                 CreateZoneCustomDomainOutcomeCallable CreateZoneCustomDomainCallable(const Model::CreateZoneCustomDomainRequest& request);
 
                 /**
+                 *删除平台托管 PostgreSQL。已经是 DELETED 时直接成功。MIGRATING 时拒绝。
+                 * @param req DeleteDatabaseRequest
+                 * @return DeleteDatabaseOutcome
+                 */
+                DeleteDatabaseOutcome DeleteDatabase(const Model::DeleteDatabaseRequest &request);
+                void DeleteDatabaseAsync(const Model::DeleteDatabaseRequest& request, const DeleteDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteDatabaseOutcomeCallable DeleteDatabaseCallable(const Model::DeleteDatabaseRequest& request);
+
+                /**
                  *删除项目。进行中的构建会阻止删除。
                  * @param req DeleteProjectRequest
                  * @return DeleteProjectOutcome
@@ -236,6 +373,42 @@ namespace TencentCloud
                 DeleteTokensOutcomeCallable DeleteTokensCallable(const Model::DeleteTokensRequest& request);
 
                 /**
+                 *查询站点维度 Agent 调用、模型调用、错误率、平均耗时、Token 消耗 KPI 概览、时序图表及按项目分页明细。
+                 * @param req DescribeAgentMetricsByZoneRequest
+                 * @return DescribeAgentMetricsByZoneOutcome
+                 */
+                DescribeAgentMetricsByZoneOutcome DescribeAgentMetricsByZone(const Model::DescribeAgentMetricsByZoneRequest &request);
+                void DescribeAgentMetricsByZoneAsync(const Model::DescribeAgentMetricsByZoneRequest& request, const DescribeAgentMetricsByZoneAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentMetricsByZoneOutcomeCallable DescribeAgentMetricsByZoneCallable(const Model::DescribeAgentMetricsByZoneRequest& request);
+
+                /**
+                 *查询站点或指定项目下 Blob 的读写请求次数、上下行流量时序以及存储容量快照曲线。
+                 * @param req DescribeBlobStatsRequest
+                 * @return DescribeBlobStatsOutcome
+                 */
+                DescribeBlobStatsOutcome DescribeBlobStats(const Model::DescribeBlobStatsRequest &request);
+                void DescribeBlobStatsAsync(const Model::DescribeBlobStatsRequest& request, const DescribeBlobStatsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeBlobStatsOutcomeCallable DescribeBlobStatsCallable(const Model::DescribeBlobStatsRequest& request);
+
+                /**
+                 *查询云函数或 Agent 的调用次数、执行时长、内存占用、资源使用量、状态码分布、错误率与路径 Top 时序数据。
+                 * @param req DescribeCloudFunctionMetricsRequest
+                 * @return DescribeCloudFunctionMetricsOutcome
+                 */
+                DescribeCloudFunctionMetricsOutcome DescribeCloudFunctionMetrics(const Model::DescribeCloudFunctionMetricsRequest &request);
+                void DescribeCloudFunctionMetricsAsync(const Model::DescribeCloudFunctionMetricsRequest& request, const DescribeCloudFunctionMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudFunctionMetricsOutcomeCallable DescribeCloudFunctionMetricsCallable(const Model::DescribeCloudFunctionMetricsRequest& request);
+
+                /**
+                 *查询指定时间范围内站点下各项目的云函数或 Agent 请求总数，按请求数倒序返回最多 1000 个项目。
+                 * @param req DescribeCloudFunctionProjectRequestCountRequest
+                 * @return DescribeCloudFunctionProjectRequestCountOutcome
+                 */
+                DescribeCloudFunctionProjectRequestCountOutcome DescribeCloudFunctionProjectRequestCount(const Model::DescribeCloudFunctionProjectRequestCountRequest &request);
+                void DescribeCloudFunctionProjectRequestCountAsync(const Model::DescribeCloudFunctionProjectRequestCountRequest& request, const DescribeCloudFunctionProjectRequestCountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudFunctionProjectRequestCountOutcomeCallable DescribeCloudFunctionProjectRequestCountCallable(const Model::DescribeCloudFunctionProjectRequestCountRequest& request);
+
+                /**
                  *获取上传制品用的 COS 桶、地域、目标路径和临时密钥。
                  * @param req DescribeCosTempTokenRequest
                  * @return DescribeCosTempTokenOutcome
@@ -243,6 +416,51 @@ namespace TencentCloud
                 DescribeCosTempTokenOutcome DescribeCosTempToken(const Model::DescribeCosTempTokenRequest &request);
                 void DescribeCosTempTokenAsync(const Model::DescribeCosTempTokenRequest& request, const DescribeCosTempTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCosTempTokenOutcomeCallable DescribeCosTempTokenCallable(const Model::DescribeCosTempTokenRequest& request);
+
+                /**
+                 *列出某库已绑定的项目，按绑定时间降序。
+                 * @param req DescribeDatabaseBindingsRequest
+                 * @return DescribeDatabaseBindingsOutcome
+                 */
+                DescribeDatabaseBindingsOutcome DescribeDatabaseBindings(const Model::DescribeDatabaseBindingsRequest &request);
+                void DescribeDatabaseBindingsAsync(const Model::DescribeDatabaseBindingsRequest& request, const DescribeDatabaseBindingsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDatabaseBindingsOutcomeCallable DescribeDatabaseBindingsCallable(const Model::DescribeDatabaseBindingsRequest& request);
+
+                /**
+                 *查询单个平台托管 PostgreSQL。不存在或不属于当前账号时返回 InvalidParameter。
+                 * @param req DescribeDatabaseDetailRequest
+                 * @return DescribeDatabaseDetailOutcome
+                 */
+                DescribeDatabaseDetailOutcome DescribeDatabaseDetail(const Model::DescribeDatabaseDetailRequest &request);
+                void DescribeDatabaseDetailAsync(const Model::DescribeDatabaseDetailRequest& request, const DescribeDatabaseDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDatabaseDetailOutcomeCallable DescribeDatabaseDetailCallable(const Model::DescribeDatabaseDetailRequest& request);
+
+                /**
+                 *列出 public 下的表和视图。库必须 READY。
+                 * @param req DescribeDatabaseObjectsRequest
+                 * @return DescribeDatabaseObjectsOutcome
+                 */
+                DescribeDatabaseObjectsOutcome DescribeDatabaseObjects(const Model::DescribeDatabaseObjectsRequest &request);
+                void DescribeDatabaseObjectsAsync(const Model::DescribeDatabaseObjectsRequest& request, const DescribeDatabaseObjectsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDatabaseObjectsOutcomeCallable DescribeDatabaseObjectsCallable(const Model::DescribeDatabaseObjectsRequest& request);
+
+                /**
+                 *查询账号库数配额。Used 按 AppId 统计未删除的库。Limit 由入参 Plan 决定，缺省 plan-free。
+                 * @param req DescribeDatabaseQuotaRequest
+                 * @return DescribeDatabaseQuotaOutcome
+                 */
+                DescribeDatabaseQuotaOutcome DescribeDatabaseQuota(const Model::DescribeDatabaseQuotaRequest &request);
+                void DescribeDatabaseQuotaAsync(const Model::DescribeDatabaseQuotaRequest& request, const DescribeDatabaseQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDatabaseQuotaOutcomeCallable DescribeDatabaseQuotaCallable(const Model::DescribeDatabaseQuotaRequest& request);
+
+                /**
+                 *列出该 AppId 下未删除的库，按创建时间降序。不传 PageSize 时返回全部。
+                 * @param req DescribeDatabasesRequest
+                 * @return DescribeDatabasesOutcome
+                 */
+                DescribeDatabasesOutcome DescribeDatabases(const Model::DescribeDatabasesRequest &request);
+                void DescribeDatabasesAsync(const Model::DescribeDatabasesRequest& request, const DescribeDatabasesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDatabasesOutcomeCallable DescribeDatabasesCallable(const Model::DescribeDatabasesRequest& request);
 
                 /**
                  *返回构建日志的访问地址。
@@ -272,6 +490,15 @@ namespace TencentCloud
                 DescribeEnvironmentsOutcomeCallable DescribeEnvironmentsCallable(const Model::DescribeEnvironmentsRequest& request);
 
                 /**
+                 *列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
+                 * @param req DescribeProjectDatabasesRequest
+                 * @return DescribeProjectDatabasesOutcome
+                 */
+                DescribeProjectDatabasesOutcome DescribeProjectDatabases(const Model::DescribeProjectDatabasesRequest &request);
+                void DescribeProjectDatabasesAsync(const Model::DescribeProjectDatabasesRequest& request, const DescribeProjectDatabasesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeProjectDatabasesOutcomeCallable DescribeProjectDatabasesCallable(const Model::DescribeProjectDatabasesRequest& request);
+
+                /**
                  *查询项目环境变量。不传 Env 时返回全部作用域。
                  * @param req DescribeProjectEnvsRequest
                  * @return DescribeProjectEnvsOutcome
@@ -290,6 +517,33 @@ namespace TencentCloud
                 DescribeProjectsOutcomeCallable DescribeProjectsCallable(const Model::DescribeProjectsRequest& request);
 
                 /**
+                 *查询站点或项目下边缘函数的执行次数、CPU 耗时、挂钟耗时及分位时序数据。
+                 * @param req DescribeTimingFunctionAnalysisDataRequest
+                 * @return DescribeTimingFunctionAnalysisDataOutcome
+                 */
+                DescribeTimingFunctionAnalysisDataOutcome DescribeTimingFunctionAnalysisData(const Model::DescribeTimingFunctionAnalysisDataRequest &request);
+                void DescribeTimingFunctionAnalysisDataAsync(const Model::DescribeTimingFunctionAnalysisDataRequest& request, const DescribeTimingFunctionAnalysisDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTimingFunctionAnalysisDataOutcomeCallable DescribeTimingFunctionAnalysisDataCallable(const Model::DescribeTimingFunctionAnalysisDataRequest& request);
+
+                /**
+                 *查询站点或项目下边缘函数总请求数、执行成功数与执行异常数三条时序曲线。
+                 * @param req DescribeTimingFunctionRequestCountDataRequest
+                 * @return DescribeTimingFunctionRequestCountDataOutcome
+                 */
+                DescribeTimingFunctionRequestCountDataOutcome DescribeTimingFunctionRequestCountData(const Model::DescribeTimingFunctionRequestCountDataRequest &request);
+                void DescribeTimingFunctionRequestCountDataAsync(const Model::DescribeTimingFunctionRequestCountDataRequest& request, const DescribeTimingFunctionRequestCountDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTimingFunctionRequestCountDataOutcomeCallable DescribeTimingFunctionRequestCountDataCallable(const Model::DescribeTimingFunctionRequestCountDataRequest& request);
+
+                /**
+                 *查询站点或指定项目下 1XX、2XX、3XX、4XX、5XX 五类 L7 状态码请求数时序曲线。
+                 * @param req DescribeTimingL7StatusCategoryDataRequest
+                 * @return DescribeTimingL7StatusCategoryDataOutcome
+                 */
+                DescribeTimingL7StatusCategoryDataOutcome DescribeTimingL7StatusCategoryData(const Model::DescribeTimingL7StatusCategoryDataRequest &request);
+                void DescribeTimingL7StatusCategoryDataAsync(const Model::DescribeTimingL7StatusCategoryDataRequest& request, const DescribeTimingL7StatusCategoryDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTimingL7StatusCategoryDataOutcomeCallable DescribeTimingL7StatusCategoryDataCallable(const Model::DescribeTimingL7StatusCategoryDataRequest& request);
+
+                /**
                  *查询项目在站点下的自定义域名和预设域名。
                  * @param req DescribeZoneCustomDomainsRequest
                  * @return DescribeZoneCustomDomainsOutcome
@@ -297,6 +551,33 @@ namespace TencentCloud
                 DescribeZoneCustomDomainsOutcome DescribeZoneCustomDomains(const Model::DescribeZoneCustomDomainsRequest &request);
                 void DescribeZoneCustomDomainsAsync(const Model::DescribeZoneCustomDomainsRequest& request, const DescribeZoneCustomDomainsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeZoneCustomDomainsOutcomeCallable DescribeZoneCustomDomainsCallable(const Model::DescribeZoneCustomDomainsRequest& request);
+
+                /**
+                 *查询 Makers 站点级 L7 访问时序数据（流量、请求数、带宽），后台自动合并泛域名与非泛域名用量。
+                 * @param req DescribeZoneL7AnalysisDataRequest
+                 * @return DescribeZoneL7AnalysisDataOutcome
+                 */
+                DescribeZoneL7AnalysisDataOutcome DescribeZoneL7AnalysisData(const Model::DescribeZoneL7AnalysisDataRequest &request);
+                void DescribeZoneL7AnalysisDataAsync(const Model::DescribeZoneL7AnalysisDataRequest& request, const DescribeZoneL7AnalysisDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeZoneL7AnalysisDataOutcomeCallable DescribeZoneL7AnalysisDataCallable(const Model::DescribeZoneL7AnalysisDataRequest& request);
+
+                /**
+                 *通过客户本身的 admin 账号来执行 PostgreSQL 数据库的管理操作。
+                 * @param req ExecuteDatabaseStatementRequest
+                 * @return ExecuteDatabaseStatementOutcome
+                 */
+                ExecuteDatabaseStatementOutcome ExecuteDatabaseStatement(const Model::ExecuteDatabaseStatementRequest &request);
+                void ExecuteDatabaseStatementAsync(const Model::ExecuteDatabaseStatementRequest& request, const ExecuteDatabaseStatementAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ExecuteDatabaseStatementOutcomeCallable ExecuteDatabaseStatementCallable(const Model::ExecuteDatabaseStatementRequest& request);
+
+                /**
+                 *修改已有绑定的别名。别名不变时直接成功。没有这条绑定返回 ResourceNotFound。
+                 * @param req ModifyDatabaseBindingRequest
+                 * @return ModifyDatabaseBindingOutcome
+                 */
+                ModifyDatabaseBindingOutcome ModifyDatabaseBinding(const Model::ModifyDatabaseBindingRequest &request);
+                void ModifyDatabaseBindingAsync(const Model::ModifyDatabaseBindingRequest& request, const ModifyDatabaseBindingAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyDatabaseBindingOutcomeCallable ModifyDatabaseBindingCallable(const Model::ModifyDatabaseBindingRequest& request);
 
                 /**
                  *修改项目名称和构建配置。未传的字段保持原值。
@@ -326,6 +607,15 @@ namespace TencentCloud
                 ModifyZoneCustomDomainEnvOutcomeCallable ModifyZoneCustomDomainEnvCallable(const Model::ModifyZoneCustomDomainEnvRequest& request);
 
                 /**
+                 *下发 Data API 的 pk_、sk_ 和地址。库必须 READY。Scope 只接受 authenticator。不返回数据库密码。
+                 * @param req RevealDatabaseCredentialRequest
+                 * @return RevealDatabaseCredentialOutcome
+                 */
+                RevealDatabaseCredentialOutcome RevealDatabaseCredential(const Model::RevealDatabaseCredentialRequest &request);
+                void RevealDatabaseCredentialAsync(const Model::RevealDatabaseCredentialRequest& request, const RevealDatabaseCredentialAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                RevealDatabaseCredentialOutcomeCallable RevealDatabaseCredentialCallable(const Model::RevealDatabaseCredentialRequest& request);
+
+                /**
                  *把生产环境切到指定的历史部署：预设域名和 Production 自定义域名指向它，并设为当前生产版本。只能切到 Env 为 Production 且 Status 为 Success 的部署，否则返回 ResourceNotFound。
                  * @param req RevertDeploymentRequest
                  * @return RevertDeploymentOutcome
@@ -333,6 +623,24 @@ namespace TencentCloud
                 RevertDeploymentOutcome RevertDeployment(const Model::RevertDeploymentRequest &request);
                 void RevertDeploymentAsync(const Model::RevertDeploymentRequest& request, const RevertDeploymentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 RevertDeploymentOutcomeCallable RevertDeploymentCallable(const Model::RevertDeploymentRequest& request);
+
+                /**
+                 *更新密钥信息 PUBLISHABLE_KEY ，SECRET_KEY，更新后旧密钥立即失效。项目需要重新部署才能更新到新的密钥，过程中访问会中断。
+                 * @param req RotateDatabaseCredentialRequest
+                 * @return RotateDatabaseCredentialOutcome
+                 */
+                RotateDatabaseCredentialOutcome RotateDatabaseCredential(const Model::RotateDatabaseCredentialRequest &request);
+                void RotateDatabaseCredentialAsync(const Model::RotateDatabaseCredentialRequest& request, const RotateDatabaseCredentialAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                RotateDatabaseCredentialOutcomeCallable RotateDatabaseCredentialCallable(const Model::RotateDatabaseCredentialRequest& request);
+
+                /**
+                 *删除一条数据库和项目的绑定。不删库、不删项目。没有这条绑定返回 ResourceNotFound。
+                 * @param req UnbindDatabaseRequest
+                 * @return UnbindDatabaseOutcome
+                 */
+                UnbindDatabaseOutcome UnbindDatabase(const Model::UnbindDatabaseRequest &request);
+                void UnbindDatabaseAsync(const Model::UnbindDatabaseRequest& request, const UnbindDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UnbindDatabaseOutcomeCallable UnbindDatabaseCallable(const Model::UnbindDatabaseRequest& request);
 
             };
         }

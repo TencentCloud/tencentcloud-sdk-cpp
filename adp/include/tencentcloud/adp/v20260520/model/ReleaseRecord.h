@@ -298,6 +298,27 @@ namespace TencentCloud
                      */
                     bool UpdaterHasBeenSet() const;
 
+                    /**
+                     * 获取对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+                     * @return CompareMode 对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+                     * 
+                     */
+                    int64_t GetCompareMode() const;
+
+                    /**
+                     * 设置对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+                     * @param _compareMode 对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+                     * 
+                     */
+                    void SetCompareMode(const int64_t& _compareMode);
+
+                    /**
+                     * 判断参数 CompareMode 是否已赋值
+                     * @return CompareMode 是否已赋值
+                     * 
+                     */
+                    bool CompareModeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -371,6 +392,12 @@ namespace TencentCloud
                      */
                     std::string m_updater;
                     bool m_updaterHasBeenSet;
+
+                    /**
+                     * 对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+                     */
+                    int64_t m_compareMode;
+                    bool m_compareModeHasBeenSet;
 
                 };
             }

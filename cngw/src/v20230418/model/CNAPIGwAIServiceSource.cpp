@@ -28,7 +28,8 @@ CNAPIGwAIServiceSource::CNAPIGwAIServiceSource() :
     m_sourceInfoHasBeenSet(false),
     m_descriptionHasBeenSet(false),
     m_createTimeHasBeenSet(false),
-    m_updateTimeHasBeenSet(false)
+    m_updateTimeHasBeenSet(false),
+    m_probeVersionHasBeenSet(false)
 {
 }
 
@@ -124,6 +125,16 @@ CoreInternalOutcome CNAPIGwAIServiceSource::Deserialize(const rapidjson::Value &
         m_updateTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("ProbeVersion") && !value["ProbeVersion"].IsNull())
+    {
+        if (!value["ProbeVersion"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwAIServiceSource.ProbeVersion` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_probeVersion = string(value["ProbeVersion"].GetString());
+        m_probeVersionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -194,6 +205,14 @@ void CNAPIGwAIServiceSource::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         string key = "UpdateTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_updateTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_probeVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProbeVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_probeVersion.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -325,5 +344,21 @@ void CNAPIGwAIServiceSource::SetUpdateTime(const string& _updateTime)
 bool CNAPIGwAIServiceSource::UpdateTimeHasBeenSet() const
 {
     return m_updateTimeHasBeenSet;
+}
+
+string CNAPIGwAIServiceSource::GetProbeVersion() const
+{
+    return m_probeVersion;
+}
+
+void CNAPIGwAIServiceSource::SetProbeVersion(const string& _probeVersion)
+{
+    m_probeVersion = _probeVersion;
+    m_probeVersionHasBeenSet = true;
+}
+
+bool CNAPIGwAIServiceSource::ProbeVersionHasBeenSet() const
+{
+    return m_probeVersionHasBeenSet;
 }
 

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取函数名
-                     * @return FunctionName 函数名
+                     * 获取<p>函数名</p>
+                     * @return FunctionName <p>函数名</p>
                      * 
                      */
                     std::string GetFunctionName() const;
 
                     /**
-                     * 设置函数名
-                     * @param _functionName 函数名
+                     * 设置<p>函数名</p>
+                     * @param _functionName <p>函数名</p>
                      * 
                      */
                     void SetFunctionName(const std::string& _functionName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FunctionNameHasBeenSet() const;
 
                     /**
-                     * 获取函数所在命名空间
-                     * @return Namespace 函数所在命名空间
+                     * 获取<p>函数所在命名空间</p>
+                     * @return Namespace <p>函数所在命名空间</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置函数所在命名空间
-                     * @param _namespace 函数所在命名空间
+                     * 设置<p>函数所在命名空间</p>
+                     * @param _namespace <p>函数所在命名空间</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取数据偏移量，默认值为 0
-                     * @return Offset 数据偏移量，默认值为 0
+                     * 获取<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+                     * @return Offset <p>数据偏移量，取值为非负整数，默认值为 0。</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置数据偏移量，默认值为 0
-                     * @param _offset 数据偏移量，默认值为 0
+                     * 设置<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+                     * @param _offset <p>数据偏移量，取值为非负整数，默认值为 0。</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取返回数据长度，默认值为 20
-                     * @return Limit 返回数据长度，默认值为 20
+                     * 获取<p>返回的版本数量，取值为非负整数。省略时按服务端默认条数分页，如需固定条数，请显式填写。传入 0 时返回全部可见版本，包含 $LATEST，并忽略 Offset。传入正数且 Offset 为 0 时，$LATEST 计入返回条数。</p>
+                     * @return Limit <p>返回的版本数量，取值为非负整数。省略时按服务端默认条数分页，如需固定条数，请显式填写。传入 0 时返回全部可见版本，包含 $LATEST，并忽略 Offset。传入正数且 Offset 为 0 时，$LATEST 计入返回条数。</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置返回数据长度，默认值为 20
-                     * @param _limit 返回数据长度，默认值为 20
+                     * 设置<p>返回的版本数量，取值为非负整数。省略时按服务端默认条数分页，如需固定条数，请显式填写。传入 0 时返回全部可见版本，包含 $LATEST，并忽略 Offset。传入正数且 Offset 为 0 时，$LATEST 计入返回条数。</p>
+                     * @param _limit <p>返回的版本数量，取值为非负整数。省略时按服务端默认条数分页，如需固定条数，请显式填写。传入 0 时返回全部可见版本，包含 $LATEST，并忽略 Offset。传入正数且 Offset 为 0 时，$LATEST 计入返回条数。</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取以升序还是降序的方式返回结果，可选值 ASC 和 DESC
-                     * @return Order 以升序还是降序的方式返回结果，可选值 ASC 和 DESC
+                     * 获取<p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC</p>
+                     * @return Order <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置以升序还是降序的方式返回结果，可选值 ASC 和 DESC
-                     * @param _order 以升序还是降序的方式返回结果，可选值 ASC 和 DESC
+                     * 设置<p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC</p>
+                     * @param _order <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime
-                     * @return OrderBy 根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime
+                     * 获取<p>根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime</p>
+                     * @return OrderBy <p>根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime</p>
                      * 
                      */
                     std::string GetOrderBy() const;
 
                     /**
-                     * 设置根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime
-                     * @param _orderBy 根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime
+                     * 设置<p>根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime</p>
+                     * @param _orderBy <p>根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime</p>
                      * 
                      */
                     void SetOrderBy(const std::string& _orderBy);
@@ -171,37 +171,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 函数名
+                     * <p>函数名</p>
                      */
                     std::string m_functionName;
                     bool m_functionNameHasBeenSet;
 
                     /**
-                     * 函数所在命名空间
+                     * <p>函数所在命名空间</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 数据偏移量，默认值为 0
+                     * <p>数据偏移量，取值为非负整数，默认值为 0。</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 返回数据长度，默认值为 20
+                     * <p>返回的版本数量，取值为非负整数。省略时按服务端默认条数分页，如需固定条数，请显式填写。传入 0 时返回全部可见版本，包含 $LATEST，并忽略 Offset。传入正数且 Offset 为 0 时，$LATEST 计入返回条数。</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 以升序还是降序的方式返回结果，可选值 ASC 和 DESC
+                     * <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * 根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime
+                     * <p>根据哪个字段进行返回结果排序,支持以下字段：AddTime, ModTime</p>
                      */
                     std::string m_orderBy;
                     bool m_orderByHasBeenSet;

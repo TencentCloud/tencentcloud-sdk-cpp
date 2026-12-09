@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/oceanus/v20190422/model/Tag.h>
 #include <tencentcloud/oceanus/v20190422/model/JobEventInfo.h>
+#include <tencentcloud/oceanus/v20190422/model/RecentInstance.h>
 
 
 namespace TencentCloud
@@ -1354,6 +1355,228 @@ namespace TencentCloud
                      */
                     bool IsAlarmHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SessionName <p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetSessionName() const;
+
+                    /**
+                     * 设置<p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _sessionName <p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSessionName(const std::string& _sessionName);
+
+                    /**
+                     * 判断参数 SessionName 是否已赋值
+                     * @return SessionName 是否已赋值
+                     * 
+                     */
+                    bool SessionNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SessionClusterSerialId <p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetSessionClusterSerialId() const;
+
+                    /**
+                     * 设置<p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _sessionClusterSerialId <p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSessionClusterSerialId(const std::string& _sessionClusterSerialId);
+
+                    /**
+                     * 判断参数 SessionClusterSerialId 是否已赋值
+                     * @return SessionClusterSerialId 是否已赋值
+                     * 
+                     */
+                    bool SessionClusterSerialIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * @return RunningMode <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * 
+                     */
+                    int64_t GetRunningMode() const;
+
+                    /**
+                     * 设置<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * @param _runningMode <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * 
+                     */
+                    void SetRunningMode(const int64_t& _runningMode);
+
+                    /**
+                     * 判断参数 RunningMode 是否已赋值
+                     * @return RunningMode 是否已赋值
+                     * 
+                     */
+                    bool RunningModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最近运行状态数组</p>
+                     * @return RecentStatuses <p>最近运行状态数组</p>
+                     * 
+                     */
+                    std::vector<int64_t> GetRecentStatuses() const;
+
+                    /**
+                     * 设置<p>最近运行状态数组</p>
+                     * @param _recentStatuses <p>最近运行状态数组</p>
+                     * 
+                     */
+                    void SetRecentStatuses(const std::vector<int64_t>& _recentStatuses);
+
+                    /**
+                     * 判断参数 RecentStatuses 是否已赋值
+                     * @return RecentStatuses 是否已赋值
+                     * 
+                     */
+                    bool RecentStatusesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>作业实例数</p>
+                     * @return JobInstanceCount <p>作业实例数</p>
+                     * 
+                     */
+                    int64_t GetJobInstanceCount() const;
+
+                    /**
+                     * 设置<p>作业实例数</p>
+                     * @param _jobInstanceCount <p>作业实例数</p>
+                     * 
+                     */
+                    void SetJobInstanceCount(const int64_t& _jobInstanceCount);
+
+                    /**
+                     * 判断参数 JobInstanceCount 是否已赋值
+                     * @return JobInstanceCount 是否已赋值
+                     * 
+                     */
+                    bool JobInstanceCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>增量作业调度间隔(秒)</p>
+                     * @return ScheduleInterval <p>增量作业调度间隔(秒)</p>
+                     * 
+                     */
+                    int64_t GetScheduleInterval() const;
+
+                    /**
+                     * 设置<p>增量作业调度间隔(秒)</p>
+                     * @param _scheduleInterval <p>增量作业调度间隔(秒)</p>
+                     * 
+                     */
+                    void SetScheduleInterval(const int64_t& _scheduleInterval);
+
+                    /**
+                     * 判断参数 ScheduleInterval 是否已赋值
+                     * @return ScheduleInterval 是否已赋值
+                     * 
+                     */
+                    bool ScheduleIntervalHasBeenSet() const;
+
+                    /**
+                     * 获取<p>增量作业下次触发时间</p>
+                     * @return NextRunTime <p>增量作业下次触发时间</p>
+                     * 
+                     */
+                    std::string GetNextRunTime() const;
+
+                    /**
+                     * 设置<p>增量作业下次触发时间</p>
+                     * @param _nextRunTime <p>增量作业下次触发时间</p>
+                     * 
+                     */
+                    void SetNextRunTime(const std::string& _nextRunTime);
+
+                    /**
+                     * 判断参数 NextRunTime 是否已赋值
+                     * @return NextRunTime 是否已赋值
+                     * 
+                     */
+                    bool NextRunTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>开启调度</p>
+                     * @return ScheduleEnabled <p>开启调度</p>
+                     * 
+                     */
+                    int64_t GetScheduleEnabled() const;
+
+                    /**
+                     * 设置<p>开启调度</p>
+                     * @param _scheduleEnabled <p>开启调度</p>
+                     * 
+                     */
+                    void SetScheduleEnabled(const int64_t& _scheduleEnabled);
+
+                    /**
+                     * 判断参数 ScheduleEnabled 是否已赋值
+                     * @return ScheduleEnabled 是否已赋值
+                     * 
+                     */
+                    bool ScheduleEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最近运行实例</p>
+                     * @return RecentInstances <p>最近运行实例</p>
+                     * 
+                     */
+                    std::vector<RecentInstance> GetRecentInstances() const;
+
+                    /**
+                     * 设置<p>最近运行实例</p>
+                     * @param _recentInstances <p>最近运行实例</p>
+                     * 
+                     */
+                    void SetRecentInstances(const std::vector<RecentInstance>& _recentInstances);
+
+                    /**
+                     * 判断参数 RecentInstances 是否已赋值
+                     * @return RecentInstances 是否已赋值
+                     * 
+                     */
+                    bool RecentInstancesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SessionClusterStatus <p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    int64_t GetSessionClusterStatus() const;
+
+                    /**
+                     * 设置<p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _sessionClusterStatus <p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSessionClusterStatus(const int64_t& _sessionClusterStatus);
+
+                    /**
+                     * 判断参数 SessionClusterStatus 是否已赋值
+                     * @return SessionClusterStatus 是否已赋值
+                     * 
+                     */
+                    bool SessionClusterStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1722,6 +1945,69 @@ namespace TencentCloud
                      */
                     bool m_isAlarm;
                     bool m_isAlarmHasBeenSet;
+
+                    /**
+                     * <p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_sessionName;
+                    bool m_sessionNameHasBeenSet;
+
+                    /**
+                     * <p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_sessionClusterSerialId;
+                    bool m_sessionClusterSerialIdHasBeenSet;
+
+                    /**
+                     * <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     */
+                    int64_t m_runningMode;
+                    bool m_runningModeHasBeenSet;
+
+                    /**
+                     * <p>最近运行状态数组</p>
+                     */
+                    std::vector<int64_t> m_recentStatuses;
+                    bool m_recentStatusesHasBeenSet;
+
+                    /**
+                     * <p>作业实例数</p>
+                     */
+                    int64_t m_jobInstanceCount;
+                    bool m_jobInstanceCountHasBeenSet;
+
+                    /**
+                     * <p>增量作业调度间隔(秒)</p>
+                     */
+                    int64_t m_scheduleInterval;
+                    bool m_scheduleIntervalHasBeenSet;
+
+                    /**
+                     * <p>增量作业下次触发时间</p>
+                     */
+                    std::string m_nextRunTime;
+                    bool m_nextRunTimeHasBeenSet;
+
+                    /**
+                     * <p>开启调度</p>
+                     */
+                    int64_t m_scheduleEnabled;
+                    bool m_scheduleEnabledHasBeenSet;
+
+                    /**
+                     * <p>最近运行实例</p>
+                     */
+                    std::vector<RecentInstance> m_recentInstances;
+                    bool m_recentInstancesHasBeenSet;
+
+                    /**
+                     * <p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    int64_t m_sessionClusterStatus;
+                    bool m_sessionClusterStatusHasBeenSet;
 
                 };
             }

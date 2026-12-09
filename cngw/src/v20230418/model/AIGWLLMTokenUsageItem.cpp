@@ -33,7 +33,8 @@ AIGWLLMTokenUsageItem::AIGWLLMTokenUsageItem() :
     m_requestCountHasBeenSet(false),
     m_costHasBeenSet(false),
     m_currencyHasBeenSet(false),
-    m_dimensionListHasBeenSet(false)
+    m_dimensionListHasBeenSet(false),
+    m_userIdHasBeenSet(false)
 {
 }
 
@@ -192,6 +193,16 @@ CoreInternalOutcome AIGWLLMTokenUsageItem::Deserialize(const rapidjson::Value &v
         m_dimensionListHasBeenSet = true;
     }
 
+    if (value.HasMember("UserId") && !value["UserId"].IsNull())
+    {
+        if (!value["UserId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWLLMTokenUsageItem.UserId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_userId = string(value["UserId"].GetString());
+        m_userIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -315,6 +326,14 @@ void AIGWLLMTokenUsageItem::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_userIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_userId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -526,5 +545,21 @@ void AIGWLLMTokenUsageItem::SetDimensionList(const vector<AIGWLLMResourceDimensi
 bool AIGWLLMTokenUsageItem::DimensionListHasBeenSet() const
 {
     return m_dimensionListHasBeenSet;
+}
+
+string AIGWLLMTokenUsageItem::GetUserId() const
+{
+    return m_userId;
+}
+
+void AIGWLLMTokenUsageItem::SetUserId(const string& _userId)
+{
+    m_userId = _userId;
+    m_userIdHasBeenSet = true;
+}
+
+bool AIGWLLMTokenUsageItem::UserIdHasBeenSet() const
+{
+    return m_userIdHasBeenSet;
 }
 

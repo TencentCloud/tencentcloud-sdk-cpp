@@ -25,7 +25,9 @@ using namespace std;
 ModifyWorkSpaceRequest::ModifyWorkSpaceRequest() :
     m_workSpaceIdHasBeenSet(false),
     m_workSpaceNameHasBeenSet(false),
-    m_descriptionHasBeenSet(false)
+    m_descriptionHasBeenSet(false),
+    m_replaceTagsHasBeenSet(false),
+    m_deleteTagsHasBeenSet(false)
 {
 }
 
@@ -58,6 +60,36 @@ string ModifyWorkSpaceRequest::ToJsonString() const
         string key = "Description";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_replaceTagsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReplaceTags";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_replaceTags.begin(); itr != m_replaceTags.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_deleteTagsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeleteTags";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_deleteTags.begin(); itr != m_deleteTags.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
     }
 
 
@@ -114,6 +146,38 @@ void ModifyWorkSpaceRequest::SetDescription(const string& _description)
 bool ModifyWorkSpaceRequest::DescriptionHasBeenSet() const
 {
     return m_descriptionHasBeenSet;
+}
+
+vector<Tag> ModifyWorkSpaceRequest::GetReplaceTags() const
+{
+    return m_replaceTags;
+}
+
+void ModifyWorkSpaceRequest::SetReplaceTags(const vector<Tag>& _replaceTags)
+{
+    m_replaceTags = _replaceTags;
+    m_replaceTagsHasBeenSet = true;
+}
+
+bool ModifyWorkSpaceRequest::ReplaceTagsHasBeenSet() const
+{
+    return m_replaceTagsHasBeenSet;
+}
+
+vector<DeletedTag> ModifyWorkSpaceRequest::GetDeleteTags() const
+{
+    return m_deleteTags;
+}
+
+void ModifyWorkSpaceRequest::SetDeleteTags(const vector<DeletedTag>& _deleteTags)
+{
+    m_deleteTags = _deleteTags;
+    m_deleteTagsHasBeenSet = true;
+}
+
+bool ModifyWorkSpaceRequest::DeleteTagsHasBeenSet() const
+{
+    return m_deleteTagsHasBeenSet;
 }
 
 

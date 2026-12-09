@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取域名数组
-                     * @return DomainList 域名数组
+                     * 获取<p>域名数组</p>
+                     * @return DomainList <p>域名数组</p>
                      * 
                      */
                     std::vector<std::string> GetDomainList() const;
 
                     /**
-                     * 设置域名数组
-                     * @param _domainList 域名数组
+                     * 设置<p>域名数组</p>
+                     * @param _domainList <p>域名数组</p>
                      * 
                      */
                     void SetDomainList(const std::vector<std::string>& _domainList);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 域名数组
+                     * <p>域名数组</p>
                      */
                     std::vector<std::string> m_domainList;
                     bool m_domainListHasBeenSet;

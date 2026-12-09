@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/oceanus/v20190422/model/JobRunningOrder.h>
 
 
 namespace TencentCloud
@@ -43,7 +44,27 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>作业启动的实例</p>
+                     * @return JobRunningOrders <p>作业启动的实例</p>
+                     * 
+                     */
+                    std::vector<JobRunningOrder> GetJobRunningOrders() const;
+
+                    /**
+                     * 判断参数 JobRunningOrders 是否已赋值
+                     * @return JobRunningOrders 是否已赋值
+                     * 
+                     */
+                    bool JobRunningOrdersHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>作业启动的实例</p>
+                     */
+                    std::vector<JobRunningOrder> m_jobRunningOrders;
+                    bool m_jobRunningOrdersHasBeenSet;
 
                 };
             }

@@ -173,6 +173,48 @@ namespace TencentCloud
                      */
                     bool IsStaticEventHasBeenSet() const;
 
+                    /**
+                     * 获取<p>事件自定义参数</p>
+                     * @return Data <p>事件自定义参数</p>
+                     * 
+                     */
+                    std::string GetData() const;
+
+                    /**
+                     * 设置<p>事件自定义参数</p>
+                     * @param _data <p>事件自定义参数</p>
+                     * 
+                     */
+                    void SetData(const std::string& _data);
+
+                    /**
+                     * 判断参数 Data 是否已赋值
+                     * @return Data 是否已赋值
+                     * 
+                     */
+                    bool DataHasBeenSet() const;
+
+                    /**
+                     * 获取<p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+                     * @return UploadStatus <p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+                     * 
+                     */
+                    std::string GetUploadStatus() const;
+
+                    /**
+                     * 设置<p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+                     * @param _uploadStatus <p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+                     * 
+                     */
+                    void SetUploadStatus(const std::string& _uploadStatus);
+
+                    /**
+                     * 判断参数 UploadStatus 是否已赋值
+                     * @return UploadStatus 是否已赋值
+                     * 
+                     */
+                    bool UploadStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -210,6 +252,18 @@ namespace TencentCloud
                      */
                     bool m_isStaticEvent;
                     bool m_isStaticEventHasBeenSet;
+
+                    /**
+                     * <p>事件自定义参数</p>
+                     */
+                    std::string m_data;
+                    bool m_dataHasBeenSet;
+
+                    /**
+                     * <p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+                     */
+                    std::string m_uploadStatus;
+                    bool m_uploadStatusHasBeenSet;
 
                 };
             }

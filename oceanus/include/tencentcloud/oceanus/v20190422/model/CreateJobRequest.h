@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
-                     * @return Name 作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
+                     * 获取<p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
+                     * @return Name <p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
-                     * @param _name 作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
+                     * 设置<p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
+                     * @param _name <p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
-                     * @return JobType 作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
+                     * 获取<p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
+                     * @return JobType <p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
                      * 
                      */
                     int64_t GetJobType() const;
 
                     /**
-                     * 设置作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
-                     * @param _jobType 作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
+                     * 设置<p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
+                     * @param _jobType <p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
                      * 
                      */
                     void SetJobType(const int64_t& _jobType);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool JobTypeHasBeenSet() const;
 
                     /**
-                     * 获取集群的类型，1 表示共享集群，2 表示独享集群
-                     * @return ClusterType 集群的类型，1 表示共享集群，2 表示独享集群
+                     * 获取<p>集群的类型，1 表示共享集群，2 表示独享集群</p>
+                     * @return ClusterType <p>集群的类型，1 表示共享集群，2 表示独享集群</p>
                      * 
                      */
                     int64_t GetClusterType() const;
 
                     /**
-                     * 设置集群的类型，1 表示共享集群，2 表示独享集群
-                     * @param _clusterType 集群的类型，1 表示共享集群，2 表示独享集群
+                     * 设置<p>集群的类型，1 表示共享集群，2 表示独享集群</p>
+                     * @param _clusterType <p>集群的类型，1 表示共享集群，2 表示独享集群</p>
                      * 
                      */
                     void SetClusterType(const int64_t& _clusterType);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ClusterTypeHasBeenSet() const;
 
                     /**
-                     * 获取当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
-                     * @return ClusterId 当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
+                     * 获取<p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
+                     * @return ClusterId <p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
-                     * @param _clusterId 当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
+                     * 设置<p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
+                     * @param _clusterId <p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
-                     * @return CuMem 设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
+                     * 获取<p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
+                     * @return CuMem <p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
                      * 
                      */
                     uint64_t GetCuMem() const;
 
                     /**
-                     * 设置设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
-                     * @param _cuMem 设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
+                     * 设置<p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
+                     * @param _cuMem <p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
                      * 
                      */
                     void SetCuMem(const uint64_t& _cuMem);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool CuMemHasBeenSet() const;
 
                     /**
-                     * 获取作业的备注信息，可以随意设置
-                     * @return Remark 作业的备注信息，可以随意设置
+                     * 获取<p>作业的备注信息，可以随意设置</p>
+                     * @return Remark <p>作业的备注信息，可以随意设置</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置作业的备注信息，可以随意设置
-                     * @param _remark 作业的备注信息，可以随意设置
+                     * 设置<p>作业的备注信息，可以随意设置</p>
+                     * @param _remark <p>作业的备注信息，可以随意设置</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取作业名所属文件夹ID，根目录为"root"
-                     * @return FolderId 作业名所属文件夹ID，根目录为"root"
+                     * 获取<p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
+                     * @return FolderId <p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
                      * 
                      */
                     std::string GetFolderId() const;
 
                     /**
-                     * 设置作业名所属文件夹ID，根目录为"root"
-                     * @param _folderId 作业名所属文件夹ID，根目录为"root"
+                     * 设置<p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
+                     * @param _folderId <p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
                      * 
                      */
                     void SetFolderId(const std::string& _folderId);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool FolderIdHasBeenSet() const;
 
                     /**
-                     * 获取作业运行的Flink版本
-                     * @return FlinkVersion 作业运行的Flink版本
+                     * 获取<p>作业运行的Flink版本</p>
+                     * @return FlinkVersion <p>作业运行的Flink版本</p>
                      * 
                      */
                     std::string GetFlinkVersion() const;
 
                     /**
-                     * 设置作业运行的Flink版本
-                     * @param _flinkVersion 作业运行的Flink版本
+                     * 设置<p>作业运行的Flink版本</p>
+                     * @param _flinkVersion <p>作业运行的Flink版本</p>
                      * 
                      */
                     void SetFlinkVersion(const std::string& _flinkVersion);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool FlinkVersionHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool WorkSpaceIdHasBeenSet() const;
 
                     /**
-                     * 获取作业标签
-                     * @return Tags 作业标签
+                     * 获取<p>作业标签</p>
+                     * @return Tags <p>作业标签</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置作业标签
-                     * @param _tags 作业标签
+                     * 设置<p>作业标签</p>
+                     * @param _tags <p>作业标签</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取作业描述
-                     * @return Description 作业描述
+                     * 获取<p>作业描述</p>
+                     * @return Description <p>作业描述</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置作业描述
-                     * @param _description 作业描述
+                     * 设置<p>作业描述</p>
+                     * @param _description <p>作业描述</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -275,15 +275,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取开启默认告警
-                     * @return OpenJobDefaultAlarm 开启默认告警
+                     * 获取<p>开启默认告警</p>
+                     * @return OpenJobDefaultAlarm <p>开启默认告警</p>
                      * 
                      */
                     int64_t GetOpenJobDefaultAlarm() const;
 
                     /**
-                     * 设置开启默认告警
-                     * @param _openJobDefaultAlarm 开启默认告警
+                     * 设置<p>开启默认告警</p>
+                     * @param _openJobDefaultAlarm <p>开启默认告警</p>
                      * 
                      */
                     void SetOpenJobDefaultAlarm(const int64_t& _openJobDefaultAlarm);
@@ -296,15 +296,15 @@ namespace TencentCloud
                     bool OpenJobDefaultAlarmHasBeenSet() const;
 
                     /**
-                     * 获取用户Uid
-                     * @return Uid 用户Uid
+                     * 获取<p>用户Uid</p>
+                     * @return Uid <p>用户Uid</p>
                      * 
                      */
                     int64_t GetUid() const;
 
                     /**
-                     * 设置用户Uid
-                     * @param _uid 用户Uid
+                     * 设置<p>用户Uid</p>
+                     * @param _uid <p>用户Uid</p>
                      * 
                      */
                     void SetUid(const int64_t& _uid);
@@ -317,15 +317,15 @@ namespace TencentCloud
                     bool UidHasBeenSet() const;
 
                     /**
-                     * 获取jdk版本
-                     * @return JdkVersion jdk版本
+                     * 获取<p>jdk版本</p>
+                     * @return JdkVersion <p>jdk版本</p>
                      * 
                      */
                     std::string GetJdkVersion() const;
 
                     /**
-                     * 设置jdk版本
-                     * @param _jdkVersion jdk版本
+                     * 设置<p>jdk版本</p>
+                     * @param _jdkVersion <p>jdk版本</p>
                      * 
                      */
                     void SetJdkVersion(const std::string& _jdkVersion);
@@ -337,91 +337,145 @@ namespace TencentCloud
                      */
                     bool JdkVersionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * @return RunningMode <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * 
+                     */
+                    int64_t GetRunningMode() const;
+
+                    /**
+                     * 设置<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * @param _runningMode <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     * 
+                     */
+                    void SetRunningMode(const int64_t& _runningMode);
+
+                    /**
+                     * 判断参数 RunningMode 是否已赋值
+                     * @return RunningMode 是否已赋值
+                     * 
+                     */
+                    bool RunningModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>增量作业开启调度</p>
+                     * @return ScheduleEnabled <p>增量作业开启调度</p>
+                     * 
+                     */
+                    int64_t GetScheduleEnabled() const;
+
+                    /**
+                     * 设置<p>增量作业开启调度</p>
+                     * @param _scheduleEnabled <p>增量作业开启调度</p>
+                     * 
+                     */
+                    void SetScheduleEnabled(const int64_t& _scheduleEnabled);
+
+                    /**
+                     * 判断参数 ScheduleEnabled 是否已赋值
+                     * @return ScheduleEnabled 是否已赋值
+                     * 
+                     */
+                    bool ScheduleEnabledHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
+                     * <p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
+                     * <p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
                      */
                     int64_t m_jobType;
                     bool m_jobTypeHasBeenSet;
 
                     /**
-                     * 集群的类型，1 表示共享集群，2 表示独享集群
+                     * <p>集群的类型，1 表示共享集群，2 表示独享集群</p>
                      */
                     int64_t m_clusterType;
                     bool m_clusterTypeHasBeenSet;
 
                     /**
-                     * 当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
+                     * <p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
+                     * <p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
                      */
                     uint64_t m_cuMem;
                     bool m_cuMemHasBeenSet;
 
                     /**
-                     * 作业的备注信息，可以随意设置
+                     * <p>作业的备注信息，可以随意设置</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 作业名所属文件夹ID，根目录为"root"
+                     * <p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
                      */
                     std::string m_folderId;
                     bool m_folderIdHasBeenSet;
 
                     /**
-                     * 作业运行的Flink版本
+                     * <p>作业运行的Flink版本</p>
                      */
                     std::string m_flinkVersion;
                     bool m_flinkVersionHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;
 
                     /**
-                     * 作业标签
+                     * <p>作业标签</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * 作业描述
+                     * <p>作业描述</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 开启默认告警
+                     * <p>开启默认告警</p>
                      */
                     int64_t m_openJobDefaultAlarm;
                     bool m_openJobDefaultAlarmHasBeenSet;
 
                     /**
-                     * 用户Uid
+                     * <p>用户Uid</p>
                      */
                     int64_t m_uid;
                     bool m_uidHasBeenSet;
 
                     /**
-                     * jdk版本
+                     * <p>jdk版本</p>
                      */
                     std::string m_jdkVersion;
                     bool m_jdkVersionHasBeenSet;
+
+                    /**
+                     * <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+                     */
+                    int64_t m_runningMode;
+                    bool m_runningModeHasBeenSet;
+
+                    /**
+                     * <p>增量作业开启调度</p>
+                     */
+                    int64_t m_scheduleEnabled;
+                    bool m_scheduleEnabledHasBeenSet;
 
                 };
             }

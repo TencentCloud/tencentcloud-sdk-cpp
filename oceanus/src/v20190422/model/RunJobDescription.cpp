@@ -29,7 +29,8 @@ RunJobDescription::RunJobDescription() :
     m_savepointIdHasBeenSet(false),
     m_useOldSystemConnectorHasBeenSet(false),
     m_customTimestampHasBeenSet(false),
-    m_kafkaScanModeHasBeenSet(false)
+    m_kafkaScanModeHasBeenSet(false),
+    m_runtimeVarsHasBeenSet(false)
 {
 }
 
@@ -128,6 +129,26 @@ CoreInternalOutcome RunJobDescription::Deserialize(const rapidjson::Value &value
         m_kafkaScanModeHasBeenSet = true;
     }
 
+    if (value.HasMember("RuntimeVars") && !value["RuntimeVars"].IsNull())
+    {
+        if (!value["RuntimeVars"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `RunJobDescription.RuntimeVars` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["RuntimeVars"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            RuntimeVar item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_runtimeVars.push_back(item);
+        }
+        m_runtimeVarsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -205,6 +226,21 @@ void RunJobDescription::ToJsonObject(rapidjson::Value &value, rapidjson::Documen
         string key = "KafkaScanMode";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_kafkaScanMode.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_runtimeVarsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RuntimeVars";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_runtimeVars.begin(); itr != m_runtimeVars.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -352,5 +388,21 @@ void RunJobDescription::SetKafkaScanMode(const string& _kafkaScanMode)
 bool RunJobDescription::KafkaScanModeHasBeenSet() const
 {
     return m_kafkaScanModeHasBeenSet;
+}
+
+vector<RuntimeVar> RunJobDescription::GetRuntimeVars() const
+{
+    return m_runtimeVars;
+}
+
+void RunJobDescription::SetRuntimeVars(const vector<RuntimeVar>& _runtimeVars)
+{
+    m_runtimeVars = _runtimeVars;
+    m_runtimeVarsHasBeenSet = true;
+}
+
+bool RunJobDescription::RuntimeVarsHasBeenSet() const
+{
+    return m_runtimeVarsHasBeenSet;
 }
 

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取起始时间
-                     * @return FromTime 起始时间
+                     * 获取<p>起始时间</p>
+                     * @return FromTime <p>起始时间</p>
                      * 
                      */
                     std::string GetFromTime() const;
 
                     /**
-                     * 设置起始时间
-                     * @param _fromTime 起始时间
+                     * 设置<p>起始时间</p>
+                     * @param _fromTime <p>起始时间</p>
                      * 
                      */
                     void SetFromTime(const std::string& _fromTime);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FromTimeHasBeenSet() const;
 
                     /**
-                     * 获取结束时间
-                     * @return ToTime 结束时间
+                     * 获取<p>结束时间</p>
+                     * @return ToTime <p>结束时间</p>
                      * 
                      */
                     std::string GetToTime() const;
 
                     /**
-                     * 设置结束时间
-                     * @param _toTime 结束时间
+                     * 设置<p>结束时间</p>
+                     * @param _toTime <p>结束时间</p>
                      * 
                      */
                     void SetToTime(const std::string& _toTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ToTimeHasBeenSet() const;
 
                     /**
-                     * 获取聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合
-                     * @return QueryField 聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合
+                     * 获取<p>聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合</p>
+                     * @return QueryField <p>聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合</p>
                      * 
                      */
                     std::string GetQueryField() const;
 
                     /**
-                     * 设置聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合
-                     * @param _queryField 聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合
+                     * 设置<p>聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合</p>
+                     * @param _queryField <p>聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合</p>
                      * 
                      */
                     void SetQueryField(const std::string& _queryField);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool QueryFieldHasBeenSet() const;
 
                     /**
-                     * 获取条件，access为访问日志，attack为攻击日志
-                     * @return Source 条件，access为访问日志，attack为攻击日志
+                     * 获取<p>条件，access为访问日志，attack为攻击日志</p>
+                     * @return Source <p>条件，access为访问日志，attack为攻击日志</p>
                      * 
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置条件，access为访问日志，attack为攻击日志
-                     * @param _source 条件，access为访问日志，attack为攻击日志
+                     * 设置<p>条件，access为访问日志，attack为攻击日志</p>
+                     * @param _source <p>条件，access为访问日志，attack为攻击日志</p>
                      * 
                      */
                     void SetSource(const std::string& _source);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取兼容Host，逐步淘汰Host字段
-                     * @return Host 兼容Host，逐步淘汰Host字段
+                     * 获取<p>兼容Host，逐步淘汰Host字段</p>
+                     * @return Host <p>兼容Host，逐步淘汰Host字段</p>
                      * 
                      */
                     std::string GetHost() const;
 
                     /**
-                     * 设置兼容Host，逐步淘汰Host字段
-                     * @param _host 兼容Host，逐步淘汰Host字段
+                     * 设置<p>兼容Host，逐步淘汰Host字段</p>
+                     * @param _host <p>兼容Host，逐步淘汰Host字段</p>
                      * 
                      */
                     void SetHost(const std::string& _host);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool HostHasBeenSet() const;
 
                     /**
-                     * 获取只有两个值有效，sparta-waf，clb-waf，不传则不过滤
-                     * @return Edition 只有两个值有效，sparta-waf，clb-waf，不传则不过滤
+                     * 获取<p>只有两个值有效，sparta-waf，clb-waf，不传则不过滤</p>
+                     * @return Edition <p>只有两个值有效，sparta-waf，clb-waf，不传则不过滤</p>
                      * 
                      */
                     std::string GetEdition() const;
 
                     /**
-                     * 设置只有两个值有效，sparta-waf，clb-waf，不传则不过滤
-                     * @param _edition 只有两个值有效，sparta-waf，clb-waf，不传则不过滤
+                     * 设置<p>只有两个值有效，sparta-waf，clb-waf，不传则不过滤</p>
+                     * @param _edition <p>只有两个值有效，sparta-waf，clb-waf，不传则不过滤</p>
                      * 
                      */
                     void SetEdition(const std::string& _edition);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool EditionHasBeenSet() const;
 
                     /**
-                     * 获取WAF实例ID，不传则不过滤
-                     * @return InstanceID WAF实例ID，不传则不过滤
+                     * 获取<p>WAF实例ID，不传则不过滤</p>
+                     * @return InstanceID <p>WAF实例ID，不传则不过滤</p>
                      * 
                      */
                     std::string GetInstanceID() const;
 
                     /**
-                     * 设置WAF实例ID，不传则不过滤
-                     * @param _instanceID WAF实例ID，不传则不过滤
+                     * 设置<p>WAF实例ID，不传则不过滤</p>
+                     * @param _instanceID <p>WAF实例ID，不传则不过滤</p>
                      * 
                      */
                     void SetInstanceID(const std::string& _instanceID);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool InstanceIDHasBeenSet() const;
 
                     /**
-                     * 获取域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host
-                     * @return Domain 域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host
+                     * 获取<p>域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host</p>
+                     * @return Domain <p>域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host
-                     * @param _domain 域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host
+                     * 设置<p>域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host</p>
+                     * @param _domain <p>域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -213,49 +213,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 起始时间
+                     * <p>起始时间</p>
                      */
                     std::string m_fromTime;
                     bool m_fromTimeHasBeenSet;
 
                     /**
-                     * 结束时间
+                     * <p>结束时间</p>
                      */
                     std::string m_toTime;
                     bool m_toTimeHasBeenSet;
 
                     /**
-                     * 聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合
+                     * <p>聚类字段，ip为ip聚合，art为响应耗时聚合，url为url聚合，local为ip转化的城市聚合,qps为每秒请求数峰值的聚合，up为上行带宽峰值聚合，down为下行带峰值聚合</p>
                      */
                     std::string m_queryField;
                     bool m_queryFieldHasBeenSet;
 
                     /**
-                     * 条件，access为访问日志，attack为攻击日志
+                     * <p>条件，access为访问日志，attack为攻击日志</p>
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * 兼容Host，逐步淘汰Host字段
+                     * <p>兼容Host，逐步淘汰Host字段</p>
                      */
                     std::string m_host;
                     bool m_hostHasBeenSet;
 
                     /**
-                     * 只有两个值有效，sparta-waf，clb-waf，不传则不过滤
+                     * <p>只有两个值有效，sparta-waf，clb-waf，不传则不过滤</p>
                      */
                     std::string m_edition;
                     bool m_editionHasBeenSet;
 
                     /**
-                     * WAF实例ID，不传则不过滤
+                     * <p>WAF实例ID，不传则不过滤</p>
                      */
                     std::string m_instanceID;
                     bool m_instanceIDHasBeenSet;
 
                     /**
-                     * 域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host
+                     * <p>域名过滤，不传则不过滤，用于替代Host字段，逐步淘汰Host</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;

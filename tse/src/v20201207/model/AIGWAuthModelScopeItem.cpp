@@ -24,7 +24,8 @@ AIGWAuthModelScopeItem::AIGWAuthModelScopeItem() :
     m_principalIdHasBeenSet(false),
     m_principalNameHasBeenSet(false),
     m_modelScopeHasBeenSet(false),
-    m_effectiveModelNamesHasBeenSet(false)
+    m_effectiveModelNamesHasBeenSet(false),
+    m_effectiveAllowedModelsHasBeenSet(false)
 {
 }
 
@@ -83,6 +84,26 @@ CoreInternalOutcome AIGWAuthModelScopeItem::Deserialize(const rapidjson::Value &
         m_effectiveModelNamesHasBeenSet = true;
     }
 
+    if (value.HasMember("EffectiveAllowedModels") && !value["EffectiveAllowedModels"].IsNull())
+    {
+        if (!value["EffectiveAllowedModels"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AIGWAuthModelScopeItem.EffectiveAllowedModels` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["EffectiveAllowedModels"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AIGWAllowedModel item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_effectiveAllowedModels.push_back(item);
+        }
+        m_effectiveAllowedModelsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -125,6 +146,21 @@ void AIGWAuthModelScopeItem::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         for (auto itr = m_effectiveModelNames.begin(); itr != m_effectiveModelNames.end(); ++itr)
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_effectiveAllowedModelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EffectiveAllowedModels";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_effectiveAllowedModels.begin(); itr != m_effectiveAllowedModels.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
     }
 
@@ -193,5 +229,21 @@ void AIGWAuthModelScopeItem::SetEffectiveModelNames(const vector<string>& _effec
 bool AIGWAuthModelScopeItem::EffectiveModelNamesHasBeenSet() const
 {
     return m_effectiveModelNamesHasBeenSet;
+}
+
+vector<AIGWAllowedModel> AIGWAuthModelScopeItem::GetEffectiveAllowedModels() const
+{
+    return m_effectiveAllowedModels;
+}
+
+void AIGWAuthModelScopeItem::SetEffectiveAllowedModels(const vector<AIGWAllowedModel>& _effectiveAllowedModels)
+{
+    m_effectiveAllowedModels = _effectiveAllowedModels;
+    m_effectiveAllowedModelsHasBeenSet = true;
+}
+
+bool AIGWAuthModelScopeItem::EffectiveAllowedModelsHasBeenSet() const
+{
+    return m_effectiveAllowedModelsHasBeenSet;
 }
 

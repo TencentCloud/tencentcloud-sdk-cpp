@@ -216,15 +216,15 @@ namespace TencentCloud
                     bool HostsHasBeenSet() const;
 
                     /**
-                     * 获取55101145
-                     * @return RuleId 55101145
+                     * 获取黑白名单规则 ID
+                     * @return RuleId 黑白名单规则 ID
                      * 
                      */
                     uint64_t GetRuleId() const;
 
                     /**
-                     * 设置55101145
-                     * @param _ruleId 55101145
+                     * 设置黑白名单规则 ID
+                     * @param _ruleId 黑白名单规则 ID
                      * 
                      */
                     void SetRuleId(const uint64_t& _ruleId);
@@ -434,7 +434,7 @@ namespace TencentCloud
                     bool m_hostsHasBeenSet;
 
                     /**
-                     * 55101145
+                     * 黑白名单规则 ID
                      */
                     uint64_t m_ruleId;
                     bool m_ruleIdHasBeenSet;

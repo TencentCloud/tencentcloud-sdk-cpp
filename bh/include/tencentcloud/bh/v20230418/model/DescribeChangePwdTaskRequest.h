@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名
-                     * @return Filters 过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名
+                     * 获取<p>过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名</p>
+                     * @return Filters <p>过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名</p>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名
-                     * @param _filters 过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名
+                     * 设置<p>过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名</p>
+                     * @param _filters <p>过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取所属部门ID
-                     * @return DepartmentId 所属部门ID
+                     * 获取<p>所属部门ID</p>
+                     * @return DepartmentId <p>所属部门ID</p>
                      * 
                      */
                     std::string GetDepartmentId() const;
 
                     /**
-                     * 设置所属部门ID
-                     * @param _departmentId 所属部门ID
+                     * 设置<p>所属部门ID</p>
+                     * @param _departmentId <p>所属部门ID</p>
                      * 
                      */
                     void SetDepartmentId(const std::string& _departmentId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool DepartmentIdHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移量，默认0
-                     * @return Offset 分页偏移量，默认0
+                     * 获取<p>分页偏移量，默认0</p>
+                     * @return Offset <p>分页偏移量，默认0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移量，默认0
-                     * @param _offset 分页偏移量，默认0
+                     * 设置<p>分页偏移量，默认0</p>
+                     * @param _offset <p>分页偏移量，默认0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取每页条目数量，默认20
-                     * @return Limit 每页条目数量，默认20
+                     * 获取<p>每页条目数量，默认20</p>
+                     * @return Limit <p>每页条目数量，默认20</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页条目数量，默认20
-                     * @param _limit 每页条目数量，默认20
+                     * 设置<p>每页条目数量，默认20</p>
+                     * @param _limit <p>每页条目数量，默认20</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -127,31 +127,58 @@ namespace TencentCloud
                      */
                     bool LimitHasBeenSet() const;
 
+                    /**
+                     * 获取<p>加密公钥</p><p>参数格式：SM2非压缩公钥</p><p>入参限制：130位HEX字符</p><p>传递此公钥时，会使用此公钥加密响应中的敏感信息，否则会使用默认加密策略加密。</p>
+                     * @return ClientPublicKey <p>加密公钥</p><p>参数格式：SM2非压缩公钥</p><p>入参限制：130位HEX字符</p><p>传递此公钥时，会使用此公钥加密响应中的敏感信息，否则会使用默认加密策略加密。</p>
+                     * 
+                     */
+                    std::string GetClientPublicKey() const;
+
+                    /**
+                     * 设置<p>加密公钥</p><p>参数格式：SM2非压缩公钥</p><p>入参限制：130位HEX字符</p><p>传递此公钥时，会使用此公钥加密响应中的敏感信息，否则会使用默认加密策略加密。</p>
+                     * @param _clientPublicKey <p>加密公钥</p><p>参数格式：SM2非压缩公钥</p><p>入参限制：130位HEX字符</p><p>传递此公钥时，会使用此公钥加密响应中的敏感信息，否则会使用默认加密策略加密。</p>
+                     * 
+                     */
+                    void SetClientPublicKey(const std::string& _clientPublicKey);
+
+                    /**
+                     * 判断参数 ClientPublicKey 是否已赋值
+                     * @return ClientPublicKey 是否已赋值
+                     * 
+                     */
+                    bool ClientPublicKeyHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名
+                     * <p>过滤数组。过滤数组。Name支持以下值: OperationId 任务ID TaskName 任务名</p>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 所属部门ID
+                     * <p>所属部门ID</p>
                      */
                     std::string m_departmentId;
                     bool m_departmentIdHasBeenSet;
 
                     /**
-                     * 分页偏移量，默认0
+                     * <p>分页偏移量，默认0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 每页条目数量，默认20
+                     * <p>每页条目数量，默认20</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
+
+                    /**
+                     * <p>加密公钥</p><p>参数格式：SM2非压缩公钥</p><p>入参限制：130位HEX字符</p><p>传递此公钥时，会使用此公钥加密响应中的敏感信息，否则会使用默认加密策略加密。</p>
+                     */
+                    std::string m_clientPublicKey;
+                    bool m_clientPublicKeyHasBeenSet;
 
                 };
             }

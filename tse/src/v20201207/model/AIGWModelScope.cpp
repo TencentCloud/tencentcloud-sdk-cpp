@@ -23,7 +23,10 @@ using namespace std;
 AIGWModelScope::AIGWModelScope() :
     m_scopeTypeHasBeenSet(false),
     m_allowListHasBeenSet(false),
-    m_magRefsHasBeenSet(false)
+    m_magRefsHasBeenSet(false),
+    m_allowedModelsHasBeenSet(false),
+    m_timeWindowHasBeenSet(false),
+    m_modelTimeWindowsHasBeenSet(false)
 {
 }
 
@@ -68,6 +71,63 @@ CoreInternalOutcome AIGWModelScope::Deserialize(const rapidjson::Value &value)
         m_magRefsHasBeenSet = true;
     }
 
+    if (value.HasMember("AllowedModels") && !value["AllowedModels"].IsNull())
+    {
+        if (!value["AllowedModels"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AIGWModelScope.AllowedModels` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AllowedModels"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AIGWAllowedModel item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_allowedModels.push_back(item);
+        }
+        m_allowedModelsHasBeenSet = true;
+    }
+
+    if (value.HasMember("TimeWindow") && !value["TimeWindow"].IsNull())
+    {
+        if (!value["TimeWindow"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWModelScope.TimeWindow` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_timeWindow.Deserialize(value["TimeWindow"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_timeWindowHasBeenSet = true;
+    }
+
+    if (value.HasMember("ModelTimeWindows") && !value["ModelTimeWindows"].IsNull())
+    {
+        if (!value["ModelTimeWindows"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AIGWModelScope.ModelTimeWindows` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ModelTimeWindows"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AIGWModelTimeWindow item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_modelTimeWindows.push_back(item);
+        }
+        m_modelTimeWindowsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -106,6 +166,45 @@ void AIGWModelScope::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         for (auto itr = m_magRefs.begin(); itr != m_magRefs.end(); ++itr)
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_allowedModelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AllowedModels";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_allowedModels.begin(); itr != m_allowedModels.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_timeWindowHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TimeWindow";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_timeWindow.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_modelTimeWindowsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ModelTimeWindows";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_modelTimeWindows.begin(); itr != m_modelTimeWindows.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
     }
 
@@ -158,5 +257,53 @@ void AIGWModelScope::SetMagRefs(const vector<string>& _magRefs)
 bool AIGWModelScope::MagRefsHasBeenSet() const
 {
     return m_magRefsHasBeenSet;
+}
+
+vector<AIGWAllowedModel> AIGWModelScope::GetAllowedModels() const
+{
+    return m_allowedModels;
+}
+
+void AIGWModelScope::SetAllowedModels(const vector<AIGWAllowedModel>& _allowedModels)
+{
+    m_allowedModels = _allowedModels;
+    m_allowedModelsHasBeenSet = true;
+}
+
+bool AIGWModelScope::AllowedModelsHasBeenSet() const
+{
+    return m_allowedModelsHasBeenSet;
+}
+
+AIGWTimeWindowConfig AIGWModelScope::GetTimeWindow() const
+{
+    return m_timeWindow;
+}
+
+void AIGWModelScope::SetTimeWindow(const AIGWTimeWindowConfig& _timeWindow)
+{
+    m_timeWindow = _timeWindow;
+    m_timeWindowHasBeenSet = true;
+}
+
+bool AIGWModelScope::TimeWindowHasBeenSet() const
+{
+    return m_timeWindowHasBeenSet;
+}
+
+vector<AIGWModelTimeWindow> AIGWModelScope::GetModelTimeWindows() const
+{
+    return m_modelTimeWindows;
+}
+
+void AIGWModelScope::SetModelTimeWindows(const vector<AIGWModelTimeWindow>& _modelTimeWindows)
+{
+    m_modelTimeWindows = _modelTimeWindows;
+    m_modelTimeWindowsHasBeenSet = true;
+}
+
+bool AIGWModelScope::ModelTimeWindowsHasBeenSet() const
+{
+    return m_modelTimeWindowsHasBeenSet;
 }
 

@@ -28,7 +28,9 @@ ModifyUserGroupAttributesRequest::ModifyUserGroupAttributesRequest() :
     m_budgetIdHasBeenSet(false),
     m_intentRoutersHasBeenSet(false),
     m_modelsHasBeenSet(false),
-    m_userGroupNameHasBeenSet(false)
+    m_userGroupNameHasBeenSet(false),
+    m_rotationConfigHasBeenSet(false),
+    m_qoSPriorityHasBeenSet(false)
 {
 }
 
@@ -95,6 +97,23 @@ string ModifyUserGroupAttributesRequest::ToJsonString() const
         string key = "UserGroupName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_userGroupName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_rotationConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RotationConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_rotationConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_qoSPriorityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QoSPriority";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_qoSPriority, allocator);
     }
 
 
@@ -199,6 +218,38 @@ void ModifyUserGroupAttributesRequest::SetUserGroupName(const string& _userGroup
 bool ModifyUserGroupAttributesRequest::UserGroupNameHasBeenSet() const
 {
     return m_userGroupNameHasBeenSet;
+}
+
+RotationConfig ModifyUserGroupAttributesRequest::GetRotationConfig() const
+{
+    return m_rotationConfig;
+}
+
+void ModifyUserGroupAttributesRequest::SetRotationConfig(const RotationConfig& _rotationConfig)
+{
+    m_rotationConfig = _rotationConfig;
+    m_rotationConfigHasBeenSet = true;
+}
+
+bool ModifyUserGroupAttributesRequest::RotationConfigHasBeenSet() const
+{
+    return m_rotationConfigHasBeenSet;
+}
+
+uint64_t ModifyUserGroupAttributesRequest::GetQoSPriority() const
+{
+    return m_qoSPriority;
+}
+
+void ModifyUserGroupAttributesRequest::SetQoSPriority(const uint64_t& _qoSPriority)
+{
+    m_qoSPriority = _qoSPriority;
+    m_qoSPriorityHasBeenSet = true;
+}
+
+bool ModifyUserGroupAttributesRequest::QoSPriorityHasBeenSet() const
+{
+    return m_qoSPriorityHasBeenSet;
 }
 
 

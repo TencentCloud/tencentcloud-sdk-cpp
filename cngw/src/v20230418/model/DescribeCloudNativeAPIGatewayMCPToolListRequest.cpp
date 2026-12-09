@@ -26,7 +26,8 @@ DescribeCloudNativeAPIGatewayMCPToolListRequest::DescribeCloudNativeAPIGatewayMC
     m_gatewayIdHasBeenSet(false),
     m_serverIdHasBeenSet(false),
     m_limitHasBeenSet(false),
-    m_offsetHasBeenSet(false)
+    m_offsetHasBeenSet(false),
+    m_typeHasBeenSet(false)
 {
 }
 
@@ -67,6 +68,14 @@ string DescribeCloudNativeAPIGatewayMCPToolListRequest::ToJsonString() const
         string key = "Offset";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_offset, allocator);
+    }
+
+    if (m_typeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Type";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_type.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -139,6 +148,22 @@ void DescribeCloudNativeAPIGatewayMCPToolListRequest::SetOffset(const uint64_t& 
 bool DescribeCloudNativeAPIGatewayMCPToolListRequest::OffsetHasBeenSet() const
 {
     return m_offsetHasBeenSet;
+}
+
+string DescribeCloudNativeAPIGatewayMCPToolListRequest::GetType() const
+{
+    return m_type;
+}
+
+void DescribeCloudNativeAPIGatewayMCPToolListRequest::SetType(const string& _type)
+{
+    m_type = _type;
+    m_typeHasBeenSet = true;
+}
+
+bool DescribeCloudNativeAPIGatewayMCPToolListRequest::TypeHasBeenSet() const
+{
+    return m_typeHasBeenSet;
 }
 
 

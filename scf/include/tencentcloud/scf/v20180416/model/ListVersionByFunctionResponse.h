@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取函数版本。
-                     * @return FunctionVersion 函数版本。
+                     * 获取<p>函数版本。</p>
+                     * @return FunctionVersion <p>函数版本。</p>
                      * 
                      */
                     std::vector<std::string> GetFunctionVersion() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool FunctionVersionHasBeenSet() const;
 
                     /**
-                     * 获取函数版本列表。
-                     * @return Versions 函数版本列表。
+                     * 获取<p>函数版本列表。</p>
+                     * @return Versions <p>函数版本列表。</p>
                      * 
                      */
                     std::vector<FunctionVersion> GetVersions() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool VersionsHasBeenSet() const;
 
                     /**
-                     * 获取函数版本总数。
-                     * @return TotalCount 函数版本总数。
+                     * 获取<p>函数版本总数。</p>
+                     * @return TotalCount <p>函数版本总数。</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 函数版本。
+                     * <p>函数版本。</p>
                      */
                     std::vector<std::string> m_functionVersion;
                     bool m_functionVersionHasBeenSet;
 
                     /**
-                     * 函数版本列表。
+                     * <p>函数版本列表。</p>
                      */
                     std::vector<FunctionVersion> m_versions;
                     bool m_versionsHasBeenSet;
 
                     /**
-                     * 函数版本总数。
+                     * <p>函数版本总数。</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

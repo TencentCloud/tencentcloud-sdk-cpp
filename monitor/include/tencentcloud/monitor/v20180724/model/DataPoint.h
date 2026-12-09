@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例对象维度组合
-                     * @return Dimensions 实例对象维度组合
+                     * 获取<p>实例对象维度组合</p>
+                     * @return Dimensions <p>实例对象维度组合</p>
                      * 
                      */
                     std::vector<Dimension> GetDimensions() const;
 
                     /**
-                     * 设置实例对象维度组合
-                     * @param _dimensions 实例对象维度组合
+                     * 设置<p>实例对象维度组合</p>
+                     * @param _dimensions <p>实例对象维度组合</p>
                      * 
                      */
                     void SetDimensions(const std::vector<Dimension>& _dimensions);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool DimensionsHasBeenSet() const;
 
                     /**
-                     * 获取时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
-                     * @return Timestamps 时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
+                     * 获取<p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
+                     * @return Timestamps <p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
                      * 
                      */
                     std::vector<double> GetTimestamps() const;
 
                     /**
-                     * 设置时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
-                     * @param _timestamps 时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
+                     * 设置<p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
+                     * @param _timestamps <p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
                      * 
                      */
                     void SetTimestamps(const std::vector<double>& _timestamps);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool TimestampsHasBeenSet() const;
 
                     /**
-                     * 获取监控值数组，该数组和Timestamps一一对应
-                     * @return Values 监控值数组，该数组和Timestamps一一对应
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+                     * @return Values <p>监控值数组，该数组和Timestamps一一对应</p>
                      * 
                      */
                     std::vector<double> GetValues() const;
 
                     /**
-                     * 设置监控值数组，该数组和Timestamps一一对应
-                     * @param _values 监控值数组，该数组和Timestamps一一对应
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+                     * @param _values <p>监控值数组，该数组和Timestamps一一对应</p>
                      * 
                      */
                     void SetValues(const std::vector<double>& _values);
@@ -111,18 +111,18 @@ namespace TencentCloud
                     bool ValuesHasBeenSet() const;
 
                     /**
-                     * 获取监控值数组，该数组和Timestamps一一对应
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MaxValues 监控值数组，该数组和Timestamps一一对应
+                     * @return MaxValues <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<double> GetMaxValues() const;
 
                     /**
-                     * 设置监控值数组，该数组和Timestamps一一对应
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _maxValues 监控值数组，该数组和Timestamps一一对应
+                     * @param _maxValues <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -136,18 +136,18 @@ namespace TencentCloud
                     bool MaxValuesHasBeenSet() const;
 
                     /**
-                     * 获取监控值数组，该数组和Timestamps一一对应
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MinValues 监控值数组，该数组和Timestamps一一对应
+                     * @return MinValues <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<double> GetMinValues() const;
 
                     /**
-                     * 设置监控值数组，该数组和Timestamps一一对应
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _minValues 监控值数组，该数组和Timestamps一一对应
+                     * @param _minValues <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -161,18 +161,18 @@ namespace TencentCloud
                     bool MinValuesHasBeenSet() const;
 
                     /**
-                     * 获取监控值数组，该数组和Timestamps一一对应
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AvgValues 监控值数组，该数组和Timestamps一一对应
+                     * @return AvgValues <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<double> GetAvgValues() const;
 
                     /**
-                     * 设置监控值数组，该数组和Timestamps一一对应
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _avgValues 监控值数组，该数组和Timestamps一一对应
+                     * @param _avgValues <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -185,46 +185,174 @@ namespace TencentCloud
                      */
                     bool AvgValuesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return P50Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<double> GetP50Values() const;
+
+                    /**
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _p50Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetP50Values(const std::vector<double>& _p50Values);
+
+                    /**
+                     * 判断参数 P50Values 是否已赋值
+                     * @return P50Values 是否已赋值
+                     * 
+                     */
+                    bool P50ValuesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return P90Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<double> GetP90Values() const;
+
+                    /**
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _p90Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetP90Values(const std::vector<double>& _p90Values);
+
+                    /**
+                     * 判断参数 P90Values 是否已赋值
+                     * @return P90Values 是否已赋值
+                     * 
+                     */
+                    bool P90ValuesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return P95Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<double> GetP95Values() const;
+
+                    /**
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _p95Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetP95Values(const std::vector<double>& _p95Values);
+
+                    /**
+                     * 判断参数 P95Values 是否已赋值
+                     * @return P95Values 是否已赋值
+                     * 
+                     */
+                    bool P95ValuesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return P99Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<double> GetP99Values() const;
+
+                    /**
+                     * 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _p99Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetP99Values(const std::vector<double>& _p99Values);
+
+                    /**
+                     * 判断参数 P99Values 是否已赋值
+                     * @return P99Values 是否已赋值
+                     * 
+                     */
+                    bool P99ValuesHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例对象维度组合
+                     * <p>实例对象维度组合</p>
                      */
                     std::vector<Dimension> m_dimensions;
                     bool m_dimensionsHasBeenSet;
 
                     /**
-                     * 时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
+                     * <p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
                      */
                     std::vector<double> m_timestamps;
                     bool m_timestampsHasBeenSet;
 
                     /**
-                     * 监控值数组，该数组和Timestamps一一对应
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
                      */
                     std::vector<double> m_values;
                     bool m_valuesHasBeenSet;
 
                     /**
-                     * 监控值数组，该数组和Timestamps一一对应
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<double> m_maxValues;
                     bool m_maxValuesHasBeenSet;
 
                     /**
-                     * 监控值数组，该数组和Timestamps一一对应
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<double> m_minValues;
                     bool m_minValuesHasBeenSet;
 
                     /**
-                     * 监控值数组，该数组和Timestamps一一对应
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<double> m_avgValues;
                     bool m_avgValuesHasBeenSet;
+
+                    /**
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<double> m_p50Values;
+                    bool m_p50ValuesHasBeenSet;
+
+                    /**
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<double> m_p90Values;
+                    bool m_p90ValuesHasBeenSet;
+
+                    /**
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<double> m_p95Values;
+                    bool m_p95ValuesHasBeenSet;
+
+                    /**
+                     * <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<double> m_p99Values;
+                    bool m_p99ValuesHasBeenSet;
 
                 };
             }

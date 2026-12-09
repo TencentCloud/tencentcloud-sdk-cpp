@@ -27,7 +27,10 @@ AIGWHealthCheckSetting::AIGWHealthCheckSetting() :
     m_healthCheckFailThresholdHasBeenSet(false),
     m_healthCheckRecoverThresholdHasBeenSet(false),
     m_healthCheckPathHasBeenSet(false),
-    m_healthCheckMethodHasBeenSet(false)
+    m_healthCheckMethodHasBeenSet(false),
+    m_healthyHttpStatusRangesHasBeenSet(false),
+    m_healthyHttpStatusesHasBeenSet(false),
+    m_healthyStatusModeHasBeenSet(false)
 {
 }
 
@@ -106,6 +109,42 @@ CoreInternalOutcome AIGWHealthCheckSetting::Deserialize(const rapidjson::Value &
         m_healthCheckMethodHasBeenSet = true;
     }
 
+    if (value.HasMember("HealthyHttpStatusRanges") && !value["HealthyHttpStatusRanges"].IsNull())
+    {
+        if (!value["HealthyHttpStatusRanges"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AIGWHealthCheckSetting.HealthyHttpStatusRanges` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["HealthyHttpStatusRanges"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_healthyHttpStatusRanges.push_back((*itr).GetString());
+        }
+        m_healthyHttpStatusRangesHasBeenSet = true;
+    }
+
+    if (value.HasMember("HealthyHttpStatuses") && !value["HealthyHttpStatuses"].IsNull())
+    {
+        if (!value["HealthyHttpStatuses"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AIGWHealthCheckSetting.HealthyHttpStatuses` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["HealthyHttpStatuses"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_healthyHttpStatuses.push_back((*itr).GetInt64());
+        }
+        m_healthyHttpStatusesHasBeenSet = true;
+    }
+
+    if (value.HasMember("HealthyStatusMode") && !value["HealthyStatusMode"].IsNull())
+    {
+        if (!value["HealthyStatusMode"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWHealthCheckSetting.HealthyStatusMode` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_healthyStatusMode = string(value["HealthyStatusMode"].GetString());
+        m_healthyStatusModeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -167,6 +206,40 @@ void AIGWHealthCheckSetting::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         string key = "HealthCheckMethod";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_healthCheckMethod.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_healthyHttpStatusRangesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthyHttpStatusRanges";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_healthyHttpStatusRanges.begin(); itr != m_healthyHttpStatusRanges.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_healthyHttpStatusesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthyHttpStatuses";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_healthyHttpStatuses.begin(); itr != m_healthyHttpStatuses.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
+        }
+    }
+
+    if (m_healthyStatusModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthyStatusMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_healthyStatusMode.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -282,5 +355,53 @@ void AIGWHealthCheckSetting::SetHealthCheckMethod(const string& _healthCheckMeth
 bool AIGWHealthCheckSetting::HealthCheckMethodHasBeenSet() const
 {
     return m_healthCheckMethodHasBeenSet;
+}
+
+vector<string> AIGWHealthCheckSetting::GetHealthyHttpStatusRanges() const
+{
+    return m_healthyHttpStatusRanges;
+}
+
+void AIGWHealthCheckSetting::SetHealthyHttpStatusRanges(const vector<string>& _healthyHttpStatusRanges)
+{
+    m_healthyHttpStatusRanges = _healthyHttpStatusRanges;
+    m_healthyHttpStatusRangesHasBeenSet = true;
+}
+
+bool AIGWHealthCheckSetting::HealthyHttpStatusRangesHasBeenSet() const
+{
+    return m_healthyHttpStatusRangesHasBeenSet;
+}
+
+vector<int64_t> AIGWHealthCheckSetting::GetHealthyHttpStatuses() const
+{
+    return m_healthyHttpStatuses;
+}
+
+void AIGWHealthCheckSetting::SetHealthyHttpStatuses(const vector<int64_t>& _healthyHttpStatuses)
+{
+    m_healthyHttpStatuses = _healthyHttpStatuses;
+    m_healthyHttpStatusesHasBeenSet = true;
+}
+
+bool AIGWHealthCheckSetting::HealthyHttpStatusesHasBeenSet() const
+{
+    return m_healthyHttpStatusesHasBeenSet;
+}
+
+string AIGWHealthCheckSetting::GetHealthyStatusMode() const
+{
+    return m_healthyStatusMode;
+}
+
+void AIGWHealthCheckSetting::SetHealthyStatusMode(const string& _healthyStatusMode)
+{
+    m_healthyStatusMode = _healthyStatusMode;
+    m_healthyStatusModeHasBeenSet = true;
+}
+
+bool AIGWHealthCheckSetting::HealthyStatusModeHasBeenSet() const
+{
+    return m_healthyStatusModeHasBeenSet;
 }
 

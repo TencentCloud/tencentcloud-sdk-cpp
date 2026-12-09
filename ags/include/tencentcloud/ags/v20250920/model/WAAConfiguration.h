@@ -24,6 +24,8 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/ags/v20250920/model/Resolution.h>
+#include <tencentcloud/ags/v20250920/model/InitScript.h>
 
 
 namespace TencentCloud
@@ -67,6 +69,48 @@ namespace TencentCloud
                      */
                     bool ImageIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+                     * @return Resolution <p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+                     * 
+                     */
+                    Resolution GetResolution() const;
+
+                    /**
+                     * 设置<p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+                     * @param _resolution <p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+                     * 
+                     */
+                    void SetResolution(const Resolution& _resolution);
+
+                    /**
+                     * 判断参数 Resolution 是否已赋值
+                     * @return Resolution 是否已赋值
+                     * 
+                     */
+                    bool ResolutionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+                     * @return InitScript <p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+                     * 
+                     */
+                    InitScript GetInitScript() const;
+
+                    /**
+                     * 设置<p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+                     * @param _initScript <p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+                     * 
+                     */
+                    void SetInitScript(const InitScript& _initScript);
+
+                    /**
+                     * 判断参数 InitScript 是否已赋值
+                     * @return InitScript 是否已赋值
+                     * 
+                     */
+                    bool InitScriptHasBeenSet() const;
+
                 private:
 
                     /**
@@ -74,6 +118,18 @@ namespace TencentCloud
                      */
                     std::string m_imageId;
                     bool m_imageIdHasBeenSet;
+
+                    /**
+                     * <p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+                     */
+                    Resolution m_resolution;
+                    bool m_resolutionHasBeenSet;
+
+                    /**
+                     * <p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+                     */
+                    InitScript m_initScript;
+                    bool m_initScriptHasBeenSet;
 
                 };
             }

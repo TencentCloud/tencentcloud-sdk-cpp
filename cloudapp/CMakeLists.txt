@@ -19,14 +19,22 @@ set(cloudapp_public_header
   )
 
 set(cloudapp_public_header_model
-  include/tencentcloud/cloudapp/v20220530/model/SaleParam.h
+  include/tencentcloud/cloudapp/v20220530/model/DosageData.h
   include/tencentcloud/cloudapp/v20220530/model/DescribeLicenseResponse.h
   include/tencentcloud/cloudapp/v20220530/model/VerifyLicenseRequest.h
-  include/tencentcloud/cloudapp/v20220530/model/License.h
   include/tencentcloud/cloudapp/v20220530/model/DisplayMetadata.h
+  include/tencentcloud/cloudapp/v20220530/model/DescribeCloudappLicenseRequest.h
+  include/tencentcloud/cloudapp/v20220530/model/DosageAttribute.h
+  include/tencentcloud/cloudapp/v20220530/model/SaleParam.h
+  include/tencentcloud/cloudapp/v20220530/model/License.h
   include/tencentcloud/cloudapp/v20220530/model/IssueLicenseResponse.h
+  include/tencentcloud/cloudapp/v20220530/model/ResourcePackLicense.h
   include/tencentcloud/cloudapp/v20220530/model/Filter.h
   include/tencentcloud/cloudapp/v20220530/model/LicenseData.h
+  include/tencentcloud/cloudapp/v20220530/model/SendMeasuresResponse.h
+  include/tencentcloud/cloudapp/v20220530/model/SendMeasuresRequest.h
+  include/tencentcloud/cloudapp/v20220530/model/DosageInfo.h
+  include/tencentcloud/cloudapp/v20220530/model/DescribeCloudappLicenseResponse.h
   include/tencentcloud/cloudapp/v20220530/model/VerifyLicenseResponse.h
   include/tencentcloud/cloudapp/v20220530/model/DescribeLicenseRequest.h
   include/tencentcloud/cloudapp/v20220530/model/IssueLicenseRequest.h
@@ -35,14 +43,22 @@ set(cloudapp_public_header_model
 
 set(cloudapp_src
   src/v20220530/CloudappClient.cpp
-  src/v20220530/model/SaleParam.cpp
+  src/v20220530/model/DosageData.cpp
   src/v20220530/model/DescribeLicenseResponse.cpp
   src/v20220530/model/VerifyLicenseRequest.cpp
-  src/v20220530/model/License.cpp
   src/v20220530/model/DisplayMetadata.cpp
+  src/v20220530/model/DescribeCloudappLicenseRequest.cpp
+  src/v20220530/model/DosageAttribute.cpp
+  src/v20220530/model/SaleParam.cpp
+  src/v20220530/model/License.cpp
   src/v20220530/model/IssueLicenseResponse.cpp
+  src/v20220530/model/ResourcePackLicense.cpp
   src/v20220530/model/Filter.cpp
   src/v20220530/model/LicenseData.cpp
+  src/v20220530/model/SendMeasuresResponse.cpp
+  src/v20220530/model/SendMeasuresRequest.cpp
+  src/v20220530/model/DosageInfo.cpp
+  src/v20220530/model/DescribeCloudappLicenseResponse.cpp
   src/v20220530/model/VerifyLicenseResponse.cpp
   src/v20220530/model/DescribeLicenseRequest.cpp
   src/v20220530/model/IssueLicenseRequest.cpp

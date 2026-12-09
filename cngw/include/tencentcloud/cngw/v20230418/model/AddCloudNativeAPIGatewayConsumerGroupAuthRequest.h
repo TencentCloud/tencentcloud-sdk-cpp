@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWModelScope.h>
 
 
 namespace TencentCloud
@@ -64,15 +65,15 @@ namespace TencentCloud
                     bool GatewayIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
-                     * @return ResourceType <p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
+                     * 获取<p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
+                     * @return ResourceType <p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
                      * 
                      */
                     std::string GetResourceType() const;
 
                     /**
-                     * 设置<p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
-                     * @param _resourceType <p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
+                     * 设置<p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
+                     * @param _resourceType <p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
                      * 
                      */
                     void SetResourceType(const std::string& _resourceType);
@@ -126,6 +127,27 @@ namespace TencentCloud
                      */
                     bool ConsumerGroupIdsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>AI网关模型可用范围</p>
+                     * @return ModelScopes <p>AI网关模型可用范围</p>
+                     * 
+                     */
+                    std::vector<AIGWModelScope> GetModelScopes() const;
+
+                    /**
+                     * 设置<p>AI网关模型可用范围</p>
+                     * @param _modelScopes <p>AI网关模型可用范围</p>
+                     * 
+                     */
+                    void SetModelScopes(const std::vector<AIGWModelScope>& _modelScopes);
+
+                    /**
+                     * 判断参数 ModelScopes 是否已赋值
+                     * @return ModelScopes 是否已赋值
+                     * 
+                     */
+                    bool ModelScopesHasBeenSet() const;
+
                 private:
 
                     /**
@@ -135,7 +157,7 @@ namespace TencentCloud
                     bool m_gatewayIdHasBeenSet;
 
                     /**
-                     * <p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
+                     * <p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
                      */
                     std::string m_resourceType;
                     bool m_resourceTypeHasBeenSet;
@@ -151,6 +173,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_consumerGroupIds;
                     bool m_consumerGroupIdsHasBeenSet;
+
+                    /**
+                     * <p>AI网关模型可用范围</p>
+                     */
+                    std::vector<AIGWModelScope> m_modelScopes;
+                    bool m_modelScopesHasBeenSet;
 
                 };
             }

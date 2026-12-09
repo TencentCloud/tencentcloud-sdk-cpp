@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool AreasHasBeenSet() const;
 
                     /**
-                     * 获取waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
-                     * @return Edition waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
+                     * 获取waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
+                     * @return Edition waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
                      * 
                      */
                     std::string GetEdition() const;
 
                     /**
-                     * 设置waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
-                     * @param _edition waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
+                     * 设置waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
+                     * @param _edition waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
                      * 
                      */
                     void SetEdition(const std::string& _edition);
@@ -163,7 +163,7 @@ namespace TencentCloud
                     bool m_areasHasBeenSet;
 
                     /**
-                     * waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
+                     * waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
                      */
                     std::string m_edition;
                     bool m_editionHasBeenSet;

@@ -26,11 +26,11 @@ DescribeCloudNativeAPIGatewaySecretKeyListRequest::DescribeCloudNativeAPIGateway
     m_gatewayIdHasBeenSet(false),
     m_limitHasBeenSet(false),
     m_offsetHasBeenSet(false),
-    m_resourceTypeHasBeenSet(false),
-    m_resourceIdHasBeenSet(false),
-    m_useToBindHasBeenSet(false),
     m_filtersHasBeenSet(false),
     m_keywordHasBeenSet(false),
+    m_resourceIdHasBeenSet(false),
+    m_resourceTypeHasBeenSet(false),
+    m_useToBindHasBeenSet(false),
     m_includeCreationInfoHasBeenSet(false)
 {
 }
@@ -66,30 +66,6 @@ string DescribeCloudNativeAPIGatewaySecretKeyListRequest::ToJsonString() const
         d.AddMember(iKey, m_offset, allocator);
     }
 
-    if (m_resourceTypeHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ResourceType";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_resourceType.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_resourceIdHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ResourceId";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_resourceId.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_useToBindHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "UseToBind";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_useToBind, allocator);
-    }
-
     if (m_filtersHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -111,6 +87,30 @@ string DescribeCloudNativeAPIGatewaySecretKeyListRequest::ToJsonString() const
         string key = "Keyword";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_keyword.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_resourceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResourceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_resourceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_resourceTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResourceType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_resourceType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_useToBindHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UseToBind";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_useToBind, allocator);
     }
 
     if (m_includeCreationInfoHasBeenSet)
@@ -177,54 +177,6 @@ bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::OffsetHasBeenSet() const
     return m_offsetHasBeenSet;
 }
 
-string DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetResourceType() const
-{
-    return m_resourceType;
-}
-
-void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetResourceType(const string& _resourceType)
-{
-    m_resourceType = _resourceType;
-    m_resourceTypeHasBeenSet = true;
-}
-
-bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::ResourceTypeHasBeenSet() const
-{
-    return m_resourceTypeHasBeenSet;
-}
-
-string DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetResourceId() const
-{
-    return m_resourceId;
-}
-
-void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetResourceId(const string& _resourceId)
-{
-    m_resourceId = _resourceId;
-    m_resourceIdHasBeenSet = true;
-}
-
-bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::ResourceIdHasBeenSet() const
-{
-    return m_resourceIdHasBeenSet;
-}
-
-bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetUseToBind() const
-{
-    return m_useToBind;
-}
-
-void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetUseToBind(const bool& _useToBind)
-{
-    m_useToBind = _useToBind;
-    m_useToBindHasBeenSet = true;
-}
-
-bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::UseToBindHasBeenSet() const
-{
-    return m_useToBindHasBeenSet;
-}
-
 vector<Filter> DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetFilters() const
 {
     return m_filters;
@@ -255,6 +207,54 @@ void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetKeyword(const string&
 bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::KeywordHasBeenSet() const
 {
     return m_keywordHasBeenSet;
+}
+
+string DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetResourceId() const
+{
+    return m_resourceId;
+}
+
+void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetResourceId(const string& _resourceId)
+{
+    m_resourceId = _resourceId;
+    m_resourceIdHasBeenSet = true;
+}
+
+bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::ResourceIdHasBeenSet() const
+{
+    return m_resourceIdHasBeenSet;
+}
+
+string DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetResourceType() const
+{
+    return m_resourceType;
+}
+
+void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetResourceType(const string& _resourceType)
+{
+    m_resourceType = _resourceType;
+    m_resourceTypeHasBeenSet = true;
+}
+
+bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::ResourceTypeHasBeenSet() const
+{
+    return m_resourceTypeHasBeenSet;
+}
+
+bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetUseToBind() const
+{
+    return m_useToBind;
+}
+
+void DescribeCloudNativeAPIGatewaySecretKeyListRequest::SetUseToBind(const bool& _useToBind)
+{
+    m_useToBind = _useToBind;
+    m_useToBindHasBeenSet = true;
+}
+
+bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::UseToBindHasBeenSet() const
+{
+    return m_useToBindHasBeenSet;
 }
 
 bool DescribeCloudNativeAPIGatewaySecretKeyListRequest::GetIncludeCreationInfo() const

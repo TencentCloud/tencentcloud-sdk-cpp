@@ -890,6 +890,56 @@ EmrClient::DeployYarnConfOutcomeCallable EmrClient::DeployYarnConfCallable(const
     return prom->get_future();
 }
 
+EmrClient::DescribeAirflowDagSourceOutcome EmrClient::DescribeAirflowDagSource(const DescribeAirflowDagSourceRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAirflowDagSource");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAirflowDagSourceResponse rsp = DescribeAirflowDagSourceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAirflowDagSourceOutcome(rsp);
+        else
+            return DescribeAirflowDagSourceOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAirflowDagSourceOutcome(outcome.GetError());
+    }
+}
+
+void EmrClient::DescribeAirflowDagSourceAsync(const DescribeAirflowDagSourceRequest& request, const DescribeAirflowDagSourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAirflowDagSourceRequest&;
+    using Resp = DescribeAirflowDagSourceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAirflowDagSource", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+EmrClient::DescribeAirflowDagSourceOutcomeCallable EmrClient::DescribeAirflowDagSourceCallable(const DescribeAirflowDagSourceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAirflowDagSourceOutcome>>();
+    DescribeAirflowDagSourceAsync(
+    request,
+    [prom](
+        const EmrClient*,
+        const DescribeAirflowDagSourceRequest&,
+        DescribeAirflowDagSourceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 EmrClient::DescribeAutoScaleGroupGlobalConfOutcome EmrClient::DescribeAutoScaleGroupGlobalConf(const DescribeAutoScaleGroupGlobalConfRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeAutoScaleGroupGlobalConf");
@@ -3582,6 +3632,56 @@ EmrClient::InstallSoftwareOutcomeCallable EmrClient::InstallSoftwareCallable(con
         const EmrClient*,
         const InstallSoftwareRequest&,
         InstallSoftwareOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+EmrClient::ModifyAirflowDagSourceOutcome EmrClient::ModifyAirflowDagSource(const ModifyAirflowDagSourceRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyAirflowDagSource");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyAirflowDagSourceResponse rsp = ModifyAirflowDagSourceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyAirflowDagSourceOutcome(rsp);
+        else
+            return ModifyAirflowDagSourceOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyAirflowDagSourceOutcome(outcome.GetError());
+    }
+}
+
+void EmrClient::ModifyAirflowDagSourceAsync(const ModifyAirflowDagSourceRequest& request, const ModifyAirflowDagSourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyAirflowDagSourceRequest&;
+    using Resp = ModifyAirflowDagSourceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyAirflowDagSource", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+EmrClient::ModifyAirflowDagSourceOutcomeCallable EmrClient::ModifyAirflowDagSourceCallable(const ModifyAirflowDagSourceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyAirflowDagSourceOutcome>>();
+    ModifyAirflowDagSourceAsync(
+    request,
+    [prom](
+        const EmrClient*,
+        const ModifyAirflowDagSourceRequest&,
+        ModifyAirflowDagSourceOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

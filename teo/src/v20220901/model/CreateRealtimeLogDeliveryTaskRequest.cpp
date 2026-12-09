@@ -38,7 +38,8 @@ CreateRealtimeLogDeliveryTaskRequest::CreateRealtimeLogDeliveryTaskRequest() :
     m_cLSHasBeenSet(false),
     m_customEndpointHasBeenSet(false),
     m_s3HasBeenSet(false),
-    m_aWSS3HasBeenSet(false)
+    m_aWSS3HasBeenSet(false),
+    m_logStoreDeliveryInfoHasBeenSet(false)
 {
 }
 
@@ -211,6 +212,15 @@ string CreateRealtimeLogDeliveryTaskRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_aWSS3.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_logStoreDeliveryInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LogStoreDeliveryInfo";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_logStoreDeliveryInfo.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -475,6 +485,22 @@ void CreateRealtimeLogDeliveryTaskRequest::SetAWSS3(const AWSS3& _aWSS3)
 bool CreateRealtimeLogDeliveryTaskRequest::AWSS3HasBeenSet() const
 {
     return m_aWSS3HasBeenSet;
+}
+
+LogStoreDeliveryInfo CreateRealtimeLogDeliveryTaskRequest::GetLogStoreDeliveryInfo() const
+{
+    return m_logStoreDeliveryInfo;
+}
+
+void CreateRealtimeLogDeliveryTaskRequest::SetLogStoreDeliveryInfo(const LogStoreDeliveryInfo& _logStoreDeliveryInfo)
+{
+    m_logStoreDeliveryInfo = _logStoreDeliveryInfo;
+    m_logStoreDeliveryInfoHasBeenSet = true;
+}
+
+bool CreateRealtimeLogDeliveryTaskRequest::LogStoreDeliveryInfoHasBeenSet() const
+{
+    return m_logStoreDeliveryInfoHasBeenSet;
 }
 
 

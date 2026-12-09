@@ -1437,6 +1437,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteLearnEDRRequest.h>
@@ -3732,6 +3734,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyImageVulWhitelistResponse> ModifyImageVulWhitelistOutcome;
                 typedef std::future<ModifyImageVulWhitelistOutcome> ModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageVulWhitelistRequest&, ModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetailOutcome;
+                typedef std::future<ModifyLogAnalysisCLSDeliveryDetailOutcome> ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryDetailRequest&, ModifyLogAnalysisCLSDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryDetailAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLoginWhiteCustomEDRResponse> ModifyLoginWhiteCustomEDROutcome;
                 typedef std::future<ModifyLoginWhiteCustomEDROutcome> ModifyLoginWhiteCustomEDROutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLoginWhiteCustomEDRRequest&, ModifyLoginWhiteCustomEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLoginWhiteCustomEDRAsyncHandler;
@@ -10371,6 +10376,15 @@ capi 层处理流程：
                 ModifyImageVulWhitelistOutcome ModifyImageVulWhitelist(const Model::ModifyImageVulWhitelistRequest &request);
                 void ModifyImageVulWhitelistAsync(const Model::ModifyImageVulWhitelistRequest& request, const ModifyImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyImageVulWhitelistOutcomeCallable ModifyImageVulWhitelistCallable(const Model::ModifyImageVulWhitelistRequest& request);
+
+                /**
+                 *保存CLS投递规则
+                 * @param req ModifyLogAnalysisCLSDeliveryDetailRequest
+                 * @return ModifyLogAnalysisCLSDeliveryDetailOutcome
+                 */
+                ModifyLogAnalysisCLSDeliveryDetailOutcome ModifyLogAnalysisCLSDeliveryDetail(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest &request);
+                void ModifyLogAnalysisCLSDeliveryDetailAsync(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request, const ModifyLogAnalysisCLSDeliveryDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable ModifyLogAnalysisCLSDeliveryDetailCallable(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request);
 
                 /**
                  *修改 CSC 异常登录自定义白名单，全量覆盖保存（未传字段视为清空）。本接口不触发历史告警回扫；查重时排除自身；规则不存在返回 ResourceNotFound。

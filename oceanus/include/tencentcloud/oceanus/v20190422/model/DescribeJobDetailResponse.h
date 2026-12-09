@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取flink rest api 响应
-                     * @return Data flink rest api 响应
+                     * 获取<p>flink rest api 响应</p>
+                     * @return Data <p>flink rest api 响应</p>
                      * 
                      */
                     std::string GetData() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * flink rest api 响应
+                     * <p>flink rest api 响应</p>
                      */
                     std::string m_data;
                     bool m_dataHasBeenSet;

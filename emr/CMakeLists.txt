@@ -23,6 +23,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/SchedulerTaskInfo.h
   include/tencentcloud/emr/v20190103/model/TerminateTasksRequest.h
   include/tencentcloud/emr/v20190103/model/DescribeEMREventListResponse.h
+  include/tencentcloud/emr/v20190103/model/DescribeAirflowDagSourceResponse.h
   include/tencentcloud/emr/v20190103/model/DiskSpecInfo.h
   include/tencentcloud/emr/v20190103/model/Step.h
   include/tencentcloud/emr/v20190103/model/NodeSpecFamily.h
@@ -344,6 +345,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/GroupInfos.h
   include/tencentcloud/emr/v20190103/model/VirtualPrivateCloud.h
   include/tencentcloud/emr/v20190103/model/ResizeDataDisksRequest.h
+  include/tencentcloud/emr/v20190103/model/ModifyAirflowDagSourceRequest.h
   include/tencentcloud/emr/v20190103/model/ScaleOutClusterResponse.h
   include/tencentcloud/emr/v20190103/model/CFSTurboVolume.h
   include/tencentcloud/emr/v20190103/model/CreateSLInstanceRequest.h
@@ -421,8 +423,10 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/ClusterRelationMeta.h
   include/tencentcloud/emr/v20190103/model/VolumeSetting.h
   include/tencentcloud/emr/v20190103/model/TerminateSLInstanceResponse.h
+  include/tencentcloud/emr/v20190103/model/DescribeAirflowDagSourceRequest.h
   include/tencentcloud/emr/v20190103/model/OtherAccountInfo.h
   include/tencentcloud/emr/v20190103/model/DescribeAutoScaleStrategiesRequest.h
+  include/tencentcloud/emr/v20190103/model/ModifyAirflowDagSourceResponse.h
   include/tencentcloud/emr/v20190103/model/NodeSpecDiskV2.h
   include/tencentcloud/emr/v20190103/model/DeployYarnConfResponse.h
   include/tencentcloud/emr/v20190103/model/DeleteUserManagerUserListResponse.h
@@ -466,6 +470,7 @@ set(emr_src
   src/v20190103/model/SchedulerTaskInfo.cpp
   src/v20190103/model/TerminateTasksRequest.cpp
   src/v20190103/model/DescribeEMREventListResponse.cpp
+  src/v20190103/model/DescribeAirflowDagSourceResponse.cpp
   src/v20190103/model/DiskSpecInfo.cpp
   src/v20190103/model/Step.cpp
   src/v20190103/model/NodeSpecFamily.cpp
@@ -787,6 +792,7 @@ set(emr_src
   src/v20190103/model/GroupInfos.cpp
   src/v20190103/model/VirtualPrivateCloud.cpp
   src/v20190103/model/ResizeDataDisksRequest.cpp
+  src/v20190103/model/ModifyAirflowDagSourceRequest.cpp
   src/v20190103/model/ScaleOutClusterResponse.cpp
   src/v20190103/model/CFSTurboVolume.cpp
   src/v20190103/model/CreateSLInstanceRequest.cpp
@@ -864,8 +870,10 @@ set(emr_src
   src/v20190103/model/ClusterRelationMeta.cpp
   src/v20190103/model/VolumeSetting.cpp
   src/v20190103/model/TerminateSLInstanceResponse.cpp
+  src/v20190103/model/DescribeAirflowDagSourceRequest.cpp
   src/v20190103/model/OtherAccountInfo.cpp
   src/v20190103/model/DescribeAutoScaleStrategiesRequest.cpp
+  src/v20190103/model/ModifyAirflowDagSourceResponse.cpp
   src/v20190103/model/NodeSpecDiskV2.cpp
   src/v20190103/model/DeployYarnConfResponse.cpp
   src/v20190103/model/DeleteUserManagerUserListResponse.cpp

@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolParam.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWMCPToolDBConfig.h>
 
 
 namespace TencentCloud
@@ -283,15 +284,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
-                     * @return Status <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
+                     * 获取<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
+                     * @return Status <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
-                     * @param _status <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
+                     * 设置<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
+                     * @param _status <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -323,6 +324,48 @@ namespace TencentCloud
                      * 
                      */
                     bool CurrentVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>工具类型</p>
+                     * @return Type <p>工具类型</p>
+                     * 
+                     */
+                    std::string GetType() const;
+
+                    /**
+                     * 设置<p>工具类型</p>
+                     * @param _type <p>工具类型</p>
+                     * 
+                     */
+                    void SetType(const std::string& _type);
+
+                    /**
+                     * 判断参数 Type 是否已赋值
+                     * @return Type 是否已赋值
+                     * 
+                     */
+                    bool TypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据库配置</p>
+                     * @return DatabaseConfig <p>数据库配置</p>
+                     * 
+                     */
+                    AIGWMCPToolDBConfig GetDatabaseConfig() const;
+
+                    /**
+                     * 设置<p>数据库配置</p>
+                     * @param _databaseConfig <p>数据库配置</p>
+                     * 
+                     */
+                    void SetDatabaseConfig(const AIGWMCPToolDBConfig& _databaseConfig);
+
+                    /**
+                     * 判断参数 DatabaseConfig 是否已赋值
+                     * @return DatabaseConfig 是否已赋值
+                     * 
+                     */
+                    bool DatabaseConfigHasBeenSet() const;
 
                 private:
 
@@ -394,7 +437,7 @@ namespace TencentCloud
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
+                     * <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -404,6 +447,18 @@ namespace TencentCloud
                      */
                     std::string m_currentVersion;
                     bool m_currentVersionHasBeenSet;
+
+                    /**
+                     * <p>工具类型</p>
+                     */
+                    std::string m_type;
+                    bool m_typeHasBeenSet;
+
+                    /**
+                     * <p>数据库配置</p>
+                     */
+                    AIGWMCPToolDBConfig m_databaseConfig;
+                    bool m_databaseConfigHasBeenSet;
 
                 };
             }

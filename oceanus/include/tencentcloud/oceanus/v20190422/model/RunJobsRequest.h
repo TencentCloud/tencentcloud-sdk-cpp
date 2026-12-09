@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取批量启动作业的描述信息
-                     * @return RunJobDescriptions 批量启动作业的描述信息
+                     * 获取<p>批量启动作业的描述信息</p>
+                     * @return RunJobDescriptions <p>批量启动作业的描述信息</p>
                      * 
                      */
                     std::vector<RunJobDescription> GetRunJobDescriptions() const;
 
                     /**
-                     * 设置批量启动作业的描述信息
-                     * @param _runJobDescriptions 批量启动作业的描述信息
+                     * 设置<p>批量启动作业的描述信息</p>
+                     * @param _runJobDescriptions <p>批量启动作业的描述信息</p>
                      * 
                      */
                     void SetRunJobDescriptions(const std::vector<RunJobDescription>& _runJobDescriptions);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool RunJobDescriptionsHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 批量启动作业的描述信息
+                     * <p>批量启动作业的描述信息</p>
                      */
                     std::vector<RunJobDescription> m_runJobDescriptions;
                     bool m_runJobDescriptionsHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;

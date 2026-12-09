@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取柱状图间隔时间差，单位ms
-                     * @return Interval 柱状图间隔时间差，单位ms
+                     * 获取<p>柱状图间隔时间差，单位ms</p>
+                     * @return Interval <p>柱状图间隔时间差，单位ms</p>
                      * 
                      */
                     int64_t GetInterval() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool IntervalHasBeenSet() const;
 
                     /**
-                     * 获取满足条件的日志条数
-                     * @return TotalCount 满足条件的日志条数
+                     * 获取<p>满足条件的日志条数</p>
+                     * @return TotalCount <p>满足条件的日志条数</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取注意：此字段可能返回 null，表示取不到有效值
-                     * @return HistogramInfos 注意：此字段可能返回 null，表示取不到有效值
+                     * 获取<p>注意：此字段可能返回 null，表示取不到有效值</p>
+                     * @return HistogramInfos <p>注意：此字段可能返回 null，表示取不到有效值</p>
                      * 
                      */
                     std::vector<AccessHistogramItem> GetHistogramInfos() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 柱状图间隔时间差，单位ms
+                     * <p>柱状图间隔时间差，单位ms</p>
                      */
                     int64_t m_interval;
                     bool m_intervalHasBeenSet;
 
                     /**
-                     * 满足条件的日志条数
+                     * <p>满足条件的日志条数</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 注意：此字段可能返回 null，表示取不到有效值
+                     * <p>注意：此字段可能返回 null，表示取不到有效值</p>
                      */
                     std::vector<AccessHistogramItem> m_histogramInfos;
                     bool m_histogramInfosHasBeenSet;

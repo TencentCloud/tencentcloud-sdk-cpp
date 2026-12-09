@@ -64,7 +64,9 @@ CreateJobConfigRequest::CreateJobConfigRequest() :
     m_variableReplaceModeHasBeenSet(false),
     m_operatorNameHasBeenSet(false),
     m_configScopeHasBeenSet(false),
-    m_stateCOSBucketHasBeenSet(false)
+    m_stateCOSBucketHasBeenSet(false),
+    m_sessionClusterSerialIdHasBeenSet(false),
+    m_scheduleIntervalHasBeenSet(false)
 {
 }
 
@@ -433,6 +435,22 @@ string CreateJobConfigRequest::ToJsonString() const
         string key = "StateCOSBucket";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_stateCOSBucket.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sessionClusterSerialIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SessionClusterSerialId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_sessionClusterSerialId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_scheduleIntervalHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleInterval";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_scheduleInterval, allocator);
     }
 
 
@@ -1113,6 +1131,38 @@ void CreateJobConfigRequest::SetStateCOSBucket(const string& _stateCOSBucket)
 bool CreateJobConfigRequest::StateCOSBucketHasBeenSet() const
 {
     return m_stateCOSBucketHasBeenSet;
+}
+
+string CreateJobConfigRequest::GetSessionClusterSerialId() const
+{
+    return m_sessionClusterSerialId;
+}
+
+void CreateJobConfigRequest::SetSessionClusterSerialId(const string& _sessionClusterSerialId)
+{
+    m_sessionClusterSerialId = _sessionClusterSerialId;
+    m_sessionClusterSerialIdHasBeenSet = true;
+}
+
+bool CreateJobConfigRequest::SessionClusterSerialIdHasBeenSet() const
+{
+    return m_sessionClusterSerialIdHasBeenSet;
+}
+
+int64_t CreateJobConfigRequest::GetScheduleInterval() const
+{
+    return m_scheduleInterval;
+}
+
+void CreateJobConfigRequest::SetScheduleInterval(const int64_t& _scheduleInterval)
+{
+    m_scheduleInterval = _scheduleInterval;
+    m_scheduleIntervalHasBeenSet = true;
+}
+
+bool CreateJobConfigRequest::ScheduleIntervalHasBeenSet() const
+{
+    return m_scheduleIntervalHasBeenSet;
 }
 
 

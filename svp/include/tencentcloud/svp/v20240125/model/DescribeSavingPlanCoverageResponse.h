@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取节省计划覆盖率明细数据
-                     * @return DetailSet 节省计划覆盖率明细数据
+                     * 获取<p>节省计划覆盖率明细数据</p>
+                     * @return DetailSet <p>节省计划覆盖率明细数据</p>
                      * 
                      */
                     std::vector<SavingPlanCoverageDetail> GetDetailSet() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool DetailSetHasBeenSet() const;
 
                     /**
-                     * 获取节省计划覆盖率聚合数据
-                     * @return RateSet 节省计划覆盖率聚合数据
+                     * 获取<p>节省计划覆盖率聚合数据</p>
+                     * @return RateSet <p>节省计划覆盖率聚合数据</p>
                      * 
                      */
                     std::vector<SavingPlanCoverageRate> GetRateSet() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool RateSetHasBeenSet() const;
 
                     /**
-                     * 获取查询命中的节省计划覆盖率明细数据总条数
-                     * @return TotalCount 查询命中的节省计划覆盖率明细数据总条数
+                     * 获取<p>查询命中的节省计划覆盖率明细数据总条数</p>
+                     * @return TotalCount <p>查询命中的节省计划覆盖率明细数据总条数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -90,19 +90,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 节省计划覆盖率明细数据
+                     * <p>节省计划覆盖率明细数据</p>
                      */
                     std::vector<SavingPlanCoverageDetail> m_detailSet;
                     bool m_detailSetHasBeenSet;
 
                     /**
-                     * 节省计划覆盖率聚合数据
+                     * <p>节省计划覆盖率聚合数据</p>
                      */
                     std::vector<SavingPlanCoverageRate> m_rateSet;
                     bool m_rateSetHasBeenSet;
 
                     /**
-                     * 查询命中的节省计划覆盖率明细数据总条数
+                     * <p>查询命中的节省计划覆盖率明细数据总条数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

@@ -187,6 +187,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/ModifySecurityAPIServiceRequest.h
   include/tencentcloud/teo/v20220901/model/CreateInferenceAPITokenResponse.h
   include/tencentcloud/teo/v20220901/model/InferenceServiceDeploymentLogInfo.h
+  include/tencentcloud/teo/v20220901/model/LogStoreDeliveryInfo.h
   include/tencentcloud/teo/v20220901/model/StandardDebugParameters.h
   include/tencentcloud/teo/v20220901/model/ConfigGroupVersionInfo.h
   include/tencentcloud/teo/v20220901/model/VerifyOwnershipResponse.h
@@ -1133,6 +1134,7 @@ set(teo_src
   src/v20220901/model/ModifySecurityAPIServiceRequest.cpp
   src/v20220901/model/CreateInferenceAPITokenResponse.cpp
   src/v20220901/model/InferenceServiceDeploymentLogInfo.cpp
+  src/v20220901/model/LogStoreDeliveryInfo.cpp
   src/v20220901/model/StandardDebugParameters.cpp
   src/v20220901/model/ConfigGroupVersionInfo.cpp
   src/v20220901/model/VerifyOwnershipResponse.cpp

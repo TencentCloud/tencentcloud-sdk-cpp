@@ -26,6 +26,7 @@
 #include <tencentcloud/cngw/v20230418/model/AIGWHealthCheckSetting.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWLogConfig.h>
 #include <tencentcloud/cngw/v20230418/model/AIGWMCPServerParamRewriteConfig.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWDBMappingConfig.h>
 
 
 namespace TencentCloud
@@ -111,15 +112,15 @@ namespace TencentCloud
                     bool ServerIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li></ul>
-                     * @return UpstreamType <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li></ul>
+                     * 获取<p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li><li>Database： 数据库</li></ul>
+                     * @return UpstreamType <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li><li>Database： 数据库</li></ul>
                      * 
                      */
                     std::string GetUpstreamType() const;
 
                     /**
-                     * 设置<p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li></ul>
-                     * @param _upstreamType <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li></ul>
+                     * 设置<p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li><li>Database： 数据库</li></ul>
+                     * @param _upstreamType <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li><li>Database： 数据库</li></ul>
                      * 
                      */
                     void SetUpstreamType(const std::string& _upstreamType);
@@ -341,6 +342,48 @@ namespace TencentCloud
                      */
                     bool ParamRewriteConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Rest2MCP类型服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * @return ResponseContentType <p>Rest2MCP类型服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * 
+                     */
+                    std::string GetResponseContentType() const;
+
+                    /**
+                     * 设置<p>Rest2MCP类型服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * @param _responseContentType <p>Rest2MCP类型服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     * 
+                     */
+                    void SetResponseContentType(const std::string& _responseContentType);
+
+                    /**
+                     * 判断参数 ResponseContentType 是否已赋值
+                     * @return ResponseContentType 是否已赋值
+                     * 
+                     */
+                    bool ResponseContentTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据库映射配置</p>
+                     * @return MappingConfig <p>数据库映射配置</p>
+                     * 
+                     */
+                    AIGWDBMappingConfig GetMappingConfig() const;
+
+                    /**
+                     * 设置<p>数据库映射配置</p>
+                     * @param _mappingConfig <p>数据库映射配置</p>
+                     * 
+                     */
+                    void SetMappingConfig(const AIGWDBMappingConfig& _mappingConfig);
+
+                    /**
+                     * 判断参数 MappingConfig 是否已赋值
+                     * @return MappingConfig 是否已赋值
+                     * 
+                     */
+                    bool MappingConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -362,7 +405,7 @@ namespace TencentCloud
                     bool m_serverIdHasBeenSet;
 
                     /**
-                     * <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li></ul>
+                     * <p>后端类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Registry： 普通注册中心</li><li>HostIP： 域名或ip</li><li>VirtualMCPServer： 虚拟MCPServer</li><li>DNS： 私有域名</li><li>Kubernetes： Kubernetes服务</li><li>Database： 数据库</li></ul>
                      */
                     std::string m_upstreamType;
                     bool m_upstreamTypeHasBeenSet;
@@ -426,6 +469,18 @@ namespace TencentCloud
                      */
                     AIGWMCPServerParamRewriteConfig m_paramRewriteConfig;
                     bool m_paramRewriteConfigHasBeenSet;
+
+                    /**
+                     * <p>Rest2MCP类型服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+                     */
+                    std::string m_responseContentType;
+                    bool m_responseContentTypeHasBeenSet;
+
+                    /**
+                     * <p>数据库映射配置</p>
+                     */
+                    AIGWDBMappingConfig m_mappingConfig;
+                    bool m_mappingConfigHasBeenSet;
 
                 };
             }

@@ -24,8 +24,8 @@ using namespace std;
 
 DescribeCloudNativeAPIGatewayAIQuotaListRequest::DescribeCloudNativeAPIGatewayAIQuotaListRequest() :
     m_gatewayIdHasBeenSet(false),
-    m_offsetHasBeenSet(false),
     m_limitHasBeenSet(false),
+    m_offsetHasBeenSet(false),
     m_keywordHasBeenSet(false),
     m_filtersHasBeenSet(false),
     m_alarmLevelsHasBeenSet(false)
@@ -47,20 +47,20 @@ string DescribeCloudNativeAPIGatewayAIQuotaListRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_gatewayId.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_offsetHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Offset";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_offset, allocator);
-    }
-
     if (m_limitHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "Limit";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_limit, allocator);
+    }
+
+    if (m_offsetHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Offset";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_offset, allocator);
     }
 
     if (m_keywordHasBeenSet)
@@ -123,22 +123,6 @@ bool DescribeCloudNativeAPIGatewayAIQuotaListRequest::GatewayIdHasBeenSet() cons
     return m_gatewayIdHasBeenSet;
 }
 
-uint64_t DescribeCloudNativeAPIGatewayAIQuotaListRequest::GetOffset() const
-{
-    return m_offset;
-}
-
-void DescribeCloudNativeAPIGatewayAIQuotaListRequest::SetOffset(const uint64_t& _offset)
-{
-    m_offset = _offset;
-    m_offsetHasBeenSet = true;
-}
-
-bool DescribeCloudNativeAPIGatewayAIQuotaListRequest::OffsetHasBeenSet() const
-{
-    return m_offsetHasBeenSet;
-}
-
 uint64_t DescribeCloudNativeAPIGatewayAIQuotaListRequest::GetLimit() const
 {
     return m_limit;
@@ -153,6 +137,22 @@ void DescribeCloudNativeAPIGatewayAIQuotaListRequest::SetLimit(const uint64_t& _
 bool DescribeCloudNativeAPIGatewayAIQuotaListRequest::LimitHasBeenSet() const
 {
     return m_limitHasBeenSet;
+}
+
+uint64_t DescribeCloudNativeAPIGatewayAIQuotaListRequest::GetOffset() const
+{
+    return m_offset;
+}
+
+void DescribeCloudNativeAPIGatewayAIQuotaListRequest::SetOffset(const uint64_t& _offset)
+{
+    m_offset = _offset;
+    m_offsetHasBeenSet = true;
+}
+
+bool DescribeCloudNativeAPIGatewayAIQuotaListRequest::OffsetHasBeenSet() const
+{
+    return m_offsetHasBeenSet;
 }
 
 string DescribeCloudNativeAPIGatewayAIQuotaListRequest::GetKeyword() const

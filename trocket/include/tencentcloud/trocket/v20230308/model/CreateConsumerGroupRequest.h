@@ -254,6 +254,48 @@ namespace TencentCloud
                      */
                     bool DeadLetterTargetTopicHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否开启通配符订阅</p><p>默认值：false</p>
+                     * @return LiteSubWildcard <p>是否开启通配符订阅</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetLiteSubWildcard() const;
+
+                    /**
+                     * 设置<p>是否开启通配符订阅</p><p>默认值：false</p>
+                     * @param _liteSubWildcard <p>是否开启通配符订阅</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetLiteSubWildcard(const bool& _liteSubWildcard);
+
+                    /**
+                     * 判断参数 LiteSubWildcard 是否已赋值
+                     * @return LiteSubWildcard 是否已赋值
+                     * 
+                     */
+                    bool LiteSubWildcardHasBeenSet() const;
+
+                    /**
+                     * 获取<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+                     * @return LiteSubModel <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+                     * 
+                     */
+                    std::string GetLiteSubModel() const;
+
+                    /**
+                     * 设置<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+                     * @param _liteSubModel <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+                     * 
+                     */
+                    void SetLiteSubModel(const std::string& _liteSubModel);
+
+                    /**
+                     * 判断参数 LiteSubModel 是否已赋值
+                     * @return LiteSubModel 是否已赋值
+                     * 
+                     */
+                    bool LiteSubModelHasBeenSet() const;
+
                 private:
 
                     /**
@@ -315,6 +357,18 @@ namespace TencentCloud
                      */
                     std::string m_deadLetterTargetTopic;
                     bool m_deadLetterTargetTopicHasBeenSet;
+
+                    /**
+                     * <p>是否开启通配符订阅</p><p>默认值：false</p>
+                     */
+                    bool m_liteSubWildcard;
+                    bool m_liteSubWildcardHasBeenSet;
+
+                    /**
+                     * <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+                     */
+                    std::string m_liteSubModel;
+                    bool m_liteSubModelHasBeenSet;
 
                 };
             }

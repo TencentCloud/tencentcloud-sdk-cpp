@@ -27,10 +27,10 @@ CreateCloudNativeAPIGatewayConsumerRequest::CreateCloudNativeAPIGatewayConsumerR
     m_nameHasBeenSet(false),
     m_priorityHasBeenSet(false),
     m_descriptionHasBeenSet(false),
-    m_secretBindTypeHasBeenSet(false),
-    m_autoSecretKeyHasBeenSet(false),
     m_operationSourceHasBeenSet(false),
-    m_statusHasBeenSet(false)
+    m_statusHasBeenSet(false),
+    m_secretBindTypeHasBeenSet(false),
+    m_autoSecretKeyHasBeenSet(false)
 {
 }
 
@@ -73,6 +73,22 @@ string CreateCloudNativeAPIGatewayConsumerRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_operationSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OperationSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_operationSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_statusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Status";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_secretBindTypeHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -88,22 +104,6 @@ string CreateCloudNativeAPIGatewayConsumerRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_autoSecretKey.ToJsonObject(d[key.c_str()], allocator);
-    }
-
-    if (m_operationSourceHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "OperationSource";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_operationSource.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_statusHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Status";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -178,38 +178,6 @@ bool CreateCloudNativeAPIGatewayConsumerRequest::DescriptionHasBeenSet() const
     return m_descriptionHasBeenSet;
 }
 
-string CreateCloudNativeAPIGatewayConsumerRequest::GetSecretBindType() const
-{
-    return m_secretBindType;
-}
-
-void CreateCloudNativeAPIGatewayConsumerRequest::SetSecretBindType(const string& _secretBindType)
-{
-    m_secretBindType = _secretBindType;
-    m_secretBindTypeHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayConsumerRequest::SecretBindTypeHasBeenSet() const
-{
-    return m_secretBindTypeHasBeenSet;
-}
-
-AutoSecretKey CreateCloudNativeAPIGatewayConsumerRequest::GetAutoSecretKey() const
-{
-    return m_autoSecretKey;
-}
-
-void CreateCloudNativeAPIGatewayConsumerRequest::SetAutoSecretKey(const AutoSecretKey& _autoSecretKey)
-{
-    m_autoSecretKey = _autoSecretKey;
-    m_autoSecretKeyHasBeenSet = true;
-}
-
-bool CreateCloudNativeAPIGatewayConsumerRequest::AutoSecretKeyHasBeenSet() const
-{
-    return m_autoSecretKeyHasBeenSet;
-}
-
 string CreateCloudNativeAPIGatewayConsumerRequest::GetOperationSource() const
 {
     return m_operationSource;
@@ -240,6 +208,38 @@ void CreateCloudNativeAPIGatewayConsumerRequest::SetStatus(const string& _status
 bool CreateCloudNativeAPIGatewayConsumerRequest::StatusHasBeenSet() const
 {
     return m_statusHasBeenSet;
+}
+
+string CreateCloudNativeAPIGatewayConsumerRequest::GetSecretBindType() const
+{
+    return m_secretBindType;
+}
+
+void CreateCloudNativeAPIGatewayConsumerRequest::SetSecretBindType(const string& _secretBindType)
+{
+    m_secretBindType = _secretBindType;
+    m_secretBindTypeHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayConsumerRequest::SecretBindTypeHasBeenSet() const
+{
+    return m_secretBindTypeHasBeenSet;
+}
+
+AutoSecretKey CreateCloudNativeAPIGatewayConsumerRequest::GetAutoSecretKey() const
+{
+    return m_autoSecretKey;
+}
+
+void CreateCloudNativeAPIGatewayConsumerRequest::SetAutoSecretKey(const AutoSecretKey& _autoSecretKey)
+{
+    m_autoSecretKey = _autoSecretKey;
+    m_autoSecretKeyHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewayConsumerRequest::AutoSecretKeyHasBeenSet() const
+{
+    return m_autoSecretKeyHasBeenSet;
 }
 
 

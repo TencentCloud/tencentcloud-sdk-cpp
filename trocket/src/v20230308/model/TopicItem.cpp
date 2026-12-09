@@ -33,7 +33,9 @@ TopicItem::TopicItem() :
     m_msgTTLHasBeenSet(false),
     m_tagListHasBeenSet(false),
     m_autoExpireDeleteHasBeenSet(false),
-    m_autoExpireTimeHasBeenSet(false)
+    m_autoExpireTimeHasBeenSet(false),
+    m_createTimeHasBeenSet(false),
+    m_updateTimeHasBeenSet(false)
 {
 }
 
@@ -182,6 +184,26 @@ CoreInternalOutcome TopicItem::Deserialize(const rapidjson::Value &value)
         m_autoExpireTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("CreateTime") && !value["CreateTime"].IsNull())
+    {
+        if (!value["CreateTime"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TopicItem.CreateTime` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_createTime = value["CreateTime"].GetInt64();
+        m_createTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("UpdateTime") && !value["UpdateTime"].IsNull())
+    {
+        if (!value["UpdateTime"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TopicItem.UpdateTime` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_updateTime = value["UpdateTime"].GetInt64();
+        m_updateTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -298,6 +320,22 @@ void TopicItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "AutoExpireTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_autoExpireTime, allocator);
+    }
+
+    if (m_createTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_createTime, allocator);
+    }
+
+    if (m_updateTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UpdateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_updateTime, allocator);
     }
 
 }
@@ -509,5 +547,37 @@ void TopicItem::SetAutoExpireTime(const uint64_t& _autoExpireTime)
 bool TopicItem::AutoExpireTimeHasBeenSet() const
 {
     return m_autoExpireTimeHasBeenSet;
+}
+
+int64_t TopicItem::GetCreateTime() const
+{
+    return m_createTime;
+}
+
+void TopicItem::SetCreateTime(const int64_t& _createTime)
+{
+    m_createTime = _createTime;
+    m_createTimeHasBeenSet = true;
+}
+
+bool TopicItem::CreateTimeHasBeenSet() const
+{
+    return m_createTimeHasBeenSet;
+}
+
+int64_t TopicItem::GetUpdateTime() const
+{
+    return m_updateTime;
+}
+
+void TopicItem::SetUpdateTime(const int64_t& _updateTime)
+{
+    m_updateTime = _updateTime;
+    m_updateTimeHasBeenSet = true;
+}
+
+bool TopicItem::UpdateTimeHasBeenSet() const
+{
+    return m_updateTimeHasBeenSet;
 }
 

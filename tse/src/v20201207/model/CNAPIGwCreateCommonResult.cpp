@@ -22,7 +22,8 @@ using namespace std;
 
 CNAPIGwCreateCommonResult::CNAPIGwCreateCommonResult() :
     m_iDHasBeenSet(false),
-    m_successHasBeenSet(false)
+    m_successHasBeenSet(false),
+    m_probeHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,23 @@ CoreInternalOutcome CNAPIGwCreateCommonResult::Deserialize(const rapidjson::Valu
         m_successHasBeenSet = true;
     }
 
+    if (value.HasMember("Probe") && !value["Probe"].IsNull())
+    {
+        if (!value["Probe"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwCreateCommonResult.Probe` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_probe.Deserialize(value["Probe"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_probeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +90,15 @@ void CNAPIGwCreateCommonResult::ToJsonObject(rapidjson::Value &value, rapidjson:
         string key = "Success";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_success, allocator);
+    }
+
+    if (m_probeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Probe";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_probe.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -107,5 +134,21 @@ void CNAPIGwCreateCommonResult::SetSuccess(const bool& _success)
 bool CNAPIGwCreateCommonResult::SuccessHasBeenSet() const
 {
     return m_successHasBeenSet;
+}
+
+AIGWAISourceProbeInfo CNAPIGwCreateCommonResult::GetProbe() const
+{
+    return m_probe;
+}
+
+void CNAPIGwCreateCommonResult::SetProbe(const AIGWAISourceProbeInfo& _probe)
+{
+    m_probe = _probe;
+    m_probeHasBeenSet = true;
+}
+
+bool CNAPIGwCreateCommonResult::ProbeHasBeenSet() const
+{
+    return m_probeHasBeenSet;
 }
 

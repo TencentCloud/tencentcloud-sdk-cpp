@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取任务 ID
-                     * @return JobId 任务 ID
+                     * 获取<p>任务 ID</p>
+                     * @return JobId <p>任务 ID</p>
                      * 
                      */
                     uint64_t GetJobId() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取任务详情数组
-                     * @return DetailList 任务详情数组
+                     * 获取<p>任务详情数组</p>
+                     * @return DetailList <p>任务详情数组</p>
                      * 
                      */
                     std::vector<DeleteDomainBatchDetail> GetDetailList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 任务 ID
+                     * <p>任务 ID</p>
                      */
                     uint64_t m_jobId;
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * 任务详情数组
+                     * <p>任务详情数组</p>
                      */
                     std::vector<DeleteDomainBatchDetail> m_detailList;
                     bool m_detailListHasBeenSet;

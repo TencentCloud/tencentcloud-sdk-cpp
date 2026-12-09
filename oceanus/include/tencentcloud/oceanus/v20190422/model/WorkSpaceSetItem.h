@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/oceanus/v20190422/model/ClusterGroupSetItem.h>
 #include <tencentcloud/oceanus/v20190422/model/RoleAuth.h>
+#include <tencentcloud/oceanus/v20190422/model/Tag.h>
 
 
 namespace TencentCloud
@@ -49,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return SerialId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return SerialId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetSerialId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _serialId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _serialId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetSerialId(const std::string& _serialId);
@@ -70,15 +71,15 @@ namespace TencentCloud
                     bool SerialIdHasBeenSet() const;
 
                     /**
-                     * 获取用户 APPID
-                     * @return AppId 用户 APPID
+                     * 获取<p>用户 APPID</p>
+                     * @return AppId <p>用户 APPID</p>
                      * 
                      */
                     int64_t GetAppId() const;
 
                     /**
-                     * 设置用户 APPID
-                     * @param _appId 用户 APPID
+                     * 设置<p>用户 APPID</p>
+                     * @param _appId <p>用户 APPID</p>
                      * 
                      */
                     void SetAppId(const int64_t& _appId);
@@ -91,15 +92,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取主账号 UIN
-                     * @return OwnerUin 主账号 UIN
+                     * 获取<p>主账号 UIN</p>
+                     * @return OwnerUin <p>主账号 UIN</p>
                      * 
                      */
                     std::string GetOwnerUin() const;
 
                     /**
-                     * 设置主账号 UIN
-                     * @param _ownerUin 主账号 UIN
+                     * 设置<p>主账号 UIN</p>
+                     * @param _ownerUin <p>主账号 UIN</p>
                      * 
                      */
                     void SetOwnerUin(const std::string& _ownerUin);
@@ -112,15 +113,15 @@ namespace TencentCloud
                     bool OwnerUinHasBeenSet() const;
 
                     /**
-                     * 获取创建者 UIN
-                     * @return CreatorUin 创建者 UIN
+                     * 获取<p>创建者 UIN</p>
+                     * @return CreatorUin <p>创建者 UIN</p>
                      * 
                      */
                     std::string GetCreatorUin() const;
 
                     /**
-                     * 设置创建者 UIN
-                     * @param _creatorUin 创建者 UIN
+                     * 设置<p>创建者 UIN</p>
+                     * @param _creatorUin <p>创建者 UIN</p>
                      * 
                      */
                     void SetCreatorUin(const std::string& _creatorUin);
@@ -133,15 +134,15 @@ namespace TencentCloud
                     bool CreatorUinHasBeenSet() const;
 
                     /**
-                     * 获取工作空间名称
-                     * @return WorkSpaceName 工作空间名称
+                     * 获取<p>工作空间名称</p>
+                     * @return WorkSpaceName <p>工作空间名称</p>
                      * 
                      */
                     std::string GetWorkSpaceName() const;
 
                     /**
-                     * 设置工作空间名称
-                     * @param _workSpaceName 工作空间名称
+                     * 设置<p>工作空间名称</p>
+                     * @param _workSpaceName <p>工作空间名称</p>
                      * 
                      */
                     void SetWorkSpaceName(const std::string& _workSpaceName);
@@ -154,15 +155,15 @@ namespace TencentCloud
                     bool WorkSpaceNameHasBeenSet() const;
 
                     /**
-                     * 获取区域
-                     * @return Region 区域
+                     * 获取<p>区域</p>
+                     * @return Region <p>区域</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置区域
-                     * @param _region 区域
+                     * 设置<p>区域</p>
+                     * @param _region <p>区域</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -175,15 +176,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
-                     * @return CreateTime 创建时间
+                     * 获取<p>创建时间</p>
+                     * @return CreateTime <p>创建时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置创建时间
-                     * @param _createTime 创建时间
+                     * 设置<p>创建时间</p>
+                     * @param _createTime <p>创建时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -196,15 +197,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取更新时间
-                     * @return UpdateTime 更新时间
+                     * 获取<p>更新时间</p>
+                     * @return UpdateTime <p>更新时间</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置更新时间
-                     * @param _updateTime 更新时间
+                     * 设置<p>更新时间</p>
+                     * @param _updateTime <p>更新时间</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -217,15 +218,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取1 未初始化 2 可用  -1 已删除
-                     * @return Status 1 未初始化 2 可用  -1 已删除
+                     * 获取<p>1 未初始化 2 可用  -1 已删除</p>
+                     * @return Status <p>1 未初始化 2 可用  -1 已删除</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置1 未初始化 2 可用  -1 已删除
-                     * @param _status 1 未初始化 2 可用  -1 已删除
+                     * 设置<p>1 未初始化 2 可用  -1 已删除</p>
+                     * @param _status <p>1 未初始化 2 可用  -1 已删除</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -238,15 +239,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取工作空间描述
-                     * @return Description 工作空间描述
+                     * 获取<p>工作空间描述</p>
+                     * @return Description <p>工作空间描述</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置工作空间描述
-                     * @param _description 工作空间描述
+                     * 设置<p>工作空间描述</p>
+                     * @param _description <p>工作空间描述</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -259,15 +260,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取工作空间包含集群信息
-                     * @return ClusterGroupSetItem 工作空间包含集群信息
+                     * 获取<p>工作空间包含集群信息</p>
+                     * @return ClusterGroupSetItem <p>工作空间包含集群信息</p>
                      * 
                      */
                     std::vector<ClusterGroupSetItem> GetClusterGroupSetItem() const;
 
                     /**
-                     * 设置工作空间包含集群信息
-                     * @param _clusterGroupSetItem 工作空间包含集群信息
+                     * 设置<p>工作空间包含集群信息</p>
+                     * @param _clusterGroupSetItem <p>工作空间包含集群信息</p>
                      * 
                      */
                     void SetClusterGroupSetItem(const std::vector<ClusterGroupSetItem>& _clusterGroupSetItem);
@@ -280,15 +281,15 @@ namespace TencentCloud
                     bool ClusterGroupSetItemHasBeenSet() const;
 
                     /**
-                     * 获取工作空间角色的信息
-                     * @return RoleAuth 工作空间角色的信息
+                     * 获取<p>工作空间角色的信息</p>
+                     * @return RoleAuth <p>工作空间角色的信息</p>
                      * 
                      */
                     std::vector<RoleAuth> GetRoleAuth() const;
 
                     /**
-                     * 设置工作空间角色的信息
-                     * @param _roleAuth 工作空间角色的信息
+                     * 设置<p>工作空间角色的信息</p>
+                     * @param _roleAuth <p>工作空间角色的信息</p>
                      * 
                      */
                     void SetRoleAuth(const std::vector<RoleAuth>& _roleAuth);
@@ -301,15 +302,15 @@ namespace TencentCloud
                     bool RoleAuthHasBeenSet() const;
 
                     /**
-                     * 获取工作空间成员数量
-                     * @return RoleAuthCount 工作空间成员数量
+                     * 获取<p>工作空间成员数量</p>
+                     * @return RoleAuthCount <p>工作空间成员数量</p>
                      * 
                      */
                     int64_t GetRoleAuthCount() const;
 
                     /**
-                     * 设置工作空间成员数量
-                     * @param _roleAuthCount 工作空间成员数量
+                     * 设置<p>工作空间成员数量</p>
+                     * @param _roleAuthCount <p>工作空间成员数量</p>
                      * 
                      */
                     void SetRoleAuthCount(const int64_t& _roleAuthCount);
@@ -322,15 +323,15 @@ namespace TencentCloud
                     bool RoleAuthCountHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -343,18 +344,18 @@ namespace TencentCloud
                     bool WorkSpaceIdHasBeenSet() const;
 
                     /**
-                     * 获取1
+                     * 获取<p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return JobsCount 1
+                     * @return JobsCount <p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetJobsCount() const;
 
                     /**
-                     * 设置1
+                     * 设置<p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _jobsCount 1
+                     * @param _jobsCount <p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -367,98 +368,130 @@ namespace TencentCloud
                      */
                     bool JobsCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return Tags <p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<Tag> GetTags() const;
+
+                    /**
+                     * 设置<p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _tags <p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetTags(const std::vector<Tag>& _tags);
+
+                    /**
+                     * 判断参数 Tags 是否已赋值
+                     * @return Tags 是否已赋值
+                     * 
+                     */
+                    bool TagsHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_serialId;
                     bool m_serialIdHasBeenSet;
 
                     /**
-                     * 用户 APPID
+                     * <p>用户 APPID</p>
                      */
                     int64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * 主账号 UIN
+                     * <p>主账号 UIN</p>
                      */
                     std::string m_ownerUin;
                     bool m_ownerUinHasBeenSet;
 
                     /**
-                     * 创建者 UIN
+                     * <p>创建者 UIN</p>
                      */
                     std::string m_creatorUin;
                     bool m_creatorUinHasBeenSet;
 
                     /**
-                     * 工作空间名称
+                     * <p>工作空间名称</p>
                      */
                     std::string m_workSpaceName;
                     bool m_workSpaceNameHasBeenSet;
 
                     /**
-                     * 区域
+                     * <p>区域</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 更新时间
+                     * <p>更新时间</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * 1 未初始化 2 可用  -1 已删除
+                     * <p>1 未初始化 2 可用  -1 已删除</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 工作空间描述
+                     * <p>工作空间描述</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 工作空间包含集群信息
+                     * <p>工作空间包含集群信息</p>
                      */
                     std::vector<ClusterGroupSetItem> m_clusterGroupSetItem;
                     bool m_clusterGroupSetItemHasBeenSet;
 
                     /**
-                     * 工作空间角色的信息
+                     * <p>工作空间角色的信息</p>
                      */
                     std::vector<RoleAuth> m_roleAuth;
                     bool m_roleAuthHasBeenSet;
 
                     /**
-                     * 工作空间成员数量
+                     * <p>工作空间成员数量</p>
                      */
                     int64_t m_roleAuthCount;
                     bool m_roleAuthCountHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;
 
                     /**
-                     * 1
+                     * <p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_jobsCount;
                     bool m_jobsCountHasBeenSet;
+
+                    /**
+                     * <p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<Tag> m_tags;
+                    bool m_tagsHasBeenSet;
 
                 };
             }

@@ -26,7 +26,8 @@ FetchSqlGatewayStatementResultRequest::FetchSqlGatewayStatementResultRequest() :
     m_clusterIdHasBeenSet(false),
     m_sessionIdHasBeenSet(false),
     m_operationHandleIdHasBeenSet(false),
-    m_resultUriHasBeenSet(false)
+    m_resultUriHasBeenSet(false),
+    m_flinkVersionHasBeenSet(false)
 {
 }
 
@@ -67,6 +68,14 @@ string FetchSqlGatewayStatementResultRequest::ToJsonString() const
         string key = "ResultUri";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_resultUri.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_flinkVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FlinkVersion";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_flinkVersion.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -139,6 +148,22 @@ void FetchSqlGatewayStatementResultRequest::SetResultUri(const string& _resultUr
 bool FetchSqlGatewayStatementResultRequest::ResultUriHasBeenSet() const
 {
     return m_resultUriHasBeenSet;
+}
+
+string FetchSqlGatewayStatementResultRequest::GetFlinkVersion() const
+{
+    return m_flinkVersion;
+}
+
+void FetchSqlGatewayStatementResultRequest::SetFlinkVersion(const string& _flinkVersion)
+{
+    m_flinkVersion = _flinkVersion;
+    m_flinkVersionHasBeenSet = true;
+}
+
+bool FetchSqlGatewayStatementResultRequest::FlinkVersionHasBeenSet() const
+{
+    return m_flinkVersionHasBeenSet;
 }
 
 

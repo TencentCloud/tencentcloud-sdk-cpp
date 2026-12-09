@@ -31,7 +31,9 @@ CreateUserGroupRequest::CreateUserGroupRequest() :
     m_intentRoutersHasBeenSet(false),
     m_keyIdsHasBeenSet(false),
     m_modelsHasBeenSet(false),
-    m_tagsHasBeenSet(false)
+    m_tagsHasBeenSet(false),
+    m_rotationConfigHasBeenSet(false),
+    m_qoSPriorityHasBeenSet(false)
 {
 }
 
@@ -134,6 +136,23 @@ string CreateUserGroupRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_rotationConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RotationConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_rotationConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_qoSPriorityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QoSPriority";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_qoSPriority, allocator);
     }
 
 
@@ -286,6 +305,38 @@ void CreateUserGroupRequest::SetTags(const vector<TagInfo>& _tags)
 bool CreateUserGroupRequest::TagsHasBeenSet() const
 {
     return m_tagsHasBeenSet;
+}
+
+RotationConfig CreateUserGroupRequest::GetRotationConfig() const
+{
+    return m_rotationConfig;
+}
+
+void CreateUserGroupRequest::SetRotationConfig(const RotationConfig& _rotationConfig)
+{
+    m_rotationConfig = _rotationConfig;
+    m_rotationConfigHasBeenSet = true;
+}
+
+bool CreateUserGroupRequest::RotationConfigHasBeenSet() const
+{
+    return m_rotationConfigHasBeenSet;
+}
+
+uint64_t CreateUserGroupRequest::GetQoSPriority() const
+{
+    return m_qoSPriority;
+}
+
+void CreateUserGroupRequest::SetQoSPriority(const uint64_t& _qoSPriority)
+{
+    m_qoSPriority = _qoSPriority;
+    m_qoSPriorityHasBeenSet = true;
+}
+
+bool CreateUserGroupRequest::QoSPriorityHasBeenSet() const
+{
+    return m_qoSPriorityHasBeenSet;
 }
 
 

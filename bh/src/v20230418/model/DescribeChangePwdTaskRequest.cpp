@@ -26,7 +26,8 @@ DescribeChangePwdTaskRequest::DescribeChangePwdTaskRequest() :
     m_filtersHasBeenSet(false),
     m_departmentIdHasBeenSet(false),
     m_offsetHasBeenSet(false),
-    m_limitHasBeenSet(false)
+    m_limitHasBeenSet(false),
+    m_clientPublicKeyHasBeenSet(false)
 {
 }
 
@@ -74,6 +75,14 @@ string DescribeChangePwdTaskRequest::ToJsonString() const
         string key = "Limit";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_limit, allocator);
+    }
+
+    if (m_clientPublicKeyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ClientPublicKey";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_clientPublicKey.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -146,6 +155,22 @@ void DescribeChangePwdTaskRequest::SetLimit(const uint64_t& _limit)
 bool DescribeChangePwdTaskRequest::LimitHasBeenSet() const
 {
     return m_limitHasBeenSet;
+}
+
+string DescribeChangePwdTaskRequest::GetClientPublicKey() const
+{
+    return m_clientPublicKey;
+}
+
+void DescribeChangePwdTaskRequest::SetClientPublicKey(const string& _clientPublicKey)
+{
+    m_clientPublicKey = _clientPublicKey;
+    m_clientPublicKeyHasBeenSet = true;
+}
+
+bool DescribeChangePwdTaskRequest::ClientPublicKeyHasBeenSet() const
+{
+    return m_clientPublicKeyHasBeenSet;
 }
 
 

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
-                     * @return DatePoint 聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
+                     * 获取<p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
+                     * @return DatePoint <p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
                      * 
                      */
                     std::string GetDatePoint() const;
 
                     /**
-                     * 设置聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
-                     * @param _datePoint 聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
+                     * 设置<p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
+                     * @param _datePoint <p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
                      * 
                      */
                     void SetDatePoint(const std::string& _datePoint);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DatePointHasBeenSet() const;
 
                     /**
-                     * 获取覆盖率结果，取值[0, 100]
-                     * @return Rate 覆盖率结果，取值[0, 100]
+                     * 获取<p>覆盖率结果，取值[0, 100]</p>
+                     * @return Rate <p>覆盖率结果，取值[0, 100]</p>
                      * 
                      */
                     double GetRate() const;
 
                     /**
-                     * 设置覆盖率结果，取值[0, 100]
-                     * @param _rate 覆盖率结果，取值[0, 100]
+                     * 设置<p>覆盖率结果，取值[0, 100]</p>
+                     * @param _rate <p>覆盖率结果，取值[0, 100]</p>
                      * 
                      */
                     void SetRate(const double& _rate);
@@ -88,19 +88,73 @@ namespace TencentCloud
                      */
                     bool RateHasBeenSet() const;
 
+                    /**
+                     * 获取<p>节省计划覆盖金额（即节省计划支付金额）</p>
+                     * @return SpCoveredAmount <p>节省计划覆盖金额（即节省计划支付金额）</p>
+                     * 
+                     */
+                    double GetSpCoveredAmount() const;
+
+                    /**
+                     * 设置<p>节省计划覆盖金额（即节省计划支付金额）</p>
+                     * @param _spCoveredAmount <p>节省计划覆盖金额（即节省计划支付金额）</p>
+                     * 
+                     */
+                    void SetSpCoveredAmount(const double& _spCoveredAmount);
+
+                    /**
+                     * 判断参数 SpCoveredAmount 是否已赋值
+                     * @return SpCoveredAmount 是否已赋值
+                     * 
+                     */
+                    bool SpCoveredAmountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>节省计划未覆盖金额（即优惠后总价）</p>
+                     * @return SpUncoveredAmount <p>节省计划未覆盖金额（即优惠后总价）</p>
+                     * 
+                     */
+                    double GetSpUncoveredAmount() const;
+
+                    /**
+                     * 设置<p>节省计划未覆盖金额（即优惠后总价）</p>
+                     * @param _spUncoveredAmount <p>节省计划未覆盖金额（即优惠后总价）</p>
+                     * 
+                     */
+                    void SetSpUncoveredAmount(const double& _spUncoveredAmount);
+
+                    /**
+                     * 判断参数 SpUncoveredAmount 是否已赋值
+                     * @return SpUncoveredAmount 是否已赋值
+                     * 
+                     */
+                    bool SpUncoveredAmountHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
+                     * <p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
                      */
                     std::string m_datePoint;
                     bool m_datePointHasBeenSet;
 
                     /**
-                     * 覆盖率结果，取值[0, 100]
+                     * <p>覆盖率结果，取值[0, 100]</p>
                      */
                     double m_rate;
                     bool m_rateHasBeenSet;
+
+                    /**
+                     * <p>节省计划覆盖金额（即节省计划支付金额）</p>
+                     */
+                    double m_spCoveredAmount;
+                    bool m_spCoveredAmountHasBeenSet;
+
+                    /**
+                     * <p>节省计划未覆盖金额（即优惠后总价）</p>
+                     */
+                    double m_spUncoveredAmount;
+                    bool m_spUncoveredAmountHasBeenSet;
 
                 };
             }

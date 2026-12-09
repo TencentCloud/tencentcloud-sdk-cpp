@@ -39,7 +39,8 @@ ModifyModelRouterAttributesRequest::ModifyModelRouterAttributesRequest() :
     m_schemaHasBeenSet(false),
     m_portHasBeenSet(false),
     m_realtimeConfigHasBeenSet(false),
-    m_qoSConfigHasBeenSet(false)
+    m_qoSConfigHasBeenSet(false),
+    m_inferenceTimeoutSecondsHasBeenSet(false)
 {
 }
 
@@ -194,6 +195,14 @@ string ModifyModelRouterAttributesRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_qoSConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_inferenceTimeoutSecondsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InferenceTimeoutSeconds";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_inferenceTimeoutSeconds, allocator);
     }
 
 
@@ -474,6 +483,22 @@ void ModifyModelRouterAttributesRequest::SetQoSConfig(const QoSConfig& _qoSConfi
 bool ModifyModelRouterAttributesRequest::QoSConfigHasBeenSet() const
 {
     return m_qoSConfigHasBeenSet;
+}
+
+int64_t ModifyModelRouterAttributesRequest::GetInferenceTimeoutSeconds() const
+{
+    return m_inferenceTimeoutSeconds;
+}
+
+void ModifyModelRouterAttributesRequest::SetInferenceTimeoutSeconds(const int64_t& _inferenceTimeoutSeconds)
+{
+    m_inferenceTimeoutSeconds = _inferenceTimeoutSeconds;
+    m_inferenceTimeoutSecondsHasBeenSet = true;
+}
+
+bool ModifyModelRouterAttributesRequest::InferenceTimeoutSecondsHasBeenSet() const
+{
+    return m_inferenceTimeoutSecondsHasBeenSet;
 }
 
 

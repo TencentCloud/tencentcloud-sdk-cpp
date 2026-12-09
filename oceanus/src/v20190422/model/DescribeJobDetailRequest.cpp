@@ -25,7 +25,8 @@ using namespace std;
 DescribeJobDetailRequest::DescribeJobDetailRequest() :
     m_pathHasBeenSet(false),
     m_jobSerialIdHasBeenSet(false),
-    m_methodHasBeenSet(false)
+    m_methodHasBeenSet(false),
+    m_jobInstanceSerialIdHasBeenSet(false)
 {
 }
 
@@ -58,6 +59,14 @@ string DescribeJobDetailRequest::ToJsonString() const
         string key = "Method";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_method.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_jobInstanceSerialIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobInstanceSerialId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_jobInstanceSerialId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -114,6 +123,22 @@ void DescribeJobDetailRequest::SetMethod(const string& _method)
 bool DescribeJobDetailRequest::MethodHasBeenSet() const
 {
     return m_methodHasBeenSet;
+}
+
+string DescribeJobDetailRequest::GetJobInstanceSerialId() const
+{
+    return m_jobInstanceSerialId;
+}
+
+void DescribeJobDetailRequest::SetJobInstanceSerialId(const string& _jobInstanceSerialId)
+{
+    m_jobInstanceSerialId = _jobInstanceSerialId;
+    m_jobInstanceSerialIdHasBeenSet = true;
+}
+
+bool DescribeJobDetailRequest::JobInstanceSerialIdHasBeenSet() const
+{
+    return m_jobInstanceSerialIdHasBeenSet;
 }
 
 

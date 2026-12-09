@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取flink rest api 路径
-                     * @return Path flink rest api 路径
+                     * 获取<p>flink rest api 路径</p>
+                     * @return Path <p>flink rest api 路径</p>
                      * 
                      */
                     std::string GetPath() const;
 
                     /**
-                     * 设置flink rest api 路径
-                     * @param _path flink rest api 路径
+                     * 设置<p>flink rest api 路径</p>
+                     * @param _path <p>flink rest api 路径</p>
                      * 
                      */
                     void SetPath(const std::string& _path);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PathHasBeenSet() const;
 
                     /**
-                     * 获取作业id
-                     * @return JobSerialId 作业id
+                     * 获取<p>作业id</p>
+                     * @return JobSerialId <p>作业id</p>
                      * 
                      */
                     std::string GetJobSerialId() const;
 
                     /**
-                     * 设置作业id
-                     * @param _jobSerialId 作业id
+                     * 设置<p>作业id</p>
+                     * @param _jobSerialId <p>作业id</p>
                      * 
                      */
                     void SetJobSerialId(const std::string& _jobSerialId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool JobSerialIdHasBeenSet() const;
 
                     /**
-                     * 获取请求rest api 方法
-                     * @return Method 请求rest api 方法
+                     * 获取<p>请求rest api 方法</p>
+                     * @return Method <p>请求rest api 方法</p>
                      * 
                      */
                     std::string GetMethod() const;
 
                     /**
-                     * 设置请求rest api 方法
-                     * @param _method 请求rest api 方法
+                     * 设置<p>请求rest api 方法</p>
+                     * @param _method <p>请求rest api 方法</p>
                      * 
                      */
                     void SetMethod(const std::string& _method);
@@ -105,25 +105,52 @@ namespace TencentCloud
                      */
                     bool MethodHasBeenSet() const;
 
+                    /**
+                     * 获取<p>作业实例id</p>
+                     * @return JobInstanceSerialId <p>作业实例id</p>
+                     * 
+                     */
+                    std::string GetJobInstanceSerialId() const;
+
+                    /**
+                     * 设置<p>作业实例id</p>
+                     * @param _jobInstanceSerialId <p>作业实例id</p>
+                     * 
+                     */
+                    void SetJobInstanceSerialId(const std::string& _jobInstanceSerialId);
+
+                    /**
+                     * 判断参数 JobInstanceSerialId 是否已赋值
+                     * @return JobInstanceSerialId 是否已赋值
+                     * 
+                     */
+                    bool JobInstanceSerialIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * flink rest api 路径
+                     * <p>flink rest api 路径</p>
                      */
                     std::string m_path;
                     bool m_pathHasBeenSet;
 
                     /**
-                     * 作业id
+                     * <p>作业id</p>
                      */
                     std::string m_jobSerialId;
                     bool m_jobSerialIdHasBeenSet;
 
                     /**
-                     * 请求rest api 方法
+                     * <p>请求rest api 方法</p>
                      */
                     std::string m_method;
                     bool m_methodHasBeenSet;
+
+                    /**
+                     * <p>作业实例id</p>
+                     */
+                    std::string m_jobInstanceSerialId;
+                    bool m_jobInstanceSerialIdHasBeenSet;
 
                 };
             }

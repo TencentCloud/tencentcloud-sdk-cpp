@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/cngw/v20230418/model/AIGWModifyAIServiceSourceResult.h>
 
 
 namespace TencentCloud
@@ -43,7 +44,27 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>修改服务来源返回结果</p>
+                     * @return Result <p>修改服务来源返回结果</p>
+                     * 
+                     */
+                    AIGWModifyAIServiceSourceResult GetResult() const;
+
+                    /**
+                     * 判断参数 Result 是否已赋值
+                     * @return Result 是否已赋值
+                     * 
+                     */
+                    bool ResultHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>修改服务来源返回结果</p>
+                     */
+                    AIGWModifyAIServiceSourceResult m_result;
+                    bool m_resultHasBeenSet;
 
                 };
             }

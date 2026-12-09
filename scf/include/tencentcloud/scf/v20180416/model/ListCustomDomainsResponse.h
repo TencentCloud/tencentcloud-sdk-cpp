@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取总数
-                     * @return Total 总数
+                     * 获取<p>总数</p>
+                     * @return Total <p>总数</p>
                      * 
                      */
                     uint64_t GetTotal() const;
@@ -59,9 +59,9 @@ namespace TencentCloud
                     bool TotalHasBeenSet() const;
 
                     /**
-                     * 获取域名列表信息
+                     * 获取<p>域名列表信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Domains 域名列表信息
+                     * @return Domains <p>域名列表信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -77,13 +77,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 总数
+                     * <p>总数</p>
                      */
                     uint64_t m_total;
                     bool m_totalHasBeenSet;
 
                     /**
-                     * 域名列表信息
+                     * <p>域名列表信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<DomainInfo> m_domains;

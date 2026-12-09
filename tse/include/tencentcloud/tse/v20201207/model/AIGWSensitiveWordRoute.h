@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool EnabledHasBeenSet() const;
 
                     /**
-                     * 获取<p>命中敏感词后的候选模型服务 ID 列表。Enabled=true 时必填，成员不得为空或重复；数量受网关模型服务绑定配额限制。</p>
-                     * @return ModelServiceRefs <p>命中敏感词后的候选模型服务 ID 列表。Enabled=true 时必填，成员不得为空或重复；数量受网关模型服务绑定配额限制。</p>
+                     * 获取<p>模型API ID列表</p>
+                     * @return ModelServiceRefs <p>模型API ID列表</p>
                      * 
                      */
                     std::vector<std::string> GetModelServiceRefs() const;
 
                     /**
-                     * 设置<p>命中敏感词后的候选模型服务 ID 列表。Enabled=true 时必填，成员不得为空或重复；数量受网关模型服务绑定配额限制。</p>
-                     * @param _modelServiceRefs <p>命中敏感词后的候选模型服务 ID 列表。Enabled=true 时必填，成员不得为空或重复；数量受网关模型服务绑定配额限制。</p>
+                     * 设置<p>模型API ID列表</p>
+                     * @param _modelServiceRefs <p>模型API ID列表</p>
                      * 
                      */
                     void SetModelServiceRefs(const std::vector<std::string>& _modelServiceRefs);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool ModelServiceRefsHasBeenSet() const;
 
                     /**
-                     * 获取<p>与 ModelServiceRefs 一一对应的模型服务名称列表，仅由查询接口返回；不作为请求路由配置。</p>
-                     * @return ModelServiceNames <p>与 ModelServiceRefs 一一对应的模型服务名称列表，仅由查询接口返回；不作为请求路由配置。</p>
+                     * 获取<p>查询接口会返回模型API的Name列表</p>
+                     * @return ModelServiceNames <p>查询接口会返回模型API的Name列表</p>
                      * 
                      */
                     std::vector<std::string> GetModelServiceNames() const;
 
                     /**
-                     * 设置<p>与 ModelServiceRefs 一一对应的模型服务名称列表，仅由查询接口返回；不作为请求路由配置。</p>
-                     * @param _modelServiceNames <p>与 ModelServiceRefs 一一对应的模型服务名称列表，仅由查询接口返回；不作为请求路由配置。</p>
+                     * 设置<p>查询接口会返回模型API的Name列表</p>
+                     * @param _modelServiceNames <p>查询接口会返回模型API的Name列表</p>
                      * 
                      */
                     void SetModelServiceNames(const std::vector<std::string>& _modelServiceNames);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool ModelServiceNamesHasBeenSet() const;
 
                     /**
-                     * 获取<p>路由方法</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
-                     * @return SelectedTypes <p>路由方法</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
+                     * 获取<p>路由方式</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
+                     * @return SelectedTypes <p>路由方式</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
                      * 
                      */
                     std::vector<std::string> GetSelectedTypes() const;
 
                     /**
-                     * 设置<p>路由方法</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
-                     * @param _selectedTypes <p>路由方法</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
+                     * 设置<p>路由方式</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
+                     * @param _selectedTypes <p>路由方式</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
                      * 
                      */
                     void SetSelectedTypes(const std::vector<std::string>& _selectedTypes);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool WeightedConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>按请求模型名称匹配目标模型服务的路由配置，在 SelectedTypes=[ModelName] 时使用。</p>
-                     * @return ModelNameConfig <p>按请求模型名称匹配目标模型服务的路由配置，在 SelectedTypes=[ModelName] 时使用。</p>
+                     * 获取<p>路由名称路由配置</p>
+                     * @return ModelNameConfig <p>路由名称路由配置</p>
                      * 
                      */
                     std::vector<CloudNativeAPIGatewayLLMModelServiceRouteModelNameStrategy> GetModelNameConfig() const;
 
                     /**
-                     * 设置<p>按请求模型名称匹配目标模型服务的路由配置，在 SelectedTypes=[ModelName] 时使用。</p>
-                     * @param _modelNameConfig <p>按请求模型名称匹配目标模型服务的路由配置，在 SelectedTypes=[ModelName] 时使用。</p>
+                     * 设置<p>路由名称路由配置</p>
+                     * @param _modelNameConfig <p>路由名称路由配置</p>
                      * 
                      */
                     void SetModelNameConfig(const std::vector<CloudNativeAPIGatewayLLMModelServiceRouteModelNameStrategy>& _modelNameConfig);
@@ -204,19 +204,19 @@ namespace TencentCloud
                     bool m_enabledHasBeenSet;
 
                     /**
-                     * <p>命中敏感词后的候选模型服务 ID 列表。Enabled=true 时必填，成员不得为空或重复；数量受网关模型服务绑定配额限制。</p>
+                     * <p>模型API ID列表</p>
                      */
                     std::vector<std::string> m_modelServiceRefs;
                     bool m_modelServiceRefsHasBeenSet;
 
                     /**
-                     * <p>与 ModelServiceRefs 一一对应的模型服务名称列表，仅由查询接口返回；不作为请求路由配置。</p>
+                     * <p>查询接口会返回模型API的Name列表</p>
                      */
                     std::vector<std::string> m_modelServiceNames;
                     bool m_modelServiceNamesHasBeenSet;
 
                     /**
-                     * <p>路由方法</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
+                     * <p>路由方式</p><p>枚举值：</p><ul><li>Weighted： 权重路由</li><li>ModelName： 按模型名称路由</li></ul>
                      */
                     std::vector<std::string> m_selectedTypes;
                     bool m_selectedTypesHasBeenSet;
@@ -228,7 +228,7 @@ namespace TencentCloud
                     bool m_weightedConfigHasBeenSet;
 
                     /**
-                     * <p>按请求模型名称匹配目标模型服务的路由配置，在 SelectedTypes=[ModelName] 时使用。</p>
+                     * <p>路由名称路由配置</p>
                      */
                     std::vector<CloudNativeAPIGatewayLLMModelServiceRouteModelNameStrategy> m_modelNameConfig;
                     bool m_modelNameConfigHasBeenSet;

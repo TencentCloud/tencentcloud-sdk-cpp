@@ -86,6 +86,20 @@ namespace TencentCloud
                      */
                     bool TotalDurationMsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>&lt;p&gt;扩展信息&lt;p&gt;</p>
+                     * @return ExtraInfo <p>&lt;p&gt;扩展信息&lt;p&gt;</p>
+                     * 
+                     */
+                    std::string GetExtraInfo() const;
+
+                    /**
+                     * 判断参数 ExtraInfo 是否已赋值
+                     * @return ExtraInfo 是否已赋值
+                     * 
+                     */
+                    bool ExtraInfoHasBeenSet() const;
+
                 private:
 
                     /**
@@ -105,6 +119,12 @@ namespace TencentCloud
                      */
                     uint64_t m_totalDurationMs;
                     bool m_totalDurationMsHasBeenSet;
+
+                    /**
+                     * <p>&lt;p&gt;扩展信息&lt;p&gt;</p>
+                     */
+                    std::string m_extraInfo;
+                    bool m_extraInfoHasBeenSet;
 
                 };
             }

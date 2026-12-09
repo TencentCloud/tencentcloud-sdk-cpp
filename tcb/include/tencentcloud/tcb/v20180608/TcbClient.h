@@ -41,10 +41,14 @@
 #include <tencentcloud/tcb/v20180608/model/CreateApiKeyResponse.h>
 #include <tencentcloud/tcb/v20180608/model/CreateAuthDomainRequest.h>
 #include <tencentcloud/tcb/v20180608/model/CreateAuthDomainResponse.h>
+#include <tencentcloud/tcb/v20180608/model/CreateAuthUserRequest.h>
+#include <tencentcloud/tcb/v20180608/model/CreateAuthUserResponse.h>
 #include <tencentcloud/tcb/v20180608/model/CreateBillDealRequest.h>
 #include <tencentcloud/tcb/v20180608/model/CreateBillDealResponse.h>
 #include <tencentcloud/tcb/v20180608/model/CreateCloudAppRequest.h>
 #include <tencentcloud/tcb/v20180608/model/CreateCloudAppResponse.h>
+#include <tencentcloud/tcb/v20180608/model/CreateCustomAuthProviderRequest.h>
+#include <tencentcloud/tcb/v20180608/model/CreateCustomAuthProviderResponse.h>
 #include <tencentcloud/tcb/v20180608/model/CreateCustomLoginKeyRequest.h>
 #include <tencentcloud/tcb/v20180608/model/CreateCustomLoginKeyResponse.h>
 #include <tencentcloud/tcb/v20180608/model/CreateEnvRequest.h>
@@ -75,10 +79,14 @@
 #include <tencentcloud/tcb/v20180608/model/DeleteApiKeyResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteAuthDomainRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteAuthDomainResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DeleteAuthUserRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DeleteAuthUserResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteCloudAppRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteCloudAppResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteCloudAppVersionRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteCloudAppVersionResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DeleteCustomAuthProviderRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DeleteCustomAuthProviderResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteFunctionRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteFunctionResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DeleteHTTPServiceRouteRequest.h>
@@ -95,8 +103,14 @@
 #include <tencentcloud/tcb/v20180608/model/DescribeAIModelsResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeApiKeyListRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeApiKeyListResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeAuthConfigRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeAuthConfigResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeAuthDomainsRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeAuthDomainsResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeAuthUserRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeAuthUserResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeAuthUsersRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeAuthUsersResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeBaasPackageListRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeBaasPackageListResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeBillingInfoRequest.h>
@@ -127,6 +141,10 @@
 #include <tencentcloud/tcb/v20180608/model/DescribeCreditsUsageDetailResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeCurveDataRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeCurveDataResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeCustomAuthProviderRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeCustomAuthProviderResponse.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeCustomAuthProvidersRequest.h>
+#include <tencentcloud/tcb/v20180608/model/DescribeCustomAuthProvidersResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeDatabaseACLRequest.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeDatabaseACLResponse.h>
 #include <tencentcloud/tcb/v20180608/model/DescribeEnvAccessControlRequest.h>
@@ -215,10 +233,18 @@
 #include <tencentcloud/tcb/v20180608/model/ListTablesResponse.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyAIModelStatusRequest.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyAIModelStatusResponse.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyAuthConfigRequest.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyAuthConfigResponse.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyAuthEmailTemplateRequest.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyAuthEmailTemplateResponse.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyAuthUserRequest.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyAuthUserResponse.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyClientRequest.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyClientResponse.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyClsTopicRequest.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyClsTopicResponse.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyCustomAuthProviderRequest.h>
+#include <tencentcloud/tcb/v20180608/model/ModifyCustomAuthProviderResponse.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyDatabaseACLRequest.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyDatabaseACLResponse.h>
 #include <tencentcloud/tcb/v20180608/model/ModifyEnvRequest.h>
@@ -328,12 +354,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateAuthDomainResponse> CreateAuthDomainOutcome;
                 typedef std::future<CreateAuthDomainOutcome> CreateAuthDomainOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::CreateAuthDomainRequest&, CreateAuthDomainOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAuthDomainAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateAuthUserResponse> CreateAuthUserOutcome;
+                typedef std::future<CreateAuthUserOutcome> CreateAuthUserOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::CreateAuthUserRequest&, CreateAuthUserOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAuthUserAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateBillDealResponse> CreateBillDealOutcome;
                 typedef std::future<CreateBillDealOutcome> CreateBillDealOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::CreateBillDealRequest&, CreateBillDealOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateBillDealAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateCloudAppResponse> CreateCloudAppOutcome;
                 typedef std::future<CreateCloudAppOutcome> CreateCloudAppOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::CreateCloudAppRequest&, CreateCloudAppOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCloudAppAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateCustomAuthProviderResponse> CreateCustomAuthProviderOutcome;
+                typedef std::future<CreateCustomAuthProviderOutcome> CreateCustomAuthProviderOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::CreateCustomAuthProviderRequest&, CreateCustomAuthProviderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCustomAuthProviderAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateCustomLoginKeyResponse> CreateCustomLoginKeyOutcome;
                 typedef std::future<CreateCustomLoginKeyOutcome> CreateCustomLoginKeyOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::CreateCustomLoginKeyRequest&, CreateCustomLoginKeyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCustomLoginKeyAsyncHandler;
@@ -379,12 +411,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteAuthDomainResponse> DeleteAuthDomainOutcome;
                 typedef std::future<DeleteAuthDomainOutcome> DeleteAuthDomainOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DeleteAuthDomainRequest&, DeleteAuthDomainOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAuthDomainAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteAuthUserResponse> DeleteAuthUserOutcome;
+                typedef std::future<DeleteAuthUserOutcome> DeleteAuthUserOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DeleteAuthUserRequest&, DeleteAuthUserOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteAuthUserAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteCloudAppResponse> DeleteCloudAppOutcome;
                 typedef std::future<DeleteCloudAppOutcome> DeleteCloudAppOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DeleteCloudAppRequest&, DeleteCloudAppOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudAppAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteCloudAppVersionResponse> DeleteCloudAppVersionOutcome;
                 typedef std::future<DeleteCloudAppVersionOutcome> DeleteCloudAppVersionOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DeleteCloudAppVersionRequest&, DeleteCloudAppVersionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudAppVersionAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteCustomAuthProviderResponse> DeleteCustomAuthProviderOutcome;
+                typedef std::future<DeleteCustomAuthProviderOutcome> DeleteCustomAuthProviderOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DeleteCustomAuthProviderRequest&, DeleteCustomAuthProviderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCustomAuthProviderAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteFunctionResponse> DeleteFunctionOutcome;
                 typedef std::future<DeleteFunctionOutcome> DeleteFunctionOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DeleteFunctionRequest&, DeleteFunctionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteFunctionAsyncHandler;
@@ -409,9 +447,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeApiKeyListResponse> DescribeApiKeyListOutcome;
                 typedef std::future<DescribeApiKeyListOutcome> DescribeApiKeyListOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribeApiKeyListRequest&, DescribeApiKeyListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeApiKeyListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAuthConfigResponse> DescribeAuthConfigOutcome;
+                typedef std::future<DescribeAuthConfigOutcome> DescribeAuthConfigOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DescribeAuthConfigRequest&, DescribeAuthConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAuthConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAuthDomainsResponse> DescribeAuthDomainsOutcome;
                 typedef std::future<DescribeAuthDomainsOutcome> DescribeAuthDomainsOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribeAuthDomainsRequest&, DescribeAuthDomainsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAuthDomainsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAuthUserResponse> DescribeAuthUserOutcome;
+                typedef std::future<DescribeAuthUserOutcome> DescribeAuthUserOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DescribeAuthUserRequest&, DescribeAuthUserOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAuthUserAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAuthUsersResponse> DescribeAuthUsersOutcome;
+                typedef std::future<DescribeAuthUsersOutcome> DescribeAuthUsersOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DescribeAuthUsersRequest&, DescribeAuthUsersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAuthUsersAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeBaasPackageListResponse> DescribeBaasPackageListOutcome;
                 typedef std::future<DescribeBaasPackageListOutcome> DescribeBaasPackageListOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribeBaasPackageListRequest&, DescribeBaasPackageListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBaasPackageListAsyncHandler;
@@ -457,6 +504,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCurveDataResponse> DescribeCurveDataOutcome;
                 typedef std::future<DescribeCurveDataOutcome> DescribeCurveDataOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribeCurveDataRequest&, DescribeCurveDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCurveDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomAuthProviderResponse> DescribeCustomAuthProviderOutcome;
+                typedef std::future<DescribeCustomAuthProviderOutcome> DescribeCustomAuthProviderOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DescribeCustomAuthProviderRequest&, DescribeCustomAuthProviderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomAuthProviderAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomAuthProvidersResponse> DescribeCustomAuthProvidersOutcome;
+                typedef std::future<DescribeCustomAuthProvidersOutcome> DescribeCustomAuthProvidersOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::DescribeCustomAuthProvidersRequest&, DescribeCustomAuthProvidersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomAuthProvidersAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeDatabaseACLResponse> DescribeDatabaseACLOutcome;
                 typedef std::future<DescribeDatabaseACLOutcome> DescribeDatabaseACLOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::DescribeDatabaseACLRequest&, DescribeDatabaseACLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDatabaseACLAsyncHandler;
@@ -589,12 +642,24 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyAIModelStatusResponse> ModifyAIModelStatusOutcome;
                 typedef std::future<ModifyAIModelStatusOutcome> ModifyAIModelStatusOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::ModifyAIModelStatusRequest&, ModifyAIModelStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAIModelStatusAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAuthConfigResponse> ModifyAuthConfigOutcome;
+                typedef std::future<ModifyAuthConfigOutcome> ModifyAuthConfigOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::ModifyAuthConfigRequest&, ModifyAuthConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAuthConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAuthEmailTemplateResponse> ModifyAuthEmailTemplateOutcome;
+                typedef std::future<ModifyAuthEmailTemplateOutcome> ModifyAuthEmailTemplateOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::ModifyAuthEmailTemplateRequest&, ModifyAuthEmailTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAuthEmailTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAuthUserResponse> ModifyAuthUserOutcome;
+                typedef std::future<ModifyAuthUserOutcome> ModifyAuthUserOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::ModifyAuthUserRequest&, ModifyAuthUserOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAuthUserAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyClientResponse> ModifyClientOutcome;
                 typedef std::future<ModifyClientOutcome> ModifyClientOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::ModifyClientRequest&, ModifyClientOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyClientAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyClsTopicResponse> ModifyClsTopicOutcome;
                 typedef std::future<ModifyClsTopicOutcome> ModifyClsTopicOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::ModifyClsTopicRequest&, ModifyClsTopicOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyClsTopicAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyCustomAuthProviderResponse> ModifyCustomAuthProviderOutcome;
+                typedef std::future<ModifyCustomAuthProviderOutcome> ModifyCustomAuthProviderOutcomeCallable;
+                typedef std::function<void(const TcbClient*, const Model::ModifyCustomAuthProviderRequest&, ModifyCustomAuthProviderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCustomAuthProviderAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyDatabaseACLResponse> ModifyDatabaseACLOutcome;
                 typedef std::future<ModifyDatabaseACLOutcome> ModifyDatabaseACLOutcomeCallable;
                 typedef std::function<void(const TcbClient*, const Model::ModifyDatabaseACLRequest&, ModifyDatabaseACLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDatabaseACLAsyncHandler;
@@ -802,6 +867,15 @@ namespace TencentCloud
                 CreateAuthDomainOutcomeCallable CreateAuthDomainCallable(const Model::CreateAuthDomainRequest& request);
 
                 /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建认证用户
+                 * @param req CreateAuthUserRequest
+                 * @return CreateAuthUserOutcome
+                 */
+                CreateAuthUserOutcome CreateAuthUser(const Model::CreateAuthUserRequest &request);
+                void CreateAuthUserAsync(const Model::CreateAuthUserRequest& request, const CreateAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateAuthUserOutcomeCallable CreateAuthUserCallable(const Model::CreateAuthUserRequest& request);
+
+                /**
                  *创建云开发产品计费订单，用于以下几种场景：
 1. 购买云开发环境
 2. 续费云开发环境
@@ -826,6 +900,16 @@ namespace TencentCloud
                 CreateCloudAppOutcome CreateCloudApp(const Model::CreateCloudAppRequest &request);
                 void CreateCloudAppAsync(const Model::CreateCloudAppRequest& request, const CreateCloudAppAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateCloudAppOutcomeCallable CreateCloudAppCallable(const Model::CreateCloudAppRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建自定义OAuth2/OIDC Provider(需先打开CustomOauthEnabled)。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[添加第三方身份源](https://cloud.tencent.com/document/api/876/129357)接口来创建。
+                 * @param req CreateCustomAuthProviderRequest
+                 * @return CreateCustomAuthProviderOutcome
+                 */
+                CreateCustomAuthProviderOutcome CreateCustomAuthProvider(const Model::CreateCustomAuthProviderRequest &request);
+                void CreateCustomAuthProviderAsync(const Model::CreateCustomAuthProviderRequest& request, const CreateCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateCustomAuthProviderOutcomeCallable CreateCustomAuthProviderCallable(const Model::CreateCustomAuthProviderRequest& request);
 
                 /**
                  *创建自定义登录密钥。在指定云开发环境下生成一对 RSA 1024 位非对称密钥对，系统仅存储公钥，私钥仅在创建时返回一次且不可恢复，请妥善保存。创建新密钥后，该环境下原有未设置过期时间的旧密钥将被自动标记为 2 小时后过期，请确保客户端及时更新密钥配置。
@@ -996,6 +1080,15 @@ namespace TencentCloud
                 DeleteAuthDomainOutcomeCallable DeleteAuthDomainCallable(const Model::DeleteAuthDomainRequest& request);
 
                 /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除认证用户，支持批量Id及软删除
+                 * @param req DeleteAuthUserRequest
+                 * @return DeleteAuthUserOutcome
+                 */
+                DeleteAuthUserOutcome DeleteAuthUser(const Model::DeleteAuthUserRequest &request);
+                void DeleteAuthUserAsync(const Model::DeleteAuthUserRequest& request, const DeleteAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteAuthUserOutcomeCallable DeleteAuthUserCallable(const Model::DeleteAuthUserRequest& request);
+
+                /**
                  *删除云应用服务
                  * @param req DeleteCloudAppRequest
                  * @return DeleteCloudAppOutcome
@@ -1012,6 +1105,16 @@ namespace TencentCloud
                 DeleteCloudAppVersionOutcome DeleteCloudAppVersion(const Model::DeleteCloudAppVersionRequest &request);
                 void DeleteCloudAppVersionAsync(const Model::DeleteCloudAppVersionRequest& request, const DeleteCloudAppVersionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteCloudAppVersionOutcomeCallable DeleteCloudAppVersionCallable(const Model::DeleteCloudAppVersionRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除指定自定义OAuth Provider。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[删除第三方身份源](https://cloud.tencent.com/document/api/876/129356)接口来删除。
+                 * @param req DeleteCustomAuthProviderRequest
+                 * @return DeleteCustomAuthProviderOutcome
+                 */
+                DeleteCustomAuthProviderOutcome DeleteCustomAuthProvider(const Model::DeleteCustomAuthProviderRequest &request);
+                void DeleteCustomAuthProviderAsync(const Model::DeleteCustomAuthProviderRequest& request, const DeleteCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteCustomAuthProviderOutcomeCallable DeleteCustomAuthProviderCallable(const Model::DeleteCustomAuthProviderRequest& request);
 
                 /**
                  *删除云函数。
@@ -1098,6 +1201,15 @@ namespace TencentCloud
                 DescribeApiKeyListOutcomeCallable DescribeApiKeyListCallable(const Model::DescribeApiKeyListRequest& request);
 
                 /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境Auth服务配置(敏感字段掩码)
+                 * @param req DescribeAuthConfigRequest
+                 * @return DescribeAuthConfigOutcome
+                 */
+                DescribeAuthConfigOutcome DescribeAuthConfig(const Model::DescribeAuthConfigRequest &request);
+                void DescribeAuthConfigAsync(const Model::DescribeAuthConfigRequest& request, const DescribeAuthConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAuthConfigOutcomeCallable DescribeAuthConfigCallable(const Model::DescribeAuthConfigRequest& request);
+
+                /**
                  *本接口用于获取当前环境的安全域名列表。
 云开发会校验网页应用请求的来源域名，您需要将来源域名加入到WEB安全域名列表中。
 可以通过接口 [CreateAuthDomain](https://cloud.tencent.com/document/product/876/42764) 增加安全域名。
@@ -1107,6 +1219,24 @@ namespace TencentCloud
                 DescribeAuthDomainsOutcome DescribeAuthDomains(const Model::DescribeAuthDomainsRequest &request);
                 void DescribeAuthDomainsAsync(const Model::DescribeAuthDomainsRequest& request, const DescribeAuthDomainsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeAuthDomainsOutcomeCallable DescribeAuthDomainsCallable(const Model::DescribeAuthDomainsRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询认证用户详情，返回包含Factors/Identities的完整用户对象
+                 * @param req DescribeAuthUserRequest
+                 * @return DescribeAuthUserOutcome
+                 */
+                DescribeAuthUserOutcome DescribeAuthUser(const Model::DescribeAuthUserRequest &request);
+                void DescribeAuthUserAsync(const Model::DescribeAuthUserRequest& request, const DescribeAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAuthUserOutcomeCallable DescribeAuthUserCallable(const Model::DescribeAuthUserRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-用于查询某环境下的认证用户，常出现在用户管理列表场景
+                 * @param req DescribeAuthUsersRequest
+                 * @return DescribeAuthUsersOutcome
+                 */
+                DescribeAuthUsersOutcome DescribeAuthUsers(const Model::DescribeAuthUsersRequest &request);
+                void DescribeAuthUsersAsync(const Model::DescribeAuthUsersRequest& request, const DescribeAuthUsersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAuthUsersOutcomeCallable DescribeAuthUsersCallable(const Model::DescribeAuthUsersRequest& request);
 
                 /**
                  *获取新套餐列表，含详情，如果传了PackageId，则只获取指定套餐详情
@@ -1251,6 +1381,25 @@ namespace TencentCloud
                 DescribeCurveDataOutcome DescribeCurveData(const Model::DescribeCurveDataRequest &request);
                 void DescribeCurveDataAsync(const Model::DescribeCurveDataRequest& request, const DescribeCurveDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCurveDataOutcomeCallable DescribeCurveDataCallable(const Model::DescribeCurveDataRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询指定自定义OAuth Provider详情
+                 * @param req DescribeCustomAuthProviderRequest
+                 * @return DescribeCustomAuthProviderOutcome
+                 */
+                DescribeCustomAuthProviderOutcome DescribeCustomAuthProvider(const Model::DescribeCustomAuthProviderRequest &request);
+                void DescribeCustomAuthProviderAsync(const Model::DescribeCustomAuthProviderRequest& request, const DescribeCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomAuthProviderOutcomeCallable DescribeCustomAuthProviderCallable(const Model::DescribeCustomAuthProviderRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境已配置的自定义OAuth Provider，可按Type过滤。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[获取第三方身份源列表](https://cloud.tencent.com/document/api/876/129353)接口查询。
+                 * @param req DescribeCustomAuthProvidersRequest
+                 * @return DescribeCustomAuthProvidersOutcome
+                 */
+                DescribeCustomAuthProvidersOutcome DescribeCustomAuthProviders(const Model::DescribeCustomAuthProvidersRequest &request);
+                void DescribeCustomAuthProvidersAsync(const Model::DescribeCustomAuthProvidersRequest& request, const DescribeCustomAuthProvidersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomAuthProvidersOutcomeCallable DescribeCustomAuthProvidersCallable(const Model::DescribeCustomAuthProvidersRequest& request);
 
                 /**
                  *本接口（DescribeDatabaseACL）获取文档型数据库权限。
@@ -1722,6 +1871,33 @@ namespace TencentCloud
                 ModifyAIModelStatusOutcomeCallable ModifyAIModelStatusCallable(const Model::ModifyAIModelStatusRequest& request);
 
                 /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改当前环境Auth服务配置(PATCH语义，未传字段保持不变)
+                 * @param req ModifyAuthConfigRequest
+                 * @return ModifyAuthConfigOutcome
+                 */
+                ModifyAuthConfigOutcome ModifyAuthConfig(const Model::ModifyAuthConfigRequest &request);
+                void ModifyAuthConfigAsync(const Model::ModifyAuthConfigRequest& request, const ModifyAuthConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAuthConfigOutcomeCallable ModifyAuthConfigCallable(const Model::ModifyAuthConfigRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-把指定Auth邮件模板正文置空以恢复内置默认模板
+                 * @param req ModifyAuthEmailTemplateRequest
+                 * @return ModifyAuthEmailTemplateOutcome
+                 */
+                ModifyAuthEmailTemplateOutcome ModifyAuthEmailTemplate(const Model::ModifyAuthEmailTemplateRequest &request);
+                void ModifyAuthEmailTemplateAsync(const Model::ModifyAuthEmailTemplateRequest& request, const ModifyAuthEmailTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAuthEmailTemplateOutcomeCallable ModifyAuthEmailTemplateCallable(const Model::ModifyAuthEmailTemplateRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-更新认证用户，支持增量PATCH语义、封禁/解封
+                 * @param req ModifyAuthUserRequest
+                 * @return ModifyAuthUserOutcome
+                 */
+                ModifyAuthUserOutcome ModifyAuthUser(const Model::ModifyAuthUserRequest &request);
+                void ModifyAuthUserAsync(const Model::ModifyAuthUserRequest& request, const ModifyAuthUserAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAuthUserOutcomeCallable ModifyAuthUserCallable(const Model::ModifyAuthUserRequest& request);
+
+                /**
                  *修改客户端配置。采用增量更新策略，仅更新请求中传入的非空字段，未传入的字段保持原值不变。支持修改客户端基本信息（名称、图标、描述、主页地址）、安全域名、允许的 Scope 列表、Token 有效期、会话控制策略及启用状态等配置。
 Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户端 ID 等于环境 ID 且客户端尚未创建时，将自动创建默认客户端配置。
                  * @param req ModifyClientRequest
@@ -1739,6 +1915,16 @@ Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户�
                 ModifyClsTopicOutcome ModifyClsTopic(const Model::ModifyClsTopicRequest &request);
                 void ModifyClsTopicAsync(const Model::ModifyClsTopicRequest& request, const ModifyClsTopicAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyClsTopicOutcomeCallable ModifyClsTopicCallable(const Model::ModifyClsTopicRequest& request);
+
+                /**
+                 *[身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改自定义OAuth Provider(PATCH语义)。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源可使用AuthV3版本的[修改第三方身份源](https://cloud.tencent.com/document/api/876/129350)接口来修改。
+                 * @param req ModifyCustomAuthProviderRequest
+                 * @return ModifyCustomAuthProviderOutcome
+                 */
+                ModifyCustomAuthProviderOutcome ModifyCustomAuthProvider(const Model::ModifyCustomAuthProviderRequest &request);
+                void ModifyCustomAuthProviderAsync(const Model::ModifyCustomAuthProviderRequest& request, const ModifyCustomAuthProviderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyCustomAuthProviderOutcomeCallable ModifyCustomAuthProviderCallable(const Model::ModifyCustomAuthProviderRequest& request);
 
                 /**
                  *本接口（ModifyDatabaseACL）用于修改文档型数据库权限。

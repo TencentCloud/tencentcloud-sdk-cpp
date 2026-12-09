@@ -300,6 +300,27 @@ namespace TencentCloud
                      */
                     bool OpenDefaultRecordHasBeenSet() const;
 
+                    /**
+                     * 获取<p>全局采集间隔</p>
+                     * @return ScrapeInterval <p>全局采集间隔</p>
+                     * 
+                     */
+                    std::string GetScrapeInterval() const;
+
+                    /**
+                     * 设置<p>全局采集间隔</p>
+                     * @param _scrapeInterval <p>全局采集间隔</p>
+                     * 
+                     */
+                    void SetScrapeInterval(const std::string& _scrapeInterval);
+
+                    /**
+                     * 判断参数 ScrapeInterval 是否已赋值
+                     * @return ScrapeInterval 是否已赋值
+                     * 
+                     */
+                    bool ScrapeIntervalHasBeenSet() const;
+
                 private:
 
                     /**
@@ -373,6 +394,12 @@ namespace TencentCloud
                      */
                     bool m_openDefaultRecord;
                     bool m_openDefaultRecordHasBeenSet;
+
+                    /**
+                     * <p>全局采集间隔</p>
+                     */
+                    std::string m_scrapeInterval;
+                    bool m_scrapeIntervalHasBeenSet;
 
                 };
             }

@@ -81,7 +81,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/CreatePreCacheImageCleanupPolicyResponse.h
   include/tencentcloud/ags/v20250920/model/DescribePreCacheImageListRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRecordVersionListRequest.h
-  include/tencentcloud/ags/v20250920/model/RejectRegistryRecordRequest.h
+  include/tencentcloud/ags/v20250920/model/InitScript.h
   include/tencentcloud/ags/v20250920/model/CreateDeploymentRequest.h
   include/tencentcloud/ags/v20250920/model/Storage.h
   include/tencentcloud/ags/v20250920/model/UpdateVolumeResponse.h
@@ -159,6 +159,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DeleteAPIKeyResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeRegistryListRequest.h
   include/tencentcloud/ags/v20250920/model/OSWorldConfiguration.h
+  include/tencentcloud/ags/v20250920/model/RejectRegistryRecordRequest.h
   include/tencentcloud/ags/v20250920/model/CustomConfigurationDetail.h
   include/tencentcloud/ags/v20250920/model/DescribePreCacheImageCleanupPolicyListRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeAPIKeyListRequest.h
@@ -178,6 +179,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeSessionSpaceRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourceSpecsRequest.h
   include/tencentcloud/ags/v20250920/model/UpdatePreCacheImageCleanupPolicyResponse.h
+  include/tencentcloud/ags/v20250920/model/Resolution.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxInstanceListRequest.h
   include/tencentcloud/ags/v20250920/model/NetworkConfiguration.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourceSpecsResponse.h
@@ -323,7 +325,7 @@ set(ags_src
   src/v20250920/model/CreatePreCacheImageCleanupPolicyResponse.cpp
   src/v20250920/model/DescribePreCacheImageListRequest.cpp
   src/v20250920/model/DescribeRegistryRecordVersionListRequest.cpp
-  src/v20250920/model/RejectRegistryRecordRequest.cpp
+  src/v20250920/model/InitScript.cpp
   src/v20250920/model/CreateDeploymentRequest.cpp
   src/v20250920/model/Storage.cpp
   src/v20250920/model/UpdateVolumeResponse.cpp
@@ -401,6 +403,7 @@ set(ags_src
   src/v20250920/model/DeleteAPIKeyResponse.cpp
   src/v20250920/model/DescribeRegistryListRequest.cpp
   src/v20250920/model/OSWorldConfiguration.cpp
+  src/v20250920/model/RejectRegistryRecordRequest.cpp
   src/v20250920/model/CustomConfigurationDetail.cpp
   src/v20250920/model/DescribePreCacheImageCleanupPolicyListRequest.cpp
   src/v20250920/model/DescribeAPIKeyListRequest.cpp
@@ -420,6 +423,7 @@ set(ags_src
   src/v20250920/model/DescribeSessionSpaceRequest.cpp
   src/v20250920/model/DescribeGPUResourceSpecsRequest.cpp
   src/v20250920/model/UpdatePreCacheImageCleanupPolicyResponse.cpp
+  src/v20250920/model/Resolution.cpp
   src/v20250920/model/DescribeSandboxInstanceListRequest.cpp
   src/v20250920/model/NetworkConfiguration.cpp
   src/v20250920/model/DescribeGPUResourceSpecsResponse.cpp

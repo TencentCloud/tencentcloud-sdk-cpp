@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取适配的运行时
-                     * @return CompatibleRuntimes 适配的运行时
+                     * 获取<p>适配的运行时</p>
+                     * @return CompatibleRuntimes <p>适配的运行时</p>
                      * 
                      */
                     std::vector<std::string> GetCompatibleRuntimes() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool CompatibleRuntimesHasBeenSet() const;
 
                     /**
-                     * 获取层中版本文件的SHA256编码
-                     * @return CodeSha256 层中版本文件的SHA256编码
+                     * 获取<p>层中版本文件的SHA256编码</p>
+                     * @return CodeSha256 <p>层中版本文件的SHA256编码</p>
                      * 
                      */
                     std::string GetCodeSha256() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool CodeSha256HasBeenSet() const;
 
                     /**
-                     * 获取层中版本文件的下载地址
-                     * @return Location 层中版本文件的下载地址
+                     * 获取<p>层中版本文件的下载地址</p>
+                     * @return Location <p>层中版本文件的下载地址</p>
                      * 
                      */
                     std::string GetLocation() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool LicenseInfoHasBeenSet() const;
 
                     /**
-                     * 获取版本号
-                     * @return LayerVersion 版本号
+                     * 获取<p>版本号</p>
+                     * @return LayerVersion <p>版本号</p>
                      * 
                      */
                     int64_t GetLayerVersion() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool LayerVersionHasBeenSet() const;
 
                     /**
-                     * 获取层名称
-                     * @return LayerName 层名称
+                     * 获取<p>层名称</p>
+                     * @return LayerName <p>层名称</p>
                      * 
                      */
                     std::string GetLayerName() const;
@@ -172,19 +172,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 适配的运行时
+                     * <p>适配的运行时</p>
                      */
                     std::vector<std::string> m_compatibleRuntimes;
                     bool m_compatibleRuntimesHasBeenSet;
 
                     /**
-                     * 层中版本文件的SHA256编码
+                     * <p>层中版本文件的SHA256编码</p>
                      */
                     std::string m_codeSha256;
                     bool m_codeSha256HasBeenSet;
 
                     /**
-                     * 层中版本文件的下载地址
+                     * <p>层中版本文件的下载地址</p>
                      */
                     std::string m_location;
                     bool m_locationHasBeenSet;
@@ -208,13 +208,13 @@ namespace TencentCloud
                     bool m_licenseInfoHasBeenSet;
 
                     /**
-                     * 版本号
+                     * <p>版本号</p>
                      */
                     int64_t m_layerVersion;
                     bool m_layerVersionHasBeenSet;
 
                     /**
-                     * 层名称
+                     * <p>层名称</p>
                      */
                     std::string m_layerName;
                     bool m_layerNameHasBeenSet;

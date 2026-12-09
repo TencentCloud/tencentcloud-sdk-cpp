@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取本次创建的层的版本号
-                     * @return LayerVersion 本次创建的层的版本号
+                     * 获取<p>本次创建的层的版本号</p>
+                     * @return LayerVersion <p>本次创建的层的版本号</p>
                      * 
                      */
                     int64_t GetLayerVersion() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 本次创建的层的版本号
+                     * <p>本次创建的层的版本号</p>
                      */
                     int64_t m_layerVersion;
                     bool m_layerVersionHasBeenSet;

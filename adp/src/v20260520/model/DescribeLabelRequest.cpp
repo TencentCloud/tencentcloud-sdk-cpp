@@ -28,7 +28,8 @@ DescribeLabelRequest::DescribeLabelRequest() :
     m_filterListHasBeenSet(false),
     m_lastTermIdHasBeenSet(false),
     m_limitHasBeenSet(false),
-    m_queryHasBeenSet(false)
+    m_queryHasBeenSet(false),
+    m_spaceIdHasBeenSet(false)
 {
 }
 
@@ -92,6 +93,14 @@ string DescribeLabelRequest::ToJsonString() const
         string key = "Query";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_query.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -196,6 +205,22 @@ void DescribeLabelRequest::SetQuery(const string& _query)
 bool DescribeLabelRequest::QueryHasBeenSet() const
 {
     return m_queryHasBeenSet;
+}
+
+string DescribeLabelRequest::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void DescribeLabelRequest::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool DescribeLabelRequest::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
 }
 
 

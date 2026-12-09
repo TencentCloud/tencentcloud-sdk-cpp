@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/oceanus/v20190422/model/Tag.h>
 
 
 namespace TencentCloud
@@ -43,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取工作空间名称
-                     * @return WorkSpaceName 工作空间名称
+                     * 获取<p>工作空间名称</p>
+                     * @return WorkSpaceName <p>工作空间名称</p>
                      * 
                      */
                     std::string GetWorkSpaceName() const;
 
                     /**
-                     * 设置工作空间名称
-                     * @param _workSpaceName 工作空间名称
+                     * 设置<p>工作空间名称</p>
+                     * @param _workSpaceName <p>工作空间名称</p>
                      * 
                      */
                     void SetWorkSpaceName(const std::string& _workSpaceName);
@@ -64,15 +65,15 @@ namespace TencentCloud
                     bool WorkSpaceNameHasBeenSet() const;
 
                     /**
-                     * 获取项目空间备注
-                     * @return Description 项目空间备注
+                     * 获取<p>项目空间备注</p>
+                     * @return Description <p>项目空间备注</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置项目空间备注
-                     * @param _description 项目空间备注
+                     * 设置<p>项目空间备注</p>
+                     * @param _description <p>项目空间备注</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -84,19 +85,46 @@ namespace TencentCloud
                      */
                     bool DescriptionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>空间标签</p>
+                     * @return Tags <p>空间标签</p>
+                     * 
+                     */
+                    std::vector<Tag> GetTags() const;
+
+                    /**
+                     * 设置<p>空间标签</p>
+                     * @param _tags <p>空间标签</p>
+                     * 
+                     */
+                    void SetTags(const std::vector<Tag>& _tags);
+
+                    /**
+                     * 判断参数 Tags 是否已赋值
+                     * @return Tags 是否已赋值
+                     * 
+                     */
+                    bool TagsHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 工作空间名称
+                     * <p>工作空间名称</p>
                      */
                     std::string m_workSpaceName;
                     bool m_workSpaceNameHasBeenSet;
 
                     /**
-                     * 项目空间备注
+                     * <p>项目空间备注</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
+
+                    /**
+                     * <p>空间标签</p>
+                     */
+                    std::vector<Tag> m_tags;
+                    bool m_tagsHasBeenSet;
 
                 };
             }

@@ -27,7 +27,10 @@ CheckCloudNativeAPIGatewayAIQuotaConflictRequest::CheckCloudNativeAPIGatewayAIQu
     m_resourceTypeHasBeenSet(false),
     m_quotaTypeHasBeenSet(false),
     m_periodUnitHasBeenSet(false),
-    m_resourceIdHasBeenSet(false)
+    m_resourceIdHasBeenSet(false),
+    m_subResourceTypeHasBeenSet(false),
+    m_userScopeHasBeenSet(false),
+    m_userIdHasBeenSet(false)
 {
 }
 
@@ -76,6 +79,30 @@ string CheckCloudNativeAPIGatewayAIQuotaConflictRequest::ToJsonString() const
         string key = "ResourceId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_resourceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subResourceTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubResourceType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_subResourceType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userScopeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserScope";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_userScope.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_userId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -164,6 +191,54 @@ void CheckCloudNativeAPIGatewayAIQuotaConflictRequest::SetResourceId(const strin
 bool CheckCloudNativeAPIGatewayAIQuotaConflictRequest::ResourceIdHasBeenSet() const
 {
     return m_resourceIdHasBeenSet;
+}
+
+string CheckCloudNativeAPIGatewayAIQuotaConflictRequest::GetSubResourceType() const
+{
+    return m_subResourceType;
+}
+
+void CheckCloudNativeAPIGatewayAIQuotaConflictRequest::SetSubResourceType(const string& _subResourceType)
+{
+    m_subResourceType = _subResourceType;
+    m_subResourceTypeHasBeenSet = true;
+}
+
+bool CheckCloudNativeAPIGatewayAIQuotaConflictRequest::SubResourceTypeHasBeenSet() const
+{
+    return m_subResourceTypeHasBeenSet;
+}
+
+string CheckCloudNativeAPIGatewayAIQuotaConflictRequest::GetUserScope() const
+{
+    return m_userScope;
+}
+
+void CheckCloudNativeAPIGatewayAIQuotaConflictRequest::SetUserScope(const string& _userScope)
+{
+    m_userScope = _userScope;
+    m_userScopeHasBeenSet = true;
+}
+
+bool CheckCloudNativeAPIGatewayAIQuotaConflictRequest::UserScopeHasBeenSet() const
+{
+    return m_userScopeHasBeenSet;
+}
+
+string CheckCloudNativeAPIGatewayAIQuotaConflictRequest::GetUserId() const
+{
+    return m_userId;
+}
+
+void CheckCloudNativeAPIGatewayAIQuotaConflictRequest::SetUserId(const string& _userId)
+{
+    m_userId = _userId;
+    m_userIdHasBeenSet = true;
+}
+
+bool CheckCloudNativeAPIGatewayAIQuotaConflictRequest::UserIdHasBeenSet() const
+{
+    return m_userIdHasBeenSet;
 }
 
 

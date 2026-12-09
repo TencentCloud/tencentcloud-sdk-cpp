@@ -35,7 +35,8 @@ DescribeTopicResponse::DescribeTopicResponse() :
     m_subscriptionDataHasBeenSet(false),
     m_msgTTLHasBeenSet(false),
     m_autoExpireDeleteHasBeenSet(false),
-    m_autoExpireTimeHasBeenSet(false)
+    m_autoExpireTimeHasBeenSet(false),
+    m_updateTimeHasBeenSet(false)
 {
 }
 
@@ -203,6 +204,16 @@ CoreInternalOutcome DescribeTopicResponse::Deserialize(const string &payload)
         m_autoExpireTimeHasBeenSet = true;
     }
 
+    if (rsp.HasMember("UpdateTime") && !rsp["UpdateTime"].IsNull())
+    {
+        if (!rsp["UpdateTime"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UpdateTime` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_updateTime = rsp["UpdateTime"].GetInt64();
+        m_updateTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -314,6 +325,14 @@ string DescribeTopicResponse::ToJsonString() const
         string key = "AutoExpireTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_autoExpireTime, allocator);
+    }
+
+    if (m_updateTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UpdateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_updateTime, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -446,6 +465,16 @@ int64_t DescribeTopicResponse::GetAutoExpireTime() const
 bool DescribeTopicResponse::AutoExpireTimeHasBeenSet() const
 {
     return m_autoExpireTimeHasBeenSet;
+}
+
+int64_t DescribeTopicResponse::GetUpdateTime() const
+{
+    return m_updateTime;
+}
+
+bool DescribeTopicResponse::UpdateTimeHasBeenSet() const
+{
+    return m_updateTimeHasBeenSet;
 }
 
 

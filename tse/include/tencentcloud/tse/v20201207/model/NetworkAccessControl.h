@@ -109,6 +109,156 @@ namespace TencentCloud
                      */
                     bool CidrBlackListHasBeenSet() const;
 
+                    /**
+                     * 获取访问策略来源：GlobalConfig / Custom。Describe 回填；Modify 入参不传默认 Custom。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return AccessControlSource 访问策略来源：GlobalConfig / Custom。Describe 回填；Modify 入参不传默认 Custom。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetAccessControlSource() const;
+
+                    /**
+                     * 设置访问策略来源：GlobalConfig / Custom。Describe 回填；Modify 入参不传默认 Custom。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _accessControlSource 访问策略来源：GlobalConfig / Custom。Describe 回填；Modify 入参不传默认 Custom。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetAccessControlSource(const std::string& _accessControlSource);
+
+                    /**
+                     * 判断参数 AccessControlSource 是否已赋值
+                     * @return AccessControlSource 是否已赋值
+                     * 
+                     */
+                    bool AccessControlSourceHasBeenSet() const;
+
+                    /**
+                     * 获取全局配置ID
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return GlobalConfigId 全局配置ID
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetGlobalConfigId() const;
+
+                    /**
+                     * 设置全局配置ID
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _globalConfigId 全局配置ID
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetGlobalConfigId(const std::string& _globalConfigId);
+
+                    /**
+                     * 判断参数 GlobalConfigId 是否已赋值
+                     * @return GlobalConfigId 是否已赋值
+                     * 
+                     */
+                    bool GlobalConfigIdHasBeenSet() const;
+
+                    /**
+                     * 获取引用配置名（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ConfigName 引用配置名（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetConfigName() const;
+
+                    /**
+                     * 设置引用配置名（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _configName 引用配置名（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetConfigName(const std::string& _configName);
+
+                    /**
+                     * 判断参数 ConfigName 是否已赋值
+                     * @return ConfigName 是否已赋值
+                     * 
+                     */
+                    bool ConfigNameHasBeenSet() const;
+
+                    /**
+                     * 获取引用配置的 Type（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ConfigType 引用配置的 Type（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetConfigType() const;
+
+                    /**
+                     * 设置引用配置的 Type（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _configType 引用配置的 Type（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetConfigType(const std::string& _configType);
+
+                    /**
+                     * 判断参数 ConfigType 是否已赋值
+                     * @return ConfigType 是否已赋值
+                     * 
+                     */
+                    bool ConfigTypeHasBeenSet() const;
+
+                    /**
+                     * 获取同步状态：pushing / synced / failed（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SyncStatus 同步状态：pushing / synced / failed（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetSyncStatus() const;
+
+                    /**
+                     * 设置同步状态：pushing / synced / failed（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _syncStatus 同步状态：pushing / synced / failed（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSyncStatus(const std::string& _syncStatus);
+
+                    /**
+                     * 判断参数 SyncStatus 是否已赋值
+                     * @return SyncStatus 是否已赋值
+                     * 
+                     */
+                    bool SyncStatusHasBeenSet() const;
+
+                    /**
+                     * 获取同步失败原因（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SyncMessage 同步失败原因（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetSyncMessage() const;
+
+                    /**
+                     * 设置同步失败原因（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _syncMessage 同步失败原因（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetSyncMessage(const std::string& _syncMessage);
+
+                    /**
+                     * 判断参数 SyncMessage 是否已赋值
+                     * @return SyncMessage 是否已赋值
+                     * 
+                     */
+                    bool SyncMessageHasBeenSet() const;
+
                 private:
 
                     /**
@@ -128,6 +278,48 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_cidrBlackList;
                     bool m_cidrBlackListHasBeenSet;
+
+                    /**
+                     * 访问策略来源：GlobalConfig / Custom。Describe 回填；Modify 入参不传默认 Custom。
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_accessControlSource;
+                    bool m_accessControlSourceHasBeenSet;
+
+                    /**
+                     * 全局配置ID
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_globalConfigId;
+                    bool m_globalConfigIdHasBeenSet;
+
+                    /**
+                     * 引用配置名（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_configName;
+                    bool m_configNameHasBeenSet;
+
+                    /**
+                     * 引用配置的 Type（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_configType;
+                    bool m_configTypeHasBeenSet;
+
+                    /**
+                     * 同步状态：pushing / synced / failed（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_syncStatus;
+                    bool m_syncStatusHasBeenSet;
+
+                    /**
+                     * 同步失败原因（Describe 回填）
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_syncMessage;
+                    bool m_syncMessageHasBeenSet;
 
                 };
             }

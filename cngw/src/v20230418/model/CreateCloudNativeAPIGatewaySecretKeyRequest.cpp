@@ -41,7 +41,8 @@ CreateCloudNativeAPIGatewaySecretKeyRequest::CreateCloudNativeAPIGatewaySecretKe
     m_bearerTokenCredentialConfigHasBeenSet(false),
     m_customHeaderCredentialConfigHasBeenSet(false),
     m_queryParamCredentialConfigHasBeenSet(false),
-    m_basicCredentialConfigHasBeenSet(false)
+    m_basicCredentialConfigHasBeenSet(false),
+    m_validityHasBeenSet(false)
 {
 }
 
@@ -211,6 +212,15 @@ string CreateCloudNativeAPIGatewaySecretKeyRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_basicCredentialConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_validityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Validity";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_validity.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -523,6 +533,22 @@ void CreateCloudNativeAPIGatewaySecretKeyRequest::SetBasicCredentialConfig(const
 bool CreateCloudNativeAPIGatewaySecretKeyRequest::BasicCredentialConfigHasBeenSet() const
 {
     return m_basicCredentialConfigHasBeenSet;
+}
+
+APIKeyValidity CreateCloudNativeAPIGatewaySecretKeyRequest::GetValidity() const
+{
+    return m_validity;
+}
+
+void CreateCloudNativeAPIGatewaySecretKeyRequest::SetValidity(const APIKeyValidity& _validity)
+{
+    m_validity = _validity;
+    m_validityHasBeenSet = true;
+}
+
+bool CreateCloudNativeAPIGatewaySecretKeyRequest::ValidityHasBeenSet() const
+{
+    return m_validityHasBeenSet;
 }
 
 

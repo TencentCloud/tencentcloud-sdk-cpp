@@ -157,15 +157,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取<p>关联的模型服务 ID 列表，长度 1-10。</p>
-                     * @return ListModelServiceId <p>关联的模型服务 ID 列表，长度 1-10。</p>
+                     * 获取<p>关联的模型服务 ID 列表，长度 1-10。修改模型服务路由时，须同时传入非空的 ListModelServiceId 和 ModelServiceRoute，两个字段也可同时省略。</p>
+                     * @return ListModelServiceId <p>关联的模型服务 ID 列表，长度 1-10。修改模型服务路由时，须同时传入非空的 ListModelServiceId 和 ModelServiceRoute，两个字段也可同时省略。</p>
                      * 
                      */
                     std::vector<std::string> GetListModelServiceId() const;
 
                     /**
-                     * 设置<p>关联的模型服务 ID 列表，长度 1-10。</p>
-                     * @param _listModelServiceId <p>关联的模型服务 ID 列表，长度 1-10。</p>
+                     * 设置<p>关联的模型服务 ID 列表，长度 1-10。修改模型服务路由时，须同时传入非空的 ListModelServiceId 和 ModelServiceRoute，两个字段也可同时省略。</p>
+                     * @param _listModelServiceId <p>关联的模型服务 ID 列表，长度 1-10。修改模型服务路由时，须同时传入非空的 ListModelServiceId 和 ModelServiceRoute，两个字段也可同时省略。</p>
                      * 
                      */
                     void SetListModelServiceId(const std::vector<std::string>& _listModelServiceId);
@@ -178,15 +178,15 @@ namespace TencentCloud
                     bool ListModelServiceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
-                     * @return ModelServiceRoute <p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+                     * 获取<p>多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。修改模型服务路由时，须同时传入 ModelServiceRoute 和非空的 ListModelServiceId，两个字段也可同时省略。</p>
+                     * @return ModelServiceRoute <p>多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。修改模型服务路由时，须同时传入 ModelServiceRoute 和非空的 ListModelServiceId，两个字段也可同时省略。</p>
                      * 
                      */
                     CloudNativeAPIGatewayLLMModelServiceRoute GetModelServiceRoute() const;
 
                     /**
-                     * 设置<p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
-                     * @param _modelServiceRoute <p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+                     * 设置<p>多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。修改模型服务路由时，须同时传入 ModelServiceRoute 和非空的 ListModelServiceId，两个字段也可同时省略。</p>
+                     * @param _modelServiceRoute <p>多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。修改模型服务路由时，须同时传入 ModelServiceRoute 和非空的 ListModelServiceId，两个字段也可同时省略。</p>
                      * 
                      */
                     void SetModelServiceRoute(const CloudNativeAPIGatewayLLMModelServiceRoute& _modelServiceRoute);
@@ -346,15 +346,15 @@ namespace TencentCloud
                     bool MaxDocumentsConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>敏感词路由配置</p>
-                     * @return SensitiveWordRoute <p>敏感词路由配置</p>
+                     * 获取敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
+                     * @return SensitiveWordRoute 敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
                      * 
                      */
                     AIGWSensitiveWordRoute GetSensitiveWordRoute() const;
 
                     /**
-                     * 设置<p>敏感词路由配置</p>
-                     * @param _sensitiveWordRoute <p>敏感词路由配置</p>
+                     * 设置敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
+                     * @param _sensitiveWordRoute 敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
                      * 
                      */
                     void SetSensitiveWordRoute(const AIGWSensitiveWordRoute& _sensitiveWordRoute);
@@ -441,13 +441,13 @@ namespace TencentCloud
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * <p>关联的模型服务 ID 列表，长度 1-10。</p>
+                     * <p>关联的模型服务 ID 列表，长度 1-10。修改模型服务路由时，须同时传入非空的 ListModelServiceId 和 ModelServiceRoute，两个字段也可同时省略。</p>
                      */
                     std::vector<std::string> m_listModelServiceId;
                     bool m_listModelServiceIdHasBeenSet;
 
                     /**
-                     * <p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+                     * <p>多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。修改模型服务路由时，须同时传入 ModelServiceRoute 和非空的 ListModelServiceId，两个字段也可同时省略。</p>
                      */
                     CloudNativeAPIGatewayLLMModelServiceRoute m_modelServiceRoute;
                     bool m_modelServiceRouteHasBeenSet;
@@ -495,7 +495,7 @@ namespace TencentCloud
                     bool m_maxDocumentsConfigHasBeenSet;
 
                     /**
-                     * <p>敏感词路由配置</p>
+                     * 敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
                      */
                     AIGWSensitiveWordRoute m_sensitiveWordRoute;
                     bool m_sensitiveWordRouteHasBeenSet;

@@ -28,7 +28,8 @@ DescribeCategoryListRequest::DescribeCategoryListRequest() :
     m_pageNumberHasBeenSet(false),
     m_pageSizeHasBeenSet(false),
     m_queryHasBeenSet(false),
-    m_summaryListSwitchHasBeenSet(false)
+    m_summaryListSwitchHasBeenSet(false),
+    m_spaceIdHasBeenSet(false)
 {
 }
 
@@ -93,6 +94,14 @@ string DescribeCategoryListRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_summaryListSwitch.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -197,6 +206,22 @@ void DescribeCategoryListRequest::SetSummaryListSwitch(const SummaryListSwitch& 
 bool DescribeCategoryListRequest::SummaryListSwitchHasBeenSet() const
 {
     return m_summaryListSwitchHasBeenSet;
+}
+
+string DescribeCategoryListRequest::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void DescribeCategoryListRequest::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool DescribeCategoryListRequest::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
 }
 
 

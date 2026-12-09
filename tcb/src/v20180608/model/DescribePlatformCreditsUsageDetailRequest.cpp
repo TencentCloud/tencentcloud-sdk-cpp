@@ -23,11 +23,11 @@ using namespace TencentCloud::Tcb::V20180608::Model;
 using namespace std;
 
 DescribePlatformCreditsUsageDetailRequest::DescribePlatformCreditsUsageDetailRequest() :
-    m_modulesHasBeenSet(false),
     m_startDateHasBeenSet(false),
     m_endDateHasBeenSet(false),
     m_needUsageDetailsHasBeenSet(false),
     m_platformIdHasBeenSet(false),
+    m_modulesHasBeenSet(false),
     m_queryLevelHasBeenSet(false)
 {
 }
@@ -38,19 +38,6 @@ string DescribePlatformCreditsUsageDetailRequest::ToJsonString() const
     d.SetObject();
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
-
-    if (m_modulesHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Modules";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
-
-        for (auto itr = m_modules.begin(); itr != m_modules.end(); ++itr)
-        {
-            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
-        }
-    }
 
     if (m_startDateHasBeenSet)
     {
@@ -84,6 +71,19 @@ string DescribePlatformCreditsUsageDetailRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_platformId.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_modulesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Modules";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_modules.begin(); itr != m_modules.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
     if (m_queryLevelHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -99,22 +99,6 @@ string DescribePlatformCreditsUsageDetailRequest::ToJsonString() const
     return buffer.GetString();
 }
 
-
-vector<string> DescribePlatformCreditsUsageDetailRequest::GetModules() const
-{
-    return m_modules;
-}
-
-void DescribePlatformCreditsUsageDetailRequest::SetModules(const vector<string>& _modules)
-{
-    m_modules = _modules;
-    m_modulesHasBeenSet = true;
-}
-
-bool DescribePlatformCreditsUsageDetailRequest::ModulesHasBeenSet() const
-{
-    return m_modulesHasBeenSet;
-}
 
 string DescribePlatformCreditsUsageDetailRequest::GetStartDate() const
 {
@@ -178,6 +162,22 @@ void DescribePlatformCreditsUsageDetailRequest::SetPlatformId(const string& _pla
 bool DescribePlatformCreditsUsageDetailRequest::PlatformIdHasBeenSet() const
 {
     return m_platformIdHasBeenSet;
+}
+
+vector<string> DescribePlatformCreditsUsageDetailRequest::GetModules() const
+{
+    return m_modules;
+}
+
+void DescribePlatformCreditsUsageDetailRequest::SetModules(const vector<string>& _modules)
+{
+    m_modules = _modules;
+    m_modulesHasBeenSet = true;
+}
+
+bool DescribePlatformCreditsUsageDetailRequest::ModulesHasBeenSet() const
+{
+    return m_modulesHasBeenSet;
 }
 
 string DescribePlatformCreditsUsageDetailRequest::GetQueryLevel() const

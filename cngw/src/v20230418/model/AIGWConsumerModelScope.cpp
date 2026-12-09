@@ -22,7 +22,8 @@ using namespace std;
 
 AIGWConsumerModelScope::AIGWConsumerModelScope() :
     m_scopeTypeHasBeenSet(false),
-    m_allowListHasBeenSet(false)
+    m_allowListHasBeenSet(false),
+    m_allowedModelsHasBeenSet(false)
 {
 }
 
@@ -54,6 +55,26 @@ CoreInternalOutcome AIGWConsumerModelScope::Deserialize(const rapidjson::Value &
         m_allowListHasBeenSet = true;
     }
 
+    if (value.HasMember("AllowedModels") && !value["AllowedModels"].IsNull())
+    {
+        if (!value["AllowedModels"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AIGWConsumerModelScope.AllowedModels` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AllowedModels"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AIGWAllowedModel item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_allowedModels.push_back(item);
+        }
+        m_allowedModelsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -79,6 +100,21 @@ void AIGWConsumerModelScope::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         for (auto itr = m_allowList.begin(); itr != m_allowList.end(); ++itr)
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_allowedModelsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AllowedModels";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_allowedModels.begin(); itr != m_allowedModels.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
     }
 
@@ -115,5 +151,21 @@ void AIGWConsumerModelScope::SetAllowList(const vector<string>& _allowList)
 bool AIGWConsumerModelScope::AllowListHasBeenSet() const
 {
     return m_allowListHasBeenSet;
+}
+
+vector<AIGWAllowedModel> AIGWConsumerModelScope::GetAllowedModels() const
+{
+    return m_allowedModels;
+}
+
+void AIGWConsumerModelScope::SetAllowedModels(const vector<AIGWAllowedModel>& _allowedModels)
+{
+    m_allowedModels = _allowedModels;
+    m_allowedModelsHasBeenSet = true;
+}
+
+bool AIGWConsumerModelScope::AllowedModelsHasBeenSet() const
+{
+    return m_allowedModelsHasBeenSet;
 }
 

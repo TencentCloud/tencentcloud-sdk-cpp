@@ -115,15 +115,15 @@ namespace TencentCloud
                     bool QueryStringActionHasBeenSet() const;
 
                     /**
-                     * 获取<p>参数名列表</p><p>入参限制：最多 30 项，单项 1~128 字节</p>
-                     * @return QueryStringValues <p>参数名列表</p><p>入参限制：最多 30 项，单项 1~128 字节</p>
+                     * 获取<p>参数名列表</p><p>入参限制：最多 100 项，单项 1～128 字节，仅支持大小写字母、数字、下划线（_）和连字符（-）</p>
+                     * @return QueryStringValues <p>参数名列表</p><p>入参限制：最多 100 项，单项 1～128 字节，仅支持大小写字母、数字、下划线（_）和连字符（-）</p>
                      * 
                      */
                     std::vector<std::string> GetQueryStringValues() const;
 
                     /**
-                     * 设置<p>参数名列表</p><p>入参限制：最多 30 项，单项 1~128 字节</p>
-                     * @param _queryStringValues <p>参数名列表</p><p>入参限制：最多 30 项，单项 1~128 字节</p>
+                     * 设置<p>参数名列表</p><p>入参限制：最多 100 项，单项 1～128 字节，仅支持大小写字母、数字、下划线（_）和连字符（-）</p>
+                     * @param _queryStringValues <p>参数名列表</p><p>入参限制：最多 100 项，单项 1～128 字节，仅支持大小写字母、数字、下划线（_）和连字符（-）</p>
                      * 
                      */
                     void SetQueryStringValues(const std::vector<std::string>& _queryStringValues);
@@ -156,7 +156,7 @@ namespace TencentCloud
                     bool m_queryStringActionHasBeenSet;
 
                     /**
-                     * <p>参数名列表</p><p>入参限制：最多 30 项，单项 1~128 字节</p>
+                     * <p>参数名列表</p><p>入参限制：最多 100 项，单项 1～128 字节，仅支持大小写字母、数字、下划线（_）和连字符（-）</p>
                      */
                     std::vector<std::string> m_queryStringValues;
                     bool m_queryStringValuesHasBeenSet;

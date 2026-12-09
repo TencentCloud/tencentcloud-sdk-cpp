@@ -32,7 +32,8 @@ PrometheusClusterAgentBasic::PrometheusClusterAgentBasic() :
     m_dropAllHasBeenSet(false),
     m_collectAllHasBeenSet(false),
     m_privateLinkIPHasBeenSet(false),
-    m_openDefaultRecordHasBeenSet(false)
+    m_openDefaultRecordHasBeenSet(false),
+    m_scrapeIntervalHasBeenSet(false)
 {
 }
 
@@ -178,6 +179,16 @@ CoreInternalOutcome PrometheusClusterAgentBasic::Deserialize(const rapidjson::Va
         m_openDefaultRecordHasBeenSet = true;
     }
 
+    if (value.HasMember("ScrapeInterval") && !value["ScrapeInterval"].IsNull())
+    {
+        if (!value["ScrapeInterval"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PrometheusClusterAgentBasic.ScrapeInterval` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_scrapeInterval = string(value["ScrapeInterval"].GetString());
+        m_scrapeIntervalHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -287,6 +298,14 @@ void PrometheusClusterAgentBasic::ToJsonObject(rapidjson::Value &value, rapidjso
         string key = "OpenDefaultRecord";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_openDefaultRecord, allocator);
+    }
+
+    if (m_scrapeIntervalHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScrapeInterval";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_scrapeInterval.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -482,5 +501,21 @@ void PrometheusClusterAgentBasic::SetOpenDefaultRecord(const bool& _openDefaultR
 bool PrometheusClusterAgentBasic::OpenDefaultRecordHasBeenSet() const
 {
     return m_openDefaultRecordHasBeenSet;
+}
+
+string PrometheusClusterAgentBasic::GetScrapeInterval() const
+{
+    return m_scrapeInterval;
+}
+
+void PrometheusClusterAgentBasic::SetScrapeInterval(const string& _scrapeInterval)
+{
+    m_scrapeInterval = _scrapeInterval;
+    m_scrapeIntervalHasBeenSet = true;
+}
+
+bool PrometheusClusterAgentBasic::ScrapeIntervalHasBeenSet() const
+{
+    return m_scrapeIntervalHasBeenSet;
 }
 

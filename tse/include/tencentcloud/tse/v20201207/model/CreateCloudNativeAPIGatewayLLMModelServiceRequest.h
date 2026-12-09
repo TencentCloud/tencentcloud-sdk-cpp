@@ -27,8 +27,8 @@
 #include <tencentcloud/tse/v20201207/model/AIGWModelRewriteRule.h>
 #include <tencentcloud/tse/v20201207/model/KeyValue.h>
 #include <tencentcloud/tse/v20201207/model/AIGWLoadBalanceConfig.h>
-#include <tencentcloud/tse/v20201207/model/AIGWLengthLimitConfig.h>
 #include <tencentcloud/tse/v20201207/model/AIGWSmartBalanceConfig.h>
+#include <tencentcloud/tse/v20201207/model/AIGWLengthLimitConfig.h>
 
 
 namespace TencentCloud
@@ -93,15 +93,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
-                     * @return ServiceType <p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
+                     * 获取<p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
+                     * @return ServiceType <p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
                      * 
                      */
                     std::string GetServiceType() const;
 
                     /**
-                     * 设置<p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
-                     * @param _serviceType <p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
+                     * 设置<p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
+                     * @param _serviceType <p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
                      * 
                      */
                     void SetServiceType(const std::string& _serviceType);
@@ -345,15 +345,15 @@ namespace TencentCloud
                     bool UpstreamURLHasBeenSet() const;
 
                     /**
-                     * 获取<p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
-                     * @return ConnectTimeout <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+                     * 获取<p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+                     * @return ConnectTimeout <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
                      * 
                      */
                     int64_t GetConnectTimeout() const;
 
                     /**
-                     * 设置<p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
-                     * @param _connectTimeout <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+                     * 设置<p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+                     * @param _connectTimeout <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
                      * 
                      */
                     void SetConnectTimeout(const int64_t& _connectTimeout);
@@ -366,15 +366,15 @@ namespace TencentCloud
                     bool ConnectTimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @return WriteTimeout <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 获取<p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @return WriteTimeout <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     int64_t GetWriteTimeout() const;
 
                     /**
-                     * 设置<p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @param _writeTimeout <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 设置<p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @param _writeTimeout <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     void SetWriteTimeout(const int64_t& _writeTimeout);
@@ -387,15 +387,15 @@ namespace TencentCloud
                     bool WriteTimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @return ReadTimeout <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 获取<p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @return ReadTimeout <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     int64_t GetReadTimeout() const;
 
                     /**
-                     * 设置<p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-                     * @param _readTimeout <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * 设置<p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+                     * @param _readTimeout <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      * 
                      */
                     void SetReadTimeout(const int64_t& _readTimeout);
@@ -408,15 +408,15 @@ namespace TencentCloud
                     bool ReadTimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
-                     * @return Retries <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+                     * 获取<p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+                     * @return Retries <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
                      * 
                      */
                     int64_t GetRetries() const;
 
                     /**
-                     * 设置<p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
-                     * @param _retries <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+                     * 设置<p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+                     * @param _retries <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
                      * 
                      */
                     void SetRetries(const int64_t& _retries);
@@ -429,15 +429,15 @@ namespace TencentCloud
                     bool RetriesHasBeenSet() const;
 
                     /**
-                     * 获取<p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
-                     * @return UpstreamUrlMode <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
+                     * 获取<p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
+                     * @return UpstreamUrlMode <p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
                      * 
                      */
                     std::string GetUpstreamUrlMode() const;
 
                     /**
-                     * 设置<p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
-                     * @param _upstreamUrlMode <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
+                     * 设置<p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
+                     * @param _upstreamUrlMode <p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
                      * 
                      */
                     void SetUpstreamUrlMode(const std::string& _upstreamUrlMode);
@@ -513,15 +513,15 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>模型改写规则</p>
-                     * @return ModelRewriteRules <p>模型改写规则</p>
+                     * 获取<p>参数改写规则</p>
+                     * @return ModelRewriteRules <p>参数改写规则</p>
                      * 
                      */
                     std::vector<AIGWModelRewriteRule> GetModelRewriteRules() const;
 
                     /**
-                     * 设置<p>模型改写规则</p>
-                     * @param _modelRewriteRules <p>模型改写规则</p>
+                     * 设置<p>参数改写规则</p>
+                     * @param _modelRewriteRules <p>参数改写规则</p>
                      * 
                      */
                     void SetModelRewriteRules(const std::vector<AIGWModelRewriteRule>& _modelRewriteRules);
@@ -534,120 +534,15 @@ namespace TencentCloud
                     bool ModelRewriteRulesHasBeenSet() const;
 
                     /**
-                     * 获取<p>服务来源ID</p>
-                     * @return SourceId <p>服务来源ID</p>
-                     * 
-                     */
-                    std::string GetSourceId() const;
-
-                    /**
-                     * 设置<p>服务来源ID</p>
-                     * @param _sourceId <p>服务来源ID</p>
-                     * 
-                     */
-                    void SetSourceId(const std::string& _sourceId);
-
-                    /**
-                     * 判断参数 SourceId 是否已赋值
-                     * @return SourceId 是否已赋值
-                     * 
-                     */
-                    bool SourceIdHasBeenSet() const;
-
-                    /**
-                     * 获取<p>服务来源命名空间</p>
-                     * @return Namespace <p>服务来源命名空间</p>
-                     * 
-                     */
-                    std::string GetNamespace() const;
-
-                    /**
-                     * 设置<p>服务来源命名空间</p>
-                     * @param _namespace <p>服务来源命名空间</p>
-                     * 
-                     */
-                    void SetNamespace(const std::string& _namespace);
-
-                    /**
-                     * 判断参数 Namespace 是否已赋值
-                     * @return Namespace 是否已赋值
-                     * 
-                     */
-                    bool NamespaceHasBeenSet() const;
-
-                    /**
-                     * 获取<p>服务来源服务名</p>
-                     * @return ServiceName <p>服务来源服务名</p>
-                     * 
-                     */
-                    std::string GetServiceName() const;
-
-                    /**
-                     * 设置<p>服务来源服务名</p>
-                     * @param _serviceName <p>服务来源服务名</p>
-                     * 
-                     */
-                    void SetServiceName(const std::string& _serviceName);
-
-                    /**
-                     * 判断参数 ServiceName 是否已赋值
-                     * @return ServiceName 是否已赋值
-                     * 
-                     */
-                    bool ServiceNameHasBeenSet() const;
-
-                    /**
-                     * 获取<p>服务来源协议</p>
-                     * @return Protocol <p>服务来源协议</p>
-                     * 
-                     */
-                    std::string GetProtocol() const;
-
-                    /**
-                     * 设置<p>服务来源协议</p>
-                     * @param _protocol <p>服务来源协议</p>
-                     * 
-                     */
-                    void SetProtocol(const std::string& _protocol);
-
-                    /**
-                     * 判断参数 Protocol 是否已赋值
-                     * @return Protocol 是否已赋值
-                     * 
-                     */
-                    bool ProtocolHasBeenSet() const;
-
-                    /**
-                     * 获取<p>扩展参数</p>
-                     * @return ExtParams <p>扩展参数</p>
-                     * 
-                     */
-                    std::vector<KeyValue> GetExtParams() const;
-
-                    /**
-                     * 设置<p>扩展参数</p>
-                     * @param _extParams <p>扩展参数</p>
-                     * 
-                     */
-                    void SetExtParams(const std::vector<KeyValue>& _extParams);
-
-                    /**
-                     * 判断参数 ExtParams 是否已赋值
-                     * @return ExtParams 是否已赋值
-                     * 
-                     */
-                    bool ExtParamsHasBeenSet() const;
-
-                    /**
-                     * 获取<p>自定义供应商名字</p>
-                     * @return CustomProviderName <p>自定义供应商名字</p>
+                     * 获取<p>模型自定义供应商名称</p>
+                     * @return CustomProviderName <p>模型自定义供应商名称</p>
                      * 
                      */
                     std::string GetCustomProviderName() const;
 
                     /**
-                     * 设置<p>自定义供应商名字</p>
-                     * @param _customProviderName <p>自定义供应商名字</p>
+                     * 设置<p>模型自定义供应商名称</p>
+                     * @param _customProviderName <p>模型自定义供应商名称</p>
                      * 
                      */
                     void SetCustomProviderName(const std::string& _customProviderName);
@@ -660,46 +555,25 @@ namespace TencentCloud
                     bool CustomProviderNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否开启密钥轮转</p>
-                     * @return KeyRotationEnabled <p>是否开启密钥轮转</p>
+                     * 获取<p>模型自定义供应商 ID</p>
+                     * @return CustomProviderId <p>模型自定义供应商 ID</p>
                      * 
                      */
-                    bool GetKeyRotationEnabled() const;
+                    std::string GetCustomProviderId() const;
 
                     /**
-                     * 设置<p>是否开启密钥轮转</p>
-                     * @param _keyRotationEnabled <p>是否开启密钥轮转</p>
+                     * 设置<p>模型自定义供应商 ID</p>
+                     * @param _customProviderId <p>模型自定义供应商 ID</p>
                      * 
                      */
-                    void SetKeyRotationEnabled(const bool& _keyRotationEnabled);
+                    void SetCustomProviderId(const std::string& _customProviderId);
 
                     /**
-                     * 判断参数 KeyRotationEnabled 是否已赋值
-                     * @return KeyRotationEnabled 是否已赋值
+                     * 判断参数 CustomProviderId 是否已赋值
+                     * @return CustomProviderId 是否已赋值
                      * 
                      */
-                    bool KeyRotationEnabledHasBeenSet() const;
-
-                    /**
-                     * 获取<p>密钥轮转周期</p><p>单位：天数</p>
-                     * @return KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
-                     * 
-                     */
-                    uint64_t GetKeyRotationPeriodDays() const;
-
-                    /**
-                     * 设置<p>密钥轮转周期</p><p>单位：天数</p>
-                     * @param _keyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
-                     * 
-                     */
-                    void SetKeyRotationPeriodDays(const uint64_t& _keyRotationPeriodDays);
-
-                    /**
-                     * 判断参数 KeyRotationPeriodDays 是否已赋值
-                     * @return KeyRotationPeriodDays 是否已赋值
-                     * 
-                     */
-                    bool KeyRotationPeriodDaysHasBeenSet() const;
+                    bool CustomProviderIdHasBeenSet() const;
 
                     /**
                      * 获取<p>外部服务来源ID</p>
@@ -723,6 +597,153 @@ namespace TencentCloud
                     bool ExternalInstanceIdHasBeenSet() const;
 
                     /**
+                     * 获取<p>其他参数</p>
+                     * @return ExtParams <p>其他参数</p>
+                     * 
+                     */
+                    std::vector<KeyValue> GetExtParams() const;
+
+                    /**
+                     * 设置<p>其他参数</p>
+                     * @param _extParams <p>其他参数</p>
+                     * 
+                     */
+                    void SetExtParams(const std::vector<KeyValue>& _extParams);
+
+                    /**
+                     * 判断参数 ExtParams 是否已赋值
+                     * @return ExtParams 是否已赋值
+                     * 
+                     */
+                    bool ExtParamsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密钥轮转开关</p>
+                     * @return KeyRotationEnabled <p>密钥轮转开关</p>
+                     * 
+                     */
+                    bool GetKeyRotationEnabled() const;
+
+                    /**
+                     * 设置<p>密钥轮转开关</p>
+                     * @param _keyRotationEnabled <p>密钥轮转开关</p>
+                     * 
+                     */
+                    void SetKeyRotationEnabled(const bool& _keyRotationEnabled);
+
+                    /**
+                     * 判断参数 KeyRotationEnabled 是否已赋值
+                     * @return KeyRotationEnabled 是否已赋值
+                     * 
+                     */
+                    bool KeyRotationEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密钥轮转周期单位：天数</p>
+                     * @return KeyRotationPeriodDays <p>密钥轮转周期单位：天数</p>
+                     * 
+                     */
+                    uint64_t GetKeyRotationPeriodDays() const;
+
+                    /**
+                     * 设置<p>密钥轮转周期单位：天数</p>
+                     * @param _keyRotationPeriodDays <p>密钥轮转周期单位：天数</p>
+                     * 
+                     */
+                    void SetKeyRotationPeriodDays(const uint64_t& _keyRotationPeriodDays);
+
+                    /**
+                     * 判断参数 KeyRotationPeriodDays 是否已赋值
+                     * @return KeyRotationPeriodDays 是否已赋值
+                     * 
+                     */
+                    bool KeyRotationPeriodDaysHasBeenSet() const;
+
+                    /**
+                     * 获取<p>来源服务 ID。</p>
+                     * @return SourceId <p>来源服务 ID。</p>
+                     * 
+                     */
+                    std::string GetSourceId() const;
+
+                    /**
+                     * 设置<p>来源服务 ID。</p>
+                     * @param _sourceId <p>来源服务 ID。</p>
+                     * 
+                     */
+                    void SetSourceId(const std::string& _sourceId);
+
+                    /**
+                     * 判断参数 SourceId 是否已赋值
+                     * @return SourceId 是否已赋值
+                     * 
+                     */
+                    bool SourceIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>命名空间。</p>
+                     * @return Namespace <p>命名空间。</p>
+                     * 
+                     */
+                    std::string GetNamespace() const;
+
+                    /**
+                     * 设置<p>命名空间。</p>
+                     * @param _namespace <p>命名空间。</p>
+                     * 
+                     */
+                    void SetNamespace(const std::string& _namespace);
+
+                    /**
+                     * 判断参数 Namespace 是否已赋值
+                     * @return Namespace 是否已赋值
+                     * 
+                     */
+                    bool NamespaceHasBeenSet() const;
+
+                    /**
+                     * 获取<p>服务名称。</p>
+                     * @return ServiceName <p>服务名称。</p>
+                     * 
+                     */
+                    std::string GetServiceName() const;
+
+                    /**
+                     * 设置<p>服务名称。</p>
+                     * @param _serviceName <p>服务名称。</p>
+                     * 
+                     */
+                    void SetServiceName(const std::string& _serviceName);
+
+                    /**
+                     * 判断参数 ServiceName 是否已赋值
+                     * @return ServiceName 是否已赋值
+                     * 
+                     */
+                    bool ServiceNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>协议类型，如 OpenAI、Custom。</p>
+                     * @return Protocol <p>协议类型，如 OpenAI、Custom。</p>
+                     * 
+                     */
+                    std::string GetProtocol() const;
+
+                    /**
+                     * 设置<p>协议类型，如 OpenAI、Custom。</p>
+                     * @param _protocol <p>协议类型，如 OpenAI、Custom。</p>
+                     * 
+                     */
+                    void SetProtocol(const std::string& _protocol);
+
+                    /**
+                     * 判断参数 Protocol 是否已赋值
+                     * @return Protocol 是否已赋值
+                     * 
+                     */
+                    bool ProtocolHasBeenSet() const;
+
+                    /**
                      * 获取<p>负载均衡配置</p>
                      * @return LoadBalanceConfig <p>负载均衡配置</p>
                      * 
@@ -742,27 +763,6 @@ namespace TencentCloud
                      * 
                      */
                     bool LoadBalanceConfigHasBeenSet() const;
-
-                    /**
-                     * 获取<p>内容长度限制配置</p>
-                     * @return LengthLimitConfig <p>内容长度限制配置</p>
-                     * 
-                     */
-                    AIGWLengthLimitConfig GetLengthLimitConfig() const;
-
-                    /**
-                     * 设置<p>内容长度限制配置</p>
-                     * @param _lengthLimitConfig <p>内容长度限制配置</p>
-                     * 
-                     */
-                    void SetLengthLimitConfig(const AIGWLengthLimitConfig& _lengthLimitConfig);
-
-                    /**
-                     * 判断参数 LengthLimitConfig 是否已赋值
-                     * @return LengthLimitConfig 是否已赋值
-                     * 
-                     */
-                    bool LengthLimitConfigHasBeenSet() const;
 
                     /**
                      * 获取<p>智能负载均衡配置</p>
@@ -785,6 +785,27 @@ namespace TencentCloud
                      */
                     bool SmartBalanceHasBeenSet() const;
 
+                    /**
+                     * 获取<p>内容长度限制配置</p>
+                     * @return LengthLimitConfig <p>内容长度限制配置</p>
+                     * 
+                     */
+                    AIGWLengthLimitConfig GetLengthLimitConfig() const;
+
+                    /**
+                     * 设置<p>内容长度限制配置</p>
+                     * @param _lengthLimitConfig <p>内容长度限制配置</p>
+                     * 
+                     */
+                    void SetLengthLimitConfig(const AIGWLengthLimitConfig& _lengthLimitConfig);
+
+                    /**
+                     * 判断参数 LengthLimitConfig 是否已赋值
+                     * @return LengthLimitConfig 是否已赋值
+                     * 
+                     */
+                    bool LengthLimitConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -800,7 +821,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
+                     * <p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
                      */
                     std::string m_serviceType;
                     bool m_serviceTypeHasBeenSet;
@@ -872,31 +893,31 @@ namespace TencentCloud
                     bool m_upstreamURLHasBeenSet;
 
                     /**
-                     * <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+                     * <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
                      */
                     int64_t m_connectTimeout;
                     bool m_connectTimeoutHasBeenSet;
 
                     /**
-                     * <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      */
                     int64_t m_writeTimeout;
                     bool m_writeTimeoutHasBeenSet;
 
                     /**
-                     * <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+                     * <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
                      */
                     int64_t m_readTimeout;
                     bool m_readTimeoutHasBeenSet;
 
                     /**
-                     * <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+                     * <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
                      */
                     int64_t m_retries;
                     bool m_retriesHasBeenSet;
 
                     /**
-                     * <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
+                     * <p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
                      */
                     std::string m_upstreamUrlMode;
                     bool m_upstreamUrlModeHasBeenSet;
@@ -920,58 +941,22 @@ namespace TencentCloud
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * <p>模型改写规则</p>
+                     * <p>参数改写规则</p>
                      */
                     std::vector<AIGWModelRewriteRule> m_modelRewriteRules;
                     bool m_modelRewriteRulesHasBeenSet;
 
                     /**
-                     * <p>服务来源ID</p>
-                     */
-                    std::string m_sourceId;
-                    bool m_sourceIdHasBeenSet;
-
-                    /**
-                     * <p>服务来源命名空间</p>
-                     */
-                    std::string m_namespace;
-                    bool m_namespaceHasBeenSet;
-
-                    /**
-                     * <p>服务来源服务名</p>
-                     */
-                    std::string m_serviceName;
-                    bool m_serviceNameHasBeenSet;
-
-                    /**
-                     * <p>服务来源协议</p>
-                     */
-                    std::string m_protocol;
-                    bool m_protocolHasBeenSet;
-
-                    /**
-                     * <p>扩展参数</p>
-                     */
-                    std::vector<KeyValue> m_extParams;
-                    bool m_extParamsHasBeenSet;
-
-                    /**
-                     * <p>自定义供应商名字</p>
+                     * <p>模型自定义供应商名称</p>
                      */
                     std::string m_customProviderName;
                     bool m_customProviderNameHasBeenSet;
 
                     /**
-                     * <p>是否开启密钥轮转</p>
+                     * <p>模型自定义供应商 ID</p>
                      */
-                    bool m_keyRotationEnabled;
-                    bool m_keyRotationEnabledHasBeenSet;
-
-                    /**
-                     * <p>密钥轮转周期</p><p>单位：天数</p>
-                     */
-                    uint64_t m_keyRotationPeriodDays;
-                    bool m_keyRotationPeriodDaysHasBeenSet;
+                    std::string m_customProviderId;
+                    bool m_customProviderIdHasBeenSet;
 
                     /**
                      * <p>外部服务来源ID</p>
@@ -980,22 +965,64 @@ namespace TencentCloud
                     bool m_externalInstanceIdHasBeenSet;
 
                     /**
+                     * <p>其他参数</p>
+                     */
+                    std::vector<KeyValue> m_extParams;
+                    bool m_extParamsHasBeenSet;
+
+                    /**
+                     * <p>密钥轮转开关</p>
+                     */
+                    bool m_keyRotationEnabled;
+                    bool m_keyRotationEnabledHasBeenSet;
+
+                    /**
+                     * <p>密钥轮转周期单位：天数</p>
+                     */
+                    uint64_t m_keyRotationPeriodDays;
+                    bool m_keyRotationPeriodDaysHasBeenSet;
+
+                    /**
+                     * <p>来源服务 ID。</p>
+                     */
+                    std::string m_sourceId;
+                    bool m_sourceIdHasBeenSet;
+
+                    /**
+                     * <p>命名空间。</p>
+                     */
+                    std::string m_namespace;
+                    bool m_namespaceHasBeenSet;
+
+                    /**
+                     * <p>服务名称。</p>
+                     */
+                    std::string m_serviceName;
+                    bool m_serviceNameHasBeenSet;
+
+                    /**
+                     * <p>协议类型，如 OpenAI、Custom。</p>
+                     */
+                    std::string m_protocol;
+                    bool m_protocolHasBeenSet;
+
+                    /**
                      * <p>负载均衡配置</p>
                      */
                     AIGWLoadBalanceConfig m_loadBalanceConfig;
                     bool m_loadBalanceConfigHasBeenSet;
 
                     /**
-                     * <p>内容长度限制配置</p>
-                     */
-                    AIGWLengthLimitConfig m_lengthLimitConfig;
-                    bool m_lengthLimitConfigHasBeenSet;
-
-                    /**
                      * <p>智能负载均衡配置</p>
                      */
                     AIGWSmartBalanceConfig m_smartBalance;
                     bool m_smartBalanceHasBeenSet;
+
+                    /**
+                     * <p>内容长度限制配置</p>
+                     */
+                    AIGWLengthLimitConfig m_lengthLimitConfig;
+                    bool m_lengthLimitConfigHasBeenSet;
 
                 };
             }

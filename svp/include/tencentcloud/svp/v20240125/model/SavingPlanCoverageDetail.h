@@ -403,6 +403,48 @@ namespace TencentCloud
                      */
                     bool SubProductNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>交易类型编码</p>
+                     * @return ActionType <p>交易类型编码</p>
+                     * 
+                     */
+                    std::string GetActionType() const;
+
+                    /**
+                     * 设置<p>交易类型编码</p>
+                     * @param _actionType <p>交易类型编码</p>
+                     * 
+                     */
+                    void SetActionType(const std::string& _actionType);
+
+                    /**
+                     * 判断参数 ActionType 是否已赋值
+                     * @return ActionType 是否已赋值
+                     * 
+                     */
+                    bool ActionTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>交易类型名称</p>
+                     * @return ActionName <p>交易类型名称</p>
+                     * 
+                     */
+                    std::string GetActionName() const;
+
+                    /**
+                     * 设置<p>交易类型名称</p>
+                     * @param _actionName <p>交易类型名称</p>
+                     * 
+                     */
+                    void SetActionName(const std::string& _actionName);
+
+                    /**
+                     * 判断参数 ActionName 是否已赋值
+                     * @return ActionName 是否已赋值
+                     * 
+                     */
+                    bool ActionNameHasBeenSet() const;
+
                 private:
 
                     /**
@@ -506,6 +548,18 @@ namespace TencentCloud
                      */
                     std::string m_subProductName;
                     bool m_subProductNameHasBeenSet;
+
+                    /**
+                     * <p>交易类型编码</p>
+                     */
+                    std::string m_actionType;
+                    bool m_actionTypeHasBeenSet;
+
+                    /**
+                     * <p>交易类型名称</p>
+                     */
+                    std::string m_actionName;
+                    bool m_actionNameHasBeenSet;
 
                 };
             }

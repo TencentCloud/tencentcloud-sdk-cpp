@@ -57,6 +57,8 @@
 #include <tencentcloud/hai/v20230812/model/DescribeServicesCallInfoResponse.h>
 #include <tencentcloud/hai/v20230812/model/GetServicePodLogsRequest.h>
 #include <tencentcloud/hai/v20230812/model/GetServicePodLogsResponse.h>
+#include <tencentcloud/hai/v20230812/model/InquirePriceDeleteServiceRequest.h>
+#include <tencentcloud/hai/v20230812/model/InquirePriceDeleteServiceResponse.h>
 #include <tencentcloud/hai/v20230812/model/InquirePriceRunInstancesRequest.h>
 #include <tencentcloud/hai/v20230812/model/InquirePriceRunInstancesResponse.h>
 #include <tencentcloud/hai/v20230812/model/InquirePriceUpdateServiceConfigsRequest.h>
@@ -142,6 +144,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::GetServicePodLogsResponse> GetServicePodLogsOutcome;
                 typedef std::future<GetServicePodLogsOutcome> GetServicePodLogsOutcomeCallable;
                 typedef std::function<void(const HaiClient*, const Model::GetServicePodLogsRequest&, GetServicePodLogsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetServicePodLogsAsyncHandler;
+                typedef Outcome<Core::Error, Model::InquirePriceDeleteServiceResponse> InquirePriceDeleteServiceOutcome;
+                typedef std::future<InquirePriceDeleteServiceOutcome> InquirePriceDeleteServiceOutcomeCallable;
+                typedef std::function<void(const HaiClient*, const Model::InquirePriceDeleteServiceRequest&, InquirePriceDeleteServiceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> InquirePriceDeleteServiceAsyncHandler;
                 typedef Outcome<Core::Error, Model::InquirePriceRunInstancesResponse> InquirePriceRunInstancesOutcome;
                 typedef std::future<InquirePriceRunInstancesOutcome> InquirePriceRunInstancesOutcomeCallable;
                 typedef std::function<void(const HaiClient*, const Model::InquirePriceRunInstancesRequest&, InquirePriceRunInstancesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> InquirePriceRunInstancesAsyncHandler;
@@ -327,6 +332,15 @@ namespace TencentCloud
                 GetServicePodLogsOutcome GetServicePodLogs(const Model::GetServicePodLogsRequest &request);
                 void GetServicePodLogsAsync(const Model::GetServicePodLogsRequest& request, const GetServicePodLogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 GetServicePodLogsOutcomeCallable GetServicePodLogsCallable(const Model::GetServicePodLogsRequest& request);
+
+                /**
+                 *销毁包年包月推理服务-退款询价。POSTPAID服务不支持询价，返回UnsupportedOperation.NotSupportInquirePrice；PREPAID已隔离/欠费服务退款为0。
+                 * @param req InquirePriceDeleteServiceRequest
+                 * @return InquirePriceDeleteServiceOutcome
+                 */
+                InquirePriceDeleteServiceOutcome InquirePriceDeleteService(const Model::InquirePriceDeleteServiceRequest &request);
+                void InquirePriceDeleteServiceAsync(const Model::InquirePriceDeleteServiceRequest& request, const InquirePriceDeleteServiceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                InquirePriceDeleteServiceOutcomeCallable InquirePriceDeleteServiceCallable(const Model::InquirePriceDeleteServiceRequest& request);
 
                 /**
                  *本接口 (InquirePriceRunInstances) 用于实例询价。

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取层名称
-                     * @return LayerName 层名称
+                     * 获取<p>层名称</p>
+                     * @return LayerName <p>层名称</p>
                      * 
                      */
                     std::string GetLayerName() const;
 
                     /**
-                     * 设置层名称
-                     * @param _layerName 层名称
+                     * 设置<p>层名称</p>
+                     * @param _layerName <p>层名称</p>
                      * 
                      */
                     void SetLayerName(const std::string& _layerName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool LayerNameHasBeenSet() const;
 
                     /**
-                     * 获取版本号
-                     * @return LayerVersion 版本号
+                     * 获取<p>版本号</p>
+                     * @return LayerVersion <p>版本号</p>
                      * 
                      */
                     int64_t GetLayerVersion() const;
 
                     /**
-                     * 设置版本号
-                     * @param _layerVersion 版本号
+                     * 设置<p>版本号</p>
+                     * @param _layerVersion <p>版本号</p>
                      * 
                      */
                     void SetLayerVersion(const int64_t& _layerVersion);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 层名称
+                     * <p>层名称</p>
                      */
                     std::string m_layerName;
                     bool m_layerNameHasBeenSet;
 
                     /**
-                     * 版本号
+                     * <p>版本号</p>
                      */
                     int64_t m_layerVersion;
                     bool m_layerVersionHasBeenSet;

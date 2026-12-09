@@ -29,7 +29,8 @@ ModifyJobRequest::ModifyJobRequest() :
     m_targetFolderIdHasBeenSet(false),
     m_workSpaceIdHasBeenSet(false),
     m_descriptionHasBeenSet(false),
-    m_continueAlarmHasBeenSet(false)
+    m_continueAlarmHasBeenSet(false),
+    m_scheduleEnabledHasBeenSet(false)
 {
 }
 
@@ -94,6 +95,14 @@ string ModifyJobRequest::ToJsonString() const
         string key = "ContinueAlarm";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_continueAlarm, allocator);
+    }
+
+    if (m_scheduleEnabledHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleEnabled";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_scheduleEnabled, allocator);
     }
 
 
@@ -214,6 +223,22 @@ void ModifyJobRequest::SetContinueAlarm(const int64_t& _continueAlarm)
 bool ModifyJobRequest::ContinueAlarmHasBeenSet() const
 {
     return m_continueAlarmHasBeenSet;
+}
+
+int64_t ModifyJobRequest::GetScheduleEnabled() const
+{
+    return m_scheduleEnabled;
+}
+
+void ModifyJobRequest::SetScheduleEnabled(const int64_t& _scheduleEnabled)
+{
+    m_scheduleEnabled = _scheduleEnabled;
+    m_scheduleEnabledHasBeenSet = true;
+}
+
+bool ModifyJobRequest::ScheduleEnabledHasBeenSet() const
+{
+    return m_scheduleEnabledHasBeenSet;
 }
 
 

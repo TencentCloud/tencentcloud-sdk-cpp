@@ -337,6 +337,90 @@ namespace TencentCloud
                      */
                     bool ExceedPercentageHasBeenSet() const;
 
+                    /**
+                     * 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @return QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    bool GetQuotaCarryOverEnabled() const;
+
+                    /**
+                     * 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * @param _quotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverEnabled(const bool& _quotaCarryOverEnabled);
+
+                    /**
+                     * 判断参数 QuotaCarryOverEnabled 是否已赋值
+                     * @return QuotaCarryOverEnabled 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * @return QuotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * 
+                     */
+                    uint64_t GetQuotaCarryOverLimit() const;
+
+                    /**
+                     * 设置<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * @param _quotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     * 
+                     */
+                    void SetQuotaCarryOverLimit(const uint64_t& _quotaCarryOverLimit);
+
+                    /**
+                     * 判断参数 QuotaCarryOverLimit 是否已赋值
+                     * @return QuotaCarryOverLimit 是否已赋值
+                     * 
+                     */
+                    bool QuotaCarryOverLimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+                     * @return UserScope <p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+                     * 
+                     */
+                    std::string GetUserScope() const;
+
+                    /**
+                     * 设置<p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+                     * @param _userScope <p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+                     * 
+                     */
+                    void SetUserScope(const std::string& _userScope);
+
+                    /**
+                     * 判断参数 UserScope 是否已赋值
+                     * @return UserScope 是否已赋值
+                     * 
+                     */
+                    bool UserScopeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+                     * @return UserId <p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+                     * 
+                     */
+                    std::string GetUserId() const;
+
+                    /**
+                     * 设置<p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+                     * @param _userId <p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+                     * 
+                     */
+                    void SetUserId(const std::string& _userId);
+
+                    /**
+                     * 判断参数 UserId 是否已赋值
+                     * @return UserId 是否已赋值
+                     * 
+                     */
+                    bool UserIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -422,6 +506,30 @@ namespace TencentCloud
                      */
                     uint64_t m_exceedPercentage;
                     bool m_exceedPercentageHasBeenSet;
+
+                    /**
+                     * <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+                     */
+                    bool m_quotaCarryOverEnabled;
+                    bool m_quotaCarryOverEnabledHasBeenSet;
+
+                    /**
+                     * <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+                     */
+                    uint64_t m_quotaCarryOverLimit;
+                    bool m_quotaCarryOverLimitHasBeenSet;
+
+                    /**
+                     * <p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+                     */
+                    std::string m_userScope;
+                    bool m_userScopeHasBeenSet;
+
+                    /**
+                     * <p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+                     */
+                    std::string m_userId;
+                    bool m_userIdHasBeenSet;
 
                 };
             }

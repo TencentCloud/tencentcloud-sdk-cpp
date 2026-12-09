@@ -38,6 +38,7 @@ RealtimeLogDeliveryTask::RealtimeLogDeliveryTask() :
     m_customEndpointHasBeenSet(false),
     m_s3HasBeenSet(false),
     m_aWSS3HasBeenSet(false),
+    m_logStoreDeliveryInfoHasBeenSet(false),
     m_createTimeHasBeenSet(false),
     m_updateTimeHasBeenSet(false)
 {
@@ -289,6 +290,23 @@ CoreInternalOutcome RealtimeLogDeliveryTask::Deserialize(const rapidjson::Value 
         m_aWSS3HasBeenSet = true;
     }
 
+    if (value.HasMember("LogStoreDeliveryInfo") && !value["LogStoreDeliveryInfo"].IsNull())
+    {
+        if (!value["LogStoreDeliveryInfo"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RealtimeLogDeliveryTask.LogStoreDeliveryInfo` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_logStoreDeliveryInfo.Deserialize(value["LogStoreDeliveryInfo"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_logStoreDeliveryInfoHasBeenSet = true;
+    }
+
     if (value.HasMember("CreateTime") && !value["CreateTime"].IsNull())
     {
         if (!value["CreateTime"].IsString())
@@ -486,6 +504,15 @@ void RealtimeLogDeliveryTask::ToJsonObject(rapidjson::Value &value, rapidjson::D
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_aWSS3.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_logStoreDeliveryInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LogStoreDeliveryInfo";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_logStoreDeliveryInfo.ToJsonObject(value[key.c_str()], allocator);
     }
 
     if (m_createTimeHasBeenSet)
@@ -777,6 +804,22 @@ void RealtimeLogDeliveryTask::SetAWSS3(const AWSS3& _aWSS3)
 bool RealtimeLogDeliveryTask::AWSS3HasBeenSet() const
 {
     return m_aWSS3HasBeenSet;
+}
+
+LogStoreDeliveryInfo RealtimeLogDeliveryTask::GetLogStoreDeliveryInfo() const
+{
+    return m_logStoreDeliveryInfo;
+}
+
+void RealtimeLogDeliveryTask::SetLogStoreDeliveryInfo(const LogStoreDeliveryInfo& _logStoreDeliveryInfo)
+{
+    m_logStoreDeliveryInfo = _logStoreDeliveryInfo;
+    m_logStoreDeliveryInfoHasBeenSet = true;
+}
+
+bool RealtimeLogDeliveryTask::LogStoreDeliveryInfoHasBeenSet() const
+{
+    return m_logStoreDeliveryInfoHasBeenSet;
 }
 
 string RealtimeLogDeliveryTask::GetCreateTime() const

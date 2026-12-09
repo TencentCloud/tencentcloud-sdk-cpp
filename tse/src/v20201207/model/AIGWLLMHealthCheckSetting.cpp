@@ -21,10 +21,10 @@ using namespace TencentCloud::Tse::V20201207::Model;
 using namespace std;
 
 AIGWLLMHealthCheckSetting::AIGWLLMHealthCheckSetting() :
-    m_healthCheckIntervalSecondHasBeenSet(false),
-    m_healthCheckTimeoutHasBeenSet(false),
     m_healthCheckFailThresholdHasBeenSet(false),
+    m_healthCheckIntervalSecondHasBeenSet(false),
     m_healthCheckRecoverThresholdHasBeenSet(false),
+    m_healthCheckTimeoutHasBeenSet(false),
     m_healthCheckPathHasBeenSet(false)
 {
 }
@@ -33,26 +33,6 @@ CoreInternalOutcome AIGWLLMHealthCheckSetting::Deserialize(const rapidjson::Valu
 {
     string requestId = "";
 
-
-    if (value.HasMember("HealthCheckIntervalSecond") && !value["HealthCheckIntervalSecond"].IsNull())
-    {
-        if (!value["HealthCheckIntervalSecond"].IsUint64())
-        {
-            return CoreInternalOutcome(Core::Error("response `AIGWLLMHealthCheckSetting.HealthCheckIntervalSecond` IsUint64=false incorrectly").SetRequestId(requestId));
-        }
-        m_healthCheckIntervalSecond = value["HealthCheckIntervalSecond"].GetUint64();
-        m_healthCheckIntervalSecondHasBeenSet = true;
-    }
-
-    if (value.HasMember("HealthCheckTimeout") && !value["HealthCheckTimeout"].IsNull())
-    {
-        if (!value["HealthCheckTimeout"].IsUint64())
-        {
-            return CoreInternalOutcome(Core::Error("response `AIGWLLMHealthCheckSetting.HealthCheckTimeout` IsUint64=false incorrectly").SetRequestId(requestId));
-        }
-        m_healthCheckTimeout = value["HealthCheckTimeout"].GetUint64();
-        m_healthCheckTimeoutHasBeenSet = true;
-    }
 
     if (value.HasMember("HealthCheckFailThreshold") && !value["HealthCheckFailThreshold"].IsNull())
     {
@@ -64,6 +44,16 @@ CoreInternalOutcome AIGWLLMHealthCheckSetting::Deserialize(const rapidjson::Valu
         m_healthCheckFailThresholdHasBeenSet = true;
     }
 
+    if (value.HasMember("HealthCheckIntervalSecond") && !value["HealthCheckIntervalSecond"].IsNull())
+    {
+        if (!value["HealthCheckIntervalSecond"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWLLMHealthCheckSetting.HealthCheckIntervalSecond` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_healthCheckIntervalSecond = value["HealthCheckIntervalSecond"].GetUint64();
+        m_healthCheckIntervalSecondHasBeenSet = true;
+    }
+
     if (value.HasMember("HealthCheckRecoverThreshold") && !value["HealthCheckRecoverThreshold"].IsNull())
     {
         if (!value["HealthCheckRecoverThreshold"].IsUint64())
@@ -72,6 +62,16 @@ CoreInternalOutcome AIGWLLMHealthCheckSetting::Deserialize(const rapidjson::Valu
         }
         m_healthCheckRecoverThreshold = value["HealthCheckRecoverThreshold"].GetUint64();
         m_healthCheckRecoverThresholdHasBeenSet = true;
+    }
+
+    if (value.HasMember("HealthCheckTimeout") && !value["HealthCheckTimeout"].IsNull())
+    {
+        if (!value["HealthCheckTimeout"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `AIGWLLMHealthCheckSetting.HealthCheckTimeout` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_healthCheckTimeout = value["HealthCheckTimeout"].GetUint64();
+        m_healthCheckTimeoutHasBeenSet = true;
     }
 
     if (value.HasMember("HealthCheckPath") && !value["HealthCheckPath"].IsNull())
@@ -91,22 +91,6 @@ CoreInternalOutcome AIGWLLMHealthCheckSetting::Deserialize(const rapidjson::Valu
 void AIGWLLMHealthCheckSetting::ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const
 {
 
-    if (m_healthCheckIntervalSecondHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "HealthCheckIntervalSecond";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, m_healthCheckIntervalSecond, allocator);
-    }
-
-    if (m_healthCheckTimeoutHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "HealthCheckTimeout";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, m_healthCheckTimeout, allocator);
-    }
-
     if (m_healthCheckFailThresholdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -115,12 +99,28 @@ void AIGWLLMHealthCheckSetting::ToJsonObject(rapidjson::Value &value, rapidjson:
         value.AddMember(iKey, m_healthCheckFailThreshold, allocator);
     }
 
+    if (m_healthCheckIntervalSecondHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthCheckIntervalSecond";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_healthCheckIntervalSecond, allocator);
+    }
+
     if (m_healthCheckRecoverThresholdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "HealthCheckRecoverThreshold";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_healthCheckRecoverThreshold, allocator);
+    }
+
+    if (m_healthCheckTimeoutHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HealthCheckTimeout";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_healthCheckTimeout, allocator);
     }
 
     if (m_healthCheckPathHasBeenSet)
@@ -133,38 +133,6 @@ void AIGWLLMHealthCheckSetting::ToJsonObject(rapidjson::Value &value, rapidjson:
 
 }
 
-
-uint64_t AIGWLLMHealthCheckSetting::GetHealthCheckIntervalSecond() const
-{
-    return m_healthCheckIntervalSecond;
-}
-
-void AIGWLLMHealthCheckSetting::SetHealthCheckIntervalSecond(const uint64_t& _healthCheckIntervalSecond)
-{
-    m_healthCheckIntervalSecond = _healthCheckIntervalSecond;
-    m_healthCheckIntervalSecondHasBeenSet = true;
-}
-
-bool AIGWLLMHealthCheckSetting::HealthCheckIntervalSecondHasBeenSet() const
-{
-    return m_healthCheckIntervalSecondHasBeenSet;
-}
-
-uint64_t AIGWLLMHealthCheckSetting::GetHealthCheckTimeout() const
-{
-    return m_healthCheckTimeout;
-}
-
-void AIGWLLMHealthCheckSetting::SetHealthCheckTimeout(const uint64_t& _healthCheckTimeout)
-{
-    m_healthCheckTimeout = _healthCheckTimeout;
-    m_healthCheckTimeoutHasBeenSet = true;
-}
-
-bool AIGWLLMHealthCheckSetting::HealthCheckTimeoutHasBeenSet() const
-{
-    return m_healthCheckTimeoutHasBeenSet;
-}
 
 uint64_t AIGWLLMHealthCheckSetting::GetHealthCheckFailThreshold() const
 {
@@ -182,6 +150,22 @@ bool AIGWLLMHealthCheckSetting::HealthCheckFailThresholdHasBeenSet() const
     return m_healthCheckFailThresholdHasBeenSet;
 }
 
+uint64_t AIGWLLMHealthCheckSetting::GetHealthCheckIntervalSecond() const
+{
+    return m_healthCheckIntervalSecond;
+}
+
+void AIGWLLMHealthCheckSetting::SetHealthCheckIntervalSecond(const uint64_t& _healthCheckIntervalSecond)
+{
+    m_healthCheckIntervalSecond = _healthCheckIntervalSecond;
+    m_healthCheckIntervalSecondHasBeenSet = true;
+}
+
+bool AIGWLLMHealthCheckSetting::HealthCheckIntervalSecondHasBeenSet() const
+{
+    return m_healthCheckIntervalSecondHasBeenSet;
+}
+
 uint64_t AIGWLLMHealthCheckSetting::GetHealthCheckRecoverThreshold() const
 {
     return m_healthCheckRecoverThreshold;
@@ -196,6 +180,22 @@ void AIGWLLMHealthCheckSetting::SetHealthCheckRecoverThreshold(const uint64_t& _
 bool AIGWLLMHealthCheckSetting::HealthCheckRecoverThresholdHasBeenSet() const
 {
     return m_healthCheckRecoverThresholdHasBeenSet;
+}
+
+uint64_t AIGWLLMHealthCheckSetting::GetHealthCheckTimeout() const
+{
+    return m_healthCheckTimeout;
+}
+
+void AIGWLLMHealthCheckSetting::SetHealthCheckTimeout(const uint64_t& _healthCheckTimeout)
+{
+    m_healthCheckTimeout = _healthCheckTimeout;
+    m_healthCheckTimeoutHasBeenSet = true;
+}
+
+bool AIGWLLMHealthCheckSetting::HealthCheckTimeoutHasBeenSet() const
+{
+    return m_healthCheckTimeoutHasBeenSet;
 }
 
 string AIGWLLMHealthCheckSetting::GetHealthCheckPath() const

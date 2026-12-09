@@ -37,7 +37,9 @@ SavingPlanCoverageDetail::SavingPlanCoverageDetail() :
     m_payerUinHasBeenSet(false),
     m_subBillingItemNameHasBeenSet(false),
     m_billingItemNameHasBeenSet(false),
-    m_subProductNameHasBeenSet(false)
+    m_subProductNameHasBeenSet(false),
+    m_actionTypeHasBeenSet(false),
+    m_actionNameHasBeenSet(false)
 {
 }
 
@@ -216,6 +218,26 @@ CoreInternalOutcome SavingPlanCoverageDetail::Deserialize(const rapidjson::Value
         m_subProductNameHasBeenSet = true;
     }
 
+    if (value.HasMember("ActionType") && !value["ActionType"].IsNull())
+    {
+        if (!value["ActionType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SavingPlanCoverageDetail.ActionType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_actionType = string(value["ActionType"].GetString());
+        m_actionTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("ActionName") && !value["ActionName"].IsNull())
+    {
+        if (!value["ActionName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SavingPlanCoverageDetail.ActionName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_actionName = string(value["ActionName"].GetString());
+        m_actionNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -357,6 +379,22 @@ void SavingPlanCoverageDetail::ToJsonObject(rapidjson::Value &value, rapidjson::
         string key = "SubProductName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_subProductName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_actionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ActionType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_actionType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_actionNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ActionName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_actionName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -632,5 +670,37 @@ void SavingPlanCoverageDetail::SetSubProductName(const string& _subProductName)
 bool SavingPlanCoverageDetail::SubProductNameHasBeenSet() const
 {
     return m_subProductNameHasBeenSet;
+}
+
+string SavingPlanCoverageDetail::GetActionType() const
+{
+    return m_actionType;
+}
+
+void SavingPlanCoverageDetail::SetActionType(const string& _actionType)
+{
+    m_actionType = _actionType;
+    m_actionTypeHasBeenSet = true;
+}
+
+bool SavingPlanCoverageDetail::ActionTypeHasBeenSet() const
+{
+    return m_actionTypeHasBeenSet;
+}
+
+string SavingPlanCoverageDetail::GetActionName() const
+{
+    return m_actionName;
+}
+
+void SavingPlanCoverageDetail::SetActionName(const string& _actionName)
+{
+    m_actionName = _actionName;
+    m_actionNameHasBeenSet = true;
+}
+
+bool SavingPlanCoverageDetail::ActionNameHasBeenSet() const
+{
+    return m_actionNameHasBeenSet;
 }
 

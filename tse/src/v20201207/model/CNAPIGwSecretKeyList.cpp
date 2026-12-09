@@ -21,8 +21,9 @@ using namespace TencentCloud::Tse::V20201207::Model;
 using namespace std;
 
 CNAPIGwSecretKeyList::CNAPIGwSecretKeyList() :
+    m_secretKeysHasBeenSet(false),
     m_totalCountHasBeenSet(false),
-    m_secretKeysHasBeenSet(false)
+    m_expiringSoonCountHasBeenSet(false)
 {
 }
 
@@ -30,16 +31,6 @@ CoreInternalOutcome CNAPIGwSecretKeyList::Deserialize(const rapidjson::Value &va
 {
     string requestId = "";
 
-
-    if (value.HasMember("TotalCount") && !value["TotalCount"].IsNull())
-    {
-        if (!value["TotalCount"].IsInt64())
-        {
-            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKeyList.TotalCount` IsInt64=false incorrectly").SetRequestId(requestId));
-        }
-        m_totalCount = value["TotalCount"].GetInt64();
-        m_totalCountHasBeenSet = true;
-    }
 
     if (value.HasMember("SecretKeys") && !value["SecretKeys"].IsNull())
     {
@@ -61,20 +52,32 @@ CoreInternalOutcome CNAPIGwSecretKeyList::Deserialize(const rapidjson::Value &va
         m_secretKeysHasBeenSet = true;
     }
 
+    if (value.HasMember("TotalCount") && !value["TotalCount"].IsNull())
+    {
+        if (!value["TotalCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKeyList.TotalCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_totalCount = value["TotalCount"].GetInt64();
+        m_totalCountHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpiringSoonCount") && !value["ExpiringSoonCount"].IsNull())
+    {
+        if (!value["ExpiringSoonCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `CNAPIGwSecretKeyList.ExpiringSoonCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_expiringSoonCount = value["ExpiringSoonCount"].GetInt64();
+        m_expiringSoonCountHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
 
 void CNAPIGwSecretKeyList::ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const
 {
-
-    if (m_totalCountHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "TotalCount";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, m_totalCount, allocator);
-    }
 
     if (m_secretKeysHasBeenSet)
     {
@@ -91,8 +94,40 @@ void CNAPIGwSecretKeyList::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         }
     }
 
+    if (m_totalCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TotalCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_totalCount, allocator);
+    }
+
+    if (m_expiringSoonCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpiringSoonCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_expiringSoonCount, allocator);
+    }
+
 }
 
+
+vector<CNAPIGwSecretKey> CNAPIGwSecretKeyList::GetSecretKeys() const
+{
+    return m_secretKeys;
+}
+
+void CNAPIGwSecretKeyList::SetSecretKeys(const vector<CNAPIGwSecretKey>& _secretKeys)
+{
+    m_secretKeys = _secretKeys;
+    m_secretKeysHasBeenSet = true;
+}
+
+bool CNAPIGwSecretKeyList::SecretKeysHasBeenSet() const
+{
+    return m_secretKeysHasBeenSet;
+}
 
 int64_t CNAPIGwSecretKeyList::GetTotalCount() const
 {
@@ -110,19 +145,19 @@ bool CNAPIGwSecretKeyList::TotalCountHasBeenSet() const
     return m_totalCountHasBeenSet;
 }
 
-vector<CNAPIGwSecretKey> CNAPIGwSecretKeyList::GetSecretKeys() const
+int64_t CNAPIGwSecretKeyList::GetExpiringSoonCount() const
 {
-    return m_secretKeys;
+    return m_expiringSoonCount;
 }
 
-void CNAPIGwSecretKeyList::SetSecretKeys(const vector<CNAPIGwSecretKey>& _secretKeys)
+void CNAPIGwSecretKeyList::SetExpiringSoonCount(const int64_t& _expiringSoonCount)
 {
-    m_secretKeys = _secretKeys;
-    m_secretKeysHasBeenSet = true;
+    m_expiringSoonCount = _expiringSoonCount;
+    m_expiringSoonCountHasBeenSet = true;
 }
 
-bool CNAPIGwSecretKeyList::SecretKeysHasBeenSet() const
+bool CNAPIGwSecretKeyList::ExpiringSoonCountHasBeenSet() const
 {
-    return m_secretKeysHasBeenSet;
+    return m_expiringSoonCountHasBeenSet;
 }
 
