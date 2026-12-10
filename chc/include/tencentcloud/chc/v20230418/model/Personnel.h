@@ -251,6 +251,48 @@ OTHER: 其他
                      */
                     bool EmailHasBeenSet() const;
 
+                    /**
+                     * 获取
+                     * @return Id 
+                     * 
+                     */
+                    uint64_t GetId() const;
+
+                    /**
+                     * 设置
+                     * @param _id 
+                     * 
+                     */
+                    void SetId(const uint64_t& _id);
+
+                    /**
+                     * 判断参数 Id 是否已赋值
+                     * @return Id 是否已赋值
+                     * 
+                     */
+                    bool IdHasBeenSet() const;
+
+                    /**
+                     * 获取
+                     * @return CreateTime 
+                     * 
+                     */
+                    std::string GetCreateTime() const;
+
+                    /**
+                     * 设置
+                     * @param _createTime 
+                     * 
+                     */
+                    void SetCreateTime(const std::string& _createTime);
+
+                    /**
+                     * 判断参数 CreateTime 是否已赋值
+                     * @return CreateTime 是否已赋值
+                     * 
+                     */
+                    bool CreateTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -310,6 +352,18 @@ OTHER: 其他
                      */
                     std::string m_email;
                     bool m_emailHasBeenSet;
+
+                    /**
+                     * 
+                     */
+                    uint64_t m_id;
+                    bool m_idHasBeenSet;
+
+                    /**
+                     * 
+                     */
+                    std::string m_createTime;
+                    bool m_createTimeHasBeenSet;
 
                 };
             }

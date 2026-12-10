@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/TokenUsage.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/MessageEventContentBlock.h>
 
 
 namespace TencentCloud
@@ -97,6 +98,27 @@ namespace TencentCloud
                      */
                     bool TokenUsageHasBeenSet() const;
 
+                    /**
+                     * 获取<p>用户消息的有序内容块列表，包含文本和附件。</p><p>按顺序渲染各内容块；Type 为 TEXT 时显示 Text，为 ATTACHMENT 时可根据 FileName 和 ArtifactId 显示附件控件。有内容块时避免重复渲染 Content；内容块缺省时回退显示 Content。旧消息只有文件名时不能从文本推断附件 ID。</p>
+                     * @return ContentBlockSet <p>用户消息的有序内容块列表，包含文本和附件。</p><p>按顺序渲染各内容块；Type 为 TEXT 时显示 Text，为 ATTACHMENT 时可根据 FileName 和 ArtifactId 显示附件控件。有内容块时避免重复渲染 Content；内容块缺省时回退显示 Content。旧消息只有文件名时不能从文本推断附件 ID。</p>
+                     * 
+                     */
+                    std::vector<MessageEventContentBlock> GetContentBlockSet() const;
+
+                    /**
+                     * 设置<p>用户消息的有序内容块列表，包含文本和附件。</p><p>按顺序渲染各内容块；Type 为 TEXT 时显示 Text，为 ATTACHMENT 时可根据 FileName 和 ArtifactId 显示附件控件。有内容块时避免重复渲染 Content；内容块缺省时回退显示 Content。旧消息只有文件名时不能从文本推断附件 ID。</p>
+                     * @param _contentBlockSet <p>用户消息的有序内容块列表，包含文本和附件。</p><p>按顺序渲染各内容块；Type 为 TEXT 时显示 Text，为 ATTACHMENT 时可根据 FileName 和 ArtifactId 显示附件控件。有内容块时避免重复渲染 Content；内容块缺省时回退显示 Content。旧消息只有文件名时不能从文本推断附件 ID。</p>
+                     * 
+                     */
+                    void SetContentBlockSet(const std::vector<MessageEventContentBlock>& _contentBlockSet);
+
+                    /**
+                     * 判断参数 ContentBlockSet 是否已赋值
+                     * @return ContentBlockSet 是否已赋值
+                     * 
+                     */
+                    bool ContentBlockSetHasBeenSet() const;
+
                 private:
 
                     /**
@@ -112,6 +134,12 @@ namespace TencentCloud
                      */
                     TokenUsage m_tokenUsage;
                     bool m_tokenUsageHasBeenSet;
+
+                    /**
+                     * <p>用户消息的有序内容块列表，包含文本和附件。</p><p>按顺序渲染各内容块；Type 为 TEXT 时显示 Text，为 ATTACHMENT 时可根据 FileName 和 ArtifactId 显示附件控件。有内容块时避免重复渲染 Content；内容块缺省时回退显示 Content。旧消息只有文件名时不能从文本推断附件 ID。</p>
+                     */
+                    std::vector<MessageEventContentBlock> m_contentBlockSet;
+                    bool m_contentBlockSetHasBeenSet;
 
                 };
             }

@@ -27,6 +27,7 @@ ModifyApmAssociationRequest::ModifyApmAssociationRequest() :
     m_statusHasBeenSet(false),
     m_instanceIdHasBeenSet(false),
     m_peerIdHasBeenSet(false),
+    m_peerRegionHasBeenSet(false),
     m_topicHasBeenSet(false),
     m_metricTopicHasBeenSet(false)
 {
@@ -69,6 +70,14 @@ string ModifyApmAssociationRequest::ToJsonString() const
         string key = "PeerId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_peerId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_peerRegionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PeerRegion";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_peerRegion.c_str(), allocator).Move(), allocator);
     }
 
     if (m_topicHasBeenSet)
@@ -157,6 +166,22 @@ void ModifyApmAssociationRequest::SetPeerId(const string& _peerId)
 bool ModifyApmAssociationRequest::PeerIdHasBeenSet() const
 {
     return m_peerIdHasBeenSet;
+}
+
+string ModifyApmAssociationRequest::GetPeerRegion() const
+{
+    return m_peerRegion;
+}
+
+void ModifyApmAssociationRequest::SetPeerRegion(const string& _peerRegion)
+{
+    m_peerRegion = _peerRegion;
+    m_peerRegionHasBeenSet = true;
+}
+
+bool ModifyApmAssociationRequest::PeerRegionHasBeenSet() const
+{
+    return m_peerRegionHasBeenSet;
 }
 
 string ModifyApmAssociationRequest::GetTopic() const

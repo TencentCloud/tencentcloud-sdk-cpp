@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ModelNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_* /cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
-                     * @return ResourceConsumptionList <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_* /cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+                     * 获取<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+                     * @return ResourceConsumptionList <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
                      * 
                      */
                     std::vector<ResourceConsumption> GetResourceConsumptionList() const;
 
                     /**
-                     * 设置<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_* /cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
-                     * @param _resourceConsumptionList <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_* /cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+                     * 设置<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+                     * @param _resourceConsumptionList <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
                      * 
                      */
                     void SetResourceConsumptionList(const std::vector<ResourceConsumption>& _resourceConsumptionList);
@@ -179,7 +179,7 @@ namespace TencentCloud
                     bool m_modelNameHasBeenSet;
 
                     /**
-                     * <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_* /cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+                     * <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
                      */
                     std::vector<ResourceConsumption> m_resourceConsumptionList;
                     bool m_resourceConsumptionListHasBeenSet;

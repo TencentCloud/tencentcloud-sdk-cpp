@@ -30,7 +30,10 @@ PreCacheImage::PreCacheImage() :
     m_sourceTypeHasBeenSet(false),
     m_cachedImageSizeBytesHasBeenSet(false),
     m_readyTimeHasBeenSet(false),
-    m_lastUsedTimeHasBeenSet(false)
+    m_lastUsedTimeHasBeenSet(false),
+    m_idleTTLHasBeenSet(false),
+    m_expireTimeHasBeenSet(false),
+    m_preCacheImageRepositoryIdHasBeenSet(false)
 {
 }
 
@@ -139,6 +142,36 @@ CoreInternalOutcome PreCacheImage::Deserialize(const rapidjson::Value &value)
         m_lastUsedTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("IdleTTL") && !value["IdleTTL"].IsNull())
+    {
+        if (!value["IdleTTL"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PreCacheImage.IdleTTL` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_idleTTL = string(value["IdleTTL"].GetString());
+        m_idleTTLHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExpireTime") && !value["ExpireTime"].IsNull())
+    {
+        if (!value["ExpireTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PreCacheImage.ExpireTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_expireTime = string(value["ExpireTime"].GetString());
+        m_expireTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("PreCacheImageRepositoryId") && !value["PreCacheImageRepositoryId"].IsNull())
+    {
+        if (!value["PreCacheImageRepositoryId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PreCacheImage.PreCacheImageRepositoryId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_preCacheImageRepositoryId = string(value["PreCacheImageRepositoryId"].GetString());
+        m_preCacheImageRepositoryIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -224,6 +257,30 @@ void PreCacheImage::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "LastUsedTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_lastUsedTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_idleTTLHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IdleTTL";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_idleTTL.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_expireTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExpireTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_expireTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_preCacheImageRepositoryIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PreCacheImageRepositoryId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_preCacheImageRepositoryId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -387,5 +444,53 @@ void PreCacheImage::SetLastUsedTime(const string& _lastUsedTime)
 bool PreCacheImage::LastUsedTimeHasBeenSet() const
 {
     return m_lastUsedTimeHasBeenSet;
+}
+
+string PreCacheImage::GetIdleTTL() const
+{
+    return m_idleTTL;
+}
+
+void PreCacheImage::SetIdleTTL(const string& _idleTTL)
+{
+    m_idleTTL = _idleTTL;
+    m_idleTTLHasBeenSet = true;
+}
+
+bool PreCacheImage::IdleTTLHasBeenSet() const
+{
+    return m_idleTTLHasBeenSet;
+}
+
+string PreCacheImage::GetExpireTime() const
+{
+    return m_expireTime;
+}
+
+void PreCacheImage::SetExpireTime(const string& _expireTime)
+{
+    m_expireTime = _expireTime;
+    m_expireTimeHasBeenSet = true;
+}
+
+bool PreCacheImage::ExpireTimeHasBeenSet() const
+{
+    return m_expireTimeHasBeenSet;
+}
+
+string PreCacheImage::GetPreCacheImageRepositoryId() const
+{
+    return m_preCacheImageRepositoryId;
+}
+
+void PreCacheImage::SetPreCacheImageRepositoryId(const string& _preCacheImageRepositoryId)
+{
+    m_preCacheImageRepositoryId = _preCacheImageRepositoryId;
+    m_preCacheImageRepositoryIdHasBeenSet = true;
+}
+
+bool PreCacheImage::PreCacheImageRepositoryIdHasBeenSet() const
+{
+    return m_preCacheImageRepositoryIdHasBeenSet;
 }
 

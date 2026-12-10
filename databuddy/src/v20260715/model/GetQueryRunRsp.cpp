@@ -28,7 +28,8 @@ GetQueryRunRsp::GetQueryRunRsp() :
     m_dataHasBeenSet(false),
     m_resultFilePathHasBeenSet(false),
     m_resultSchemaHasBeenSet(false),
-    m_totalCountHasBeenSet(false)
+    m_totalCountHasBeenSet(false),
+    m_dashboardConfHasBeenSet(false)
 {
 }
 
@@ -127,6 +128,16 @@ CoreInternalOutcome GetQueryRunRsp::Deserialize(const rapidjson::Value &value)
         m_totalCountHasBeenSet = true;
     }
 
+    if (value.HasMember("DashboardConf") && !value["DashboardConf"].IsNull())
+    {
+        if (!value["DashboardConf"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `GetQueryRunRsp.DashboardConf` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_dashboardConf = string(value["DashboardConf"].GetString());
+        m_dashboardConfHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -203,6 +214,14 @@ void GetQueryRunRsp::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "TotalCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_totalCount.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_dashboardConfHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DashboardConf";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_dashboardConf.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -334,5 +353,21 @@ void GetQueryRunRsp::SetTotalCount(const string& _totalCount)
 bool GetQueryRunRsp::TotalCountHasBeenSet() const
 {
     return m_totalCountHasBeenSet;
+}
+
+string GetQueryRunRsp::GetDashboardConf() const
+{
+    return m_dashboardConf;
+}
+
+void GetQueryRunRsp::SetDashboardConf(const string& _dashboardConf)
+{
+    m_dashboardConf = _dashboardConf;
+    m_dashboardConfHasBeenSet = true;
+}
+
+bool GetQueryRunRsp::DashboardConfHasBeenSet() const
+{
+    return m_dashboardConfHasBeenSet;
 }
 

@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取查询CMK的ID列表，批量查询一次最多支持100个KeyId
-                     * @return KeyIds 查询CMK的ID列表，批量查询一次最多支持100个KeyId
+                     * 获取<p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+                     * @return KeyIds <p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
                      * 
                      */
                     std::vector<std::string> GetKeyIds() const;
 
                     /**
-                     * 设置查询CMK的ID列表，批量查询一次最多支持100个KeyId
-                     * @param _keyIds 查询CMK的ID列表，批量查询一次最多支持100个KeyId
+                     * 设置<p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+                     * @param _keyIds <p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
                      * 
                      */
                     void SetKeyIds(const std::vector<std::string>& _keyIds);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool KeyIdsHasBeenSet() const;
 
                     /**
-                     * 获取可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
-                     * @return MemberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+                     * 获取<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
+                     * @return MemberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
                      * 
                      */
                     MemberAccount GetMemberAccount() const;
 
                     /**
-                     * 设置可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
-                     * @param _memberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+                     * 设置<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
+                     * @param _memberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
                      * 
                      */
                     void SetMemberAccount(const MemberAccount& _memberAccount);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 查询CMK的ID列表，批量查询一次最多支持100个KeyId
+                     * <p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
                      */
                     std::vector<std::string> m_keyIds;
                     bool m_keyIdsHasBeenSet;
 
                     /**
-                     * 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+                     * <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
                      */
                     MemberAccount m_memberAccount;
                     bool m_memberAccountHasBeenSet;

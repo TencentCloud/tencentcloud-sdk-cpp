@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的唯一标识。
-                     * @return KeyId CMK的唯一标识。
+                     * 获取<p>CMK的唯一标识。</p>
+                     * @return KeyId <p>CMK的唯一标识。</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置CMK的唯一标识。
-                     * @param _keyId CMK的唯一标识。
+                     * 设置<p>CMK的唯一标识。</p>
+                     * @param _keyId <p>CMK的唯一标识。</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的唯一标识。
+                     * <p>CMK的唯一标识。</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;

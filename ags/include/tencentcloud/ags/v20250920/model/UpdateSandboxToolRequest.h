@@ -26,6 +26,7 @@
 #include <tencentcloud/ags/v20250920/model/CustomConfiguration.h>
 #include <tencentcloud/ags/v20250920/model/ComputerConfiguration.h>
 #include <tencentcloud/ags/v20250920/model/StorageMount.h>
+#include <tencentcloud/ags/v20250920/model/LogConfiguration.h>
 
 
 namespace TencentCloud
@@ -194,6 +195,27 @@ namespace TencentCloud
                      */
                     bool StorageMountsHasBeenSet() const;
 
+                    /**
+                     * 获取
+                     * @return LogConfiguration 
+                     * 
+                     */
+                    LogConfiguration GetLogConfiguration() const;
+
+                    /**
+                     * 设置
+                     * @param _logConfiguration 
+                     * 
+                     */
+                    void SetLogConfiguration(const LogConfiguration& _logConfiguration);
+
+                    /**
+                     * 判断参数 LogConfiguration 是否已赋值
+                     * @return LogConfiguration 是否已赋值
+                     * 
+                     */
+                    bool LogConfigurationHasBeenSet() const;
+
                 private:
 
                     /**
@@ -237,6 +259,12 @@ namespace TencentCloud
                      */
                     std::vector<StorageMount> m_storageMounts;
                     bool m_storageMountsHasBeenSet;
+
+                    /**
+                     * 
+                     */
+                    LogConfiguration m_logConfiguration;
+                    bool m_logConfigurationHasBeenSet;
 
                 };
             }

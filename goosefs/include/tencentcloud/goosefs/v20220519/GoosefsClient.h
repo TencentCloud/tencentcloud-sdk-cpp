@@ -99,6 +99,8 @@
 #include <tencentcloud/goosefs/v20220519/model/EnablePolicyRuleResponse.h>
 #include <tencentcloud/goosefs/v20220519/model/ExpandCapacityRequest.h>
 #include <tencentcloud/goosefs/v20220519/model/ExpandCapacityResponse.h>
+#include <tencentcloud/goosefs/v20220519/model/ListClustersRequest.h>
+#include <tencentcloud/goosefs/v20220519/model/ListClustersResponse.h>
 #include <tencentcloud/goosefs/v20220519/model/ListLoadTasksRequest.h>
 #include <tencentcloud/goosefs/v20220519/model/ListLoadTasksResponse.h>
 #include <tencentcloud/goosefs/v20220519/model/ModifyDataRepositoryBandwidthRequest.h>
@@ -249,6 +251,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ExpandCapacityResponse> ExpandCapacityOutcome;
                 typedef std::future<ExpandCapacityOutcome> ExpandCapacityOutcomeCallable;
                 typedef std::function<void(const GoosefsClient*, const Model::ExpandCapacityRequest&, ExpandCapacityOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ExpandCapacityAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListClustersResponse> ListClustersOutcome;
+                typedef std::future<ListClustersOutcome> ListClustersOutcomeCallable;
+                typedef std::function<void(const GoosefsClient*, const Model::ListClustersRequest&, ListClustersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListClustersAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListLoadTasksResponse> ListLoadTasksOutcome;
                 typedef std::future<ListLoadTasksOutcome> ListLoadTasksOutcomeCallable;
                 typedef std::function<void(const GoosefsClient*, const Model::ListLoadTasksRequest&, ListLoadTasksOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListLoadTasksAsyncHandler;
@@ -626,6 +631,15 @@ namespace TencentCloud
                 ExpandCapacityOutcome ExpandCapacity(const Model::ExpandCapacityRequest &request);
                 void ExpandCapacityAsync(const Model::ExpandCapacityRequest& request, const ExpandCapacityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ExpandCapacityOutcomeCallable ExpandCapacityCallable(const Model::ExpandCapacityRequest& request);
+
+                /**
+                 *列出所有 GooseFS 集群
+                 * @param req ListClustersRequest
+                 * @return ListClustersOutcome
+                 */
+                ListClustersOutcome ListClusters(const Model::ListClustersRequest &request);
+                void ListClustersAsync(const Model::ListClustersRequest& request, const ListClustersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListClustersOutcomeCallable ListClustersCallable(const Model::ListClustersRequest& request);
 
                 /**
                  *列出该集群下所有预热任务。注意，该接口需要 GooseFS 集群版本 ≥ 1.5.1。

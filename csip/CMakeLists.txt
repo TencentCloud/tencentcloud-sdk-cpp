@@ -119,6 +119,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/CreateImageRegistryListExportJobRequest.h
   include/tencentcloud/csip/v20221121/model/ModifyCSIPLicenseBindsResponse.h
   include/tencentcloud/csip/v20221121/model/BehaviorSummary.h
+  include/tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionResponse.h
   include/tencentcloud/csip/v20221121/model/CreateImageVirusWhitelistRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeDspmRiskStrategyGroupRequest.h
   include/tencentcloud/csip/v20221121/model/IaCFileRisk.h
@@ -174,7 +175,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/ModifyDspmAssetAccountPrivilegesResponse.h
   include/tencentcloud/csip/v20221121/model/AssetBaselineRisk.h
   include/tencentcloud/csip/v20221121/model/DeleteDspmIdentifyComplianceCategoryRelationRequest.h
-  include/tencentcloud/csip/v20221121/model/DescribeUebaRuleResponse.h
+  include/tencentcloud/csip/v20221121/model/CICDToken.h
   include/tencentcloud/csip/v20221121/model/DescribeAssetTreeResponse.h
   include/tencentcloud/csip/v20221121/model/ModifyBaselineSyncConfRequest.h
   include/tencentcloud/csip/v20221121/model/CreateSandboxLLMAuditRuleRequest.h
@@ -929,7 +930,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/UpdateAlertStatusListRequest.h
   include/tencentcloud/csip/v20221121/model/DeleteBaselineIgnorePolicyResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeLoginWhiteCombinedListRequest.h
-  include/tencentcloud/csip/v20221121/model/DescribeVulRiskRelateComponentRequest.h
+  include/tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigResponse.h
   include/tencentcloud/csip/v20221121/model/CreateCSIPManualMalwareScanRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeDspmSyncUsersStatusRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeLighthouseFirewallRulesResponse.h
@@ -1088,7 +1089,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeAKAnalysisDetailRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeDspmStatisticsResponse.h
   include/tencentcloud/csip/v20221121/model/CreateClusterListExportJobRequest.h
-  include/tencentcloud/csip/v20221121/model/CICDToken.h
+  include/tencentcloud/csip/v20221121/model/DescribeUebaRuleResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeImageRegistryTimedScanTaskPreviewResponse.h
   include/tencentcloud/csip/v20221121/model/NetworkCardInfo.h
   include/tencentcloud/csip/v20221121/model/CloudFromCnt.h
@@ -1160,6 +1161,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/MachineCoreModule.h
   include/tencentcloud/csip/v20221121/model/CreateAssetTagResponse.h
   include/tencentcloud/csip/v20221121/model/TrafficSandboxLLMAuditRuleInfo.h
+  include/tencentcloud/csip/v20221121/model/ModifyRuleItem.h
   include/tencentcloud/csip/v20221121/model/ModifyExposureAutoTagRuleResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeSCFAliasListResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeCloudFunctionListRequest.h
@@ -1199,6 +1201,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeDspmIdentifyInfoListRequest.h
   include/tencentcloud/csip/v20221121/model/ClbListenerRuleItem.h
   include/tencentcloud/csip/v20221121/model/ModifyCosAuditBucketMonitorStatusResponse.h
+  include/tencentcloud/csip/v20221121/model/DescribeVulRiskRelateComponentRequest.h
   include/tencentcloud/csip/v20221121/model/DspmDictionary.h
   include/tencentcloud/csip/v20221121/model/CosDictionary.h
   include/tencentcloud/csip/v20221121/model/DescribeWebhookPolicyListResponse.h
@@ -1474,6 +1477,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/Tags.h
   include/tencentcloud/csip/v20221121/model/DescribeAssetComponentListRequest.h
   include/tencentcloud/csip/v20221121/model/ModifyShareUserAKRequest.h
+  include/tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeAbTestUserRequest.h
   include/tencentcloud/csip/v20221121/model/ProtectionConfigItem.h
   include/tencentcloud/csip/v20221121/model/DescribeCosRiskActionListResponse.h
@@ -1663,7 +1667,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/CreateCosAssetSyncTaskResponse.h
   include/tencentcloud/csip/v20221121/model/BaselineClusterAsset.h
   include/tencentcloud/csip/v20221121/model/ModifyBaselineUserWeakPasswordConfResponse.h
-  include/tencentcloud/csip/v20221121/model/ModifyRuleItem.h
+  include/tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionRequest.h
   include/tencentcloud/csip/v20221121/model/AssetStatisticsInfo.h
   include/tencentcloud/csip/v20221121/model/CreateImageComponentListExportJobResponse.h
   include/tencentcloud/csip/v20221121/model/ModifyWebhookPolicyStatusResponse.h
@@ -2302,6 +2306,7 @@ set(csip_src
   src/v20221121/model/CreateImageRegistryListExportJobRequest.cpp
   src/v20221121/model/ModifyCSIPLicenseBindsResponse.cpp
   src/v20221121/model/BehaviorSummary.cpp
+  src/v20221121/model/ModifyLogAnalysisStoreRegionResponse.cpp
   src/v20221121/model/CreateImageVirusWhitelistRequest.cpp
   src/v20221121/model/DescribeDspmRiskStrategyGroupRequest.cpp
   src/v20221121/model/IaCFileRisk.cpp
@@ -2357,7 +2362,7 @@ set(csip_src
   src/v20221121/model/ModifyDspmAssetAccountPrivilegesResponse.cpp
   src/v20221121/model/AssetBaselineRisk.cpp
   src/v20221121/model/DeleteDspmIdentifyComplianceCategoryRelationRequest.cpp
-  src/v20221121/model/DescribeUebaRuleResponse.cpp
+  src/v20221121/model/CICDToken.cpp
   src/v20221121/model/DescribeAssetTreeResponse.cpp
   src/v20221121/model/ModifyBaselineSyncConfRequest.cpp
   src/v20221121/model/CreateSandboxLLMAuditRuleRequest.cpp
@@ -3112,7 +3117,7 @@ set(csip_src
   src/v20221121/model/UpdateAlertStatusListRequest.cpp
   src/v20221121/model/DeleteBaselineIgnorePolicyResponse.cpp
   src/v20221121/model/DescribeLoginWhiteCombinedListRequest.cpp
-  src/v20221121/model/DescribeVulRiskRelateComponentRequest.cpp
+  src/v20221121/model/DescribeLogAnalysisAccessConfigResponse.cpp
   src/v20221121/model/CreateCSIPManualMalwareScanRequest.cpp
   src/v20221121/model/DescribeDspmSyncUsersStatusRequest.cpp
   src/v20221121/model/DescribeLighthouseFirewallRulesResponse.cpp
@@ -3271,7 +3276,7 @@ set(csip_src
   src/v20221121/model/DescribeAKAnalysisDetailRequest.cpp
   src/v20221121/model/DescribeDspmStatisticsResponse.cpp
   src/v20221121/model/CreateClusterListExportJobRequest.cpp
-  src/v20221121/model/CICDToken.cpp
+  src/v20221121/model/DescribeUebaRuleResponse.cpp
   src/v20221121/model/DescribeImageRegistryTimedScanTaskPreviewResponse.cpp
   src/v20221121/model/NetworkCardInfo.cpp
   src/v20221121/model/CloudFromCnt.cpp
@@ -3343,6 +3348,7 @@ set(csip_src
   src/v20221121/model/MachineCoreModule.cpp
   src/v20221121/model/CreateAssetTagResponse.cpp
   src/v20221121/model/TrafficSandboxLLMAuditRuleInfo.cpp
+  src/v20221121/model/ModifyRuleItem.cpp
   src/v20221121/model/ModifyExposureAutoTagRuleResponse.cpp
   src/v20221121/model/DescribeSCFAliasListResponse.cpp
   src/v20221121/model/DescribeCloudFunctionListRequest.cpp
@@ -3382,6 +3388,7 @@ set(csip_src
   src/v20221121/model/DescribeDspmIdentifyInfoListRequest.cpp
   src/v20221121/model/ClbListenerRuleItem.cpp
   src/v20221121/model/ModifyCosAuditBucketMonitorStatusResponse.cpp
+  src/v20221121/model/DescribeVulRiskRelateComponentRequest.cpp
   src/v20221121/model/DspmDictionary.cpp
   src/v20221121/model/CosDictionary.cpp
   src/v20221121/model/DescribeWebhookPolicyListResponse.cpp
@@ -3657,6 +3664,7 @@ set(csip_src
   src/v20221121/model/Tags.cpp
   src/v20221121/model/DescribeAssetComponentListRequest.cpp
   src/v20221121/model/ModifyShareUserAKRequest.cpp
+  src/v20221121/model/DescribeLogAnalysisAccessConfigRequest.cpp
   src/v20221121/model/DescribeAbTestUserRequest.cpp
   src/v20221121/model/ProtectionConfigItem.cpp
   src/v20221121/model/DescribeCosRiskActionListResponse.cpp
@@ -3846,7 +3854,7 @@ set(csip_src
   src/v20221121/model/CreateCosAssetSyncTaskResponse.cpp
   src/v20221121/model/BaselineClusterAsset.cpp
   src/v20221121/model/ModifyBaselineUserWeakPasswordConfResponse.cpp
-  src/v20221121/model/ModifyRuleItem.cpp
+  src/v20221121/model/ModifyLogAnalysisStoreRegionRequest.cpp
   src/v20221121/model/AssetStatisticsInfo.cpp
   src/v20221121/model/CreateImageComponentListExportJobResponse.cpp
   src/v20221121/model/ModifyWebhookPolicyStatusResponse.cpp

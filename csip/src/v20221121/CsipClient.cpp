@@ -24340,6 +24340,56 @@ CsipClient::DescribeListenerListOutcomeCallable CsipClient::DescribeListenerList
     return prom->get_future();
 }
 
+CsipClient::DescribeLogAnalysisAccessConfigOutcome CsipClient::DescribeLogAnalysisAccessConfig(const DescribeLogAnalysisAccessConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLogAnalysisAccessConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLogAnalysisAccessConfigResponse rsp = DescribeLogAnalysisAccessConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLogAnalysisAccessConfigOutcome(rsp);
+        else
+            return DescribeLogAnalysisAccessConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLogAnalysisAccessConfigOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLogAnalysisAccessConfigAsync(const DescribeLogAnalysisAccessConfigRequest& request, const DescribeLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLogAnalysisAccessConfigRequest&;
+    using Resp = DescribeLogAnalysisAccessConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLogAnalysisAccessConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLogAnalysisAccessConfigOutcomeCallable CsipClient::DescribeLogAnalysisAccessConfigCallable(const DescribeLogAnalysisAccessConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLogAnalysisAccessConfigOutcome>>();
+    DescribeLogAnalysisAccessConfigAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLogAnalysisAccessConfigRequest&,
+        DescribeLogAnalysisAccessConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeLoginTypeGlobalConfOutcome CsipClient::DescribeLoginTypeGlobalConf(const DescribeLoginTypeGlobalConfRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeLoginTypeGlobalConf");
@@ -35432,6 +35482,56 @@ CsipClient::ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable CsipClient::Modify
         const CsipClient*,
         const ModifyLogAnalysisCLSDeliveryDetailRequest&,
         ModifyLogAnalysisCLSDeliveryDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::ModifyLogAnalysisStoreRegionOutcome CsipClient::ModifyLogAnalysisStoreRegion(const ModifyLogAnalysisStoreRegionRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyLogAnalysisStoreRegion");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyLogAnalysisStoreRegionResponse rsp = ModifyLogAnalysisStoreRegionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyLogAnalysisStoreRegionOutcome(rsp);
+        else
+            return ModifyLogAnalysisStoreRegionOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyLogAnalysisStoreRegionOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyLogAnalysisStoreRegionAsync(const ModifyLogAnalysisStoreRegionRequest& request, const ModifyLogAnalysisStoreRegionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyLogAnalysisStoreRegionRequest&;
+    using Resp = ModifyLogAnalysisStoreRegionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyLogAnalysisStoreRegion", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyLogAnalysisStoreRegionOutcomeCallable CsipClient::ModifyLogAnalysisStoreRegionCallable(const ModifyLogAnalysisStoreRegionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyLogAnalysisStoreRegionOutcome>>();
+    ModifyLogAnalysisStoreRegionAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyLogAnalysisStoreRegionRequest&,
+        ModifyLogAnalysisStoreRegionOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

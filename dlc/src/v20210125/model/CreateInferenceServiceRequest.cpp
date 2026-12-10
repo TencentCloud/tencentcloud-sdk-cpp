@@ -46,7 +46,8 @@ CreateInferenceServiceRequest::CreateInferenceServiceRequest() :
     m_isCustomHasBeenSet(false),
     m_runtimeEnvHasBeenSet(false),
     m_networkConfigHasBeenSet(false),
-    m_loraBindingsHasBeenSet(false)
+    m_loraBindingsHasBeenSet(false),
+    m_autoCreateApiKeyHasBeenSet(false)
 {
 }
 
@@ -266,6 +267,14 @@ string CreateInferenceServiceRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_autoCreateApiKeyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AutoCreateApiKey";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_autoCreateApiKey, allocator);
     }
 
 
@@ -658,6 +667,22 @@ void CreateInferenceServiceRequest::SetLoraBindings(const vector<LoraAdapterBind
 bool CreateInferenceServiceRequest::LoraBindingsHasBeenSet() const
 {
     return m_loraBindingsHasBeenSet;
+}
+
+bool CreateInferenceServiceRequest::GetAutoCreateApiKey() const
+{
+    return m_autoCreateApiKey;
+}
+
+void CreateInferenceServiceRequest::SetAutoCreateApiKey(const bool& _autoCreateApiKey)
+{
+    m_autoCreateApiKey = _autoCreateApiKey;
+    m_autoCreateApiKeyHasBeenSet = true;
+}
+
+bool CreateInferenceServiceRequest::AutoCreateApiKeyHasBeenSet() const
+{
+    return m_autoCreateApiKeyHasBeenSet;
 }
 
 

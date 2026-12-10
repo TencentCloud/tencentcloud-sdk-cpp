@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的唯一标识
-                     * @return KeyId CMK的唯一标识
+                     * 获取<p>CMK的唯一标识</p>
+                     * @return KeyId <p>CMK的唯一标识</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置CMK的唯一标识
-                     * @param _keyId CMK的唯一标识
+                     * 设置<p>CMK的唯一标识</p>
+                     * @param _keyId <p>CMK的唯一标识</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取使用PublicKey加密的密文，Base64编码
-                     * @return Ciphertext 使用PublicKey加密的密文，Base64编码
+                     * 获取<p>使用PublicKey加密的密文，Base64编码</p>
+                     * @return Ciphertext <p>使用PublicKey加密的密文，Base64编码</p>
                      * 
                      */
                     std::string GetCiphertext() const;
 
                     /**
-                     * 设置使用PublicKey加密的密文，Base64编码
-                     * @param _ciphertext 使用PublicKey加密的密文，Base64编码
+                     * 设置<p>使用PublicKey加密的密文，Base64编码</p>
+                     * @param _ciphertext <p>使用PublicKey加密的密文，Base64编码</p>
                      * 
                      */
                     void SetCiphertext(const std::string& _ciphertext);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool CiphertextHasBeenSet() const;
 
                     /**
-                     * 获取在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
-                     * @return Algorithm 在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+                     * 获取<p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+                     * @return Algorithm <p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     std::string GetAlgorithm() const;
 
                     /**
-                     * 设置在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
-                     * @param _algorithm 在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+                     * 设置<p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+                     * @param _algorithm <p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     void SetAlgorithm(const std::string& _algorithm);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的唯一标识
+                     * <p>CMK的唯一标识</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * 使用PublicKey加密的密文，Base64编码
+                     * <p>使用PublicKey加密的密文，Base64编码</p>
                      */
                     std::string m_ciphertext;
                     bool m_ciphertextHasBeenSet;
 
                     /**
-                     * 在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+                     * <p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
                      */
                     std::string m_algorithm;
                     bool m_algorithmHasBeenSet;

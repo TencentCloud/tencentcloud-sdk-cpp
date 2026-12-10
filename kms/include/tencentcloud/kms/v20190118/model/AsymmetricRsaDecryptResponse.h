@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的唯一标识
-                     * @return KeyId CMK的唯一标识
+                     * 获取<p>CMK的唯一标识</p>
+                     * @return KeyId <p>CMK的唯一标识</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取解密后的明文，base64编码
-                     * @return Plaintext 解密后的明文，base64编码
+                     * 获取<p>解密后的明文，base64编码</p>
+                     * @return Plaintext <p>解密后的明文，base64编码</p>
                      * 
                      */
                     std::string GetPlaintext() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的唯一标识
+                     * <p>CMK的唯一标识</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * 解密后的明文，base64编码
+                     * <p>解密后的明文，base64编码</p>
                      */
                     std::string m_plaintext;
                     bool m_plaintextHasBeenSet;

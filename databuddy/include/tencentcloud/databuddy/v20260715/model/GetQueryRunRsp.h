@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取执行内容
-                     * @return Content 执行内容
+                     * 获取<p>执行内容</p>
+                     * @return Content <p>执行内容</p>
                      * 
                      */
                     std::string GetContent() const;
 
                     /**
-                     * 设置执行内容
-                     * @param _content 执行内容
+                     * 设置<p>执行内容</p>
+                     * @param _content <p>执行内容</p>
                      * 
                      */
                     void SetContent(const std::string& _content);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ContentHasBeenSet() const;
 
                     /**
-                     * 获取执行耗时(毫秒)
-                     * @return CostTime 执行耗时(毫秒)
+                     * 获取<p>执行耗时(毫秒)</p>
+                     * @return CostTime <p>执行耗时(毫秒)</p>
                      * 
                      */
                     std::string GetCostTime() const;
 
                     /**
-                     * 设置执行耗时(毫秒)
-                     * @param _costTime 执行耗时(毫秒)
+                     * 设置<p>执行耗时(毫秒)</p>
+                     * @param _costTime <p>执行耗时(毫秒)</p>
                      * 
                      */
                     void SetCostTime(const std::string& _costTime);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool CostTimeHasBeenSet() const;
 
                     /**
-                     * 获取执行开始时间
-                     * @return CreateTime 执行开始时间
+                     * 获取<p>执行开始时间</p>
+                     * @return CreateTime <p>执行开始时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置执行开始时间
-                     * @param _createTime 执行开始时间
+                     * 设置<p>执行开始时间</p>
+                     * @param _createTime <p>执行开始时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -111,15 +111,19 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Dashboard 配置
-                     * @return DashBoardConf Dashboard 配置
+                     * 获取<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DashBoardConf <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetDashBoardConf() const;
 
                     /**
-                     * 设置Dashboard 配置
-                     * @param _dashBoardConf Dashboard 配置
+                     * 设置<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _dashBoardConf <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetDashBoardConf(const std::string& _dashBoardConf);
@@ -132,15 +136,15 @@ namespace TencentCloud
                     bool DashBoardConfHasBeenSet() const;
 
                     /**
-                     * 获取结果数据
-                     * @return Data 结果数据
+                     * 获取<p>结果数据</p>
+                     * @return Data <p>结果数据</p>
                      * 
                      */
                     std::string GetData() const;
 
                     /**
-                     * 设置结果数据
-                     * @param _data 结果数据
+                     * 设置<p>结果数据</p>
+                     * @param _data <p>结果数据</p>
                      * 
                      */
                     void SetData(const std::string& _data);
@@ -153,15 +157,15 @@ namespace TencentCloud
                     bool DataHasBeenSet() const;
 
                     /**
-                     * 获取结果文件路径
-                     * @return ResultFilePath 结果文件路径
+                     * 获取<p>结果文件路径</p>
+                     * @return ResultFilePath <p>结果文件路径</p>
                      * 
                      */
                     std::string GetResultFilePath() const;
 
                     /**
-                     * 设置结果文件路径
-                     * @param _resultFilePath 结果文件路径
+                     * 设置<p>结果文件路径</p>
+                     * @param _resultFilePath <p>结果文件路径</p>
                      * 
                      */
                     void SetResultFilePath(const std::string& _resultFilePath);
@@ -174,15 +178,15 @@ namespace TencentCloud
                     bool ResultFilePathHasBeenSet() const;
 
                     /**
-                     * 获取结果字段列表
-                     * @return ResultSchema 结果字段列表
+                     * 获取<p>结果字段列表</p>
+                     * @return ResultSchema <p>结果字段列表</p>
                      * 
                      */
                     std::vector<QueryResultColumn> GetResultSchema() const;
 
                     /**
-                     * 设置结果字段列表
-                     * @param _resultSchema 结果字段列表
+                     * 设置<p>结果字段列表</p>
+                     * @param _resultSchema <p>结果字段列表</p>
                      * 
                      */
                     void SetResultSchema(const std::vector<QueryResultColumn>& _resultSchema);
@@ -195,15 +199,15 @@ namespace TencentCloud
                     bool ResultSchemaHasBeenSet() const;
 
                     /**
-                     * 获取结果总行数
-                     * @return TotalCount 结果总行数
+                     * 获取<p>结果总行数</p>
+                     * @return TotalCount <p>结果总行数</p>
                      * 
                      */
                     std::string GetTotalCount() const;
 
                     /**
-                     * 设置结果总行数
-                     * @param _totalCount 结果总行数
+                     * 设置<p>结果总行数</p>
+                     * @param _totalCount <p>结果总行数</p>
                      * 
                      */
                     void SetTotalCount(const std::string& _totalCount);
@@ -215,55 +219,88 @@ namespace TencentCloud
                      */
                     bool TotalCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DashboardConf <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetDashboardConf() const;
+
+                    /**
+                     * 设置<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _dashboardConf <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetDashboardConf(const std::string& _dashboardConf);
+
+                    /**
+                     * 判断参数 DashboardConf 是否已赋值
+                     * @return DashboardConf 是否已赋值
+                     * 
+                     */
+                    bool DashboardConfHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 执行内容
+                     * <p>执行内容</p>
                      */
                     std::string m_content;
                     bool m_contentHasBeenSet;
 
                     /**
-                     * 执行耗时(毫秒)
+                     * <p>执行耗时(毫秒)</p>
                      */
                     std::string m_costTime;
                     bool m_costTimeHasBeenSet;
 
                     /**
-                     * 执行开始时间
+                     * <p>执行开始时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * Dashboard 配置
+                     * <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_dashBoardConf;
                     bool m_dashBoardConfHasBeenSet;
 
                     /**
-                     * 结果数据
+                     * <p>结果数据</p>
                      */
                     std::string m_data;
                     bool m_dataHasBeenSet;
 
                     /**
-                     * 结果文件路径
+                     * <p>结果文件路径</p>
                      */
                     std::string m_resultFilePath;
                     bool m_resultFilePathHasBeenSet;
 
                     /**
-                     * 结果字段列表
+                     * <p>结果字段列表</p>
                      */
                     std::vector<QueryResultColumn> m_resultSchema;
                     bool m_resultSchemaHasBeenSet;
 
                     /**
-                     * 结果总行数
+                     * <p>结果总行数</p>
                      */
                     std::string m_totalCount;
                     bool m_totalCountHasBeenSet;
+
+                    /**
+                     * <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_dashboardConf;
+                    bool m_dashboardConfHasBeenSet;
 
                 };
             }

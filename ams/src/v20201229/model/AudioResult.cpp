@@ -42,7 +42,8 @@ AudioResult::AudioResult() :
     m_hitTypeHasBeenSet(false),
     m_sentencesHasBeenSet(false),
     m_requestIdHasBeenSet(false),
-    m_aIGCRecognitionResultsHasBeenSet(false)
+    m_aIGCRecognitionResultsHasBeenSet(false),
+    m_hitSnippetInfosHasBeenSet(false)
 {
 }
 
@@ -361,6 +362,26 @@ CoreInternalOutcome AudioResult::Deserialize(const rapidjson::Value &value)
         m_aIGCRecognitionResultsHasBeenSet = true;
     }
 
+    if (value.HasMember("HitSnippetInfos") && !value["HitSnippetInfos"].IsNull())
+    {
+        if (!value["HitSnippetInfos"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AudioResult.HitSnippetInfos` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["HitSnippetInfos"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            HitSnippetInfos item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_hitSnippetInfos.push_back(item);
+        }
+        m_hitSnippetInfosHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -601,6 +622,21 @@ void AudioResult::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
 
         int i=0;
         for (auto itr = m_aIGCRecognitionResults.begin(); itr != m_aIGCRecognitionResults.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_hitSnippetInfosHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "HitSnippetInfos";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_hitSnippetInfos.begin(); itr != m_hitSnippetInfos.end(); ++itr, ++i)
         {
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
@@ -960,5 +996,21 @@ void AudioResult::SetAIGCRecognitionResults(const vector<AIGCRecognitionResult>&
 bool AudioResult::AIGCRecognitionResultsHasBeenSet() const
 {
     return m_aIGCRecognitionResultsHasBeenSet;
+}
+
+vector<HitSnippetInfos> AudioResult::GetHitSnippetInfos() const
+{
+    return m_hitSnippetInfos;
+}
+
+void AudioResult::SetHitSnippetInfos(const vector<HitSnippetInfos>& _hitSnippetInfos)
+{
+    m_hitSnippetInfos = _hitSnippetInfos;
+    m_hitSnippetInfosHasBeenSet = true;
+}
+
+bool AudioResult::HitSnippetInfosHasBeenSet() const
+{
+    return m_hitSnippetInfosHasBeenSet;
 }
 

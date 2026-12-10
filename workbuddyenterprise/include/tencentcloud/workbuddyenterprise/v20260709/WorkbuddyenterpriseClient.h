@@ -27,6 +27,12 @@
 #include <tencentcloud/workbuddyenterprise/v20260709/model/BindExternalAgentResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEditRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEditResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEvolutionReviewRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEvolutionReviewResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryImportRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryImportResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentSessionRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentSessionResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentVersionRequest.h>
@@ -45,6 +51,12 @@
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentListRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentListResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionListRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionListResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemorySummaryRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemorySummaryResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionListRequest.h>
@@ -63,6 +75,8 @@
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeExternalAgentResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeExternalAgentListRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeExternalAgentListResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeMemoryEvolutionReviewListRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeMemoryEvolutionReviewListResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeMessageEventListRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeMessageEventListResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskRequest.h>
@@ -87,6 +101,8 @@
 #include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentA2AConfigRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentA2AConfigResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentMemoryEvolutionChangeRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentMemoryEvolutionChangeResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentRoutingRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentRoutingResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentVersionRequest.h>
@@ -97,6 +113,8 @@
 #include <tencentcloud/workbuddyenterprise/v20260709/model/TriggerScheduledTaskResponse.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/UnbindExternalAgentRequest.h>
 #include <tencentcloud/workbuddyenterprise/v20260709/model/UnbindExternalAgentResponse.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/UploadSessionAttachmentRequest.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/UploadSessionAttachmentResponse.h>
 
 
 namespace TencentCloud
@@ -117,6 +135,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateAgentResponse> CreateAgentOutcome;
                 typedef std::future<CreateAgentOutcome> CreateAgentOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::CreateAgentRequest&, CreateAgentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAgentAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateAgentMemoryEditResponse> CreateAgentMemoryEditOutcome;
+                typedef std::future<CreateAgentMemoryEditOutcome> CreateAgentMemoryEditOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::CreateAgentMemoryEditRequest&, CreateAgentMemoryEditOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAgentMemoryEditAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateAgentMemoryEvolutionReviewResponse> CreateAgentMemoryEvolutionReviewOutcome;
+                typedef std::future<CreateAgentMemoryEvolutionReviewOutcome> CreateAgentMemoryEvolutionReviewOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::CreateAgentMemoryEvolutionReviewRequest&, CreateAgentMemoryEvolutionReviewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAgentMemoryEvolutionReviewAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateAgentMemoryImportResponse> CreateAgentMemoryImportOutcome;
+                typedef std::future<CreateAgentMemoryImportOutcome> CreateAgentMemoryImportOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::CreateAgentMemoryImportRequest&, CreateAgentMemoryImportOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAgentMemoryImportAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateAgentSessionResponse> CreateAgentSessionOutcome;
                 typedef std::future<CreateAgentSessionOutcome> CreateAgentSessionOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::CreateAgentSessionRequest&, CreateAgentSessionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateAgentSessionAsyncHandler;
@@ -144,6 +171,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeAgentListResponse> DescribeAgentListOutcome;
                 typedef std::future<DescribeAgentListOutcome> DescribeAgentListOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeAgentListRequest&, DescribeAgentListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentMemoryEvolutionResponse> DescribeAgentMemoryEvolutionOutcome;
+                typedef std::future<DescribeAgentMemoryEvolutionOutcome> DescribeAgentMemoryEvolutionOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeAgentMemoryEvolutionRequest&, DescribeAgentMemoryEvolutionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentMemoryEvolutionAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentMemoryEvolutionListResponse> DescribeAgentMemoryEvolutionListOutcome;
+                typedef std::future<DescribeAgentMemoryEvolutionListOutcome> DescribeAgentMemoryEvolutionListOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeAgentMemoryEvolutionListRequest&, DescribeAgentMemoryEvolutionListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentMemoryEvolutionListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentMemorySummaryResponse> DescribeAgentMemorySummaryOutcome;
+                typedef std::future<DescribeAgentMemorySummaryOutcome> DescribeAgentMemorySummaryOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeAgentMemorySummaryRequest&, DescribeAgentMemorySummaryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentMemorySummaryAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAgentSessionResponse> DescribeAgentSessionOutcome;
                 typedef std::future<DescribeAgentSessionOutcome> DescribeAgentSessionOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeAgentSessionRequest&, DescribeAgentSessionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentSessionAsyncHandler;
@@ -171,6 +207,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeExternalAgentListResponse> DescribeExternalAgentListOutcome;
                 typedef std::future<DescribeExternalAgentListOutcome> DescribeExternalAgentListOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeExternalAgentListRequest&, DescribeExternalAgentListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeExternalAgentListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeMemoryEvolutionReviewListResponse> DescribeMemoryEvolutionReviewListOutcome;
+                typedef std::future<DescribeMemoryEvolutionReviewListOutcome> DescribeMemoryEvolutionReviewListOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeMemoryEvolutionReviewListRequest&, DescribeMemoryEvolutionReviewListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMemoryEvolutionReviewListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeMessageEventListResponse> DescribeMessageEventListOutcome;
                 typedef std::future<DescribeMessageEventListOutcome> DescribeMessageEventListOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::DescribeMessageEventListRequest&, DescribeMessageEventListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMessageEventListAsyncHandler;
@@ -207,6 +246,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyAgentA2AConfigResponse> ModifyAgentA2AConfigOutcome;
                 typedef std::future<ModifyAgentA2AConfigOutcome> ModifyAgentA2AConfigOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::ModifyAgentA2AConfigRequest&, ModifyAgentA2AConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentA2AConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAgentMemoryEvolutionChangeResponse> ModifyAgentMemoryEvolutionChangeOutcome;
+                typedef std::future<ModifyAgentMemoryEvolutionChangeOutcome> ModifyAgentMemoryEvolutionChangeOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::ModifyAgentMemoryEvolutionChangeRequest&, ModifyAgentMemoryEvolutionChangeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentMemoryEvolutionChangeAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAgentRoutingResponse> ModifyAgentRoutingOutcome;
                 typedef std::future<ModifyAgentRoutingOutcome> ModifyAgentRoutingOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::ModifyAgentRoutingRequest&, ModifyAgentRoutingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentRoutingAsyncHandler;
@@ -222,6 +264,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UnbindExternalAgentResponse> UnbindExternalAgentOutcome;
                 typedef std::future<UnbindExternalAgentOutcome> UnbindExternalAgentOutcomeCallable;
                 typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::UnbindExternalAgentRequest&, UnbindExternalAgentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindExternalAgentAsyncHandler;
+                typedef Outcome<Core::Error, Model::UploadSessionAttachmentResponse> UploadSessionAttachmentOutcome;
+                typedef std::future<UploadSessionAttachmentOutcome> UploadSessionAttachmentOutcomeCallable;
+                typedef std::function<void(const WorkbuddyenterpriseClient*, const Model::UploadSessionAttachmentRequest&, UploadSessionAttachmentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UploadSessionAttachmentAsyncHandler;
 
 
 
@@ -244,6 +289,33 @@ Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则�
                 CreateAgentOutcome CreateAgent(const Model::CreateAgentRequest &request);
                 void CreateAgentAsync(const Model::CreateAgentRequest& request, const CreateAgentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateAgentOutcomeCallable CreateAgentCallable(const Model::CreateAgentRequest& request);
+
+                /**
+                 *按 Scope 提交一条自然语言修改指令，立即返回受理状态，最终结果通过 DescribeAgentMemorySummary 的 LatestEdit 查看。Scope=AGENT 仅创建人与管理员；Scope=USER 修改调用者本人的个人记忆，本人尚无记忆时直接返回 NO_CHANGE 且不创建 Space。同一 Space 的修改串行排队。记忆已关闭的 Agent 不接受修改。
+                 * @param req CreateAgentMemoryEditRequest
+                 * @return CreateAgentMemoryEditOutcome
+                 */
+                CreateAgentMemoryEditOutcome CreateAgentMemoryEdit(const Model::CreateAgentMemoryEditRequest &request);
+                void CreateAgentMemoryEditAsync(const Model::CreateAgentMemoryEditRequest& request, const CreateAgentMemoryEditAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateAgentMemoryEditOutcomeCallable CreateAgentMemoryEditCallable(const Model::CreateAgentMemoryEditRequest& request);
+
+                /**
+                 *整轮批准或驳回，仅 Agent 创建人与管理员可调用。批准发布所有未被单条驳回的变更，整轮驳回全部不发布。提交时实时校验：这一轮必须仍在待审；批准时重新拉取变更，确认没有未确认的冲突组（整轮驳回不受限）。批准不等于已写入：受理时 Status 恒为 SUBMITTING，后台跟踪到 SUCCEEDED 才算生效。同一轮的修正与审批按序处理；ClientToken 防止重复点击产生两次审批。记忆已关闭的 Agent 不接受审批。
+                 * @param req CreateAgentMemoryEvolutionReviewRequest
+                 * @return CreateAgentMemoryEvolutionReviewOutcome
+                 */
+                CreateAgentMemoryEvolutionReviewOutcome CreateAgentMemoryEvolutionReview(const Model::CreateAgentMemoryEvolutionReviewRequest &request);
+                void CreateAgentMemoryEvolutionReviewAsync(const Model::CreateAgentMemoryEvolutionReviewRequest& request, const CreateAgentMemoryEvolutionReviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateAgentMemoryEvolutionReviewOutcomeCallable CreateAgentMemoryEvolutionReviewCallable(const Model::CreateAgentMemoryEvolutionReviewRequest& request);
+
+                /**
+                 *按 Scope 导入文本：后端切分（每段不超过 9000 个字符）并按顺序逐段写入，立即返回受理结果，进度通过 DescribeAgentMemorySummary 的 LatestImport 查看。Content 最多 100000 个 Unicode 字符，切分后最多 50 段。同一 Space 上一次导入未结束时返回 ResourceInUse.MemoryImportRunning。重试：重新提交同一段文本即可，24 小时内已成功的段由平台去重复用，只重写失败的段。
+                 * @param req CreateAgentMemoryImportRequest
+                 * @return CreateAgentMemoryImportOutcome
+                 */
+                CreateAgentMemoryImportOutcome CreateAgentMemoryImport(const Model::CreateAgentMemoryImportRequest &request);
+                void CreateAgentMemoryImportAsync(const Model::CreateAgentMemoryImportRequest& request, const CreateAgentMemoryImportAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateAgentMemoryImportOutcomeCallable CreateAgentMemoryImportCallable(const Model::CreateAgentMemoryImportRequest& request);
 
                 /**
                  *为指定 Agent 创建新的会话，返回会话 ID 和聊天凭证。
@@ -328,6 +400,33 @@ Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则�
                 DescribeAgentListOutcomeCallable DescribeAgentListCallable(const Model::DescribeAgentListRequest& request);
 
                 /**
+                 *审批详情：变更列表、冲突组、单条驳回状态与审批历史，仅 Agent 创建人与管理员可调用。变更由服务端向 kinfra 拉全后在内存里分页（Offset / Limit 分页的是 ChangeSet），并顺带刷新计数。待审的记录读取变更失败时直接返回 ResourceUnavailable.MemoryBackend；已结束的记录读取失败时 ChangesUnavailable=true。来源只含脱敏后的 domain / topic，不返回来源 Space。
+                 * @param req DescribeAgentMemoryEvolutionRequest
+                 * @return DescribeAgentMemoryEvolutionOutcome
+                 */
+                DescribeAgentMemoryEvolutionOutcome DescribeAgentMemoryEvolution(const Model::DescribeAgentMemoryEvolutionRequest &request);
+                void DescribeAgentMemoryEvolutionAsync(const Model::DescribeAgentMemoryEvolutionRequest& request, const DescribeAgentMemoryEvolutionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentMemoryEvolutionOutcomeCallable DescribeAgentMemoryEvolutionCallable(const Model::DescribeAgentMemoryEvolutionRequest& request);
+
+                /**
+                 *该版本的进化记录，仅 Agent 创建人与管理员可调用。打开时服务端先立即向 kinfra 拉取一次（按 Space 限频，拉取失败不影响列表，返回已有数据）。Status=PENDING_REVIEW 时的 TotalCount 是“进化记录”页签红点的数据源。记忆关闭时仍可查看已有记录。
+                 * @param req DescribeAgentMemoryEvolutionListRequest
+                 * @return DescribeAgentMemoryEvolutionListOutcome
+                 */
+                DescribeAgentMemoryEvolutionListOutcome DescribeAgentMemoryEvolutionList(const Model::DescribeAgentMemoryEvolutionListRequest &request);
+                void DescribeAgentMemoryEvolutionListAsync(const Model::DescribeAgentMemoryEvolutionListRequest& request, const DescribeAgentMemoryEvolutionListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentMemoryEvolutionListOutcomeCallable DescribeAgentMemoryEvolutionListCallable(const Model::DescribeAgentMemoryEvolutionListRequest& request);
+
+                /**
+                 *一次返回该版本两级记忆的概览，以及最近一次对话修改与最近一次导入。Agent 级（AgentMemory）仅创建人与管理员可见，其他人只返回 Visible=false 且不含任何内容；个人级（UserMemory）恒为调用者本人，管理员也看不到他人的。只读平台已保存的概览，不触发重新生成，不创建 Space。记忆关闭时已有概览照常返回并带 MemoryEnabled=false。
+                 * @param req DescribeAgentMemorySummaryRequest
+                 * @return DescribeAgentMemorySummaryOutcome
+                 */
+                DescribeAgentMemorySummaryOutcome DescribeAgentMemorySummary(const Model::DescribeAgentMemorySummaryRequest &request);
+                void DescribeAgentMemorySummaryAsync(const Model::DescribeAgentMemorySummaryRequest& request, const DescribeAgentMemorySummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentMemorySummaryOutcomeCallable DescribeAgentMemorySummaryCallable(const Model::DescribeAgentMemorySummaryRequest& request);
+
+                /**
                  *查询单个 Agent 会话详情：返回会话基础信息（会话名称 / Agent / 版本 / 状态 / 来源 / 发起人）与可用的聊天接入点列表（EndpointSet）。数据面鉴权走 DescribeUserAccessToken 的用户级访问令牌。
                  * @param req DescribeAgentSessionRequest
                  * @return DescribeAgentSessionOutcome
@@ -407,6 +506,15 @@ Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则�
                 DescribeExternalAgentListOutcome DescribeExternalAgentList(const Model::DescribeExternalAgentListRequest &request);
                 void DescribeExternalAgentListAsync(const Model::DescribeExternalAgentListRequest& request, const DescribeExternalAgentListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeExternalAgentListOutcomeCallable DescribeExternalAgentListCallable(const Model::DescribeExternalAgentListRequest& request);
+
+                /**
+                 *跨 Agent 的待审列表：调用者作为创建人或管理员、且已开启记忆的所有 Agent 下的进化记录，供管理台首页待办与侧栏角标使用。云下普通成员只看自己创建的 Agent，超管与云上调用者不收敛。数据来自 WMA 待办表，不实时查询 kinfra，最多滞后一个发现周期（默认 15 分钟加抖动）。角标取数传 Limit=1 只读 TotalCount（Limit=0 按默认 20 条处理）。
+                 * @param req DescribeMemoryEvolutionReviewListRequest
+                 * @return DescribeMemoryEvolutionReviewListOutcome
+                 */
+                DescribeMemoryEvolutionReviewListOutcome DescribeMemoryEvolutionReviewList(const Model::DescribeMemoryEvolutionReviewListRequest &request);
+                void DescribeMemoryEvolutionReviewListAsync(const Model::DescribeMemoryEvolutionReviewListRequest& request, const DescribeMemoryEvolutionReviewListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeMemoryEvolutionReviewListOutcomeCallable DescribeMemoryEvolutionReviewListCallable(const Model::DescribeMemoryEvolutionReviewListRequest& request);
 
                 /**
                  *按 Session 分页查询消息事件
@@ -517,6 +625,15 @@ Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则�
                 ModifyAgentA2AConfigOutcomeCallable ModifyAgentA2AConfigCallable(const Model::ModifyAgentA2AConfigRequest& request);
 
                 /**
+                 *修正一条待审变更：标题与正文、冲突选边、驳回或取消驳回本条，仅 Agent 创建人与管理员可调用。Title / Body / Rejected 未传即不改，至少要有一项改动；RejectReason 只在 Rejected=true 时使用。这一轮必须仍在待审。修正与审批按 Run 串行，另一个操作进行中时返回 ResourceInUse.MemoryEvolutionBusy。成功后返回修正后的该条变更与重新拉全计算的计数。不开放 Domain / Topic 编辑。
+                 * @param req ModifyAgentMemoryEvolutionChangeRequest
+                 * @return ModifyAgentMemoryEvolutionChangeOutcome
+                 */
+                ModifyAgentMemoryEvolutionChangeOutcome ModifyAgentMemoryEvolutionChange(const Model::ModifyAgentMemoryEvolutionChangeRequest &request);
+                void ModifyAgentMemoryEvolutionChangeAsync(const Model::ModifyAgentMemoryEvolutionChangeRequest& request, const ModifyAgentMemoryEvolutionChangeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAgentMemoryEvolutionChangeOutcomeCallable ModifyAgentMemoryEvolutionChangeCallable(const Model::ModifyAgentMemoryEvolutionChangeRequest& request);
+
+                /**
                  *覆盖式写入 Agent 路由配置（版本权重）。所有 VersionId 必须属于同一 Agent 且未弃用；允许空数组（下线 Agent 对外流量）；非空时权重总和须等于 1。
                  * @param req ModifyAgentRoutingRequest
                  * @return ModifyAgentRoutingOutcome
@@ -561,6 +678,15 @@ Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则�
                 UnbindExternalAgentOutcome UnbindExternalAgent(const Model::UnbindExternalAgentRequest &request);
                 void UnbindExternalAgentAsync(const Model::UnbindExternalAgentRequest& request, const UnbindExternalAgentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UnbindExternalAgentOutcomeCallable UnbindExternalAgentCallable(const Model::UnbindExternalAgentRequest& request);
+
+                /**
+                 *向已有会话上传一份附件。调用方需要具备该会话的写入权限。文件内容使用标准 Base64 编码，保存成功后返回产物 ID，可在该会话的下一条消息中引用。
+                 * @param req UploadSessionAttachmentRequest
+                 * @return UploadSessionAttachmentOutcome
+                 */
+                UploadSessionAttachmentOutcome UploadSessionAttachment(const Model::UploadSessionAttachmentRequest &request);
+                void UploadSessionAttachmentAsync(const Model::UploadSessionAttachmentRequest& request, const UploadSessionAttachmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UploadSessionAttachmentOutcomeCallable UploadSessionAttachmentCallable(const Model::UploadSessionAttachmentRequest& request);
 
             };
         }

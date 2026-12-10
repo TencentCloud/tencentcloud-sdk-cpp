@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的唯一标识，用于指定目标导入密钥材料的CMK。
-                     * @return KeyId CMK的唯一标识，用于指定目标导入密钥材料的CMK。
+                     * 获取<p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
+                     * @return KeyId <p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
-                     * @return ImportToken 导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
+                     * 获取<p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
+                     * @return ImportToken <p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
                      * 
                      */
                     std::string GetImportToken() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool ImportTokenHasBeenSet() const;
 
                     /**
-                     * 获取用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
-                     * @return PublicKey 用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
+                     * 获取<p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
+                     * @return PublicKey <p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
                      * 
                      */
                     std::string GetPublicKey() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool PublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
-                     * @return ParametersValidTo 该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
+                     * 获取<p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
+                     * @return ParametersValidTo <p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
                      * 
                      */
                     uint64_t GetParametersValidTo() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的唯一标识，用于指定目标导入密钥材料的CMK。
+                     * <p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * 导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
+                     * <p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
                      */
                     std::string m_importToken;
                     bool m_importTokenHasBeenSet;
 
                     /**
-                     * 用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
+                     * <p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
                      */
                     std::string m_publicKey;
                     bool m_publicKeyHasBeenSet;
 
                     /**
-                     * 该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
+                     * <p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
                      */
                     uint64_t m_parametersValidTo;
                     bool m_parametersValidToHasBeenSet;

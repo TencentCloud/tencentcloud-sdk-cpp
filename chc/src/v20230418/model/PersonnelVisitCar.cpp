@@ -23,7 +23,9 @@ using namespace std;
 PersonnelVisitCar::PersonnelVisitCar() :
     m_carNumberHasBeenSet(false),
     m_driverNameHasBeenSet(false),
-    m_driverNumberHasBeenSet(false)
+    m_driverNumberHasBeenSet(false),
+    m_idHasBeenSet(false),
+    m_createTimeHasBeenSet(false)
 {
 }
 
@@ -62,6 +64,26 @@ CoreInternalOutcome PersonnelVisitCar::Deserialize(const rapidjson::Value &value
         m_driverNumberHasBeenSet = true;
     }
 
+    if (value.HasMember("Id") && !value["Id"].IsNull())
+    {
+        if (!value["Id"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `PersonnelVisitCar.Id` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_id = value["Id"].GetUint64();
+        m_idHasBeenSet = true;
+    }
+
+    if (value.HasMember("CreateTime") && !value["CreateTime"].IsNull())
+    {
+        if (!value["CreateTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PersonnelVisitCar.CreateTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_createTime = string(value["CreateTime"].GetString());
+        m_createTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -91,6 +113,22 @@ void PersonnelVisitCar::ToJsonObject(rapidjson::Value &value, rapidjson::Documen
         string key = "DriverNumber";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_driverNumber.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_idHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Id";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_id, allocator);
+    }
+
+    if (m_createTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_createTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -142,5 +180,37 @@ void PersonnelVisitCar::SetDriverNumber(const string& _driverNumber)
 bool PersonnelVisitCar::DriverNumberHasBeenSet() const
 {
     return m_driverNumberHasBeenSet;
+}
+
+uint64_t PersonnelVisitCar::GetId() const
+{
+    return m_id;
+}
+
+void PersonnelVisitCar::SetId(const uint64_t& _id)
+{
+    m_id = _id;
+    m_idHasBeenSet = true;
+}
+
+bool PersonnelVisitCar::IdHasBeenSet() const
+{
+    return m_idHasBeenSet;
+}
+
+string PersonnelVisitCar::GetCreateTime() const
+{
+    return m_createTime;
+}
+
+void PersonnelVisitCar::SetCreateTime(const string& _createTime)
+{
+    m_createTime = _createTime;
+    m_createTimeHasBeenSet = true;
+}
+
+bool PersonnelVisitCar::CreateTimeHasBeenSet() const
+{
+    return m_createTimeHasBeenSet;
 }
 

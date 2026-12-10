@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取负载均衡详细信息
-                     * @return LoadBalancerDetail 负载均衡详细信息
+                     * 获取<p>负载均衡详细信息</p>
+                     * @return LoadBalancerDetail <p>负载均衡详细信息</p>
                      * 
                      */
                     LoadBalancerDetail GetLoadBalancerDetail() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 负载均衡详细信息
+                     * <p>负载均衡详细信息</p>
                      */
                     LoadBalancerDetail m_loadBalancerDetail;
                     bool m_loadBalancerDetailHasBeenSet;

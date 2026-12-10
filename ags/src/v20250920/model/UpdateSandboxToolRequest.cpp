@@ -29,7 +29,8 @@ UpdateSandboxToolRequest::UpdateSandboxToolRequest() :
     m_tagsHasBeenSet(false),
     m_customConfigurationHasBeenSet(false),
     m_computerConfigurationHasBeenSet(false),
-    m_storageMountsHasBeenSet(false)
+    m_storageMountsHasBeenSet(false),
+    m_logConfigurationHasBeenSet(false)
 {
 }
 
@@ -111,6 +112,15 @@ string UpdateSandboxToolRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_logConfigurationHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LogConfiguration";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_logConfiguration.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -231,6 +241,22 @@ void UpdateSandboxToolRequest::SetStorageMounts(const vector<StorageMount>& _sto
 bool UpdateSandboxToolRequest::StorageMountsHasBeenSet() const
 {
     return m_storageMountsHasBeenSet;
+}
+
+LogConfiguration UpdateSandboxToolRequest::GetLogConfiguration() const
+{
+    return m_logConfiguration;
+}
+
+void UpdateSandboxToolRequest::SetLogConfiguration(const LogConfiguration& _logConfiguration)
+{
+    m_logConfiguration = _logConfiguration;
+    m_logConfigurationHasBeenSet = true;
+}
+
+bool UpdateSandboxToolRequest::LogConfigurationHasBeenSet() const
+{
+    return m_logConfigurationHasBeenSet;
 }
 
 

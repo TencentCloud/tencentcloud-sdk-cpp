@@ -170,6 +170,27 @@ namespace TencentCloud
                      */
                     bool SortFieldsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+                     * @return ServiceId <p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+                     * 
+                     */
+                    std::string GetServiceId() const;
+
+                    /**
+                     * 设置<p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+                     * @param _serviceId <p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+                     * 
+                     */
+                    void SetServiceId(const std::string& _serviceId);
+
+                    /**
+                     * 判断参数 ServiceId 是否已赋值
+                     * @return ServiceId 是否已赋值
+                     * 
+                     */
+                    bool ServiceIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -207,6 +228,12 @@ namespace TencentCloud
                      */
                     std::vector<SortField> m_sortFields;
                     bool m_sortFieldsHasBeenSet;
+
+                    /**
+                     * <p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+                     */
+                    std::string m_serviceId;
+                    bool m_serviceIdHasBeenSet;
 
                 };
             }

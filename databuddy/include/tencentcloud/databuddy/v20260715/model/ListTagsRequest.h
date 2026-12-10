@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>标签ID列表（可选，精确过滤，多个ID用数组传入）</p><p>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
-                     * @return TagIds <p>标签ID列表（可选，精确过滤，多个ID用数组传入）</p><p>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
+                     * 获取<p>标签ID列表（可选，精确过滤，多个ID用数组传入）<br>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
+                     * @return TagIds <p>标签ID列表（可选，精确过滤，多个ID用数组传入）<br>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
                      * 
                      */
                     std::vector<std::string> GetTagIds() const;
 
                     /**
-                     * 设置<p>标签ID列表（可选，精确过滤，多个ID用数组传入）</p><p>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
-                     * @param _tagIds <p>标签ID列表（可选，精确过滤，多个ID用数组传入）</p><p>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
+                     * 设置<p>标签ID列表（可选，精确过滤，多个ID用数组传入）<br>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
+                     * @param _tagIds <p>标签ID列表（可选，精确过滤，多个ID用数组传入）<br>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
                      * 
                      */
                     void SetTagIds(const std::vector<std::string>& _tagIds);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool TypesHasBeenSet() const;
 
                     /**
-                     * 获取<p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
-                     * @return KeyWord <p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * 获取<p>已废弃，请使用Keyword。关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * @return KeyWord <p>已废弃，请使用Keyword。关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
                      * 
                      */
                     std::string GetKeyWord() const;
 
                     /**
-                     * 设置<p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
-                     * @param _keyWord <p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * 设置<p>已废弃，请使用Keyword。关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * @param _keyWord <p>已废弃，请使用Keyword。关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
                      * 
                      */
                     void SetKeyWord(const std::string& _keyWord);
@@ -315,6 +315,27 @@ namespace TencentCloud
                      */
                     bool PageSizeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * @return Keyword <p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * 
+                     */
+                    std::string GetKeyword() const;
+
+                    /**
+                     * 设置<p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * @param _keyword <p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * 
+                     */
+                    void SetKeyword(const std::string& _keyword);
+
+                    /**
+                     * 判断参数 Keyword 是否已赋值
+                     * @return Keyword 是否已赋值
+                     * 
+                     */
+                    bool KeywordHasBeenSet() const;
+
                 private:
 
                     /**
@@ -324,7 +345,7 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>标签ID列表（可选，精确过滤，多个ID用数组传入）</p><p>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
+                     * <p>标签ID列表（可选，精确过滤，多个ID用数组传入）<br>来源：ListTags 返回的 Items[].TagId 或 CreateTags 返回的 TagIds[]</p>
                      */
                     std::vector<std::string> m_tagIds;
                     bool m_tagIdsHasBeenSet;
@@ -348,7 +369,7 @@ namespace TencentCloud
                     bool m_typesHasBeenSet;
 
                     /**
-                     * <p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     * <p>已废弃，请使用Keyword。关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
                      */
                     std::string m_keyWord;
                     bool m_keyWordHasBeenSet;
@@ -394,6 +415,12 @@ namespace TencentCloud
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
+
+                    /**
+                     * <p>关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
+                     */
+                    std::string m_keyword;
+                    bool m_keywordHasBeenSet;
 
                 };
             }

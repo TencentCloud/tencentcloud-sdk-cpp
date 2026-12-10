@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的全局唯一标识
-                     * @return KeyId CMK的全局唯一标识
+                     * 获取<p>CMK的全局唯一标识</p>
+                     * @return KeyId <p>CMK的全局唯一标识</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取DataKey的全局唯一标识  否  官网/国内&国际站展示
-                     * @return DataKeyId DataKey的全局唯一标识  否  官网/国内&国际站展示
+                     * 获取<p>DataKey的全局唯一标识</p>
+                     * @return DataKeyId <p>DataKey的全局唯一标识</p>
                      * 
                      */
                     std::string GetDataKeyId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool DataKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
-                     * @return TagCode 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
+                     * 获取<p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+                     * @return TagCode <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
                      * 
                      */
                     uint64_t GetTagCode() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool TagCodeHasBeenSet() const;
 
                     /**
-                     * 获取标签操作的返回信息
-                     * @return TagMsg 标签操作的返回信息
+                     * 获取<p>标签操作的返回信息</p>
+                     * @return TagMsg <p>标签操作的返回信息</p>
                      * 
                      */
                     std::string GetTagMsg() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的全局唯一标识
+                     * <p>CMK的全局唯一标识</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * DataKey的全局唯一标识  否  官网/国内&国际站展示
+                     * <p>DataKey的全局唯一标识</p>
                      */
                     std::string m_dataKeyId;
                     bool m_dataKeyIdHasBeenSet;
 
                     /**
-                     * 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
+                     * <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
                      */
                     uint64_t m_tagCode;
                     bool m_tagCodeHasBeenSet;
 
                     /**
-                     * 标签操作的返回信息
+                     * <p>标签操作的返回信息</p>
                      */
                     std::string m_tagMsg;
                     bool m_tagMsgHasBeenSet;

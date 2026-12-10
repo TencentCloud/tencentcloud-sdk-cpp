@@ -27,7 +27,9 @@ ConsumptionDetail::ConsumptionDetail() :
     m_nameHasBeenSet(false),
     m_spaceNameHasBeenSet(false),
     m_usageHasBeenSet(false),
-    m_userNameHasBeenSet(false)
+    m_userNameHasBeenSet(false),
+    m_spaceIdHasBeenSet(false),
+    m_resourceIdHasBeenSet(false)
 {
 }
 
@@ -120,6 +122,26 @@ CoreInternalOutcome ConsumptionDetail::Deserialize(const rapidjson::Value &value
         m_userNameHasBeenSet = true;
     }
 
+    if (value.HasMember("SpaceId") && !value["SpaceId"].IsNull())
+    {
+        if (!value["SpaceId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumptionDetail.SpaceId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_spaceId = string(value["SpaceId"].GetString());
+        m_spaceIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("ResourceId") && !value["ResourceId"].IsNull())
+    {
+        if (!value["ResourceId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ConsumptionDetail.ResourceId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_resourceId = string(value["ResourceId"].GetString());
+        m_resourceIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -183,6 +205,22 @@ void ConsumptionDetail::ToJsonObject(rapidjson::Value &value, rapidjson::Documen
         string key = "UserName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_userName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_spaceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpaceId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_spaceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_resourceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ResourceId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_resourceId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -298,5 +336,37 @@ void ConsumptionDetail::SetUserName(const string& _userName)
 bool ConsumptionDetail::UserNameHasBeenSet() const
 {
     return m_userNameHasBeenSet;
+}
+
+string ConsumptionDetail::GetSpaceId() const
+{
+    return m_spaceId;
+}
+
+void ConsumptionDetail::SetSpaceId(const string& _spaceId)
+{
+    m_spaceId = _spaceId;
+    m_spaceIdHasBeenSet = true;
+}
+
+bool ConsumptionDetail::SpaceIdHasBeenSet() const
+{
+    return m_spaceIdHasBeenSet;
+}
+
+string ConsumptionDetail::GetResourceId() const
+{
+    return m_resourceId;
+}
+
+void ConsumptionDetail::SetResourceId(const string& _resourceId)
+{
+    m_resourceId = _resourceId;
+    m_resourceIdHasBeenSet = true;
+}
+
+bool ConsumptionDetail::ResourceIdHasBeenSet() const
+{
+    return m_resourceIdHasBeenSet;
 }
 

@@ -84,6 +84,27 @@ namespace TencentCloud
                      */
                     bool SourceModelHasBeenSet() const;
 
+                    /**
+                     * 获取<p>模型输出模态。不填写时默认为 chat。</p>
+                     * @return Capability <p>模型输出模态。不填写时默认为 chat。</p>
+                     * 
+                     */
+                    std::string GetCapability() const;
+
+                    /**
+                     * 设置<p>模型输出模态。不填写时默认为 chat。</p>
+                     * @param _capability <p>模型输出模态。不填写时默认为 chat。</p>
+                     * 
+                     */
+                    void SetCapability(const std::string& _capability);
+
+                    /**
+                     * 判断参数 Capability 是否已赋值
+                     * @return Capability 是否已赋值
+                     * 
+                     */
+                    bool CapabilityHasBeenSet() const;
+
                 private:
 
                     /**
@@ -97,6 +118,12 @@ namespace TencentCloud
                      */
                     std::string m_sourceModel;
                     bool m_sourceModelHasBeenSet;
+
+                    /**
+                     * <p>模型输出模态。不填写时默认为 chat。</p>
+                     */
+                    std::string m_capability;
+                    bool m_capabilityHasBeenSet;
 
                 };
             }

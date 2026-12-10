@@ -24,7 +24,8 @@ using namespace std;
 
 DescribeModelRewriteRequest::DescribeModelRewriteRequest() :
     m_modelRouterIdHasBeenSet(false),
-    m_sourceModelHasBeenSet(false)
+    m_sourceModelHasBeenSet(false),
+    m_capabilityHasBeenSet(false)
 {
 }
 
@@ -49,6 +50,14 @@ string DescribeModelRewriteRequest::ToJsonString() const
         string key = "SourceModel";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_sourceModel.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_capabilityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Capability";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_capability.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +98,22 @@ void DescribeModelRewriteRequest::SetSourceModel(const string& _sourceModel)
 bool DescribeModelRewriteRequest::SourceModelHasBeenSet() const
 {
     return m_sourceModelHasBeenSet;
+}
+
+string DescribeModelRewriteRequest::GetCapability() const
+{
+    return m_capability;
+}
+
+void DescribeModelRewriteRequest::SetCapability(const string& _capability)
+{
+    m_capability = _capability;
+    m_capabilityHasBeenSet = true;
+}
+
+bool DescribeModelRewriteRequest::CapabilityHasBeenSet() const
+{
+    return m_capabilityHasBeenSet;
 }
 
 

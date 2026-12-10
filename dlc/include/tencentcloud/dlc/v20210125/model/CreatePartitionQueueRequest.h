@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool QueueTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>队列名称</p>
-                     * @return QueueName <p>队列名称</p>
+                     * 获取<p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+                     * @return QueueName <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
                      * 
                      */
                     std::string GetQueueName() const;
 
                     /**
-                     * 设置<p>队列名称</p>
-                     * @param _queueName <p>队列名称</p>
+                     * 设置<p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+                     * @param _queueName <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
                      * 
                      */
                     void SetQueueName(const std::string& _queueName);
@@ -232,7 +232,7 @@ namespace TencentCloud
                     bool m_queueTypeHasBeenSet;
 
                     /**
-                     * <p>队列名称</p>
+                     * <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
                      */
                     std::string m_queueName;
                     bool m_queueNameHasBeenSet;

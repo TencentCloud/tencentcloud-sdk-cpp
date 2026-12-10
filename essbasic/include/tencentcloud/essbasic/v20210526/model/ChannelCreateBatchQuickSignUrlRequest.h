@@ -383,6 +383,27 @@ namespace TencentCloud
                      */
                     bool ExpiredOnHasBeenSet() const;
 
+                    /**
+                     * 获取<p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * @return JumpToDetail <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * 
+                     */
+                    bool GetJumpToDetail() const;
+
+                    /**
+                     * 设置<p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * @param _jumpToDetail <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * 
+                     */
+                    void SetJumpToDetail(const bool& _jumpToDetail);
+
+                    /**
+                     * 判断参数 JumpToDetail 是否已赋值
+                     * @return JumpToDetail 是否已赋值
+                     * 
+                     */
+                    bool JumpToDetailHasBeenSet() const;
+
                 private:
 
                     /**
@@ -480,6 +501,12 @@ namespace TencentCloud
                      */
                     int64_t m_expiredOn;
                     bool m_expiredOnHasBeenSet;
+
+                    /**
+                     * <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     */
+                    bool m_jumpToDetail;
+                    bool m_jumpToDetailHasBeenSet;
 
                 };
             }

@@ -53,6 +53,7 @@ set(cetcd_public_header_model
   include/tencentcloud/cetcd/v20220325/model/DescribeEtcdAvailableVersionsResponse.h
   include/tencentcloud/cetcd/v20220325/model/DescribeEtcdCreatingProgressRequest.h
   include/tencentcloud/cetcd/v20220325/model/DescribeEtcdTasksRequest.h
+  include/tencentcloud/cetcd/v20220325/model/Tag.h
   include/tencentcloud/cetcd/v20220325/model/EnableEtcdInstanceDeletionProtectionResponse.h
   include/tencentcloud/cetcd/v20220325/model/DescribeEtcdTasksResponse.h
   include/tencentcloud/cetcd/v20220325/model/ModifyEtcdSnapshotPolicyResponse.h
@@ -116,6 +117,7 @@ set(cetcd_src
   src/v20220325/model/DescribeEtcdAvailableVersionsResponse.cpp
   src/v20220325/model/DescribeEtcdCreatingProgressRequest.cpp
   src/v20220325/model/DescribeEtcdTasksRequest.cpp
+  src/v20220325/model/Tag.cpp
   src/v20220325/model/EnableEtcdInstanceDeletionProtectionResponse.cpp
   src/v20220325/model/DescribeEtcdTasksResponse.cpp
   src/v20220325/model/ModifyEtcdSnapshotPolicyResponse.cpp

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
-                     * @return KeyId CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
+                     * 获取<p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
+                     * @return KeyId <p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
-                     * @param _keyId CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
+                     * 设置<p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
+                     * @param _keyId <p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
-                     * @return WrappingAlgorithm 指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+                     * 获取<p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+                     * @return WrappingAlgorithm <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     std::string GetWrappingAlgorithm() const;
 
                     /**
-                     * 设置指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
-                     * @param _wrappingAlgorithm 指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+                     * 设置<p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+                     * @param _wrappingAlgorithm <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     void SetWrappingAlgorithm(const std::string& _wrappingAlgorithm);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WrappingAlgorithmHasBeenSet() const;
 
                     /**
-                     * 获取指定加密密钥材料的类型，目前只支持RSA_2048
-                     * @return WrappingKeySpec 指定加密密钥材料的类型，目前只支持RSA_2048
+                     * 获取<p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
+                     * @return WrappingKeySpec <p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
                      * 
                      */
                     std::string GetWrappingKeySpec() const;
 
                     /**
-                     * 设置指定加密密钥材料的类型，目前只支持RSA_2048
-                     * @param _wrappingKeySpec 指定加密密钥材料的类型，目前只支持RSA_2048
+                     * 设置<p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
+                     * @param _wrappingKeySpec <p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
                      * 
                      */
                     void SetWrappingKeySpec(const std::string& _wrappingKeySpec);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
+                     * <p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * 指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+                     * <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
                      */
                     std::string m_wrappingAlgorithm;
                     bool m_wrappingAlgorithmHasBeenSet;
 
                     /**
-                     * 指定加密密钥材料的类型，目前只支持RSA_2048
+                     * <p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
                      */
                     std::string m_wrappingKeySpec;
                     bool m_wrappingKeySpecHasBeenSet;

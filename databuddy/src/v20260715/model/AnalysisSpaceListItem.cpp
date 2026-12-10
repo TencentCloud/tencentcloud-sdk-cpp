@@ -35,7 +35,8 @@ AnalysisSpaceListItem::AnalysisSpaceListItem() :
     m_modifyTimeHasBeenSet(false),
     m_healthHasBeenSet(false),
     m_prepareStatusHasBeenSet(false),
-    m_prepareErrorHasBeenSet(false)
+    m_prepareErrorHasBeenSet(false),
+    m_kbIdHasBeenSet(false)
 {
 }
 
@@ -201,6 +202,16 @@ CoreInternalOutcome AnalysisSpaceListItem::Deserialize(const rapidjson::Value &v
         m_prepareErrorHasBeenSet = true;
     }
 
+    if (value.HasMember("KbId") && !value["KbId"].IsNull())
+    {
+        if (!value["KbId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AnalysisSpaceListItem.KbId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_kbId = string(value["KbId"].GetString());
+        m_kbIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -327,6 +338,14 @@ void AnalysisSpaceListItem::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "PrepareError";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_prepareError.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_kbIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KbId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_kbId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -570,5 +589,21 @@ void AnalysisSpaceListItem::SetPrepareError(const string& _prepareError)
 bool AnalysisSpaceListItem::PrepareErrorHasBeenSet() const
 {
     return m_prepareErrorHasBeenSet;
+}
+
+string AnalysisSpaceListItem::GetKbId() const
+{
+    return m_kbId;
+}
+
+void AnalysisSpaceListItem::SetKbId(const string& _kbId)
+{
+    m_kbId = _kbId;
+    m_kbIdHasBeenSet = true;
+}
+
+bool AnalysisSpaceListItem::KbIdHasBeenSet() const
+{
+    return m_kbIdHasBeenSet;
 }
 

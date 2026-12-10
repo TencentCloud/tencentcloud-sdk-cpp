@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取白盒密钥的全局唯一标识符
-                     * @return KeyId 白盒密钥的全局唯一标识符
+                     * 获取<p>白盒密钥的全局唯一标识符</p>
+                     * @return KeyId <p>白盒密钥的全局唯一标识符</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置白盒密钥的全局唯一标识符
-                     * @param _keyId 白盒密钥的全局唯一标识符
+                     * 设置<p>白盒密钥的全局唯一标识符</p>
+                     * @param _keyId <p>白盒密钥的全局唯一标识符</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 白盒密钥的全局唯一标识符
+                     * <p>白盒密钥的全局唯一标识符</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;

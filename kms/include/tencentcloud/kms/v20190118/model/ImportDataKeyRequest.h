@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据密钥的名称
-                     * @return DataKeyName 数据密钥的名称
+                     * 获取<p>数据密钥的名称</p>
+                     * @return DataKeyName <p>数据密钥的名称</p>
                      * 
                      */
                     std::string GetDataKeyName() const;
 
                     /**
-                     * 设置数据密钥的名称
-                     * @param _dataKeyName 数据密钥的名称
+                     * 设置<p>数据密钥的名称</p>
+                     * @param _dataKeyName <p>数据密钥的名称</p>
                      * 
                      */
                     void SetDataKeyName(const std::string& _dataKeyName);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool DataKeyNameHasBeenSet() const;
 
                     /**
-                     * 获取如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
-                     * @return ImportKeyMaterial 如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
+                     * 获取<p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
+                     * @return ImportKeyMaterial <p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
                      * 
                      */
                     std::string GetImportKeyMaterial() const;
 
                     /**
-                     * 设置如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
-                     * @param _importKeyMaterial 如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
+                     * 设置<p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
+                     * @param _importKeyMaterial <p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
                      * 
                      */
                     void SetImportKeyMaterial(const std::string& _importKeyMaterial);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ImportKeyMaterialHasBeenSet() const;
 
                     /**
-                     * 获取1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
-                     * @return ImportType 1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
+                     * 获取<p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
+                     * @return ImportType <p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
                      * 
                      */
                     uint64_t GetImportType() const;
 
                     /**
-                     * 设置1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
-                     * @param _importType 1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
+                     * 设置<p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
+                     * @param _importType <p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
                      * 
                      */
                     void SetImportType(const uint64_t& _importType);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ImportTypeHasBeenSet() const;
 
                     /**
-                     * 获取数据密钥 的描述，最大100字节
-                     * @return Description 数据密钥 的描述，最大100字节
+                     * 获取<p>数据密钥 的描述，最大100字节</p>
+                     * @return Description <p>数据密钥 的描述，最大100字节</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置数据密钥 的描述，最大100字节
-                     * @param _description 数据密钥 的描述，最大100字节
+                     * 设置<p>数据密钥 的描述，最大100字节</p>
+                     * @param _description <p>数据密钥 的描述，最大100字节</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -128,19 +128,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
-                     * @return KeyId 当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
+                     * 获取<p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
+                     * @return KeyId <p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
-                     * @param _keyId 当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
+                     * 设置<p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
+                     * @param _keyId <p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -153,15 +149,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
-                     * @return HsmClusterId KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
+                     * 获取<p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
+                     * @return HsmClusterId <p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
                      * 
                      */
                     std::string GetHsmClusterId() const;
 
                     /**
-                     * 设置KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
-                     * @param _hsmClusterId KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
+                     * 设置<p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
+                     * @param _hsmClusterId <p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
                      * 
                      */
                     void SetHsmClusterId(const std::string& _hsmClusterId);
@@ -174,15 +170,15 @@ namespace TencentCloud
                     bool HsmClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取标签列表
-                     * @return Tags 标签列表
+                     * 获取<p>标签列表</p>
+                     * @return Tags <p>标签列表</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置标签列表
-                     * @param _tags 标签列表
+                     * 设置<p>标签列表</p>
+                     * @param _tags <p>标签列表</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -197,44 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据密钥的名称
+                     * <p>数据密钥的名称</p>
                      */
                     std::string m_dataKeyName;
                     bool m_dataKeyNameHasBeenSet;
 
                     /**
-                     * 如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
+                     * <p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
                      */
                     std::string m_importKeyMaterial;
                     bool m_importKeyMaterialHasBeenSet;
 
                     /**
-                     * 1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
+                     * <p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
                      */
                     uint64_t m_importType;
                     bool m_importTypeHasBeenSet;
 
                     /**
-                     * 数据密钥 的描述，最大100字节
+                     * <p>数据密钥 的描述，最大100字节</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
+                     * <p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
+                     * <p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
                      */
                     std::string m_hsmClusterId;
                     bool m_hsmClusterIdHasBeenSet;
 
                     /**
-                     * 标签列表
+                     * <p>标签列表</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;

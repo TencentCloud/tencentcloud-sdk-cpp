@@ -33,6 +33,7 @@
 #include <tencentcloud/ams/v20201229/model/TravelResults.h>
 #include <tencentcloud/ams/v20201229/model/Sentence.h>
 #include <tencentcloud/ams/v20201229/model/AIGCRecognitionResult.h>
+#include <tencentcloud/ams/v20201229/model/HitSnippetInfos.h>
 
 
 namespace TencentCloud
@@ -517,6 +518,27 @@ namespace TencentCloud
                      */
                     bool AIGCRecognitionResultsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>命中信息</p>
+                     * @return HitSnippetInfos <p>命中信息</p>
+                     * 
+                     */
+                    std::vector<HitSnippetInfos> GetHitSnippetInfos() const;
+
+                    /**
+                     * 设置<p>命中信息</p>
+                     * @param _hitSnippetInfos <p>命中信息</p>
+                     * 
+                     */
+                    void SetHitSnippetInfos(const std::vector<HitSnippetInfos>& _hitSnippetInfos);
+
+                    /**
+                     * 判断参数 HitSnippetInfos 是否已赋值
+                     * @return HitSnippetInfos 是否已赋值
+                     * 
+                     */
+                    bool HitSnippetInfosHasBeenSet() const;
+
                 private:
 
                     /**
@@ -650,6 +672,12 @@ namespace TencentCloud
                      */
                     std::vector<AIGCRecognitionResult> m_aIGCRecognitionResults;
                     bool m_aIGCRecognitionResultsHasBeenSet;
+
+                    /**
+                     * <p>命中信息</p>
+                     */
+                    std::vector<HitSnippetInfos> m_hitSnippetInfos;
+                    bool m_hitSnippetInfosHasBeenSet;
 
                 };
             }

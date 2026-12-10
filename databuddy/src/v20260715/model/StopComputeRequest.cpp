@@ -24,8 +24,7 @@ using namespace std;
 
 StopComputeRequest::StopComputeRequest() :
     m_workspaceIdHasBeenSet(false),
-    m_computeResourceIdHasBeenSet(false),
-    m_resourceIdHasBeenSet(false)
+    m_computeResourceIdHasBeenSet(false)
 {
 }
 
@@ -50,14 +49,6 @@ string StopComputeRequest::ToJsonString() const
         string key = "ComputeResourceId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_computeResourceId.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_resourceIdHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ResourceId";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_resourceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -98,22 +89,6 @@ void StopComputeRequest::SetComputeResourceId(const string& _computeResourceId)
 bool StopComputeRequest::ComputeResourceIdHasBeenSet() const
 {
     return m_computeResourceIdHasBeenSet;
-}
-
-string StopComputeRequest::GetResourceId() const
-{
-    return m_resourceId;
-}
-
-void StopComputeRequest::SetResourceId(const string& _resourceId)
-{
-    m_resourceId = _resourceId;
-    m_resourceIdHasBeenSet = true;
-}
-
-bool StopComputeRequest::ResourceIdHasBeenSet() const
-{
-    return m_resourceIdHasBeenSet;
 }
 
 

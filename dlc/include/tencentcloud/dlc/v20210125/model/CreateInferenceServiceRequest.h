@@ -548,6 +548,27 @@ namespace TencentCloud
                      */
                     bool LoraBindingsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+                     * @return AutoCreateApiKey <p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+                     * 
+                     */
+                    bool GetAutoCreateApiKey() const;
+
+                    /**
+                     * 设置<p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+                     * @param _autoCreateApiKey <p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+                     * 
+                     */
+                    void SetAutoCreateApiKey(const bool& _autoCreateApiKey);
+
+                    /**
+                     * 判断参数 AutoCreateApiKey 是否已赋值
+                     * @return AutoCreateApiKey 是否已赋值
+                     * 
+                     */
+                    bool AutoCreateApiKeyHasBeenSet() const;
+
                 private:
 
                     /**
@@ -693,6 +714,12 @@ namespace TencentCloud
                      */
                     std::vector<LoraAdapterBinding> m_loraBindings;
                     bool m_loraBindingsHasBeenSet;
+
+                    /**
+                     * <p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+                     */
+                    bool m_autoCreateApiKey;
+                    bool m_autoCreateApiKeyHasBeenSet;
 
                 };
             }

@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取<p>邀请人ID</p>
-                     * @return InviterUserId <p>邀请人ID</p>
+                     * 获取<p>邀请人ID。客户系统中的用户ID。</p>
+                     * @return InviterUserId <p>邀请人ID。客户系统中的用户ID。</p>
                      * 
                      */
                     std::string GetInviterUserId() const;
 
                     /**
-                     * 设置<p>邀请人ID</p>
-                     * @param _inviterUserId <p>邀请人ID</p>
+                     * 设置<p>邀请人ID。客户系统中的用户ID。</p>
+                     * @param _inviterUserId <p>邀请人ID。客户系统中的用户ID。</p>
                      * 
                      */
                     void SetInviterUserId(const std::string& _inviterUserId);
@@ -195,7 +195,7 @@ namespace TencentCloud
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * <p>邀请人ID</p>
+                     * <p>邀请人ID。客户系统中的用户ID。</p>
                      */
                     std::string m_inviterUserId;
                     bool m_inviterUserIdHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取指定需要删除密钥材料的EXTERNAL CMK。
-                     * @return KeyId 指定需要删除密钥材料的EXTERNAL CMK。
+                     * 获取<p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+                     * @return KeyId <p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置指定需要删除密钥材料的EXTERNAL CMK。
-                     * @param _keyId 指定需要删除密钥材料的EXTERNAL CMK。
+                     * 设置<p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+                     * @param _keyId <p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 指定需要删除密钥材料的EXTERNAL CMK。
+                     * <p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;

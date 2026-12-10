@@ -47,6 +47,7 @@ set(goosefs_public_header_model
   include/tencentcloud/goosefs/v20220519/model/LinuxNodeAttribute.h
   include/tencentcloud/goosefs/v20220519/model/DeletePolicyRuleRequest.h
   include/tencentcloud/goosefs/v20220519/model/DescribeFileSystemsRequest.h
+  include/tencentcloud/goosefs/v20220519/model/ListLoadTasksRequest.h
   include/tencentcloud/goosefs/v20220519/model/CreateDataRepositoryTaskResponse.h
   include/tencentcloud/goosefs/v20220519/model/ManifestAttr.h
   include/tencentcloud/goosefs/v20220519/model/Tag.h
@@ -73,13 +74,14 @@ set(goosefs_public_header_model
   include/tencentcloud/goosefs/v20220519/model/DescribeUserQuotaResponse.h
   include/tencentcloud/goosefs/v20220519/model/DescribeCustomerClusterRequest.h
   include/tencentcloud/goosefs/v20220519/model/DescribeFilesetGeneralConfigResponse.h
+  include/tencentcloud/goosefs/v20220519/model/ListClustersResponse.h
   include/tencentcloud/goosefs/v20220519/model/CreateFilesetResponse.h
   include/tencentcloud/goosefs/v20220519/model/QueryCrossVpcSubnetSupportForClientNodeResponse.h
   include/tencentcloud/goosefs/v20220519/model/DeleteUserQuotaResponse.h
   include/tencentcloud/goosefs/v20220519/model/AddCrossVpcSubnetSupportForClientNodeResponse.h
   include/tencentcloud/goosefs/v20220519/model/DeleteCrossVpcSubnetSupportForClientNodeResponse.h
   include/tencentcloud/goosefs/v20220519/model/BatchAddClientNodesRequest.h
-  include/tencentcloud/goosefs/v20220519/model/ListLoadTasksRequest.h
+  include/tencentcloud/goosefs/v20220519/model/ListClustersRequest.h
   include/tencentcloud/goosefs/v20220519/model/CreateLoadTaskRequest.h
   include/tencentcloud/goosefs/v20220519/model/LoadTaskCreationAttrs.h
   include/tencentcloud/goosefs/v20220519/model/CancelPolicyRuleExecuteRecordRequest.h
@@ -137,6 +139,7 @@ set(goosefs_public_header_model
   include/tencentcloud/goosefs/v20220519/model/DescribePolicyRuleExecuteRecordRequest.h
   include/tencentcloud/goosefs/v20220519/model/ClientClusterManagerNodeInfo.h
   include/tencentcloud/goosefs/v20220519/model/UpdateFilesetGeneralConfigRequest.h
+  include/tencentcloud/goosefs/v20220519/model/ClusterInfo.h
   include/tencentcloud/goosefs/v20220519/model/BuildCustomerClusterResponse.h
   include/tencentcloud/goosefs/v20220519/model/DeleteCustomerClusterResponse.h
   include/tencentcloud/goosefs/v20220519/model/DescribeDataRepositoryTaskStatusResponse.h
@@ -178,6 +181,7 @@ set(goosefs_src
   src/v20220519/model/LinuxNodeAttribute.cpp
   src/v20220519/model/DeletePolicyRuleRequest.cpp
   src/v20220519/model/DescribeFileSystemsRequest.cpp
+  src/v20220519/model/ListLoadTasksRequest.cpp
   src/v20220519/model/CreateDataRepositoryTaskResponse.cpp
   src/v20220519/model/ManifestAttr.cpp
   src/v20220519/model/Tag.cpp
@@ -204,13 +208,14 @@ set(goosefs_src
   src/v20220519/model/DescribeUserQuotaResponse.cpp
   src/v20220519/model/DescribeCustomerClusterRequest.cpp
   src/v20220519/model/DescribeFilesetGeneralConfigResponse.cpp
+  src/v20220519/model/ListClustersResponse.cpp
   src/v20220519/model/CreateFilesetResponse.cpp
   src/v20220519/model/QueryCrossVpcSubnetSupportForClientNodeResponse.cpp
   src/v20220519/model/DeleteUserQuotaResponse.cpp
   src/v20220519/model/AddCrossVpcSubnetSupportForClientNodeResponse.cpp
   src/v20220519/model/DeleteCrossVpcSubnetSupportForClientNodeResponse.cpp
   src/v20220519/model/BatchAddClientNodesRequest.cpp
-  src/v20220519/model/ListLoadTasksRequest.cpp
+  src/v20220519/model/ListClustersRequest.cpp
   src/v20220519/model/CreateLoadTaskRequest.cpp
   src/v20220519/model/LoadTaskCreationAttrs.cpp
   src/v20220519/model/CancelPolicyRuleExecuteRecordRequest.cpp
@@ -268,6 +273,7 @@ set(goosefs_src
   src/v20220519/model/DescribePolicyRuleExecuteRecordRequest.cpp
   src/v20220519/model/ClientClusterManagerNodeInfo.cpp
   src/v20220519/model/UpdateFilesetGeneralConfigRequest.cpp
+  src/v20220519/model/ClusterInfo.cpp
   src/v20220519/model/BuildCustomerClusterResponse.cpp
   src/v20220519/model/DeleteCustomerClusterResponse.cpp
   src/v20220519/model/DescribeDataRepositoryTaskStatusResponse.cpp

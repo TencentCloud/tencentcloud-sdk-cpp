@@ -29,7 +29,9 @@ Personnel::Personnel() :
     m_telNumberHasBeenSet(false),
     m_positionHasBeenSet(false),
     m_wechatHasBeenSet(false),
-    m_emailHasBeenSet(false)
+    m_emailHasBeenSet(false),
+    m_idHasBeenSet(false),
+    m_createTimeHasBeenSet(false)
 {
 }
 
@@ -128,6 +130,26 @@ CoreInternalOutcome Personnel::Deserialize(const rapidjson::Value &value)
         m_emailHasBeenSet = true;
     }
 
+    if (value.HasMember("Id") && !value["Id"].IsNull())
+    {
+        if (!value["Id"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `Personnel.Id` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_id = value["Id"].GetUint64();
+        m_idHasBeenSet = true;
+    }
+
+    if (value.HasMember("CreateTime") && !value["CreateTime"].IsNull())
+    {
+        if (!value["CreateTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `Personnel.CreateTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_createTime = string(value["CreateTime"].GetString());
+        m_createTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -205,6 +227,22 @@ void Personnel::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "Email";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_email.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_idHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Id";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_id, allocator);
+    }
+
+    if (m_createTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_createTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -352,5 +390,37 @@ void Personnel::SetEmail(const string& _email)
 bool Personnel::EmailHasBeenSet() const
 {
     return m_emailHasBeenSet;
+}
+
+uint64_t Personnel::GetId() const
+{
+    return m_id;
+}
+
+void Personnel::SetId(const uint64_t& _id)
+{
+    m_id = _id;
+    m_idHasBeenSet = true;
+}
+
+bool Personnel::IdHasBeenSet() const
+{
+    return m_idHasBeenSet;
+}
+
+string Personnel::GetCreateTime() const
+{
+    return m_createTime;
+}
+
+void Personnel::SetCreateTime(const string& _createTime)
+{
+    m_createTime = _createTime;
+    m_createTimeHasBeenSet = true;
+}
+
+bool Personnel::CreateTimeHasBeenSet() const
+{
+    return m_createTimeHasBeenSet;
 }
 

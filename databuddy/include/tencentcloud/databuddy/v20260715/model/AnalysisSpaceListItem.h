@@ -324,15 +324,15 @@ namespace TencentCloud
                     bool ModifyTimeHasBeenSet() const;
 
                     /**
-                     * 获取健康度汇总（2026-11），用于列表页健康状态标签。
-                     * @return Health 健康度汇总（2026-11），用于列表页健康状态标签。
+                     * 获取<p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
+                     * @return Health <p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
                      * 
                      */
                     AnalysisAgentHealth GetHealth() const;
 
                     /**
-                     * 设置健康度汇总（2026-11），用于列表页健康状态标签。
-                     * @param _health 健康度汇总（2026-11），用于列表页健康状态标签。
+                     * 设置<p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
+                     * @param _health <p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
                      * 
                      */
                     void SetHealth(const AnalysisAgentHealth& _health);
@@ -385,6 +385,31 @@ namespace TencentCloud
                      * 
                      */
                     bool PrepareErrorHasBeenSet() const;
+
+                    /**
+                     * 获取<p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return KbId <p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetKbId() const;
+
+                    /**
+                     * 设置<p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _kbId <p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetKbId(const std::string& _kbId);
+
+                    /**
+                     * 判断参数 KbId 是否已赋值
+                     * @return KbId 是否已赋值
+                     * 
+                     */
+                    bool KbIdHasBeenSet() const;
 
                 private:
 
@@ -467,7 +492,7 @@ namespace TencentCloud
                     bool m_modifyTimeHasBeenSet;
 
                     /**
-                     * 健康度汇总（2026-11），用于列表页健康状态标签。
+                     * <p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
                      */
                     AnalysisAgentHealth m_health;
                     bool m_healthHasBeenSet;
@@ -483,6 +508,13 @@ namespace TencentCloud
                      */
                     std::string m_prepareError;
                     bool m_prepareErrorHasBeenSet;
+
+                    /**
+                     * <p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_kbId;
+                    bool m_kbIdHasBeenSet;
 
                 };
             }

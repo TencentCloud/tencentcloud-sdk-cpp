@@ -35,7 +35,8 @@ ListTagsRequest::ListTagsRequest() :
     m_policyBindStatusHasBeenSet(false),
     m_sharedHasBeenSet(false),
     m_pageNumberHasBeenSet(false),
-    m_pageSizeHasBeenSet(false)
+    m_pageSizeHasBeenSet(false),
+    m_keywordHasBeenSet(false)
 {
 }
 
@@ -178,6 +179,14 @@ string ListTagsRequest::ToJsonString() const
         string key = "PageSize";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_pageSize, allocator);
+    }
+
+    if (m_keywordHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Keyword";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_keyword.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -394,6 +403,22 @@ void ListTagsRequest::SetPageSize(const int64_t& _pageSize)
 bool ListTagsRequest::PageSizeHasBeenSet() const
 {
     return m_pageSizeHasBeenSet;
+}
+
+string ListTagsRequest::GetKeyword() const
+{
+    return m_keyword;
+}
+
+void ListTagsRequest::SetKeyword(const string& _keyword)
+{
+    m_keyword = _keyword;
+    m_keywordHasBeenSet = true;
+}
+
+bool ListTagsRequest::KeywordHasBeenSet() const
+{
+    return m_keywordHasBeenSet;
 }
 
 

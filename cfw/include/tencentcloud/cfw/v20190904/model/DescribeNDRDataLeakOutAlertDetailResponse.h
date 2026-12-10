@@ -563,8 +563,8 @@ namespace TencentCloud
                     bool HttpResponseBodyHasBeenSet() const;
 
                     /**
-                     * 获取敏感数据条目
-                     * @return LeakDataEntries 敏感数据条目
+                     * 获取<p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
+                     * @return LeakDataEntries <p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
                      * 
                      */
                     std::string GetLeakDataEntries() const;
@@ -829,7 +829,7 @@ namespace TencentCloud
                     bool m_httpResponseBodyHasBeenSet;
 
                     /**
-                     * 敏感数据条目
+                     * <p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
                      */
                     std::string m_leakDataEntries;
                     bool m_leakDataEntriesHasBeenSet;

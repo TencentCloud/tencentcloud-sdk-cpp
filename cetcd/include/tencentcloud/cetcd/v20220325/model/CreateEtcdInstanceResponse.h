@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取创建etcd实例的Id
-                     * @return InstanceId 创建etcd实例的Id
+                     * 获取<p>创建etcd实例的Id</p>
+                     * @return InstanceId <p>创建etcd实例的Id</p>
                      * 
                      */
                     std::string GetInstanceId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 创建etcd实例的Id
+                     * <p>创建etcd实例的Id</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;

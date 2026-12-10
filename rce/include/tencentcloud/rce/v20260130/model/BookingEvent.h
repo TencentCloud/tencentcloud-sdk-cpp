@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool BookingSceneHasBeenSet() const;
 
                     /**
-                     * 获取<p>预约时间。要求符合ISO-8601标准的带时区的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
-                     * @return BookingTime <p>预约时间。要求符合ISO-8601标准的带时区的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
+                     * 获取<p>预约时间。要求符合ISO-8601标准的带相对UTC时区偏移的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
+                     * @return BookingTime <p>预约时间。要求符合ISO-8601标准的带相对UTC时区偏移的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
                      * 
                      */
                     std::string GetBookingTime() const;
 
                     /**
-                     * 设置<p>预约时间。要求符合ISO-8601标准的带时区的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
-                     * @param _bookingTime <p>预约时间。要求符合ISO-8601标准的带时区的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
+                     * 设置<p>预约时间。要求符合ISO-8601标准的带相对UTC时区偏移的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
+                     * @param _bookingTime <p>预约时间。要求符合ISO-8601标准的带相对UTC时区偏移的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
                      * 
                      */
                     void SetBookingTime(const std::string& _bookingTime);
@@ -140,7 +140,7 @@ namespace TencentCloud
                     bool m_bookingSceneHasBeenSet;
 
                     /**
-                     * <p>预约时间。要求符合ISO-8601标准的带时区的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
+                     * <p>预约时间。要求符合ISO-8601标准的带相对UTC时区偏移的毫秒级时间，格式&quot;YYYY-MM-DDTHH:mm:ss.sssZ&quot; ，例如&quot;2025-10-19T09:11:10.145+08:00&quot;。</p>
                      */
                     std::string m_bookingTime;
                     bool m_bookingTimeHasBeenSet;

@@ -140,6 +140,156 @@ WorkbuddyenterpriseClient::CreateAgentOutcomeCallable WorkbuddyenterpriseClient:
     return prom->get_future();
 }
 
+WorkbuddyenterpriseClient::CreateAgentMemoryEditOutcome WorkbuddyenterpriseClient::CreateAgentMemoryEdit(const CreateAgentMemoryEditRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAgentMemoryEdit");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAgentMemoryEditResponse rsp = CreateAgentMemoryEditResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAgentMemoryEditOutcome(rsp);
+        else
+            return CreateAgentMemoryEditOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAgentMemoryEditOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::CreateAgentMemoryEditAsync(const CreateAgentMemoryEditRequest& request, const CreateAgentMemoryEditAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAgentMemoryEditRequest&;
+    using Resp = CreateAgentMemoryEditResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAgentMemoryEdit", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::CreateAgentMemoryEditOutcomeCallable WorkbuddyenterpriseClient::CreateAgentMemoryEditCallable(const CreateAgentMemoryEditRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAgentMemoryEditOutcome>>();
+    CreateAgentMemoryEditAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const CreateAgentMemoryEditRequest&,
+        CreateAgentMemoryEditOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WorkbuddyenterpriseClient::CreateAgentMemoryEvolutionReviewOutcome WorkbuddyenterpriseClient::CreateAgentMemoryEvolutionReview(const CreateAgentMemoryEvolutionReviewRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAgentMemoryEvolutionReview");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAgentMemoryEvolutionReviewResponse rsp = CreateAgentMemoryEvolutionReviewResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAgentMemoryEvolutionReviewOutcome(rsp);
+        else
+            return CreateAgentMemoryEvolutionReviewOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAgentMemoryEvolutionReviewOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::CreateAgentMemoryEvolutionReviewAsync(const CreateAgentMemoryEvolutionReviewRequest& request, const CreateAgentMemoryEvolutionReviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAgentMemoryEvolutionReviewRequest&;
+    using Resp = CreateAgentMemoryEvolutionReviewResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAgentMemoryEvolutionReview", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::CreateAgentMemoryEvolutionReviewOutcomeCallable WorkbuddyenterpriseClient::CreateAgentMemoryEvolutionReviewCallable(const CreateAgentMemoryEvolutionReviewRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAgentMemoryEvolutionReviewOutcome>>();
+    CreateAgentMemoryEvolutionReviewAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const CreateAgentMemoryEvolutionReviewRequest&,
+        CreateAgentMemoryEvolutionReviewOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WorkbuddyenterpriseClient::CreateAgentMemoryImportOutcome WorkbuddyenterpriseClient::CreateAgentMemoryImport(const CreateAgentMemoryImportRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAgentMemoryImport");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAgentMemoryImportResponse rsp = CreateAgentMemoryImportResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAgentMemoryImportOutcome(rsp);
+        else
+            return CreateAgentMemoryImportOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAgentMemoryImportOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::CreateAgentMemoryImportAsync(const CreateAgentMemoryImportRequest& request, const CreateAgentMemoryImportAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAgentMemoryImportRequest&;
+    using Resp = CreateAgentMemoryImportResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAgentMemoryImport", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::CreateAgentMemoryImportOutcomeCallable WorkbuddyenterpriseClient::CreateAgentMemoryImportCallable(const CreateAgentMemoryImportRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAgentMemoryImportOutcome>>();
+    CreateAgentMemoryImportAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const CreateAgentMemoryImportRequest&,
+        CreateAgentMemoryImportOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 WorkbuddyenterpriseClient::CreateAgentSessionOutcome WorkbuddyenterpriseClient::CreateAgentSession(const CreateAgentSessionRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateAgentSession");
@@ -590,6 +740,156 @@ WorkbuddyenterpriseClient::DescribeAgentListOutcomeCallable WorkbuddyenterpriseC
     return prom->get_future();
 }
 
+WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionOutcome WorkbuddyenterpriseClient::DescribeAgentMemoryEvolution(const DescribeAgentMemoryEvolutionRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAgentMemoryEvolution");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAgentMemoryEvolutionResponse rsp = DescribeAgentMemoryEvolutionResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAgentMemoryEvolutionOutcome(rsp);
+        else
+            return DescribeAgentMemoryEvolutionOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAgentMemoryEvolutionOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionAsync(const DescribeAgentMemoryEvolutionRequest& request, const DescribeAgentMemoryEvolutionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAgentMemoryEvolutionRequest&;
+    using Resp = DescribeAgentMemoryEvolutionResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAgentMemoryEvolution", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionOutcomeCallable WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionCallable(const DescribeAgentMemoryEvolutionRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAgentMemoryEvolutionOutcome>>();
+    DescribeAgentMemoryEvolutionAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const DescribeAgentMemoryEvolutionRequest&,
+        DescribeAgentMemoryEvolutionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionListOutcome WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionList(const DescribeAgentMemoryEvolutionListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAgentMemoryEvolutionList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAgentMemoryEvolutionListResponse rsp = DescribeAgentMemoryEvolutionListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAgentMemoryEvolutionListOutcome(rsp);
+        else
+            return DescribeAgentMemoryEvolutionListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAgentMemoryEvolutionListOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionListAsync(const DescribeAgentMemoryEvolutionListRequest& request, const DescribeAgentMemoryEvolutionListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAgentMemoryEvolutionListRequest&;
+    using Resp = DescribeAgentMemoryEvolutionListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAgentMemoryEvolutionList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionListOutcomeCallable WorkbuddyenterpriseClient::DescribeAgentMemoryEvolutionListCallable(const DescribeAgentMemoryEvolutionListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAgentMemoryEvolutionListOutcome>>();
+    DescribeAgentMemoryEvolutionListAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const DescribeAgentMemoryEvolutionListRequest&,
+        DescribeAgentMemoryEvolutionListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WorkbuddyenterpriseClient::DescribeAgentMemorySummaryOutcome WorkbuddyenterpriseClient::DescribeAgentMemorySummary(const DescribeAgentMemorySummaryRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAgentMemorySummary");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAgentMemorySummaryResponse rsp = DescribeAgentMemorySummaryResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAgentMemorySummaryOutcome(rsp);
+        else
+            return DescribeAgentMemorySummaryOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAgentMemorySummaryOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::DescribeAgentMemorySummaryAsync(const DescribeAgentMemorySummaryRequest& request, const DescribeAgentMemorySummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAgentMemorySummaryRequest&;
+    using Resp = DescribeAgentMemorySummaryResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAgentMemorySummary", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::DescribeAgentMemorySummaryOutcomeCallable WorkbuddyenterpriseClient::DescribeAgentMemorySummaryCallable(const DescribeAgentMemorySummaryRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAgentMemorySummaryOutcome>>();
+    DescribeAgentMemorySummaryAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const DescribeAgentMemorySummaryRequest&,
+        DescribeAgentMemorySummaryOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 WorkbuddyenterpriseClient::DescribeAgentSessionOutcome WorkbuddyenterpriseClient::DescribeAgentSession(const DescribeAgentSessionRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeAgentSession");
@@ -1032,6 +1332,56 @@ WorkbuddyenterpriseClient::DescribeExternalAgentListOutcomeCallable Workbuddyent
         const WorkbuddyenterpriseClient*,
         const DescribeExternalAgentListRequest&,
         DescribeExternalAgentListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WorkbuddyenterpriseClient::DescribeMemoryEvolutionReviewListOutcome WorkbuddyenterpriseClient::DescribeMemoryEvolutionReviewList(const DescribeMemoryEvolutionReviewListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeMemoryEvolutionReviewList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeMemoryEvolutionReviewListResponse rsp = DescribeMemoryEvolutionReviewListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeMemoryEvolutionReviewListOutcome(rsp);
+        else
+            return DescribeMemoryEvolutionReviewListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeMemoryEvolutionReviewListOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::DescribeMemoryEvolutionReviewListAsync(const DescribeMemoryEvolutionReviewListRequest& request, const DescribeMemoryEvolutionReviewListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeMemoryEvolutionReviewListRequest&;
+    using Resp = DescribeMemoryEvolutionReviewListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeMemoryEvolutionReviewList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::DescribeMemoryEvolutionReviewListOutcomeCallable WorkbuddyenterpriseClient::DescribeMemoryEvolutionReviewListCallable(const DescribeMemoryEvolutionReviewListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeMemoryEvolutionReviewListOutcome>>();
+    DescribeMemoryEvolutionReviewListAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const DescribeMemoryEvolutionReviewListRequest&,
+        DescribeMemoryEvolutionReviewListOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1640,6 +1990,56 @@ WorkbuddyenterpriseClient::ModifyAgentA2AConfigOutcomeCallable Workbuddyenterpri
     return prom->get_future();
 }
 
+WorkbuddyenterpriseClient::ModifyAgentMemoryEvolutionChangeOutcome WorkbuddyenterpriseClient::ModifyAgentMemoryEvolutionChange(const ModifyAgentMemoryEvolutionChangeRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyAgentMemoryEvolutionChange");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyAgentMemoryEvolutionChangeResponse rsp = ModifyAgentMemoryEvolutionChangeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyAgentMemoryEvolutionChangeOutcome(rsp);
+        else
+            return ModifyAgentMemoryEvolutionChangeOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyAgentMemoryEvolutionChangeOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::ModifyAgentMemoryEvolutionChangeAsync(const ModifyAgentMemoryEvolutionChangeRequest& request, const ModifyAgentMemoryEvolutionChangeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyAgentMemoryEvolutionChangeRequest&;
+    using Resp = ModifyAgentMemoryEvolutionChangeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyAgentMemoryEvolutionChange", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::ModifyAgentMemoryEvolutionChangeOutcomeCallable WorkbuddyenterpriseClient::ModifyAgentMemoryEvolutionChangeCallable(const ModifyAgentMemoryEvolutionChangeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyAgentMemoryEvolutionChangeOutcome>>();
+    ModifyAgentMemoryEvolutionChangeAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const ModifyAgentMemoryEvolutionChangeRequest&,
+        ModifyAgentMemoryEvolutionChangeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 WorkbuddyenterpriseClient::ModifyAgentRoutingOutcome WorkbuddyenterpriseClient::ModifyAgentRouting(const ModifyAgentRoutingRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyAgentRouting");
@@ -1882,6 +2282,56 @@ WorkbuddyenterpriseClient::UnbindExternalAgentOutcomeCallable Workbuddyenterpris
         const WorkbuddyenterpriseClient*,
         const UnbindExternalAgentRequest&,
         UnbindExternalAgentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WorkbuddyenterpriseClient::UploadSessionAttachmentOutcome WorkbuddyenterpriseClient::UploadSessionAttachment(const UploadSessionAttachmentRequest &request)
+{
+    auto outcome = MakeRequest(request, "UploadSessionAttachment");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UploadSessionAttachmentResponse rsp = UploadSessionAttachmentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UploadSessionAttachmentOutcome(rsp);
+        else
+            return UploadSessionAttachmentOutcome(o.GetError());
+    }
+    else
+    {
+        return UploadSessionAttachmentOutcome(outcome.GetError());
+    }
+}
+
+void WorkbuddyenterpriseClient::UploadSessionAttachmentAsync(const UploadSessionAttachmentRequest& request, const UploadSessionAttachmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UploadSessionAttachmentRequest&;
+    using Resp = UploadSessionAttachmentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UploadSessionAttachment", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WorkbuddyenterpriseClient::UploadSessionAttachmentOutcomeCallable WorkbuddyenterpriseClient::UploadSessionAttachmentCallable(const UploadSessionAttachmentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UploadSessionAttachmentOutcome>>();
+    UploadSessionAttachmentAsync(
+    request,
+    [prom](
+        const WorkbuddyenterpriseClient*,
+        const UploadSessionAttachmentRequest&,
+        UploadSessionAttachmentOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

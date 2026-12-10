@@ -195,6 +195,48 @@ namespace TencentCloud
                      */
                     bool UserNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>明细所属空间 ID，无空间归属时为空</p>
+                     * @return SpaceId <p>明细所属空间 ID，无空间归属时为空</p>
+                     * 
+                     */
+                    std::string GetSpaceId() const;
+
+                    /**
+                     * 设置<p>明细所属空间 ID，无空间归属时为空</p>
+                     * @param _spaceId <p>明细所属空间 ID，无空间归属时为空</p>
+                     * 
+                     */
+                    void SetSpaceId(const std::string& _spaceId);
+
+                    /**
+                     * 判断参数 SpaceId 是否已赋值
+                     * @return SpaceId 是否已赋值
+                     * 
+                     */
+                    bool SpaceIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>明细对应的原始资源 ID，无资源归属时为空</p>
+                     * @return ResourceId <p>明细对应的原始资源 ID，无资源归属时为空</p>
+                     * 
+                     */
+                    std::string GetResourceId() const;
+
+                    /**
+                     * 设置<p>明细对应的原始资源 ID，无资源归属时为空</p>
+                     * @param _resourceId <p>明细对应的原始资源 ID，无资源归属时为空</p>
+                     * 
+                     */
+                    void SetResourceId(const std::string& _resourceId);
+
+                    /**
+                     * 判断参数 ResourceId 是否已赋值
+                     * @return ResourceId 是否已赋值
+                     * 
+                     */
+                    bool ResourceIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -238,6 +280,18 @@ namespace TencentCloud
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
+
+                    /**
+                     * <p>明细所属空间 ID，无空间归属时为空</p>
+                     */
+                    std::string m_spaceId;
+                    bool m_spaceIdHasBeenSet;
+
+                    /**
+                     * <p>明细对应的原始资源 ID，无资源归属时为空</p>
+                     */
+                    std::string m_resourceId;
+                    bool m_resourceIdHasBeenSet;
 
                 };
             }

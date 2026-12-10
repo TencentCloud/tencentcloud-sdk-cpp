@@ -25,7 +25,6 @@ using namespace std;
 DeleteComputeRequest::DeleteComputeRequest() :
     m_workspaceIdHasBeenSet(false),
     m_computeResourceIdHasBeenSet(false),
-    m_resourceIdHasBeenSet(false),
     m_forceDeleteHasBeenSet(false)
 {
 }
@@ -51,14 +50,6 @@ string DeleteComputeRequest::ToJsonString() const
         string key = "ComputeResourceId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_computeResourceId.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_resourceIdHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ResourceId";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_resourceId.c_str(), allocator).Move(), allocator);
     }
 
     if (m_forceDeleteHasBeenSet)
@@ -107,22 +98,6 @@ void DeleteComputeRequest::SetComputeResourceId(const string& _computeResourceId
 bool DeleteComputeRequest::ComputeResourceIdHasBeenSet() const
 {
     return m_computeResourceIdHasBeenSet;
-}
-
-string DeleteComputeRequest::GetResourceId() const
-{
-    return m_resourceId;
-}
-
-void DeleteComputeRequest::SetResourceId(const string& _resourceId)
-{
-    m_resourceId = _resourceId;
-    m_resourceIdHasBeenSet = true;
-}
-
-bool DeleteComputeRequest::ResourceIdHasBeenSet() const
-{
-    return m_resourceIdHasBeenSet;
 }
 
 bool DeleteComputeRequest::GetForceDelete() const

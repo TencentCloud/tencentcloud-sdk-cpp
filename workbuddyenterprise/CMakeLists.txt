@@ -23,25 +23,34 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/A2ASkillItem.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/AgentItem.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/AgentConfig.h
-  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeExternalAgentResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentRoutingRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentVersionRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentVersionRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionSide.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryImportRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryImportResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DeleteSessionArtifactListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/TokenUsage.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ConnectorInfo.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentVersionFromSourceResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/SessionArtifactDetail.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MessageEventToolCall.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryScopeSummary.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionConflict.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MessageEvent.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/TriggerScheduledTaskRequest.h
-  include/tencentcloud/workbuddyenterprise/v20260709/model/SessionItem.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemorySummaryResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeSessionArtifactListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentVersionListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/SkillItem.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeMemoryEvolutionReviewListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ConnectorRefInput.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/SessionItem.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryImportStatus.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeExpertListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskLogRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentVersionResponse.h
@@ -52,7 +61,7 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeSessionArtifactDownloadUrlResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeConnectorListResponse.h
-  include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentRoutingRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeExternalAgentResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ChatEndpoint.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DeleteSessionArtifactListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeSkillListRequest.h
@@ -61,19 +70,28 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeUserAccessTokenResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentListRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemorySummaryRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ScheduledTaskLogSummary.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemberRef.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentMemoryEvolutionChangeRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionSource.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeConnectorListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeExternalAgentListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentVersionRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MigrateAgentSessionResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/TriggerScheduledTaskResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentMemoryEvolutionChangeResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEvolutionReviewRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolution.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionTodo.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ScheduledTaskLogStats.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyScheduledTaskRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/UnbindExternalAgentRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeBuiltinModelListResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeMemoryEvolutionReviewListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/BindExternalAgentResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DeliveryTarget.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/A2AConfig.h
@@ -81,8 +99,10 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/DeleteScheduledTaskRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyScheduledTaskResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEditResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/A2ASkillInput.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/BindExternalAgentRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/UploadHeader.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ExternalAgentInfo.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DeleteAgentResponse.h
@@ -92,36 +112,48 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeUserAccessTokenRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ExpertItem.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeExpertListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/Header.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeSessionArtifactDownloadUrlRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MigrateAgentSessionRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/UploadSessionAttachmentResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeMessageEventListResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEditStatus.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentVersionResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/TargetOptions.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeSessionArtifactListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentSessionRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEvolutionReviewResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/RoutingItem.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentSessionResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MessageEventMessage.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskLogListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentA2AConfigRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentSessionRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentVersionFromSourceRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentVersionListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/AgentVersionItem.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MessageEventContentBlock.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeBuiltinModelListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskLogResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/UnbindExternalAgentResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionChange.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/UploadSessionAttachmentRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateScheduledTaskResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeSkillListResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeMessageEventListRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ScheduledTaskSummary.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionReview.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ExpertCounts.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentMemoryEditRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentRoutingResponse.h
-  include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentResponse.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryConflictDecision.h
   )
 
 set(workbuddyenterprise_src
@@ -130,25 +162,34 @@ set(workbuddyenterprise_src
   src/v20260709/model/A2ASkillItem.cpp
   src/v20260709/model/AgentItem.cpp
   src/v20260709/model/AgentConfig.cpp
-  src/v20260709/model/DescribeExternalAgentResponse.cpp
+  src/v20260709/model/ModifyAgentRoutingRequest.cpp
   src/v20260709/model/CreateAgentVersionRequest.cpp
   src/v20260709/model/ModifyAgentVersionRequest.cpp
+  src/v20260709/model/MemoryEvolutionSide.cpp
   src/v20260709/model/DescribeAgentSessionResponse.cpp
+  src/v20260709/model/CreateAgentMemoryImportRequest.cpp
+  src/v20260709/model/CreateAgentMemoryImportResponse.cpp
   src/v20260709/model/DeleteSessionArtifactListRequest.cpp
   src/v20260709/model/TokenUsage.cpp
+  src/v20260709/model/DescribeAgentMemoryEvolutionListRequest.cpp
   src/v20260709/model/ConnectorInfo.cpp
   src/v20260709/model/CreateAgentVersionFromSourceResponse.cpp
   src/v20260709/model/SessionArtifactDetail.cpp
   src/v20260709/model/MessageEventToolCall.cpp
   src/v20260709/model/DescribeScheduledTaskRequest.cpp
+  src/v20260709/model/MemoryScopeSummary.cpp
+  src/v20260709/model/MemoryEvolutionConflict.cpp
   src/v20260709/model/MessageEvent.cpp
   src/v20260709/model/DescribeAgentRequest.cpp
   src/v20260709/model/TriggerScheduledTaskRequest.cpp
-  src/v20260709/model/SessionItem.cpp
+  src/v20260709/model/DescribeAgentMemorySummaryResponse.cpp
   src/v20260709/model/DescribeSessionArtifactListResponse.cpp
   src/v20260709/model/DescribeAgentVersionListRequest.cpp
   src/v20260709/model/SkillItem.cpp
+  src/v20260709/model/DescribeMemoryEvolutionReviewListRequest.cpp
   src/v20260709/model/ConnectorRefInput.cpp
+  src/v20260709/model/SessionItem.cpp
+  src/v20260709/model/MemoryImportStatus.cpp
   src/v20260709/model/DescribeExpertListRequest.cpp
   src/v20260709/model/DescribeScheduledTaskLogRequest.cpp
   src/v20260709/model/DescribeAgentVersionResponse.cpp
@@ -159,7 +200,7 @@ set(workbuddyenterprise_src
   src/v20260709/model/CreateAgentRequest.cpp
   src/v20260709/model/DescribeSessionArtifactDownloadUrlResponse.cpp
   src/v20260709/model/DescribeConnectorListResponse.cpp
-  src/v20260709/model/ModifyAgentRoutingRequest.cpp
+  src/v20260709/model/DescribeExternalAgentResponse.cpp
   src/v20260709/model/ChatEndpoint.cpp
   src/v20260709/model/DeleteSessionArtifactListResponse.cpp
   src/v20260709/model/DescribeSkillListRequest.cpp
@@ -168,19 +209,28 @@ set(workbuddyenterprise_src
   src/v20260709/model/DescribeScheduledTaskListResponse.cpp
   src/v20260709/model/DescribeUserAccessTokenResponse.cpp
   src/v20260709/model/DescribeAgentListRequest.cpp
+  src/v20260709/model/DescribeAgentMemorySummaryRequest.cpp
   src/v20260709/model/ScheduledTaskLogSummary.cpp
+  src/v20260709/model/MemberRef.cpp
+  src/v20260709/model/ModifyAgentMemoryEvolutionChangeRequest.cpp
+  src/v20260709/model/MemoryEvolutionSource.cpp
   src/v20260709/model/DescribeConnectorListRequest.cpp
   src/v20260709/model/DescribeExternalAgentListResponse.cpp
   src/v20260709/model/DescribeAgentVersionRequest.cpp
   src/v20260709/model/MigrateAgentSessionResponse.cpp
   src/v20260709/model/DescribeScheduledTaskListRequest.cpp
   src/v20260709/model/TriggerScheduledTaskResponse.cpp
+  src/v20260709/model/ModifyAgentMemoryEvolutionChangeResponse.cpp
+  src/v20260709/model/CreateAgentMemoryEvolutionReviewRequest.cpp
+  src/v20260709/model/MemoryEvolution.cpp
+  src/v20260709/model/MemoryEvolutionTodo.cpp
   src/v20260709/model/DescribeScheduledTaskResponse.cpp
   src/v20260709/model/ScheduledTaskLogStats.cpp
   src/v20260709/model/ModifyScheduledTaskRequest.cpp
   src/v20260709/model/DescribeAgentSessionListResponse.cpp
   src/v20260709/model/UnbindExternalAgentRequest.cpp
   src/v20260709/model/DescribeBuiltinModelListResponse.cpp
+  src/v20260709/model/DescribeMemoryEvolutionReviewListResponse.cpp
   src/v20260709/model/BindExternalAgentResponse.cpp
   src/v20260709/model/DeliveryTarget.cpp
   src/v20260709/model/A2AConfig.cpp
@@ -188,8 +238,10 @@ set(workbuddyenterprise_src
   src/v20260709/model/DeleteScheduledTaskRequest.cpp
   src/v20260709/model/ModifyScheduledTaskResponse.cpp
   src/v20260709/model/ModifyAgentRequest.cpp
+  src/v20260709/model/CreateAgentMemoryEditResponse.cpp
   src/v20260709/model/A2ASkillInput.cpp
   src/v20260709/model/BindExternalAgentRequest.cpp
+  src/v20260709/model/UploadHeader.cpp
   src/v20260709/model/ExternalAgentInfo.cpp
   src/v20260709/model/DescribeAgentListResponse.cpp
   src/v20260709/model/DeleteAgentResponse.cpp
@@ -199,36 +251,48 @@ set(workbuddyenterprise_src
   src/v20260709/model/DescribeUserAccessTokenRequest.cpp
   src/v20260709/model/DescribeAgentSessionListRequest.cpp
   src/v20260709/model/ExpertItem.cpp
+  src/v20260709/model/DescribeAgentMemoryEvolutionRequest.cpp
   src/v20260709/model/DescribeExpertListResponse.cpp
   src/v20260709/model/Header.cpp
   src/v20260709/model/DescribeSessionArtifactDownloadUrlRequest.cpp
   src/v20260709/model/MigrateAgentSessionRequest.cpp
   src/v20260709/model/DescribeAgentResponse.cpp
+  src/v20260709/model/UploadSessionAttachmentResponse.cpp
   src/v20260709/model/DescribeMessageEventListResponse.cpp
+  src/v20260709/model/MemoryEditStatus.cpp
   src/v20260709/model/CreateAgentVersionResponse.cpp
   src/v20260709/model/TargetOptions.cpp
+  src/v20260709/model/DescribeAgentMemoryEvolutionListResponse.cpp
   src/v20260709/model/DescribeSessionArtifactListRequest.cpp
   src/v20260709/model/CreateAgentResponse.cpp
   src/v20260709/model/DescribeAgentSessionRequest.cpp
+  src/v20260709/model/CreateAgentMemoryEvolutionReviewResponse.cpp
   src/v20260709/model/RoutingItem.cpp
   src/v20260709/model/CreateAgentSessionResponse.cpp
   src/v20260709/model/MessageEventMessage.cpp
   src/v20260709/model/DescribeScheduledTaskLogListResponse.cpp
   src/v20260709/model/ModifyAgentA2AConfigRequest.cpp
+  src/v20260709/model/DescribeAgentMemoryEvolutionResponse.cpp
   src/v20260709/model/CreateAgentSessionRequest.cpp
   src/v20260709/model/CreateAgentVersionFromSourceRequest.cpp
   src/v20260709/model/DescribeAgentVersionListResponse.cpp
   src/v20260709/model/AgentVersionItem.cpp
+  src/v20260709/model/MessageEventContentBlock.cpp
   src/v20260709/model/DescribeBuiltinModelListRequest.cpp
   src/v20260709/model/DescribeScheduledTaskLogResponse.cpp
   src/v20260709/model/UnbindExternalAgentResponse.cpp
+  src/v20260709/model/MemoryEvolutionChange.cpp
+  src/v20260709/model/UploadSessionAttachmentRequest.cpp
   src/v20260709/model/CreateScheduledTaskResponse.cpp
   src/v20260709/model/DescribeSkillListResponse.cpp
+  src/v20260709/model/ModifyAgentResponse.cpp
   src/v20260709/model/DescribeMessageEventListRequest.cpp
   src/v20260709/model/ScheduledTaskSummary.cpp
+  src/v20260709/model/MemoryEvolutionReview.cpp
   src/v20260709/model/ExpertCounts.cpp
+  src/v20260709/model/CreateAgentMemoryEditRequest.cpp
   src/v20260709/model/ModifyAgentRoutingResponse.cpp
-  src/v20260709/model/ModifyAgentResponse.cpp
+  src/v20260709/model/MemoryConflictDecision.cpp
   )
 
 set(workbuddyenterprise_include

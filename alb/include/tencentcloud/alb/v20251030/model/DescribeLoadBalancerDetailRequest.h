@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
-                     * @return LoadBalancerId 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+                     * 获取<p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
+                     * @return LoadBalancerId <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
                      * 
                      */
                     std::string GetLoadBalancerId() const;
 
                     /**
-                     * 设置负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
-                     * @param _loadBalancerId 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+                     * 设置<p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
+                     * @param _loadBalancerId <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
                      * 
                      */
                     void SetLoadBalancerId(const std::string& _loadBalancerId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+                     * <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
                      */
                     std::string m_loadBalancerId;
                     bool m_loadBalancerIdHasBeenSet;

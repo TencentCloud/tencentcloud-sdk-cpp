@@ -38,7 +38,8 @@ ChannelCreateBatchQuickSignUrlRequest::ChannelCreateBatchQuickSignUrlRequest() :
     m_canBatchRejectHasBeenSet(false),
     m_presetApproverInfoHasBeenSet(false),
     m_canSkipReadFlowHasBeenSet(false),
-    m_expiredOnHasBeenSet(false)
+    m_expiredOnHasBeenSet(false),
+    m_jumpToDetailHasBeenSet(false)
 {
 }
 
@@ -195,6 +196,14 @@ string ChannelCreateBatchQuickSignUrlRequest::ToJsonString() const
         string key = "ExpiredOn";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_expiredOn, allocator);
+    }
+
+    if (m_jumpToDetailHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JumpToDetail";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_jumpToDetail, allocator);
     }
 
 
@@ -459,6 +468,22 @@ void ChannelCreateBatchQuickSignUrlRequest::SetExpiredOn(const int64_t& _expired
 bool ChannelCreateBatchQuickSignUrlRequest::ExpiredOnHasBeenSet() const
 {
     return m_expiredOnHasBeenSet;
+}
+
+bool ChannelCreateBatchQuickSignUrlRequest::GetJumpToDetail() const
+{
+    return m_jumpToDetail;
+}
+
+void ChannelCreateBatchQuickSignUrlRequest::SetJumpToDetail(const bool& _jumpToDetail)
+{
+    m_jumpToDetail = _jumpToDetail;
+    m_jumpToDetailHasBeenSet = true;
+}
+
+bool ChannelCreateBatchQuickSignUrlRequest::JumpToDetailHasBeenSet() const
+{
+    return m_jumpToDetailHasBeenSet;
 }
 
 

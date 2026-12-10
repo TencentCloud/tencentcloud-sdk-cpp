@@ -127,6 +127,27 @@ namespace TencentCloud
                     bool PeerIdHasBeenSet() const;
 
                     /**
+                     * 获取<p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+                     * @return PeerRegion <p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+                     * 
+                     */
+                    std::string GetPeerRegion() const;
+
+                    /**
+                     * 设置<p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+                     * @param _peerRegion <p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+                     * 
+                     */
+                    void SetPeerRegion(const std::string& _peerRegion);
+
+                    /**
+                     * 判断参数 PeerRegion 是否已赋值
+                     * @return PeerRegion 是否已赋值
+                     * 
+                     */
+                    bool PeerRegionHasBeenSet() const;
+
+                    /**
                      * 获取<p>CKafka消息主题</p>
                      * @return Topic <p>CKafka消息主题</p>
                      * 
@@ -193,6 +214,12 @@ namespace TencentCloud
                      */
                     std::string m_peerId;
                     bool m_peerIdHasBeenSet;
+
+                    /**
+                     * <p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+                     */
+                    std::string m_peerRegion;
+                    bool m_peerRegionHasBeenSet;
 
                     /**
                      * <p>CKafka消息主题</p>

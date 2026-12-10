@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool EncodeConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>输出图像宽度，<strong>仅AI扩图场景有效</strong>。</p>
-                     * @return ImageWidth <p>输出图像宽度，<strong>仅AI扩图场景有效</strong>。</p>
+                     * 获取<p>输出图像宽度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
+                     * @return ImageWidth <p>输出图像宽度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
                      * 
                      */
                     uint64_t GetImageWidth() const;
 
                     /**
-                     * 设置<p>输出图像宽度，<strong>仅AI扩图场景有效</strong>。</p>
-                     * @param _imageWidth <p>输出图像宽度，<strong>仅AI扩图场景有效</strong>。</p>
+                     * 设置<p>输出图像宽度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
+                     * @param _imageWidth <p>输出图像宽度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
                      * 
                      */
                     void SetImageWidth(const uint64_t& _imageWidth);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool ImageWidthHasBeenSet() const;
 
                     /**
-                     * 获取<p>输出图像高度，<strong>仅AI扩图场景有效</strong>。</p>
-                     * @return ImageHeight <p>输出图像高度，<strong>仅AI扩图场景有效</strong>。</p>
+                     * 获取<p>输出图像高度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
+                     * @return ImageHeight <p>输出图像高度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
                      * 
                      */
                     uint64_t GetImageHeight() const;
 
                     /**
-                     * 设置<p>输出图像高度，<strong>仅AI扩图场景有效</strong>。</p>
-                     * @param _imageHeight <p>输出图像高度，<strong>仅AI扩图场景有效</strong>。</p>
+                     * 设置<p>输出图像高度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
+                     * @param _imageHeight <p>输出图像高度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
                      * 
                      */
                     void SetImageHeight(const uint64_t& _imageHeight);
@@ -275,13 +275,13 @@ namespace TencentCloud
                     bool m_encodeConfigHasBeenSet;
 
                     /**
-                     * <p>输出图像宽度，<strong>仅AI扩图场景有效</strong>。</p>
+                     * <p>输出图像宽度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
                      */
                     uint64_t m_imageWidth;
                     bool m_imageWidthHasBeenSet;
 
                     /**
-                     * <p>输出图像高度，<strong>仅AI扩图场景有效</strong>。</p>
+                     * <p>输出图像高度，<strong>仅 <code>outpainting (AI扩图)</code>、<code>ai_try_on (AI换装)</code> 场景有效</strong>。</p>
                      */
                     uint64_t m_imageHeight;
                     bool m_imageHeightHasBeenSet;

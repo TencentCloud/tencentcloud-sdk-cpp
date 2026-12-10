@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取名单名称
-                     * @return ListName 名单名称
+                     * 获取<p>名单名称</p>
+                     * @return ListName <p>名单名称</p>
                      * 
                      */
                     std::string GetListName() const;
 
                     /**
-                     * 设置名单名称
-                     * @param _listName 名单名称
+                     * 设置<p>名单名称</p>
+                     * @param _listName <p>名单名称</p>
                      * 
                      */
                     void SetListName(const std::string& _listName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ListNameHasBeenSet() const;
 
                     /**
-                     * 获取名单类型 [1 黑名单 2白名单]
-                     * @return ListType 名单类型 [1 黑名单 2白名单]
+                     * 获取<p>名单类型 [1 黑名单 2白名单]</p>
+                     * @return ListType <p>名单类型 [1 黑名单 2白名单]</p>
                      * 
                      */
                     int64_t GetListType() const;
 
                     /**
-                     * 设置名单类型 [1 黑名单 2白名单]
-                     * @param _listType 名单类型 [1 黑名单 2白名单]
+                     * 设置<p>名单类型 [1 黑名单 2白名单]</p>
+                     * @param _listType <p>名单类型 [1 黑名单 2白名单]</p>
                      * 
                      */
                     void SetListType(const int64_t& _listType);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ListTypeHasBeenSet() const;
 
                     /**
-                     * 获取数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
-                     * @return DataType 数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
+                     * 获取<p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
+                     * @return DataType <p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
                      * 
                      */
                     int64_t GetDataType() const;
 
                     /**
-                     * 设置数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
-                     * @param _dataType 数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
+                     * 设置<p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
+                     * @param _dataType <p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
                      * 
                      */
                     void SetDataType(const int64_t& _dataType);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool DataTypeHasBeenSet() const;
 
                     /**
-                     * 获取描述
-                     * @return Remark 描述
+                     * 获取<p>描述</p>
+                     * @return Remark <p>描述</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置描述
-                     * @param _remark 描述
+                     * 设置<p>描述</p>
+                     * @param _remark <p>描述</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
-                     * @return EncryptionType 加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
+                     * 获取<p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
+                     * @return EncryptionType <p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
                      * 
                      */
                     int64_t GetEncryptionType() const;
 
                     /**
-                     * 设置加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
-                     * @param _encryptionType 加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
+                     * 设置<p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
+                     * @param _encryptionType <p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
                      * 
                      */
                     void SetEncryptionType(const int64_t& _encryptionType);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool EncryptionTypeHasBeenSet() const;
 
                     /**
-                     * 获取场景Code，all_scene代表全部场景
-                     * @return SceneCode 场景Code，all_scene代表全部场景
+                     * 获取<p>场景Code，all_scene代表全部场景</p>
+                     * @return SceneCode <p>场景Code，all_scene代表全部场景</p>
                      * 
                      */
                     std::string GetSceneCode() const;
 
                     /**
-                     * 设置场景Code，all_scene代表全部场景
-                     * @param _sceneCode 场景Code，all_scene代表全部场景
+                     * 设置<p>场景Code，all_scene代表全部场景</p>
+                     * @param _sceneCode <p>场景Code，all_scene代表全部场景</p>
                      * 
                      */
                     void SetSceneCode(const std::string& _sceneCode);
@@ -175,37 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 名单名称
+                     * <p>名单名称</p>
                      */
                     std::string m_listName;
                     bool m_listNameHasBeenSet;
 
                     /**
-                     * 名单类型 [1 黑名单 2白名单]
+                     * <p>名单类型 [1 黑名单 2白名单]</p>
                      */
                     int64_t m_listType;
                     bool m_listTypeHasBeenSet;
 
                     /**
-                     * 数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
+                     * <p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
                      */
                     int64_t m_dataType;
                     bool m_dataTypeHasBeenSet;
 
                     /**
-                     * 描述
+                     * <p>描述</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
+                     * <p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
                      */
                     int64_t m_encryptionType;
                     bool m_encryptionTypeHasBeenSet;
 
                     /**
-                     * 场景Code，all_scene代表全部场景
+                     * <p>场景Code，all_scene代表全部场景</p>
                      */
                     std::string m_sceneCode;
                     bool m_sceneCodeHasBeenSet;

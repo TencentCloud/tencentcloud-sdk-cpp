@@ -1940,6 +1940,56 @@ GoosefsClient::ExpandCapacityOutcomeCallable GoosefsClient::ExpandCapacityCallab
     return prom->get_future();
 }
 
+GoosefsClient::ListClustersOutcome GoosefsClient::ListClusters(const ListClustersRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListClusters");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListClustersResponse rsp = ListClustersResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListClustersOutcome(rsp);
+        else
+            return ListClustersOutcome(o.GetError());
+    }
+    else
+    {
+        return ListClustersOutcome(outcome.GetError());
+    }
+}
+
+void GoosefsClient::ListClustersAsync(const ListClustersRequest& request, const ListClustersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListClustersRequest&;
+    using Resp = ListClustersResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListClusters", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+GoosefsClient::ListClustersOutcomeCallable GoosefsClient::ListClustersCallable(const ListClustersRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListClustersOutcome>>();
+    ListClustersAsync(
+    request,
+    [prom](
+        const GoosefsClient*,
+        const ListClustersRequest&,
+        ListClustersOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 GoosefsClient::ListLoadTasksOutcome GoosefsClient::ListLoadTasks(const ListLoadTasksRequest &request)
 {
     auto outcome = MakeRequest(request, "ListLoadTasks");

@@ -256,6 +256,69 @@ namespace TencentCloud
                      */
                     bool LastUsedTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>镜像预热闲置过期清理配置</p>
+                     * @return IdleTTL <p>镜像预热闲置过期清理配置</p>
+                     * 
+                     */
+                    std::string GetIdleTTL() const;
+
+                    /**
+                     * 设置<p>镜像预热闲置过期清理配置</p>
+                     * @param _idleTTL <p>镜像预热闲置过期清理配置</p>
+                     * 
+                     */
+                    void SetIdleTTL(const std::string& _idleTTL);
+
+                    /**
+                     * 判断参数 IdleTTL 是否已赋值
+                     * @return IdleTTL 是否已赋值
+                     * 
+                     */
+                    bool IdleTTLHasBeenSet() const;
+
+                    /**
+                     * 获取<p>预计镜像预热过期清理时间</p>
+                     * @return ExpireTime <p>预计镜像预热过期清理时间</p>
+                     * 
+                     */
+                    std::string GetExpireTime() const;
+
+                    /**
+                     * 设置<p>预计镜像预热过期清理时间</p>
+                     * @param _expireTime <p>预计镜像预热过期清理时间</p>
+                     * 
+                     */
+                    void SetExpireTime(const std::string& _expireTime);
+
+                    /**
+                     * 判断参数 ExpireTime 是否已赋值
+                     * @return ExpireTime 是否已赋值
+                     * 
+                     */
+                    bool ExpireTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>镜像仓库ID</p>
+                     * @return PreCacheImageRepositoryId <p>镜像仓库ID</p>
+                     * 
+                     */
+                    std::string GetPreCacheImageRepositoryId() const;
+
+                    /**
+                     * 设置<p>镜像仓库ID</p>
+                     * @param _preCacheImageRepositoryId <p>镜像仓库ID</p>
+                     * 
+                     */
+                    void SetPreCacheImageRepositoryId(const std::string& _preCacheImageRepositoryId);
+
+                    /**
+                     * 判断参数 PreCacheImageRepositoryId 是否已赋值
+                     * @return PreCacheImageRepositoryId 是否已赋值
+                     * 
+                     */
+                    bool PreCacheImageRepositoryIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -317,6 +380,24 @@ namespace TencentCloud
                      */
                     std::string m_lastUsedTime;
                     bool m_lastUsedTimeHasBeenSet;
+
+                    /**
+                     * <p>镜像预热闲置过期清理配置</p>
+                     */
+                    std::string m_idleTTL;
+                    bool m_idleTTLHasBeenSet;
+
+                    /**
+                     * <p>预计镜像预热过期清理时间</p>
+                     */
+                    std::string m_expireTime;
+                    bool m_expireTimeHasBeenSet;
+
+                    /**
+                     * <p>镜像仓库ID</p>
+                     */
+                    std::string m_preCacheImageRepositoryId;
+                    bool m_preCacheImageRepositoryIdHasBeenSet;
 
                 };
             }

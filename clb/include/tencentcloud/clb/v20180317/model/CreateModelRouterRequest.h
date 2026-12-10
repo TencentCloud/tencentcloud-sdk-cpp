@@ -537,15 +537,15 @@ namespace TencentCloud
                     bool RealtimeConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
-                     * @return InferenceTimeoutSeconds <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * 获取<p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * @return InferenceTimeoutSeconds <p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
                      * 
                      */
                     int64_t GetInferenceTimeoutSeconds() const;
 
                     /**
-                     * 设置<p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
-                     * @param _inferenceTimeoutSeconds <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * 设置<p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * @param _inferenceTimeoutSeconds <p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
                      * 
                      */
                     void SetInferenceTimeoutSeconds(const int64_t& _inferenceTimeoutSeconds);
@@ -698,7 +698,7 @@ namespace TencentCloud
                     bool m_realtimeConfigHasBeenSet;
 
                     /**
-                     * <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+                     * <p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
                      */
                     int64_t m_inferenceTimeoutSeconds;
                     bool m_inferenceTimeoutSecondsHasBeenSet;

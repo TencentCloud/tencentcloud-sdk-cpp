@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取黑白名单数据ID集合
-                     * @return NameListDataIdList 黑白名单数据ID集合
+                     * 获取<p>黑白名单数据ID集合</p>
+                     * @return NameListDataIdList <p>黑白名单数据ID集合</p>
                      * 
                      */
                     std::vector<int64_t> GetNameListDataIdList() const;
 
                     /**
-                     * 设置黑白名单数据ID集合
-                     * @param _nameListDataIdList 黑白名单数据ID集合
+                     * 设置<p>黑白名单数据ID集合</p>
+                     * @param _nameListDataIdList <p>黑白名单数据ID集合</p>
                      * 
                      */
                     void SetNameListDataIdList(const std::vector<int64_t>& _nameListDataIdList);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 黑白名单数据ID集合
+                     * <p>黑白名单数据ID集合</p>
                      */
                     std::vector<int64_t> m_nameListDataIdList;
                     bool m_nameListDataIdListHasBeenSet;

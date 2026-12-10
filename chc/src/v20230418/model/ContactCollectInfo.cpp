@@ -22,7 +22,9 @@ using namespace std;
 
 ContactCollectInfo::ContactCollectInfo() :
     m_contactNameHasBeenSet(false),
-    m_contactPhoneHasBeenSet(false)
+    m_contactPhoneHasBeenSet(false),
+    m_idHasBeenSet(false),
+    m_createTimeHasBeenSet(false)
 {
 }
 
@@ -51,6 +53,26 @@ CoreInternalOutcome ContactCollectInfo::Deserialize(const rapidjson::Value &valu
         m_contactPhoneHasBeenSet = true;
     }
 
+    if (value.HasMember("Id") && !value["Id"].IsNull())
+    {
+        if (!value["Id"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContactCollectInfo.Id` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_id = value["Id"].GetUint64();
+        m_idHasBeenSet = true;
+    }
+
+    if (value.HasMember("CreateTime") && !value["CreateTime"].IsNull())
+    {
+        if (!value["CreateTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ContactCollectInfo.CreateTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_createTime = string(value["CreateTime"].GetString());
+        m_createTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +94,22 @@ void ContactCollectInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "ContactPhone";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_contactPhone.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_idHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Id";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_id, allocator);
+    }
+
+    if (m_createTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreateTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_createTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +145,37 @@ void ContactCollectInfo::SetContactPhone(const string& _contactPhone)
 bool ContactCollectInfo::ContactPhoneHasBeenSet() const
 {
     return m_contactPhoneHasBeenSet;
+}
+
+uint64_t ContactCollectInfo::GetId() const
+{
+    return m_id;
+}
+
+void ContactCollectInfo::SetId(const uint64_t& _id)
+{
+    m_id = _id;
+    m_idHasBeenSet = true;
+}
+
+bool ContactCollectInfo::IdHasBeenSet() const
+{
+    return m_idHasBeenSet;
+}
+
+string ContactCollectInfo::GetCreateTime() const
+{
+    return m_createTime;
+}
+
+void ContactCollectInfo::SetCreateTime(const string& _createTime)
+{
+    m_createTime = _createTime;
+    m_createTimeHasBeenSet = true;
+}
+
+bool ContactCollectInfo::CreateTimeHasBeenSet() const
+{
+    return m_createTimeHasBeenSet;
 }
 

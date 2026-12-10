@@ -22,7 +22,8 @@ using namespace std;
 
 MessageEventMessage::MessageEventMessage() :
     m_contentHasBeenSet(false),
-    m_tokenUsageHasBeenSet(false)
+    m_tokenUsageHasBeenSet(false),
+    m_contentBlockSetHasBeenSet(false)
 {
 }
 
@@ -58,6 +59,26 @@ CoreInternalOutcome MessageEventMessage::Deserialize(const rapidjson::Value &val
         m_tokenUsageHasBeenSet = true;
     }
 
+    if (value.HasMember("ContentBlockSet") && !value["ContentBlockSet"].IsNull())
+    {
+        if (!value["ContentBlockSet"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `MessageEventMessage.ContentBlockSet` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ContentBlockSet"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            MessageEventContentBlock item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_contentBlockSet.push_back(item);
+        }
+        m_contentBlockSetHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -80,6 +101,21 @@ void MessageEventMessage::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_tokenUsage.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_contentBlockSetHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContentBlockSet";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_contentBlockSet.begin(); itr != m_contentBlockSet.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -115,5 +151,21 @@ void MessageEventMessage::SetTokenUsage(const TokenUsage& _tokenUsage)
 bool MessageEventMessage::TokenUsageHasBeenSet() const
 {
     return m_tokenUsageHasBeenSet;
+}
+
+vector<MessageEventContentBlock> MessageEventMessage::GetContentBlockSet() const
+{
+    return m_contentBlockSet;
+}
+
+void MessageEventMessage::SetContentBlockSet(const vector<MessageEventContentBlock>& _contentBlockSet)
+{
+    m_contentBlockSet = _contentBlockSet;
+    m_contentBlockSetHasBeenSet = true;
+}
+
+bool MessageEventMessage::ContentBlockSetHasBeenSet() const
+{
+    return m_contentBlockSetHasBeenSet;
 }
 

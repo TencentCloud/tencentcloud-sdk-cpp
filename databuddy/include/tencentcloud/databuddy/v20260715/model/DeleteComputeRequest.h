@@ -85,27 +85,6 @@ namespace TencentCloud
                     bool ComputeResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取[已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
-                     * @return ResourceId [已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
-                     * 
-                     */
-                    std::string GetResourceId() const;
-
-                    /**
-                     * 设置[已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
-                     * @param _resourceId [已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
-                     * 
-                     */
-                    void SetResourceId(const std::string& _resourceId);
-
-                    /**
-                     * 判断参数 ResourceId 是否已赋值
-                     * @return ResourceId 是否已赋值
-                     * 
-                     */
-                    bool ResourceIdHasBeenSet() const;
-
-                    /**
                      * 获取是否强制删除
                      * @return ForceDelete 是否强制删除
                      * 
@@ -139,12 +118,6 @@ namespace TencentCloud
                      */
                     std::string m_computeResourceId;
                     bool m_computeResourceIdHasBeenSet;
-
-                    /**
-                     * [已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
-                     */
-                    std::string m_resourceId;
-                    bool m_resourceIdHasBeenSet;
 
                     /**
                      * 是否强制删除

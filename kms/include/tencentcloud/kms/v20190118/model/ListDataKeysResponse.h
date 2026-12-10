@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据密钥Id列表数组
-                     * @return DataKeys 数据密钥Id列表数组
+                     * 获取<p>数据密钥Id列表数组</p>
+                     * @return DataKeys <p>数据密钥Id列表数组</p>
                      * 
                      */
                     std::vector<DataKey> GetDataKeys() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DataKeysHasBeenSet() const;
 
                     /**
-                     * 获取数据密钥的总数量
-                     * @return TotalCount 数据密钥的总数量
+                     * 获取<p>数据密钥的总数量</p>
+                     * @return TotalCount <p>数据密钥的总数量</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据密钥Id列表数组
+                     * <p>数据密钥Id列表数组</p>
                      */
                     std::vector<DataKey> m_dataKeys;
                     bool m_dataKeysHasBeenSet;
 
                     /**
-                     * 数据密钥的总数量
+                     * <p>数据密钥的总数量</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

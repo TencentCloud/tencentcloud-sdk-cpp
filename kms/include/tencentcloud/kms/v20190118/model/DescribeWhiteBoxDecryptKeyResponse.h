@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取白盒解密密钥，base64编码
-                     * @return DecryptKey 白盒解密密钥，base64编码
+                     * 获取<p>白盒解密密钥，base64编码</p>
+                     * @return DecryptKey <p>白盒解密密钥，base64编码</p>
                      * 
                      */
                     std::string GetDecryptKey() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 白盒解密密钥，base64编码
+                     * <p>白盒解密密钥，base64编码</p>
                      */
                     std::string m_decryptKey;
                     bool m_decryptKeyHasBeenSet;

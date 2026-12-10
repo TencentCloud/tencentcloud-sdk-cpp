@@ -22,7 +22,8 @@ using namespace std;
 
 RewriteItem::RewriteItem() :
     m_sourceModelHasBeenSet(false),
-    m_targetModelHasBeenSet(false)
+    m_targetModelHasBeenSet(false),
+    m_capabilityHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,16 @@ CoreInternalOutcome RewriteItem::Deserialize(const rapidjson::Value &value)
         m_targetModelHasBeenSet = true;
     }
 
+    if (value.HasMember("Capability") && !value["Capability"].IsNull())
+    {
+        if (!value["Capability"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RewriteItem.Capability` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_capability = string(value["Capability"].GetString());
+        m_capabilityHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +83,14 @@ void RewriteItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "TargetModel";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_targetModel.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_capabilityHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Capability";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_capability.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +126,21 @@ void RewriteItem::SetTargetModel(const string& _targetModel)
 bool RewriteItem::TargetModelHasBeenSet() const
 {
     return m_targetModelHasBeenSet;
+}
+
+string RewriteItem::GetCapability() const
+{
+    return m_capability;
+}
+
+void RewriteItem::SetCapability(const string& _capability)
+{
+    m_capability = _capability;
+    m_capabilityHasBeenSet = true;
+}
+
+bool RewriteItem::CapabilityHasBeenSet() const
+{
+    return m_capabilityHasBeenSet;
 }
 

@@ -28,7 +28,8 @@ ListApiKeysRequest::ListApiKeysRequest() :
     m_startTimeHasBeenSet(false),
     m_endTimeHasBeenSet(false),
     m_filtersHasBeenSet(false),
-    m_sortFieldsHasBeenSet(false)
+    m_sortFieldsHasBeenSet(false),
+    m_serviceIdHasBeenSet(false)
 {
 }
 
@@ -99,6 +100,14 @@ string ListApiKeysRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_serviceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServiceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_serviceId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -203,6 +212,22 @@ void ListApiKeysRequest::SetSortFields(const vector<SortField>& _sortFields)
 bool ListApiKeysRequest::SortFieldsHasBeenSet() const
 {
     return m_sortFieldsHasBeenSet;
+}
+
+string ListApiKeysRequest::GetServiceId() const
+{
+    return m_serviceId;
+}
+
+void ListApiKeysRequest::SetServiceId(const string& _serviceId)
+{
+    m_serviceId = _serviceId;
+    m_serviceIdHasBeenSet = true;
+}
+
+bool ListApiKeysRequest::ServiceIdHasBeenSet() const
+{
+    return m_serviceIdHasBeenSet;
 }
 
 

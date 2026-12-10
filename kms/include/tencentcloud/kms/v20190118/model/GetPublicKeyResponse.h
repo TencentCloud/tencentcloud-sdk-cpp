@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK的唯一标识。
-                     * @return KeyId CMK的唯一标识。
+                     * 获取<p>CMK的唯一标识。</p>
+                     * @return KeyId <p>CMK的唯一标识。</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取经过base64编码的公钥内容。
-                     * @return PublicKey 经过base64编码的公钥内容。
+                     * 获取<p>经过base64编码的公钥内容。</p>
+                     * @return PublicKey <p>经过base64编码的公钥内容。</p>
                      * 
                      */
                     std::string GetPublicKey() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool PublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取PEM格式的公钥内容。
-                     * @return PublicKeyPem PEM格式的公钥内容。
+                     * 获取<p>PEM格式的公钥内容。</p>
+                     * @return PublicKeyPem <p>PEM格式的公钥内容。</p>
                      * 
                      */
                     std::string GetPublicKeyPem() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK的唯一标识。
+                     * <p>CMK的唯一标识。</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * 经过base64编码的公钥内容。
+                     * <p>经过base64编码的公钥内容。</p>
                      */
                     std::string m_publicKey;
                     bool m_publicKeyHasBeenSet;
 
                     /**
-                     * PEM格式的公钥内容。
+                     * <p>PEM格式的公钥内容。</p>
                      */
                     std::string m_publicKeyPem;
                     bool m_publicKeyPemHasBeenSet;

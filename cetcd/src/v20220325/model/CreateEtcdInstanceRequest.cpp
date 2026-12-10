@@ -30,7 +30,12 @@ CreateEtcdInstanceRequest::CreateEtcdInstanceRequest() :
     m_etcdVersionHasBeenSet(false),
     m_sizeHasBeenSet(false),
     m_descriptionHasBeenSet(false),
+    m_cpuHasBeenSet(false),
+    m_memHasBeenSet(false),
+    m_storageTypeHasBeenSet(false),
     m_advancedSettingsHasBeenSet(false),
+    m_securityGroupIdsHasBeenSet(false),
+    m_tagsHasBeenSet(false),
     m_chargeTypeHasBeenSet(false),
     m_chargePrepaidHasBeenSet(false),
     m_diskSizeHasBeenSet(false),
@@ -106,6 +111,30 @@ string CreateEtcdInstanceRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_cpuHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Cpu";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_cpu, allocator);
+    }
+
+    if (m_memHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Mem";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_mem, allocator);
+    }
+
+    if (m_storageTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StorageType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_storageType.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_advancedSettingsHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -113,6 +142,34 @@ string CreateEtcdInstanceRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_advancedSettings.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_securityGroupIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SecurityGroupIds";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_securityGroupIds.begin(); itr != m_securityGroupIds.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_tagsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Tags";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_tags.begin(); itr != m_tags.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
     }
 
     if (m_chargeTypeHasBeenSet)
@@ -268,6 +325,54 @@ bool CreateEtcdInstanceRequest::DescriptionHasBeenSet() const
     return m_descriptionHasBeenSet;
 }
 
+uint64_t CreateEtcdInstanceRequest::GetCpu() const
+{
+    return m_cpu;
+}
+
+void CreateEtcdInstanceRequest::SetCpu(const uint64_t& _cpu)
+{
+    m_cpu = _cpu;
+    m_cpuHasBeenSet = true;
+}
+
+bool CreateEtcdInstanceRequest::CpuHasBeenSet() const
+{
+    return m_cpuHasBeenSet;
+}
+
+uint64_t CreateEtcdInstanceRequest::GetMem() const
+{
+    return m_mem;
+}
+
+void CreateEtcdInstanceRequest::SetMem(const uint64_t& _mem)
+{
+    m_mem = _mem;
+    m_memHasBeenSet = true;
+}
+
+bool CreateEtcdInstanceRequest::MemHasBeenSet() const
+{
+    return m_memHasBeenSet;
+}
+
+string CreateEtcdInstanceRequest::GetStorageType() const
+{
+    return m_storageType;
+}
+
+void CreateEtcdInstanceRequest::SetStorageType(const string& _storageType)
+{
+    m_storageType = _storageType;
+    m_storageTypeHasBeenSet = true;
+}
+
+bool CreateEtcdInstanceRequest::StorageTypeHasBeenSet() const
+{
+    return m_storageTypeHasBeenSet;
+}
+
 EtcdAdvancedSettings CreateEtcdInstanceRequest::GetAdvancedSettings() const
 {
     return m_advancedSettings;
@@ -282,6 +387,38 @@ void CreateEtcdInstanceRequest::SetAdvancedSettings(const EtcdAdvancedSettings& 
 bool CreateEtcdInstanceRequest::AdvancedSettingsHasBeenSet() const
 {
     return m_advancedSettingsHasBeenSet;
+}
+
+vector<string> CreateEtcdInstanceRequest::GetSecurityGroupIds() const
+{
+    return m_securityGroupIds;
+}
+
+void CreateEtcdInstanceRequest::SetSecurityGroupIds(const vector<string>& _securityGroupIds)
+{
+    m_securityGroupIds = _securityGroupIds;
+    m_securityGroupIdsHasBeenSet = true;
+}
+
+bool CreateEtcdInstanceRequest::SecurityGroupIdsHasBeenSet() const
+{
+    return m_securityGroupIdsHasBeenSet;
+}
+
+vector<Tag> CreateEtcdInstanceRequest::GetTags() const
+{
+    return m_tags;
+}
+
+void CreateEtcdInstanceRequest::SetTags(const vector<Tag>& _tags)
+{
+    m_tags = _tags;
+    m_tagsHasBeenSet = true;
+}
+
+bool CreateEtcdInstanceRequest::TagsHasBeenSet() const
+{
+    return m_tagsHasBeenSet;
 }
 
 string CreateEtcdInstanceRequest::GetChargeType() const

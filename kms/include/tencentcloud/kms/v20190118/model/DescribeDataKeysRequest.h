@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
-                     * @return DataKeyIds 查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
+                     * 获取<p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
+                     * @return DataKeyIds <p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
                      * 
                      */
                     std::vector<std::string> GetDataKeyIds() const;
 
                     /**
-                     * 设置查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
-                     * @param _dataKeyIds 查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
+                     * 设置<p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
+                     * @param _dataKeyIds <p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
                      * 
                      */
                     void SetDataKeyIds(const std::vector<std::string>& _dataKeyIds);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool DataKeyIdsHasBeenSet() const;
 
                     /**
-                     * 获取可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
-                     * @return MemberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+                     * 获取<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
+                     * @return MemberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
                      * 
                      */
                     MemberAccount GetMemberAccount() const;
 
                     /**
-                     * 设置可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
-                     * @param _memberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+                     * 设置<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
+                     * @param _memberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
                      * 
                      */
                     void SetMemberAccount(const MemberAccount& _memberAccount);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
+                     * <p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
                      */
                     std::vector<std::string> m_dataKeyIds;
                     bool m_dataKeyIdsHasBeenSet;
 
                     /**
-                     * 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+                     * <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
                      */
                     MemberAccount m_memberAccount;
                     bool m_memberAccountHasBeenSet;
