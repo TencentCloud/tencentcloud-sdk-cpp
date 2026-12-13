@@ -31,7 +31,9 @@ DescribeRocketMQMsgResponse::DescribeRocketMQMsgResponse() :
     m_producerAddrHasBeenSet(false),
     m_messageTracksHasBeenSet(false),
     m_showTopicNameHasBeenSet(false),
-    m_messageTracksCountHasBeenSet(false)
+    m_messageTracksCountHasBeenSet(false),
+    m_duplicateMessagesHasBeenSet(false),
+    m_duplicateMessagesCountHasBeenSet(false)
 {
 }
 
@@ -159,6 +161,36 @@ CoreInternalOutcome DescribeRocketMQMsgResponse::Deserialize(const string &paylo
         m_messageTracksCountHasBeenSet = true;
     }
 
+    if (rsp.HasMember("DuplicateMessages") && !rsp["DuplicateMessages"].IsNull())
+    {
+        if (!rsp["DuplicateMessages"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `DuplicateMessages` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["DuplicateMessages"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            DuplicateMsgItem item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_duplicateMessages.push_back(item);
+        }
+        m_duplicateMessagesHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("DuplicateMessagesCount") && !rsp["DuplicateMessagesCount"].IsNull())
+    {
+        if (!rsp["DuplicateMessagesCount"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `DuplicateMessagesCount` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_duplicateMessagesCount = rsp["DuplicateMessagesCount"].GetInt64();
+        m_duplicateMessagesCountHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -238,6 +270,29 @@ string DescribeRocketMQMsgResponse::ToJsonString() const
         string key = "MessageTracksCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_messageTracksCount, allocator);
+    }
+
+    if (m_duplicateMessagesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DuplicateMessages";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_duplicateMessages.begin(); itr != m_duplicateMessages.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_duplicateMessagesCountHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DuplicateMessagesCount";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_duplicateMessagesCount, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -330,6 +385,26 @@ int64_t DescribeRocketMQMsgResponse::GetMessageTracksCount() const
 bool DescribeRocketMQMsgResponse::MessageTracksCountHasBeenSet() const
 {
     return m_messageTracksCountHasBeenSet;
+}
+
+vector<DuplicateMsgItem> DescribeRocketMQMsgResponse::GetDuplicateMessages() const
+{
+    return m_duplicateMessages;
+}
+
+bool DescribeRocketMQMsgResponse::DuplicateMessagesHasBeenSet() const
+{
+    return m_duplicateMessagesHasBeenSet;
+}
+
+int64_t DescribeRocketMQMsgResponse::GetDuplicateMessagesCount() const
+{
+    return m_duplicateMessagesCount;
+}
+
+bool DescribeRocketMQMsgResponse::DuplicateMessagesCountHasBeenSet() const
+{
+    return m_duplicateMessagesCountHasBeenSet;
 }
 
 

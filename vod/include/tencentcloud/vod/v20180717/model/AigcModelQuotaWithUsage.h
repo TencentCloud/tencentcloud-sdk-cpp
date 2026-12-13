@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool QuotaLimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>已经使用的用量数</p><p>单位：</p><ul><li>当QuotaLimit=Image时，单位为张</li><li>当QuotaLimit=Video时，单位为秒</li></ul>
-                     * @return Usage <p>已经使用的用量数</p><p>单位：</p><ul><li>当QuotaLimit=Image时，单位为张</li><li>当QuotaLimit=Video时，单位为秒</li></ul>
+                     * 获取<p>已经使用的用量数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
+                     * @return Usage <p>已经使用的用量数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
                      * 
                      */
                     uint64_t GetUsage() const;
 
                     /**
-                     * 设置<p>已经使用的用量数</p><p>单位：</p><ul><li>当QuotaLimit=Image时，单位为张</li><li>当QuotaLimit=Video时，单位为秒</li></ul>
-                     * @param _usage <p>已经使用的用量数</p><p>单位：</p><ul><li>当QuotaLimit=Image时，单位为张</li><li>当QuotaLimit=Video时，单位为秒</li></ul>
+                     * 设置<p>已经使用的用量数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
+                     * @param _usage <p>已经使用的用量数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
                      * 
                      */
                     void SetUsage(const uint64_t& _usage);
@@ -151,7 +151,7 @@ namespace TencentCloud
                     bool m_quotaLimitHasBeenSet;
 
                     /**
-                     * <p>已经使用的用量数</p><p>单位：</p><ul><li>当QuotaLimit=Image时，单位为张</li><li>当QuotaLimit=Video时，单位为秒</li></ul>
+                     * <p>已经使用的用量数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
                      */
                     uint64_t m_usage;
                     bool m_usageHasBeenSet;

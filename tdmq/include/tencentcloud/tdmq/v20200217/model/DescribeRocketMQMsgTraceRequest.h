@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群id
-                     * @return ClusterId 集群id
+                     * 获取<p>集群id</p>
+                     * @return ClusterId <p>集群id</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群id
-                     * @param _clusterId 集群id
+                     * 设置<p>集群id</p>
+                     * @param _clusterId <p>集群id</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取命名空间，4.x 通用集群命名空间固定为: tdmq_default
-                     * @return EnvironmentId 命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * 获取<p>命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+                     * @return EnvironmentId <p>命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      * 
                      */
                     std::string GetEnvironmentId() const;
 
                     /**
-                     * 设置命名空间，4.x 通用集群命名空间固定为: tdmq_default
-                     * @param _environmentId 命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * 设置<p>命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+                     * @param _environmentId <p>命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      * 
                      */
                     void SetEnvironmentId(const std::string& _environmentId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool EnvironmentIdHasBeenSet() const;
 
                     /**
-                     * 获取主题，rocketmq查询死信时值为groupId
-                     * @return TopicName 主题，rocketmq查询死信时值为groupId
+                     * 获取<p>主题，rocketmq查询死信时值为groupId</p>
+                     * @return TopicName <p>主题，rocketmq查询死信时值为groupId</p>
                      * 
                      */
                     std::string GetTopicName() const;
 
                     /**
-                     * 设置主题，rocketmq查询死信时值为groupId
-                     * @param _topicName 主题，rocketmq查询死信时值为groupId
+                     * 设置<p>主题，rocketmq查询死信时值为groupId</p>
+                     * @param _topicName <p>主题，rocketmq查询死信时值为groupId</p>
                      * 
                      */
                     void SetTopicName(const std::string& _topicName);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool TopicNameHasBeenSet() const;
 
                     /**
-                     * 获取消息id
-                     * @return MsgId 消息id
+                     * 获取<p>消息id</p>
+                     * @return MsgId <p>消息id</p>
                      * 
                      */
                     std::string GetMsgId() const;
 
                     /**
-                     * 设置消息id
-                     * @param _msgId 消息id
+                     * 设置<p>消息id</p>
+                     * @param _msgId <p>消息id</p>
                      * 
                      */
                     void SetMsgId(const std::string& _msgId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool MsgIdHasBeenSet() const;
 
                     /**
-                     * 获取消费组、订阅
-                     * @return GroupName 消费组、订阅
+                     * 获取<p>消费组、订阅</p>
+                     * @return GroupName <p>消费组、订阅</p>
                      * 
                      */
                     std::string GetGroupName() const;
 
                     /**
-                     * 设置消费组、订阅
-                     * @param _groupName 消费组、订阅
+                     * 设置<p>消费组、订阅</p>
+                     * @param _groupName <p>消费组、订阅</p>
                      * 
                      */
                     void SetGroupName(const std::string& _groupName);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool GroupNameHasBeenSet() const;
 
                     /**
-                     * 获取查询死信时该值为true
-                     * @return QueryDLQMsg 查询死信时该值为true
+                     * 获取<p>查询死信时该值为true</p>
+                     * @return QueryDLQMsg <p>查询死信时该值为true</p>
                      * @deprecated
                      */
                     bool GetQueryDLQMsg() const;
 
                     /**
-                     * 设置查询死信时该值为true
-                     * @param _queryDLQMsg 查询死信时该值为true
+                     * 设置<p>查询死信时该值为true</p>
+                     * @param _queryDLQMsg <p>查询死信时该值为true</p>
                      * @deprecated
                      */
                     void SetQueryDLQMsg(const bool& _queryDLQMsg);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool QueryDLQMsgHasBeenSet() const;
 
                     /**
-                     * 获取查询死信时该值为true
-                     * @return QueryDeadLetterMessage 查询死信时该值为true
+                     * 获取<p>查询死信时该值为true</p>
+                     * @return QueryDeadLetterMessage <p>查询死信时该值为true</p>
                      * 
                      */
                     std::string GetQueryDeadLetterMessage() const;
 
                     /**
-                     * 设置查询死信时该值为true
-                     * @param _queryDeadLetterMessage 查询死信时该值为true
+                     * 设置<p>查询死信时该值为true</p>
+                     * @param _queryDeadLetterMessage <p>查询死信时该值为true</p>
                      * 
                      */
                     void SetQueryDeadLetterMessage(const std::string& _queryDeadLetterMessage);
@@ -189,49 +189,103 @@ namespace TencentCloud
                      */
                     bool QueryDeadLetterMessageHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否在查询延迟消息的轨迹</p><p>枚举值：</p><ul><li>true： 查询延迟消息轨迹</li><li>false： 查询非延迟消息轨迹</li></ul>
+                     * @return QueryDelayMessage <p>是否在查询延迟消息的轨迹</p><p>枚举值：</p><ul><li>true： 查询延迟消息轨迹</li><li>false： 查询非延迟消息轨迹</li></ul>
+                     * 
+                     */
+                    bool GetQueryDelayMessage() const;
+
+                    /**
+                     * 设置<p>是否在查询延迟消息的轨迹</p><p>枚举值：</p><ul><li>true： 查询延迟消息轨迹</li><li>false： 查询非延迟消息轨迹</li></ul>
+                     * @param _queryDelayMessage <p>是否在查询延迟消息的轨迹</p><p>枚举值：</p><ul><li>true： 查询延迟消息轨迹</li><li>false： 查询非延迟消息轨迹</li></ul>
+                     * 
+                     */
+                    void SetQueryDelayMessage(const bool& _queryDelayMessage);
+
+                    /**
+                     * 判断参数 QueryDelayMessage 是否已赋值
+                     * @return QueryDelayMessage 是否已赋值
+                     * 
+                     */
+                    bool QueryDelayMessageHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否为重试消息</p>
+                     * @return QueryRetryMessage <p>是否为重试消息</p>
+                     * 
+                     */
+                    bool GetQueryRetryMessage() const;
+
+                    /**
+                     * 设置<p>是否为重试消息</p>
+                     * @param _queryRetryMessage <p>是否为重试消息</p>
+                     * 
+                     */
+                    void SetQueryRetryMessage(const bool& _queryRetryMessage);
+
+                    /**
+                     * 判断参数 QueryRetryMessage 是否已赋值
+                     * @return QueryRetryMessage 是否已赋值
+                     * 
+                     */
+                    bool QueryRetryMessageHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 集群id
+                     * <p>集群id</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * <p>命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      */
                     std::string m_environmentId;
                     bool m_environmentIdHasBeenSet;
 
                     /**
-                     * 主题，rocketmq查询死信时值为groupId
+                     * <p>主题，rocketmq查询死信时值为groupId</p>
                      */
                     std::string m_topicName;
                     bool m_topicNameHasBeenSet;
 
                     /**
-                     * 消息id
+                     * <p>消息id</p>
                      */
                     std::string m_msgId;
                     bool m_msgIdHasBeenSet;
 
                     /**
-                     * 消费组、订阅
+                     * <p>消费组、订阅</p>
                      */
                     std::string m_groupName;
                     bool m_groupNameHasBeenSet;
 
                     /**
-                     * 查询死信时该值为true
+                     * <p>查询死信时该值为true</p>
                      */
                     bool m_queryDLQMsg;
                     bool m_queryDLQMsgHasBeenSet;
 
                     /**
-                     * 查询死信时该值为true
+                     * <p>查询死信时该值为true</p>
                      */
                     std::string m_queryDeadLetterMessage;
                     bool m_queryDeadLetterMessageHasBeenSet;
+
+                    /**
+                     * <p>是否在查询延迟消息的轨迹</p><p>枚举值：</p><ul><li>true： 查询延迟消息轨迹</li><li>false： 查询非延迟消息轨迹</li></ul>
+                     */
+                    bool m_queryDelayMessage;
+                    bool m_queryDelayMessageHasBeenSet;
+
+                    /**
+                     * <p>是否为重试消息</p>
+                     */
+                    bool m_queryRetryMessage;
+                    bool m_queryRetryMessageHasBeenSet;
 
                 };
             }

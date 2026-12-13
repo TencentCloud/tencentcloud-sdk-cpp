@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
-                     * @return EnableRotation <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+                     * 获取<p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+                     * @return EnableRotation <p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
                      * 
                      */
                     bool GetEnableRotation() const;
@@ -102,7 +102,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+                     * <p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
                      */
                     bool m_enableRotation;
                     bool m_enableRotationHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
-                     * @return HsmType Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+                     * 获取<p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
+                     * @return HsmType <p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
                      * 
                      */
                     std::string GetHsmType() const;
 
                     /**
-                     * 设置Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
-                     * @param _hsmType Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+                     * 设置<p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
+                     * @param _hsmType <p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
                      * 
                      */
                     void SetHsmType(const std::string& _hsmType);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+                     * <p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
                      */
                     std::string m_hsmType;
                     bool m_hsmTypeHasBeenSet;

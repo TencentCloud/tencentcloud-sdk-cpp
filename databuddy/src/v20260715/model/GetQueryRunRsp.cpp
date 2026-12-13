@@ -24,7 +24,6 @@ GetQueryRunRsp::GetQueryRunRsp() :
     m_contentHasBeenSet(false),
     m_costTimeHasBeenSet(false),
     m_createTimeHasBeenSet(false),
-    m_dashBoardConfHasBeenSet(false),
     m_dataHasBeenSet(false),
     m_resultFilePathHasBeenSet(false),
     m_resultSchemaHasBeenSet(false),
@@ -66,16 +65,6 @@ CoreInternalOutcome GetQueryRunRsp::Deserialize(const rapidjson::Value &value)
         }
         m_createTime = string(value["CreateTime"].GetString());
         m_createTimeHasBeenSet = true;
-    }
-
-    if (value.HasMember("DashBoardConf") && !value["DashBoardConf"].IsNull())
-    {
-        if (!value["DashBoardConf"].IsString())
-        {
-            return CoreInternalOutcome(Core::Error("response `GetQueryRunRsp.DashBoardConf` IsString=false incorrectly").SetRequestId(requestId));
-        }
-        m_dashBoardConf = string(value["DashBoardConf"].GetString());
-        m_dashBoardConfHasBeenSet = true;
     }
 
     if (value.HasMember("Data") && !value["Data"].IsNull())
@@ -167,14 +156,6 @@ void GetQueryRunRsp::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "CreateTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_createTime.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_dashBoardConfHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "DashBoardConf";
-        iKey.SetString(key.c_str(), allocator);
-        value.AddMember(iKey, rapidjson::Value(m_dashBoardConf.c_str(), allocator).Move(), allocator);
     }
 
     if (m_dataHasBeenSet)
@@ -273,22 +254,6 @@ void GetQueryRunRsp::SetCreateTime(const string& _createTime)
 bool GetQueryRunRsp::CreateTimeHasBeenSet() const
 {
     return m_createTimeHasBeenSet;
-}
-
-string GetQueryRunRsp::GetDashBoardConf() const
-{
-    return m_dashBoardConf;
-}
-
-void GetQueryRunRsp::SetDashBoardConf(const string& _dashBoardConf)
-{
-    m_dashBoardConf = _dashBoardConf;
-    m_dashBoardConfHasBeenSet = true;
-}
-
-bool GetQueryRunRsp::DashBoardConfHasBeenSet() const
-{
-    return m_dashBoardConfHasBeenSet;
 }
 
 string GetQueryRunRsp::GetData() const

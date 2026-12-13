@@ -37,7 +37,8 @@ EnvBillingInfoItem::EnvBillingInfoItem() :
     m_enableOverrunHasBeenSet(false),
     m_extPackageTypeHasBeenSet(false),
     m_envChargedHasBeenSet(false),
-    m_envActivatedHasBeenSet(false)
+    m_envActivatedHasBeenSet(false),
+    m_envQpsHasBeenSet(false)
 {
 }
 
@@ -223,6 +224,23 @@ CoreInternalOutcome EnvBillingInfoItem::Deserialize(const rapidjson::Value &valu
         m_envActivatedHasBeenSet = true;
     }
 
+    if (value.HasMember("EnvQps") && !value["EnvQps"].IsNull())
+    {
+        if (!value["EnvQps"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `EnvBillingInfoItem.EnvQps` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_envQps.Deserialize(value["EnvQps"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_envQpsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -365,6 +383,15 @@ void EnvBillingInfoItem::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "EnvActivated";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_envActivated.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_envQpsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnvQps";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_envQps.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -640,5 +667,21 @@ void EnvBillingInfoItem::SetEnvActivated(const string& _envActivated)
 bool EnvBillingInfoItem::EnvActivatedHasBeenSet() const
 {
     return m_envActivatedHasBeenSet;
+}
+
+QpsConfig EnvBillingInfoItem::GetEnvQps() const
+{
+    return m_envQps;
+}
+
+void EnvBillingInfoItem::SetEnvQps(const QpsConfig& _envQps)
+{
+    m_envQps = _envQps;
+    m_envQpsHasBeenSet = true;
+}
+
+bool EnvBillingInfoItem::EnvQpsHasBeenSet() const
+{
+    return m_envQpsHasBeenSet;
 }
 

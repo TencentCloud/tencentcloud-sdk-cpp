@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tdmq/v20200217/model/Tag.h>
 
 
 namespace TencentCloud
@@ -47,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取命名空间
-                     * @return Namespace 命名空间
+                     * 获取<p>命名空间</p>
+                     * @return Namespace <p>命名空间</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置命名空间
-                     * @param _namespace 命名空间
+                     * 设置<p>命名空间</p>
+                     * @param _namespace <p>命名空间</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -68,15 +69,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取主题名称
-                     * @return TopicName 主题名称
+                     * 获取<p>主题名称</p>
+                     * @return TopicName <p>主题名称</p>
                      * 
                      */
                     std::string GetTopicName() const;
 
                     /**
-                     * 设置主题名称
-                     * @param _topicName 主题名称
+                     * 设置<p>主题名称</p>
+                     * @param _topicName <p>主题名称</p>
                      * 
                      */
                     void SetTopicName(const std::string& _topicName);
@@ -89,31 +90,15 @@ namespace TencentCloud
                     bool TopicNameHasBeenSet() const;
 
                     /**
-                     * 获取主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
-                     * @return Type 主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
+                     * 获取<p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
+                     * @return Type <p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
-                     * @param _type 主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
+                     * 设置<p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
+                     * @param _type <p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -126,15 +111,15 @@ DelayScheduled，延迟/定时消息
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取分区个数
-                     * @return Partitions 分区个数
+                     * 获取<p>分区个数</p>
+                     * @return Partitions <p>分区个数</p>
                      * 
                      */
                     int64_t GetPartitions() const;
 
                     /**
-                     * 设置分区个数
-                     * @param _partitions 分区个数
+                     * 设置<p>分区个数</p>
+                     * @param _partitions <p>分区个数</p>
                      * 
                      */
                     void SetPartitions(const int64_t& _partitions);
@@ -147,15 +132,15 @@ DelayScheduled，延迟/定时消息
                     bool PartitionsHasBeenSet() const;
 
                     /**
-                     * 获取备注信息
-                     * @return Remark 备注信息
+                     * 获取<p>备注信息</p>
+                     * @return Remark <p>备注信息</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注信息
-                     * @param _remark 备注信息
+                     * 设置<p>备注信息</p>
+                     * @param _remark <p>备注信息</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -167,41 +152,64 @@ DelayScheduled，延迟/定时消息
                      */
                     bool RemarkHasBeenSet() const;
 
+                    /**
+                     * 获取<p>绑定的标签列表</p>
+                     * @return TagList <p>绑定的标签列表</p>
+                     * 
+                     */
+                    std::vector<Tag> GetTagList() const;
+
+                    /**
+                     * 设置<p>绑定的标签列表</p>
+                     * @param _tagList <p>绑定的标签列表</p>
+                     * 
+                     */
+                    void SetTagList(const std::vector<Tag>& _tagList);
+
+                    /**
+                     * 判断参数 TagList 是否已赋值
+                     * @return TagList 是否已赋值
+                     * 
+                     */
+                    bool TagListHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 命名空间
+                     * <p>命名空间</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 主题名称
+                     * <p>主题名称</p>
                      */
                     std::string m_topicName;
                     bool m_topicNameHasBeenSet;
 
                     /**
-                     * 主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
+                     * <p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 分区个数
+                     * <p>分区个数</p>
                      */
                     int64_t m_partitions;
                     bool m_partitionsHasBeenSet;
 
                     /**
-                     * 备注信息
+                     * <p>备注信息</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
+
+                    /**
+                     * <p>绑定的标签列表</p>
+                     */
+                    std::vector<Tag> m_tagList;
+                    bool m_tagListHasBeenSet;
 
                 };
             }

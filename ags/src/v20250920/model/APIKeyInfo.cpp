@@ -25,7 +25,8 @@ APIKeyInfo::APIKeyInfo() :
     m_keyIdHasBeenSet(false),
     m_statusHasBeenSet(false),
     m_maskedKeyHasBeenSet(false),
-    m_createdAtHasBeenSet(false)
+    m_createdAtHasBeenSet(false),
+    m_lastUsedAtHasBeenSet(false)
 {
 }
 
@@ -84,6 +85,16 @@ CoreInternalOutcome APIKeyInfo::Deserialize(const rapidjson::Value &value)
         m_createdAtHasBeenSet = true;
     }
 
+    if (value.HasMember("LastUsedAt") && !value["LastUsedAt"].IsNull())
+    {
+        if (!value["LastUsedAt"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `APIKeyInfo.LastUsedAt` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_lastUsedAt = string(value["LastUsedAt"].GetString());
+        m_lastUsedAtHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -129,6 +140,14 @@ void APIKeyInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "CreatedAt";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_createdAt.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_lastUsedAtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LastUsedAt";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_lastUsedAt.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -212,5 +231,21 @@ void APIKeyInfo::SetCreatedAt(const string& _createdAt)
 bool APIKeyInfo::CreatedAtHasBeenSet() const
 {
     return m_createdAtHasBeenSet;
+}
+
+string APIKeyInfo::GetLastUsedAt() const
+{
+    return m_lastUsedAt;
+}
+
+void APIKeyInfo::SetLastUsedAt(const string& _lastUsedAt)
+{
+    m_lastUsedAt = _lastUsedAt;
+    m_lastUsedAtHasBeenSet = true;
+}
+
+bool APIKeyInfo::LastUsedAtHasBeenSet() const
+{
+    return m_lastUsedAtHasBeenSet;
 }
 

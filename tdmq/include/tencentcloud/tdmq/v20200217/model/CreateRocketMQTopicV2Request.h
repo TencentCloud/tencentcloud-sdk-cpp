@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取主题名称
-                     * @return Topic 主题名称
+                     * 获取<p>主题名称</p>
+                     * @return Topic <p>主题名称</p>
                      * 
                      */
                     std::string GetTopic() const;
 
                     /**
-                     * 设置主题名称
-                     * @param _topic 主题名称
+                     * 设置<p>主题名称</p>
+                     * @param _topic <p>主题名称</p>
                      * 
                      */
                     void SetTopic(const std::string& _topic);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool TopicHasBeenSet() const;
 
                     /**
-                     * 获取主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
-                     * @return Type 主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
+                     * 获取<p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
+                     * @return Type <p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
-                     * @param _type 主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
+                     * 设置<p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
+                     * @param _type <p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取集群ID
-                     * @return ClusterId 集群ID
+                     * 获取<p>集群ID</p>
+                     * @return ClusterId <p>集群ID</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群ID
-                     * @param _clusterId 集群ID
+                     * 设置<p>集群ID</p>
+                     * @param _clusterId <p>集群ID</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
-                     * @return Namespace 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * 获取<p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+                     * @return Namespace <p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
-                     * @param _namespace 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * 设置<p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+                     * @param _namespace <p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return Remark 备注
+                     * 获取<p>备注</p>
+                     * @return Remark <p>备注</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注
-                     * @param _remark 备注
+                     * 设置<p>备注</p>
+                     * @param _remark <p>备注</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取分区数，全局顺序无效
-                     * @return PartitionNum 分区数，全局顺序无效
+                     * 获取<p>分区数，全局顺序无效</p>
+                     * @return PartitionNum <p>分区数，全局顺序无效</p>
                      * 
                      */
                     int64_t GetPartitionNum() const;
 
                     /**
-                     * 设置分区数，全局顺序无效
-                     * @param _partitionNum 分区数，全局顺序无效
+                     * 设置<p>分区数，全局顺序无效</p>
+                     * @param _partitionNum <p>分区数，全局顺序无效</p>
                      * 
                      */
                     void SetPartitionNum(const int64_t& _partitionNum);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool PartitionNumHasBeenSet() const;
 
                     /**
-                     * 获取标签列表
-                     * @return TagList 标签列表
+                     * 获取<p>标签列表</p>
+                     * @return TagList <p>标签列表</p>
                      * 
                      */
                     std::vector<Tag> GetTagList() const;
 
                     /**
-                     * 设置标签列表
-                     * @param _tagList 标签列表
+                     * 设置<p>标签列表</p>
+                     * @param _tagList <p>标签列表</p>
                      * 
                      */
                     void SetTagList(const std::vector<Tag>& _tagList);
@@ -193,43 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 主题名称
+                     * <p>主题名称</p>
                      */
                     std::string m_topic;
                     bool m_topicHasBeenSet;
 
                     /**
-                     * 主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
+                     * <p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 集群ID
+                     * <p>集群ID</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * <p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 分区数，全局顺序无效
+                     * <p>分区数，全局顺序无效</p>
                      */
                     int64_t m_partitionNum;
                     bool m_partitionNumHasBeenSet;
 
                     /**
-                     * 标签列表
+                     * <p>标签列表</p>
                      */
                     std::vector<Tag> m_tagList;
                     bool m_tagListHasBeenSet;

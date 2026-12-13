@@ -47,7 +47,8 @@ EnvInfo::EnvInfo() :
     m_architectureTypeHasBeenSet(false),
     m_recycleHasBeenSet(false),
     m_metaHasBeenSet(false),
-    m_postgreSQLHasBeenSet(false)
+    m_postgreSQLHasBeenSet(false),
+    m_platformIdHasBeenSet(false)
 {
 }
 
@@ -416,6 +417,16 @@ CoreInternalOutcome EnvInfo::Deserialize(const rapidjson::Value &value)
         m_postgreSQLHasBeenSet = true;
     }
 
+    if (value.HasMember("PlatformId") && !value["PlatformId"].IsNull())
+    {
+        if (!value["PlatformId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `EnvInfo.PlatformId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_platformId = string(value["PlatformId"].GetString());
+        m_platformIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -700,6 +711,14 @@ void EnvInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allocat
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_platformIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PlatformId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_platformId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1135,5 +1154,21 @@ void EnvInfo::SetPostgreSQL(const vector<PostgreSQLInfo>& _postgreSQL)
 bool EnvInfo::PostgreSQLHasBeenSet() const
 {
     return m_postgreSQLHasBeenSet;
+}
+
+string EnvInfo::GetPlatformId() const
+{
+    return m_platformId;
+}
+
+void EnvInfo::SetPlatformId(const string& _platformId)
+{
+    m_platformId = _platformId;
+    m_platformIdHasBeenSet = true;
+}
+
+bool EnvInfo::PlatformIdHasBeenSet() const
+{
+    return m_platformIdHasBeenSet;
 }
 

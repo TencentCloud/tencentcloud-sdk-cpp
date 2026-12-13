@@ -28,7 +28,8 @@ RouterTencentMQTTSource::RouterTencentMQTTSource() :
     m_passwordHasBeenSet(false),
     m_sourceConsumeConcurrentThreadCountHasBeenSet(false),
     m_filterFromTimestampMsHasBeenSet(false),
-    m_endpointHasBeenSet(false)
+    m_endpointHasBeenSet(false),
+    m_payloadSqlHasBeenSet(false)
 {
 }
 
@@ -117,6 +118,16 @@ CoreInternalOutcome RouterTencentMQTTSource::Deserialize(const rapidjson::Value 
         m_endpointHasBeenSet = true;
     }
 
+    if (value.HasMember("PayloadSql") && !value["PayloadSql"].IsNull())
+    {
+        if (!value["PayloadSql"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RouterTencentMQTTSource.PayloadSql` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_payloadSql = string(value["PayloadSql"].GetString());
+        m_payloadSqlHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -186,6 +197,14 @@ void RouterTencentMQTTSource::ToJsonObject(rapidjson::Value &value, rapidjson::D
         string key = "Endpoint";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_endpoint.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_payloadSqlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PayloadSql";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_payloadSql.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -317,5 +336,21 @@ void RouterTencentMQTTSource::SetEndpoint(const string& _endpoint)
 bool RouterTencentMQTTSource::EndpointHasBeenSet() const
 {
     return m_endpointHasBeenSet;
+}
+
+string RouterTencentMQTTSource::GetPayloadSql() const
+{
+    return m_payloadSql;
+}
+
+void RouterTencentMQTTSource::SetPayloadSql(const string& _payloadSql)
+{
+    m_payloadSql = _payloadSql;
+    m_payloadSqlHasBeenSet = true;
+}
+
+bool RouterTencentMQTTSource::PayloadSqlHasBeenSet() const
+{
+    return m_payloadSqlHasBeenSet;
 }
 

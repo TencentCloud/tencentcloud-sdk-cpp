@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取时间
-                     * @return DateKey 时间
+                     * 获取<p>时间</p>
+                     * @return DateKey <p>时间</p>
                      * 
                      */
                     std::string GetDateKey() const;
 
                     /**
-                     * 设置时间
-                     * @param _dateKey 时间
+                     * 设置<p>时间</p>
+                     * @param _dateKey <p>时间</p>
                      * 
                      */
                     void SetDateKey(const std::string& _dateKey);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DateKeyHasBeenSet() const;
 
                     /**
-                     * 获取Market加载时间
-                     * @return MarketLoadTime Market加载时间
+                     * 获取<p>Market加载时间</p><p>单位：毫秒</p>
+                     * @return MarketLoadTime <p>Market加载时间</p><p>单位：毫秒</p>
                      * 
                      */
                     double GetMarketLoadTime() const;
 
                     /**
-                     * 设置Market加载时间
-                     * @param _marketLoadTime Market加载时间
+                     * 设置<p>Market加载时间</p><p>单位：毫秒</p>
+                     * @param _marketLoadTime <p>Market加载时间</p><p>单位：毫秒</p>
                      * 
                      */
                     void SetMarketLoadTime(const double& _marketLoadTime);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool MarketLoadTimeHasBeenSet() const;
 
                     /**
-                     * 获取AppId加载时间
-                     * @return AppIdLoadTime AppId加载时间
+                     * 获取<p>AppId加载时间</p><p>单位：毫秒</p>
+                     * @return AppIdLoadTime <p>AppId加载时间</p><p>单位：毫秒</p>
                      * 
                      */
                     double GetAppIdLoadTime() const;
 
                     /**
-                     * 设置AppId加载时间
-                     * @param _appIdLoadTime AppId加载时间
+                     * 设置<p>AppId加载时间</p><p>单位：毫秒</p>
+                     * @param _appIdLoadTime <p>AppId加载时间</p><p>单位：毫秒</p>
                      * 
                      */
                     void SetAppIdLoadTime(const double& _appIdLoadTime);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 时间
+                     * <p>时间</p>
                      */
                     std::string m_dateKey;
                     bool m_dateKeyHasBeenSet;
 
                     /**
-                     * Market加载时间
+                     * <p>Market加载时间</p><p>单位：毫秒</p>
                      */
                     double m_marketLoadTime;
                     bool m_marketLoadTimeHasBeenSet;
 
                     /**
-                     * AppId加载时间
+                     * <p>AppId加载时间</p><p>单位：毫秒</p>
                      */
                     double m_appIdLoadTime;
                     bool m_appIdLoadTimeHasBeenSet;

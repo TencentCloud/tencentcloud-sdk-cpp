@@ -28,7 +28,9 @@ ExportRocketMQMessageDetailRequest::ExportRocketMQMessageDetailRequest() :
     m_topicNameHasBeenSet(false),
     m_msgIdHasBeenSet(false),
     m_includeMsgBodyHasBeenSet(false),
-    m_deadLetterMsgHasBeenSet(false)
+    m_deadLetterMsgHasBeenSet(false),
+    m_queryRetryMessageHasBeenSet(false),
+    m_groupIdHasBeenSet(false)
 {
 }
 
@@ -85,6 +87,22 @@ string ExportRocketMQMessageDetailRequest::ToJsonString() const
         string key = "DeadLetterMsg";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_deadLetterMsg, allocator);
+    }
+
+    if (m_queryRetryMessageHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QueryRetryMessage";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_queryRetryMessage, allocator);
+    }
+
+    if (m_groupIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GroupId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_groupId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -189,6 +207,38 @@ void ExportRocketMQMessageDetailRequest::SetDeadLetterMsg(const bool& _deadLette
 bool ExportRocketMQMessageDetailRequest::DeadLetterMsgHasBeenSet() const
 {
     return m_deadLetterMsgHasBeenSet;
+}
+
+bool ExportRocketMQMessageDetailRequest::GetQueryRetryMessage() const
+{
+    return m_queryRetryMessage;
+}
+
+void ExportRocketMQMessageDetailRequest::SetQueryRetryMessage(const bool& _queryRetryMessage)
+{
+    m_queryRetryMessage = _queryRetryMessage;
+    m_queryRetryMessageHasBeenSet = true;
+}
+
+bool ExportRocketMQMessageDetailRequest::QueryRetryMessageHasBeenSet() const
+{
+    return m_queryRetryMessageHasBeenSet;
+}
+
+string ExportRocketMQMessageDetailRequest::GetGroupId() const
+{
+    return m_groupId;
+}
+
+void ExportRocketMQMessageDetailRequest::SetGroupId(const string& _groupId)
+{
+    m_groupId = _groupId;
+    m_groupIdHasBeenSet = true;
+}
+
+bool ExportRocketMQMessageDetailRequest::GroupIdHasBeenSet() const
+{
+    return m_groupIdHasBeenSet;
 }
 
 

@@ -313,7 +313,7 @@ namespace TencentCloud
                 GetSecretValueOutcomeCallable GetSecretValueCallable(const Model::GetSecretValueRequest& request);
 
                 /**
-                 *该接口用户获取用户SecretsManager服务开通状态。
+                 *该接口用于获取用户SecretsManager服务开通状态。
                  * @param req GetServiceStatusRequest
                  * @return GetServiceStatusOutcome
                  */

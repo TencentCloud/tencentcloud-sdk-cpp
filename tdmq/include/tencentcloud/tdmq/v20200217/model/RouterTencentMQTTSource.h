@@ -246,6 +246,31 @@ namespace TencentCloud
                      */
                     bool EndpointHasBeenSet() const;
 
+                    /**
+                     * 获取<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PayloadSql <p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetPayloadSql() const;
+
+                    /**
+                     * 设置<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _payloadSql <p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetPayloadSql(const std::string& _payloadSql);
+
+                    /**
+                     * 判断参数 PayloadSql 是否已赋值
+                     * @return PayloadSql 是否已赋值
+                     * 
+                     */
+                    bool PayloadSqlHasBeenSet() const;
+
                 private:
 
                     /**
@@ -303,6 +328,13 @@ namespace TencentCloud
                      */
                     std::string m_endpoint;
                     bool m_endpointHasBeenSet;
+
+                    /**
+                     * <p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_payloadSql;
+                    bool m_payloadSqlHasBeenSet;
 
                 };
             }

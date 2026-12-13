@@ -43,6 +43,8 @@
 #include <tencentcloud/tdmq/v20200217/model/CreateProClusterResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQBindingRequest.h>
 #include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQBindingResponse.h>
+#include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQPrometheusEndpointRequest.h>
+#include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQPrometheusEndpointResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQUserRequest.h>
 #include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQUserResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/CreateRabbitMQVipInstanceRequest.h>
@@ -95,6 +97,8 @@
 #include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQBindingResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQPermissionRequest.h>
 #include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQPermissionResponse.h>
+#include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQPrometheusEndpointRequest.h>
+#include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQPrometheusEndpointResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQUserRequest.h>
 #include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQUserResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/DeleteRabbitMQVipInstanceRequest.h>
@@ -175,6 +179,8 @@
 #include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQNodeListResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPermissionRequest.h>
 #include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPermissionResponse.h>
+#include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPrometheusEndpointRequest.h>
+#include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPrometheusEndpointResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQQueueDetailRequest.h>
 #include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQQueueDetailResponse.h>
 #include <tencentcloud/tdmq/v20200217/model/DescribeRabbitMQQueuesRequest.h>
@@ -371,6 +377,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateRabbitMQBindingResponse> CreateRabbitMQBindingOutcome;
                 typedef std::future<CreateRabbitMQBindingOutcome> CreateRabbitMQBindingOutcomeCallable;
                 typedef std::function<void(const TdmqClient*, const Model::CreateRabbitMQBindingRequest&, CreateRabbitMQBindingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateRabbitMQBindingAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateRabbitMQPrometheusEndpointResponse> CreateRabbitMQPrometheusEndpointOutcome;
+                typedef std::future<CreateRabbitMQPrometheusEndpointOutcome> CreateRabbitMQPrometheusEndpointOutcomeCallable;
+                typedef std::function<void(const TdmqClient*, const Model::CreateRabbitMQPrometheusEndpointRequest&, CreateRabbitMQPrometheusEndpointOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateRabbitMQPrometheusEndpointAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateRabbitMQUserResponse> CreateRabbitMQUserOutcome;
                 typedef std::future<CreateRabbitMQUserOutcome> CreateRabbitMQUserOutcomeCallable;
                 typedef std::function<void(const TdmqClient*, const Model::CreateRabbitMQUserRequest&, CreateRabbitMQUserOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateRabbitMQUserAsyncHandler;
@@ -449,6 +458,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteRabbitMQPermissionResponse> DeleteRabbitMQPermissionOutcome;
                 typedef std::future<DeleteRabbitMQPermissionOutcome> DeleteRabbitMQPermissionOutcomeCallable;
                 typedef std::function<void(const TdmqClient*, const Model::DeleteRabbitMQPermissionRequest&, DeleteRabbitMQPermissionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteRabbitMQPermissionAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteRabbitMQPrometheusEndpointResponse> DeleteRabbitMQPrometheusEndpointOutcome;
+                typedef std::future<DeleteRabbitMQPrometheusEndpointOutcome> DeleteRabbitMQPrometheusEndpointOutcomeCallable;
+                typedef std::function<void(const TdmqClient*, const Model::DeleteRabbitMQPrometheusEndpointRequest&, DeleteRabbitMQPrometheusEndpointOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteRabbitMQPrometheusEndpointAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteRabbitMQUserResponse> DeleteRabbitMQUserOutcome;
                 typedef std::future<DeleteRabbitMQUserOutcome> DeleteRabbitMQUserOutcomeCallable;
                 typedef std::function<void(const TdmqClient*, const Model::DeleteRabbitMQUserRequest&, DeleteRabbitMQUserOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteRabbitMQUserAsyncHandler;
@@ -569,6 +581,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeRabbitMQPermissionResponse> DescribeRabbitMQPermissionOutcome;
                 typedef std::future<DescribeRabbitMQPermissionOutcome> DescribeRabbitMQPermissionOutcomeCallable;
                 typedef std::function<void(const TdmqClient*, const Model::DescribeRabbitMQPermissionRequest&, DescribeRabbitMQPermissionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRabbitMQPermissionAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeRabbitMQPrometheusEndpointResponse> DescribeRabbitMQPrometheusEndpointOutcome;
+                typedef std::future<DescribeRabbitMQPrometheusEndpointOutcome> DescribeRabbitMQPrometheusEndpointOutcomeCallable;
+                typedef std::function<void(const TdmqClient*, const Model::DescribeRabbitMQPrometheusEndpointRequest&, DescribeRabbitMQPrometheusEndpointOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRabbitMQPrometheusEndpointAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeRabbitMQQueueDetailResponse> DescribeRabbitMQQueueDetailOutcome;
                 typedef std::future<DescribeRabbitMQQueueDetailOutcome> DescribeRabbitMQQueueDetailOutcomeCallable;
                 typedef std::function<void(const TdmqClient*, const Model::DescribeRabbitMQQueueDetailRequest&, DescribeRabbitMQQueueDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRabbitMQQueueDetailAsyncHandler;
@@ -891,6 +906,15 @@ namespace TencentCloud
                 CreateRabbitMQBindingOutcomeCallable CreateRabbitMQBindingCallable(const Model::CreateRabbitMQBindingRequest& request);
 
                 /**
+                 *创建 RabbitMQ Prometheus 接入点，用于为实例开启 VPC 内的 Prometheus 监控数据采集端点。仅支持 VPC 网络类型。
+                 * @param req CreateRabbitMQPrometheusEndpointRequest
+                 * @return CreateRabbitMQPrometheusEndpointOutcome
+                 */
+                CreateRabbitMQPrometheusEndpointOutcome CreateRabbitMQPrometheusEndpoint(const Model::CreateRabbitMQPrometheusEndpointRequest &request);
+                void CreateRabbitMQPrometheusEndpointAsync(const Model::CreateRabbitMQPrometheusEndpointRequest& request, const CreateRabbitMQPrometheusEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateRabbitMQPrometheusEndpointOutcomeCallable CreateRabbitMQPrometheusEndpointCallable(const Model::CreateRabbitMQPrometheusEndpointRequest& request);
+
+                /**
                  *创建RabbitMQ的用户
                  * @param req CreateRabbitMQUserRequest
                  * @return CreateRabbitMQUserOutcome
@@ -1132,6 +1156,15 @@ namespace TencentCloud
                 DeleteRabbitMQPermissionOutcome DeleteRabbitMQPermission(const Model::DeleteRabbitMQPermissionRequest &request);
                 void DeleteRabbitMQPermissionAsync(const Model::DeleteRabbitMQPermissionRequest& request, const DeleteRabbitMQPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteRabbitMQPermissionOutcomeCallable DeleteRabbitMQPermissionCallable(const Model::DeleteRabbitMQPermissionRequest& request);
+
+                /**
+                 *删除 RabbitMQ Prometheus 接入点。
+                 * @param req DeleteRabbitMQPrometheusEndpointRequest
+                 * @return DeleteRabbitMQPrometheusEndpointOutcome
+                 */
+                DeleteRabbitMQPrometheusEndpointOutcome DeleteRabbitMQPrometheusEndpoint(const Model::DeleteRabbitMQPrometheusEndpointRequest &request);
+                void DeleteRabbitMQPrometheusEndpointAsync(const Model::DeleteRabbitMQPrometheusEndpointRequest& request, const DeleteRabbitMQPrometheusEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteRabbitMQPrometheusEndpointOutcomeCallable DeleteRabbitMQPrometheusEndpointCallable(const Model::DeleteRabbitMQPrometheusEndpointRequest& request);
 
                 /**
                  *删除RabbitMQ的用户
@@ -1501,6 +1534,15 @@ namespace TencentCloud
                 DescribeRabbitMQPermissionOutcome DescribeRabbitMQPermission(const Model::DescribeRabbitMQPermissionRequest &request);
                 void DescribeRabbitMQPermissionAsync(const Model::DescribeRabbitMQPermissionRequest& request, const DescribeRabbitMQPermissionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeRabbitMQPermissionOutcomeCallable DescribeRabbitMQPermissionCallable(const Model::DescribeRabbitMQPermissionRequest& request);
+
+                /**
+                 *查询 RabbitMQ Prometheus 接入点状态与详情。
+                 * @param req DescribeRabbitMQPrometheusEndpointRequest
+                 * @return DescribeRabbitMQPrometheusEndpointOutcome
+                 */
+                DescribeRabbitMQPrometheusEndpointOutcome DescribeRabbitMQPrometheusEndpoint(const Model::DescribeRabbitMQPrometheusEndpointRequest &request);
+                void DescribeRabbitMQPrometheusEndpointAsync(const Model::DescribeRabbitMQPrometheusEndpointRequest& request, const DescribeRabbitMQPrometheusEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeRabbitMQPrometheusEndpointOutcomeCallable DescribeRabbitMQPrometheusEndpointCallable(const Model::DescribeRabbitMQPrometheusEndpointRequest& request);
 
                 /**
                  *查询RabbitMQ队列详情

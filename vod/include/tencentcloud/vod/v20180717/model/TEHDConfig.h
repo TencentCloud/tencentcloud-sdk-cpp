@@ -68,19 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
-                     * @return MaxVideoBitrate 视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
+                     * 获取<p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
+                     * @return MaxVideoBitrate <p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
                      * 
                      */
                     uint64_t GetMaxVideoBitrate() const;
 
                     /**
-                     * 设置视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
-                     * @param _maxVideoBitrate 视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
+                     * 设置<p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
+                     * @param _maxVideoBitrate <p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
                      * 
                      */
                     void SetMaxVideoBitrate(const uint64_t& _maxVideoBitrate);
@@ -101,8 +97,7 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
+                     * <p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
                      */
                     uint64_t m_maxVideoBitrate;
                     bool m_maxVideoBitrateHasBeenSet;

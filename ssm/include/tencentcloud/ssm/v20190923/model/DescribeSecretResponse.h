@@ -116,8 +116,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
-                     * @return DeleteTime <p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
+                     * 获取<p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
+                     * @return DeleteTime <p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
                      * 
                      */
                     uint64_t GetDeleteTime() const;
@@ -414,7 +414,7 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
+                     * <p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
                      */
                     uint64_t m_deleteTime;
                     bool m_deleteTimeHasBeenSet;

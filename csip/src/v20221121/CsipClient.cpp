@@ -35440,6 +35440,56 @@ CsipClient::ModifyImageVulWhitelistOutcomeCallable CsipClient::ModifyImageVulWhi
     return prom->get_future();
 }
 
+CsipClient::ModifyLogAnalysisAccessConfigOutcome CsipClient::ModifyLogAnalysisAccessConfig(const ModifyLogAnalysisAccessConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyLogAnalysisAccessConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyLogAnalysisAccessConfigResponse rsp = ModifyLogAnalysisAccessConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyLogAnalysisAccessConfigOutcome(rsp);
+        else
+            return ModifyLogAnalysisAccessConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyLogAnalysisAccessConfigOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyLogAnalysisAccessConfigAsync(const ModifyLogAnalysisAccessConfigRequest& request, const ModifyLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyLogAnalysisAccessConfigRequest&;
+    using Resp = ModifyLogAnalysisAccessConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyLogAnalysisAccessConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyLogAnalysisAccessConfigOutcomeCallable CsipClient::ModifyLogAnalysisAccessConfigCallable(const ModifyLogAnalysisAccessConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyLogAnalysisAccessConfigOutcome>>();
+    ModifyLogAnalysisAccessConfigAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyLogAnalysisAccessConfigRequest&,
+        ModifyLogAnalysisAccessConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::ModifyLogAnalysisCLSDeliveryDetailOutcome CsipClient::ModifyLogAnalysisCLSDeliveryDetail(const ModifyLogAnalysisCLSDeliveryDetailRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyLogAnalysisCLSDeliveryDetail");

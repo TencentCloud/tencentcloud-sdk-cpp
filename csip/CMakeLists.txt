@@ -776,6 +776,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/DescribeDspmIdentifyInfoResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeCosOverviewRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeDspmPayInfoResponse.h
+  include/tencentcloud/csip/v20221121/model/LogAccessSourceEntry.h
   include/tencentcloud/csip/v20221121/model/ModifyDspmIpInfoRequest.h
   include/tencentcloud/csip/v20221121/model/DescribeLicenseStatusRequest.h
   include/tencentcloud/csip/v20221121/model/VulFixTaskItem.h
@@ -2062,6 +2063,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/CreateCFGRisksExportJobRequest.h
   include/tencentcloud/csip/v20221121/model/ClbListenerItem.h
   include/tencentcloud/csip/v20221121/model/DescribeSandboxLLMAuditSystemRuleListRequest.h
+  include/tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigRequest.h
   include/tencentcloud/csip/v20221121/model/VulFixTaskDetailItem.h
   include/tencentcloud/csip/v20221121/model/ModifyVulWhitelistConfigResponse.h
   include/tencentcloud/csip/v20221121/model/WebhookAssetScope.h
@@ -2069,6 +2071,7 @@ set(csip_public_header_model
   include/tencentcloud/csip/v20221121/model/LogCLSFilter.h
   include/tencentcloud/csip/v20221121/model/DescribeImageVulSummaryListRequest.h
   include/tencentcloud/csip/v20221121/model/DeleteDspmIdentifyRuleRequest.h
+  include/tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeCloudAssetsResponse.h
   include/tencentcloud/csip/v20221121/model/DescribeImageAssociatedAssetCountRequest.h
   include/tencentcloud/csip/v20221121/model/StopRiskCenterTaskRequest.h
@@ -2963,6 +2966,7 @@ set(csip_src
   src/v20221121/model/DescribeDspmIdentifyInfoResponse.cpp
   src/v20221121/model/DescribeCosOverviewRequest.cpp
   src/v20221121/model/DescribeDspmPayInfoResponse.cpp
+  src/v20221121/model/LogAccessSourceEntry.cpp
   src/v20221121/model/ModifyDspmIpInfoRequest.cpp
   src/v20221121/model/DescribeLicenseStatusRequest.cpp
   src/v20221121/model/VulFixTaskItem.cpp
@@ -4249,6 +4253,7 @@ set(csip_src
   src/v20221121/model/CreateCFGRisksExportJobRequest.cpp
   src/v20221121/model/ClbListenerItem.cpp
   src/v20221121/model/DescribeSandboxLLMAuditSystemRuleListRequest.cpp
+  src/v20221121/model/ModifyLogAnalysisAccessConfigRequest.cpp
   src/v20221121/model/VulFixTaskDetailItem.cpp
   src/v20221121/model/ModifyVulWhitelistConfigResponse.cpp
   src/v20221121/model/WebhookAssetScope.cpp
@@ -4256,6 +4261,7 @@ set(csip_src
   src/v20221121/model/LogCLSFilter.cpp
   src/v20221121/model/DescribeImageVulSummaryListRequest.cpp
   src/v20221121/model/DeleteDspmIdentifyRuleRequest.cpp
+  src/v20221121/model/ModifyLogAnalysisAccessConfigResponse.cpp
   src/v20221121/model/DescribeCloudAssetsResponse.cpp
   src/v20221121/model/DescribeImageAssociatedAssetCountRequest.cpp
   src/v20221121/model/StopRiskCenterTaskRequest.cpp

@@ -35,6 +35,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQEnvironmentRolesRequest.h
   include/tencentcloud/tdmq/v20200217/model/DeleteRocketMQGroupRequest.h
   include/tencentcloud/tdmq/v20200217/model/RocketMQGroup.h
+  include/tencentcloud/tdmq/v20200217/model/RouterNetworkConnectConfig.h
   include/tencentcloud/tdmq/v20200217/model/ModifyRabbitMQUserRequest.h
   include/tencentcloud/tdmq/v20200217/model/CreateSubscriptionRequest.h
   include/tencentcloud/tdmq/v20200217/model/RabbitMQVipInstance.h
@@ -102,7 +103,9 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/RocketMQGroupConfig.h
   include/tencentcloud/tdmq/v20200217/model/VpcEndpointInfo.h
   include/tencentcloud/tdmq/v20200217/model/ClearCmqQueueResponse.h
+  include/tencentcloud/tdmq/v20200217/model/UnbindCmqDeadLetterRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeTopicMsgsRequest.h
+  include/tencentcloud/tdmq/v20200217/model/CreateRabbitMQPrometheusEndpointRequest.h
   include/tencentcloud/tdmq/v20200217/model/DeleteCmqQueueRequest.h
   include/tencentcloud/tdmq/v20200217/model/DeleteRabbitMQUserResponse.h
   include/tencentcloud/tdmq/v20200217/model/CreateRocketMQMigrationTaskRequest.h
@@ -130,7 +133,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/DescribeBindClustersResponse.h
   include/tencentcloud/tdmq/v20200217/model/ExportRocketMQMessageDetailResponse.h
   include/tencentcloud/tdmq/v20200217/model/ModifyRabbitMQVirtualHostRequest.h
-  include/tencentcloud/tdmq/v20200217/model/ReceiveMessageRequest.h
+  include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQNamespacesResponse.h
   include/tencentcloud/tdmq/v20200217/model/RocketMQConsumerConnection.h
   include/tencentcloud/tdmq/v20200217/model/CreateRabbitMQVipInstanceRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPermissionResponse.h
@@ -150,6 +153,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQConsumerConnectionsResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeCmqSubscriptionDetailRequest.h
   include/tencentcloud/tdmq/v20200217/model/RouterTencentMQTTTarget.h
+  include/tencentcloud/tdmq/v20200217/model/DuplicateMsgItem.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQClusterResponse.h
   include/tencentcloud/tdmq/v20200217/model/ModifyRocketMQRoleRequest.h
   include/tencentcloud/tdmq/v20200217/model/ServerLog.h
@@ -225,6 +229,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/CreateCmqQueueResponse.h
   include/tencentcloud/tdmq/v20200217/model/DeleteRabbitMQVipInstanceRequest.h
   include/tencentcloud/tdmq/v20200217/model/Filter.h
+  include/tencentcloud/tdmq/v20200217/model/RocketMQVpcInfo.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQPublicAccessMonitorDataRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRolesResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPermissionRequest.h
@@ -236,7 +241,9 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/DescribeTopicMsgsResponse.h
   include/tencentcloud/tdmq/v20200217/model/ModifyCmqSubscriptionAttributeResponse.h
   include/tencentcloud/tdmq/v20200217/model/SendCmqMsgRequest.h
+  include/tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPrometheusEndpointResponse.h
   include/tencentcloud/tdmq/v20200217/model/RabbitMQUserQuota.h
+  include/tencentcloud/tdmq/v20200217/model/DeleteRabbitMQPrometheusEndpointRequest.h
   include/tencentcloud/tdmq/v20200217/model/CreateRabbitMQVirtualHostResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeNamespaceBundlesOptResponse.h
   include/tencentcloud/tdmq/v20200217/model/GetTopicListRequest.h
@@ -265,7 +272,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/Subscription.h
   include/tencentcloud/tdmq/v20200217/model/DimensionOpt.h
   include/tencentcloud/tdmq/v20200217/model/RocketMQMessageTrack.h
-  include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQNamespacesResponse.h
+  include/tencentcloud/tdmq/v20200217/model/ReceiveMessageRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeTopicsRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQMigratingTopicListResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeEnvironmentRolesResponse.h
@@ -306,6 +313,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/CreateRocketMQMigrationTaskResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQSubscriptionsRequest.h
   include/tencentcloud/tdmq/v20200217/model/ResetMsgSubOffsetByTimestampRequest.h
+  include/tencentcloud/tdmq/v20200217/model/DeleteRabbitMQPrometheusEndpointResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeBindVpcsResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeAMQPClustersResponse.h
   include/tencentcloud/tdmq/v20200217/model/ModifyRabbitMQPermissionRequest.h
@@ -332,7 +340,6 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/RabbitMQClusterSpecInfo.h
   include/tencentcloud/tdmq/v20200217/model/DeleteCmqSubscribeResponse.h
   include/tencentcloud/tdmq/v20200217/model/DeleteRocketMQEnvironmentRolesRequest.h
-  include/tencentcloud/tdmq/v20200217/model/VpcConfig.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRabbitMQVipInstancesRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeClusterDetailResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRabbitMQVirtualHostRequest.h
@@ -352,6 +359,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/RabbitMQPrivateNode.h
   include/tencentcloud/tdmq/v20200217/model/RocketMQRoleConfig.h
   include/tencentcloud/tdmq/v20200217/model/RetryRocketMQDlqMessageRequest.h
+  include/tencentcloud/tdmq/v20200217/model/CreateRabbitMQPrometheusEndpointResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQTopicsByGroupRequest.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQConsumeStatsResponse.h
   include/tencentcloud/tdmq/v20200217/model/RouterTencentRocketMQTarget.h
@@ -422,7 +430,7 @@ set(tdmq_public_header_model
   include/tencentcloud/tdmq/v20200217/model/CreateRocketMQTopicV2Response.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRocketMQGeneralSKUsResponse.h
   include/tencentcloud/tdmq/v20200217/model/DescribePulsarProInstanceDetailResponse.h
-  include/tencentcloud/tdmq/v20200217/model/UnbindCmqDeadLetterRequest.h
+  include/tencentcloud/tdmq/v20200217/model/DescribeRabbitMQPrometheusEndpointRequest.h
   include/tencentcloud/tdmq/v20200217/model/RocketMQRouterRuleInfo.h
   include/tencentcloud/tdmq/v20200217/model/DescribeRolesRequest.h
   include/tencentcloud/tdmq/v20200217/model/DeleteSubscriptionsRequest.h
@@ -451,6 +459,7 @@ set(tdmq_src
   src/v20200217/model/DescribeRocketMQEnvironmentRolesRequest.cpp
   src/v20200217/model/DeleteRocketMQGroupRequest.cpp
   src/v20200217/model/RocketMQGroup.cpp
+  src/v20200217/model/RouterNetworkConnectConfig.cpp
   src/v20200217/model/ModifyRabbitMQUserRequest.cpp
   src/v20200217/model/CreateSubscriptionRequest.cpp
   src/v20200217/model/RabbitMQVipInstance.cpp
@@ -518,7 +527,9 @@ set(tdmq_src
   src/v20200217/model/RocketMQGroupConfig.cpp
   src/v20200217/model/VpcEndpointInfo.cpp
   src/v20200217/model/ClearCmqQueueResponse.cpp
+  src/v20200217/model/UnbindCmqDeadLetterRequest.cpp
   src/v20200217/model/DescribeTopicMsgsRequest.cpp
+  src/v20200217/model/CreateRabbitMQPrometheusEndpointRequest.cpp
   src/v20200217/model/DeleteCmqQueueRequest.cpp
   src/v20200217/model/DeleteRabbitMQUserResponse.cpp
   src/v20200217/model/CreateRocketMQMigrationTaskRequest.cpp
@@ -546,7 +557,7 @@ set(tdmq_src
   src/v20200217/model/DescribeBindClustersResponse.cpp
   src/v20200217/model/ExportRocketMQMessageDetailResponse.cpp
   src/v20200217/model/ModifyRabbitMQVirtualHostRequest.cpp
-  src/v20200217/model/ReceiveMessageRequest.cpp
+  src/v20200217/model/DescribeRocketMQNamespacesResponse.cpp
   src/v20200217/model/RocketMQConsumerConnection.cpp
   src/v20200217/model/CreateRabbitMQVipInstanceRequest.cpp
   src/v20200217/model/DescribeRabbitMQPermissionResponse.cpp
@@ -566,6 +577,7 @@ set(tdmq_src
   src/v20200217/model/DescribeRocketMQConsumerConnectionsResponse.cpp
   src/v20200217/model/DescribeCmqSubscriptionDetailRequest.cpp
   src/v20200217/model/RouterTencentMQTTTarget.cpp
+  src/v20200217/model/DuplicateMsgItem.cpp
   src/v20200217/model/DescribeRocketMQClusterResponse.cpp
   src/v20200217/model/ModifyRocketMQRoleRequest.cpp
   src/v20200217/model/ServerLog.cpp
@@ -641,6 +653,7 @@ set(tdmq_src
   src/v20200217/model/CreateCmqQueueResponse.cpp
   src/v20200217/model/DeleteRabbitMQVipInstanceRequest.cpp
   src/v20200217/model/Filter.cpp
+  src/v20200217/model/RocketMQVpcInfo.cpp
   src/v20200217/model/DescribeRocketMQPublicAccessMonitorDataRequest.cpp
   src/v20200217/model/DescribeRolesResponse.cpp
   src/v20200217/model/DescribeRabbitMQPermissionRequest.cpp
@@ -652,7 +665,9 @@ set(tdmq_src
   src/v20200217/model/DescribeTopicMsgsResponse.cpp
   src/v20200217/model/ModifyCmqSubscriptionAttributeResponse.cpp
   src/v20200217/model/SendCmqMsgRequest.cpp
+  src/v20200217/model/DescribeRabbitMQPrometheusEndpointResponse.cpp
   src/v20200217/model/RabbitMQUserQuota.cpp
+  src/v20200217/model/DeleteRabbitMQPrometheusEndpointRequest.cpp
   src/v20200217/model/CreateRabbitMQVirtualHostResponse.cpp
   src/v20200217/model/DescribeNamespaceBundlesOptResponse.cpp
   src/v20200217/model/GetTopicListRequest.cpp
@@ -681,7 +696,7 @@ set(tdmq_src
   src/v20200217/model/Subscription.cpp
   src/v20200217/model/DimensionOpt.cpp
   src/v20200217/model/RocketMQMessageTrack.cpp
-  src/v20200217/model/DescribeRocketMQNamespacesResponse.cpp
+  src/v20200217/model/ReceiveMessageRequest.cpp
   src/v20200217/model/DescribeTopicsRequest.cpp
   src/v20200217/model/DescribeRocketMQMigratingTopicListResponse.cpp
   src/v20200217/model/DescribeEnvironmentRolesResponse.cpp
@@ -722,6 +737,7 @@ set(tdmq_src
   src/v20200217/model/CreateRocketMQMigrationTaskResponse.cpp
   src/v20200217/model/DescribeRocketMQSubscriptionsRequest.cpp
   src/v20200217/model/ResetMsgSubOffsetByTimestampRequest.cpp
+  src/v20200217/model/DeleteRabbitMQPrometheusEndpointResponse.cpp
   src/v20200217/model/DescribeBindVpcsResponse.cpp
   src/v20200217/model/DescribeAMQPClustersResponse.cpp
   src/v20200217/model/ModifyRabbitMQPermissionRequest.cpp
@@ -748,7 +764,6 @@ set(tdmq_src
   src/v20200217/model/RabbitMQClusterSpecInfo.cpp
   src/v20200217/model/DeleteCmqSubscribeResponse.cpp
   src/v20200217/model/DeleteRocketMQEnvironmentRolesRequest.cpp
-  src/v20200217/model/VpcConfig.cpp
   src/v20200217/model/DescribeRabbitMQVipInstancesRequest.cpp
   src/v20200217/model/DescribeClusterDetailResponse.cpp
   src/v20200217/model/DescribeRabbitMQVirtualHostRequest.cpp
@@ -768,6 +783,7 @@ set(tdmq_src
   src/v20200217/model/RabbitMQPrivateNode.cpp
   src/v20200217/model/RocketMQRoleConfig.cpp
   src/v20200217/model/RetryRocketMQDlqMessageRequest.cpp
+  src/v20200217/model/CreateRabbitMQPrometheusEndpointResponse.cpp
   src/v20200217/model/DescribeRocketMQTopicsByGroupRequest.cpp
   src/v20200217/model/DescribeRocketMQConsumeStatsResponse.cpp
   src/v20200217/model/RouterTencentRocketMQTarget.cpp
@@ -838,7 +854,7 @@ set(tdmq_src
   src/v20200217/model/CreateRocketMQTopicV2Response.cpp
   src/v20200217/model/DescribeRocketMQGeneralSKUsResponse.cpp
   src/v20200217/model/DescribePulsarProInstanceDetailResponse.cpp
-  src/v20200217/model/UnbindCmqDeadLetterRequest.cpp
+  src/v20200217/model/DescribeRabbitMQPrometheusEndpointRequest.cpp
   src/v20200217/model/RocketMQRouterRuleInfo.cpp
   src/v20200217/model/DescribeRolesRequest.cpp
   src/v20200217/model/DeleteSubscriptionsRequest.cpp

@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool VoiceUrlHasBeenSet() const;
 
                     /**
-                     * 获取<p>历史作品 ID，可通过引用历史作品提供音频素材。</p>
-                     * @return VideoId <p>历史作品 ID，可通过引用历史作品提供音频素材。</p>
+                     * 获取<p>历史作品 ID，可通过引用历史作品提供音频素材。<br>历史作品的 VideoId 即该作品的媒体文件 ID，可在云点播控制台的媒资列表中查看。</p>
+                     * @return VideoId <p>历史作品 ID，可通过引用历史作品提供音频素材。<br>历史作品的 VideoId 即该作品的媒体文件 ID，可在云点播控制台的媒资列表中查看。</p>
                      * 
                      */
                     std::string GetVideoId() const;
 
                     /**
-                     * 设置<p>历史作品 ID，可通过引用历史作品提供音频素材。</p>
-                     * @param _videoId <p>历史作品 ID，可通过引用历史作品提供音频素材。</p>
+                     * 设置<p>历史作品 ID，可通过引用历史作品提供音频素材。<br>历史作品的 VideoId 即该作品的媒体文件 ID，可在云点播控制台的媒资列表中查看。</p>
+                     * @param _videoId <p>历史作品 ID，可通过引用历史作品提供音频素材。<br>历史作品的 VideoId 即该作品的媒体文件 ID，可在云点播控制台的媒资列表中查看。</p>
                      * 
                      */
                     void SetVideoId(const std::string& _videoId);
@@ -231,7 +231,7 @@ namespace TencentCloud
                     bool m_voiceUrlHasBeenSet;
 
                     /**
-                     * <p>历史作品 ID，可通过引用历史作品提供音频素材。</p>
+                     * <p>历史作品 ID，可通过引用历史作品提供音频素材。<br>历史作品的 VideoId 即该作品的媒体文件 ID，可在云点播控制台的媒资列表中查看。</p>
                      */
                     std::string m_videoId;
                     bool m_videoIdHasBeenSet;

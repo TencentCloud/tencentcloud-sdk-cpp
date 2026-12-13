@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/es/v20180416/model/OperationDetail.h>
 #include <tencentcloud/es/v20180416/model/TaskDetail.h>
+#include <tencentcloud/es/v20180416/model/GrayUpgradeOperation.h>
 
 
 namespace TencentCloud
@@ -283,6 +284,27 @@ namespace TencentCloud
                      */
                     bool SuspendedReasonHasBeenSet() const;
 
+                    /**
+                     * 获取<p>灰度升级详情</p>
+                     * @return GrayUpgrade <p>灰度升级详情</p>
+                     * 
+                     */
+                    GrayUpgradeOperation GetGrayUpgrade() const;
+
+                    /**
+                     * 设置<p>灰度升级详情</p>
+                     * @param _grayUpgrade <p>灰度升级详情</p>
+                     * 
+                     */
+                    void SetGrayUpgrade(const GrayUpgradeOperation& _grayUpgrade);
+
+                    /**
+                     * 判断参数 GrayUpgrade 是否已赋值
+                     * @return GrayUpgrade 是否已赋值
+                     * 
+                     */
+                    bool GrayUpgradeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -351,6 +373,12 @@ namespace TencentCloud
                      */
                     std::string m_suspendedReason;
                     bool m_suspendedReasonHasBeenSet;
+
+                    /**
+                     * <p>灰度升级详情</p>
+                     */
+                    GrayUpgradeOperation m_grayUpgrade;
+                    bool m_grayUpgradeHasBeenSet;
 
                 };
             }

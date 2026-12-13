@@ -26,7 +26,9 @@ DescribePreCacheImageListRequest::DescribePreCacheImageListRequest() :
     m_filtersHasBeenSet(false),
     m_maxResultsHasBeenSet(false),
     m_nextTokenHasBeenSet(false),
-    m_needTotalCountHasBeenSet(false)
+    m_needTotalCountHasBeenSet(false),
+    m_limitHasBeenSet(false),
+    m_offsetHasBeenSet(false)
 {
 }
 
@@ -74,6 +76,22 @@ string DescribePreCacheImageListRequest::ToJsonString() const
         string key = "NeedTotalCount";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_needTotalCount, allocator);
+    }
+
+    if (m_limitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Limit";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_limit, allocator);
+    }
+
+    if (m_offsetHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Offset";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_offset, allocator);
     }
 
 
@@ -146,6 +164,38 @@ void DescribePreCacheImageListRequest::SetNeedTotalCount(const bool& _needTotalC
 bool DescribePreCacheImageListRequest::NeedTotalCountHasBeenSet() const
 {
     return m_needTotalCountHasBeenSet;
+}
+
+int64_t DescribePreCacheImageListRequest::GetLimit() const
+{
+    return m_limit;
+}
+
+void DescribePreCacheImageListRequest::SetLimit(const int64_t& _limit)
+{
+    m_limit = _limit;
+    m_limitHasBeenSet = true;
+}
+
+bool DescribePreCacheImageListRequest::LimitHasBeenSet() const
+{
+    return m_limitHasBeenSet;
+}
+
+int64_t DescribePreCacheImageListRequest::GetOffset() const
+{
+    return m_offset;
+}
+
+void DescribePreCacheImageListRequest::SetOffset(const int64_t& _offset)
+{
+    m_offset = _offset;
+    m_offsetHasBeenSet = true;
+}
+
+bool DescribePreCacheImageListRequest::OffsetHasBeenSet() const
+{
+    return m_offsetHasBeenSet;
 }
 
 

@@ -449,6 +449,27 @@ namespace TencentCloud
                      */
                     bool AutoExpansionEnabledHasBeenSet() const;
 
+                    /**
+                     * 获取<p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+                     * @return PayMode <p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+                     * 
+                     */
+                    uint64_t GetPayMode() const;
+
+                    /**
+                     * 设置<p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+                     * @param _payMode <p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+                     * 
+                     */
+                    void SetPayMode(const uint64_t& _payMode);
+
+                    /**
+                     * 判断参数 PayMode 是否已赋值
+                     * @return PayMode 是否已赋值
+                     * 
+                     */
+                    bool PayModeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -564,6 +585,12 @@ namespace TencentCloud
                      */
                     int64_t m_autoExpansionEnabled;
                     bool m_autoExpansionEnabledHasBeenSet;
+
+                    /**
+                     * <p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+                     */
+                    uint64_t m_payMode;
+                    bool m_payModeHasBeenSet;
 
                 };
             }

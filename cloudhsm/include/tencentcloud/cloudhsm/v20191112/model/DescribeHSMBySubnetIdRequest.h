@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Subnet标识符
-                     * @return SubnetId Subnet标识符
+                     * 获取<p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
+                     * @return SubnetId <p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
                      * 
                      */
                     std::string GetSubnetId() const;
 
                     /**
-                     * 设置Subnet标识符
-                     * @param _subnetId Subnet标识符
+                     * 设置<p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
+                     * @param _subnetId <p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
                      * 
                      */
                     void SetSubnetId(const std::string& _subnetId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Subnet标识符
+                     * <p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
                      */
                     std::string m_subnetId;
                     bool m_subnetIdHasBeenSet;

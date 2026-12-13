@@ -21,7 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
-#include <tencentcloud/tdmq/v20200217/model/VpcInfo.h>
+#include <tencentcloud/tdmq/v20200217/model/RocketMQVpcInfo.h>
 #include <tencentcloud/tdmq/v20200217/model/PublicAccessRule.h>
 #include <tencentcloud/tdmq/v20200217/model/Tag.h>
 
@@ -46,15 +46,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例名称
-                     * @return Name 实例名称
+                     * 获取<p>实例名称</p>
+                     * @return Name <p>实例名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置实例名称
-                     * @param _name 实例名称
+                     * 设置<p>实例名称</p>
+                     * @param _name <p>实例名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -67,15 +67,36 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
-                     * @return Spec 集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
+                     * 获取<p>VPC信息</p>
+                     * @return VpcInfo <p>VPC信息</p>
+                     * 
+                     */
+                    RocketMQVpcInfo GetVpcInfo() const;
+
+                    /**
+                     * 设置<p>VPC信息</p>
+                     * @param _vpcInfo <p>VPC信息</p>
+                     * 
+                     */
+                    void SetVpcInfo(const RocketMQVpcInfo& _vpcInfo);
+
+                    /**
+                     * 判断参数 VpcInfo 是否已赋值
+                     * @return VpcInfo 是否已赋值
+                     * 
+                     */
+                    bool VpcInfoHasBeenSet() const;
+
+                    /**
+                     * 获取<p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
+                     * @return Spec <p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
                      * 
                      */
                     std::string GetSpec() const;
 
                     /**
-                     * 设置集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
-                     * @param _spec 集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
+                     * 设置<p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
+                     * @param _spec <p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
                      * 
                      */
                     void SetSpec(const std::string& _spec);
@@ -88,15 +109,15 @@ namespace TencentCloud
                     bool SpecHasBeenSet() const;
 
                     /**
-                     * 获取单节点存储空间，GB为单位，最低200GB
-                     * @return StorageSize 单节点存储空间，GB为单位，最低200GB
+                     * 获取<p>单节点存储空间，GB为单位，最低100GB</p>
+                     * @return StorageSize <p>单节点存储空间，GB为单位，最低100GB</p>
                      * 
                      */
                     int64_t GetStorageSize() const;
 
                     /**
-                     * 设置单节点存储空间，GB为单位，最低200GB
-                     * @param _storageSize 单节点存储空间，GB为单位，最低200GB
+                     * 设置<p>单节点存储空间，GB为单位，最低100GB</p>
+                     * @param _storageSize <p>单节点存储空间，GB为单位，最低100GB</p>
                      * 
                      */
                     void SetStorageSize(const int64_t& _storageSize);
@@ -109,15 +130,15 @@ namespace TencentCloud
                     bool StorageSizeHasBeenSet() const;
 
                     /**
-                     * 获取节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
-                     * @return ZoneIds 节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
+                     * 获取<p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
+                     * @return ZoneIds <p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
                      * 
                      */
                     std::vector<std::string> GetZoneIds() const;
 
                     /**
-                     * 设置节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
-                     * @param _zoneIds 节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
+                     * 设置<p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
+                     * @param _zoneIds <p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
                      * 
                      */
                     void SetZoneIds(const std::vector<std::string>& _zoneIds);
@@ -130,78 +151,15 @@ namespace TencentCloud
                     bool ZoneIdsHasBeenSet() const;
 
                     /**
-                     * 获取VPC信息
-                     * @return VpcInfo VPC信息
-                     * 
-                     */
-                    VpcInfo GetVpcInfo() const;
-
-                    /**
-                     * 设置VPC信息
-                     * @param _vpcInfo VPC信息
-                     * 
-                     */
-                    void SetVpcInfo(const VpcInfo& _vpcInfo);
-
-                    /**
-                     * 判断参数 VpcInfo 是否已赋值
-                     * @return VpcInfo 是否已赋值
-                     * 
-                     */
-                    bool VpcInfoHasBeenSet() const;
-
-                    /**
-                     * 获取购买时长，月为单位
-                     * @return TimeSpan 购买时长，月为单位
-                     * 
-                     */
-                    int64_t GetTimeSpan() const;
-
-                    /**
-                     * 设置购买时长，月为单位
-                     * @param _timeSpan 购买时长，月为单位
-                     * 
-                     */
-                    void SetTimeSpan(const int64_t& _timeSpan);
-
-                    /**
-                     * 判断参数 TimeSpan 是否已赋值
-                     * @return TimeSpan 是否已赋值
-                     * 
-                     */
-                    bool TimeSpanHasBeenSet() const;
-
-                    /**
-                     * 获取节点数量，创建专享集群时必填
-                     * @return NodeCount 节点数量，创建专享集群时必填
-                     * 
-                     */
-                    int64_t GetNodeCount() const;
-
-                    /**
-                     * 设置节点数量，创建专享集群时必填
-                     * @param _nodeCount 节点数量，创建专享集群时必填
-                     * 
-                     */
-                    void SetNodeCount(const int64_t& _nodeCount);
-
-                    /**
-                     * 判断参数 NodeCount 是否已赋值
-                     * @return NodeCount 是否已赋值
-                     * 
-                     */
-                    bool NodeCountHasBeenSet() const;
-
-                    /**
-                     * 获取通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
-                     * @return GeneralSkuCode 通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
+                     * 获取<p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
+                     * @return GeneralSkuCode <p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
                      * 
                      */
                     std::string GetGeneralSkuCode() const;
 
                     /**
-                     * 设置通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
-                     * @param _generalSkuCode 通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
+                     * 设置<p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
+                     * @param _generalSkuCode <p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
                      * 
                      */
                     void SetGeneralSkuCode(const std::string& _generalSkuCode);
@@ -214,36 +172,36 @@ namespace TencentCloud
                     bool GeneralSkuCodeHasBeenSet() const;
 
                     /**
-                     * 获取是否用于迁移上云，默认为false
-                     * @return SupportsMigrateToCloud 是否用于迁移上云，默认为false
+                     * 获取<p>节点数量，创建专享集群时必填</p>
+                     * @return NodeCount <p>节点数量，创建专享集群时必填</p>
                      * 
                      */
-                    bool GetSupportsMigrateToCloud() const;
+                    int64_t GetNodeCount() const;
 
                     /**
-                     * 设置是否用于迁移上云，默认为false
-                     * @param _supportsMigrateToCloud 是否用于迁移上云，默认为false
+                     * 设置<p>节点数量，创建专享集群时必填</p>
+                     * @param _nodeCount <p>节点数量，创建专享集群时必填</p>
                      * 
                      */
-                    void SetSupportsMigrateToCloud(const bool& _supportsMigrateToCloud);
+                    void SetNodeCount(const int64_t& _nodeCount);
 
                     /**
-                     * 判断参数 SupportsMigrateToCloud 是否已赋值
-                     * @return SupportsMigrateToCloud 是否已赋值
+                     * 判断参数 NodeCount 是否已赋值
+                     * @return NodeCount 是否已赋值
                      * 
                      */
-                    bool SupportsMigrateToCloudHasBeenSet() const;
+                    bool NodeCountHasBeenSet() const;
 
                     /**
-                     * 获取是否开启公网
-                     * @return EnablePublic 是否开启公网
+                     * 获取<p>是否开启公网</p>
+                     * @return EnablePublic <p>是否开启公网</p>
                      * 
                      */
                     bool GetEnablePublic() const;
 
                     /**
-                     * 设置是否开启公网
-                     * @param _enablePublic 是否开启公网
+                     * 设置<p>是否开启公网</p>
+                     * @param _enablePublic <p>是否开启公网</p>
                      * 
                      */
                     void SetEnablePublic(const bool& _enablePublic);
@@ -256,15 +214,15 @@ namespace TencentCloud
                     bool EnablePublicHasBeenSet() const;
 
                     /**
-                     * 获取公网带宽，在开启公网情况下为必传字段
-                     * @return Bandwidth 公网带宽，在开启公网情况下为必传字段
+                     * 获取<p>公网带宽，在开启公网情况下为必传字段</p>
+                     * @return Bandwidth <p>公网带宽，在开启公网情况下为必传字段</p>
                      * 
                      */
                     int64_t GetBandwidth() const;
 
                     /**
-                     * 设置公网带宽，在开启公网情况下为必传字段
-                     * @param _bandwidth 公网带宽，在开启公网情况下为必传字段
+                     * 设置<p>公网带宽，在开启公网情况下为必传字段</p>
+                     * @param _bandwidth <p>公网带宽，在开启公网情况下为必传字段</p>
                      * 
                      */
                     void SetBandwidth(const int64_t& _bandwidth);
@@ -277,15 +235,15 @@ namespace TencentCloud
                     bool BandwidthHasBeenSet() const;
 
                     /**
-                     * 获取公网白名单
-                     * @return IpRules 公网白名单
+                     * 获取<p>公网白名单</p>
+                     * @return IpRules <p>公网白名单</p>
                      * 
                      */
                     std::vector<PublicAccessRule> GetIpRules() const;
 
                     /**
-                     * 设置公网白名单
-                     * @param _ipRules 公网白名单
+                     * 设置<p>公网白名单</p>
+                     * @param _ipRules <p>公网白名单</p>
                      * 
                      */
                     void SetIpRules(const std::vector<PublicAccessRule>& _ipRules);
@@ -298,15 +256,120 @@ namespace TencentCloud
                     bool IpRulesHasBeenSet() const;
 
                     /**
-                     * 获取标签
-                     * @return Tags 标签
+                     * 获取<p>公网是否按流量计费</p>
+                     * @return BillingFlow <p>公网是否按流量计费</p>
+                     * 
+                     */
+                    bool GetBillingFlow() const;
+
+                    /**
+                     * 设置<p>公网是否按流量计费</p>
+                     * @param _billingFlow <p>公网是否按流量计费</p>
+                     * 
+                     */
+                    void SetBillingFlow(const bool& _billingFlow);
+
+                    /**
+                     * 判断参数 BillingFlow 是否已赋值
+                     * @return BillingFlow 是否已赋值
+                     * 
+                     */
+                    bool BillingFlowHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最大topic数量</p>
+                     * @return MaxTopicNum <p>最大topic数量</p>
+                     * 
+                     */
+                    int64_t GetMaxTopicNum() const;
+
+                    /**
+                     * 设置<p>最大topic数量</p>
+                     * @param _maxTopicNum <p>最大topic数量</p>
+                     * 
+                     */
+                    void SetMaxTopicNum(const int64_t& _maxTopicNum);
+
+                    /**
+                     * 判断参数 MaxTopicNum 是否已赋值
+                     * @return MaxTopicNum 是否已赋值
+                     * 
+                     */
+                    bool MaxTopicNumHasBeenSet() const;
+
+                    /**
+                     * 获取<p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+                     * @return PayMode <p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+                     * 
+                     */
+                    std::string GetPayMode() const;
+
+                    /**
+                     * 设置<p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+                     * @param _payMode <p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+                     * 
+                     */
+                    void SetPayMode(const std::string& _payMode);
+
+                    /**
+                     * 判断参数 PayMode 是否已赋值
+                     * @return PayMode 是否已赋值
+                     * 
+                     */
+                    bool PayModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>购买时长，月为单位</p>
+                     * @return TimeSpan <p>购买时长，月为单位</p>
+                     * 
+                     */
+                    int64_t GetTimeSpan() const;
+
+                    /**
+                     * 设置<p>购买时长，月为单位</p>
+                     * @param _timeSpan <p>购买时长，月为单位</p>
+                     * 
+                     */
+                    void SetTimeSpan(const int64_t& _timeSpan);
+
+                    /**
+                     * 判断参数 TimeSpan 是否已赋值
+                     * @return TimeSpan 是否已赋值
+                     * 
+                     */
+                    bool TimeSpanHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否自动续费</p>
+                     * @return RenewFlag <p>是否自动续费</p>
+                     * 
+                     */
+                    int64_t GetRenewFlag() const;
+
+                    /**
+                     * 设置<p>是否自动续费</p>
+                     * @param _renewFlag <p>是否自动续费</p>
+                     * 
+                     */
+                    void SetRenewFlag(const int64_t& _renewFlag);
+
+                    /**
+                     * 判断参数 RenewFlag 是否已赋值
+                     * @return RenewFlag 是否已赋值
+                     * 
+                     */
+                    bool RenewFlagHasBeenSet() const;
+
+                    /**
+                     * 获取<p>标签</p>
+                     * @return Tags <p>标签</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置标签
-                     * @param _tags 标签
+                     * 设置<p>标签</p>
+                     * @param _tags <p>标签</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -318,85 +381,130 @@ namespace TencentCloud
                      */
                     bool TagsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否用于迁移上云，默认为false</p>
+                     * @return SupportsMigrateToCloud <p>是否用于迁移上云，默认为false</p>
+                     * @deprecated
+                     */
+                    bool GetSupportsMigrateToCloud() const;
+
+                    /**
+                     * 设置<p>是否用于迁移上云，默认为false</p>
+                     * @param _supportsMigrateToCloud <p>是否用于迁移上云，默认为false</p>
+                     * @deprecated
+                     */
+                    void SetSupportsMigrateToCloud(const bool& _supportsMigrateToCloud);
+
+                    /**
+                     * 判断参数 SupportsMigrateToCloud 是否已赋值
+                     * @return SupportsMigrateToCloud 是否已赋值
+                     * @deprecated
+                     */
+                    bool SupportsMigrateToCloudHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例名称
+                     * <p>实例名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
+                     * <p>VPC信息</p>
+                     */
+                    RocketMQVpcInfo m_vpcInfo;
+                    bool m_vpcInfoHasBeenSet;
+
+                    /**
+                     * <p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
                      */
                     std::string m_spec;
                     bool m_specHasBeenSet;
 
                     /**
-                     * 单节点存储空间，GB为单位，最低200GB
+                     * <p>单节点存储空间，GB为单位，最低100GB</p>
                      */
                     int64_t m_storageSize;
                     bool m_storageSizeHasBeenSet;
 
                     /**
-                     * 节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
+                     * <p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
                      */
                     std::vector<std::string> m_zoneIds;
                     bool m_zoneIdsHasBeenSet;
 
                     /**
-                     * VPC信息
-                     */
-                    VpcInfo m_vpcInfo;
-                    bool m_vpcInfoHasBeenSet;
-
-                    /**
-                     * 购买时长，月为单位
-                     */
-                    int64_t m_timeSpan;
-                    bool m_timeSpanHasBeenSet;
-
-                    /**
-                     * 节点数量，创建专享集群时必填
-                     */
-                    int64_t m_nodeCount;
-                    bool m_nodeCountHasBeenSet;
-
-                    /**
-                     * 通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
+                     * <p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
                      */
                     std::string m_generalSkuCode;
                     bool m_generalSkuCodeHasBeenSet;
 
                     /**
-                     * 是否用于迁移上云，默认为false
+                     * <p>节点数量，创建专享集群时必填</p>
                      */
-                    bool m_supportsMigrateToCloud;
-                    bool m_supportsMigrateToCloudHasBeenSet;
+                    int64_t m_nodeCount;
+                    bool m_nodeCountHasBeenSet;
 
                     /**
-                     * 是否开启公网
+                     * <p>是否开启公网</p>
                      */
                     bool m_enablePublic;
                     bool m_enablePublicHasBeenSet;
 
                     /**
-                     * 公网带宽，在开启公网情况下为必传字段
+                     * <p>公网带宽，在开启公网情况下为必传字段</p>
                      */
                     int64_t m_bandwidth;
                     bool m_bandwidthHasBeenSet;
 
                     /**
-                     * 公网白名单
+                     * <p>公网白名单</p>
                      */
                     std::vector<PublicAccessRule> m_ipRules;
                     bool m_ipRulesHasBeenSet;
 
                     /**
-                     * 标签
+                     * <p>公网是否按流量计费</p>
+                     */
+                    bool m_billingFlow;
+                    bool m_billingFlowHasBeenSet;
+
+                    /**
+                     * <p>最大topic数量</p>
+                     */
+                    int64_t m_maxTopicNum;
+                    bool m_maxTopicNumHasBeenSet;
+
+                    /**
+                     * <p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+                     */
+                    std::string m_payMode;
+                    bool m_payModeHasBeenSet;
+
+                    /**
+                     * <p>购买时长，月为单位</p>
+                     */
+                    int64_t m_timeSpan;
+                    bool m_timeSpanHasBeenSet;
+
+                    /**
+                     * <p>是否自动续费</p>
+                     */
+                    int64_t m_renewFlag;
+                    bool m_renewFlagHasBeenSet;
+
+                    /**
+                     * <p>标签</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
+
+                    /**
+                     * <p>是否用于迁移上云，默认为false</p>
+                     */
+                    bool m_supportsMigrateToCloud;
+                    bool m_supportsMigrateToCloudHasBeenSet;
 
                 };
             }

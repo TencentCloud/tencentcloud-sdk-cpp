@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool CreateUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
-                     * @return Status <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+                     * 获取<p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
+                     * @return Status <p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
-                     * @param _status <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+                     * 设置<p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
+                     * @param _status <p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool RotationStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>下一次轮转开始时间，uinx 时间戳</p>
-                     * @return NextRotationTime <p>下一次轮转开始时间，uinx 时间戳</p>
+                     * 获取<p>下一次轮转开始时间，unix 时间戳</p>
+                     * @return NextRotationTime <p>下一次轮转开始时间，unix 时间戳</p>
                      * 
                      */
                     uint64_t GetNextRotationTime() const;
 
                     /**
-                     * 设置<p>下一次轮转开始时间，uinx 时间戳</p>
-                     * @param _nextRotationTime <p>下一次轮转开始时间，uinx 时间戳</p>
+                     * 设置<p>下一次轮转开始时间，unix 时间戳</p>
+                     * @param _nextRotationTime <p>下一次轮转开始时间，unix 时间戳</p>
                      * 
                      */
                     void SetNextRotationTime(const uint64_t& _nextRotationTime);
@@ -531,15 +531,15 @@ namespace TencentCloud
                     bool TargetUinStringHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return Owner 
+                     * 获取<p>凭据归属账号信息</p>
+                     * @return Owner <p>凭据归属账号信息</p>
                      * 
                      */
                     SecretAccount GetOwner() const;
 
                     /**
-                     * 设置
-                     * @param _owner 
+                     * 设置<p>凭据归属账号信息</p>
+                     * @param _owner <p>凭据归属账号信息</p>
                      * 
                      */
                     void SetOwner(const SecretAccount& _owner);
@@ -578,7 +578,7 @@ namespace TencentCloud
                     bool m_createUinHasBeenSet;
 
                     /**
-                     * <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+                     * <p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -608,7 +608,7 @@ namespace TencentCloud
                     bool m_rotationStatusHasBeenSet;
 
                     /**
-                     * <p>下一次轮转开始时间，uinx 时间戳</p>
+                     * <p>下一次轮转开始时间，unix 时间戳</p>
                      */
                     uint64_t m_nextRotationTime;
                     bool m_nextRotationTimeHasBeenSet;
@@ -692,7 +692,7 @@ namespace TencentCloud
                     bool m_targetUinStringHasBeenSet;
 
                     /**
-                     * 
+                     * <p>凭据归属账号信息</p>
                      */
                     SecretAccount m_owner;
                     bool m_ownerHasBeenSet;

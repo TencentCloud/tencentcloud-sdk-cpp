@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取验证码应用注册APPID
-                     * @return CaptchaAppId 验证码应用注册APPID
+                     * 获取<p>验证码应用注册APPID</p>
+                     * @return CaptchaAppId <p>验证码应用注册APPID</p>
                      * 
                      */
                     uint64_t GetCaptchaAppId() const;
 
                     /**
-                     * 设置验证码应用注册APPID
-                     * @param _captchaAppId 验证码应用注册APPID
+                     * 设置<p>验证码应用注册APPID</p>
+                     * @param _captchaAppId <p>验证码应用注册APPID</p>
                      * 
                      */
                     void SetCaptchaAppId(const uint64_t& _captchaAppId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 验证码应用注册APPID
+                     * <p>验证码应用注册APPID</p>
                      */
                     uint64_t m_captchaAppId;
                     bool m_captchaAppIdHasBeenSet;

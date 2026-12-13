@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取总共的文件系统数量
-                     * @return TotalCount 总共的文件系统数量
+                     * 获取<p>总共的文件系统数量</p>
+                     * @return TotalCount <p>总共的文件系统数量</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取集群基本字段列表
-                     * @return ClusterInfoList 集群基本字段列表
+                     * 获取<p>集群基本字段列表</p>
+                     * @return ClusterInfoList <p>集群基本字段列表</p>
                      * 
                      */
                     std::vector<ClusterInfo> GetClusterInfoList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 总共的文件系统数量
+                     * <p>总共的文件系统数量</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 集群基本字段列表
+                     * <p>集群基本字段列表</p>
                      */
                     std::vector<ClusterInfo> m_clusterInfoList;
                     bool m_clusterInfoListHasBeenSet;

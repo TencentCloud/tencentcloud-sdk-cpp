@@ -127,6 +127,48 @@ namespace TencentCloud
                      */
                     bool NeedTotalCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+                     * @return Limit <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+                     * 
+                     */
+                    int64_t GetLimit() const;
+
+                    /**
+                     * 设置<p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+                     * @param _limit <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+                     * 
+                     */
+                    void SetLimit(const int64_t& _limit);
+
+                    /**
+                     * 判断参数 Limit 是否已赋值
+                     * @return Limit 是否已赋值
+                     * 
+                     */
+                    bool LimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>偏移量</p><p>默认值：0</p>
+                     * @return Offset <p>偏移量</p><p>默认值：0</p>
+                     * 
+                     */
+                    int64_t GetOffset() const;
+
+                    /**
+                     * 设置<p>偏移量</p><p>默认值：0</p>
+                     * @param _offset <p>偏移量</p><p>默认值：0</p>
+                     * 
+                     */
+                    void SetOffset(const int64_t& _offset);
+
+                    /**
+                     * 判断参数 Offset 是否已赋值
+                     * @return Offset 是否已赋值
+                     * 
+                     */
+                    bool OffsetHasBeenSet() const;
+
                 private:
 
                     /**
@@ -152,6 +194,18 @@ namespace TencentCloud
                      */
                     bool m_needTotalCount;
                     bool m_needTotalCountHasBeenSet;
+
+                    /**
+                     * <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+                     */
+                    int64_t m_limit;
+                    bool m_limitHasBeenSet;
+
+                    /**
+                     * <p>偏移量</p><p>默认值：0</p>
+                     */
+                    int64_t m_offset;
+                    bool m_offsetHasBeenSet;
 
                 };
             }

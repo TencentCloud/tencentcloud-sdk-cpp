@@ -25,6 +25,8 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/vod/v20180717/model/AigcImageTaskOutputFileInfo.h>
+#include <tencentcloud/vod/v20180717/model/AigcImageTaskUsage.h>
+#include <tencentcloud/vod/v20180717/model/AigcImageTaskSvgUsage.h>
 
 
 namespace TencentCloud
@@ -68,6 +70,48 @@ namespace TencentCloud
                      */
                     bool FileInfosHasBeenSet() const;
 
+                    /**
+                     * 获取<p>AIGC 生图任务的用量。</p>
+                     * @return Usage <p>AIGC 生图任务的用量。</p>
+                     * 
+                     */
+                    AigcImageTaskUsage GetUsage() const;
+
+                    /**
+                     * 设置<p>AIGC 生图任务的用量。</p>
+                     * @param _usage <p>AIGC 生图任务的用量。</p>
+                     * 
+                     */
+                    void SetUsage(const AigcImageTaskUsage& _usage);
+
+                    /**
+                     * 判断参数 Usage 是否已赋值
+                     * @return Usage 是否已赋值
+                     * 
+                     */
+                    bool UsageHasBeenSet() const;
+
+                    /**
+                     * 获取<p>AIGC 生图任务的AVG用量。</p>
+                     * @return SvgUsage <p>AIGC 生图任务的AVG用量。</p>
+                     * 
+                     */
+                    AigcImageTaskSvgUsage GetSvgUsage() const;
+
+                    /**
+                     * 设置<p>AIGC 生图任务的AVG用量。</p>
+                     * @param _svgUsage <p>AIGC 生图任务的AVG用量。</p>
+                     * 
+                     */
+                    void SetSvgUsage(const AigcImageTaskSvgUsage& _svgUsage);
+
+                    /**
+                     * 判断参数 SvgUsage 是否已赋值
+                     * @return SvgUsage 是否已赋值
+                     * 
+                     */
+                    bool SvgUsageHasBeenSet() const;
+
                 private:
 
                     /**
@@ -75,6 +119,18 @@ namespace TencentCloud
                      */
                     std::vector<AigcImageTaskOutputFileInfo> m_fileInfos;
                     bool m_fileInfosHasBeenSet;
+
+                    /**
+                     * <p>AIGC 生图任务的用量。</p>
+                     */
+                    AigcImageTaskUsage m_usage;
+                    bool m_usageHasBeenSet;
+
+                    /**
+                     * <p>AIGC 生图任务的AVG用量。</p>
+                     */
+                    AigcImageTaskSvgUsage m_svgUsage;
+                    bool m_svgUsageHasBeenSet;
 
                 };
             }

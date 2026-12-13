@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
-                     * @return UserReceiveTime 用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
+                     * 获取<p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
+                     * @return UserReceiveTime <p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
                      * 
                      */
                     uint64_t GetUserReceiveTime() const;
 
                     /**
-                     * 设置用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
-                     * @param _userReceiveTime 用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
+                     * 设置<p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
+                     * @param _userReceiveTime <p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
                      * 
                      */
                     void SetUserReceiveTime(const uint64_t& _userReceiveTime);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UserReceiveTimeHasBeenSet() const;
 
                     /**
-                     * 获取国家（或地区）码。
-                     * @return CountryCode 国家（或地区）码。
+                     * 获取<p>国家（或地区）码。</p>
+                     * @return CountryCode <p>国家（或地区）码。</p>
                      * 
                      */
                     std::string GetCountryCode() const;
 
                     /**
-                     * 设置国家（或地区）码。
-                     * @param _countryCode 国家（或地区）码。
+                     * 设置<p>国家（或地区）码。</p>
+                     * @param _countryCode <p>国家（或地区）码。</p>
                      * 
                      */
                     void SetCountryCode(const std::string& _countryCode);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CountryCodeHasBeenSet() const;
 
                     /**
-                     * 获取用户号码，普通格式，示例如：18501234444。
-                     * @return SubscriberNumber 用户号码，普通格式，示例如：18501234444。
+                     * 获取<p>用户号码，普通格式，示例如：18501234444。</p>
+                     * @return SubscriberNumber <p>用户号码，普通格式，示例如：18501234444。</p>
                      * 
                      */
                     std::string GetSubscriberNumber() const;
 
                     /**
-                     * 设置用户号码，普通格式，示例如：18501234444。
-                     * @param _subscriberNumber 用户号码，普通格式，示例如：18501234444。
+                     * 设置<p>用户号码，普通格式，示例如：18501234444。</p>
+                     * @param _subscriberNumber <p>用户号码，普通格式，示例如：18501234444。</p>
                      * 
                      */
                     void SetSubscriberNumber(const std::string& _subscriberNumber);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool SubscriberNumberHasBeenSet() const;
 
                     /**
-                     * 获取手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
-                     * @return PhoneNumber 手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
+                     * 获取<p>手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
+                     * @return PhoneNumber <p>手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
                      * 
                      */
                     std::string GetPhoneNumber() const;
 
                     /**
-                     * 设置手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
-                     * @param _phoneNumber 手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
+                     * 设置<p>手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
+                     * @param _phoneNumber <p>手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
                      * 
                      */
                     void SetPhoneNumber(const std::string& _phoneNumber);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool PhoneNumberHasBeenSet() const;
 
                     /**
-                     * 获取本次发送标识 ID。
-                     * @return SerialNo 本次发送标识 ID。
+                     * 获取<p>本次发送标识 ID。</p>
+                     * @return SerialNo <p>本次发送标识 ID。</p>
                      * 
                      */
                     std::string GetSerialNo() const;
 
                     /**
-                     * 设置本次发送标识 ID。
-                     * @param _serialNo 本次发送标识 ID。
+                     * 设置<p>本次发送标识 ID。</p>
+                     * @param _serialNo <p>本次发送标识 ID。</p>
                      * 
                      */
                     void SetSerialNo(const std::string& _serialNo);
@@ -152,19 +152,15 @@ namespace TencentCloud
                     bool SerialNoHasBeenSet() const;
 
                     /**
-                     * 获取实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
-                     * @return ReportStatus 实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
+                     * 获取<p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
+                     * @return ReportStatus <p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
                      * 
                      */
                     std::string GetReportStatus() const;
 
                     /**
-                     * 设置实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
-                     * @param _reportStatus 实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
+                     * 设置<p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
+                     * @param _reportStatus <p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
                      * 
                      */
                     void SetReportStatus(const std::string& _reportStatus);
@@ -177,15 +173,15 @@ namespace TencentCloud
                     bool ReportStatusHasBeenSet() const;
 
                     /**
-                     * 获取用户接收短信状态描述。
-                     * @return Description 用户接收短信状态描述。
+                     * 获取<p>用户接收短信状态描述。</p>
+                     * @return Description <p>用户接收短信状态描述。</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置用户接收短信状态描述。
-                     * @param _description 用户接收短信状态描述。
+                     * 设置<p>用户接收短信状态描述。</p>
+                     * @param _description <p>用户接收短信状态描述。</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -198,15 +194,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 [腾讯云短信小助手](https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81) 评估。
-                     * @return SessionContext 用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 [腾讯云短信小助手](https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81) 评估。
+                     * 获取<p>用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 <a href="https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81">腾讯云短信小助手</a> 评估。</p>
+                     * @return SessionContext <p>用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 <a href="https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81">腾讯云短信小助手</a> 评估。</p>
                      * 
                      */
                     std::string GetSessionContext() const;
 
                     /**
-                     * 设置用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 [腾讯云短信小助手](https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81) 评估。
-                     * @param _sessionContext 用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 [腾讯云短信小助手](https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81) 评估。
+                     * 设置<p>用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 <a href="https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81">腾讯云短信小助手</a> 评估。</p>
+                     * @param _sessionContext <p>用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 <a href="https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81">腾讯云短信小助手</a> 评估。</p>
                      * 
                      */
                     void SetSessionContext(const std::string& _sessionContext);
@@ -218,56 +214,109 @@ namespace TencentCloud
                      */
                     bool SessionContextHasBeenSet() const;
 
+                    /**
+                     * 获取<p>子错误码，描述失败具体原因 参数格式：515</p>
+                     * @return SubError <p>子错误码，描述失败具体原因 参数格式：515</p>
+                     * 
+                     */
+                    std::string GetSubError() const;
+
+                    /**
+                     * 设置<p>子错误码，描述失败具体原因 参数格式：515</p>
+                     * @param _subError <p>子错误码，描述失败具体原因 参数格式：515</p>
+                     * 
+                     */
+                    void SetSubError(const std::string& _subError);
+
+                    /**
+                     * 判断参数 SubError 是否已赋值
+                     * @return SubError 是否已赋值
+                     * 
+                     */
+                    bool SubErrorHasBeenSet() const;
+
+                    /**
+                     * 获取<p>子错误码对应的失败原因描述</p>
+                     * @return SubErrorDesc <p>子错误码对应的失败原因描述</p>
+                     * 
+                     */
+                    std::string GetSubErrorDesc() const;
+
+                    /**
+                     * 设置<p>子错误码对应的失败原因描述</p>
+                     * @param _subErrorDesc <p>子错误码对应的失败原因描述</p>
+                     * 
+                     */
+                    void SetSubErrorDesc(const std::string& _subErrorDesc);
+
+                    /**
+                     * 判断参数 SubErrorDesc 是否已赋值
+                     * @return SubErrorDesc 是否已赋值
+                     * 
+                     */
+                    bool SubErrorDescHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
+                     * <p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
                      */
                     uint64_t m_userReceiveTime;
                     bool m_userReceiveTimeHasBeenSet;
 
                     /**
-                     * 国家（或地区）码。
+                     * <p>国家（或地区）码。</p>
                      */
                     std::string m_countryCode;
                     bool m_countryCodeHasBeenSet;
 
                     /**
-                     * 用户号码，普通格式，示例如：18501234444。
+                     * <p>用户号码，普通格式，示例如：18501234444。</p>
                      */
                     std::string m_subscriberNumber;
                     bool m_subscriberNumberHasBeenSet;
 
                     /**
-                     * 手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
+                     * <p>手机号码，E.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
                      */
                     std::string m_phoneNumber;
                     bool m_phoneNumberHasBeenSet;
 
                     /**
-                     * 本次发送标识 ID。
+                     * <p>本次发送标识 ID。</p>
                      */
                     std::string m_serialNo;
                     bool m_serialNoHasBeenSet;
 
                     /**
-                     * 实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
+                     * <p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
                      */
                     std::string m_reportStatus;
                     bool m_reportStatusHasBeenSet;
 
                     /**
-                     * 用户接收短信状态描述。
+                     * <p>用户接收短信状态描述。</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * 用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 [腾讯云短信小助手](https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81) 评估。
+                     * <p>用户的 session 内容。与请求中的 SessionContext 一致，默认为空，如需开通请联系 <a href="https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81">腾讯云短信小助手</a> 评估。</p>
                      */
                     std::string m_sessionContext;
                     bool m_sessionContextHasBeenSet;
+
+                    /**
+                     * <p>子错误码，描述失败具体原因 参数格式：515</p>
+                     */
+                    std::string m_subError;
+                    bool m_subErrorHasBeenSet;
+
+                    /**
+                     * <p>子错误码对应的失败原因描述</p>
+                     */
+                    std::string m_subErrorDesc;
+                    bool m_subErrorDescHasBeenSet;
 
                 };
             }

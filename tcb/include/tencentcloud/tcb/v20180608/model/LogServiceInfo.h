@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取log名
-                     * @return LogsetName log名
+                     * 获取<p>log名</p>
+                     * @return LogsetName <p>log名</p>
                      * 
                      */
                     std::string GetLogsetName() const;
 
                     /**
-                     * 设置log名
-                     * @param _logsetName log名
+                     * 设置<p>log名</p>
+                     * @param _logsetName <p>log名</p>
                      * 
                      */
                     void SetLogsetName(const std::string& _logsetName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool LogsetNameHasBeenSet() const;
 
                     /**
-                     * 获取log-id
-                     * @return LogsetId log-id
+                     * 获取<p>log-id</p>
+                     * @return LogsetId <p>log-id</p>
                      * 
                      */
                     std::string GetLogsetId() const;
 
                     /**
-                     * 设置log-id
-                     * @param _logsetId log-id
+                     * 设置<p>log-id</p>
+                     * @param _logsetId <p>log-id</p>
                      * 
                      */
                     void SetLogsetId(const std::string& _logsetId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool LogsetIdHasBeenSet() const;
 
                     /**
-                     * 获取topic名
-                     * @return TopicName topic名
+                     * 获取<p>topic名</p>
+                     * @return TopicName <p>topic名</p>
                      * 
                      */
                     std::string GetTopicName() const;
 
                     /**
-                     * 设置topic名
-                     * @param _topicName topic名
+                     * 设置<p>topic名</p>
+                     * @param _topicName <p>topic名</p>
                      * 
                      */
                     void SetTopicName(const std::string& _topicName);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TopicNameHasBeenSet() const;
 
                     /**
-                     * 获取topic-id
-                     * @return TopicId topic-id
+                     * 获取<p>topic-id</p>
+                     * @return TopicId <p>topic-id</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置topic-id
-                     * @param _topicId topic-id
+                     * 设置<p>topic-id</p>
+                     * @param _topicId <p>topic-id</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取cls日志所属地域
-                     * @return Region cls日志所属地域
+                     * 获取<p>cls日志所属地域</p>
+                     * @return Region <p>cls日志所属地域</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置cls日志所属地域
-                     * @param _region cls日志所属地域
+                     * 设置<p>cls日志所属地域</p>
+                     * @param _region <p>cls日志所属地域</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取topic保存时长 默认7天
-                     * @return Period topic保存时长 默认7天
+                     * 获取<p>topic保存时长 默认7天</p>
+                     * @return Period <p>topic保存时长 默认7天</p>
                      * 
                      */
                     int64_t GetPeriod() const;
 
                     /**
-                     * 设置topic保存时长 默认7天
-                     * @param _period topic保存时长 默认7天
+                     * 设置<p>topic保存时长 默认7天</p>
+                     * @param _period <p>topic保存时长 默认7天</p>
                      * 
                      */
                     void SetPeriod(const int64_t& _period);
@@ -175,37 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * log名
+                     * <p>log名</p>
                      */
                     std::string m_logsetName;
                     bool m_logsetNameHasBeenSet;
 
                     /**
-                     * log-id
+                     * <p>log-id</p>
                      */
                     std::string m_logsetId;
                     bool m_logsetIdHasBeenSet;
 
                     /**
-                     * topic名
+                     * <p>topic名</p>
                      */
                     std::string m_topicName;
                     bool m_topicNameHasBeenSet;
 
                     /**
-                     * topic-id
+                     * <p>topic-id</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * cls日志所属地域
+                     * <p>cls日志所属地域</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * topic保存时长 默认7天
+                     * <p>topic保存时长 默认7天</p>
                      */
                     int64_t m_period;
                     bool m_periodHasBeenSet;

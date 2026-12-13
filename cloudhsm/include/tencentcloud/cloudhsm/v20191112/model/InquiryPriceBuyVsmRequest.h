@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取需购买实例的数量
-                     * @return GoodsNum 需购买实例的数量
+                     * 获取<p>需购买实例的数量</p>
+                     * @return GoodsNum <p>需购买实例的数量</p>
                      * 
                      */
                     int64_t GetGoodsNum() const;
 
                     /**
-                     * 设置需购买实例的数量
-                     * @param _goodsNum 需购买实例的数量
+                     * 设置<p>需购买实例的数量</p>
+                     * @param _goodsNum <p>需购买实例的数量</p>
                      * 
                      */
                     void SetGoodsNum(const int64_t& _goodsNum);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GoodsNumHasBeenSet() const;
 
                     /**
-                     * 获取付费模式：0表示按需计费/后付费，1表示预付费
-                     * @return PayMode 付费模式：0表示按需计费/后付费，1表示预付费
+                     * 获取<p>付费模式：0表示按需计费/后付费，1表示预付费</p>
+                     * @return PayMode <p>付费模式：0表示按需计费/后付费，1表示预付费</p>
                      * 
                      */
                     int64_t GetPayMode() const;
 
                     /**
-                     * 设置付费模式：0表示按需计费/后付费，1表示预付费
-                     * @param _payMode 付费模式：0表示按需计费/后付费，1表示预付费
+                     * 设置<p>付费模式：0表示按需计费/后付费，1表示预付费</p>
+                     * @param _payMode <p>付费模式：0表示按需计费/后付费，1表示预付费</p>
                      * 
                      */
                     void SetPayMode(const int64_t& _payMode);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PayModeHasBeenSet() const;
 
                     /**
-                     * 获取商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
-                     * @return TimeSpan 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+                     * 获取<p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
+                     * @return TimeSpan <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
                      * 
                      */
                     std::string GetTimeSpan() const;
 
                     /**
-                     * 设置商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
-                     * @param _timeSpan 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+                     * 设置<p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
+                     * @param _timeSpan <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
                      * 
                      */
                     void SetTimeSpan(const std::string& _timeSpan);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool TimeSpanHasBeenSet() const;
 
                     /**
-                     * 获取商品的时间单位，m表示月，y表示年
-                     * @return TimeUnit 商品的时间单位，m表示月，y表示年
+                     * 获取<p>商品的时间单位，m表示月，y表示年</p>
+                     * @return TimeUnit <p>商品的时间单位，m表示月，y表示年</p>
                      * 
                      */
                     std::string GetTimeUnit() const;
 
                     /**
-                     * 设置商品的时间单位，m表示月，y表示年
-                     * @param _timeUnit 商品的时间单位，m表示月，y表示年
+                     * 设置<p>商品的时间单位，m表示月，y表示年</p>
+                     * @param _timeUnit <p>商品的时间单位，m表示月，y表示年</p>
                      * 
                      */
                     void SetTimeUnit(const std::string& _timeUnit);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool TimeUnitHasBeenSet() const;
 
                     /**
-                     * 获取默认为CREATE，可选RENEW
-                     * @return Type 默认为CREATE，可选RENEW
+                     * 获取<p>默认为CREATE，可选RENEW</p>
+                     * @return Type <p>默认为CREATE，可选RENEW</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置默认为CREATE，可选RENEW
-                     * @param _type 默认为CREATE，可选RENEW
+                     * 设置<p>默认为CREATE，可选RENEW</p>
+                     * @param _type <p>默认为CREATE，可选RENEW</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
-                     * @return HsmType Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
+                     * 获取<p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
+                     * @return HsmType <p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
                      * 
                      */
                     std::string GetHsmType() const;
 
                     /**
-                     * 设置Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
-                     * @param _hsmType Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
+                     * 设置<p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
+                     * @param _hsmType <p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
                      * 
                      */
                     void SetHsmType(const std::string& _hsmType);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool HsmTypeHasBeenSet() const;
 
                     /**
-                     * 获取货币类型，默认为CNY
-                     * @return Currency 货币类型，默认为CNY
+                     * 获取<p>货币类型，默认为CNY</p>
+                     * @return Currency <p>货币类型，默认为CNY</p>
                      * 
                      */
                     std::string GetCurrency() const;
 
                     /**
-                     * 设置货币类型，默认为CNY
-                     * @param _currency 货币类型，默认为CNY
+                     * 设置<p>货币类型，默认为CNY</p>
+                     * @param _currency <p>货币类型，默认为CNY</p>
                      * 
                      */
                     void SetCurrency(const std::string& _currency);
@@ -192,43 +192,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 需购买实例的数量
+                     * <p>需购买实例的数量</p>
                      */
                     int64_t m_goodsNum;
                     bool m_goodsNumHasBeenSet;
 
                     /**
-                     * 付费模式：0表示按需计费/后付费，1表示预付费
+                     * <p>付费模式：0表示按需计费/后付费，1表示预付费</p>
                      */
                     int64_t m_payMode;
                     bool m_payModeHasBeenSet;
 
                     /**
-                     * 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+                     * <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
                      */
                     std::string m_timeSpan;
                     bool m_timeSpanHasBeenSet;
 
                     /**
-                     * 商品的时间单位，m表示月，y表示年
+                     * <p>商品的时间单位，m表示月，y表示年</p>
                      */
                     std::string m_timeUnit;
                     bool m_timeUnitHasBeenSet;
 
                     /**
-                     * 默认为CREATE，可选RENEW
+                     * <p>默认为CREATE，可选RENEW</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
+                     * <p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
                      */
                     std::string m_hsmType;
                     bool m_hsmTypeHasBeenSet;
 
                     /**
-                     * 货币类型，默认为CNY
+                     * <p>货币类型，默认为CNY</p>
                      */
                     std::string m_currency;
                     bool m_currencyHasBeenSet;

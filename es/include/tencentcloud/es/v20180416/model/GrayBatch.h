@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-#ifndef TENCENTCLOUD_TDMQ_V20200217_MODEL_VPCCONFIG_H_
-#define TENCENTCLOUD_TDMQ_V20200217_MODEL_VPCCONFIG_H_
+#ifndef TENCENTCLOUD_ES_V20180416_MODEL_GRAYBATCH_H_
+#define TENCENTCLOUD_ES_V20180416_MODEL_GRAYBATCH_H_
 
 #include <string>
 #include <vector>
@@ -24,83 +24,84 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/es/v20180416/model/GrayNodeState.h>
 
 
 namespace TencentCloud
 {
-    namespace Tdmq
+    namespace Es
     {
-        namespace V20200217
+        namespace V20180416
         {
             namespace Model
             {
                 /**
-                * VPC配置信息
+                * 灰度计划中的一个执行批次。
                 */
-                class VpcConfig : public AbstractModel
+                class GrayBatch : public AbstractModel
                 {
                 public:
-                    VpcConfig();
-                    ~VpcConfig() = default;
+                    GrayBatch();
+                    ~GrayBatch() = default;
                     void ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const;
                     CoreInternalOutcome Deserialize(const rapidjson::Value &value);
 
 
                     /**
-                     * 获取vpc的id
-                     * @return VpcId vpc的id
+                     * 获取<p>灰度批次</p>
+                     * @return BatchIndex <p>灰度批次</p>
                      * 
                      */
-                    std::string GetVpcId() const;
+                    int64_t GetBatchIndex() const;
 
                     /**
-                     * 设置vpc的id
-                     * @param _vpcId vpc的id
+                     * 设置<p>灰度批次</p>
+                     * @param _batchIndex <p>灰度批次</p>
                      * 
                      */
-                    void SetVpcId(const std::string& _vpcId);
+                    void SetBatchIndex(const int64_t& _batchIndex);
 
                     /**
-                     * 判断参数 VpcId 是否已赋值
-                     * @return VpcId 是否已赋值
+                     * 判断参数 BatchIndex 是否已赋值
+                     * @return BatchIndex 是否已赋值
                      * 
                      */
-                    bool VpcIdHasBeenSet() const;
+                    bool BatchIndexHasBeenSet() const;
 
                     /**
-                     * 获取子网id
-                     * @return SubnetId 子网id
+                     * 获取<p>节点灰度状态</p>
+                     * @return Nodes <p>节点灰度状态</p>
                      * 
                      */
-                    std::string GetSubnetId() const;
+                    std::vector<GrayNodeState> GetNodes() const;
 
                     /**
-                     * 设置子网id
-                     * @param _subnetId 子网id
+                     * 设置<p>节点灰度状态</p>
+                     * @param _nodes <p>节点灰度状态</p>
                      * 
                      */
-                    void SetSubnetId(const std::string& _subnetId);
+                    void SetNodes(const std::vector<GrayNodeState>& _nodes);
 
                     /**
-                     * 判断参数 SubnetId 是否已赋值
-                     * @return SubnetId 是否已赋值
+                     * 判断参数 Nodes 是否已赋值
+                     * @return Nodes 是否已赋值
                      * 
                      */
-                    bool SubnetIdHasBeenSet() const;
+                    bool NodesHasBeenSet() const;
 
                 private:
 
                     /**
-                     * vpc的id
+                     * <p>灰度批次</p>
                      */
-                    std::string m_vpcId;
-                    bool m_vpcIdHasBeenSet;
+                    int64_t m_batchIndex;
+                    bool m_batchIndexHasBeenSet;
 
                     /**
-                     * 子网id
+                     * <p>节点灰度状态</p>
                      */
-                    std::string m_subnetId;
-                    bool m_subnetIdHasBeenSet;
+                    std::vector<GrayNodeState> m_nodes;
+                    bool m_nodesHasBeenSet;
 
                 };
             }
@@ -108,4 +109,4 @@ namespace TencentCloud
     }
 }
 
-#endif // !TENCENTCLOUD_TDMQ_V20200217_MODEL_VPCCONFIG_H_
+#endif // !TENCENTCLOUD_ES_V20180416_MODEL_GRAYBATCH_H_

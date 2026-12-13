@@ -317,15 +317,15 @@ namespace TencentCloud
                     bool StreamInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>系统保留字段，请勿填写。</p>
-                     * @return ExtInfo <p>系统保留字段，请勿填写。</p>
+                     * 获取<p>系统保留字段。</p>
+                     * @return ExtInfo <p>系统保留字段。</p>
                      * 
                      */
                     std::string GetExtInfo() const;
 
                     /**
-                     * 设置<p>系统保留字段，请勿填写。</p>
-                     * @param _extInfo <p>系统保留字段，请勿填写。</p>
+                     * 设置<p>系统保留字段。</p>
+                     * @param _extInfo <p>系统保留字段。</p>
                      * 
                      */
                     void SetExtInfo(const std::string& _extInfo);
@@ -418,7 +418,7 @@ namespace TencentCloud
                     bool m_streamInfoHasBeenSet;
 
                     /**
-                     * <p>系统保留字段，请勿填写。</p>
+                     * <p>系统保留字段。</p>
                      */
                     std::string m_extInfo;
                     bool m_extInfoHasBeenSet;

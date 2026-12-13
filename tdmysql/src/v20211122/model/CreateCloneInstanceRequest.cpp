@@ -30,11 +30,11 @@ CreateCloneInstanceRequest::CreateCloneInstanceRequest() :
     m_diskHasBeenSet(false),
     m_storageNodeNumHasBeenSet(false),
     m_instanceIdHasBeenSet(false),
+    m_storageNodeCpuHasBeenSet(false),
+    m_storageNodeMemHasBeenSet(false),
     m_instanceNameHasBeenSet(false),
     m_resourceTagsHasBeenSet(false),
     m_backupNameHasBeenSet(false),
-    m_storageNodeCpuHasBeenSet(false),
-    m_storageNodeMemHasBeenSet(false),
     m_createVersionHasBeenSet(false),
     m_vportHasBeenSet(false),
     m_recoverTimeHasBeenSet(false),
@@ -110,6 +110,22 @@ string CreateCloneInstanceRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_storageNodeCpuHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StorageNodeCpu";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_storageNodeCpu, allocator);
+    }
+
+    if (m_storageNodeMemHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StorageNodeMem";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_storageNodeMem, allocator);
+    }
+
     if (m_instanceNameHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -139,22 +155,6 @@ string CreateCloneInstanceRequest::ToJsonString() const
         string key = "BackupName";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_backupName.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_storageNodeCpuHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "StorageNodeCpu";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_storageNodeCpu, allocator);
-    }
-
-    if (m_storageNodeMemHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "StorageNodeMem";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_storageNodeMem, allocator);
     }
 
     if (m_createVersionHasBeenSet)
@@ -359,6 +359,38 @@ bool CreateCloneInstanceRequest::InstanceIdHasBeenSet() const
     return m_instanceIdHasBeenSet;
 }
 
+int64_t CreateCloneInstanceRequest::GetStorageNodeCpu() const
+{
+    return m_storageNodeCpu;
+}
+
+void CreateCloneInstanceRequest::SetStorageNodeCpu(const int64_t& _storageNodeCpu)
+{
+    m_storageNodeCpu = _storageNodeCpu;
+    m_storageNodeCpuHasBeenSet = true;
+}
+
+bool CreateCloneInstanceRequest::StorageNodeCpuHasBeenSet() const
+{
+    return m_storageNodeCpuHasBeenSet;
+}
+
+int64_t CreateCloneInstanceRequest::GetStorageNodeMem() const
+{
+    return m_storageNodeMem;
+}
+
+void CreateCloneInstanceRequest::SetStorageNodeMem(const int64_t& _storageNodeMem)
+{
+    m_storageNodeMem = _storageNodeMem;
+    m_storageNodeMemHasBeenSet = true;
+}
+
+bool CreateCloneInstanceRequest::StorageNodeMemHasBeenSet() const
+{
+    return m_storageNodeMemHasBeenSet;
+}
+
 string CreateCloneInstanceRequest::GetInstanceName() const
 {
     return m_instanceName;
@@ -405,38 +437,6 @@ void CreateCloneInstanceRequest::SetBackupName(const string& _backupName)
 bool CreateCloneInstanceRequest::BackupNameHasBeenSet() const
 {
     return m_backupNameHasBeenSet;
-}
-
-int64_t CreateCloneInstanceRequest::GetStorageNodeCpu() const
-{
-    return m_storageNodeCpu;
-}
-
-void CreateCloneInstanceRequest::SetStorageNodeCpu(const int64_t& _storageNodeCpu)
-{
-    m_storageNodeCpu = _storageNodeCpu;
-    m_storageNodeCpuHasBeenSet = true;
-}
-
-bool CreateCloneInstanceRequest::StorageNodeCpuHasBeenSet() const
-{
-    return m_storageNodeCpuHasBeenSet;
-}
-
-int64_t CreateCloneInstanceRequest::GetStorageNodeMem() const
-{
-    return m_storageNodeMem;
-}
-
-void CreateCloneInstanceRequest::SetStorageNodeMem(const int64_t& _storageNodeMem)
-{
-    m_storageNodeMem = _storageNodeMem;
-    m_storageNodeMemHasBeenSet = true;
-}
-
-bool CreateCloneInstanceRequest::StorageNodeMemHasBeenSet() const
-{
-    return m_storageNodeMemHasBeenSet;
 }
 
 string CreateCloneInstanceRequest::GetCreateVersion() const

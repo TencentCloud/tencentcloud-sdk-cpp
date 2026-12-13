@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取
-                     * @return AccountUin 
+                     * 获取<p>凭据拥有者账号的主账号 UIN。</p>
+                     * @return AccountUin <p>凭据拥有者账号的主账号 UIN。</p>
                      * 
                      */
                     std::string GetAccountUin() const;
 
                     /**
-                     * 设置
-                     * @param _accountUin 
+                     * 设置<p>凭据拥有者账号的主账号 UIN。</p>
+                     * @param _accountUin <p>凭据拥有者账号的主账号 UIN。</p>
                      * 
                      */
                     void SetAccountUin(const std::string& _accountUin);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AccountUinHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return AccountName 
+                     * 获取<p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
+                     * @return AccountName <p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
                      * 
                      */
                     std::string GetAccountName() const;
 
                     /**
-                     * 设置
-                     * @param _accountName 
+                     * 设置<p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
+                     * @param _accountName <p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
                      * 
                      */
                     void SetAccountName(const std::string& _accountName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AccountNameHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return AccountAppID 
+                     * 获取<p>凭据拥有者账号的 AppID。</p>
+                     * @return AccountAppID <p>凭据拥有者账号的 AppID。</p>
                      * 
                      */
                     std::string GetAccountAppID() const;
 
                     /**
-                     * 设置
-                     * @param _accountAppID 
+                     * 设置<p>凭据拥有者账号的 AppID。</p>
+                     * @param _accountAppID <p>凭据拥有者账号的 AppID。</p>
                      * 
                      */
                     void SetAccountAppID(const std::string& _accountAppID);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 
+                     * <p>凭据拥有者账号的主账号 UIN。</p>
                      */
                     std::string m_accountUin;
                     bool m_accountUinHasBeenSet;
 
                     /**
-                     * 
+                     * <p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
                      */
                     std::string m_accountName;
                     bool m_accountNameHasBeenSet;
 
                     /**
-                     * 
+                     * <p>凭据拥有者账号的 AppID。</p>
                      */
                     std::string m_accountAppID;
                     bool m_accountAppIDHasBeenSet;

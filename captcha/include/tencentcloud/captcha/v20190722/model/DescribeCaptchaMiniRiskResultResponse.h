@@ -45,26 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
-                     * @return CaptchaCode 1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
+                     * 获取<p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
+                     * @return CaptchaCode <p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
                      * 
                      */
                     int64_t GetCaptchaCode() const;
@@ -77,10 +59,8 @@ namespace TencentCloud
                     bool CaptchaCodeHasBeenSet() const;
 
                     /**
-                     * 获取状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return CaptchaMsg 状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+                     * @return CaptchaMsg <p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
                      * 
                      */
                     std::string GetCaptchaMsg() const;
@@ -93,10 +73,8 @@ namespace TencentCloud
                     bool CaptchaMsgHasBeenSet() const;
 
                     /**
-                     * 获取拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ManageMarketingRiskValue 拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+                     * @return ManageMarketingRiskValue <p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
                      * 
                      */
                     OutputManageMarketingRiskValue GetManageMarketingRiskValue() const;
@@ -111,30 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
+                     * <p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
                      */
                     int64_t m_captchaCode;
                     bool m_captchaCodeHasBeenSet;
 
                     /**
-                     * 状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
                      */
                     std::string m_captchaMsg;
                     bool m_captchaMsgHasBeenSet;
 
                     /**
-                     * 拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
                      */
                     OutputManageMarketingRiskValue m_manageMarketingRiskValue;
                     bool m_manageMarketingRiskValueHasBeenSet;

@@ -96,15 +96,15 @@ namespace TencentCloud
                     bool CLSRegionHasBeenSet() const;
 
                     /**
-                     * 获取投递的目标主题 ID。
-                     * @return TopicId 投递的目标主题 ID。
+                     * 获取<p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
+                     * @return TopicId <p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置投递的目标主题 ID。
-                     * @param _topicId 投递的目标主题 ID。
+                     * 设置<p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
+                     * @param _topicId <p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -117,15 +117,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取投递的目标集 ID。
-                     * @return LogsetId 投递的目标集 ID。
+                     * 获取<p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
+                     * @return LogsetId <p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
                      * 
                      */
                     std::string GetLogsetId() const;
 
                     /**
-                     * 设置投递的目标集 ID。
-                     * @param _logsetId 投递的目标集 ID。
+                     * 设置<p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
+                     * @param _logsetId <p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
                      * 
                      */
                     void SetLogsetId(const std::string& _logsetId);
@@ -182,13 +182,13 @@ namespace TencentCloud
                     bool m_cLSRegionHasBeenSet;
 
                     /**
-                     * 投递的目标主题 ID。
+                     * <p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * 投递的目标集 ID。
+                     * <p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
                      */
                     std::string m_logsetId;
                     bool m_logsetIdHasBeenSet;

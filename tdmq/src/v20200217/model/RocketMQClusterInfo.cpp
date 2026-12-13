@@ -52,7 +52,8 @@ RocketMQClusterInfo::RocketMQClusterInfo() :
     m_adminAccessKeyHasBeenSet(false),
     m_adminSecretKeyHasBeenSet(false),
     m_enableDeletionProtectionHasBeenSet(false),
-    m_autoCreateConsumeGroupEnabledHasBeenSet(false)
+    m_autoCreateConsumeGroupEnabledHasBeenSet(false),
+    m_payModeHasBeenSet(false)
 {
 }
 
@@ -149,7 +150,7 @@ CoreInternalOutcome RocketMQClusterInfo::Deserialize(const rapidjson::Value &val
         const rapidjson::Value &tmpValue = value["Vpcs"];
         for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
         {
-            VpcConfig item;
+            RocketMQVpcInfo item;
             CoreInternalOutcome outcome = item.Deserialize(*itr);
             if (!outcome.IsSuccess())
             {
@@ -392,6 +393,16 @@ CoreInternalOutcome RocketMQClusterInfo::Deserialize(const rapidjson::Value &val
         }
         m_autoCreateConsumeGroupEnabled = value["AutoCreateConsumeGroupEnabled"].GetBool();
         m_autoCreateConsumeGroupEnabledHasBeenSet = true;
+    }
+
+    if (value.HasMember("PayMode") && !value["PayMode"].IsNull())
+    {
+        if (!value["PayMode"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `RocketMQClusterInfo.PayMode` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_payMode = value["PayMode"].GetInt64();
+        m_payModeHasBeenSet = true;
     }
 
 
@@ -669,6 +680,14 @@ void RocketMQClusterInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         value.AddMember(iKey, m_autoCreateConsumeGroupEnabled, allocator);
     }
 
+    if (m_payModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PayMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_payMode, allocator);
+    }
+
 }
 
 
@@ -800,12 +819,12 @@ bool RocketMQClusterInfo::SupportNamespaceEndpointHasBeenSet() const
     return m_supportNamespaceEndpointHasBeenSet;
 }
 
-vector<VpcConfig> RocketMQClusterInfo::GetVpcs() const
+vector<RocketMQVpcInfo> RocketMQClusterInfo::GetVpcs() const
 {
     return m_vpcs;
 }
 
-void RocketMQClusterInfo::SetVpcs(const vector<VpcConfig>& _vpcs)
+void RocketMQClusterInfo::SetVpcs(const vector<RocketMQVpcInfo>& _vpcs)
 {
     m_vpcs = _vpcs;
     m_vpcsHasBeenSet = true;
@@ -1182,5 +1201,21 @@ void RocketMQClusterInfo::SetAutoCreateConsumeGroupEnabled(const bool& _autoCrea
 bool RocketMQClusterInfo::AutoCreateConsumeGroupEnabledHasBeenSet() const
 {
     return m_autoCreateConsumeGroupEnabledHasBeenSet;
+}
+
+int64_t RocketMQClusterInfo::GetPayMode() const
+{
+    return m_payMode;
+}
+
+void RocketMQClusterInfo::SetPayMode(const int64_t& _payMode)
+{
+    m_payMode = _payMode;
+    m_payModeHasBeenSet = true;
+}
+
+bool RocketMQClusterInfo::PayModeHasBeenSet() const
+{
+    return m_payModeHasBeenSet;
 }
 

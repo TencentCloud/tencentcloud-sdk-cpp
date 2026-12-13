@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取消费组名称
-                     * @return GroupId 消费组名称
+                     * 获取<p>消费组名称</p>
+                     * @return GroupId <p>消费组名称</p>
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置消费组名称
-                     * @param _groupId 消费组名称
+                     * 设置<p>消费组名称</p>
+                     * @param _groupId <p>消费组名称</p>
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool GroupIdHasBeenSet() const;
 
                     /**
-                     * 获取消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
-                     * @return Namespace 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * 获取<p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+                     * @return Namespace <p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
-                     * @param _namespace 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * 设置<p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+                     * @param _namespace <p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取是否开启消费
-                     * @return ReadEnable 是否开启消费
+                     * 获取<p>是否开启消费</p>
+                     * @return ReadEnable <p>是否开启消费</p>
                      * 
                      */
                     bool GetReadEnable() const;
 
                     /**
-                     * 设置是否开启消费
-                     * @param _readEnable 是否开启消费
+                     * 设置<p>是否开启消费</p>
+                     * @param _readEnable <p>是否开启消费</p>
                      * 
                      */
                     void SetReadEnable(const bool& _readEnable);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ReadEnableHasBeenSet() const;
 
                     /**
-                     * 获取是否开启广播消费
-                     * @return BroadcastEnable 是否开启广播消费
+                     * 获取<p>是否开启广播消费</p>
+                     * @return BroadcastEnable <p>是否开启广播消费</p>
                      * 
                      */
                     bool GetBroadcastEnable() const;
 
                     /**
-                     * 设置是否开启广播消费
-                     * @param _broadcastEnable 是否开启广播消费
+                     * 设置<p>是否开启广播消费</p>
+                     * @param _broadcastEnable <p>是否开启广播消费</p>
                      * 
                      */
                     void SetBroadcastEnable(const bool& _broadcastEnable);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool BroadcastEnableHasBeenSet() const;
 
                     /**
-                     * 获取集群ID
-                     * @return ClusterId 集群ID
+                     * 获取<p>集群ID</p>
+                     * @return ClusterId <p>集群ID</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群ID
-                     * @param _clusterId 集群ID
+                     * 设置<p>集群ID</p>
+                     * @param _clusterId <p>集群ID</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return Remark 备注
+                     * 获取<p>备注</p>
+                     * @return Remark <p>备注</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注
-                     * @param _remark 备注
+                     * 设置<p>备注</p>
+                     * @param _remark <p>备注</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取Group类型（TCP/HTTP）
-                     * @return GroupType Group类型（TCP/HTTP）
+                     * 获取<p>Group类型（TCP/HTTP）</p>
+                     * @return GroupType <p>Group类型（TCP/HTTP）</p>
                      * 
                      */
                     std::string GetGroupType() const;
 
                     /**
-                     * 设置Group类型（TCP/HTTP）
-                     * @param _groupType Group类型（TCP/HTTP）
+                     * 设置<p>Group类型（TCP/HTTP）</p>
+                     * @param _groupType <p>Group类型（TCP/HTTP）</p>
                      * 
                      */
                     void SetGroupType(const std::string& _groupType);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool GroupTypeHasBeenSet() const;
 
                     /**
-                     * 获取Group最大重试次数
-                     * @return RetryMaxTimes Group最大重试次数
+                     * 获取<p>Group最大重试次数</p>
+                     * @return RetryMaxTimes <p>Group最大重试次数</p>
                      * 
                      */
                     uint64_t GetRetryMaxTimes() const;
 
                     /**
-                     * 设置Group最大重试次数
-                     * @param _retryMaxTimes Group最大重试次数
+                     * 设置<p>Group最大重试次数</p>
+                     * @param _retryMaxTimes <p>Group最大重试次数</p>
                      * 
                      */
                     void SetRetryMaxTimes(const uint64_t& _retryMaxTimes);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool RetryMaxTimesHasBeenSet() const;
 
                     /**
-                     * 获取标签列表
-                     * @return TagList 标签列表
+                     * 获取<p>标签列表</p>
+                     * @return TagList <p>标签列表</p>
                      * 
                      */
                     std::vector<Tag> GetTagList() const;
 
                     /**
-                     * 设置标签列表
-                     * @param _tagList 标签列表
+                     * 设置<p>标签列表</p>
+                     * @param _tagList <p>标签列表</p>
                      * 
                      */
                     void SetTagList(const std::vector<Tag>& _tagList);
@@ -235,55 +235,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 消费组名称
+                     * <p>消费组名称</p>
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;
 
                     /**
-                     * 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+                     * <p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 是否开启消费
+                     * <p>是否开启消费</p>
                      */
                     bool m_readEnable;
                     bool m_readEnableHasBeenSet;
 
                     /**
-                     * 是否开启广播消费
+                     * <p>是否开启广播消费</p>
                      */
                     bool m_broadcastEnable;
                     bool m_broadcastEnableHasBeenSet;
 
                     /**
-                     * 集群ID
+                     * <p>集群ID</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * Group类型（TCP/HTTP）
+                     * <p>Group类型（TCP/HTTP）</p>
                      */
                     std::string m_groupType;
                     bool m_groupTypeHasBeenSet;
 
                     /**
-                     * Group最大重试次数
+                     * <p>Group最大重试次数</p>
                      */
                     uint64_t m_retryMaxTimes;
                     bool m_retryMaxTimesHasBeenSet;
 
                     /**
-                     * 标签列表
+                     * <p>标签列表</p>
                      */
                     std::vector<Tag> m_tagList;
                     bool m_tagListHasBeenSet;

@@ -31,7 +31,8 @@ Operation::Operation() :
     m_rollbackTagHasBeenSet(false),
     m_subAccountUinHasBeenSet(false),
     m_autoScaleTagHasBeenSet(false),
-    m_suspendedReasonHasBeenSet(false)
+    m_suspendedReasonHasBeenSet(false),
+    m_grayUpgradeHasBeenSet(false)
 {
 }
 
@@ -167,6 +168,23 @@ CoreInternalOutcome Operation::Deserialize(const rapidjson::Value &value)
         m_suspendedReasonHasBeenSet = true;
     }
 
+    if (value.HasMember("GrayUpgrade") && !value["GrayUpgrade"].IsNull())
+    {
+        if (!value["GrayUpgrade"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `Operation.GrayUpgrade` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_grayUpgrade.Deserialize(value["GrayUpgrade"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_grayUpgradeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -268,6 +286,15 @@ void Operation::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "SuspendedReason";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_suspendedReason.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_grayUpgradeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "GrayUpgrade";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_grayUpgrade.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -447,5 +474,21 @@ void Operation::SetSuspendedReason(const string& _suspendedReason)
 bool Operation::SuspendedReasonHasBeenSet() const
 {
     return m_suspendedReasonHasBeenSet;
+}
+
+GrayUpgradeOperation Operation::GetGrayUpgrade() const
+{
+    return m_grayUpgrade;
+}
+
+void Operation::SetGrayUpgrade(const GrayUpgradeOperation& _grayUpgrade)
+{
+    m_grayUpgrade = _grayUpgrade;
+    m_grayUpgradeHasBeenSet = true;
+}
+
+bool Operation::GrayUpgradeHasBeenSet() const
+{
+    return m_grayUpgradeHasBeenSet;
 }
 

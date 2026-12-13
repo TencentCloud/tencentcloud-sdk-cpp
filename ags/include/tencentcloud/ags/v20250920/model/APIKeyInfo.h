@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取API密钥名称
-                     * @return Name API密钥名称
+                     * 获取<p>API密钥名称</p>
+                     * @return Name <p>API密钥名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置API密钥名称
-                     * @param _name API密钥名称
+                     * 设置<p>API密钥名称</p>
+                     * @param _name <p>API密钥名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取API密钥ID
-                     * @return KeyId API密钥ID
+                     * 获取<p>API密钥ID</p>
+                     * @return KeyId <p>API密钥ID</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置API密钥ID
-                     * @param _keyId API密钥ID
+                     * 设置<p>API密钥ID</p>
+                     * @param _keyId <p>API密钥ID</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
-                     * @return Status 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
+                     * 获取<p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
+                     * @return Status <p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
-                     * @param _status 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
+                     * 设置<p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
+                     * @param _status <p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取隐藏部分字符的API密钥，方便用户辨认
-                     * @return MaskedKey 隐藏部分字符的API密钥，方便用户辨认
+                     * 获取<p>隐藏部分字符的API密钥，方便用户辨认</p>
+                     * @return MaskedKey <p>隐藏部分字符的API密钥，方便用户辨认</p>
                      * 
                      */
                     std::string GetMaskedKey() const;
 
                     /**
-                     * 设置隐藏部分字符的API密钥，方便用户辨认
-                     * @param _maskedKey 隐藏部分字符的API密钥，方便用户辨认
+                     * 设置<p>隐藏部分字符的API密钥，方便用户辨认</p>
+                     * @param _maskedKey <p>隐藏部分字符的API密钥，方便用户辨认</p>
                      * 
                      */
                     void SetMaskedKey(const std::string& _maskedKey);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool MaskedKeyHasBeenSet() const;
 
                     /**
-                     * 获取API密钥创建时间
-                     * @return CreatedAt API密钥创建时间
+                     * 获取<p>API密钥创建时间</p>
+                     * @return CreatedAt <p>API密钥创建时间</p>
                      * 
                      */
                     std::string GetCreatedAt() const;
 
                     /**
-                     * 设置API密钥创建时间
-                     * @param _createdAt API密钥创建时间
+                     * 设置<p>API密钥创建时间</p>
+                     * @param _createdAt <p>API密钥创建时间</p>
                      * 
                      */
                     void SetCreatedAt(const std::string& _createdAt);
@@ -151,37 +151,64 @@ namespace TencentCloud
                      */
                     bool CreatedAtHasBeenSet() const;
 
+                    /**
+                     * 获取<p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+                     * @return LastUsedAt <p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+                     * 
+                     */
+                    std::string GetLastUsedAt() const;
+
+                    /**
+                     * 设置<p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+                     * @param _lastUsedAt <p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+                     * 
+                     */
+                    void SetLastUsedAt(const std::string& _lastUsedAt);
+
+                    /**
+                     * 判断参数 LastUsedAt 是否已赋值
+                     * @return LastUsedAt 是否已赋值
+                     * 
+                     */
+                    bool LastUsedAtHasBeenSet() const;
+
                 private:
 
                     /**
-                     * API密钥名称
+                     * <p>API密钥名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * API密钥ID
+                     * <p>API密钥ID</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
+                     * <p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 隐藏部分字符的API密钥，方便用户辨认
+                     * <p>隐藏部分字符的API密钥，方便用户辨认</p>
                      */
                     std::string m_maskedKey;
                     bool m_maskedKeyHasBeenSet;
 
                     /**
-                     * API密钥创建时间
+                     * <p>API密钥创建时间</p>
                      */
                     std::string m_createdAt;
                     bool m_createdAtHasBeenSet;
+
+                    /**
+                     * <p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+                     */
+                    std::string m_lastUsedAt;
+                    bool m_lastUsedAtHasBeenSet;
 
                 };
             }

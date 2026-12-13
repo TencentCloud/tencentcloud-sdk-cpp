@@ -540,6 +540,56 @@ TdmqClient::CreateRabbitMQBindingOutcomeCallable TdmqClient::CreateRabbitMQBindi
     return prom->get_future();
 }
 
+TdmqClient::CreateRabbitMQPrometheusEndpointOutcome TdmqClient::CreateRabbitMQPrometheusEndpoint(const CreateRabbitMQPrometheusEndpointRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateRabbitMQPrometheusEndpoint");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateRabbitMQPrometheusEndpointResponse rsp = CreateRabbitMQPrometheusEndpointResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateRabbitMQPrometheusEndpointOutcome(rsp);
+        else
+            return CreateRabbitMQPrometheusEndpointOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateRabbitMQPrometheusEndpointOutcome(outcome.GetError());
+    }
+}
+
+void TdmqClient::CreateRabbitMQPrometheusEndpointAsync(const CreateRabbitMQPrometheusEndpointRequest& request, const CreateRabbitMQPrometheusEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateRabbitMQPrometheusEndpointRequest&;
+    using Resp = CreateRabbitMQPrometheusEndpointResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateRabbitMQPrometheusEndpoint", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TdmqClient::CreateRabbitMQPrometheusEndpointOutcomeCallable TdmqClient::CreateRabbitMQPrometheusEndpointCallable(const CreateRabbitMQPrometheusEndpointRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateRabbitMQPrometheusEndpointOutcome>>();
+    CreateRabbitMQPrometheusEndpointAsync(
+    request,
+    [prom](
+        const TdmqClient*,
+        const CreateRabbitMQPrometheusEndpointRequest&,
+        CreateRabbitMQPrometheusEndpointOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TdmqClient::CreateRabbitMQUserOutcome TdmqClient::CreateRabbitMQUser(const CreateRabbitMQUserRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateRabbitMQUser");
@@ -1832,6 +1882,56 @@ TdmqClient::DeleteRabbitMQPermissionOutcomeCallable TdmqClient::DeleteRabbitMQPe
         const TdmqClient*,
         const DeleteRabbitMQPermissionRequest&,
         DeleteRabbitMQPermissionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TdmqClient::DeleteRabbitMQPrometheusEndpointOutcome TdmqClient::DeleteRabbitMQPrometheusEndpoint(const DeleteRabbitMQPrometheusEndpointRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteRabbitMQPrometheusEndpoint");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteRabbitMQPrometheusEndpointResponse rsp = DeleteRabbitMQPrometheusEndpointResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteRabbitMQPrometheusEndpointOutcome(rsp);
+        else
+            return DeleteRabbitMQPrometheusEndpointOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteRabbitMQPrometheusEndpointOutcome(outcome.GetError());
+    }
+}
+
+void TdmqClient::DeleteRabbitMQPrometheusEndpointAsync(const DeleteRabbitMQPrometheusEndpointRequest& request, const DeleteRabbitMQPrometheusEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteRabbitMQPrometheusEndpointRequest&;
+    using Resp = DeleteRabbitMQPrometheusEndpointResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteRabbitMQPrometheusEndpoint", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TdmqClient::DeleteRabbitMQPrometheusEndpointOutcomeCallable TdmqClient::DeleteRabbitMQPrometheusEndpointCallable(const DeleteRabbitMQPrometheusEndpointRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteRabbitMQPrometheusEndpointOutcome>>();
+    DeleteRabbitMQPrometheusEndpointAsync(
+    request,
+    [prom](
+        const TdmqClient*,
+        const DeleteRabbitMQPrometheusEndpointRequest&,
+        DeleteRabbitMQPrometheusEndpointOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3832,6 +3932,56 @@ TdmqClient::DescribeRabbitMQPermissionOutcomeCallable TdmqClient::DescribeRabbit
         const TdmqClient*,
         const DescribeRabbitMQPermissionRequest&,
         DescribeRabbitMQPermissionOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TdmqClient::DescribeRabbitMQPrometheusEndpointOutcome TdmqClient::DescribeRabbitMQPrometheusEndpoint(const DescribeRabbitMQPrometheusEndpointRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeRabbitMQPrometheusEndpoint");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeRabbitMQPrometheusEndpointResponse rsp = DescribeRabbitMQPrometheusEndpointResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeRabbitMQPrometheusEndpointOutcome(rsp);
+        else
+            return DescribeRabbitMQPrometheusEndpointOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeRabbitMQPrometheusEndpointOutcome(outcome.GetError());
+    }
+}
+
+void TdmqClient::DescribeRabbitMQPrometheusEndpointAsync(const DescribeRabbitMQPrometheusEndpointRequest& request, const DescribeRabbitMQPrometheusEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeRabbitMQPrometheusEndpointRequest&;
+    using Resp = DescribeRabbitMQPrometheusEndpointResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeRabbitMQPrometheusEndpoint", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TdmqClient::DescribeRabbitMQPrometheusEndpointOutcomeCallable TdmqClient::DescribeRabbitMQPrometheusEndpointCallable(const DescribeRabbitMQPrometheusEndpointRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeRabbitMQPrometheusEndpointOutcome>>();
+    DescribeRabbitMQPrometheusEndpointAsync(
+    request,
+    [prom](
+        const TdmqClient*,
+        const DescribeRabbitMQPrometheusEndpointRequest&,
+        DescribeRabbitMQPrometheusEndpointOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

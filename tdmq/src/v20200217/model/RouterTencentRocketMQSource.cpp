@@ -31,7 +31,8 @@ RouterTencentRocketMQSource::RouterTencentRocketMQSource() :
     m_sourceRegionHasBeenSet(false),
     m_roleNameHasBeenSet(false),
     m_accessKeyHasBeenSet(false),
-    m_secretKeyHasBeenSet(false)
+    m_secretKeyHasBeenSet(false),
+    m_payloadSqlHasBeenSet(false)
 {
 }
 
@@ -150,6 +151,16 @@ CoreInternalOutcome RouterTencentRocketMQSource::Deserialize(const rapidjson::Va
         m_secretKeyHasBeenSet = true;
     }
 
+    if (value.HasMember("PayloadSql") && !value["PayloadSql"].IsNull())
+    {
+        if (!value["PayloadSql"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RouterTencentRocketMQSource.PayloadSql` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_payloadSql = string(value["PayloadSql"].GetString());
+        m_payloadSqlHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -243,6 +254,14 @@ void RouterTencentRocketMQSource::ToJsonObject(rapidjson::Value &value, rapidjso
         string key = "SecretKey";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_secretKey.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_payloadSqlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PayloadSql";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_payloadSql.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -422,5 +441,21 @@ void RouterTencentRocketMQSource::SetSecretKey(const string& _secretKey)
 bool RouterTencentRocketMQSource::SecretKeyHasBeenSet() const
 {
     return m_secretKeyHasBeenSet;
+}
+
+string RouterTencentRocketMQSource::GetPayloadSql() const
+{
+    return m_payloadSql;
+}
+
+void RouterTencentRocketMQSource::SetPayloadSql(const string& _payloadSql)
+{
+    m_payloadSql = _payloadSql;
+    m_payloadSqlHasBeenSet = true;
+}
+
+bool RouterTencentRocketMQSource::PayloadSqlHasBeenSet() const
+{
+    return m_payloadSqlHasBeenSet;
 }
 

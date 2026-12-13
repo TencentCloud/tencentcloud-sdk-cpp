@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ReferenceTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。</li></ul>
-                     * @return ElementVoiceId <p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。</li></ul>
+                     * 获取<p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。<br>音色 ID 可在云点播控制台的音色库页面查看，或通过查询音色列表（DescribeVoices）接口获取。</li></ul>
+                     * @return ElementVoiceId <p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。<br>音色 ID 可在云点播控制台的音色库页面查看，或通过查询音色列表（DescribeVoices）接口获取。</li></ul>
                      * 
                      */
                     std::string GetElementVoiceId() const;
 
                     /**
-                     * 设置<p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。</li></ul>
-                     * @param _elementVoiceId <p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。</li></ul>
+                     * 设置<p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。<br>音色 ID 可在云点播控制台的音色库页面查看，或通过查询音色列表（DescribeVoices）接口获取。</li></ul>
+                     * @param _elementVoiceId <p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。<br>音色 ID 可在云点播控制台的音色库页面查看，或通过查询音色列表（DescribeVoices）接口获取。</li></ul>
                      * 
                      */
                     void SetElementVoiceId(const std::string& _elementVoiceId);
@@ -321,7 +321,7 @@ namespace TencentCloud
                     bool m_referenceTypeHasBeenSet;
 
                     /**
-                     * <p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。</li></ul>
+                     * <p>主体音色，可绑定音色库中已有音色。</p><ul><li>当前参数为空时，当前主体不绑定音色。</li><li>仅视频定制的主体支持绑定音色。<br>音色 ID 可在云点播控制台的音色库页面查看，或通过查询音色列表（DescribeVoices）接口获取。</li></ul>
                      */
                     std::string m_elementVoiceId;
                     bool m_elementVoiceIdHasBeenSet;

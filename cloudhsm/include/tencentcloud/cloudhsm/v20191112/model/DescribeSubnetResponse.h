@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回的子网数量。
-                     * @return TotalCount 返回的子网数量。
+                     * 获取<p>返回的子网数量。</p>
+                     * @return TotalCount <p>返回的子网数量。</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取返回的子网实例列表。
-                     * @return SubnetList 返回的子网实例列表。
+                     * 获取<p>返回的子网实例列表。</p>
+                     * @return SubnetList <p>返回的子网实例列表。</p>
                      * 
                      */
                     std::vector<Subnet> GetSubnetList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回的子网数量。
+                     * <p>返回的子网数量。</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 返回的子网实例列表。
+                     * <p>返回的子网实例列表。</p>
                      */
                     std::vector<Subnet> m_subnetList;
                     bool m_subnetListHasBeenSet;

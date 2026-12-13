@@ -126,6 +126,48 @@ namespace TencentCloud
                      */
                     bool UpgradeKernelHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否启用灰度升级功能</p>
+                     * @return EnableGrayUpgrade <p>是否启用灰度升级功能</p>
+                     * 
+                     */
+                    bool GetEnableGrayUpgrade() const;
+
+                    /**
+                     * 设置<p>是否启用灰度升级功能</p>
+                     * @param _enableGrayUpgrade <p>是否启用灰度升级功能</p>
+                     * 
+                     */
+                    void SetEnableGrayUpgrade(const bool& _enableGrayUpgrade);
+
+                    /**
+                     * 判断参数 EnableGrayUpgrade 是否已赋值
+                     * @return EnableGrayUpgrade 是否已赋值
+                     * 
+                     */
+                    bool EnableGrayUpgradeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * @return AcceptUnhealthyRisk <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * 
+                     */
+                    bool GetAcceptUnhealthyRisk() const;
+
+                    /**
+                     * 设置<p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * @param _acceptUnhealthyRisk <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * 
+                     */
+                    void SetAcceptUnhealthyRisk(const bool& _acceptUnhealthyRisk);
+
+                    /**
+                     * 判断参数 AcceptUnhealthyRisk 是否已赋值
+                     * @return AcceptUnhealthyRisk 是否已赋值
+                     * 
+                     */
+                    bool AcceptUnhealthyRiskHasBeenSet() const;
+
                 private:
 
                     /**
@@ -151,6 +193,18 @@ namespace TencentCloud
                      */
                     bool m_upgradeKernel;
                     bool m_upgradeKernelHasBeenSet;
+
+                    /**
+                     * <p>是否启用灰度升级功能</p>
+                     */
+                    bool m_enableGrayUpgrade;
+                    bool m_enableGrayUpgradeHasBeenSet;
+
+                    /**
+                     * <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     */
+                    bool m_acceptUnhealthyRisk;
+                    bool m_acceptUnhealthyRiskHasBeenSet;
 
                 };
             }

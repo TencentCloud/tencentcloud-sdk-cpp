@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取目标ES版本，支持：”6.4.3“, "6.8.2"，"7.5.1", "7.10.1", "7.14.2"
-                     * @return EsVersion 目标ES版本，支持：”6.4.3“, "6.8.2"，"7.5.1", "7.10.1", "7.14.2"
+                     * 获取<p>目标ES版本，支持：”6.4.3“, &quot;6.8.2&quot;，&quot;7.5.1&quot;, &quot;7.10.1&quot;, &quot;7.14.2&quot;</p>
+                     * @return EsVersion <p>目标ES版本，支持：”6.4.3“, &quot;6.8.2&quot;，&quot;7.5.1&quot;, &quot;7.10.1&quot;, &quot;7.14.2&quot;</p>
                      * 
                      */
                     std::string GetEsVersion() const;
 
                     /**
-                     * 设置目标ES版本，支持：”6.4.3“, "6.8.2"，"7.5.1", "7.10.1", "7.14.2"
-                     * @param _esVersion 目标ES版本，支持：”6.4.3“, "6.8.2"，"7.5.1", "7.10.1", "7.14.2"
+                     * 设置<p>目标ES版本，支持：”6.4.3“, &quot;6.8.2&quot;，&quot;7.5.1&quot;, &quot;7.10.1&quot;, &quot;7.14.2&quot;</p>
+                     * @param _esVersion <p>目标ES版本，支持：”6.4.3“, &quot;6.8.2&quot;，&quot;7.5.1&quot;, &quot;7.10.1&quot;, &quot;7.14.2&quot;</p>
                      * 
                      */
                     void SetEsVersion(const std::string& _esVersion);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool EsVersionHasBeenSet() const;
 
                     /**
-                     * 获取是否只做升级检查，默认值为false
-                     * @return CheckOnly 是否只做升级检查，默认值为false
+                     * 获取<p>是否只做升级检查，默认值为false</p>
+                     * @return CheckOnly <p>是否只做升级检查，默认值为false</p>
                      * 
                      */
                     bool GetCheckOnly() const;
 
                     /**
-                     * 设置是否只做升级检查，默认值为false
-                     * @param _checkOnly 是否只做升级检查，默认值为false
+                     * 设置<p>是否只做升级检查，默认值为false</p>
+                     * @param _checkOnly <p>是否只做升级检查，默认值为false</p>
                      * 
                      */
                     void SetCheckOnly(const bool& _checkOnly);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool CheckOnlyHasBeenSet() const;
 
                     /**
-                     * 获取目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic
-                     * @return LicenseType 目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic
+                     * 获取<p>目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic</p>
+                     * @return LicenseType <p>目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic</p>
                      * 
                      */
                     std::string GetLicenseType() const;
 
                     /**
-                     * 设置目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic
-                     * @param _licenseType 目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic
+                     * 设置<p>目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic</p>
+                     * @param _licenseType <p>目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic</p>
                      * 
                      */
                     void SetLicenseType(const std::string& _licenseType);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool LicenseTypeHasBeenSet() const;
 
                     /**
-                     * 获取6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li>
-                     * @return BasicSecurityType 6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li>
+                     * 获取<p>6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li></p>
+                     * @return BasicSecurityType <p>6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li></p>
                      * 
                      */
                     uint64_t GetBasicSecurityType() const;
 
                     /**
-                     * 设置6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li>
-                     * @param _basicSecurityType 6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li>
+                     * 设置<p>6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li></p>
+                     * @param _basicSecurityType <p>6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li></p>
                      * 
                      */
                     void SetBasicSecurityType(const uint64_t& _basicSecurityType);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool BasicSecurityTypeHasBeenSet() const;
 
                     /**
-                     * 获取升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale
-                     * @return UpgradeMode 升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale
+                     * 获取<p>升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale</p>
+                     * @return UpgradeMode <p>升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale</p>
                      * 
                      */
                     std::string GetUpgradeMode() const;
 
                     /**
-                     * 设置升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale
-                     * @param _upgradeMode 升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale
+                     * 设置<p>升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale</p>
+                     * @param _upgradeMode <p>升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale</p>
                      * 
                      */
                     void SetUpgradeMode(const std::string& _upgradeMode);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool UpgradeModeHasBeenSet() const;
 
                     /**
-                     * 获取升级版本前是否对集群进行备份，默认不备份
-                     * @return CosBackup 升级版本前是否对集群进行备份，默认不备份
+                     * 获取<p>升级版本前是否对集群进行备份，默认不备份</p>
+                     * @return CosBackup <p>升级版本前是否对集群进行备份，默认不备份</p>
                      * 
                      */
                     bool GetCosBackup() const;
 
                     /**
-                     * 设置升级版本前是否对集群进行备份，默认不备份
-                     * @param _cosBackup 升级版本前是否对集群进行备份，默认不备份
+                     * 设置<p>升级版本前是否对集群进行备份，默认不备份</p>
+                     * @param _cosBackup <p>升级版本前是否对集群进行备份，默认不备份</p>
                      * 
                      */
                     void SetCosBackup(const bool& _cosBackup);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool CosBackupHasBeenSet() const;
 
                     /**
-                     * 获取滚动模式时，是否跳过检查，进行强制重启。默认值为false
-                     * @return SkipCheckForceRestart 滚动模式时，是否跳过检查，进行强制重启。默认值为false
+                     * 获取<p>滚动模式时，是否跳过检查，进行强制重启。默认值为false</p>
+                     * @return SkipCheckForceRestart <p>滚动模式时，是否跳过检查，进行强制重启。默认值为false</p>
                      * 
                      */
                     bool GetSkipCheckForceRestart() const;
 
                     /**
-                     * 设置滚动模式时，是否跳过检查，进行强制重启。默认值为false
-                     * @param _skipCheckForceRestart 滚动模式时，是否跳过检查，进行强制重启。默认值为false
+                     * 设置<p>滚动模式时，是否跳过检查，进行强制重启。默认值为false</p>
+                     * @param _skipCheckForceRestart <p>滚动模式时，是否跳过检查，进行强制重启。默认值为false</p>
                      * 
                      */
                     void SetSkipCheckForceRestart(const bool& _skipCheckForceRestart);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool SkipCheckForceRestartHasBeenSet() const;
 
                     /**
-                     * 获取cvm延迟上架参数
-                     * @return CvmDelayOnlineTime cvm延迟上架参数
+                     * 获取<p>cvm延迟上架参数</p>
+                     * @return CvmDelayOnlineTime <p>cvm延迟上架参数</p>
                      * 
                      */
                     uint64_t GetCvmDelayOnlineTime() const;
 
                     /**
-                     * 设置cvm延迟上架参数
-                     * @param _cvmDelayOnlineTime cvm延迟上架参数
+                     * 设置<p>cvm延迟上架参数</p>
+                     * @param _cvmDelayOnlineTime <p>cvm延迟上架参数</p>
                      * 
                      */
                     void SetCvmDelayOnlineTime(const uint64_t& _cvmDelayOnlineTime);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool CvmDelayOnlineTimeHasBeenSet() const;
 
                     /**
-                     * 获取分片迁移并发数
-                     * @return ShardAllocationConcurrents 分片迁移并发数
+                     * 获取<p>分片迁移并发数</p>
+                     * @return ShardAllocationConcurrents <p>分片迁移并发数</p>
                      * 
                      */
                     uint64_t GetShardAllocationConcurrents() const;
 
                     /**
-                     * 设置分片迁移并发数
-                     * @param _shardAllocationConcurrents 分片迁移并发数
+                     * 设置<p>分片迁移并发数</p>
+                     * @param _shardAllocationConcurrents <p>分片迁移并发数</p>
                      * 
                      */
                     void SetShardAllocationConcurrents(const uint64_t& _shardAllocationConcurrents);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool ShardAllocationConcurrentsHasBeenSet() const;
 
                     /**
-                     * 获取分片迁移并发速度
-                     * @return ShardAllocationBytes 分片迁移并发速度
+                     * 获取<p>分片迁移并发速度</p>
+                     * @return ShardAllocationBytes <p>分片迁移并发速度</p>
                      * 
                      */
                     uint64_t GetShardAllocationBytes() const;
 
                     /**
-                     * 设置分片迁移并发速度
-                     * @param _shardAllocationBytes 分片迁移并发速度
+                     * 设置<p>分片迁移并发速度</p>
+                     * @param _shardAllocationBytes <p>分片迁移并发速度</p>
                      * 
                      */
                     void SetShardAllocationBytes(const uint64_t& _shardAllocationBytes);
@@ -275,15 +275,15 @@ namespace TencentCloud
                     bool ShardAllocationBytesHasBeenSet() const;
 
                     /**
-                     * 获取是否开启置放群组异步任务
-                     * @return EnableScheduleRecoverGroup 是否开启置放群组异步任务
+                     * 获取<p>是否开启置放群组异步任务</p>
+                     * @return EnableScheduleRecoverGroup <p>是否开启置放群组异步任务</p>
                      * 
                      */
                     bool GetEnableScheduleRecoverGroup() const;
 
                     /**
-                     * 设置是否开启置放群组异步任务
-                     * @param _enableScheduleRecoverGroup 是否开启置放群组异步任务
+                     * 设置<p>是否开启置放群组异步任务</p>
+                     * @param _enableScheduleRecoverGroup <p>是否开启置放群组异步任务</p>
                      * 
                      */
                     void SetEnableScheduleRecoverGroup(const bool& _enableScheduleRecoverGroup);
@@ -296,15 +296,15 @@ namespace TencentCloud
                     bool EnableScheduleRecoverGroupHasBeenSet() const;
 
                     /**
-                     * 获取置放群组异步任务时间段
-                     * @return EnableScheduleOperationDuration 置放群组异步任务时间段
+                     * 获取<p>置放群组异步任务时间段</p>
+                     * @return EnableScheduleOperationDuration <p>置放群组异步任务时间段</p>
                      * 
                      */
                     EnableScheduleOperationDuration GetEnableScheduleOperationDuration() const;
 
                     /**
-                     * 设置置放群组异步任务时间段
-                     * @param _enableScheduleOperationDuration 置放群组异步任务时间段
+                     * 设置<p>置放群组异步任务时间段</p>
+                     * @param _enableScheduleOperationDuration <p>置放群组异步任务时间段</p>
                      * 
                      */
                     void SetEnableScheduleOperationDuration(const EnableScheduleOperationDuration& _enableScheduleOperationDuration);
@@ -316,85 +316,139 @@ namespace TencentCloud
                      */
                     bool EnableScheduleOperationDurationHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否启用灰度升级功能</p>
+                     * @return EnableGrayUpgrade <p>是否启用灰度升级功能</p>
+                     * 
+                     */
+                    bool GetEnableGrayUpgrade() const;
+
+                    /**
+                     * 设置<p>是否启用灰度升级功能</p>
+                     * @param _enableGrayUpgrade <p>是否启用灰度升级功能</p>
+                     * 
+                     */
+                    void SetEnableGrayUpgrade(const bool& _enableGrayUpgrade);
+
+                    /**
+                     * 判断参数 EnableGrayUpgrade 是否已赋值
+                     * @return EnableGrayUpgrade 是否已赋值
+                     * 
+                     */
+                    bool EnableGrayUpgradeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * @return AcceptUnhealthyRisk <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * 
+                     */
+                    bool GetAcceptUnhealthyRisk() const;
+
+                    /**
+                     * 设置<p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * @param _acceptUnhealthyRisk <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     * 
+                     */
+                    void SetAcceptUnhealthyRisk(const bool& _acceptUnhealthyRisk);
+
+                    /**
+                     * 判断参数 AcceptUnhealthyRisk 是否已赋值
+                     * @return AcceptUnhealthyRisk 是否已赋值
+                     * 
+                     */
+                    bool AcceptUnhealthyRiskHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 目标ES版本，支持：”6.4.3“, "6.8.2"，"7.5.1", "7.10.1", "7.14.2"
+                     * <p>目标ES版本，支持：”6.4.3“, &quot;6.8.2&quot;，&quot;7.5.1&quot;, &quot;7.10.1&quot;, &quot;7.14.2&quot;</p>
                      */
                     std::string m_esVersion;
                     bool m_esVersionHasBeenSet;
 
                     /**
-                     * 是否只做升级检查，默认值为false
+                     * <p>是否只做升级检查，默认值为false</p>
                      */
                     bool m_checkOnly;
                     bool m_checkOnlyHasBeenSet;
 
                     /**
-                     * 目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic
+                     * <p>目标商业特性版本：<li>oss 开源版</li><li>basic 基础版</li>当前仅在5.6.4升级6.x版本时使用，默认值为basic</p>
                      */
                     std::string m_licenseType;
                     bool m_licenseTypeHasBeenSet;
 
                     /**
-                     * 6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li>
+                     * <p>6.8（及以上版本）基础版是否开启xpack security认证<li>1：不开启</li><li>2：开启</li></p>
                      */
                     uint64_t m_basicSecurityType;
                     bool m_basicSecurityTypeHasBeenSet;
 
                     /**
-                     * 升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale
+                     * <p>升级方式：<li>scale 蓝绿变更</li><li>restart 滚动重启</li>默认值为scale</p>
                      */
                     std::string m_upgradeMode;
                     bool m_upgradeModeHasBeenSet;
 
                     /**
-                     * 升级版本前是否对集群进行备份，默认不备份
+                     * <p>升级版本前是否对集群进行备份，默认不备份</p>
                      */
                     bool m_cosBackup;
                     bool m_cosBackupHasBeenSet;
 
                     /**
-                     * 滚动模式时，是否跳过检查，进行强制重启。默认值为false
+                     * <p>滚动模式时，是否跳过检查，进行强制重启。默认值为false</p>
                      */
                     bool m_skipCheckForceRestart;
                     bool m_skipCheckForceRestartHasBeenSet;
 
                     /**
-                     * cvm延迟上架参数
+                     * <p>cvm延迟上架参数</p>
                      */
                     uint64_t m_cvmDelayOnlineTime;
                     bool m_cvmDelayOnlineTimeHasBeenSet;
 
                     /**
-                     * 分片迁移并发数
+                     * <p>分片迁移并发数</p>
                      */
                     uint64_t m_shardAllocationConcurrents;
                     bool m_shardAllocationConcurrentsHasBeenSet;
 
                     /**
-                     * 分片迁移并发速度
+                     * <p>分片迁移并发速度</p>
                      */
                     uint64_t m_shardAllocationBytes;
                     bool m_shardAllocationBytesHasBeenSet;
 
                     /**
-                     * 是否开启置放群组异步任务
+                     * <p>是否开启置放群组异步任务</p>
                      */
                     bool m_enableScheduleRecoverGroup;
                     bool m_enableScheduleRecoverGroupHasBeenSet;
 
                     /**
-                     * 置放群组异步任务时间段
+                     * <p>置放群组异步任务时间段</p>
                      */
                     EnableScheduleOperationDuration m_enableScheduleOperationDuration;
                     bool m_enableScheduleOperationDurationHasBeenSet;
+
+                    /**
+                     * <p>是否启用灰度升级功能</p>
+                     */
+                    bool m_enableGrayUpgrade;
+                    bool m_enableGrayUpgradeHasBeenSet;
+
+                    /**
+                     * <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+                     */
+                    bool m_acceptUnhealthyRisk;
+                    bool m_acceptUnhealthyRiskHasBeenSet;
 
                 };
             }

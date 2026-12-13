@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取原始总金额，浮点型参数，精确到小数点后两位，如：2000.99
-                     * @return TotalCost 原始总金额，浮点型参数，精确到小数点后两位，如：2000.99
+                     * 获取<p>原始总金额，浮点型参数，精确到小数点后两位，如：2000.99</p><p>单位：元</p>
+                     * @return TotalCost <p>原始总金额，浮点型参数，精确到小数点后两位，如：2000.99</p><p>单位：元</p>
                      * 
                      */
                     double GetTotalCost() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool TotalCostHasBeenSet() const;
 
                     /**
-                     * 获取购买的实例数量
-                     * @return GoodsNum 购买的实例数量
+                     * 获取<p>购买的实例数量</p>
+                     * @return GoodsNum <p>购买的实例数量</p>
                      * 
                      */
                     int64_t GetGoodsNum() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool GoodsNumHasBeenSet() const;
 
                     /**
-                     * 获取商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
-                     * @return TimeSpan 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+                     * 获取<p>商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格</p>
+                     * @return TimeSpan <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格</p>
                      * 
                      */
                     std::string GetTimeSpan() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool TimeSpanHasBeenSet() const;
 
                     /**
-                     * 获取商品的时间单位，m表示月，y表示年
-                     * @return TimeUnit 商品的时间单位，m表示月，y表示年
+                     * 获取<p>商品的时间单位，m表示月，y表示年</p>
+                     * @return TimeUnit <p>商品的时间单位，m表示月，y表示年</p>
                      * 
                      */
                     std::string GetTimeUnit() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool TimeUnitHasBeenSet() const;
 
                     /**
-                     * 获取应付总金额，浮点型参数，精确到小数点后两位，如：2000.99
-                     * @return OriginalCost 应付总金额，浮点型参数，精确到小数点后两位，如：2000.99
+                     * 获取<p>应付总金额，浮点型参数，精确到小数点后两位，如：2000.99</p><p>单位：元</p>
+                     * @return OriginalCost <p>应付总金额，浮点型参数，精确到小数点后两位，如：2000.99</p><p>单位：元</p>
                      * 
                      */
                     double GetOriginalCost() const;
@@ -116,31 +116,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 原始总金额，浮点型参数，精确到小数点后两位，如：2000.99
+                     * <p>原始总金额，浮点型参数，精确到小数点后两位，如：2000.99</p><p>单位：元</p>
                      */
                     double m_totalCost;
                     bool m_totalCostHasBeenSet;
 
                     /**
-                     * 购买的实例数量
+                     * <p>购买的实例数量</p>
                      */
                     int64_t m_goodsNum;
                     bool m_goodsNumHasBeenSet;
 
                     /**
-                     * 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+                     * <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格</p>
                      */
                     std::string m_timeSpan;
                     bool m_timeSpanHasBeenSet;
 
                     /**
-                     * 商品的时间单位，m表示月，y表示年
+                     * <p>商品的时间单位，m表示月，y表示年</p>
                      */
                     std::string m_timeUnit;
                     bool m_timeUnitHasBeenSet;
 
                     /**
-                     * 应付总金额，浮点型参数，精确到小数点后两位，如：2000.99
+                     * <p>应付总金额，浮点型参数，精确到小数点后两位，如：2000.99</p><p>单位：元</p>
                      */
                     double m_originalCost;
                     bool m_originalCostHasBeenSet;

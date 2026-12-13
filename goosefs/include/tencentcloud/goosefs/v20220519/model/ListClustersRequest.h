@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取偏移量
-                     * @return Offset 偏移量
+                     * 获取<p>偏移量</p>
+                     * @return Offset <p>偏移量</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置偏移量
-                     * @param _offset 偏移量
+                     * 设置<p>偏移量</p>
+                     * @param _offset <p>偏移量</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取每页的数量
-                     * @return Limit 每页的数量
+                     * 获取<p>每页的数量</p>
+                     * @return Limit <p>每页的数量</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页的数量
-                     * @param _limit 每页的数量
+                     * 设置<p>每页的数量</p>
+                     * @param _limit <p>每页的数量</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 偏移量
+                     * <p>偏移量</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 每页的数量
+                     * <p>每页的数量</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;

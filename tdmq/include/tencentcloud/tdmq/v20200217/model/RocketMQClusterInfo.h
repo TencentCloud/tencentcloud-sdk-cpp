@@ -24,7 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
-#include <tencentcloud/tdmq/v20200217/model/VpcConfig.h>
+#include <tencentcloud/tdmq/v20200217/model/RocketMQVpcInfo.h>
 
 
 namespace TencentCloud
@@ -230,7 +230,7 @@ namespace TencentCloud
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
-                    std::vector<VpcConfig> GetVpcs() const;
+                    std::vector<RocketMQVpcInfo> GetVpcs() const;
 
                     /**
                      * 设置<p>VPC信息</p>
@@ -239,7 +239,7 @@ namespace TencentCloud
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
-                    void SetVpcs(const std::vector<VpcConfig>& _vpcs);
+                    void SetVpcs(const std::vector<RocketMQVpcInfo>& _vpcs);
 
                     /**
                      * 判断参数 Vpcs 是否已赋值
@@ -807,6 +807,27 @@ namespace TencentCloud
                      */
                     bool AutoCreateConsumeGroupEnabledHasBeenSet() const;
 
+                    /**
+                     * 获取<p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+                     * @return PayMode <p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+                     * 
+                     */
+                    int64_t GetPayMode() const;
+
+                    /**
+                     * 设置<p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+                     * @param _payMode <p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+                     * 
+                     */
+                    void SetPayMode(const int64_t& _payMode);
+
+                    /**
+                     * 判断参数 PayMode 是否已赋值
+                     * @return PayMode 是否已赋值
+                     * 
+                     */
+                    bool PayModeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -863,7 +884,7 @@ namespace TencentCloud
                      * <p>VPC信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
-                    std::vector<VpcConfig> m_vpcs;
+                    std::vector<RocketMQVpcInfo> m_vpcs;
                     bool m_vpcsHasBeenSet;
 
                     /**
@@ -1022,6 +1043,12 @@ namespace TencentCloud
                      */
                     bool m_autoCreateConsumeGroupEnabled;
                     bool m_autoCreateConsumeGroupEnabledHasBeenSet;
+
+                    /**
+                     * <p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+                     */
+                    int64_t m_payMode;
+                    bool m_payModeHasBeenSet;
 
                 };
             }

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取HSM数量
-                     * @return TotalCount HSM数量
+                     * 获取<p>HSM数量</p>
+                     * @return TotalCount <p>HSM数量</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取作为查询条件的SubnetId
-                     * @return SubnetId 作为查询条件的SubnetId
+                     * 获取<p>SubnetId，可通过子网控制台查看。</p>
+                     * @return SubnetId <p>SubnetId，可通过子网控制台查看。</p>
                      * 
                      */
                     std::string GetSubnetId() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * HSM数量
+                     * <p>HSM数量</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 作为查询条件的SubnetId
+                     * <p>SubnetId，可通过子网控制台查看。</p>
                      */
                     std::string m_subnetId;
                     bool m_subnetIdHasBeenSet;

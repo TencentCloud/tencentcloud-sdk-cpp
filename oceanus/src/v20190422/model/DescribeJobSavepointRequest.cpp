@@ -27,7 +27,8 @@ DescribeJobSavepointRequest::DescribeJobSavepointRequest() :
     m_limitHasBeenSet(false),
     m_offsetHasBeenSet(false),
     m_workSpaceIdHasBeenSet(false),
-    m_recordTypesHasBeenSet(false)
+    m_recordTypesHasBeenSet(false),
+    m_jobInstanceSerialIdHasBeenSet(false)
 {
 }
 
@@ -81,6 +82,14 @@ string DescribeJobSavepointRequest::ToJsonString() const
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
         }
+    }
+
+    if (m_jobInstanceSerialIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "JobInstanceSerialId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_jobInstanceSerialId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -169,6 +178,22 @@ void DescribeJobSavepointRequest::SetRecordTypes(const vector<int64_t>& _recordT
 bool DescribeJobSavepointRequest::RecordTypesHasBeenSet() const
 {
     return m_recordTypesHasBeenSet;
+}
+
+string DescribeJobSavepointRequest::GetJobInstanceSerialId() const
+{
+    return m_jobInstanceSerialId;
+}
+
+void DescribeJobSavepointRequest::SetJobInstanceSerialId(const string& _jobInstanceSerialId)
+{
+    m_jobInstanceSerialId = _jobInstanceSerialId;
+    m_jobInstanceSerialIdHasBeenSet = true;
+}
+
+bool DescribeJobSavepointRequest::JobInstanceSerialIdHasBeenSet() const
+{
+    return m_jobInstanceSerialIdHasBeenSet;
 }
 
 

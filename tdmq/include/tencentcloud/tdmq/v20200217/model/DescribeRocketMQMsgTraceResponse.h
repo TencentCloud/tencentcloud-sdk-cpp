@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取轨迹详情列表
-                     * @return Result 轨迹详情列表
+                     * 获取<p>轨迹详情列表</p>
+                     * @return Result <p>轨迹详情列表</p>
                      * 
                      */
                     std::vector<TraceResult> GetResult() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ResultHasBeenSet() const;
 
                     /**
-                     * 获取消息轨迹页展示的topic名称
-                     * @return ShowTopicName 消息轨迹页展示的topic名称
+                     * 获取<p>消息轨迹页展示的topic名称</p>
+                     * @return ShowTopicName <p>消息轨迹页展示的topic名称</p>
                      * 
                      */
                     std::string GetShowTopicName() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 轨迹详情列表
+                     * <p>轨迹详情列表</p>
                      */
                     std::vector<TraceResult> m_result;
                     bool m_resultHasBeenSet;
 
                     /**
-                     * 消息轨迹页展示的topic名称
+                     * <p>消息轨迹页展示的topic名称</p>
                      */
                     std::string m_showTopicName;
                     bool m_showTopicNameHasBeenSet;

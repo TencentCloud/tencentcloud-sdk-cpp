@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取告警事件，支持CPU、MEM、TCP
-                     * @return Event 告警事件，支持CPU、MEM、TCP
+                     * 获取<p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
+                     * @return Event <p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
                      * 
                      */
                     std::string GetEvent() const;
 
                     /**
-                     * 设置告警事件，支持CPU、MEM、TCP
-                     * @param _event 告警事件，支持CPU、MEM、TCP
+                     * 设置<p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
+                     * @param _event <p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
                      * 
                      */
                     void SetEvent(const std::string& _event);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool EventHasBeenSet() const;
 
                     /**
-                     * 获取告警阈值
-                     * @return Limit 告警阈值
+                     * 获取<p>告警阈值</p>
+                     * @return Limit <p>告警阈值</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置告警阈值
-                     * @param _limit 告警阈值
+                     * 设置<p>告警阈值</p>
+                     * @param _limit <p>告警阈值</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取告警状态，0表示停用，1表示启动
-                     * @return Status 告警状态，0表示停用，1表示启动
+                     * 获取<p>告警状态，0表示停用，1表示启动</p>
+                     * @return Status <p>告警状态，0表示停用，1表示启动</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置告警状态，0表示停用，1表示启动
-                     * @param _status 告警状态，0表示停用，1表示启动
+                     * 设置<p>告警状态，0表示停用，1表示启动</p>
+                     * @param _status <p>告警状态，0表示停用，1表示启动</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
-                     * @return BeginTime 告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
+                     * 获取<p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
+                     * @return BeginTime <p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
                      * 
                      */
                     std::string GetBeginTime() const;
 
                     /**
-                     * 设置告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
-                     * @param _beginTime 告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
+                     * 设置<p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
+                     * @param _beginTime <p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
                      * 
                      */
                     void SetBeginTime(const std::string& _beginTime);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool BeginTimeHasBeenSet() const;
 
                     /**
-                     * 获取告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
-                     * @return EndTime 告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+                     * 获取<p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
+                     * @return EndTime <p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
-                     * @param _endTime 告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+                     * 设置<p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
+                     * @param _endTime <p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 告警事件，支持CPU、MEM、TCP
+                     * <p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
                      */
                     std::string m_event;
                     bool m_eventHasBeenSet;
 
                     /**
-                     * 告警阈值
+                     * <p>告警阈值</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 告警状态，0表示停用，1表示启动
+                     * <p>告警状态，0表示停用，1表示启动</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
+                     * <p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
                      */
                     std::string m_beginTime;
                     bool m_beginTimeHasBeenSet;
 
                     /**
-                     * 告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+                     * <p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;

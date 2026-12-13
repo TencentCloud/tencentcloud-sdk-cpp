@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取集群id
-                     * @return ClusterId 集群id
+                     * 获取<p>集群id</p>
+                     * @return ClusterId <p>集群id</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置集群id
-                     * @param _clusterId 集群id
+                     * 设置<p>集群id</p>
+                     * @param _clusterId <p>集群id</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取应用命名空间
-                     * @return EnvironmentId 应用命名空间
+                     * 获取<p>应用命名空间</p>
+                     * @return EnvironmentId <p>应用命名空间</p>
                      * 
                      */
                     std::string GetEnvironmentId() const;
 
                     /**
-                     * 设置应用命名空间
-                     * @param _environmentId 应用命名空间
+                     * 设置<p>应用命名空间</p>
+                     * @param _environmentId <p>应用命名空间</p>
                      * 
                      */
                     void SetEnvironmentId(const std::string& _environmentId);
@@ -85,19 +85,15 @@ namespace TencentCloud
                     bool EnvironmentIdHasBeenSet() const;
 
                     /**
-                     * 获取Topic名称
-如果是死信消息 isDlqMsg=true
-                     * @return TopicName Topic名称
-如果是死信消息 isDlqMsg=true
+                     * 获取<p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
+                     * @return TopicName <p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
                      * 
                      */
                     std::string GetTopicName() const;
 
                     /**
-                     * 设置Topic名称
-如果是死信消息 isDlqMsg=true
-                     * @param _topicName Topic名称
-如果是死信消息 isDlqMsg=true
+                     * 设置<p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
+                     * @param _topicName <p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
                      * 
                      */
                     void SetTopicName(const std::string& _topicName);
@@ -110,15 +106,15 @@ namespace TencentCloud
                     bool TopicNameHasBeenSet() const;
 
                     /**
-                     * 获取消息id
-                     * @return MsgId 消息id
+                     * 获取<p>消息id</p>
+                     * @return MsgId <p>消息id</p>
                      * 
                      */
                     std::string GetMsgId() const;
 
                     /**
-                     * 设置消息id
-                     * @param _msgId 消息id
+                     * 设置<p>消息id</p>
+                     * @param _msgId <p>消息id</p>
                      * 
                      */
                     void SetMsgId(const std::string& _msgId);
@@ -131,15 +127,15 @@ namespace TencentCloud
                     bool MsgIdHasBeenSet() const;
 
                     /**
-                     * 获取是否包含消息体
-                     * @return IncludeMsgBody 是否包含消息体
+                     * 获取<p>是否包含消息体</p>
+                     * @return IncludeMsgBody <p>是否包含消息体</p>
                      * 
                      */
                     bool GetIncludeMsgBody() const;
 
                     /**
-                     * 设置是否包含消息体
-                     * @param _includeMsgBody 是否包含消息体
+                     * 设置<p>是否包含消息体</p>
+                     * @param _includeMsgBody <p>是否包含消息体</p>
                      * 
                      */
                     void SetIncludeMsgBody(const bool& _includeMsgBody);
@@ -152,15 +148,15 @@ namespace TencentCloud
                     bool IncludeMsgBodyHasBeenSet() const;
 
                     /**
-                     * 获取是否死信消息
-                     * @return DeadLetterMsg 是否死信消息
+                     * 获取<p>是否死信消息</p>
+                     * @return DeadLetterMsg <p>是否死信消息</p>
                      * 
                      */
                     bool GetDeadLetterMsg() const;
 
                     /**
-                     * 设置是否死信消息
-                     * @param _deadLetterMsg 是否死信消息
+                     * 设置<p>是否死信消息</p>
+                     * @param _deadLetterMsg <p>是否死信消息</p>
                      * 
                      */
                     void SetDeadLetterMsg(const bool& _deadLetterMsg);
@@ -172,44 +168,97 @@ namespace TencentCloud
                      */
                     bool DeadLetterMsgHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否为重试消息</p>
+                     * @return QueryRetryMessage <p>是否为重试消息</p>
+                     * 
+                     */
+                    bool GetQueryRetryMessage() const;
+
+                    /**
+                     * 设置<p>是否为重试消息</p>
+                     * @param _queryRetryMessage <p>是否为重试消息</p>
+                     * 
+                     */
+                    void SetQueryRetryMessage(const bool& _queryRetryMessage);
+
+                    /**
+                     * 判断参数 QueryRetryMessage 是否已赋值
+                     * @return QueryRetryMessage 是否已赋值
+                     * 
+                     */
+                    bool QueryRetryMessageHasBeenSet() const;
+
+                    /**
+                     * 获取<p>导出重试消息时，对应的消费组名称</p>
+                     * @return GroupId <p>导出重试消息时，对应的消费组名称</p>
+                     * 
+                     */
+                    std::string GetGroupId() const;
+
+                    /**
+                     * 设置<p>导出重试消息时，对应的消费组名称</p>
+                     * @param _groupId <p>导出重试消息时，对应的消费组名称</p>
+                     * 
+                     */
+                    void SetGroupId(const std::string& _groupId);
+
+                    /**
+                     * 判断参数 GroupId 是否已赋值
+                     * @return GroupId 是否已赋值
+                     * 
+                     */
+                    bool GroupIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 集群id
+                     * <p>集群id</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * 应用命名空间
+                     * <p>应用命名空间</p>
                      */
                     std::string m_environmentId;
                     bool m_environmentIdHasBeenSet;
 
                     /**
-                     * Topic名称
-如果是死信消息 isDlqMsg=true
+                     * <p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
                      */
                     std::string m_topicName;
                     bool m_topicNameHasBeenSet;
 
                     /**
-                     * 消息id
+                     * <p>消息id</p>
                      */
                     std::string m_msgId;
                     bool m_msgIdHasBeenSet;
 
                     /**
-                     * 是否包含消息体
+                     * <p>是否包含消息体</p>
                      */
                     bool m_includeMsgBody;
                     bool m_includeMsgBodyHasBeenSet;
 
                     /**
-                     * 是否死信消息
+                     * <p>是否死信消息</p>
                      */
                     bool m_deadLetterMsg;
                     bool m_deadLetterMsgHasBeenSet;
+
+                    /**
+                     * <p>是否为重试消息</p>
+                     */
+                    bool m_queryRetryMessage;
+                    bool m_queryRetryMessageHasBeenSet;
+
+                    /**
+                     * <p>导出重试消息时，对应的消费组名称</p>
+                     */
+                    std::string m_groupId;
+                    bool m_groupIdHasBeenSet;
 
                 };
             }

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取当前地域所支持的设备列表
-                     * @return DeviceTypes 当前地域所支持的设备列表
+                     * 获取<p>当前地域所支持的设备列表</p>
+                     * @return DeviceTypes <p>当前地域所支持的设备列表</p>
                      * 
                      */
                     std::vector<DeviceInfo> GetDeviceTypes() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 当前地域所支持的设备列表
+                     * <p>当前地域所支持的设备列表</p>
                      */
                     std::vector<DeviceInfo> m_deviceTypes;
                     bool m_deviceTypesHasBeenSet;

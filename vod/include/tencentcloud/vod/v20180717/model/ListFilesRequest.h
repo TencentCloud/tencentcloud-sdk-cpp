@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DelimiterHasBeenSet() const;
 
                     /**
-                     * 获取ys 	 单次返回最大的条目数量，默认值为100，最小为1，最大为100。
-                     * @return MaxKeys ys 	 单次返回最大的条目数量，默认值为100，最小为1，最大为100。
+                     * 获取<p>单次返回最大的条目数量，默认值为100，最小为1，最大为100。</p>
+                     * @return MaxKeys <p>单次返回最大的条目数量，默认值为100，最小为1，最大为100。</p>
                      * 
                      */
                     int64_t GetMaxKeys() const;
 
                     /**
-                     * 设置ys 	 单次返回最大的条目数量，默认值为100，最小为1，最大为100。
-                     * @param _maxKeys ys 	 单次返回最大的条目数量，默认值为100，最小为1，最大为100。
+                     * 设置<p>单次返回最大的条目数量，默认值为100，最小为1，最大为100。</p>
+                     * @param _maxKeys <p>单次返回最大的条目数量，默认值为100，最小为1，最大为100。</p>
                      * 
                      */
                     void SetMaxKeys(const int64_t& _maxKeys);
@@ -189,7 +189,7 @@ namespace TencentCloud
                     bool m_delimiterHasBeenSet;
 
                     /**
-                     * ys 	 单次返回最大的条目数量，默认值为100，最小为1，最大为100。
+                     * <p>单次返回最大的条目数量，默认值为100，最小为1，最大为100。</p>
                      */
                     int64_t m_maxKeys;
                     bool m_maxKeysHasBeenSet;

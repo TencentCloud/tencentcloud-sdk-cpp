@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资源Id
-                     * @return ResourceId 资源Id
+                     * 获取<p>资源Id</p>
+                     * @return ResourceId <p>资源Id</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置资源Id
-                     * @param _resourceId 资源Id
+                     * 设置<p>资源Id</p>
+                     * @param _resourceId <p>资源Id</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -64,27 +64,15 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
-                     * @return Type UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
+                     * 获取<p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
+                     * @return Type <p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
                      * 
                      */
                     std::vector<std::string> GetType() const;
 
                     /**
-                     * 设置UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
-                     * @param _type UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
+                     * 设置<p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
+                     * @param _type <p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
                      * 
                      */
                     void SetType(const std::vector<std::string>& _type);
@@ -97,15 +85,15 @@ Default-默认不修改
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取资源名称
-                     * @return ResourceName 资源名称
+                     * 获取<p>资源名称</p>
+                     * @return ResourceName <p>资源名称</p>
                      * 
                      */
                     std::string GetResourceName() const;
 
                     /**
-                     * 设置资源名称
-                     * @param _resourceName 资源名称
+                     * 设置<p>资源名称</p>
+                     * @param _resourceName <p>资源名称</p>
                      * 
                      */
                     void SetResourceName(const std::string& _resourceName);
@@ -118,15 +106,15 @@ Default-默认不修改
                     bool ResourceNameHasBeenSet() const;
 
                     /**
-                     * 获取安全组Id
-                     * @return SgIds 安全组Id
+                     * 获取<p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
+                     * @return SgIds <p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
                      * 
                      */
                     std::vector<std::string> GetSgIds() const;
 
                     /**
-                     * 设置安全组Id
-                     * @param _sgIds 安全组Id
+                     * 设置<p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
+                     * @param _sgIds <p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
                      * 
                      */
                     void SetSgIds(const std::vector<std::string>& _sgIds);
@@ -139,15 +127,15 @@ Default-默认不修改
                     bool SgIdsHasBeenSet() const;
 
                     /**
-                     * 获取虚拟专网Id
-                     * @return VpcId 虚拟专网Id
+                     * 获取<p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
+                     * @return VpcId <p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置虚拟专网Id
-                     * @param _vpcId 虚拟专网Id
+                     * 设置<p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
+                     * @param _vpcId <p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -160,15 +148,15 @@ Default-默认不修改
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取子网Id
-                     * @return SubnetId 子网Id
+                     * 获取<p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
+                     * @return SubnetId <p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
                      * 
                      */
                     std::string GetSubnetId() const;
 
                     /**
-                     * 设置子网Id
-                     * @param _subnetId 子网Id
+                     * 设置<p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
+                     * @param _subnetId <p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
                      * 
                      */
                     void SetSubnetId(const std::string& _subnetId);
@@ -181,15 +169,15 @@ Default-默认不修改
                     bool SubnetIdHasBeenSet() const;
 
                     /**
-                     * 获取告警开关，0表示关闭告警，1表示启用告警
-                     * @return AlarmStatus 告警开关，0表示关闭告警，1表示启用告警
+                     * 获取<p>告警开关，0表示关闭告警，1表示启用告警</p>
+                     * @return AlarmStatus <p>告警开关，0表示关闭告警，1表示启用告警</p>
                      * 
                      */
                     int64_t GetAlarmStatus() const;
 
                     /**
-                     * 设置告警开关，0表示关闭告警，1表示启用告警
-                     * @param _alarmStatus 告警开关，0表示关闭告警，1表示启用告警
+                     * 设置<p>告警开关，0表示关闭告警，1表示启用告警</p>
+                     * @param _alarmStatus <p>告警开关，0表示关闭告警，1表示启用告警</p>
                      * 
                      */
                     void SetAlarmStatus(const int64_t& _alarmStatus);
@@ -204,46 +192,43 @@ Default-默认不修改
                 private:
 
                     /**
-                     * 资源Id
+                     * <p>资源Id</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
+                     * <p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
                      */
                     std::vector<std::string> m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 资源名称
+                     * <p>资源名称</p>
                      */
                     std::string m_resourceName;
                     bool m_resourceNameHasBeenSet;
 
                     /**
-                     * 安全组Id
+                     * <p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
                      */
                     std::vector<std::string> m_sgIds;
                     bool m_sgIdsHasBeenSet;
 
                     /**
-                     * 虚拟专网Id
+                     * <p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * 子网Id
+                     * <p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
                      */
                     std::string m_subnetId;
                     bool m_subnetIdHasBeenSet;
 
                     /**
-                     * 告警开关，0表示关闭告警，1表示启用告警
+                     * <p>告警开关，0表示关闭告警，1表示启用告警</p>
                      */
                     int64_t m_alarmStatus;
                     bool m_alarmStatusHasBeenSet;

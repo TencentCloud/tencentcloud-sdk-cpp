@@ -26,7 +26,8 @@ RouterRocketMQTarget::RouterRocketMQTarget() :
     m_secretKeyHasBeenSet(false),
     m_topicHasBeenSet(false),
     m_namespaceHasBeenSet(false),
-    m_targetProduceConcurrentThreadCountHasBeenSet(false)
+    m_targetProduceConcurrentThreadCountHasBeenSet(false),
+    m_aliYunServerlessPublicEndpointHasBeenSet(false)
 {
 }
 
@@ -95,6 +96,16 @@ CoreInternalOutcome RouterRocketMQTarget::Deserialize(const rapidjson::Value &va
         m_targetProduceConcurrentThreadCountHasBeenSet = true;
     }
 
+    if (value.HasMember("AliYunServerlessPublicEndpoint") && !value["AliYunServerlessPublicEndpoint"].IsNull())
+    {
+        if (!value["AliYunServerlessPublicEndpoint"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `RouterRocketMQTarget.AliYunServerlessPublicEndpoint` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_aliYunServerlessPublicEndpoint = value["AliYunServerlessPublicEndpoint"].GetBool();
+        m_aliYunServerlessPublicEndpointHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -148,6 +159,14 @@ void RouterRocketMQTarget::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "TargetProduceConcurrentThreadCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_targetProduceConcurrentThreadCount, allocator);
+    }
+
+    if (m_aliYunServerlessPublicEndpointHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AliYunServerlessPublicEndpoint";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_aliYunServerlessPublicEndpoint, allocator);
     }
 
 }
@@ -247,5 +266,21 @@ void RouterRocketMQTarget::SetTargetProduceConcurrentThreadCount(const int64_t& 
 bool RouterRocketMQTarget::TargetProduceConcurrentThreadCountHasBeenSet() const
 {
     return m_targetProduceConcurrentThreadCountHasBeenSet;
+}
+
+bool RouterRocketMQTarget::GetAliYunServerlessPublicEndpoint() const
+{
+    return m_aliYunServerlessPublicEndpoint;
+}
+
+void RouterRocketMQTarget::SetAliYunServerlessPublicEndpoint(const bool& _aliYunServerlessPublicEndpoint)
+{
+    m_aliYunServerlessPublicEndpoint = _aliYunServerlessPublicEndpoint;
+    m_aliYunServerlessPublicEndpointHasBeenSet = true;
+}
+
+bool RouterRocketMQTarget::AliYunServerlessPublicEndpointHasBeenSet() const
+{
+    return m_aliYunServerlessPublicEndpointHasBeenSet;
 }
 

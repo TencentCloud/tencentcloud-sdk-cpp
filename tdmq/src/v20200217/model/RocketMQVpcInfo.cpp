@@ -14,19 +14,20 @@
  * limitations under the License.
  */
 
-#include <tencentcloud/tdmq/v20200217/model/VpcConfig.h>
+#include <tencentcloud/tdmq/v20200217/model/RocketMQVpcInfo.h>
 
 using TencentCloud::CoreInternalOutcome;
 using namespace TencentCloud::Tdmq::V20200217::Model;
 using namespace std;
 
-VpcConfig::VpcConfig() :
+RocketMQVpcInfo::RocketMQVpcInfo() :
     m_vpcIdHasBeenSet(false),
-    m_subnetIdHasBeenSet(false)
+    m_subnetIdHasBeenSet(false),
+    m_vpcNameHasBeenSet(false)
 {
 }
 
-CoreInternalOutcome VpcConfig::Deserialize(const rapidjson::Value &value)
+CoreInternalOutcome RocketMQVpcInfo::Deserialize(const rapidjson::Value &value)
 {
     string requestId = "";
 
@@ -35,7 +36,7 @@ CoreInternalOutcome VpcConfig::Deserialize(const rapidjson::Value &value)
     {
         if (!value["VpcId"].IsString())
         {
-            return CoreInternalOutcome(Core::Error("response `VpcConfig.VpcId` IsString=false incorrectly").SetRequestId(requestId));
+            return CoreInternalOutcome(Core::Error("response `RocketMQVpcInfo.VpcId` IsString=false incorrectly").SetRequestId(requestId));
         }
         m_vpcId = string(value["VpcId"].GetString());
         m_vpcIdHasBeenSet = true;
@@ -45,17 +46,27 @@ CoreInternalOutcome VpcConfig::Deserialize(const rapidjson::Value &value)
     {
         if (!value["SubnetId"].IsString())
         {
-            return CoreInternalOutcome(Core::Error("response `VpcConfig.SubnetId` IsString=false incorrectly").SetRequestId(requestId));
+            return CoreInternalOutcome(Core::Error("response `RocketMQVpcInfo.SubnetId` IsString=false incorrectly").SetRequestId(requestId));
         }
         m_subnetId = string(value["SubnetId"].GetString());
         m_subnetIdHasBeenSet = true;
+    }
+
+    if (value.HasMember("VpcName") && !value["VpcName"].IsNull())
+    {
+        if (!value["VpcName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RocketMQVpcInfo.VpcName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_vpcName = string(value["VpcName"].GetString());
+        m_vpcNameHasBeenSet = true;
     }
 
 
     return CoreInternalOutcome(true);
 }
 
-void VpcConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const
+void RocketMQVpcInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const
 {
 
     if (m_vpcIdHasBeenSet)
@@ -74,38 +85,62 @@ void VpcConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         value.AddMember(iKey, rapidjson::Value(m_subnetId.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_vpcNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VpcName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_vpcName.c_str(), allocator).Move(), allocator);
+    }
+
 }
 
 
-string VpcConfig::GetVpcId() const
+string RocketMQVpcInfo::GetVpcId() const
 {
     return m_vpcId;
 }
 
-void VpcConfig::SetVpcId(const string& _vpcId)
+void RocketMQVpcInfo::SetVpcId(const string& _vpcId)
 {
     m_vpcId = _vpcId;
     m_vpcIdHasBeenSet = true;
 }
 
-bool VpcConfig::VpcIdHasBeenSet() const
+bool RocketMQVpcInfo::VpcIdHasBeenSet() const
 {
     return m_vpcIdHasBeenSet;
 }
 
-string VpcConfig::GetSubnetId() const
+string RocketMQVpcInfo::GetSubnetId() const
 {
     return m_subnetId;
 }
 
-void VpcConfig::SetSubnetId(const string& _subnetId)
+void RocketMQVpcInfo::SetSubnetId(const string& _subnetId)
 {
     m_subnetId = _subnetId;
     m_subnetIdHasBeenSet = true;
 }
 
-bool VpcConfig::SubnetIdHasBeenSet() const
+bool RocketMQVpcInfo::SubnetIdHasBeenSet() const
 {
     return m_subnetIdHasBeenSet;
+}
+
+string RocketMQVpcInfo::GetVpcName() const
+{
+    return m_vpcName;
+}
+
+void RocketMQVpcInfo::SetVpcName(const string& _vpcName)
+{
+    m_vpcName = _vpcName;
+    m_vpcNameHasBeenSet = true;
+}
+
+bool RocketMQVpcInfo::VpcNameHasBeenSet() const
+{
+    return m_vpcNameHasBeenSet;
 }
 

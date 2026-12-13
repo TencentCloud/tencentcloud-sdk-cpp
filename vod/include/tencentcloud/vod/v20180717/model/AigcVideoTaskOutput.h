@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool ProcedureTaskIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>输入视频时长。</p>
-                     * @return TotalInputVideoDuration <p>输入视频时长。</p>
+                     * 获取<p>输入视频时长，单位：秒。</p>
+                     * @return TotalInputVideoDuration <p>输入视频时长，单位：秒。</p>
                      * 
                      */
                     uint64_t GetTotalInputVideoDuration() const;
 
                     /**
-                     * 设置<p>输入视频时长。</p>
-                     * @param _totalInputVideoDuration <p>输入视频时长。</p>
+                     * 设置<p>输入视频时长，单位：秒。</p>
+                     * @param _totalInputVideoDuration <p>输入视频时长，单位：秒。</p>
                      * 
                      */
                     void SetTotalInputVideoDuration(const uint64_t& _totalInputVideoDuration);
@@ -147,7 +147,7 @@ namespace TencentCloud
                     bool m_procedureTaskIdsHasBeenSet;
 
                     /**
-                     * <p>输入视频时长。</p>
+                     * <p>输入视频时长，单位：秒。</p>
                      */
                     uint64_t m_totalInputVideoDuration;
                     bool m_totalInputVideoDurationHasBeenSet;

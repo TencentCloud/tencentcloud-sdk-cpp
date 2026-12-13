@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取视频码率上限，不填代表不修改。
-                     * @return MaxVideoBitrate 视频码率上限，不填代表不修改。
+                     * 获取<p>视频码率上限，单位：kbps。不填代表不修改。</p>
+                     * @return MaxVideoBitrate <p>视频码率上限，单位：kbps。不填代表不修改。</p>
                      * 
                      */
                     uint64_t GetMaxVideoBitrate() const;
 
                     /**
-                     * 设置视频码率上限，不填代表不修改。
-                     * @param _maxVideoBitrate 视频码率上限，不填代表不修改。
+                     * 设置<p>视频码率上限，单位：kbps。不填代表不修改。</p>
+                     * @param _maxVideoBitrate <p>视频码率上限，单位：kbps。不填代表不修改。</p>
                      * 
                      */
                     void SetMaxVideoBitrate(const uint64_t& _maxVideoBitrate);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 视频码率上限，不填代表不修改。
+                     * <p>视频码率上限，单位：kbps。不填代表不修改。</p>
                      */
                     uint64_t m_maxVideoBitrate;
                     bool m_maxVideoBitrateHasBeenSet;

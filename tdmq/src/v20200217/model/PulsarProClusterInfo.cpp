@@ -38,7 +38,8 @@ PulsarProClusterInfo::PulsarProClusterInfo() :
     m_deleteProtectionHasBeenSet(false),
     m_elasticTpsEnabledHasBeenSet(false),
     m_encryptionStatusHasBeenSet(false),
-    m_autoExpansionEnabledHasBeenSet(false)
+    m_autoExpansionEnabledHasBeenSet(false),
+    m_payModeHasBeenSet(false)
 {
 }
 
@@ -237,6 +238,16 @@ CoreInternalOutcome PulsarProClusterInfo::Deserialize(const rapidjson::Value &va
         m_autoExpansionEnabledHasBeenSet = true;
     }
 
+    if (value.HasMember("PayMode") && !value["PayMode"].IsNull())
+    {
+        if (!value["PayMode"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `PulsarProClusterInfo.PayMode` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_payMode = value["PayMode"].GetUint64();
+        m_payModeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -393,6 +404,14 @@ void PulsarProClusterInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "AutoExpansionEnabled";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_autoExpansionEnabled, allocator);
+    }
+
+    if (m_payModeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PayMode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_payMode, allocator);
     }
 
 }
@@ -684,5 +703,21 @@ void PulsarProClusterInfo::SetAutoExpansionEnabled(const int64_t& _autoExpansion
 bool PulsarProClusterInfo::AutoExpansionEnabledHasBeenSet() const
 {
     return m_autoExpansionEnabledHasBeenSet;
+}
+
+uint64_t PulsarProClusterInfo::GetPayMode() const
+{
+    return m_payMode;
+}
+
+void PulsarProClusterInfo::SetPayMode(const uint64_t& _payMode)
+{
+    m_payMode = _payMode;
+    m_payModeHasBeenSet = true;
+}
+
+bool PulsarProClusterInfo::PayModeHasBeenSet() const
+{
+    return m_payModeHasBeenSet;
 }
 

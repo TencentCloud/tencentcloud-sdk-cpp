@@ -111,31 +111,6 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DashBoardConf <p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
-                     * 
-                     */
-                    std::string GetDashBoardConf() const;
-
-                    /**
-                     * 设置<p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _dashBoardConf <p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
-                     * 
-                     */
-                    void SetDashBoardConf(const std::string& _dashBoardConf);
-
-                    /**
-                     * 判断参数 DashBoardConf 是否已赋值
-                     * @return DashBoardConf 是否已赋值
-                     * 
-                     */
-                    bool DashBoardConfHasBeenSet() const;
-
-                    /**
                      * 获取<p>结果数据</p>
                      * @return Data <p>结果数据</p>
                      * 
@@ -263,13 +238,6 @@ namespace TencentCloud
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
-
-                    /**
-                     * <p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
-                     */
-                    std::string m_dashBoardConf;
-                    bool m_dashBoardConfHasBeenSet;
 
                     /**
                      * <p>结果数据</p>

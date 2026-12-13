@@ -235,6 +235,48 @@ namespace TencentCloud
                      */
                     bool UserReceiveTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+                     * @return SubError <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+                     * 
+                     */
+                    std::string GetSubError() const;
+
+                    /**
+                     * 设置<p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+                     * @param _subError <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+                     * 
+                     */
+                    void SetSubError(const std::string& _subError);
+
+                    /**
+                     * 判断参数 SubError 是否已赋值
+                     * @return SubError 是否已赋值
+                     * 
+                     */
+                    bool SubErrorHasBeenSet() const;
+
+                    /**
+                     * 获取<p>子错误码对应的失败原因描述</p>
+                     * @return SubErrorDesc <p>子错误码对应的失败原因描述</p>
+                     * 
+                     */
+                    std::string GetSubErrorDesc() const;
+
+                    /**
+                     * 设置<p>子错误码对应的失败原因描述</p>
+                     * @param _subErrorDesc <p>子错误码对应的失败原因描述</p>
+                     * 
+                     */
+                    void SetSubErrorDesc(const std::string& _subErrorDesc);
+
+                    /**
+                     * 判断参数 SubErrorDesc 是否已赋值
+                     * @return SubErrorDesc 是否已赋值
+                     * 
+                     */
+                    bool SubErrorDescHasBeenSet() const;
+
                 private:
 
                     /**
@@ -290,6 +332,18 @@ namespace TencentCloud
                      */
                     uint64_t m_userReceiveTime;
                     bool m_userReceiveTimeHasBeenSet;
+
+                    /**
+                     * <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+                     */
+                    std::string m_subError;
+                    bool m_subErrorHasBeenSet;
+
+                    /**
+                     * <p>子错误码对应的失败原因描述</p>
+                     */
+                    std::string m_subErrorDesc;
+                    bool m_subErrorDescHasBeenSet;
 
                 };
             }

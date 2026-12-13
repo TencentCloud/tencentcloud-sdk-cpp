@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户注册的所有Appid和应用名称
-                     * @return Data 用户注册的所有Appid和应用名称
+                     * 获取<p>用户注册的所有Appid和应用名称</p>
+                     * @return Data <p>用户注册的所有Appid和应用名称</p>
                      * 
                      */
                     std::vector<CaptchaUserAllAppId> GetData() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DataHasBeenSet() const;
 
                     /**
-                     * 获取成功返回 0  其它失败
-                     * @return CaptchaCode 成功返回 0  其它失败
+                     * 获取<p>成功返回 0  其它失败</p>
+                     * @return CaptchaCode <p>成功返回 0  其它失败</p>
                      * 
                      */
                     int64_t GetCaptchaCode() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool CaptchaCodeHasBeenSet() const;
 
                     /**
-                     * 获取返回操作信息
-                     * @return CaptchaMsg 返回操作信息
+                     * 获取<p>返回操作信息</p>
+                     * @return CaptchaMsg <p>返回操作信息</p>
                      * 
                      */
                     std::string GetCaptchaMsg() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 用户注册的所有Appid和应用名称
+                     * <p>用户注册的所有Appid和应用名称</p>
                      */
                     std::vector<CaptchaUserAllAppId> m_data;
                     bool m_dataHasBeenSet;
 
                     /**
-                     * 成功返回 0  其它失败
+                     * <p>成功返回 0  其它失败</p>
                      */
                     int64_t m_captchaCode;
                     bool m_captchaCodeHasBeenSet;
 
                     /**
-                     * 返回操作信息
+                     * <p>返回操作信息</p>
                      */
                     std::string m_captchaMsg;
                     bool m_captchaMsgHasBeenSet;

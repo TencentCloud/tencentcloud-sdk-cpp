@@ -28,7 +28,8 @@ AdaptiveDynamicStreamingTaskInput::AdaptiveDynamicStreamingTaskInput() :
     m_blindWatermarkHasBeenSet(false),
     m_subtitleSetHasBeenSet(false),
     m_subtitleInfoSetHasBeenSet(false),
-    m_drmInfoHasBeenSet(false)
+    m_drmInfoHasBeenSet(false),
+    m_outputObjectPathHasBeenSet(false)
 {
 }
 
@@ -168,6 +169,16 @@ CoreInternalOutcome AdaptiveDynamicStreamingTaskInput::Deserialize(const rapidjs
         m_drmInfoHasBeenSet = true;
     }
 
+    if (value.HasMember("OutputObjectPath") && !value["OutputObjectPath"].IsNull())
+    {
+        if (!value["OutputObjectPath"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AdaptiveDynamicStreamingTaskInput.OutputObjectPath` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_outputObjectPath = string(value["OutputObjectPath"].GetString());
+        m_outputObjectPathHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -260,6 +271,14 @@ void AdaptiveDynamicStreamingTaskInput::ToJsonObject(rapidjson::Value &value, ra
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_drmInfo.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_outputObjectPathHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OutputObjectPath";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_outputObjectPath.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -391,5 +410,21 @@ void AdaptiveDynamicStreamingTaskInput::SetDrmInfo(const ThirdPartyDrmInfo& _drm
 bool AdaptiveDynamicStreamingTaskInput::DrmInfoHasBeenSet() const
 {
     return m_drmInfoHasBeenSet;
+}
+
+string AdaptiveDynamicStreamingTaskInput::GetOutputObjectPath() const
+{
+    return m_outputObjectPath;
+}
+
+void AdaptiveDynamicStreamingTaskInput::SetOutputObjectPath(const string& _outputObjectPath)
+{
+    m_outputObjectPath = _outputObjectPath;
+    m_outputObjectPathHasBeenSet = true;
+}
+
+bool AdaptiveDynamicStreamingTaskInput::OutputObjectPathHasBeenSet() const
+{
+    return m_outputObjectPathHasBeenSet;
 }
 

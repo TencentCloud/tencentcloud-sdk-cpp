@@ -21,7 +21,9 @@ using namespace TencentCloud::Vod::V20180717::Model;
 using namespace std;
 
 AigcImageTaskOutput::AigcImageTaskOutput() :
-    m_fileInfosHasBeenSet(false)
+    m_fileInfosHasBeenSet(false),
+    m_usageHasBeenSet(false),
+    m_svgUsageHasBeenSet(false)
 {
 }
 
@@ -50,6 +52,40 @@ CoreInternalOutcome AigcImageTaskOutput::Deserialize(const rapidjson::Value &val
         m_fileInfosHasBeenSet = true;
     }
 
+    if (value.HasMember("Usage") && !value["Usage"].IsNull())
+    {
+        if (!value["Usage"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AigcImageTaskOutput.Usage` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_usage.Deserialize(value["Usage"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_usageHasBeenSet = true;
+    }
+
+    if (value.HasMember("SvgUsage") && !value["SvgUsage"].IsNull())
+    {
+        if (!value["SvgUsage"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `AigcImageTaskOutput.SvgUsage` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_svgUsage.Deserialize(value["SvgUsage"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_svgUsageHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +108,24 @@ void AigcImageTaskOutput::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         }
     }
 
+    if (m_usageHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Usage";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_usage.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_svgUsageHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SvgUsage";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_svgUsage.ToJsonObject(value[key.c_str()], allocator);
+    }
+
 }
 
 
@@ -89,5 +143,37 @@ void AigcImageTaskOutput::SetFileInfos(const vector<AigcImageTaskOutputFileInfo>
 bool AigcImageTaskOutput::FileInfosHasBeenSet() const
 {
     return m_fileInfosHasBeenSet;
+}
+
+AigcImageTaskUsage AigcImageTaskOutput::GetUsage() const
+{
+    return m_usage;
+}
+
+void AigcImageTaskOutput::SetUsage(const AigcImageTaskUsage& _usage)
+{
+    m_usage = _usage;
+    m_usageHasBeenSet = true;
+}
+
+bool AigcImageTaskOutput::UsageHasBeenSet() const
+{
+    return m_usageHasBeenSet;
+}
+
+AigcImageTaskSvgUsage AigcImageTaskOutput::GetSvgUsage() const
+{
+    return m_svgUsage;
+}
+
+void AigcImageTaskOutput::SetSvgUsage(const AigcImageTaskSvgUsage& _svgUsage)
+{
+    m_svgUsage = _svgUsage;
+    m_svgUsageHasBeenSet = true;
+}
+
+bool AigcImageTaskOutput::SvgUsageHasBeenSet() const
+{
+    return m_svgUsageHasBeenSet;
 }
 

@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/tcb/v20180608/model/OrderInfo.h>
+#include <tencentcloud/tcb/v20180608/model/QpsConfig.h>
 
 
 namespace TencentCloud
@@ -404,6 +405,27 @@ namespace TencentCloud
                      */
                     bool EnvActivatedHasBeenSet() const;
 
+                    /**
+                     * 获取<p>环境QPS配置信息</p>
+                     * @return EnvQps <p>环境QPS配置信息</p>
+                     * 
+                     */
+                    QpsConfig GetEnvQps() const;
+
+                    /**
+                     * 设置<p>环境QPS配置信息</p>
+                     * @param _envQps <p>环境QPS配置信息</p>
+                     * 
+                     */
+                    void SetEnvQps(const QpsConfig& _envQps);
+
+                    /**
+                     * 判断参数 EnvQps 是否已赋值
+                     * @return EnvQps 是否已赋值
+                     * 
+                     */
+                    bool EnvQpsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -507,6 +529,12 @@ namespace TencentCloud
                      */
                     std::string m_envActivated;
                     bool m_envActivatedHasBeenSet;
+
+                    /**
+                     * <p>环境QPS配置信息</p>
+                     */
+                    QpsConfig m_envQps;
+                    bool m_envQpsHasBeenSet;
 
                 };
             }

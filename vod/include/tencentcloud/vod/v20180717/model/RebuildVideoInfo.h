@@ -46,7 +46,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 音画质重生视频控制控制信息。
+                * 音画质重生视频控制信息。
                 */
                 class RebuildVideoInfo : public AbstractModel
                 {

@@ -26,7 +26,8 @@ RocketMQGroupConfig::RocketMQGroupConfig() :
     m_consumeBroadcastEnableHasBeenSet(false),
     m_consumeEnableHasBeenSet(false),
     m_remarkHasBeenSet(false),
-    m_consumerGroupTypeHasBeenSet(false)
+    m_consumerGroupTypeHasBeenSet(false),
+    m_tagListHasBeenSet(false)
 {
 }
 
@@ -95,6 +96,26 @@ CoreInternalOutcome RocketMQGroupConfig::Deserialize(const rapidjson::Value &val
         m_consumerGroupTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("TagList") && !value["TagList"].IsNull())
+    {
+        if (!value["TagList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `RocketMQGroupConfig.TagList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["TagList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            Tag item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_tagList.push_back(item);
+        }
+        m_tagListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -148,6 +169,21 @@ void RocketMQGroupConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         string key = "ConsumerGroupType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_consumerGroupType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tagListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TagList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_tagList.begin(); itr != m_tagList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -247,5 +283,21 @@ void RocketMQGroupConfig::SetConsumerGroupType(const string& _consumerGroupType)
 bool RocketMQGroupConfig::ConsumerGroupTypeHasBeenSet() const
 {
     return m_consumerGroupTypeHasBeenSet;
+}
+
+vector<Tag> RocketMQGroupConfig::GetTagList() const
+{
+    return m_tagList;
+}
+
+void RocketMQGroupConfig::SetTagList(const vector<Tag>& _tagList)
+{
+    m_tagList = _tagList;
+    m_tagListHasBeenSet = true;
+}
+
+bool RocketMQGroupConfig::TagListHasBeenSet() const
+{
+    return m_tagListHasBeenSet;
 }
 

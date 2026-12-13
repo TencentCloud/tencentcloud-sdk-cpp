@@ -22,7 +22,8 @@ using namespace std;
 
 FunctionInfo::FunctionInfo() :
     m_namespaceHasBeenSet(false),
-    m_regionHasBeenSet(false)
+    m_regionHasBeenSet(false),
+    m_backendHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,16 @@ CoreInternalOutcome FunctionInfo::Deserialize(const rapidjson::Value &value)
         m_regionHasBeenSet = true;
     }
 
+    if (value.HasMember("Backend") && !value["Backend"].IsNull())
+    {
+        if (!value["Backend"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `FunctionInfo.Backend` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_backend = string(value["Backend"].GetString());
+        m_backendHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +83,14 @@ void FunctionInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         string key = "Region";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_region.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_backendHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Backend";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_backend.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +126,21 @@ void FunctionInfo::SetRegion(const string& _region)
 bool FunctionInfo::RegionHasBeenSet() const
 {
     return m_regionHasBeenSet;
+}
+
+string FunctionInfo::GetBackend() const
+{
+    return m_backend;
+}
+
+void FunctionInfo::SetBackend(const string& _backend)
+{
+    m_backend = _backend;
+    m_backendHasBeenSet = true;
+}
+
+bool FunctionInfo::BackendHasBeenSet() const
+{
+    return m_backendHasBeenSet;
 }
 

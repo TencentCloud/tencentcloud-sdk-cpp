@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tdmq/v20200217/model/Tag.h>
 
 
 namespace TencentCloud
@@ -47,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取命名空间
-                     * @return Namespace 命名空间
+                     * 获取<p>命名空间</p>
+                     * @return Namespace <p>命名空间</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置命名空间
-                     * @param _namespace 命名空间
+                     * 设置<p>命名空间</p>
+                     * @param _namespace <p>命名空间</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -68,15 +69,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取消费组名称
-                     * @return GroupName 消费组名称
+                     * 获取<p>消费组名称</p>
+                     * @return GroupName <p>消费组名称</p>
                      * 
                      */
                     std::string GetGroupName() const;
 
                     /**
-                     * 设置消费组名称
-                     * @param _groupName 消费组名称
+                     * 设置<p>消费组名称</p>
+                     * @param _groupName <p>消费组名称</p>
                      * 
                      */
                     void SetGroupName(const std::string& _groupName);
@@ -89,15 +90,15 @@ namespace TencentCloud
                     bool GroupNameHasBeenSet() const;
 
                     /**
-                     * 获取是否开启广播消费
-                     * @return ConsumeBroadcastEnable 是否开启广播消费
+                     * 获取<p>是否开启广播消费</p>
+                     * @return ConsumeBroadcastEnable <p>是否开启广播消费</p>
                      * 
                      */
                     bool GetConsumeBroadcastEnable() const;
 
                     /**
-                     * 设置是否开启广播消费
-                     * @param _consumeBroadcastEnable 是否开启广播消费
+                     * 设置<p>是否开启广播消费</p>
+                     * @param _consumeBroadcastEnable <p>是否开启广播消费</p>
                      * 
                      */
                     void SetConsumeBroadcastEnable(const bool& _consumeBroadcastEnable);
@@ -110,15 +111,15 @@ namespace TencentCloud
                     bool ConsumeBroadcastEnableHasBeenSet() const;
 
                     /**
-                     * 获取是否开启消费
-                     * @return ConsumeEnable 是否开启消费
+                     * 获取<p>是否开启消费</p>
+                     * @return ConsumeEnable <p>是否开启消费</p>
                      * 
                      */
                     bool GetConsumeEnable() const;
 
                     /**
-                     * 设置是否开启消费
-                     * @param _consumeEnable 是否开启消费
+                     * 设置<p>是否开启消费</p>
+                     * @param _consumeEnable <p>是否开启消费</p>
                      * 
                      */
                     void SetConsumeEnable(const bool& _consumeEnable);
@@ -131,15 +132,15 @@ namespace TencentCloud
                     bool ConsumeEnableHasBeenSet() const;
 
                     /**
-                     * 获取备注信息
-                     * @return Remark 备注信息
+                     * 获取<p>备注信息</p>
+                     * @return Remark <p>备注信息</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置备注信息
-                     * @param _remark 备注信息
+                     * 设置<p>备注信息</p>
+                     * @param _remark <p>备注信息</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -152,23 +153,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取协议类型，支持以下枚举值
-TCP;
-HTTP;
-                     * @return ConsumerGroupType 协议类型，支持以下枚举值
-TCP;
-HTTP;
+                     * 获取<p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
+                     * @return ConsumerGroupType <p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
                      * 
                      */
                     std::string GetConsumerGroupType() const;
 
                     /**
-                     * 设置协议类型，支持以下枚举值
-TCP;
-HTTP;
-                     * @param _consumerGroupType 协议类型，支持以下枚举值
-TCP;
-HTTP;
+                     * 设置<p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
+                     * @param _consumerGroupType <p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
                      * 
                      */
                     void SetConsumerGroupType(const std::string& _consumerGroupType);
@@ -180,45 +173,70 @@ HTTP;
                      */
                     bool ConsumerGroupTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>绑定的标签列表</p>
+                     * @return TagList <p>绑定的标签列表</p>
+                     * 
+                     */
+                    std::vector<Tag> GetTagList() const;
+
+                    /**
+                     * 设置<p>绑定的标签列表</p>
+                     * @param _tagList <p>绑定的标签列表</p>
+                     * 
+                     */
+                    void SetTagList(const std::vector<Tag>& _tagList);
+
+                    /**
+                     * 判断参数 TagList 是否已赋值
+                     * @return TagList 是否已赋值
+                     * 
+                     */
+                    bool TagListHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 命名空间
+                     * <p>命名空间</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 消费组名称
+                     * <p>消费组名称</p>
                      */
                     std::string m_groupName;
                     bool m_groupNameHasBeenSet;
 
                     /**
-                     * 是否开启广播消费
+                     * <p>是否开启广播消费</p>
                      */
                     bool m_consumeBroadcastEnable;
                     bool m_consumeBroadcastEnableHasBeenSet;
 
                     /**
-                     * 是否开启消费
+                     * <p>是否开启消费</p>
                      */
                     bool m_consumeEnable;
                     bool m_consumeEnableHasBeenSet;
 
                     /**
-                     * 备注信息
+                     * <p>备注信息</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * 协议类型，支持以下枚举值
-TCP;
-HTTP;
+                     * <p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
                      */
                     std::string m_consumerGroupType;
                     bool m_consumerGroupTypeHasBeenSet;
+
+                    /**
+                     * <p>绑定的标签列表</p>
+                     */
+                    std::vector<Tag> m_tagList;
+                    bool m_tagListHasBeenSet;
 
                 };
             }

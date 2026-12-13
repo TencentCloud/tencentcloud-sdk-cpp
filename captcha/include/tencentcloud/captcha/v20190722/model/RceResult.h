@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户ID
-                     * @return UserId 用户ID
+                     * 获取<p>用户ID</p>
+                     * @return UserId <p>用户ID</p>
                      * 
                      */
                     std::string GetUserId() const;
 
                     /**
-                     * 设置用户ID
-                     * @param _userId 用户ID
+                     * 设置<p>用户ID</p>
+                     * @param _userId <p>用户ID</p>
                      * 
                      */
                     void SetUserId(const std::string& _userId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UserIdHasBeenSet() const;
 
                     /**
-                     * 获取操作时间戳
-                     * @return PostTime 操作时间戳
+                     * 获取<p>操作时间戳</p>
+                     * @return PostTime <p>操作时间戳</p>
                      * 
                      */
                     int64_t GetPostTime() const;
 
                     /**
-                     * 设置操作时间戳
-                     * @param _postTime 操作时间戳
+                     * 设置<p>操作时间戳</p>
+                     * @param _postTime <p>操作时间戳</p>
                      * 
                      */
                     void SetPostTime(const int64_t& _postTime);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PostTimeHasBeenSet() const;
 
                     /**
-                     * 获取业务参数
-                     * @return AssociateAccount 业务参数
+                     * 获取<p>业务参数</p>
+                     * @return AssociateAccount <p>业务参数</p>
                      * 
                      */
                     std::string GetAssociateAccount() const;
 
                     /**
-                     * 设置业务参数
-                     * @param _associateAccount 业务参数
+                     * 设置<p>业务参数</p>
+                     * @param _associateAccount <p>业务参数</p>
                      * 
                      */
                     void SetAssociateAccount(const std::string& _associateAccount);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AssociateAccountHasBeenSet() const;
 
                     /**
-                     * 获取用户Ip
-                     * @return UserIp 用户Ip
+                     * 获取<p>用户Ip</p>
+                     * @return UserIp <p>用户Ip</p>
                      * 
                      */
                     std::string GetUserIp() const;
 
                     /**
-                     * 设置用户Ip
-                     * @param _userIp 用户Ip
+                     * 设置<p>用户Ip</p>
+                     * @param _userIp <p>用户Ip</p>
                      * 
                      */
                     void SetUserIp(const std::string& _userIp);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool UserIpHasBeenSet() const;
 
                     /**
-                     * 获取风险等级
-                     * @return RiskLevel 风险等级
+                     * 获取<p>风险等级</p>
+                     * @return RiskLevel <p>风险等级</p>
                      * 
                      */
                     std::string GetRiskLevel() const;
 
                     /**
-                     * 设置风险等级
-                     * @param _riskLevel 风险等级
+                     * 设置<p>风险等级</p>
+                     * @param _riskLevel <p>风险等级</p>
                      * 
                      */
                     void SetRiskLevel(const std::string& _riskLevel);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool RiskLevelHasBeenSet() const;
 
                     /**
-                     * 获取风险类型
-                     * @return RiskType 风险类型
+                     * 获取<p>风险类型</p>
+                     * @return RiskType <p>风险类型</p>
                      * 
                      */
                     std::vector<int64_t> GetRiskType() const;
 
                     /**
-                     * 设置风险类型
-                     * @param _riskType 风险类型
+                     * 设置<p>风险类型</p>
+                     * @param _riskType <p>风险类型</p>
                      * 
                      */
                     void SetRiskType(const std::vector<int64_t>& _riskType);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool RiskTypeHasBeenSet() const;
 
                     /**
-                     * 获取设备唯一ID
-                     * @return ConstId 设备唯一ID
+                     * 获取<p>设备唯一ID</p>
+                     * @return ConstId <p>设备唯一ID</p>
                      * 
                      */
                     std::string GetConstId() const;
 
                     /**
-                     * 设置设备唯一ID
-                     * @param _constId 设备唯一ID
+                     * 设置<p>设备唯一ID</p>
+                     * @param _constId <p>设备唯一ID</p>
                      * 
                      */
                     void SetConstId(const std::string& _constId);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool ConstIdHasBeenSet() const;
 
                     /**
-                     * 获取风险扩展参数
-                     * @return RiskInformation 风险扩展参数
+                     * 获取<p>风险扩展参数</p>
+                     * @return RiskInformation <p>风险扩展参数</p>
                      * 
                      */
                     std::string GetRiskInformation() const;
 
                     /**
-                     * 设置风险扩展参数
-                     * @param _riskInformation 风险扩展参数
+                     * 设置<p>风险扩展参数</p>
+                     * @param _riskInformation <p>风险扩展参数</p>
                      * 
                      */
                     void SetRiskInformation(const std::string& _riskInformation);
@@ -217,49 +217,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 用户ID
+                     * <p>用户ID</p>
                      */
                     std::string m_userId;
                     bool m_userIdHasBeenSet;
 
                     /**
-                     * 操作时间戳
+                     * <p>操作时间戳</p>
                      */
                     int64_t m_postTime;
                     bool m_postTimeHasBeenSet;
 
                     /**
-                     * 业务参数
+                     * <p>业务参数</p>
                      */
                     std::string m_associateAccount;
                     bool m_associateAccountHasBeenSet;
 
                     /**
-                     * 用户Ip
+                     * <p>用户Ip</p>
                      */
                     std::string m_userIp;
                     bool m_userIpHasBeenSet;
 
                     /**
-                     * 风险等级
+                     * <p>风险等级</p>
                      */
                     std::string m_riskLevel;
                     bool m_riskLevelHasBeenSet;
 
                     /**
-                     * 风险类型
+                     * <p>风险类型</p>
                      */
                     std::vector<int64_t> m_riskType;
                     bool m_riskTypeHasBeenSet;
 
                     /**
-                     * 设备唯一ID
+                     * <p>设备唯一ID</p>
                      */
                     std::string m_constId;
                     bool m_constIdHasBeenSet;
 
                     /**
-                     * 风险扩展参数
+                     * <p>风险扩展参数</p>
                      */
                     std::string m_riskInformation;
                     bool m_riskInformationHasBeenSet;

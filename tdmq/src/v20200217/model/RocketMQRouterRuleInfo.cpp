@@ -32,7 +32,9 @@ RocketMQRouterRuleInfo::RocketMQRouterRuleInfo() :
     m_tenRocketMQTargetHasBeenSet(false),
     m_aliasNameHasBeenSet(false),
     m_tenMQTTSourceHasBeenSet(false),
-    m_tenMQTTTargetHasBeenSet(false)
+    m_tenMQTTTargetHasBeenSet(false),
+    m_sourceNetworkConnectConfigHasBeenSet(false),
+    m_targetNetworkConnectConfigHasBeenSet(false)
 {
 }
 
@@ -217,6 +219,40 @@ CoreInternalOutcome RocketMQRouterRuleInfo::Deserialize(const rapidjson::Value &
         m_tenMQTTTargetHasBeenSet = true;
     }
 
+    if (value.HasMember("SourceNetworkConnectConfig") && !value["SourceNetworkConnectConfig"].IsNull())
+    {
+        if (!value["SourceNetworkConnectConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RocketMQRouterRuleInfo.SourceNetworkConnectConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_sourceNetworkConnectConfig.Deserialize(value["SourceNetworkConnectConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_sourceNetworkConnectConfigHasBeenSet = true;
+    }
+
+    if (value.HasMember("TargetNetworkConnectConfig") && !value["TargetNetworkConnectConfig"].IsNull())
+    {
+        if (!value["TargetNetworkConnectConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `RocketMQRouterRuleInfo.TargetNetworkConnectConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_targetNetworkConnectConfig.Deserialize(value["TargetNetworkConnectConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_targetNetworkConnectConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -326,6 +362,24 @@ void RocketMQRouterRuleInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_tenMQTTTarget.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_sourceNetworkConnectConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SourceNetworkConnectConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_sourceNetworkConnectConfig.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_targetNetworkConnectConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TargetNetworkConnectConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_targetNetworkConnectConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -521,5 +575,37 @@ void RocketMQRouterRuleInfo::SetTenMQTTTarget(const RouterTencentMQTTTarget& _te
 bool RocketMQRouterRuleInfo::TenMQTTTargetHasBeenSet() const
 {
     return m_tenMQTTTargetHasBeenSet;
+}
+
+RouterNetworkConnectConfig RocketMQRouterRuleInfo::GetSourceNetworkConnectConfig() const
+{
+    return m_sourceNetworkConnectConfig;
+}
+
+void RocketMQRouterRuleInfo::SetSourceNetworkConnectConfig(const RouterNetworkConnectConfig& _sourceNetworkConnectConfig)
+{
+    m_sourceNetworkConnectConfig = _sourceNetworkConnectConfig;
+    m_sourceNetworkConnectConfigHasBeenSet = true;
+}
+
+bool RocketMQRouterRuleInfo::SourceNetworkConnectConfigHasBeenSet() const
+{
+    return m_sourceNetworkConnectConfigHasBeenSet;
+}
+
+RouterNetworkConnectConfig RocketMQRouterRuleInfo::GetTargetNetworkConnectConfig() const
+{
+    return m_targetNetworkConnectConfig;
+}
+
+void RocketMQRouterRuleInfo::SetTargetNetworkConnectConfig(const RouterNetworkConnectConfig& _targetNetworkConnectConfig)
+{
+    m_targetNetworkConnectConfig = _targetNetworkConnectConfig;
+    m_targetNetworkConnectConfigHasBeenSet = true;
+}
+
+bool RocketMQRouterRuleInfo::TargetNetworkConnectConfigHasBeenSet() const
+{
+    return m_targetNetworkConnectConfigHasBeenSet;
 }
 

@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取音画质重生视频控制控制信息。
-                     * @return RebuildVideoInfo 音画质重生视频控制控制信息。
+                     * 获取<p>音画质重生视频控制信息。</p>
+                     * @return RebuildVideoInfo <p>音画质重生视频控制信息。</p>
                      * 
                      */
                     RebuildVideoInfo GetRebuildVideoInfo() const;
 
                     /**
-                     * 设置音画质重生视频控制控制信息。
-                     * @param _rebuildVideoInfo 音画质重生视频控制控制信息。
+                     * 设置<p>音画质重生视频控制信息。</p>
+                     * @param _rebuildVideoInfo <p>音画质重生视频控制信息。</p>
                      * 
                      */
                     void SetRebuildVideoInfo(const RebuildVideoInfo& _rebuildVideoInfo);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool RebuildVideoInfoHasBeenSet() const;
 
                     /**
-                     * 获取音画质重生音频控制控制信息。
-                     * @return RebuildAudioInfo 音画质重生音频控制控制信息。
+                     * 获取<p>音画质重生音频控制信息。</p>
+                     * @return RebuildAudioInfo <p>音画质重生音频控制信息。</p>
                      * 
                      */
                     RebuildAudioInfo GetRebuildAudioInfo() const;
 
                     /**
-                     * 设置音画质重生音频控制控制信息。
-                     * @param _rebuildAudioInfo 音画质重生音频控制控制信息。
+                     * 设置<p>音画质重生音频控制信息。</p>
+                     * @param _rebuildAudioInfo <p>音画质重生音频控制信息。</p>
                      * 
                      */
                     void SetRebuildAudioInfo(const RebuildAudioInfo& _rebuildAudioInfo);
@@ -328,13 +328,13 @@ namespace TencentCloud
                     bool m_commentHasBeenSet;
 
                     /**
-                     * 音画质重生视频控制控制信息。
+                     * <p>音画质重生视频控制信息。</p>
                      */
                     RebuildVideoInfo m_rebuildVideoInfo;
                     bool m_rebuildVideoInfoHasBeenSet;
 
                     /**
-                     * 音画质重生音频控制控制信息。
+                     * <p>音画质重生音频控制信息。</p>
                      */
                     RebuildAudioInfo m_rebuildAudioInfo;
                     bool m_rebuildAudioInfoHasBeenSet;

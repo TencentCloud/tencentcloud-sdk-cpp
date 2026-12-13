@@ -196,6 +196,31 @@ namespace TencentCloud
                      */
                     bool TargetProduceConcurrentThreadCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return AliYunServerlessPublicEndpoint <p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    bool GetAliYunServerlessPublicEndpoint() const;
+
+                    /**
+                     * 设置<p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _aliYunServerlessPublicEndpoint <p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetAliYunServerlessPublicEndpoint(const bool& _aliYunServerlessPublicEndpoint);
+
+                    /**
+                     * 判断参数 AliYunServerlessPublicEndpoint 是否已赋值
+                     * @return AliYunServerlessPublicEndpoint 是否已赋值
+                     * 
+                     */
+                    bool AliYunServerlessPublicEndpointHasBeenSet() const;
+
                 private:
 
                     /**
@@ -239,6 +264,13 @@ namespace TencentCloud
                      */
                     int64_t m_targetProduceConcurrentThreadCount;
                     bool m_targetProduceConcurrentThreadCountHasBeenSet;
+
+                    /**
+                     * <p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    bool m_aliYunServerlessPublicEndpoint;
+                    bool m_aliYunServerlessPublicEndpointHasBeenSet;
 
                 };
             }

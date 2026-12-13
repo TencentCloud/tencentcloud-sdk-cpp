@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取界面风格
-                     * @return SchemeColor 界面风格
+                     * 获取<p>界面风格</p>
+                     * @return SchemeColor <p>界面风格</p>
                      * 
                      */
                     std::string GetSchemeColor() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SchemeColorHasBeenSet() const;
 
                     /**
-                     * 获取语言
-                     * @return Language 语言
+                     * 获取<p>语言</p>
+                     * @return Language <p>语言</p>
                      * 
                      */
                     int64_t GetLanguage() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool LanguageHasBeenSet() const;
 
                     /**
-                     * 获取场景
-                     * @return SceneType 场景
+                     * 获取<p>场景</p>
+                     * @return SceneType <p>场景</p>
                      * 
                      */
                     int64_t GetSceneType() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool SceneTypeHasBeenSet() const;
 
                     /**
-                     * 获取防控风险等级
-                     * @return EvilInterceptGrade 防控风险等级
+                     * 获取<p>防控风险等级</p>
+                     * @return EvilInterceptGrade <p>防控风险等级</p>
                      * 
                      */
                     int64_t GetEvilInterceptGrade() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool EvilInterceptGradeHasBeenSet() const;
 
                     /**
-                     * 获取智能验证
-                     * @return SmartVerify 智能验证
+                     * 获取<p>智能验证</p>
+                     * @return SmartVerify <p>智能验证</p>
                      * 
                      */
                     int64_t GetSmartVerify() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool SmartVerifyHasBeenSet() const;
 
                     /**
-                     * 获取智能引擎
-                     * @return SmartEngine 智能引擎
+                     * 获取<p>智能引擎</p>
+                     * @return SmartEngine <p>智能引擎</p>
                      * 
                      */
                     int64_t GetSmartEngine() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool SmartEngineHasBeenSet() const;
 
                     /**
-                     * 获取验证码类型
-                     * @return CapType 验证码类型
+                     * 获取<p>验证码类型</p>
+                     * @return CapType <p>验证码类型</p>
                      * 
                      */
                     int64_t GetCapType() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool CapTypeHasBeenSet() const;
 
                     /**
-                     * 获取应用名称
-                     * @return AppName 应用名称
+                     * 获取<p>应用名称</p>
+                     * @return AppName <p>应用名称</p>
                      * 
                      */
                     std::string GetAppName() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool AppNameHasBeenSet() const;
 
                     /**
-                     * 获取域名限制
-                     * @return DomainLimit 域名限制
+                     * 获取<p>域名限制</p>
+                     * @return DomainLimit <p>域名限制</p>
                      * 
                      */
                     std::string GetDomainLimit() const;
@@ -170,9 +170,9 @@ namespace TencentCloud
                     bool DomainLimitHasBeenSet() const;
 
                     /**
-                     * 获取邮件告警
+                     * 获取<p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MailAlarm 邮件告警
+                     * @return MailAlarm <p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -186,8 +186,8 @@ namespace TencentCloud
                     bool MailAlarmHasBeenSet() const;
 
                     /**
-                     * 获取流量控制
-                     * @return TrafficThreshold 流量控制
+                     * 获取<p>流量控制</p>
+                     * @return TrafficThreshold <p>流量控制</p>
                      * 
                      */
                     int64_t GetTrafficThreshold() const;
@@ -200,8 +200,8 @@ namespace TencentCloud
                     bool TrafficThresholdHasBeenSet() const;
 
                     /**
-                     * 获取加密key
-                     * @return EncryptKey 加密key
+                     * 获取<p>加密key</p>
+                     * @return EncryptKey <p>加密key</p>
                      * 
                      */
                     std::string GetEncryptKey() const;
@@ -214,8 +214,8 @@ namespace TencentCloud
                     bool EncryptKeyHasBeenSet() const;
 
                     /**
-                     * 获取是否全屏
-                     * @return TopFullScreen 是否全屏
+                     * 获取<p>是否全屏</p>
+                     * @return TopFullScreen <p>是否全屏</p>
                      * 
                      */
                     int64_t GetTopFullScreen() const;
@@ -228,8 +228,8 @@ namespace TencentCloud
                     bool TopFullScreenHasBeenSet() const;
 
                     /**
-                     * 获取成功返回0 其它失败
-                     * @return CaptchaCode 成功返回0 其它失败
+                     * 获取<p>成功返回0 其它失败</p>
+                     * @return CaptchaCode <p>成功返回0 其它失败</p>
                      * 
                      */
                     int64_t GetCaptchaCode() const;
@@ -242,8 +242,8 @@ namespace TencentCloud
                     bool CaptchaCodeHasBeenSet() const;
 
                     /**
-                     * 获取返回操作信息
-                     * @return CaptchaMsg 返回操作信息
+                     * 获取<p>返回操作信息</p>
+                     * @return CaptchaMsg <p>返回操作信息</p>
                      * 
                      */
                     std::string GetCaptchaMsg() const;
@@ -258,92 +258,92 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 界面风格
+                     * <p>界面风格</p>
                      */
                     std::string m_schemeColor;
                     bool m_schemeColorHasBeenSet;
 
                     /**
-                     * 语言
+                     * <p>语言</p>
                      */
                     int64_t m_language;
                     bool m_languageHasBeenSet;
 
                     /**
-                     * 场景
+                     * <p>场景</p>
                      */
                     int64_t m_sceneType;
                     bool m_sceneTypeHasBeenSet;
 
                     /**
-                     * 防控风险等级
+                     * <p>防控风险等级</p>
                      */
                     int64_t m_evilInterceptGrade;
                     bool m_evilInterceptGradeHasBeenSet;
 
                     /**
-                     * 智能验证
+                     * <p>智能验证</p>
                      */
                     int64_t m_smartVerify;
                     bool m_smartVerifyHasBeenSet;
 
                     /**
-                     * 智能引擎
+                     * <p>智能引擎</p>
                      */
                     int64_t m_smartEngine;
                     bool m_smartEngineHasBeenSet;
 
                     /**
-                     * 验证码类型
+                     * <p>验证码类型</p>
                      */
                     int64_t m_capType;
                     bool m_capTypeHasBeenSet;
 
                     /**
-                     * 应用名称
+                     * <p>应用名称</p>
                      */
                     std::string m_appName;
                     bool m_appNameHasBeenSet;
 
                     /**
-                     * 域名限制
+                     * <p>域名限制</p>
                      */
                     std::string m_domainLimit;
                     bool m_domainLimitHasBeenSet;
 
                     /**
-                     * 邮件告警
+                     * <p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<std::string> m_mailAlarm;
                     bool m_mailAlarmHasBeenSet;
 
                     /**
-                     * 流量控制
+                     * <p>流量控制</p>
                      */
                     int64_t m_trafficThreshold;
                     bool m_trafficThresholdHasBeenSet;
 
                     /**
-                     * 加密key
+                     * <p>加密key</p>
                      */
                     std::string m_encryptKey;
                     bool m_encryptKeyHasBeenSet;
 
                     /**
-                     * 是否全屏
+                     * <p>是否全屏</p>
                      */
                     int64_t m_topFullScreen;
                     bool m_topFullScreenHasBeenSet;
 
                     /**
-                     * 成功返回0 其它失败
+                     * <p>成功返回0 其它失败</p>
                      */
                     int64_t m_captchaCode;
                     bool m_captchaCodeHasBeenSet;
 
                     /**
-                     * 返回操作信息
+                     * <p>返回操作信息</p>
                      */
                     std::string m_captchaMsg;
                     bool m_captchaMsgHasBeenSet;

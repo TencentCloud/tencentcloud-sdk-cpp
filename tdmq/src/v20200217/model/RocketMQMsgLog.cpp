@@ -28,7 +28,8 @@ RocketMQMsgLog::RocketMQMsgLog() :
     m_produceTimeHasBeenSet(false),
     m_pulsarMsgIdHasBeenSet(false),
     m_deadLetterResendTimesHasBeenSet(false),
-    m_resendSuccessCountHasBeenSet(false)
+    m_resendSuccessCountHasBeenSet(false),
+    m_enterDeadLetterTimeHasBeenSet(false)
 {
 }
 
@@ -117,6 +118,16 @@ CoreInternalOutcome RocketMQMsgLog::Deserialize(const rapidjson::Value &value)
         m_resendSuccessCountHasBeenSet = true;
     }
 
+    if (value.HasMember("EnterDeadLetterTime") && !value["EnterDeadLetterTime"].IsNull())
+    {
+        if (!value["EnterDeadLetterTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RocketMQMsgLog.EnterDeadLetterTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_enterDeadLetterTime = string(value["EnterDeadLetterTime"].GetString());
+        m_enterDeadLetterTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -186,6 +197,14 @@ void RocketMQMsgLog::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "ResendSuccessCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_resendSuccessCount, allocator);
+    }
+
+    if (m_enterDeadLetterTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnterDeadLetterTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_enterDeadLetterTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -317,5 +336,21 @@ void RocketMQMsgLog::SetResendSuccessCount(const int64_t& _resendSuccessCount)
 bool RocketMQMsgLog::ResendSuccessCountHasBeenSet() const
 {
     return m_resendSuccessCountHasBeenSet;
+}
+
+string RocketMQMsgLog::GetEnterDeadLetterTime() const
+{
+    return m_enterDeadLetterTime;
+}
+
+void RocketMQMsgLog::SetEnterDeadLetterTime(const string& _enterDeadLetterTime)
+{
+    m_enterDeadLetterTime = _enterDeadLetterTime;
+    m_enterDeadLetterTimeHasBeenSet = true;
+}
+
+bool RocketMQMsgLog::EnterDeadLetterTimeHasBeenSet() const
+{
+    return m_enterDeadLetterTimeHasBeenSet;
 }
 

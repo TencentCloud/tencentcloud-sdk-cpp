@@ -29,7 +29,9 @@ SendRecord::SendRecord() :
     m_isoCodeHasBeenSet(false),
     m_contentHasBeenSet(false),
     m_sendTimeHasBeenSet(false),
-    m_userReceiveTimeHasBeenSet(false)
+    m_userReceiveTimeHasBeenSet(false),
+    m_subErrorHasBeenSet(false),
+    m_subErrorDescHasBeenSet(false)
 {
 }
 
@@ -128,6 +130,26 @@ CoreInternalOutcome SendRecord::Deserialize(const rapidjson::Value &value)
         m_userReceiveTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("SubError") && !value["SubError"].IsNull())
+    {
+        if (!value["SubError"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SendRecord.SubError` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_subError = string(value["SubError"].GetString());
+        m_subErrorHasBeenSet = true;
+    }
+
+    if (value.HasMember("SubErrorDesc") && !value["SubErrorDesc"].IsNull())
+    {
+        if (!value["SubErrorDesc"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SendRecord.SubErrorDesc` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_subErrorDesc = string(value["SubErrorDesc"].GetString());
+        m_subErrorDescHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -205,6 +227,22 @@ void SendRecord::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "UserReceiveTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_userReceiveTime, allocator);
+    }
+
+    if (m_subErrorHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubError";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_subError.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subErrorDescHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubErrorDesc";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_subErrorDesc.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -352,5 +390,37 @@ void SendRecord::SetUserReceiveTime(const uint64_t& _userReceiveTime)
 bool SendRecord::UserReceiveTimeHasBeenSet() const
 {
     return m_userReceiveTimeHasBeenSet;
+}
+
+string SendRecord::GetSubError() const
+{
+    return m_subError;
+}
+
+void SendRecord::SetSubError(const string& _subError)
+{
+    m_subError = _subError;
+    m_subErrorHasBeenSet = true;
+}
+
+bool SendRecord::SubErrorHasBeenSet() const
+{
+    return m_subErrorHasBeenSet;
+}
+
+string SendRecord::GetSubErrorDesc() const
+{
+    return m_subErrorDesc;
+}
+
+void SendRecord::SetSubErrorDesc(const string& _subErrorDesc)
+{
+    m_subErrorDesc = _subErrorDesc;
+    m_subErrorDescHasBeenSet = true;
+}
+
+bool SendRecord::SubErrorDescHasBeenSet() const
+{
+    return m_subErrorDescHasBeenSet;
 }
 

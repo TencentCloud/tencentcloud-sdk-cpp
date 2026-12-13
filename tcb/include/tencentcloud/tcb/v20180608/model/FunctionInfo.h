@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取命名空间
-                     * @return Namespace 命名空间
+                     * 获取<p>命名空间</p>
+                     * @return Namespace <p>命名空间</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置命名空间
-                     * @param _namespace 命名空间
+                     * 设置<p>命名空间</p>
+                     * @param _namespace <p>命名空间</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -68,19 +68,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取所属地域。
-当前支持ap-shanghai
-                     * @return Region 所属地域。
-当前支持ap-shanghai
+                     * 获取<p>所属地域。<br>当前支持ap-shanghai</p>
+                     * @return Region <p>所属地域。<br>当前支持ap-shanghai</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置所属地域。
-当前支持ap-shanghai
-                     * @param _region 所属地域。
-当前支持ap-shanghai
+                     * 设置<p>所属地域。<br>当前支持ap-shanghai</p>
+                     * @param _region <p>所属地域。<br>当前支持ap-shanghai</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -92,20 +88,46 @@ namespace TencentCloud
                      */
                     bool RegionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>backend</p>
+                     * @return Backend <p>backend</p>
+                     * 
+                     */
+                    std::string GetBackend() const;
+
+                    /**
+                     * 设置<p>backend</p>
+                     * @param _backend <p>backend</p>
+                     * 
+                     */
+                    void SetBackend(const std::string& _backend);
+
+                    /**
+                     * 判断参数 Backend 是否已赋值
+                     * @return Backend 是否已赋值
+                     * 
+                     */
+                    bool BackendHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 命名空间
+                     * <p>命名空间</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * 所属地域。
-当前支持ap-shanghai
+                     * <p>所属地域。<br>当前支持ap-shanghai</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
+
+                    /**
+                     * <p>backend</p>
+                     */
+                    std::string m_backend;
+                    bool m_backendHasBeenSet;
 
                 };
             }

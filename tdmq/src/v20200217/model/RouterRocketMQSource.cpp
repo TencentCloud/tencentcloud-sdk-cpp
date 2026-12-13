@@ -30,7 +30,9 @@ RouterRocketMQSource::RouterRocketMQSource() :
     m_secretKeyHasBeenSet(false),
     m_topicHasBeenSet(false),
     m_namespaceHasBeenSet(false),
-    m_sourceConsumeConcurrentThreadCountHasBeenSet(false)
+    m_sourceConsumeConcurrentThreadCountHasBeenSet(false),
+    m_aliYunServerlessPublicEndpointHasBeenSet(false),
+    m_payloadSqlHasBeenSet(false)
 {
 }
 
@@ -139,6 +141,26 @@ CoreInternalOutcome RouterRocketMQSource::Deserialize(const rapidjson::Value &va
         m_sourceConsumeConcurrentThreadCountHasBeenSet = true;
     }
 
+    if (value.HasMember("AliYunServerlessPublicEndpoint") && !value["AliYunServerlessPublicEndpoint"].IsNull())
+    {
+        if (!value["AliYunServerlessPublicEndpoint"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `RouterRocketMQSource.AliYunServerlessPublicEndpoint` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_aliYunServerlessPublicEndpoint = value["AliYunServerlessPublicEndpoint"].GetBool();
+        m_aliYunServerlessPublicEndpointHasBeenSet = true;
+    }
+
+    if (value.HasMember("PayloadSql") && !value["PayloadSql"].IsNull())
+    {
+        if (!value["PayloadSql"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RouterRocketMQSource.PayloadSql` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_payloadSql = string(value["PayloadSql"].GetString());
+        m_payloadSqlHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -224,6 +246,22 @@ void RouterRocketMQSource::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         string key = "SourceConsumeConcurrentThreadCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_sourceConsumeConcurrentThreadCount, allocator);
+    }
+
+    if (m_aliYunServerlessPublicEndpointHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AliYunServerlessPublicEndpoint";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_aliYunServerlessPublicEndpoint, allocator);
+    }
+
+    if (m_payloadSqlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PayloadSql";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_payloadSql.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -387,5 +425,37 @@ void RouterRocketMQSource::SetSourceConsumeConcurrentThreadCount(const int64_t& 
 bool RouterRocketMQSource::SourceConsumeConcurrentThreadCountHasBeenSet() const
 {
     return m_sourceConsumeConcurrentThreadCountHasBeenSet;
+}
+
+bool RouterRocketMQSource::GetAliYunServerlessPublicEndpoint() const
+{
+    return m_aliYunServerlessPublicEndpoint;
+}
+
+void RouterRocketMQSource::SetAliYunServerlessPublicEndpoint(const bool& _aliYunServerlessPublicEndpoint)
+{
+    m_aliYunServerlessPublicEndpoint = _aliYunServerlessPublicEndpoint;
+    m_aliYunServerlessPublicEndpointHasBeenSet = true;
+}
+
+bool RouterRocketMQSource::AliYunServerlessPublicEndpointHasBeenSet() const
+{
+    return m_aliYunServerlessPublicEndpointHasBeenSet;
+}
+
+string RouterRocketMQSource::GetPayloadSql() const
+{
+    return m_payloadSql;
+}
+
+void RouterRocketMQSource::SetPayloadSql(const string& _payloadSql)
+{
+    m_payloadSql = _payloadSql;
+    m_payloadSqlHasBeenSet = true;
+}
+
+bool RouterRocketMQSource::PayloadSqlHasBeenSet() const
+{
+    return m_payloadSqlHasBeenSet;
 }
 

@@ -72,6 +72,7 @@ set(es_public_header_model
   include/tencentcloud/es/v20180416/model/OtherConfig.h
   include/tencentcloud/es/v20180416/model/DescribeInstanceOperationsRequest.h
   include/tencentcloud/es/v20180416/model/LogstashInstanceInfo.h
+  include/tencentcloud/es/v20180416/model/GrayUpgradeOperation.h
   include/tencentcloud/es/v20180416/model/OperationDetail.h
   include/tencentcloud/es/v20180416/model/DiagnoseInstanceResponse.h
   include/tencentcloud/es/v20180416/model/CreateServerlessInstanceRequest.h
@@ -242,6 +243,7 @@ set(es_public_header_model
   include/tencentcloud/es/v20180416/model/CheckMigrateIndexMetaDataRequest.h
   include/tencentcloud/es/v20180416/model/EsDictionaryInfo.h
   include/tencentcloud/es/v20180416/model/DescribeLogstashPipelinesRequest.h
+  include/tencentcloud/es/v20180416/model/GrayNodeState.h
   include/tencentcloud/es/v20180416/model/DescribeForceMergeTaskResponse.h
   include/tencentcloud/es/v20180416/model/UpdateLogstashPipelineDescResponse.h
   include/tencentcloud/es/v20180416/model/DataStreamInfo.h
@@ -325,6 +327,7 @@ set(es_public_header_model
   include/tencentcloud/es/v20180416/model/DescribeServerlessMetricsResponse.h
   include/tencentcloud/es/v20180416/model/ExportIpTraceLogRequest.h
   include/tencentcloud/es/v20180416/model/SearchServerlessSpaceDataResponse.h
+  include/tencentcloud/es/v20180416/model/GrayBatch.h
   include/tencentcloud/es/v20180416/model/DescribeServerlessInstancesRequest.h
   include/tencentcloud/es/v20180416/model/InstallInstanceModelResponse.h
   include/tencentcloud/es/v20180416/model/KibanaNodeInfo.h
@@ -404,6 +407,7 @@ set(es_src
   src/v20180416/model/OtherConfig.cpp
   src/v20180416/model/DescribeInstanceOperationsRequest.cpp
   src/v20180416/model/LogstashInstanceInfo.cpp
+  src/v20180416/model/GrayUpgradeOperation.cpp
   src/v20180416/model/OperationDetail.cpp
   src/v20180416/model/DiagnoseInstanceResponse.cpp
   src/v20180416/model/CreateServerlessInstanceRequest.cpp
@@ -574,6 +578,7 @@ set(es_src
   src/v20180416/model/CheckMigrateIndexMetaDataRequest.cpp
   src/v20180416/model/EsDictionaryInfo.cpp
   src/v20180416/model/DescribeLogstashPipelinesRequest.cpp
+  src/v20180416/model/GrayNodeState.cpp
   src/v20180416/model/DescribeForceMergeTaskResponse.cpp
   src/v20180416/model/UpdateLogstashPipelineDescResponse.cpp
   src/v20180416/model/DataStreamInfo.cpp
@@ -657,6 +662,7 @@ set(es_src
   src/v20180416/model/DescribeServerlessMetricsResponse.cpp
   src/v20180416/model/ExportIpTraceLogRequest.cpp
   src/v20180416/model/SearchServerlessSpaceDataResponse.cpp
+  src/v20180416/model/GrayBatch.cpp
   src/v20180416/model/DescribeServerlessInstancesRequest.cpp
   src/v20180416/model/InstallInstanceModelResponse.cpp
   src/v20180416/model/KibanaNodeInfo.cpp

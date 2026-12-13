@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回码 0 成功，其它失败
-                     * @return CaptchaCode 返回码 0 成功，其它失败
+                     * 获取<p>返回码 0 成功，其它失败</p>
+                     * @return CaptchaCode <p>返回码 0 成功，其它失败</p>
                      * 
                      */
                     int64_t GetCaptchaCode() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool CaptchaCodeHasBeenSet() const;
 
                     /**
-                     * 获取返回操作信息
-                     * @return CaptchaMsg 返回操作信息
+                     * 获取<p>返回操作信息</p>
+                     * @return CaptchaMsg <p>返回操作信息</p>
                      * 
                      */
                     std::string GetCaptchaMsg() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回码 0 成功，其它失败
+                     * <p>返回码 0 成功，其它失败</p>
                      */
                     int64_t m_captchaCode;
                     bool m_captchaCodeHasBeenSet;
 
                     /**
-                     * 返回操作信息
+                     * <p>返回操作信息</p>
                      */
                     std::string m_captchaMsg;
                     bool m_captchaMsgHasBeenSet;

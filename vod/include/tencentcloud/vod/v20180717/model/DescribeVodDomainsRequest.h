@@ -43,19 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
-                     * @return Domains 域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
+                     * 获取<p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
+                     * @return Domains <p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
                      * 
                      */
                     std::vector<std::string> GetDomains() const;
 
                     /**
-                     * 设置域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
-                     * @param _domains 域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
+                     * 设置<p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
+                     * @param _domains <p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
                      * 
                      */
                     void SetDomains(const std::vector<std::string>& _domains);
@@ -133,8 +129,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
+                     * <p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
                      */
                     std::vector<std::string> m_domains;
                     bool m_domainsHasBeenSet;

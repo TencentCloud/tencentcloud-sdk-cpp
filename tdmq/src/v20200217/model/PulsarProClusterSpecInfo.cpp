@@ -33,7 +33,10 @@ PulsarProClusterSpecInfo::PulsarProClusterSpecInfo() :
     m_brokerMaxConnectionsHasBeenSet(false),
     m_brokerMaxConnectionsPerIpHasBeenSet(false),
     m_maximumElasticStorageHasBeenSet(false),
-    m_totalTpsHasBeenSet(false)
+    m_totalTpsHasBeenSet(false),
+    m_topicsPartitionsUsedHasBeenSet(false),
+    m_topicsUsedHasBeenSet(false),
+    m_maxTopicsUpperBoundHasBeenSet(false)
 {
 }
 
@@ -172,6 +175,36 @@ CoreInternalOutcome PulsarProClusterSpecInfo::Deserialize(const rapidjson::Value
         m_totalTpsHasBeenSet = true;
     }
 
+    if (value.HasMember("TopicsPartitionsUsed") && !value["TopicsPartitionsUsed"].IsNull())
+    {
+        if (!value["TopicsPartitionsUsed"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `PulsarProClusterSpecInfo.TopicsPartitionsUsed` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_topicsPartitionsUsed = value["TopicsPartitionsUsed"].GetInt64();
+        m_topicsPartitionsUsedHasBeenSet = true;
+    }
+
+    if (value.HasMember("TopicsUsed") && !value["TopicsUsed"].IsNull())
+    {
+        if (!value["TopicsUsed"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `PulsarProClusterSpecInfo.TopicsUsed` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_topicsUsed = value["TopicsUsed"].GetInt64();
+        m_topicsUsedHasBeenSet = true;
+    }
+
+    if (value.HasMember("MaxTopicsUpperBound") && !value["MaxTopicsUpperBound"].IsNull())
+    {
+        if (!value["MaxTopicsUpperBound"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `PulsarProClusterSpecInfo.MaxTopicsUpperBound` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_maxTopicsUpperBound = value["MaxTopicsUpperBound"].GetInt64();
+        m_maxTopicsUpperBoundHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -281,6 +314,30 @@ void PulsarProClusterSpecInfo::ToJsonObject(rapidjson::Value &value, rapidjson::
         string key = "TotalTps";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_totalTps, allocator);
+    }
+
+    if (m_topicsPartitionsUsedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TopicsPartitionsUsed";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_topicsPartitionsUsed, allocator);
+    }
+
+    if (m_topicsUsedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TopicsUsed";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_topicsUsed, allocator);
+    }
+
+    if (m_maxTopicsUpperBoundHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaxTopicsUpperBound";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_maxTopicsUpperBound, allocator);
     }
 
 }
@@ -492,5 +549,53 @@ void PulsarProClusterSpecInfo::SetTotalTps(const int64_t& _totalTps)
 bool PulsarProClusterSpecInfo::TotalTpsHasBeenSet() const
 {
     return m_totalTpsHasBeenSet;
+}
+
+int64_t PulsarProClusterSpecInfo::GetTopicsPartitionsUsed() const
+{
+    return m_topicsPartitionsUsed;
+}
+
+void PulsarProClusterSpecInfo::SetTopicsPartitionsUsed(const int64_t& _topicsPartitionsUsed)
+{
+    m_topicsPartitionsUsed = _topicsPartitionsUsed;
+    m_topicsPartitionsUsedHasBeenSet = true;
+}
+
+bool PulsarProClusterSpecInfo::TopicsPartitionsUsedHasBeenSet() const
+{
+    return m_topicsPartitionsUsedHasBeenSet;
+}
+
+int64_t PulsarProClusterSpecInfo::GetTopicsUsed() const
+{
+    return m_topicsUsed;
+}
+
+void PulsarProClusterSpecInfo::SetTopicsUsed(const int64_t& _topicsUsed)
+{
+    m_topicsUsed = _topicsUsed;
+    m_topicsUsedHasBeenSet = true;
+}
+
+bool PulsarProClusterSpecInfo::TopicsUsedHasBeenSet() const
+{
+    return m_topicsUsedHasBeenSet;
+}
+
+int64_t PulsarProClusterSpecInfo::GetMaxTopicsUpperBound() const
+{
+    return m_maxTopicsUpperBound;
+}
+
+void PulsarProClusterSpecInfo::SetMaxTopicsUpperBound(const int64_t& _maxTopicsUpperBound)
+{
+    m_maxTopicsUpperBound = _maxTopicsUpperBound;
+    m_maxTopicsUpperBoundHasBeenSet = true;
+}
+
+bool PulsarProClusterSpecInfo::MaxTopicsUpperBoundHasBeenSet() const
+{
+    return m_maxTopicsUpperBoundHasBeenSet;
 }
 

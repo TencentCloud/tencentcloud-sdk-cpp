@@ -285,6 +285,27 @@ namespace TencentCloud
                      */
                     bool SubtitleInfoSetHasBeenSet() const;
 
+                    /**
+                     * 获取<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+                     * @return OutputObjectPath <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+                     * 
+                     */
+                    std::string GetOutputObjectPath() const;
+
+                    /**
+                     * 设置<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+                     * @param _outputObjectPath <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+                     * 
+                     */
+                    void SetOutputObjectPath(const std::string& _outputObjectPath);
+
+                    /**
+                     * 判断参数 OutputObjectPath 是否已赋值
+                     * @return OutputObjectPath 是否已赋值
+                     * 
+                     */
+                    bool OutputObjectPathHasBeenSet() const;
+
                 private:
 
                     /**
@@ -352,6 +373,12 @@ namespace TencentCloud
                      */
                     std::vector<SubtitleInfoInput> m_subtitleInfoSet;
                     bool m_subtitleInfoSetHasBeenSet;
+
+                    /**
+                     * <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+                     */
+                    std::string m_outputObjectPath;
+                    bool m_outputObjectPathHasBeenSet;
 
                 };
             }

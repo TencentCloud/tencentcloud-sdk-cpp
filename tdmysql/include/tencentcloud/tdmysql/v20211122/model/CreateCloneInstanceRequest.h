@@ -191,6 +191,48 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
+                     * 获取<p>存储节点CPU核数</p>
+                     * @return StorageNodeCpu <p>存储节点CPU核数</p>
+                     * 
+                     */
+                    int64_t GetStorageNodeCpu() const;
+
+                    /**
+                     * 设置<p>存储节点CPU核数</p>
+                     * @param _storageNodeCpu <p>存储节点CPU核数</p>
+                     * 
+                     */
+                    void SetStorageNodeCpu(const int64_t& _storageNodeCpu);
+
+                    /**
+                     * 判断参数 StorageNodeCpu 是否已赋值
+                     * @return StorageNodeCpu 是否已赋值
+                     * 
+                     */
+                    bool StorageNodeCpuHasBeenSet() const;
+
+                    /**
+                     * 获取<p>存储节点内存大小</p>
+                     * @return StorageNodeMem <p>存储节点内存大小</p>
+                     * 
+                     */
+                    int64_t GetStorageNodeMem() const;
+
+                    /**
+                     * 设置<p>存储节点内存大小</p>
+                     * @param _storageNodeMem <p>存储节点内存大小</p>
+                     * 
+                     */
+                    void SetStorageNodeMem(const int64_t& _storageNodeMem);
+
+                    /**
+                     * 判断参数 StorageNodeMem 是否已赋值
+                     * @return StorageNodeMem 是否已赋值
+                     * 
+                     */
+                    bool StorageNodeMemHasBeenSet() const;
+
+                    /**
                      * 获取<p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
                      * @return InstanceName <p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
                      * 
@@ -252,48 +294,6 @@ namespace TencentCloud
                      * 
                      */
                     bool BackupNameHasBeenSet() const;
-
-                    /**
-                     * 获取<p>存储节点CPU核数</p>
-                     * @return StorageNodeCpu <p>存储节点CPU核数</p>
-                     * 
-                     */
-                    int64_t GetStorageNodeCpu() const;
-
-                    /**
-                     * 设置<p>存储节点CPU核数</p>
-                     * @param _storageNodeCpu <p>存储节点CPU核数</p>
-                     * 
-                     */
-                    void SetStorageNodeCpu(const int64_t& _storageNodeCpu);
-
-                    /**
-                     * 判断参数 StorageNodeCpu 是否已赋值
-                     * @return StorageNodeCpu 是否已赋值
-                     * 
-                     */
-                    bool StorageNodeCpuHasBeenSet() const;
-
-                    /**
-                     * 获取<p>存储节点内存大小</p>
-                     * @return StorageNodeMem <p>存储节点内存大小</p>
-                     * 
-                     */
-                    int64_t GetStorageNodeMem() const;
-
-                    /**
-                     * 设置<p>存储节点内存大小</p>
-                     * @param _storageNodeMem <p>存储节点内存大小</p>
-                     * 
-                     */
-                    void SetStorageNodeMem(const int64_t& _storageNodeMem);
-
-                    /**
-                     * 判断参数 StorageNodeMem 是否已赋值
-                     * @return StorageNodeMem 是否已赋值
-                     * 
-                     */
-                    bool StorageNodeMemHasBeenSet() const;
 
                     /**
                      * 获取<p>创建版本</p>
@@ -529,6 +529,18 @@ namespace TencentCloud
                     bool m_instanceIdHasBeenSet;
 
                     /**
+                     * <p>存储节点CPU核数</p>
+                     */
+                    int64_t m_storageNodeCpu;
+                    bool m_storageNodeCpuHasBeenSet;
+
+                    /**
+                     * <p>存储节点内存大小</p>
+                     */
+                    int64_t m_storageNodeMem;
+                    bool m_storageNodeMemHasBeenSet;
+
+                    /**
                      * <p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
                      */
                     std::string m_instanceName;
@@ -545,18 +557,6 @@ namespace TencentCloud
                      */
                     std::string m_backupName;
                     bool m_backupNameHasBeenSet;
-
-                    /**
-                     * <p>存储节点CPU核数</p>
-                     */
-                    int64_t m_storageNodeCpu;
-                    bool m_storageNodeCpuHasBeenSet;
-
-                    /**
-                     * <p>存储节点内存大小</p>
-                     */
-                    int64_t m_storageNodeMem;
-                    bool m_storageNodeMemHasBeenSet;
 
                     /**
                      * <p>创建版本</p>

@@ -221,15 +221,15 @@ namespace TencentCloud
                     bool ImageSpriteDefinitionHasBeenSet() const;
 
                     /**
-                     * 获取<p>播放器对不于不同分辨率的子流展示名字。</p>
-                     * @return ResolutionNameSet <p>播放器对不于不同分辨率的子流展示名字。</p>
+                     * 获取<p>播放器对于不同分辨率的子流展示名字。</p>
+                     * @return ResolutionNameSet <p>播放器对于不同分辨率的子流展示名字。</p>
                      * 
                      */
                     std::vector<ResolutionNameInfo> GetResolutionNameSet() const;
 
                     /**
-                     * 设置<p>播放器对不于不同分辨率的子流展示名字。</p>
-                     * @param _resolutionNameSet <p>播放器对不于不同分辨率的子流展示名字。</p>
+                     * 设置<p>播放器对于不同分辨率的子流展示名字。</p>
+                     * @param _resolutionNameSet <p>播放器对于不同分辨率的子流展示名字。</p>
                      * 
                      */
                     void SetResolutionNameSet(const std::vector<ResolutionNameInfo>& _resolutionNameSet);
@@ -398,7 +398,7 @@ namespace TencentCloud
                     bool m_imageSpriteDefinitionHasBeenSet;
 
                     /**
-                     * <p>播放器对不于不同分辨率的子流展示名字。</p>
+                     * <p>播放器对于不同分辨率的子流展示名字。</p>
                      */
                     std::vector<ResolutionNameInfo> m_resolutionNameSet;
                     bool m_resolutionNameSetHasBeenSet;

@@ -45,9 +45,9 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取快照列表总数
+                     * 获取<p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TotalNumber 快照列表总数
+                     * @return TotalNumber <p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -61,9 +61,9 @@ namespace TencentCloud
                     bool TotalNumberHasBeenSet() const;
 
                     /**
-                     * 获取快照列表
+                     * 获取<p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Savepoint 快照列表
+                     * @return Savepoint <p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -77,9 +77,9 @@ namespace TencentCloud
                     bool SavepointHasBeenSet() const;
 
                     /**
-                     * 获取进行中的快照列表
+                     * 获取<p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return RunningSavepoint 进行中的快照列表
+                     * @return RunningSavepoint <p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -93,9 +93,9 @@ namespace TencentCloud
                     bool RunningSavepointHasBeenSet() const;
 
                     /**
-                     * 获取进行中的快照列表总数
+                     * 获取<p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return RunningTotalNumber 进行中的快照列表总数
+                     * @return RunningTotalNumber <p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -111,28 +111,28 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 快照列表总数
+                     * <p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_totalNumber;
                     bool m_totalNumberHasBeenSet;
 
                     /**
-                     * 快照列表
+                     * <p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Savepoint> m_savepoint;
                     bool m_savepointHasBeenSet;
 
                     /**
-                     * 进行中的快照列表
+                     * <p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Savepoint> m_runningSavepoint;
                     bool m_runningSavepointHasBeenSet;
 
                     /**
-                     * 进行中的快照列表总数
+                     * <p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_runningTotalNumber;

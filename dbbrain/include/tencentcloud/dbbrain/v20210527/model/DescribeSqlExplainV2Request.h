@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
-                     * @return Schema <p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+                     * 获取<p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
+                     * @return Schema <p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
                      * 
                      */
                     std::string GetSchema() const;
 
                     /**
-                     * 设置<p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
-                     * @param _schema <p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+                     * 设置<p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
+                     * @param _schema <p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
                      * 
                      */
                     void SetSchema(const std::string& _schema);
@@ -189,7 +189,7 @@ namespace TencentCloud
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * <p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+                     * <p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
                      */
                     std::string m_schema;
                     bool m_schemaHasBeenSet;

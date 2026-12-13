@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
-                     * @return EnableRotation <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+                     * 获取<p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
+                     * @return EnableRotation <p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
                      * 
                      */
                     bool GetEnableRotation() const;
 
                     /**
-                     * 设置<p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
-                     * @param _enableRotation <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+                     * 设置<p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
+                     * @param _enableRotation <p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
                      * 
                      */
                     void SetEnableRotation(const bool& _enableRotation);
@@ -156,7 +156,7 @@ namespace TencentCloud
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+                     * <p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
                      */
                     bool m_enableRotation;
                     bool m_enableRotationHasBeenSet;

@@ -35,7 +35,9 @@ UpgradeInstanceRequest::UpgradeInstanceRequest() :
     m_shardAllocationConcurrentsHasBeenSet(false),
     m_shardAllocationBytesHasBeenSet(false),
     m_enableScheduleRecoverGroupHasBeenSet(false),
-    m_enableScheduleOperationDurationHasBeenSet(false)
+    m_enableScheduleOperationDurationHasBeenSet(false),
+    m_enableGrayUpgradeHasBeenSet(false),
+    m_acceptUnhealthyRiskHasBeenSet(false)
 {
 }
 
@@ -149,6 +151,22 @@ string UpgradeInstanceRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_enableScheduleOperationDuration.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_enableGrayUpgradeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnableGrayUpgrade";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_enableGrayUpgrade, allocator);
+    }
+
+    if (m_acceptUnhealthyRiskHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AcceptUnhealthyRisk";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_acceptUnhealthyRisk, allocator);
     }
 
 
@@ -365,6 +383,38 @@ void UpgradeInstanceRequest::SetEnableScheduleOperationDuration(const EnableSche
 bool UpgradeInstanceRequest::EnableScheduleOperationDurationHasBeenSet() const
 {
     return m_enableScheduleOperationDurationHasBeenSet;
+}
+
+bool UpgradeInstanceRequest::GetEnableGrayUpgrade() const
+{
+    return m_enableGrayUpgrade;
+}
+
+void UpgradeInstanceRequest::SetEnableGrayUpgrade(const bool& _enableGrayUpgrade)
+{
+    m_enableGrayUpgrade = _enableGrayUpgrade;
+    m_enableGrayUpgradeHasBeenSet = true;
+}
+
+bool UpgradeInstanceRequest::EnableGrayUpgradeHasBeenSet() const
+{
+    return m_enableGrayUpgradeHasBeenSet;
+}
+
+bool UpgradeInstanceRequest::GetAcceptUnhealthyRisk() const
+{
+    return m_acceptUnhealthyRisk;
+}
+
+void UpgradeInstanceRequest::SetAcceptUnhealthyRisk(const bool& _acceptUnhealthyRisk)
+{
+    m_acceptUnhealthyRisk = _acceptUnhealthyRisk;
+    m_acceptUnhealthyRiskHasBeenSet = true;
+}
+
+bool UpgradeInstanceRequest::AcceptUnhealthyRiskHasBeenSet() const
+{
+    return m_acceptUnhealthyRiskHasBeenSet;
 }
 
 

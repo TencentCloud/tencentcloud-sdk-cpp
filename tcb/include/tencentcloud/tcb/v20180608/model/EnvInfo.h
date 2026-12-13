@@ -183,14 +183,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>数据库列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return Databases <p>数据库列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<DatabasesInfo> GetDatabases() const;
 
                     /**
                      * 设置<p>数据库列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _databases <p>数据库列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetDatabases(const std::vector<DatabasesInfo>& _databases);
@@ -204,14 +208,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>存储列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return Storages <p>存储列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<StorageInfo> GetStorages() const;
 
                     /**
                      * 设置<p>存储列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _storages <p>存储列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetStorages(const std::vector<StorageInfo>& _storages);
@@ -225,14 +233,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>函数列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return Functions <p>函数列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<FunctionInfo> GetFunctions() const;
 
                     /**
                      * 设置<p>函数列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _functions <p>函数列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetFunctions(const std::vector<FunctionInfo>& _functions);
@@ -288,14 +300,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>云日志服务列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return LogServices <p>云日志服务列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<LogServiceInfo> GetLogServices() const;
 
                     /**
                      * 设置<p>云日志服务列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _logServices <p>云日志服务列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetLogServices(const std::vector<LogServiceInfo>& _logServices);
@@ -309,14 +325,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>静态资源信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return StaticStorages <p>静态资源信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<StaticStorageInfo> GetStaticStorages() const;
 
                     /**
                      * 设置<p>静态资源信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _staticStorages <p>静态资源信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetStaticStorages(const std::vector<StaticStorageInfo>& _staticStorages);
@@ -435,14 +455,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>环境标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return Tags <p>环境标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
                      * 设置<p>环境标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _tags <p>环境标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -456,14 +480,18 @@ namespace TencentCloud
 
                     /**
                      * 获取<p>自定义日志服务</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @return CustomLogServices <p>自定义日志服务</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<ClsInfo> GetCustomLogServices() const;
 
                     /**
                      * 设置<p>自定义日志服务</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * @param _customLogServices <p>自定义日志服务</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     void SetCustomLogServices(const std::vector<ClsInfo>& _customLogServices);
@@ -622,6 +650,27 @@ namespace TencentCloud
                      */
                     bool PostgreSQLHasBeenSet() const;
 
+                    /**
+                     * 获取<p>平台版套餐id</p>
+                     * @return PlatformId <p>平台版套餐id</p>
+                     * 
+                     */
+                    std::string GetPlatformId() const;
+
+                    /**
+                     * 设置<p>平台版套餐id</p>
+                     * @param _platformId <p>平台版套餐id</p>
+                     * 
+                     */
+                    void SetPlatformId(const std::string& _platformId);
+
+                    /**
+                     * 判断参数 PlatformId 是否已赋值
+                     * @return PlatformId 是否已赋值
+                     * 
+                     */
+                    bool PlatformIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -662,18 +711,21 @@ namespace TencentCloud
 
                     /**
                      * <p>数据库列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<DatabasesInfo> m_databases;
                     bool m_databasesHasBeenSet;
 
                     /**
                      * <p>存储列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<StorageInfo> m_storages;
                     bool m_storagesHasBeenSet;
 
                     /**
                      * <p>函数列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<FunctionInfo> m_functions;
                     bool m_functionsHasBeenSet;
@@ -692,12 +744,14 @@ namespace TencentCloud
 
                     /**
                      * <p>云日志服务列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<LogServiceInfo> m_logServices;
                     bool m_logServicesHasBeenSet;
 
                     /**
                      * <p>静态资源信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<StaticStorageInfo> m_staticStorages;
                     bool m_staticStoragesHasBeenSet;
@@ -734,12 +788,14 @@ namespace TencentCloud
 
                     /**
                      * <p>环境标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
                      * <p>自定义日志服务</p>
+注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<ClsInfo> m_customLogServices;
                     bool m_customLogServicesHasBeenSet;
@@ -785,6 +841,12 @@ namespace TencentCloud
                      */
                     std::vector<PostgreSQLInfo> m_postgreSQL;
                     bool m_postgreSQLHasBeenSet;
+
+                    /**
+                     * <p>平台版套餐id</p>
+                     */
+                    std::string m_platformId;
+                    bool m_platformIdHasBeenSet;
 
                 };
             }

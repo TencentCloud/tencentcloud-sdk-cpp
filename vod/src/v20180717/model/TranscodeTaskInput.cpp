@@ -31,7 +31,8 @@ TranscodeTaskInput::TranscodeTaskInput() :
     m_startTimeOffsetHasBeenSet(false),
     m_endTimeOffsetHasBeenSet(false),
     m_overrideParameterHasBeenSet(false),
-    m_subtitleInfoSetHasBeenSet(false)
+    m_subtitleInfoSetHasBeenSet(false),
+    m_outputObjectPathHasBeenSet(false)
 {
 }
 
@@ -218,6 +219,16 @@ CoreInternalOutcome TranscodeTaskInput::Deserialize(const rapidjson::Value &valu
         m_subtitleInfoSetHasBeenSet = true;
     }
 
+    if (value.HasMember("OutputObjectPath") && !value["OutputObjectPath"].IsNull())
+    {
+        if (!value["OutputObjectPath"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TranscodeTaskInput.OutputObjectPath` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_outputObjectPath = string(value["OutputObjectPath"].GetString());
+        m_outputObjectPathHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -343,6 +354,14 @@ void TranscodeTaskInput::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_outputObjectPathHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OutputObjectPath";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_outputObjectPath.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -522,5 +541,21 @@ void TranscodeTaskInput::SetSubtitleInfoSet(const vector<SubtitleInfoInput>& _su
 bool TranscodeTaskInput::SubtitleInfoSetHasBeenSet() const
 {
     return m_subtitleInfoSetHasBeenSet;
+}
+
+string TranscodeTaskInput::GetOutputObjectPath() const
+{
+    return m_outputObjectPath;
+}
+
+void TranscodeTaskInput::SetOutputObjectPath(const string& _outputObjectPath)
+{
+    m_outputObjectPath = _outputObjectPath;
+    m_outputObjectPathHasBeenSet = true;
+}
+
+bool TranscodeTaskInput::OutputObjectPathHasBeenSet() const
+{
+    return m_outputObjectPathHasBeenSet;
 }
 

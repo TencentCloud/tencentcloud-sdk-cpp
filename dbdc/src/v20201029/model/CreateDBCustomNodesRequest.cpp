@@ -44,7 +44,8 @@ CreateDBCustomNodesRequest::CreateDBCustomNodesRequest() :
     m_hostNameHasBeenSet(false),
     m_dryRunHasBeenSet(false),
     m_securityGroupIdsHasBeenSet(false),
-    m_disasterRecoverGroupIdsHasBeenSet(false)
+    m_disasterRecoverGroupIdsHasBeenSet(false),
+    m_userDataHasBeenSet(false)
 {
 }
 
@@ -260,6 +261,14 @@ string CreateDBCustomNodesRequest::ToJsonString() const
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_userDataHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserData";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_userData.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -620,6 +629,22 @@ void CreateDBCustomNodesRequest::SetDisasterRecoverGroupIds(const vector<string>
 bool CreateDBCustomNodesRequest::DisasterRecoverGroupIdsHasBeenSet() const
 {
     return m_disasterRecoverGroupIdsHasBeenSet;
+}
+
+string CreateDBCustomNodesRequest::GetUserData() const
+{
+    return m_userData;
+}
+
+void CreateDBCustomNodesRequest::SetUserData(const string& _userData)
+{
+    m_userData = _userData;
+    m_userDataHasBeenSet = true;
+}
+
+bool CreateDBCustomNodesRequest::UserDataHasBeenSet() const
+{
+    return m_userDataHasBeenSet;
 }
 
 

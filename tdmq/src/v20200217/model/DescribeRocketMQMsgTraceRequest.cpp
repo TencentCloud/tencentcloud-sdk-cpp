@@ -29,7 +29,9 @@ DescribeRocketMQMsgTraceRequest::DescribeRocketMQMsgTraceRequest() :
     m_msgIdHasBeenSet(false),
     m_groupNameHasBeenSet(false),
     m_queryDLQMsgHasBeenSet(false),
-    m_queryDeadLetterMessageHasBeenSet(false)
+    m_queryDeadLetterMessageHasBeenSet(false),
+    m_queryDelayMessageHasBeenSet(false),
+    m_queryRetryMessageHasBeenSet(false)
 {
 }
 
@@ -94,6 +96,22 @@ string DescribeRocketMQMsgTraceRequest::ToJsonString() const
         string key = "QueryDeadLetterMessage";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_queryDeadLetterMessage.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_queryDelayMessageHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QueryDelayMessage";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_queryDelayMessage, allocator);
+    }
+
+    if (m_queryRetryMessageHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QueryRetryMessage";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_queryRetryMessage, allocator);
     }
 
 
@@ -214,6 +232,38 @@ void DescribeRocketMQMsgTraceRequest::SetQueryDeadLetterMessage(const string& _q
 bool DescribeRocketMQMsgTraceRequest::QueryDeadLetterMessageHasBeenSet() const
 {
     return m_queryDeadLetterMessageHasBeenSet;
+}
+
+bool DescribeRocketMQMsgTraceRequest::GetQueryDelayMessage() const
+{
+    return m_queryDelayMessage;
+}
+
+void DescribeRocketMQMsgTraceRequest::SetQueryDelayMessage(const bool& _queryDelayMessage)
+{
+    m_queryDelayMessage = _queryDelayMessage;
+    m_queryDelayMessageHasBeenSet = true;
+}
+
+bool DescribeRocketMQMsgTraceRequest::QueryDelayMessageHasBeenSet() const
+{
+    return m_queryDelayMessageHasBeenSet;
+}
+
+bool DescribeRocketMQMsgTraceRequest::GetQueryRetryMessage() const
+{
+    return m_queryRetryMessage;
+}
+
+void DescribeRocketMQMsgTraceRequest::SetQueryRetryMessage(const bool& _queryRetryMessage)
+{
+    m_queryRetryMessage = _queryRetryMessage;
+    m_queryRetryMessageHasBeenSet = true;
+}
+
+bool DescribeRocketMQMsgTraceRequest::QueryRetryMessageHasBeenSet() const
+{
+    return m_queryRetryMessageHasBeenSet;
 }
 
 

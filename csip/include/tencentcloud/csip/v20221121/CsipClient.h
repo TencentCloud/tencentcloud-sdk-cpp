@@ -1439,6 +1439,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionRequest.h>
@@ -3741,6 +3743,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyImageVulWhitelistResponse> ModifyImageVulWhitelistOutcome;
                 typedef std::future<ModifyImageVulWhitelistOutcome> ModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageVulWhitelistRequest&, ModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisAccessConfigResponse> ModifyLogAnalysisAccessConfigOutcome;
+                typedef std::future<ModifyLogAnalysisAccessConfigOutcome> ModifyLogAnalysisAccessConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisAccessConfigRequest&, ModifyLogAnalysisAccessConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisAccessConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetailOutcome;
                 typedef std::future<ModifyLogAnalysisCLSDeliveryDetailOutcome> ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryDetailRequest&, ModifyLogAnalysisCLSDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryDetailAsyncHandler;
@@ -10395,6 +10400,15 @@ capi 层处理流程：
                 ModifyImageVulWhitelistOutcome ModifyImageVulWhitelist(const Model::ModifyImageVulWhitelistRequest &request);
                 void ModifyImageVulWhitelistAsync(const Model::ModifyImageVulWhitelistRequest& request, const ModifyImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyImageVulWhitelistOutcomeCallable ModifyImageVulWhitelistCallable(const Model::ModifyImageVulWhitelistRequest& request);
+
+                /**
+                 *修改日志接入概览信息
+                 * @param req ModifyLogAnalysisAccessConfigRequest
+                 * @return ModifyLogAnalysisAccessConfigOutcome
+                 */
+                ModifyLogAnalysisAccessConfigOutcome ModifyLogAnalysisAccessConfig(const Model::ModifyLogAnalysisAccessConfigRequest &request);
+                void ModifyLogAnalysisAccessConfigAsync(const Model::ModifyLogAnalysisAccessConfigRequest& request, const ModifyLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisAccessConfigOutcomeCallable ModifyLogAnalysisAccessConfigCallable(const Model::ModifyLogAnalysisAccessConfigRequest& request);
 
                 /**
                  *保存CLS投递规则

@@ -138,7 +138,7 @@ namespace TencentCloud
                 DescribeStorageOutcomeCallable DescribeStorageCallable(const Model::DescribeStorageRequest& request);
 
                 /**
-                 *创建增量迁移策略。
+                 *修改增量迁移策略。
                  * @param req ModifyIncrementalMigrationStrategyRequest
                  * @return ModifyIncrementalMigrationStrategyOutcome
                  */

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取时间
-                     * @return DateKey 时间
+                     * 获取<p>时间</p>
+                     * @return DateKey <p>时间</p>
                      * 
                      */
                     std::string GetDateKey() const;
 
                     /**
-                     * 设置时间
-                     * @param _dateKey 时间
+                     * 设置<p>时间</p>
+                     * @param _dateKey <p>时间</p>
                      * 
                      */
                     void SetDateKey(const std::string& _dateKey);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DateKeyHasBeenSet() const;
 
                     /**
-                     * 获取平均尝试次数
-                     * @return CntPerPass 平均尝试次数
+                     * 获取<p>平均尝试次数</p>
+                     * @return CntPerPass <p>平均尝试次数</p>
                      * 
                      */
                     std::vector<double> GetCntPerPass() const;
 
                     /**
-                     * 设置平均尝试次数
-                     * @param _cntPerPass 平均尝试次数
+                     * 设置<p>平均尝试次数</p>
+                     * @param _cntPerPass <p>平均尝试次数</p>
                      * 
                      */
                     void SetCntPerPass(const std::vector<double>& _cntPerPass);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CntPerPassHasBeenSet() const;
 
                     /**
-                     * 获取market平均尝试次数
-                     * @return MarketCntPerPass market平均尝试次数
+                     * 获取<p>market平均尝试次数</p>
+                     * @return MarketCntPerPass <p>market平均尝试次数</p>
                      * 
                      */
                     double GetMarketCntPerPass() const;
 
                     /**
-                     * 设置market平均尝试次数
-                     * @param _marketCntPerPass market平均尝试次数
+                     * 设置<p>market平均尝试次数</p>
+                     * @param _marketCntPerPass <p>market平均尝试次数</p>
                      * 
                      */
                     void SetMarketCntPerPass(const double& _marketCntPerPass);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 时间
+                     * <p>时间</p>
                      */
                     std::string m_dateKey;
                     bool m_dateKeyHasBeenSet;
 
                     /**
-                     * 平均尝试次数
+                     * <p>平均尝试次数</p>
                      */
                     std::vector<double> m_cntPerPass;
                     bool m_cntPerPassHasBeenSet;
 
                     /**
-                     * market平均尝试次数
+                     * <p>market平均尝试次数</p>
                      */
                     double m_marketCntPerPass;
                     bool m_marketCntPerPassHasBeenSet;

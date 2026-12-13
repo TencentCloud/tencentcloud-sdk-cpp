@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取消息id
-                     * @return MsgId 消息id
+                     * 获取<p>消息id</p>
+                     * @return MsgId <p>消息id</p>
                      * 
                      */
                     std::string GetMsgId() const;
@@ -58,9 +58,9 @@ namespace TencentCloud
                     bool MsgIdHasBeenSet() const;
 
                     /**
-                     * 获取消息生成时间戳
+                     * 获取<p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return BornTimestamp 消息生成时间戳
+                     * @return BornTimestamp <p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -74,9 +74,9 @@ namespace TencentCloud
                     bool BornTimestampHasBeenSet() const;
 
                     /**
-                     * 获取消息存储时间戳
+                     * 获取<p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return StoreTimestamp 消息存储时间戳
+                     * @return StoreTimestamp <p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -90,9 +90,9 @@ namespace TencentCloud
                     bool StoreTimestampHasBeenSet() const;
 
                     /**
-                     * 获取消息生产客户端地址
+                     * 获取<p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return BornHost 消息生产客户端地址
+                     * @return BornHost <p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -106,9 +106,9 @@ namespace TencentCloud
                     bool BornHostHasBeenSet() const;
 
                     /**
-                     * 获取消息Tag
+                     * 获取<p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MsgTag 消息Tag
+                     * @return MsgTag <p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,9 +122,9 @@ namespace TencentCloud
                     bool MsgTagHasBeenSet() const;
 
                     /**
-                     * 获取消息Key
+                     * 获取<p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MsgKey 消息Key
+                     * @return MsgKey <p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -138,9 +138,9 @@ namespace TencentCloud
                     bool MsgKeyHasBeenSet() const;
 
                     /**
-                     * 获取消息属性
+                     * 获取<p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Properties 消息属性
+                     * @return Properties <p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -154,9 +154,9 @@ namespace TencentCloud
                     bool PropertiesHasBeenSet() const;
 
                     /**
-                     * 获取消息重试次数
+                     * 获取<p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ReConsumeTimes 消息重试次数
+                     * @return ReConsumeTimes <p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -170,9 +170,9 @@ namespace TencentCloud
                     bool ReConsumeTimesHasBeenSet() const;
 
                     /**
-                     * 获取Base64编码格式字符串
+                     * 获取<p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MsgBody Base64编码格式字符串
+                     * @return MsgBody <p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -186,9 +186,9 @@ namespace TencentCloud
                     bool MsgBodyHasBeenSet() const;
 
                     /**
-                     * 获取消息内容的CRC32 Code
+                     * 获取<p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return MsgBodyCRC 消息内容的CRC32 Code
+                     * @return MsgBodyCRC <p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -202,10 +202,8 @@ namespace TencentCloud
                     bool MsgBodyCRCHasBeenSet() const;
 
                     /**
-                     * 获取消息体大小（单位K）
-当大于2048时不返回消息
-                     * @return MsgBodySize 消息体大小（单位K）
-当大于2048时不返回消息
+                     * 获取<p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
+                     * @return MsgBodySize <p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
                      * 
                      */
                     uint64_t GetMsgBodySize() const;
@@ -220,77 +218,76 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 消息id
+                     * <p>消息id</p>
                      */
                     std::string m_msgId;
                     bool m_msgIdHasBeenSet;
 
                     /**
-                     * 消息生成时间戳
+                     * <p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_bornTimestamp;
                     bool m_bornTimestampHasBeenSet;
 
                     /**
-                     * 消息存储时间戳
+                     * <p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_storeTimestamp;
                     bool m_storeTimestampHasBeenSet;
 
                     /**
-                     * 消息生产客户端地址
+                     * <p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_bornHost;
                     bool m_bornHostHasBeenSet;
 
                     /**
-                     * 消息Tag
+                     * <p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_msgTag;
                     bool m_msgTagHasBeenSet;
 
                     /**
-                     * 消息Key
+                     * <p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_msgKey;
                     bool m_msgKeyHasBeenSet;
 
                     /**
-                     * 消息属性
+                     * <p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_properties;
                     bool m_propertiesHasBeenSet;
 
                     /**
-                     * 消息重试次数
+                     * <p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     uint64_t m_reConsumeTimes;
                     bool m_reConsumeTimesHasBeenSet;
 
                     /**
-                     * Base64编码格式字符串
+                     * <p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_msgBody;
                     bool m_msgBodyHasBeenSet;
 
                     /**
-                     * 消息内容的CRC32 Code
+                     * <p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_msgBodyCRC;
                     bool m_msgBodyCRCHasBeenSet;
 
                     /**
-                     * 消息体大小（单位K）
-当大于2048时不返回消息
+                     * <p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
                      */
                     uint64_t m_msgBodySize;
                     bool m_msgBodySizeHasBeenSet;

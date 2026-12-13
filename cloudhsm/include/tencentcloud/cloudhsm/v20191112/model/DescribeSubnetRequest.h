@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取返回数量。Limit需要在[1, 100]之间。
-                     * @return Limit 返回数量。Limit需要在[1, 100]之间。
+                     * 获取<p>返回数量。Limit需要在[1, 100]之间。</p>
+                     * @return Limit <p>返回数量。Limit需要在[1, 100]之间。</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置返回数量。Limit需要在[1, 100]之间。
-                     * @param _limit 返回数量。Limit需要在[1, 100]之间。
+                     * 设置<p>返回数量。Limit需要在[1, 100]之间。</p>
+                     * @param _limit <p>返回数量。Limit需要在[1, 100]之间。</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取偏移量。偏移量最小为0。
-                     * @return Offset 偏移量。偏移量最小为0。
+                     * 获取<p>偏移量。偏移量最小为0。</p>
+                     * @return Offset <p>偏移量。偏移量最小为0。</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置偏移量。偏移量最小为0。
-                     * @param _offset 偏移量。偏移量最小为0。
+                     * 设置<p>偏移量。偏移量最小为0。</p>
+                     * @param _offset <p>偏移量。偏移量最小为0。</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取查询指定VpcId下的子网信息。
-                     * @return VpcId 查询指定VpcId下的子网信息。
+                     * 获取<p>VpcId，可通过查询私有网络列表接口 DescribeVpc 获取或在vpc控制台查看。</p>
+                     * @return VpcId <p>VpcId，可通过查询私有网络列表接口 DescribeVpc 获取或在vpc控制台查看。</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置查询指定VpcId下的子网信息。
-                     * @param _vpcId 查询指定VpcId下的子网信息。
+                     * 设置<p>VpcId，可通过查询私有网络列表接口 DescribeVpc 获取或在vpc控制台查看。</p>
+                     * @param _vpcId <p>VpcId，可通过查询私有网络列表接口 DescribeVpc 获取或在vpc控制台查看。</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取过滤条件
-                     * @return SearchWord 过滤条件
+                     * 获取<p>过滤条件</p>
+                     * @return SearchWord <p>过滤条件</p>
                      * 
                      */
                     std::string GetSearchWord() const;
 
                     /**
-                     * 设置过滤条件
-                     * @param _searchWord 过滤条件
+                     * 设置<p>过滤条件</p>
+                     * @param _searchWord <p>过滤条件</p>
                      * 
                      */
                     void SetSearchWord(const std::string& _searchWord);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 返回数量。Limit需要在[1, 100]之间。
+                     * <p>返回数量。Limit需要在[1, 100]之间。</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 偏移量。偏移量最小为0。
+                     * <p>偏移量。偏移量最小为0。</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 查询指定VpcId下的子网信息。
+                     * <p>VpcId，可通过查询私有网络列表接口 DescribeVpc 获取或在vpc控制台查看。</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * 过滤条件
+                     * <p>过滤条件</p>
                      */
                     std::string m_searchWord;
                     bool m_searchWordHasBeenSet;

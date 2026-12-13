@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取作业 SerialId
-                     * @return JobId 作业 SerialId
+                     * 获取<p>作业 SerialId</p>
+                     * @return JobId <p>作业 SerialId</p>
                      * 
                      */
                     std::string GetJobId() const;
 
                     /**
-                     * 设置作业 SerialId
-                     * @param _jobId 作业 SerialId
+                     * 设置<p>作业 SerialId</p>
+                     * @param _jobId <p>作业 SerialId</p>
                      * 
                      */
                     void SetJobId(const std::string& _jobId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取分页参数，单页总数
-                     * @return Limit 分页参数，单页总数
+                     * 获取<p>分页参数，单页总数</p>
+                     * @return Limit <p>分页参数，单页总数</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置分页参数，单页总数
-                     * @param _limit 分页参数，单页总数
+                     * 设置<p>分页参数，单页总数</p>
+                     * @param _limit <p>分页参数，单页总数</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取分页参数，偏移量
-                     * @return Offset 分页参数，偏移量
+                     * 获取<p>分页参数，偏移量</p>
+                     * @return Offset <p>分页参数，偏移量</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置分页参数，偏移量
-                     * @param _offset 分页参数，偏移量
+                     * 设置<p>分页参数，偏移量</p>
+                     * @param _offset <p>分页参数，偏移量</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取工作空间 SerialId
-                     * @return WorkSpaceId 工作空间 SerialId
+                     * 获取<p>工作空间 SerialId</p>
+                     * @return WorkSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     std::string GetWorkSpaceId() const;
 
                     /**
-                     * 设置工作空间 SerialId
-                     * @param _workSpaceId 工作空间 SerialId
+                     * 设置<p>工作空间 SerialId</p>
+                     * @param _workSpaceId <p>工作空间 SerialId</p>
                      * 
                      */
                     void SetWorkSpaceId(const std::string& _workSpaceId);
@@ -127,23 +127,15 @@ namespace TencentCloud
                     bool WorkSpaceIdHasBeenSet() const;
 
                     /**
-                     * 获取2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
-                     * @return RecordTypes 2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
+                     * 获取<p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
+                     * @return RecordTypes <p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
                      * 
                      */
                     std::vector<int64_t> GetRecordTypes() const;
 
                     /**
-                     * 设置2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
-                     * @param _recordTypes 2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
+                     * 设置<p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
+                     * @param _recordTypes <p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
                      * 
                      */
                     void SetRecordTypes(const std::vector<int64_t>& _recordTypes);
@@ -155,39 +147,64 @@ namespace TencentCloud
                      */
                     bool RecordTypesHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例id</p>
+                     * @return JobInstanceSerialId <p>实例id</p>
+                     * 
+                     */
+                    std::string GetJobInstanceSerialId() const;
+
+                    /**
+                     * 设置<p>实例id</p>
+                     * @param _jobInstanceSerialId <p>实例id</p>
+                     * 
+                     */
+                    void SetJobInstanceSerialId(const std::string& _jobInstanceSerialId);
+
+                    /**
+                     * 判断参数 JobInstanceSerialId 是否已赋值
+                     * @return JobInstanceSerialId 是否已赋值
+                     * 
+                     */
+                    bool JobInstanceSerialIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 作业 SerialId
+                     * <p>作业 SerialId</p>
                      */
                     std::string m_jobId;
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * 分页参数，单页总数
+                     * <p>分页参数，单页总数</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 分页参数，偏移量
+                     * <p>分页参数，偏移量</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 工作空间 SerialId
+                     * <p>工作空间 SerialId</p>
                      */
                     std::string m_workSpaceId;
                     bool m_workSpaceIdHasBeenSet;
 
                     /**
-                     * 2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
+                     * <p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
                      */
                     std::vector<int64_t> m_recordTypes;
                     bool m_recordTypesHasBeenSet;
+
+                    /**
+                     * <p>实例id</p>
+                     */
+                    std::string m_jobInstanceSerialId;
+                    bool m_jobInstanceSerialIdHasBeenSet;
 
                 };
             }

@@ -327,6 +327,69 @@ namespace TencentCloud
                      */
                     bool TotalTpsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>集群当前已使用的总分区数</p>
+                     * @return TopicsPartitionsUsed <p>集群当前已使用的总分区数</p>
+                     * 
+                     */
+                    int64_t GetTopicsPartitionsUsed() const;
+
+                    /**
+                     * 设置<p>集群当前已使用的总分区数</p>
+                     * @param _topicsPartitionsUsed <p>集群当前已使用的总分区数</p>
+                     * 
+                     */
+                    void SetTopicsPartitionsUsed(const int64_t& _topicsPartitionsUsed);
+
+                    /**
+                     * 判断参数 TopicsPartitionsUsed 是否已赋值
+                     * @return TopicsPartitionsUsed 是否已赋值
+                     * 
+                     */
+                    bool TopicsPartitionsUsedHasBeenSet() const;
+
+                    /**
+                     * 获取<p>主题已使用数</p>
+                     * @return TopicsUsed <p>主题已使用数</p>
+                     * 
+                     */
+                    int64_t GetTopicsUsed() const;
+
+                    /**
+                     * 设置<p>主题已使用数</p>
+                     * @param _topicsUsed <p>主题已使用数</p>
+                     * 
+                     */
+                    void SetTopicsUsed(const int64_t& _topicsUsed);
+
+                    /**
+                     * 判断参数 TopicsUsed 是否已赋值
+                     * @return TopicsUsed 是否已赋值
+                     * 
+                     */
+                    bool TopicsUsedHasBeenSet() const;
+
+                    /**
+                     * 获取<p>主题可调整上限</p>
+                     * @return MaxTopicsUpperBound <p>主题可调整上限</p>
+                     * 
+                     */
+                    int64_t GetMaxTopicsUpperBound() const;
+
+                    /**
+                     * 设置<p>主题可调整上限</p>
+                     * @param _maxTopicsUpperBound <p>主题可调整上限</p>
+                     * 
+                     */
+                    void SetMaxTopicsUpperBound(const int64_t& _maxTopicsUpperBound);
+
+                    /**
+                     * 判断参数 MaxTopicsUpperBound 是否已赋值
+                     * @return MaxTopicsUpperBound 是否已赋值
+                     * 
+                     */
+                    bool MaxTopicsUpperBoundHasBeenSet() const;
+
                 private:
 
                     /**
@@ -408,6 +471,24 @@ namespace TencentCloud
                      */
                     int64_t m_totalTps;
                     bool m_totalTpsHasBeenSet;
+
+                    /**
+                     * <p>集群当前已使用的总分区数</p>
+                     */
+                    int64_t m_topicsPartitionsUsed;
+                    bool m_topicsPartitionsUsedHasBeenSet;
+
+                    /**
+                     * <p>主题已使用数</p>
+                     */
+                    int64_t m_topicsUsed;
+                    bool m_topicsUsedHasBeenSet;
+
+                    /**
+                     * <p>主题可调整上限</p>
+                     */
+                    int64_t m_maxTopicsUpperBound;
+                    bool m_maxTopicsUpperBoundHasBeenSet;
 
                 };
             }

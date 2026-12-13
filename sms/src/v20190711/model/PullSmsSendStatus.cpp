@@ -28,7 +28,9 @@ PullSmsSendStatus::PullSmsSendStatus() :
     m_phoneNumberHasBeenSet(false),
     m_serialNoHasBeenSet(false),
     m_reportStatusHasBeenSet(false),
-    m_descriptionHasBeenSet(false)
+    m_descriptionHasBeenSet(false),
+    m_subErrorHasBeenSet(false),
+    m_subErrorDescHasBeenSet(false)
 {
 }
 
@@ -117,6 +119,26 @@ CoreInternalOutcome PullSmsSendStatus::Deserialize(const rapidjson::Value &value
         m_descriptionHasBeenSet = true;
     }
 
+    if (value.HasMember("SubError") && !value["SubError"].IsNull())
+    {
+        if (!value["SubError"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PullSmsSendStatus.SubError` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_subError = string(value["SubError"].GetString());
+        m_subErrorHasBeenSet = true;
+    }
+
+    if (value.HasMember("SubErrorDesc") && !value["SubErrorDesc"].IsNull())
+    {
+        if (!value["SubErrorDesc"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PullSmsSendStatus.SubErrorDesc` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_subErrorDesc = string(value["SubErrorDesc"].GetString());
+        m_subErrorDescHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -186,6 +208,22 @@ void PullSmsSendStatus::ToJsonObject(rapidjson::Value &value, rapidjson::Documen
         string key = "Description";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subErrorHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubError";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_subError.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subErrorDescHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubErrorDesc";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_subErrorDesc.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -317,5 +355,37 @@ void PullSmsSendStatus::SetDescription(const string& _description)
 bool PullSmsSendStatus::DescriptionHasBeenSet() const
 {
     return m_descriptionHasBeenSet;
+}
+
+string PullSmsSendStatus::GetSubError() const
+{
+    return m_subError;
+}
+
+void PullSmsSendStatus::SetSubError(const string& _subError)
+{
+    m_subError = _subError;
+    m_subErrorHasBeenSet = true;
+}
+
+bool PullSmsSendStatus::SubErrorHasBeenSet() const
+{
+    return m_subErrorHasBeenSet;
+}
+
+string PullSmsSendStatus::GetSubErrorDesc() const
+{
+    return m_subErrorDesc;
+}
+
+void PullSmsSendStatus::SetSubErrorDesc(const string& _subErrorDesc)
+{
+    m_subErrorDesc = _subErrorDesc;
+    m_subErrorDescHasBeenSet = true;
+}
+
+bool PullSmsSendStatus::SubErrorDescHasBeenSet() const
+{
+    return m_subErrorDescHasBeenSet;
 }
 

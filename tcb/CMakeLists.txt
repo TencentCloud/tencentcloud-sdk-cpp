@@ -222,6 +222,7 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/ModifySafeRuleResponse.h
   include/tencentcloud/tcb/v20180608/model/CloudAppWebHook.h
   include/tencentcloud/tcb/v20180608/model/DeleteCloudAppVersionRequest.h
+  include/tencentcloud/tcb/v20180608/model/QpsConfig.h
   include/tencentcloud/tcb/v20180608/model/DescribeCloudAppInfoResponse.h
   include/tencentcloud/tcb/v20180608/model/EnvBillingInfoItem.h
   include/tencentcloud/tcb/v20180608/model/CreateHTTPServiceRouteResponse.h
@@ -680,6 +681,7 @@ set(tcb_src
   src/v20180608/model/ModifySafeRuleResponse.cpp
   src/v20180608/model/CloudAppWebHook.cpp
   src/v20180608/model/DeleteCloudAppVersionRequest.cpp
+  src/v20180608/model/QpsConfig.cpp
   src/v20180608/model/DescribeCloudAppInfoResponse.cpp
   src/v20180608/model/EnvBillingInfoItem.cpp
   src/v20180608/model/CreateHTTPServiceRouteResponse.cpp

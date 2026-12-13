@@ -32,6 +32,7 @@
 #include <tencentcloud/tdmq/v20200217/model/RouterTencentRocketMQTarget.h>
 #include <tencentcloud/tdmq/v20200217/model/RouterTencentMQTTSource.h>
 #include <tencentcloud/tdmq/v20200217/model/RouterTencentMQTTTarget.h>
+#include <tencentcloud/tdmq/v20200217/model/RouterNetworkConnectConfig.h>
 
 
 namespace TencentCloud
@@ -306,6 +307,48 @@ namespace TencentCloud
                      */
                     bool TenMQTTTargetHasBeenSet() const;
 
+                    /**
+                     * 获取<p>源的网络连接配置</p>
+                     * @return SourceNetworkConnectConfig <p>源的网络连接配置</p>
+                     * 
+                     */
+                    RouterNetworkConnectConfig GetSourceNetworkConnectConfig() const;
+
+                    /**
+                     * 设置<p>源的网络连接配置</p>
+                     * @param _sourceNetworkConnectConfig <p>源的网络连接配置</p>
+                     * 
+                     */
+                    void SetSourceNetworkConnectConfig(const RouterNetworkConnectConfig& _sourceNetworkConnectConfig);
+
+                    /**
+                     * 判断参数 SourceNetworkConnectConfig 是否已赋值
+                     * @return SourceNetworkConnectConfig 是否已赋值
+                     * 
+                     */
+                    bool SourceNetworkConnectConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>目标的网络连接配置</p>
+                     * @return TargetNetworkConnectConfig <p>目标的网络连接配置</p>
+                     * 
+                     */
+                    RouterNetworkConnectConfig GetTargetNetworkConnectConfig() const;
+
+                    /**
+                     * 设置<p>目标的网络连接配置</p>
+                     * @param _targetNetworkConnectConfig <p>目标的网络连接配置</p>
+                     * 
+                     */
+                    void SetTargetNetworkConnectConfig(const RouterNetworkConnectConfig& _targetNetworkConnectConfig);
+
+                    /**
+                     * 判断参数 TargetNetworkConnectConfig 是否已赋值
+                     * @return TargetNetworkConnectConfig 是否已赋值
+                     * 
+                     */
+                    bool TargetNetworkConnectConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -379,6 +422,18 @@ namespace TencentCloud
                      */
                     RouterTencentMQTTTarget m_tenMQTTTarget;
                     bool m_tenMQTTTargetHasBeenSet;
+
+                    /**
+                     * <p>源的网络连接配置</p>
+                     */
+                    RouterNetworkConnectConfig m_sourceNetworkConnectConfig;
+                    bool m_sourceNetworkConnectConfigHasBeenSet;
+
+                    /**
+                     * <p>目标的网络连接配置</p>
+                     */
+                    RouterNetworkConnectConfig m_targetNetworkConnectConfig;
+                    bool m_targetNetworkConnectConfigHasBeenSet;
 
                 };
             }
