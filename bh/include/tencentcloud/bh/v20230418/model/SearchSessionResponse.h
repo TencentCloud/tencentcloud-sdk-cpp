@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取记录数
-                     * @return TotalCount 记录数
+                     * 获取<p>记录数</p>
+                     * @return TotalCount <p>记录数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取会话信息列表
-                     * @return SessionSet 会话信息列表
+                     * 获取<p>会话信息列表</p>
+                     * @return SessionSet <p>会话信息列表</p>
                      * 
                      */
                     std::vector<SessionResult> GetSessionSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 记录数
+                     * <p>记录数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 会话信息列表
+                     * <p>会话信息列表</p>
                      */
                     std::vector<SessionResult> m_sessionSet;
                     bool m_sessionSetHasBeenSet;

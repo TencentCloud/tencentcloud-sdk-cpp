@@ -255,15 +255,15 @@ namespace TencentCloud
                     bool KindSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>资产是否包含托管账号。1，包含；0，不包含</p>
-                     * @return ManagedAccount <p>资产是否包含托管账号。1，包含；0，不包含</p>
+                     * 获取<p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
+                     * @return ManagedAccount <p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
                      * 
                      */
                     std::string GetManagedAccount() const;
 
                     /**
-                     * 设置<p>资产是否包含托管账号。1，包含；0，不包含</p>
-                     * @param _managedAccount <p>资产是否包含托管账号。1，包含；0，不包含</p>
+                     * 设置<p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
+                     * @param _managedAccount <p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
                      * 
                      */
                     void SetManagedAccount(const std::string& _managedAccount);
@@ -485,7 +485,7 @@ namespace TencentCloud
                     bool m_kindSetHasBeenSet;
 
                     /**
-                     * <p>资产是否包含托管账号。1，包含；0，不包含</p>
+                     * <p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
                      */
                     std::string m_managedAccount;
                     bool m_managedAccountHasBeenSet;

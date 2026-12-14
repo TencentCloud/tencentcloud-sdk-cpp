@@ -30,7 +30,8 @@ CreateAgentRequest::CreateAgentRequest() :
     m_manifestHasBeenSet(false),
     m_connectorSetHasBeenSet(false),
     m_accountIdHasBeenSet(false),
-    m_memoryEnabledHasBeenSet(false)
+    m_memoryEnabledHasBeenSet(false),
+    m_capabilityIntroHasBeenSet(false)
 {
 }
 
@@ -110,6 +111,15 @@ string CreateAgentRequest::ToJsonString() const
         string key = "MemoryEnabled";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_memoryEnabled, allocator);
+    }
+
+    if (m_capabilityIntroHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CapabilityIntro";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_capabilityIntro.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -246,6 +256,22 @@ void CreateAgentRequest::SetMemoryEnabled(const bool& _memoryEnabled)
 bool CreateAgentRequest::MemoryEnabledHasBeenSet() const
 {
     return m_memoryEnabledHasBeenSet;
+}
+
+CapabilityIntro CreateAgentRequest::GetCapabilityIntro() const
+{
+    return m_capabilityIntro;
+}
+
+void CreateAgentRequest::SetCapabilityIntro(const CapabilityIntro& _capabilityIntro)
+{
+    m_capabilityIntro = _capabilityIntro;
+    m_capabilityIntroHasBeenSet = true;
+}
+
+bool CreateAgentRequest::CapabilityIntroHasBeenSet() const
+{
+    return m_capabilityIntroHasBeenSet;
 }
 
 

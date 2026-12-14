@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool FileNewHasBeenSet() const;
 
                     /**
-                     * 获取<p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
-                     * @return Size <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+                     * 获取<p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
+                     * @return Size <p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
                      * 
                      */
                     int64_t GetSize() const;
 
                     /**
-                     * 设置<p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
-                     * @param _size <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+                     * 设置<p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
+                     * @param _size <p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
                      * 
                      */
                     void SetSize(const int64_t& _size);
@@ -487,7 +487,7 @@ namespace TencentCloud
                     bool m_fileNewHasBeenSet;
 
                     /**
-                     * <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+                     * <p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
                      */
                     int64_t m_size;
                     bool m_sizeHasBeenSet;

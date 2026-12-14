@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
-                     * @return IdSet 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
+                     * 获取<p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
+                     * @return IdSet <p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
                      * 
                      */
                     std::vector<uint64_t> GetIdSet() const;
 
                     /**
-                     * 设置主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
-                     * @param _idSet 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
+                     * 设置<p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
+                     * @param _idSet <p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
                      * 
                      */
                     void SetIdSet(const std::vector<uint64_t>& _idSet);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool IdSetHasBeenSet() const;
 
                     /**
-                     * 获取主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
-                     * @return Account 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
+                     * 获取<p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
+                     * @return Account <p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
                      * 
                      */
                     std::string GetAccount() const;
 
                     /**
-                     * 设置主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
-                     * @param _account 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
+                     * 设置<p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
+                     * @param _account <p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
                      * 
                      */
                     void SetAccount(const std::string& _account);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool AccountHasBeenSet() const;
 
                     /**
-                     * 获取主机ID，未使用IdSet时必须携带
-                     * @return DeviceId 主机ID，未使用IdSet时必须携带
+                     * 获取<p>主机ID，未使用IdSet时必须携带</p>
+                     * @return DeviceId <p>主机ID，未使用IdSet时必须携带</p>
                      * 
                      */
                     uint64_t GetDeviceId() const;
 
                     /**
-                     * 设置主机ID，未使用IdSet时必须携带
-                     * @param _deviceId 主机ID，未使用IdSet时必须携带
+                     * 设置<p>主机ID，未使用IdSet时必须携带</p>
+                     * @param _deviceId <p>主机ID，未使用IdSet时必须携带</p>
                      * 
                      */
                     void SetDeviceId(const uint64_t& _deviceId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DeviceIdHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移位置，默认值为0
-                     * @return Offset 分页偏移位置，默认值为0
+                     * 获取<p>分页偏移位置，默认值为0</p>
+                     * @return Offset <p>分页偏移位置，默认值为0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移位置，默认值为0
-                     * @param _offset 分页偏移位置，默认值为0
+                     * 设置<p>分页偏移位置，默认值为0</p>
+                     * @param _offset <p>分页偏移位置，默认值为0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取每页条目数量，默认20
-                     * @return Limit 每页条目数量，默认20
+                     * 获取<p>每页条目数量，默认20</p>
+                     * @return Limit <p>每页条目数量，默认20</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页条目数量，默认20
-                     * @param _limit 每页条目数量，默认20
+                     * 设置<p>每页条目数量，默认20</p>
+                     * @param _limit <p>每页条目数量，默认20</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
+                     * <p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
                      */
                     std::vector<uint64_t> m_idSet;
                     bool m_idSetHasBeenSet;
 
                     /**
-                     * 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
+                     * <p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
                      */
                     std::string m_account;
                     bool m_accountHasBeenSet;
 
                     /**
-                     * 主机ID，未使用IdSet时必须携带
+                     * <p>主机ID，未使用IdSet时必须携带</p>
                      */
                     uint64_t m_deviceId;
                     bool m_deviceIdHasBeenSet;
 
                     /**
-                     * 分页偏移位置，默认值为0
+                     * <p>分页偏移位置，默认值为0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 每页条目数量，默认20
+                     * <p>每页条目数量，默认20</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;

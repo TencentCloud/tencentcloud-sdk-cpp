@@ -77,6 +77,8 @@
 #include <tencentcloud/hai/v20230812/model/StopInstanceResponse.h>
 #include <tencentcloud/hai/v20230812/model/TerminateInstancesRequest.h>
 #include <tencentcloud/hai/v20230812/model/TerminateInstancesResponse.h>
+#include <tencentcloud/hai/v20230812/model/UpdateInferServiceRenewFlagRequest.h>
+#include <tencentcloud/hai/v20230812/model/UpdateInferServiceRenewFlagResponse.h>
 #include <tencentcloud/hai/v20230812/model/UpdateServiceConfigsRequest.h>
 #include <tencentcloud/hai/v20230812/model/UpdateServiceConfigsResponse.h>
 
@@ -174,6 +176,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::TerminateInstancesResponse> TerminateInstancesOutcome;
                 typedef std::future<TerminateInstancesOutcome> TerminateInstancesOutcomeCallable;
                 typedef std::function<void(const HaiClient*, const Model::TerminateInstancesRequest&, TerminateInstancesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> TerminateInstancesAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateInferServiceRenewFlagResponse> UpdateInferServiceRenewFlagOutcome;
+                typedef std::future<UpdateInferServiceRenewFlagOutcome> UpdateInferServiceRenewFlagOutcomeCallable;
+                typedef std::function<void(const HaiClient*, const Model::UpdateInferServiceRenewFlagRequest&, UpdateInferServiceRenewFlagOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateInferServiceRenewFlagAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateServiceConfigsResponse> UpdateServiceConfigsOutcome;
                 typedef std::future<UpdateServiceConfigsOutcome> UpdateServiceConfigsOutcomeCallable;
                 typedef std::function<void(const HaiClient*, const Model::UpdateServiceConfigsRequest&, UpdateServiceConfigsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateServiceConfigsAsyncHandler;
@@ -424,6 +429,15 @@ namespace TencentCloud
                 TerminateInstancesOutcome TerminateInstances(const Model::TerminateInstancesRequest &request);
                 void TerminateInstancesAsync(const Model::TerminateInstancesRequest& request, const TerminateInstancesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 TerminateInstancesOutcomeCallable TerminateInstancesCallable(const Model::TerminateInstancesRequest& request);
+
+                /**
+                 *修改包年包月推理服务自动续费开关。POSTPAID 服务返回 ServiceNotPrepaid。
+                 * @param req UpdateInferServiceRenewFlagRequest
+                 * @return UpdateInferServiceRenewFlagOutcome
+                 */
+                UpdateInferServiceRenewFlagOutcome UpdateInferServiceRenewFlag(const Model::UpdateInferServiceRenewFlagRequest &request);
+                void UpdateInferServiceRenewFlagAsync(const Model::UpdateInferServiceRenewFlagRequest& request, const UpdateInferServiceRenewFlagAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateInferServiceRenewFlagOutcomeCallable UpdateInferServiceRenewFlagCallable(const Model::UpdateInferServiceRenewFlagRequest& request);
 
                 /**
                  *本接口(UpdateServiceConfigs)用于更新服务配置。

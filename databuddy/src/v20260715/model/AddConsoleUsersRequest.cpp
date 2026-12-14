@@ -23,8 +23,10 @@ using namespace TencentCloud::Databuddy::V20260715::Model;
 using namespace std;
 
 AddConsoleUsersRequest::AddConsoleUsersRequest() :
+    m_roleIdsHasBeenSet(false),
     m_userUinsHasBeenSet(false),
-    m_roleIdsHasBeenSet(false)
+    m_userNamesHasBeenSet(false),
+    m_camRoleIdHasBeenSet(false)
 {
 }
 
@@ -34,19 +36,6 @@ string AddConsoleUsersRequest::ToJsonString() const
     d.SetObject();
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
-
-    if (m_userUinsHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "UserUins";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
-
-        for (auto itr = m_userUins.begin(); itr != m_userUins.end(); ++itr)
-        {
-            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
-        }
-    }
 
     if (m_roleIdsHasBeenSet)
     {
@@ -61,6 +50,40 @@ string AddConsoleUsersRequest::ToJsonString() const
         }
     }
 
+    if (m_userUinsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserUins";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_userUins.begin(); itr != m_userUins.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_userNamesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserNames";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_userNames.begin(); itr != m_userNames.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_camRoleIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CamRoleId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_camRoleId.c_str(), allocator).Move(), allocator);
+    }
+
 
     rapidjson::StringBuffer buffer;
     rapidjson::Writer<rapidjson::StringBuffer> writer(buffer);
@@ -68,6 +91,22 @@ string AddConsoleUsersRequest::ToJsonString() const
     return buffer.GetString();
 }
 
+
+vector<string> AddConsoleUsersRequest::GetRoleIds() const
+{
+    return m_roleIds;
+}
+
+void AddConsoleUsersRequest::SetRoleIds(const vector<string>& _roleIds)
+{
+    m_roleIds = _roleIds;
+    m_roleIdsHasBeenSet = true;
+}
+
+bool AddConsoleUsersRequest::RoleIdsHasBeenSet() const
+{
+    return m_roleIdsHasBeenSet;
+}
 
 vector<string> AddConsoleUsersRequest::GetUserUins() const
 {
@@ -85,20 +124,36 @@ bool AddConsoleUsersRequest::UserUinsHasBeenSet() const
     return m_userUinsHasBeenSet;
 }
 
-vector<string> AddConsoleUsersRequest::GetRoleIds() const
+vector<string> AddConsoleUsersRequest::GetUserNames() const
 {
-    return m_roleIds;
+    return m_userNames;
 }
 
-void AddConsoleUsersRequest::SetRoleIds(const vector<string>& _roleIds)
+void AddConsoleUsersRequest::SetUserNames(const vector<string>& _userNames)
 {
-    m_roleIds = _roleIds;
-    m_roleIdsHasBeenSet = true;
+    m_userNames = _userNames;
+    m_userNamesHasBeenSet = true;
 }
 
-bool AddConsoleUsersRequest::RoleIdsHasBeenSet() const
+bool AddConsoleUsersRequest::UserNamesHasBeenSet() const
 {
-    return m_roleIdsHasBeenSet;
+    return m_userNamesHasBeenSet;
+}
+
+string AddConsoleUsersRequest::GetCamRoleId() const
+{
+    return m_camRoleId;
+}
+
+void AddConsoleUsersRequest::SetCamRoleId(const string& _camRoleId)
+{
+    m_camRoleId = _camRoleId;
+    m_camRoleIdHasBeenSet = true;
+}
+
+bool AddConsoleUsersRequest::CamRoleIdHasBeenSet() const
+{
+    return m_camRoleIdHasBeenSet;
 }
 
 

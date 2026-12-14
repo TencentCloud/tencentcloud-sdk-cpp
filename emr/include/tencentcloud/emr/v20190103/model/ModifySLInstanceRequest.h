@@ -147,6 +147,27 @@ namespace TencentCloud
                      */
                     bool DiskSizeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+                     * @return NodeType <p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+                     * 
+                     */
+                    std::string GetNodeType() const;
+
+                    /**
+                     * 设置<p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+                     * @param _nodeType <p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+                     * 
+                     */
+                    void SetNodeType(const std::string& _nodeType);
+
+                    /**
+                     * 判断参数 NodeType 是否已赋值
+                     * @return NodeType 是否已赋值
+                     * 
+                     */
+                    bool NodeTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -178,6 +199,12 @@ namespace TencentCloud
                      */
                     int64_t m_diskSize;
                     bool m_diskSizeHasBeenSet;
+
+                    /**
+                     * <p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+                     */
+                    std::string m_nodeType;
+                    bool m_nodeTypeHasBeenSet;
 
                 };
             }

@@ -36,7 +36,9 @@ StageInfoDetail::StageInfoDetail() :
     m_languageKeyHasBeenSet(false),
     m_failedReasonHasBeenSet(false),
     m_timeConsumingHasBeenSet(false),
-    m_idHasBeenSet(false)
+    m_idHasBeenSet(false),
+    m_endTimeHasBeenSet(false),
+    m_startTimeHasBeenSet(false)
 {
 }
 
@@ -205,6 +207,26 @@ CoreInternalOutcome StageInfoDetail::Deserialize(const rapidjson::Value &value)
         m_idHasBeenSet = true;
     }
 
+    if (value.HasMember("EndTime") && !value["EndTime"].IsNull())
+    {
+        if (!value["EndTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `StageInfoDetail.EndTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_endTime = string(value["EndTime"].GetString());
+        m_endTimeHasBeenSet = true;
+    }
+
+    if (value.HasMember("StartTime") && !value["StartTime"].IsNull())
+    {
+        if (!value["StartTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `StageInfoDetail.StartTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_startTime = string(value["StartTime"].GetString());
+        m_startTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -338,6 +360,22 @@ void StageInfoDetail::ToJsonObject(rapidjson::Value &value, rapidjson::Document:
         string key = "Id";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_id, allocator);
+    }
+
+    if (m_endTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EndTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_endTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_startTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StartTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_startTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -597,5 +635,37 @@ void StageInfoDetail::SetId(const int64_t& _id)
 bool StageInfoDetail::IdHasBeenSet() const
 {
     return m_idHasBeenSet;
+}
+
+string StageInfoDetail::GetEndTime() const
+{
+    return m_endTime;
+}
+
+void StageInfoDetail::SetEndTime(const string& _endTime)
+{
+    m_endTime = _endTime;
+    m_endTimeHasBeenSet = true;
+}
+
+bool StageInfoDetail::EndTimeHasBeenSet() const
+{
+    return m_endTimeHasBeenSet;
+}
+
+string StageInfoDetail::GetStartTime() const
+{
+    return m_startTime;
+}
+
+void StageInfoDetail::SetStartTime(const string& _startTime)
+{
+    m_startTime = _startTime;
+    m_startTimeHasBeenSet = true;
+}
+
+bool StageInfoDetail::StartTimeHasBeenSet() const
+{
+    return m_startTimeHasBeenSet;
 }
 

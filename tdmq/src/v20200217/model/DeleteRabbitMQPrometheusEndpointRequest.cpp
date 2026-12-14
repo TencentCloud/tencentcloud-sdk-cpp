@@ -22,7 +22,11 @@
 using namespace TencentCloud::Tdmq::V20200217::Model;
 using namespace std;
 
-DeleteRabbitMQPrometheusEndpointRequest::DeleteRabbitMQPrometheusEndpointRequest()
+DeleteRabbitMQPrometheusEndpointRequest::DeleteRabbitMQPrometheusEndpointRequest() :
+    m_instanceIdHasBeenSet(false),
+    m_vpcIdHasBeenSet(false),
+    m_subnetIdHasBeenSet(false),
+    m_vpcEndpointHasBeenSet(false)
 {
 }
 
@@ -33,6 +37,38 @@ string DeleteRabbitMQPrometheusEndpointRequest::ToJsonString() const
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
 
+    if (m_instanceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_vpcIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VpcId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_vpcId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subnetIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubnetId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_subnetId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_vpcEndpointHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VpcEndpoint";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_vpcEndpoint.c_str(), allocator).Move(), allocator);
+    }
+
 
     rapidjson::StringBuffer buffer;
     rapidjson::Writer<rapidjson::StringBuffer> writer(buffer);
@@ -40,5 +76,69 @@ string DeleteRabbitMQPrometheusEndpointRequest::ToJsonString() const
     return buffer.GetString();
 }
 
+
+string DeleteRabbitMQPrometheusEndpointRequest::GetInstanceId() const
+{
+    return m_instanceId;
+}
+
+void DeleteRabbitMQPrometheusEndpointRequest::SetInstanceId(const string& _instanceId)
+{
+    m_instanceId = _instanceId;
+    m_instanceIdHasBeenSet = true;
+}
+
+bool DeleteRabbitMQPrometheusEndpointRequest::InstanceIdHasBeenSet() const
+{
+    return m_instanceIdHasBeenSet;
+}
+
+string DeleteRabbitMQPrometheusEndpointRequest::GetVpcId() const
+{
+    return m_vpcId;
+}
+
+void DeleteRabbitMQPrometheusEndpointRequest::SetVpcId(const string& _vpcId)
+{
+    m_vpcId = _vpcId;
+    m_vpcIdHasBeenSet = true;
+}
+
+bool DeleteRabbitMQPrometheusEndpointRequest::VpcIdHasBeenSet() const
+{
+    return m_vpcIdHasBeenSet;
+}
+
+string DeleteRabbitMQPrometheusEndpointRequest::GetSubnetId() const
+{
+    return m_subnetId;
+}
+
+void DeleteRabbitMQPrometheusEndpointRequest::SetSubnetId(const string& _subnetId)
+{
+    m_subnetId = _subnetId;
+    m_subnetIdHasBeenSet = true;
+}
+
+bool DeleteRabbitMQPrometheusEndpointRequest::SubnetIdHasBeenSet() const
+{
+    return m_subnetIdHasBeenSet;
+}
+
+string DeleteRabbitMQPrometheusEndpointRequest::GetVpcEndpoint() const
+{
+    return m_vpcEndpoint;
+}
+
+void DeleteRabbitMQPrometheusEndpointRequest::SetVpcEndpoint(const string& _vpcEndpoint)
+{
+    m_vpcEndpoint = _vpcEndpoint;
+    m_vpcEndpointHasBeenSet = true;
+}
+
+bool DeleteRabbitMQPrometheusEndpointRequest::VpcEndpointHasBeenSet() const
+{
+    return m_vpcEndpointHasBeenSet;
+}
 
 

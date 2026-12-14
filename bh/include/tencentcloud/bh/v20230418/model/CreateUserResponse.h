@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取新建用户的ID
-                     * @return Id 新建用户的ID
+                     * 获取<p>新建用户的ID</p>
+                     * @return Id <p>新建用户的ID</p>
                      * 
                      */
                     uint64_t GetId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 新建用户的ID
+                     * <p>新建用户的ID</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;

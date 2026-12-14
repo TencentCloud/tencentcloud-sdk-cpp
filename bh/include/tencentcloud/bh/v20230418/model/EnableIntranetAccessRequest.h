@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>开通内网访问的vpc id</p>
-                     * @return VpcId <p>开通内网访问的vpc id</p>
+                     * 获取<p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
+                     * @return VpcId <p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置<p>开通内网访问的vpc id</p>
-                     * @param _vpcId <p>开通内网访问的vpc id</p>
+                     * 设置<p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
+                     * @param _vpcId <p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -220,7 +220,7 @@ namespace TencentCloud
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * <p>开通内网访问的vpc id</p>
+                     * <p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;

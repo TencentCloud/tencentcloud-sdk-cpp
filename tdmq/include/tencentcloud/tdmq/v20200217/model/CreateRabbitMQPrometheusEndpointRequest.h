@@ -42,7 +42,88 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * @return InstanceId <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * @param _instanceId <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>私有网络 VPC ID</p>
+                     * @return VpcId <p>私有网络 VPC ID</p>
+                     * 
+                     */
+                    std::string GetVpcId() const;
+
+                    /**
+                     * 设置<p>私有网络 VPC ID</p>
+                     * @param _vpcId <p>私有网络 VPC ID</p>
+                     * 
+                     */
+                    void SetVpcId(const std::string& _vpcId);
+
+                    /**
+                     * 判断参数 VpcId 是否已赋值
+                     * @return VpcId 是否已赋值
+                     * 
+                     */
+                    bool VpcIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>子网 ID</p>
+                     * @return SubnetId <p>子网 ID</p>
+                     * 
+                     */
+                    std::string GetSubnetId() const;
+
+                    /**
+                     * 设置<p>子网 ID</p>
+                     * @param _subnetId <p>子网 ID</p>
+                     * 
+                     */
+                    void SetSubnetId(const std::string& _subnetId);
+
+                    /**
+                     * 判断参数 SubnetId 是否已赋值
+                     * @return SubnetId 是否已赋值
+                     * 
+                     */
+                    bool SubnetIdHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
+
+                    /**
+                     * <p>私有网络 VPC ID</p>
+                     */
+                    std::string m_vpcId;
+                    bool m_vpcIdHasBeenSet;
+
+                    /**
+                     * <p>子网 ID</p>
+                     */
+                    std::string m_subnetId;
+                    bool m_subnetIdHasBeenSet;
 
                 };
             }

@@ -54,15 +54,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取访问权限ID
-                     * @return Id 访问权限ID
+                     * 获取<p>访问权限ID</p>
+                     * @return Id <p>访问权限ID</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置访问权限ID
-                     * @param _id 访问权限ID
+                     * 设置<p>访问权限ID</p>
+                     * @param _id <p>访问权限ID</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -75,15 +75,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取访问权限名称
-                     * @return Name 访问权限名称
+                     * 获取<p>访问权限名称</p>
+                     * @return Name <p>访问权限名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置访问权限名称
-                     * @param _name 访问权限名称
+                     * 设置<p>访问权限名称</p>
+                     * @param _name <p>访问权限名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -96,15 +96,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取是否开启磁盘映射
-                     * @return AllowDiskRedirect 是否开启磁盘映射
+                     * 获取<p>是否开启磁盘映射</p>
+                     * @return AllowDiskRedirect <p>是否开启磁盘映射</p>
                      * 
                      */
                     bool GetAllowDiskRedirect() const;
 
                     /**
-                     * 设置是否开启磁盘映射
-                     * @param _allowDiskRedirect 是否开启磁盘映射
+                     * 设置<p>是否开启磁盘映射</p>
+                     * @param _allowDiskRedirect <p>是否开启磁盘映射</p>
                      * 
                      */
                     void SetAllowDiskRedirect(const bool& _allowDiskRedirect);
@@ -117,15 +117,15 @@ namespace TencentCloud
                     bool AllowDiskRedirectHasBeenSet() const;
 
                     /**
-                     * 获取是否开启剪贴板文件上行
-                     * @return AllowClipFileUp 是否开启剪贴板文件上行
+                     * 获取<p>是否开启剪贴板文件上行</p>
+                     * @return AllowClipFileUp <p>是否开启剪贴板文件上行</p>
                      * 
                      */
                     bool GetAllowClipFileUp() const;
 
                     /**
-                     * 设置是否开启剪贴板文件上行
-                     * @param _allowClipFileUp 是否开启剪贴板文件上行
+                     * 设置<p>是否开启剪贴板文件上行</p>
+                     * @param _allowClipFileUp <p>是否开启剪贴板文件上行</p>
                      * 
                      */
                     void SetAllowClipFileUp(const bool& _allowClipFileUp);
@@ -138,15 +138,15 @@ namespace TencentCloud
                     bool AllowClipFileUpHasBeenSet() const;
 
                     /**
-                     * 获取是否开启剪贴板文件下行
-                     * @return AllowClipFileDown 是否开启剪贴板文件下行
+                     * 获取<p>是否开启剪贴板文件下行</p>
+                     * @return AllowClipFileDown <p>是否开启剪贴板文件下行</p>
                      * 
                      */
                     bool GetAllowClipFileDown() const;
 
                     /**
-                     * 设置是否开启剪贴板文件下行
-                     * @param _allowClipFileDown 是否开启剪贴板文件下行
+                     * 设置<p>是否开启剪贴板文件下行</p>
+                     * @param _allowClipFileDown <p>是否开启剪贴板文件下行</p>
                      * 
                      */
                     void SetAllowClipFileDown(const bool& _allowClipFileDown);
@@ -159,15 +159,15 @@ namespace TencentCloud
                     bool AllowClipFileDownHasBeenSet() const;
 
                     /**
-                     * 获取是否开启剪贴板文本（目前含图片）上行
-                     * @return AllowClipTextUp 是否开启剪贴板文本（目前含图片）上行
+                     * 获取<p>是否开启剪贴板文本（目前含图片）上行</p>
+                     * @return AllowClipTextUp <p>是否开启剪贴板文本（目前含图片）上行</p>
                      * 
                      */
                     bool GetAllowClipTextUp() const;
 
                     /**
-                     * 设置是否开启剪贴板文本（目前含图片）上行
-                     * @param _allowClipTextUp 是否开启剪贴板文本（目前含图片）上行
+                     * 设置<p>是否开启剪贴板文本（目前含图片）上行</p>
+                     * @param _allowClipTextUp <p>是否开启剪贴板文本（目前含图片）上行</p>
                      * 
                      */
                     void SetAllowClipTextUp(const bool& _allowClipTextUp);
@@ -180,15 +180,15 @@ namespace TencentCloud
                     bool AllowClipTextUpHasBeenSet() const;
 
                     /**
-                     * 获取是否开启剪贴板文本（目前含图片）下行
-                     * @return AllowClipTextDown 是否开启剪贴板文本（目前含图片）下行
+                     * 获取<p>是否开启剪贴板文本（目前含图片）下行</p>
+                     * @return AllowClipTextDown <p>是否开启剪贴板文本（目前含图片）下行</p>
                      * 
                      */
                     bool GetAllowClipTextDown() const;
 
                     /**
-                     * 设置是否开启剪贴板文本（目前含图片）下行
-                     * @param _allowClipTextDown 是否开启剪贴板文本（目前含图片）下行
+                     * 设置<p>是否开启剪贴板文本（目前含图片）下行</p>
+                     * @param _allowClipTextDown <p>是否开启剪贴板文本（目前含图片）下行</p>
                      * 
                      */
                     void SetAllowClipTextDown(const bool& _allowClipTextDown);
@@ -201,15 +201,15 @@ namespace TencentCloud
                     bool AllowClipTextDownHasBeenSet() const;
 
                     /**
-                     * 获取是否开启文件传输上传
-                     * @return AllowFileUp 是否开启文件传输上传
+                     * 获取<p>是否开启文件传输上传</p>
+                     * @return AllowFileUp <p>是否开启文件传输上传</p>
                      * 
                      */
                     bool GetAllowFileUp() const;
 
                     /**
-                     * 设置是否开启文件传输上传
-                     * @param _allowFileUp 是否开启文件传输上传
+                     * 设置<p>是否开启文件传输上传</p>
+                     * @param _allowFileUp <p>是否开启文件传输上传</p>
                      * 
                      */
                     void SetAllowFileUp(const bool& _allowFileUp);
@@ -222,15 +222,15 @@ namespace TencentCloud
                     bool AllowFileUpHasBeenSet() const;
 
                     /**
-                     * 获取文件传输上传大小限制（预留参数，暂未启用）
-                     * @return MaxFileUpSize 文件传输上传大小限制（预留参数，暂未启用）
+                     * 获取<p>文件传输上传大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
+                     * @return MaxFileUpSize <p>文件传输上传大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
                      * 
                      */
                     uint64_t GetMaxFileUpSize() const;
 
                     /**
-                     * 设置文件传输上传大小限制（预留参数，暂未启用）
-                     * @param _maxFileUpSize 文件传输上传大小限制（预留参数，暂未启用）
+                     * 设置<p>文件传输上传大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
+                     * @param _maxFileUpSize <p>文件传输上传大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
                      * 
                      */
                     void SetMaxFileUpSize(const uint64_t& _maxFileUpSize);
@@ -243,15 +243,15 @@ namespace TencentCloud
                     bool MaxFileUpSizeHasBeenSet() const;
 
                     /**
-                     * 获取是否开启文件传输下载
-                     * @return AllowFileDown 是否开启文件传输下载
+                     * 获取<p>是否开启文件传输下载</p>
+                     * @return AllowFileDown <p>是否开启文件传输下载</p>
                      * 
                      */
                     bool GetAllowFileDown() const;
 
                     /**
-                     * 设置是否开启文件传输下载
-                     * @param _allowFileDown 是否开启文件传输下载
+                     * 设置<p>是否开启文件传输下载</p>
+                     * @param _allowFileDown <p>是否开启文件传输下载</p>
                      * 
                      */
                     void SetAllowFileDown(const bool& _allowFileDown);
@@ -264,15 +264,15 @@ namespace TencentCloud
                     bool AllowFileDownHasBeenSet() const;
 
                     /**
-                     * 获取文件传输下载大小限制（预留参数，暂未启用）
-                     * @return MaxFileDownSize 文件传输下载大小限制（预留参数，暂未启用）
+                     * 获取<p>文件传输下载大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
+                     * @return MaxFileDownSize <p>文件传输下载大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
                      * 
                      */
                     uint64_t GetMaxFileDownSize() const;
 
                     /**
-                     * 设置文件传输下载大小限制（预留参数，暂未启用）
-                     * @param _maxFileDownSize 文件传输下载大小限制（预留参数，暂未启用）
+                     * 设置<p>文件传输下载大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
+                     * @param _maxFileDownSize <p>文件传输下载大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
                      * 
                      */
                     void SetMaxFileDownSize(const uint64_t& _maxFileDownSize);
@@ -285,15 +285,15 @@ namespace TencentCloud
                     bool MaxFileDownSizeHasBeenSet() const;
 
                     /**
-                     * 获取是否允许任意账号登录
-                     * @return AllowAnyAccount 是否允许任意账号登录
+                     * 获取<p>是否允许任意账号登录</p>
+                     * @return AllowAnyAccount <p>是否允许任意账号登录</p>
                      * 
                      */
                     bool GetAllowAnyAccount() const;
 
                     /**
-                     * 设置是否允许任意账号登录
-                     * @param _allowAnyAccount 是否允许任意账号登录
+                     * 设置<p>是否允许任意账号登录</p>
+                     * @param _allowAnyAccount <p>是否允许任意账号登录</p>
                      * 
                      */
                     void SetAllowAnyAccount(const bool& _allowAnyAccount);
@@ -306,15 +306,15 @@ namespace TencentCloud
                     bool AllowAnyAccountHasBeenSet() const;
 
                     /**
-                     * 获取关联的用户列表
-                     * @return UserSet 关联的用户列表
+                     * 获取<p>关联的用户列表</p>
+                     * @return UserSet <p>关联的用户列表</p>
                      * 
                      */
                     std::vector<User> GetUserSet() const;
 
                     /**
-                     * 设置关联的用户列表
-                     * @param _userSet 关联的用户列表
+                     * 设置<p>关联的用户列表</p>
+                     * @param _userSet <p>关联的用户列表</p>
                      * 
                      */
                     void SetUserSet(const std::vector<User>& _userSet);
@@ -327,15 +327,15 @@ namespace TencentCloud
                     bool UserSetHasBeenSet() const;
 
                     /**
-                     * 获取关联的用户组列表
-                     * @return UserGroupSet 关联的用户组列表
+                     * 获取<p>关联的用户组列表</p>
+                     * @return UserGroupSet <p>关联的用户组列表</p>
                      * 
                      */
                     std::vector<Group> GetUserGroupSet() const;
 
                     /**
-                     * 设置关联的用户组列表
-                     * @param _userGroupSet 关联的用户组列表
+                     * 设置<p>关联的用户组列表</p>
+                     * @param _userGroupSet <p>关联的用户组列表</p>
                      * 
                      */
                     void SetUserGroupSet(const std::vector<Group>& _userGroupSet);
@@ -348,15 +348,15 @@ namespace TencentCloud
                     bool UserGroupSetHasBeenSet() const;
 
                     /**
-                     * 获取关联的资产列表
-                     * @return DeviceSet 关联的资产列表
+                     * 获取<p>关联的资产列表</p>
+                     * @return DeviceSet <p>关联的资产列表</p>
                      * 
                      */
                     std::vector<Device> GetDeviceSet() const;
 
                     /**
-                     * 设置关联的资产列表
-                     * @param _deviceSet 关联的资产列表
+                     * 设置<p>关联的资产列表</p>
+                     * @param _deviceSet <p>关联的资产列表</p>
                      * 
                      */
                     void SetDeviceSet(const std::vector<Device>& _deviceSet);
@@ -369,15 +369,15 @@ namespace TencentCloud
                     bool DeviceSetHasBeenSet() const;
 
                     /**
-                     * 获取关联的资产组列表
-                     * @return DeviceGroupSet 关联的资产组列表
+                     * 获取<p>关联的资产组列表</p>
+                     * @return DeviceGroupSet <p>关联的资产组列表</p>
                      * 
                      */
                     std::vector<Group> GetDeviceGroupSet() const;
 
                     /**
-                     * 设置关联的资产组列表
-                     * @param _deviceGroupSet 关联的资产组列表
+                     * 设置<p>关联的资产组列表</p>
+                     * @param _deviceGroupSet <p>关联的资产组列表</p>
                      * 
                      */
                     void SetDeviceGroupSet(const std::vector<Group>& _deviceGroupSet);
@@ -390,15 +390,15 @@ namespace TencentCloud
                     bool DeviceGroupSetHasBeenSet() const;
 
                     /**
-                     * 获取关联的账号列表
-                     * @return AccountSet 关联的账号列表
+                     * 获取<p>关联的账号列表</p>
+                     * @return AccountSet <p>关联的账号列表</p>
                      * 
                      */
                     std::vector<std::string> GetAccountSet() const;
 
                     /**
-                     * 设置关联的账号列表
-                     * @param _accountSet 关联的账号列表
+                     * 设置<p>关联的账号列表</p>
+                     * @param _accountSet <p>关联的账号列表</p>
                      * 
                      */
                     void SetAccountSet(const std::vector<std::string>& _accountSet);
@@ -411,15 +411,15 @@ namespace TencentCloud
                     bool AccountSetHasBeenSet() const;
 
                     /**
-                     * 获取关联的高危命令模板列表
-                     * @return CmdTemplateSet 关联的高危命令模板列表
+                     * 获取<p>关联的高危命令模板列表</p>
+                     * @return CmdTemplateSet <p>关联的高危命令模板列表</p>
                      * 
                      */
                     std::vector<CmdTemplate> GetCmdTemplateSet() const;
 
                     /**
-                     * 设置关联的高危命令模板列表
-                     * @param _cmdTemplateSet 关联的高危命令模板列表
+                     * 设置<p>关联的高危命令模板列表</p>
+                     * @param _cmdTemplateSet <p>关联的高危命令模板列表</p>
                      * 
                      */
                     void SetCmdTemplateSet(const std::vector<CmdTemplate>& _cmdTemplateSet);
@@ -432,15 +432,15 @@ namespace TencentCloud
                     bool CmdTemplateSetHasBeenSet() const;
 
                     /**
-                     * 获取是否开启 RDP 磁盘映射文件上传
-                     * @return AllowDiskFileUp 是否开启 RDP 磁盘映射文件上传
+                     * 获取<p>是否开启 RDP 磁盘映射文件上传</p>
+                     * @return AllowDiskFileUp <p>是否开启 RDP 磁盘映射文件上传</p>
                      * 
                      */
                     bool GetAllowDiskFileUp() const;
 
                     /**
-                     * 设置是否开启 RDP 磁盘映射文件上传
-                     * @param _allowDiskFileUp 是否开启 RDP 磁盘映射文件上传
+                     * 设置<p>是否开启 RDP 磁盘映射文件上传</p>
+                     * @param _allowDiskFileUp <p>是否开启 RDP 磁盘映射文件上传</p>
                      * 
                      */
                     void SetAllowDiskFileUp(const bool& _allowDiskFileUp);
@@ -453,15 +453,15 @@ namespace TencentCloud
                     bool AllowDiskFileUpHasBeenSet() const;
 
                     /**
-                     * 获取是否开启 RDP 磁盘映射文件下载
-                     * @return AllowDiskFileDown 是否开启 RDP 磁盘映射文件下载
+                     * 获取<p>是否开启 RDP 磁盘映射文件下载</p>
+                     * @return AllowDiskFileDown <p>是否开启 RDP 磁盘映射文件下载</p>
                      * 
                      */
                     bool GetAllowDiskFileDown() const;
 
                     /**
-                     * 设置是否开启 RDP 磁盘映射文件下载
-                     * @param _allowDiskFileDown 是否开启 RDP 磁盘映射文件下载
+                     * 设置<p>是否开启 RDP 磁盘映射文件下载</p>
+                     * @param _allowDiskFileDown <p>是否开启 RDP 磁盘映射文件下载</p>
                      * 
                      */
                     void SetAllowDiskFileDown(const bool& _allowDiskFileDown);
@@ -474,15 +474,15 @@ namespace TencentCloud
                     bool AllowDiskFileDownHasBeenSet() const;
 
                     /**
-                     * 获取是否开启 rz sz 文件上传
-                     * @return AllowShellFileUp 是否开启 rz sz 文件上传
+                     * 获取<p>是否开启 rz sz 文件上传</p>
+                     * @return AllowShellFileUp <p>是否开启 rz sz 文件上传</p>
                      * 
                      */
                     bool GetAllowShellFileUp() const;
 
                     /**
-                     * 设置是否开启 rz sz 文件上传
-                     * @param _allowShellFileUp 是否开启 rz sz 文件上传
+                     * 设置<p>是否开启 rz sz 文件上传</p>
+                     * @param _allowShellFileUp <p>是否开启 rz sz 文件上传</p>
                      * 
                      */
                     void SetAllowShellFileUp(const bool& _allowShellFileUp);
@@ -495,15 +495,15 @@ namespace TencentCloud
                     bool AllowShellFileUpHasBeenSet() const;
 
                     /**
-                     * 获取是否开启 rz sz 文件下载
-                     * @return AllowShellFileDown 是否开启 rz sz 文件下载
+                     * 获取<p>是否开启 rz sz 文件下载</p>
+                     * @return AllowShellFileDown <p>是否开启 rz sz 文件下载</p>
                      * 
                      */
                     bool GetAllowShellFileDown() const;
 
                     /**
-                     * 设置是否开启 rz sz 文件下载
-                     * @param _allowShellFileDown 是否开启 rz sz 文件下载
+                     * 设置<p>是否开启 rz sz 文件下载</p>
+                     * @param _allowShellFileDown <p>是否开启 rz sz 文件下载</p>
                      * 
                      */
                     void SetAllowShellFileDown(const bool& _allowShellFileDown);
@@ -516,15 +516,15 @@ namespace TencentCloud
                     bool AllowShellFileDownHasBeenSet() const;
 
                     /**
-                     * 获取是否开启 SFTP 文件删除
-                     * @return AllowFileDel 是否开启 SFTP 文件删除
+                     * 获取<p>是否开启 SFTP 文件删除</p>
+                     * @return AllowFileDel <p>是否开启 SFTP 文件删除</p>
                      * 
                      */
                     bool GetAllowFileDel() const;
 
                     /**
-                     * 设置是否开启 SFTP 文件删除
-                     * @param _allowFileDel 是否开启 SFTP 文件删除
+                     * 设置<p>是否开启 SFTP 文件删除</p>
+                     * @param _allowFileDel <p>是否开启 SFTP 文件删除</p>
                      * 
                      */
                     void SetAllowFileDel(const bool& _allowFileDel);
@@ -537,19 +537,15 @@ namespace TencentCloud
                     bool AllowFileDelHasBeenSet() const;
 
                     /**
-                     * 获取访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
-                     * @return ValidateFrom 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+                     * 获取<p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+                     * @return ValidateFrom <p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
                      * 
                      */
                     std::string GetValidateFrom() const;
 
                     /**
-                     * 设置访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
-                     * @param _validateFrom 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+                     * 设置<p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+                     * @param _validateFrom <p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
                      * 
                      */
                     void SetValidateFrom(const std::string& _validateFrom);
@@ -562,19 +558,15 @@ namespace TencentCloud
                     bool ValidateFromHasBeenSet() const;
 
                     /**
-                     * 获取访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
-                     * @return ValidateTo 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+                     * 获取<p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+                     * @return ValidateTo <p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
                      * 
                      */
                     std::string GetValidateTo() const;
 
                     /**
-                     * 设置访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
-                     * @param _validateTo 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+                     * 设置<p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+                     * @param _validateTo <p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
                      * 
                      */
                     void SetValidateTo(const std::string& _validateTo);
@@ -587,15 +579,15 @@ namespace TencentCloud
                     bool ValidateToHasBeenSet() const;
 
                     /**
-                     * 获取访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-                     * @return Status 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * 获取<p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+                     * @return Status <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-                     * @param _status 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * 设置<p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+                     * @param _status <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -608,15 +600,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取所属部门的信息
-                     * @return Department 所属部门的信息
+                     * 获取<p>所属部门的信息</p>
+                     * @return Department <p>所属部门的信息</p>
                      * 
                      */
                     Department GetDepartment() const;
 
                     /**
-                     * 设置所属部门的信息
-                     * @param _department 所属部门的信息
+                     * 设置<p>所属部门的信息</p>
+                     * @param _department <p>所属部门的信息</p>
                      * 
                      */
                     void SetDepartment(const Department& _department);
@@ -629,15 +621,15 @@ namespace TencentCloud
                     bool DepartmentHasBeenSet() const;
 
                     /**
-                     * 获取是否允许使用访问串，默认允许
-                     * @return AllowAccessCredential 是否允许使用访问串，默认允许
+                     * 获取<p>是否允许使用访问串，默认允许</p>
+                     * @return AllowAccessCredential <p>是否允许使用访问串，默认允许</p>
                      * 
                      */
                     bool GetAllowAccessCredential() const;
 
                     /**
-                     * 设置是否允许使用访问串，默认允许
-                     * @param _allowAccessCredential 是否允许使用访问串，默认允许
+                     * 设置<p>是否允许使用访问串，默认允许</p>
+                     * @param _allowAccessCredential <p>是否允许使用访问串，默认允许</p>
                      * 
                      */
                     void SetAllowAccessCredential(const bool& _allowAccessCredential);
@@ -650,15 +642,15 @@ namespace TencentCloud
                     bool AllowAccessCredentialHasBeenSet() const;
 
                     /**
-                     * 获取关联的数据库高危命令列表
-                     * @return ACTemplateSet 关联的数据库高危命令列表
+                     * 获取<p>关联的数据库高危命令列表</p>
+                     * @return ACTemplateSet <p>关联的数据库高危命令列表</p>
                      * 
                      */
                     std::vector<ACTemplate> GetACTemplateSet() const;
 
                     /**
-                     * 设置关联的数据库高危命令列表
-                     * @param _aCTemplateSet 关联的数据库高危命令列表
+                     * 设置<p>关联的数据库高危命令列表</p>
+                     * @param _aCTemplateSet <p>关联的数据库高危命令列表</p>
                      * 
                      */
                     void SetACTemplateSet(const std::vector<ACTemplate>& _aCTemplateSet);
@@ -671,15 +663,15 @@ namespace TencentCloud
                     bool ACTemplateSetHasBeenSet() const;
 
                     /**
-                     * 获取关联的白命令命令
-                     * @return WhiteCmds 关联的白命令命令
+                     * 获取<p>关联的白命令命令</p>
+                     * @return WhiteCmds <p>关联的白命令命令</p>
                      * 
                      */
                     std::vector<std::string> GetWhiteCmds() const;
 
                     /**
-                     * 设置关联的白命令命令
-                     * @param _whiteCmds 关联的白命令命令
+                     * 设置<p>关联的白命令命令</p>
+                     * @param _whiteCmds <p>关联的白命令命令</p>
                      * 
                      */
                     void SetWhiteCmds(const std::vector<std::string>& _whiteCmds);
@@ -692,15 +684,15 @@ namespace TencentCloud
                     bool WhiteCmdsHasBeenSet() const;
 
                     /**
-                     * 获取是否允许记录键盘
-                     * @return AllowKeyboardLogger 是否允许记录键盘
+                     * 获取<p>是否允许记录键盘</p>
+                     * @return AllowKeyboardLogger <p>是否允许记录键盘</p>
                      * 
                      */
                     bool GetAllowKeyboardLogger() const;
 
                     /**
-                     * 设置是否允许记录键盘
-                     * @param _allowKeyboardLogger 是否允许记录键盘
+                     * 设置<p>是否允许记录键盘</p>
+                     * @param _allowKeyboardLogger <p>是否允许记录键盘</p>
                      * 
                      */
                     void SetAllowKeyboardLogger(const bool& _allowKeyboardLogger);
@@ -713,15 +705,15 @@ namespace TencentCloud
                     bool AllowKeyboardLoggerHasBeenSet() const;
 
                     /**
-                     * 获取关联的应用资产列表
-                     * @return AppAssetSet 关联的应用资产列表
+                     * 获取<p>关联的应用资产列表</p>
+                     * @return AppAssetSet <p>关联的应用资产列表</p>
                      * 
                      */
                     std::vector<AppAsset> GetAppAssetSet() const;
 
                     /**
-                     * 设置关联的应用资产列表
-                     * @param _appAssetSet 关联的应用资产列表
+                     * 设置<p>关联的应用资产列表</p>
+                     * @param _appAssetSet <p>关联的应用资产列表</p>
                      * 
                      */
                     void SetAppAssetSet(const std::vector<AppAsset>& _appAssetSet);
@@ -734,15 +726,15 @@ namespace TencentCloud
                     bool AppAssetSetHasBeenSet() const;
 
                     /**
-                     * 获取权限类型 0-默认普通权限 1-工单权限,2-权限工单权限
-                     * @return AclType 权限类型 0-默认普通权限 1-工单权限,2-权限工单权限
+                     * 获取<p>权限类型 0-默认普通权限 1-工单权限,2-权限工单权限</p>
+                     * @return AclType <p>权限类型 0-默认普通权限 1-工单权限,2-权限工单权限</p>
                      * 
                      */
                     uint64_t GetAclType() const;
 
                     /**
-                     * 设置权限类型 0-默认普通权限 1-工单权限,2-权限工单权限
-                     * @param _aclType 权限类型 0-默认普通权限 1-工单权限,2-权限工单权限
+                     * 设置<p>权限类型 0-默认普通权限 1-工单权限,2-权限工单权限</p>
+                     * @param _aclType <p>权限类型 0-默认普通权限 1-工单权限,2-权限工单权限</p>
                      * 
                      */
                     void SetAclType(const uint64_t& _aclType);
@@ -755,15 +747,15 @@ namespace TencentCloud
                     bool AclTypeHasBeenSet() const;
 
                     /**
-                     * 获取权限所属工单id
-                     * @return TicketId 权限所属工单id
+                     * 获取<p>权限所属工单id</p>
+                     * @return TicketId <p>权限所属工单id</p>
                      * 
                      */
                     std::string GetTicketId() const;
 
                     /**
-                     * 设置权限所属工单id
-                     * @param _ticketId 权限所属工单id
+                     * 设置<p>权限所属工单id</p>
+                     * @param _ticketId <p>权限所属工单id</p>
                      * 
                      */
                     void SetTicketId(const std::string& _ticketId);
@@ -776,15 +768,15 @@ namespace TencentCloud
                     bool TicketIdHasBeenSet() const;
 
                     /**
-                     * 获取权限所属工单名称
-                     * @return TicketName 权限所属工单名称
+                     * 获取<p>权限所属工单名称</p>
+                     * @return TicketName <p>权限所属工单名称</p>
                      * 
                      */
                     std::string GetTicketName() const;
 
                     /**
-                     * 设置权限所属工单名称
-                     * @param _ticketName 权限所属工单名称
+                     * 设置<p>权限所属工单名称</p>
+                     * @param _ticketName <p>权限所属工单名称</p>
                      * 
                      */
                     void SetTicketName(const std::string& _ticketName);
@@ -797,15 +789,15 @@ namespace TencentCloud
                     bool TicketNameHasBeenSet() const;
 
                     /**
-                     * 获取访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
-                     * @return MaxAccessCredentialDuration 访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+                     * 获取<p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
+                     * @return MaxAccessCredentialDuration <p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
                      * 
                      */
                     uint64_t GetMaxAccessCredentialDuration() const;
 
                     /**
-                     * 设置访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
-                     * @param _maxAccessCredentialDuration 访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+                     * 设置<p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
+                     * @param _maxAccessCredentialDuration <p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
                      * 
                      */
                     void SetMaxAccessCredentialDuration(const uint64_t& _maxAccessCredentialDuration);
@@ -820,219 +812,217 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 访问权限ID
+                     * <p>访问权限ID</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 访问权限名称
+                     * <p>访问权限名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 是否开启磁盘映射
+                     * <p>是否开启磁盘映射</p>
                      */
                     bool m_allowDiskRedirect;
                     bool m_allowDiskRedirectHasBeenSet;
 
                     /**
-                     * 是否开启剪贴板文件上行
+                     * <p>是否开启剪贴板文件上行</p>
                      */
                     bool m_allowClipFileUp;
                     bool m_allowClipFileUpHasBeenSet;
 
                     /**
-                     * 是否开启剪贴板文件下行
+                     * <p>是否开启剪贴板文件下行</p>
                      */
                     bool m_allowClipFileDown;
                     bool m_allowClipFileDownHasBeenSet;
 
                     /**
-                     * 是否开启剪贴板文本（目前含图片）上行
+                     * <p>是否开启剪贴板文本（目前含图片）上行</p>
                      */
                     bool m_allowClipTextUp;
                     bool m_allowClipTextUpHasBeenSet;
 
                     /**
-                     * 是否开启剪贴板文本（目前含图片）下行
+                     * <p>是否开启剪贴板文本（目前含图片）下行</p>
                      */
                     bool m_allowClipTextDown;
                     bool m_allowClipTextDownHasBeenSet;
 
                     /**
-                     * 是否开启文件传输上传
+                     * <p>是否开启文件传输上传</p>
                      */
                     bool m_allowFileUp;
                     bool m_allowFileUpHasBeenSet;
 
                     /**
-                     * 文件传输上传大小限制（预留参数，暂未启用）
+                     * <p>文件传输上传大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
                      */
                     uint64_t m_maxFileUpSize;
                     bool m_maxFileUpSizeHasBeenSet;
 
                     /**
-                     * 是否开启文件传输下载
+                     * <p>是否开启文件传输下载</p>
                      */
                     bool m_allowFileDown;
                     bool m_allowFileDownHasBeenSet;
 
                     /**
-                     * 文件传输下载大小限制（预留参数，暂未启用）
+                     * <p>文件传输下载大小限制（预留参数，暂未启用）</p><p>单位：Byte</p>
                      */
                     uint64_t m_maxFileDownSize;
                     bool m_maxFileDownSizeHasBeenSet;
 
                     /**
-                     * 是否允许任意账号登录
+                     * <p>是否允许任意账号登录</p>
                      */
                     bool m_allowAnyAccount;
                     bool m_allowAnyAccountHasBeenSet;
 
                     /**
-                     * 关联的用户列表
+                     * <p>关联的用户列表</p>
                      */
                     std::vector<User> m_userSet;
                     bool m_userSetHasBeenSet;
 
                     /**
-                     * 关联的用户组列表
+                     * <p>关联的用户组列表</p>
                      */
                     std::vector<Group> m_userGroupSet;
                     bool m_userGroupSetHasBeenSet;
 
                     /**
-                     * 关联的资产列表
+                     * <p>关联的资产列表</p>
                      */
                     std::vector<Device> m_deviceSet;
                     bool m_deviceSetHasBeenSet;
 
                     /**
-                     * 关联的资产组列表
+                     * <p>关联的资产组列表</p>
                      */
                     std::vector<Group> m_deviceGroupSet;
                     bool m_deviceGroupSetHasBeenSet;
 
                     /**
-                     * 关联的账号列表
+                     * <p>关联的账号列表</p>
                      */
                     std::vector<std::string> m_accountSet;
                     bool m_accountSetHasBeenSet;
 
                     /**
-                     * 关联的高危命令模板列表
+                     * <p>关联的高危命令模板列表</p>
                      */
                     std::vector<CmdTemplate> m_cmdTemplateSet;
                     bool m_cmdTemplateSetHasBeenSet;
 
                     /**
-                     * 是否开启 RDP 磁盘映射文件上传
+                     * <p>是否开启 RDP 磁盘映射文件上传</p>
                      */
                     bool m_allowDiskFileUp;
                     bool m_allowDiskFileUpHasBeenSet;
 
                     /**
-                     * 是否开启 RDP 磁盘映射文件下载
+                     * <p>是否开启 RDP 磁盘映射文件下载</p>
                      */
                     bool m_allowDiskFileDown;
                     bool m_allowDiskFileDownHasBeenSet;
 
                     /**
-                     * 是否开启 rz sz 文件上传
+                     * <p>是否开启 rz sz 文件上传</p>
                      */
                     bool m_allowShellFileUp;
                     bool m_allowShellFileUpHasBeenSet;
 
                     /**
-                     * 是否开启 rz sz 文件下载
+                     * <p>是否开启 rz sz 文件下载</p>
                      */
                     bool m_allowShellFileDown;
                     bool m_allowShellFileDownHasBeenSet;
 
                     /**
-                     * 是否开启 SFTP 文件删除
+                     * <p>是否开启 SFTP 文件删除</p>
                      */
                     bool m_allowFileDel;
                     bool m_allowFileDelHasBeenSet;
 
                     /**
-                     * 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+                     * <p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
                      */
                     std::string m_validateFrom;
                     bool m_validateFromHasBeenSet;
 
                     /**
-                     * 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+                     * <p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
                      */
                     std::string m_validateTo;
                     bool m_validateToHasBeenSet;
 
                     /**
-                     * 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 所属部门的信息
+                     * <p>所属部门的信息</p>
                      */
                     Department m_department;
                     bool m_departmentHasBeenSet;
 
                     /**
-                     * 是否允许使用访问串，默认允许
+                     * <p>是否允许使用访问串，默认允许</p>
                      */
                     bool m_allowAccessCredential;
                     bool m_allowAccessCredentialHasBeenSet;
 
                     /**
-                     * 关联的数据库高危命令列表
+                     * <p>关联的数据库高危命令列表</p>
                      */
                     std::vector<ACTemplate> m_aCTemplateSet;
                     bool m_aCTemplateSetHasBeenSet;
 
                     /**
-                     * 关联的白命令命令
+                     * <p>关联的白命令命令</p>
                      */
                     std::vector<std::string> m_whiteCmds;
                     bool m_whiteCmdsHasBeenSet;
 
                     /**
-                     * 是否允许记录键盘
+                     * <p>是否允许记录键盘</p>
                      */
                     bool m_allowKeyboardLogger;
                     bool m_allowKeyboardLoggerHasBeenSet;
 
                     /**
-                     * 关联的应用资产列表
+                     * <p>关联的应用资产列表</p>
                      */
                     std::vector<AppAsset> m_appAssetSet;
                     bool m_appAssetSetHasBeenSet;
 
                     /**
-                     * 权限类型 0-默认普通权限 1-工单权限,2-权限工单权限
+                     * <p>权限类型 0-默认普通权限 1-工单权限,2-权限工单权限</p>
                      */
                     uint64_t m_aclType;
                     bool m_aclTypeHasBeenSet;
 
                     /**
-                     * 权限所属工单id
+                     * <p>权限所属工单id</p>
                      */
                     std::string m_ticketId;
                     bool m_ticketIdHasBeenSet;
 
                     /**
-                     * 权限所属工单名称
+                     * <p>权限所属工单名称</p>
                      */
                     std::string m_ticketName;
                     bool m_ticketNameHasBeenSet;
 
                     /**
-                     * 访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+                     * <p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
                      */
                     uint64_t m_maxAccessCredentialDuration;
                     bool m_maxAccessCredentialDurationHasBeenSet;

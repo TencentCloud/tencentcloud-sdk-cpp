@@ -25,7 +25,9 @@ UserInfoForUserManager::UserInfoForUserManager() :
     m_userGroupHasBeenSet(false),
     m_passWordHasBeenSet(false),
     m_reMarkHasBeenSet(false),
-    m_groupsHasBeenSet(false)
+    m_groupsHasBeenSet(false),
+    m_passwordHasBeenSet(false),
+    m_remarkHasBeenSet(false)
 {
 }
 
@@ -87,6 +89,26 @@ CoreInternalOutcome UserInfoForUserManager::Deserialize(const rapidjson::Value &
         m_groupsHasBeenSet = true;
     }
 
+    if (value.HasMember("Password") && !value["Password"].IsNull())
+    {
+        if (!value["Password"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserInfoForUserManager.Password` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_password = string(value["Password"].GetString());
+        m_passwordHasBeenSet = true;
+    }
+
+    if (value.HasMember("Remark") && !value["Remark"].IsNull())
+    {
+        if (!value["Remark"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserInfoForUserManager.Remark` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_remark = string(value["Remark"].GetString());
+        m_remarkHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -137,6 +159,22 @@ void UserInfoForUserManager::ToJsonObject(rapidjson::Value &value, rapidjson::Do
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_passwordHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Password";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_password.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_remarkHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Remark";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_remark.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -220,5 +258,37 @@ void UserInfoForUserManager::SetGroups(const vector<string>& _groups)
 bool UserInfoForUserManager::GroupsHasBeenSet() const
 {
     return m_groupsHasBeenSet;
+}
+
+string UserInfoForUserManager::GetPassword() const
+{
+    return m_password;
+}
+
+void UserInfoForUserManager::SetPassword(const string& _password)
+{
+    m_password = _password;
+    m_passwordHasBeenSet = true;
+}
+
+bool UserInfoForUserManager::PasswordHasBeenSet() const
+{
+    return m_passwordHasBeenSet;
+}
+
+string UserInfoForUserManager::GetRemark() const
+{
+    return m_remark;
+}
+
+void UserInfoForUserManager::SetRemark(const string& _remark)
+{
+    m_remark = _remark;
+    m_remarkHasBeenSet = true;
+}
+
+bool UserInfoForUserManager::RemarkHasBeenSet() const
+{
+    return m_remarkHasBeenSet;
 }
 

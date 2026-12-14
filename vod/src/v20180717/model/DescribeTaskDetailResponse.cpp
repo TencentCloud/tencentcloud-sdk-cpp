@@ -74,7 +74,9 @@ DescribeTaskDetailResponse::DescribeTaskDetailResponse() :
     m_videoDepthEstimationTaskHasBeenSet(false),
     m_dNATaskHasBeenSet(false),
     m_searchMediaBySemanticsAsyncHasBeenSet(false),
-    m_cloneViralTaskHasBeenSet(false)
+    m_cloneViralTaskHasBeenSet(false),
+    m_videoFaceSwapTaskHasBeenSet(false),
+    m_videoCharacterSwapTaskHasBeenSet(false)
 {
 }
 
@@ -944,6 +946,40 @@ CoreInternalOutcome DescribeTaskDetailResponse::Deserialize(const string &payloa
         m_cloneViralTaskHasBeenSet = true;
     }
 
+    if (rsp.HasMember("VideoFaceSwapTask") && !rsp["VideoFaceSwapTask"].IsNull())
+    {
+        if (!rsp["VideoFaceSwapTask"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `VideoFaceSwapTask` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_videoFaceSwapTask.Deserialize(rsp["VideoFaceSwapTask"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_videoFaceSwapTaskHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("VideoCharacterSwapTask") && !rsp["VideoCharacterSwapTask"].IsNull())
+    {
+        if (!rsp["VideoCharacterSwapTask"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `VideoCharacterSwapTask` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_videoCharacterSwapTask.Deserialize(rsp["VideoCharacterSwapTask"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_videoCharacterSwapTaskHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1406,6 +1442,24 @@ string DescribeTaskDetailResponse::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_cloneViralTask.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_videoFaceSwapTaskHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VideoFaceSwapTask";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_videoFaceSwapTask.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_videoCharacterSwapTaskHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VideoCharacterSwapTask";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_videoCharacterSwapTask.ToJsonObject(value[key.c_str()], allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -1928,6 +1982,26 @@ CloneViralTask DescribeTaskDetailResponse::GetCloneViralTask() const
 bool DescribeTaskDetailResponse::CloneViralTaskHasBeenSet() const
 {
     return m_cloneViralTaskHasBeenSet;
+}
+
+VideoFaceSwap DescribeTaskDetailResponse::GetVideoFaceSwapTask() const
+{
+    return m_videoFaceSwapTask;
+}
+
+bool DescribeTaskDetailResponse::VideoFaceSwapTaskHasBeenSet() const
+{
+    return m_videoFaceSwapTaskHasBeenSet;
+}
+
+VideoCharacterSwap DescribeTaskDetailResponse::GetVideoCharacterSwapTask() const
+{
+    return m_videoCharacterSwapTask;
+}
+
+bool DescribeTaskDetailResponse::VideoCharacterSwapTaskHasBeenSet() const
+{
+    return m_videoCharacterSwapTaskHasBeenSet;
 }
 
 

@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool ProtocolHasBeenSet() const;
 
                     /**
-                     * 获取<p>文件大小</p>
-                     * @return Size <p>文件大小</p>
+                     * 获取<p>文件大小</p><p>单位：Byte</p>
+                     * @return Size <p>文件大小</p><p>单位：Byte</p>
                      * 
                      */
                     uint64_t GetSize() const;
 
                     /**
-                     * 设置<p>文件大小</p>
-                     * @param _size <p>文件大小</p>
+                     * 设置<p>文件大小</p><p>单位：Byte</p>
+                     * @param _size <p>文件大小</p><p>单位：Byte</p>
                      * 
                      */
                     void SetSize(const uint64_t& _size);
@@ -601,7 +601,7 @@ namespace TencentCloud
                     bool m_protocolHasBeenSet;
 
                     /**
-                     * <p>文件大小</p>
+                     * <p>文件大小</p><p>单位：Byte</p>
                      */
                     uint64_t m_size;
                     bool m_sizeHasBeenSet;

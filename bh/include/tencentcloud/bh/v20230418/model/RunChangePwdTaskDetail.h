@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取资产id
-                     * @return DeviceId 资产id
+                     * 获取<p>资产id</p>
+                     * @return DeviceId <p>资产id</p>
                      * 
                      */
                     uint64_t GetDeviceId() const;
 
                     /**
-                     * 设置资产id
-                     * @param _deviceId 资产id
+                     * 设置<p>资产id</p>
+                     * @param _deviceId <p>资产id</p>
                      * 
                      */
                     void SetDeviceId(const uint64_t& _deviceId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DeviceIdHasBeenSet() const;
 
                     /**
-                     * 获取资产账号
-                     * @return Account 资产账号
+                     * 获取<p>资产账号</p>
+                     * @return Account <p>资产账号</p>
                      * 
                      */
                     std::string GetAccount() const;
 
                     /**
-                     * 设置资产账号
-                     * @param _account 资产账号
+                     * 设置<p>资产账号</p>
+                     * @param _account <p>资产账号</p>
                      * 
                      */
                     void SetAccount(const std::string& _account);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 资产id
+                     * <p>资产id</p>
                      */
                     uint64_t m_deviceId;
                     bool m_deviceIdHasBeenSet;
 
                     /**
-                     * 资产账号
+                     * <p>资产账号</p>
                      */
                     std::string m_account;
                     bool m_accountHasBeenSet;

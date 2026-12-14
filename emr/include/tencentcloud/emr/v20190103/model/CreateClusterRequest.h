@@ -30,6 +30,8 @@
 #include <tencentcloud/emr/v20190103/model/DependService.h>
 #include <tencentcloud/emr/v20190103/model/ZoneResourceConfiguration.h>
 #include <tencentcloud/emr/v20190103/model/NodeMark.h>
+#include <tencentcloud/emr/v20190103/model/CFSVolume.h>
+#include <tencentcloud/emr/v20190103/model/ExternalKdcInfo.h>
 
 
 namespace TencentCloud
@@ -681,6 +683,69 @@ namespace TencentCloud
                      */
                     bool MetaDBGroupInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>CFS信息</p>
+                     * @return CFSVolumes <p>CFS信息</p>
+                     * 
+                     */
+                    std::vector<CFSVolume> GetCFSVolumes() const;
+
+                    /**
+                     * 设置<p>CFS信息</p>
+                     * @param _cFSVolumes <p>CFS信息</p>
+                     * 
+                     */
+                    void SetCFSVolumes(const std::vector<CFSVolume>& _cFSVolumes);
+
+                    /**
+                     * 判断参数 CFSVolumes 是否已赋值
+                     * @return CFSVolumes 是否已赋值
+                     * 
+                     */
+                    bool CFSVolumesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>kdc来源</p>
+                     * @return KdcSource <p>kdc来源</p>
+                     * 
+                     */
+                    std::string GetKdcSource() const;
+
+                    /**
+                     * 设置<p>kdc来源</p>
+                     * @param _kdcSource <p>kdc来源</p>
+                     * 
+                     */
+                    void SetKdcSource(const std::string& _kdcSource);
+
+                    /**
+                     * 判断参数 KdcSource 是否已赋值
+                     * @return KdcSource 是否已赋值
+                     * 
+                     */
+                    bool KdcSourceHasBeenSet() const;
+
+                    /**
+                     * 获取<p>外部kdc信息</p>
+                     * @return ExternalKdcInfo <p>外部kdc信息</p>
+                     * 
+                     */
+                    ExternalKdcInfo GetExternalKdcInfo() const;
+
+                    /**
+                     * 设置<p>外部kdc信息</p>
+                     * @param _externalKdcInfo <p>外部kdc信息</p>
+                     * 
+                     */
+                    void SetExternalKdcInfo(const ExternalKdcInfo& _externalKdcInfo);
+
+                    /**
+                     * 判断参数 ExternalKdcInfo 是否已赋值
+                     * @return ExternalKdcInfo 是否已赋值
+                     * 
+                     */
+                    bool ExternalKdcInfoHasBeenSet() const;
+
                 private:
 
                     /**
@@ -862,6 +927,24 @@ namespace TencentCloud
                      */
                     std::vector<CustomMetaDBInfo> m_metaDBGroupInfo;
                     bool m_metaDBGroupInfoHasBeenSet;
+
+                    /**
+                     * <p>CFS信息</p>
+                     */
+                    std::vector<CFSVolume> m_cFSVolumes;
+                    bool m_cFSVolumesHasBeenSet;
+
+                    /**
+                     * <p>kdc来源</p>
+                     */
+                    std::string m_kdcSource;
+                    bool m_kdcSourceHasBeenSet;
+
+                    /**
+                     * <p>外部kdc信息</p>
+                     */
+                    ExternalKdcInfo m_externalKdcInfo;
+                    bool m_externalKdcInfoHasBeenSet;
 
                 };
             }

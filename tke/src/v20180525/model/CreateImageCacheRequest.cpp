@@ -37,7 +37,8 @@ CreateImageCacheRequest::CreateImageCacheRequest() :
     m_registrySkipVerifyListHasBeenSet(false),
     m_registryHttpEndPointListHasBeenSet(false),
     m_resolveConfigHasBeenSet(false),
-    m_tagsHasBeenSet(false)
+    m_tagsHasBeenSet(false),
+    m_imageCacheSizeRangeHasBeenSet(false)
 {
 }
 
@@ -201,6 +202,15 @@ string CreateImageCacheRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_imageCacheSizeRangeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ImageCacheSizeRange";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_imageCacheSizeRange.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -449,6 +459,22 @@ void CreateImageCacheRequest::SetTags(const vector<Tag>& _tags)
 bool CreateImageCacheRequest::TagsHasBeenSet() const
 {
     return m_tagsHasBeenSet;
+}
+
+ImageCacheSizeRange CreateImageCacheRequest::GetImageCacheSizeRange() const
+{
+    return m_imageCacheSizeRange;
+}
+
+void CreateImageCacheRequest::SetImageCacheSizeRange(const ImageCacheSizeRange& _imageCacheSizeRange)
+{
+    m_imageCacheSizeRange = _imageCacheSizeRange;
+    m_imageCacheSizeRangeHasBeenSet = true;
+}
+
+bool CreateImageCacheRequest::ImageCacheSizeRangeHasBeenSet() const
+{
+    return m_imageCacheSizeRangeHasBeenSet;
 }
 
 

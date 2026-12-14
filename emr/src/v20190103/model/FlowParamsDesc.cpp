@@ -22,7 +22,8 @@ using namespace std;
 
 FlowParamsDesc::FlowParamsDesc() :
     m_pKeyHasBeenSet(false),
-    m_pValueHasBeenSet(false)
+    m_pValueHasBeenSet(false),
+    m_tipsHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,16 @@ CoreInternalOutcome FlowParamsDesc::Deserialize(const rapidjson::Value &value)
         m_pValueHasBeenSet = true;
     }
 
+    if (value.HasMember("Tips") && !value["Tips"].IsNull())
+    {
+        if (!value["Tips"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `FlowParamsDesc.Tips` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tips = string(value["Tips"].GetString());
+        m_tipsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +83,14 @@ void FlowParamsDesc::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "PValue";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_pValue.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tipsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Tips";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tips.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +126,21 @@ void FlowParamsDesc::SetPValue(const string& _pValue)
 bool FlowParamsDesc::PValueHasBeenSet() const
 {
     return m_pValueHasBeenSet;
+}
+
+string FlowParamsDesc::GetTips() const
+{
+    return m_tips;
+}
+
+void FlowParamsDesc::SetTips(const string& _tips)
+{
+    m_tips = _tips;
+    m_tipsHasBeenSet = true;
+}
+
+bool FlowParamsDesc::TipsHasBeenSet() const
+{
+    return m_tipsHasBeenSet;
 }
 

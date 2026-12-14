@@ -33,7 +33,8 @@ CLSDeliverTaskInfo::CLSDeliverTaskInfo() :
     m_progressHasBeenSet(false),
     m_hasServicesLogHasBeenSet(false),
     m_createTimeHasBeenSet(false),
-    m_updateTimeHasBeenSet(false)
+    m_updateTimeHasBeenSet(false),
+    m_appendFieldConfigHasBeenSet(false)
 {
 }
 
@@ -193,6 +194,23 @@ CoreInternalOutcome CLSDeliverTaskInfo::Deserialize(const rapidjson::Value &valu
         m_updateTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("AppendFieldConfig") && !value["AppendFieldConfig"].IsNull())
+    {
+        if (!value["AppendFieldConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CLSDeliverTaskInfo.AppendFieldConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_appendFieldConfig.Deserialize(value["AppendFieldConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_appendFieldConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -305,6 +323,15 @@ void CLSDeliverTaskInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "UpdateTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_updateTime, allocator);
+    }
+
+    if (m_appendFieldConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AppendFieldConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_appendFieldConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -516,5 +543,21 @@ void CLSDeliverTaskInfo::SetUpdateTime(const uint64_t& _updateTime)
 bool CLSDeliverTaskInfo::UpdateTimeHasBeenSet() const
 {
     return m_updateTimeHasBeenSet;
+}
+
+AppendFieldConfigInfo CLSDeliverTaskInfo::GetAppendFieldConfig() const
+{
+    return m_appendFieldConfig;
+}
+
+void CLSDeliverTaskInfo::SetAppendFieldConfig(const AppendFieldConfigInfo& _appendFieldConfig)
+{
+    m_appendFieldConfig = _appendFieldConfig;
+    m_appendFieldConfigHasBeenSet = true;
+}
+
+bool CLSDeliverTaskInfo::AppendFieldConfigHasBeenSet() const
+{
+    return m_appendFieldConfigHasBeenSet;
 }
 

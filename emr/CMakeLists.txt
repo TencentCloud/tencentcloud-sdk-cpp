@@ -50,10 +50,12 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/JobResult.h
   include/tencentcloud/emr/v20190103/model/InstallSoftwareRequest.h
   include/tencentcloud/emr/v20190103/model/CFSVolume.h
+  include/tencentcloud/emr/v20190103/model/ServiceCredential.h
   include/tencentcloud/emr/v20190103/model/DescribeInspectionTaskResultRequest.h
   include/tencentcloud/emr/v20190103/model/InquiryPriceCreateInstanceResponse.h
   include/tencentcloud/emr/v20190103/model/PreScaleInScriptConfig.h
   include/tencentcloud/emr/v20190103/model/DescribeHDFSStorageInfoRequest.h
+  include/tencentcloud/emr/v20190103/model/ExternalKdcInfo.h
   include/tencentcloud/emr/v20190103/model/LoadAutoScaleStrategy.h
   include/tencentcloud/emr/v20190103/model/DescribeMetaDBInfoResponse.h
   include/tencentcloud/emr/v20190103/model/WebUIInfo.h
@@ -120,7 +122,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/ModifyResourceSchedulerResponse.h
   include/tencentcloud/emr/v20190103/model/SceneSoftwareConfig.h
   include/tencentcloud/emr/v20190103/model/ShortNodeInfo.h
-  include/tencentcloud/emr/v20190103/model/NameValue.h
+  include/tencentcloud/emr/v20190103/model/ExternalHdfsNameNode.h
   include/tencentcloud/emr/v20190103/model/DescribeAutoScaleRecordsRequest.h
   include/tencentcloud/emr/v20190103/model/JobFlowResource.h
   include/tencentcloud/emr/v20190103/model/DescribeHBaseTableRequestMetricResponse.h
@@ -130,6 +132,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/ClusterSetting.h
   include/tencentcloud/emr/v20190103/model/ModifyResourceResponse.h
   include/tencentcloud/emr/v20190103/model/PodSpecInfo.h
+  include/tencentcloud/emr/v20190103/model/TCQASoftware.h
   include/tencentcloud/emr/v20190103/model/ModifyUserGroupResponse.h
   include/tencentcloud/emr/v20190103/model/DescribeHDFSStorageInfoResponse.h
   include/tencentcloud/emr/v20190103/model/ModifyPodNumResponse.h
@@ -175,6 +178,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/DescribeDAGInfoResponse.h
   include/tencentcloud/emr/v20190103/model/RunJobFlowResponse.h
   include/tencentcloud/emr/v20190103/model/DescribeHiveQueriesResponse.h
+  include/tencentcloud/emr/v20190103/model/ExternalZkInfo.h
   include/tencentcloud/emr/v20190103/model/CreateDynamicInstanceRequest.h
   include/tencentcloud/emr/v20190103/model/DescribeInstanceRenewNodesResponse.h
   include/tencentcloud/emr/v20190103/model/DiskHealthIssue.h
@@ -220,6 +224,8 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/DescribeYarnApplicationsResponse.h
   include/tencentcloud/emr/v20190103/model/YarnApplication.h
   include/tencentcloud/emr/v20190103/model/ExportConfMeta.h
+  include/tencentcloud/emr/v20190103/model/NameValue.h
+  include/tencentcloud/emr/v20190103/model/CFSVolumeInfo.h
   include/tencentcloud/emr/v20190103/model/ZoneResourceConfiguration.h
   include/tencentcloud/emr/v20190103/model/NotRepeatStrategy.h
   include/tencentcloud/emr/v20190103/model/ConfigurationItem.h
@@ -402,6 +408,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/ModifyYarnQueueV2Response.h
   include/tencentcloud/emr/v20190103/model/AirflowGitSource.h
   include/tencentcloud/emr/v20190103/model/ModifyInspectionSettingsRequest.h
+  include/tencentcloud/emr/v20190103/model/ExternalHdfsInfo.h
   include/tencentcloud/emr/v20190103/model/NodeRenewPriceDetail.h
   include/tencentcloud/emr/v20190103/model/TriggerCondition.h
   include/tencentcloud/emr/v20190103/model/ExternalAccess.h
@@ -497,10 +504,12 @@ set(emr_src
   src/v20190103/model/JobResult.cpp
   src/v20190103/model/InstallSoftwareRequest.cpp
   src/v20190103/model/CFSVolume.cpp
+  src/v20190103/model/ServiceCredential.cpp
   src/v20190103/model/DescribeInspectionTaskResultRequest.cpp
   src/v20190103/model/InquiryPriceCreateInstanceResponse.cpp
   src/v20190103/model/PreScaleInScriptConfig.cpp
   src/v20190103/model/DescribeHDFSStorageInfoRequest.cpp
+  src/v20190103/model/ExternalKdcInfo.cpp
   src/v20190103/model/LoadAutoScaleStrategy.cpp
   src/v20190103/model/DescribeMetaDBInfoResponse.cpp
   src/v20190103/model/WebUIInfo.cpp
@@ -567,7 +576,7 @@ set(emr_src
   src/v20190103/model/ModifyResourceSchedulerResponse.cpp
   src/v20190103/model/SceneSoftwareConfig.cpp
   src/v20190103/model/ShortNodeInfo.cpp
-  src/v20190103/model/NameValue.cpp
+  src/v20190103/model/ExternalHdfsNameNode.cpp
   src/v20190103/model/DescribeAutoScaleRecordsRequest.cpp
   src/v20190103/model/JobFlowResource.cpp
   src/v20190103/model/DescribeHBaseTableRequestMetricResponse.cpp
@@ -577,6 +586,7 @@ set(emr_src
   src/v20190103/model/ClusterSetting.cpp
   src/v20190103/model/ModifyResourceResponse.cpp
   src/v20190103/model/PodSpecInfo.cpp
+  src/v20190103/model/TCQASoftware.cpp
   src/v20190103/model/ModifyUserGroupResponse.cpp
   src/v20190103/model/DescribeHDFSStorageInfoResponse.cpp
   src/v20190103/model/ModifyPodNumResponse.cpp
@@ -622,6 +632,7 @@ set(emr_src
   src/v20190103/model/DescribeDAGInfoResponse.cpp
   src/v20190103/model/RunJobFlowResponse.cpp
   src/v20190103/model/DescribeHiveQueriesResponse.cpp
+  src/v20190103/model/ExternalZkInfo.cpp
   src/v20190103/model/CreateDynamicInstanceRequest.cpp
   src/v20190103/model/DescribeInstanceRenewNodesResponse.cpp
   src/v20190103/model/DiskHealthIssue.cpp
@@ -667,6 +678,8 @@ set(emr_src
   src/v20190103/model/DescribeYarnApplicationsResponse.cpp
   src/v20190103/model/YarnApplication.cpp
   src/v20190103/model/ExportConfMeta.cpp
+  src/v20190103/model/NameValue.cpp
+  src/v20190103/model/CFSVolumeInfo.cpp
   src/v20190103/model/ZoneResourceConfiguration.cpp
   src/v20190103/model/NotRepeatStrategy.cpp
   src/v20190103/model/ConfigurationItem.cpp
@@ -849,6 +862,7 @@ set(emr_src
   src/v20190103/model/ModifyYarnQueueV2Response.cpp
   src/v20190103/model/AirflowGitSource.cpp
   src/v20190103/model/ModifyInspectionSettingsRequest.cpp
+  src/v20190103/model/ExternalHdfsInfo.cpp
   src/v20190103/model/NodeRenewPriceDetail.cpp
   src/v20190103/model/TriggerCondition.cpp
   src/v20190103/model/ExternalAccess.cpp

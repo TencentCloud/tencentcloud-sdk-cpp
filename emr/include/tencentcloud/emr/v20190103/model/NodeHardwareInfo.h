@@ -1558,6 +1558,27 @@ namespace TencentCloud
                      */
                     bool AgentInstalledHasBeenSet() const;
 
+                    /**
+                     * 获取<p>弹性伸缩组名称</p>
+                     * @return AutoScaleGroupName <p>弹性伸缩组名称</p>
+                     * 
+                     */
+                    std::string GetAutoScaleGroupName() const;
+
+                    /**
+                     * 设置<p>弹性伸缩组名称</p>
+                     * @param _autoScaleGroupName <p>弹性伸缩组名称</p>
+                     * 
+                     */
+                    void SetAutoScaleGroupName(const std::string& _autoScaleGroupName);
+
+                    /**
+                     * 判断参数 AutoScaleGroupName 是否已赋值
+                     * @return AutoScaleGroupName 是否已赋值
+                     * 
+                     */
+                    bool AutoScaleGroupNameHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1989,6 +2010,12 @@ namespace TencentCloud
                      */
                     bool m_agentInstalled;
                     bool m_agentInstalledHasBeenSet;
+
+                    /**
+                     * <p>弹性伸缩组名称</p>
+                     */
+                    std::string m_autoScaleGroupName;
+                    bool m_autoScaleGroupNameHasBeenSet;
 
                 };
             }

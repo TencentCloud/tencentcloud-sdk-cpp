@@ -67,6 +67,27 @@ namespace TencentCloud
                      */
                     bool ServiceNameListHasBeenSet() const;
 
+                    /**
+                     * 获取<p>同时过滤多种类型资源</p>
+                     * @return DeployTypes <p>同时过滤多种类型资源</p>
+                     * 
+                     */
+                    std::vector<std::string> GetDeployTypes() const;
+
+                    /**
+                     * 设置<p>同时过滤多种类型资源</p>
+                     * @param _deployTypes <p>同时过滤多种类型资源</p>
+                     * 
+                     */
+                    void SetDeployTypes(const std::vector<std::string>& _deployTypes);
+
+                    /**
+                     * 判断参数 DeployTypes 是否已赋值
+                     * @return DeployTypes 是否已赋值
+                     * 
+                     */
+                    bool DeployTypesHasBeenSet() const;
+
                 private:
 
                     /**
@@ -74,6 +95,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_serviceNameList;
                     bool m_serviceNameListHasBeenSet;
+
+                    /**
+                     * <p>同时过滤多种类型资源</p>
+                     */
+                    std::vector<std::string> m_deployTypes;
+                    bool m_deployTypesHasBeenSet;
 
                 };
             }

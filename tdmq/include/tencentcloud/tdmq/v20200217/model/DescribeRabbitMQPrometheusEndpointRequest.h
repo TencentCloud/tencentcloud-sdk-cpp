@@ -42,7 +42,34 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * @return InstanceId <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * @param _instanceId <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
 
                 };
             }

@@ -22,7 +22,10 @@
 using namespace TencentCloud::Tdmq::V20200217::Model;
 using namespace std;
 
-CreateRabbitMQPrometheusEndpointRequest::CreateRabbitMQPrometheusEndpointRequest()
+CreateRabbitMQPrometheusEndpointRequest::CreateRabbitMQPrometheusEndpointRequest() :
+    m_instanceIdHasBeenSet(false),
+    m_vpcIdHasBeenSet(false),
+    m_subnetIdHasBeenSet(false)
 {
 }
 
@@ -33,6 +36,30 @@ string CreateRabbitMQPrometheusEndpointRequest::ToJsonString() const
     rapidjson::Document::AllocatorType& allocator = d.GetAllocator();
 
 
+    if (m_instanceIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_vpcIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "VpcId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_vpcId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_subnetIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SubnetId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_subnetId.c_str(), allocator).Move(), allocator);
+    }
+
 
     rapidjson::StringBuffer buffer;
     rapidjson::Writer<rapidjson::StringBuffer> writer(buffer);
@@ -40,5 +67,53 @@ string CreateRabbitMQPrometheusEndpointRequest::ToJsonString() const
     return buffer.GetString();
 }
 
+
+string CreateRabbitMQPrometheusEndpointRequest::GetInstanceId() const
+{
+    return m_instanceId;
+}
+
+void CreateRabbitMQPrometheusEndpointRequest::SetInstanceId(const string& _instanceId)
+{
+    m_instanceId = _instanceId;
+    m_instanceIdHasBeenSet = true;
+}
+
+bool CreateRabbitMQPrometheusEndpointRequest::InstanceIdHasBeenSet() const
+{
+    return m_instanceIdHasBeenSet;
+}
+
+string CreateRabbitMQPrometheusEndpointRequest::GetVpcId() const
+{
+    return m_vpcId;
+}
+
+void CreateRabbitMQPrometheusEndpointRequest::SetVpcId(const string& _vpcId)
+{
+    m_vpcId = _vpcId;
+    m_vpcIdHasBeenSet = true;
+}
+
+bool CreateRabbitMQPrometheusEndpointRequest::VpcIdHasBeenSet() const
+{
+    return m_vpcIdHasBeenSet;
+}
+
+string CreateRabbitMQPrometheusEndpointRequest::GetSubnetId() const
+{
+    return m_subnetId;
+}
+
+void CreateRabbitMQPrometheusEndpointRequest::SetSubnetId(const string& _subnetId)
+{
+    m_subnetId = _subnetId;
+    m_subnetIdHasBeenSet = true;
+}
+
+bool CreateRabbitMQPrometheusEndpointRequest::SubnetIdHasBeenSet() const
+{
+    return m_subnetIdHasBeenSet;
+}
 
 

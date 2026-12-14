@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取网络域总数
-                     * @return TotalCount 网络域总数
+                     * 获取<p>网络域总数</p>
+                     * @return TotalCount <p>网络域总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取网络域列表
-                     * @return DomainSet 网络域列表
+                     * 获取<p>网络域列表</p>
+                     * @return DomainSet <p>网络域列表</p>
                      * 
                      */
                     std::vector<Domain> GetDomainSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 网络域总数
+                     * <p>网络域总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 网络域列表
+                     * <p>网络域列表</p>
                      */
                     std::vector<Domain> m_domainSet;
                     bool m_domainSetHasBeenSet;

@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tdmq/v20200217/model/PrometheusEndpointInfo.h>
 
 
 namespace TencentCloud
@@ -43,7 +44,73 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>接入点状态。取值：CREATING（创建中）、ON（已开启）、CREATE_FAILURE（创建失败）</p>
+                     * @return Status <p>接入点状态。取值：CREATING（创建中）、ON（已开启）、CREATE_FAILURE（创建失败）</p>
+                     * 
+                     */
+                    std::string GetStatus() const;
+
+                    /**
+                     * 判断参数 Status 是否已赋值
+                     * @return Status 是否已赋值
+                     * 
+                     */
+                    bool StatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>失败原因（仅 Status 为 CREATE_FAILURE 时存在）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return ErrorMessage <p>失败原因（仅 Status 为 CREATE_FAILURE 时存在）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::string GetErrorMessage() const;
+
+                    /**
+                     * 判断参数 ErrorMessage 是否已赋值
+                     * @return ErrorMessage 是否已赋值
+                     * 
+                     */
+                    bool ErrorMessageHasBeenSet() const;
+
+                    /**
+                     * 获取<p>接入点详情（仅 Status 为 ON 时存在，幂等复用场景）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return PrometheusEndpointInfo <p>接入点详情（仅 Status 为 ON 时存在，幂等复用场景）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    PrometheusEndpointInfo GetPrometheusEndpointInfo() const;
+
+                    /**
+                     * 判断参数 PrometheusEndpointInfo 是否已赋值
+                     * @return PrometheusEndpointInfo 是否已赋值
+                     * 
+                     */
+                    bool PrometheusEndpointInfoHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>接入点状态。取值：CREATING（创建中）、ON（已开启）、CREATE_FAILURE（创建失败）</p>
+                     */
+                    std::string m_status;
+                    bool m_statusHasBeenSet;
+
+                    /**
+                     * <p>失败原因（仅 Status 为 CREATE_FAILURE 时存在）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::string m_errorMessage;
+                    bool m_errorMessageHasBeenSet;
+
+                    /**
+                     * <p>接入点详情（仅 Status 为 ON 时存在，幂等复用场景）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    PrometheusEndpointInfo m_prometheusEndpointInfo;
+                    bool m_prometheusEndpointInfoHasBeenSet;
 
                 };
             }

@@ -73,6 +73,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/SvgWatermarkInput.h
   include/tencentcloud/vod/v20180717/model/CreateTranscodeTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/MPSSubtitleEmbedConfig.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwapOutputConfig.h
   include/tencentcloud/vod/v20180717/model/AudioTrackItem.h
   include/tencentcloud/vod/v20180717/model/MediaAiAnalysisHighlightItem.h
   include/tencentcloud/vod/v20180717/model/ProcessMediaByProcedureRequest.h
@@ -149,6 +150,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/TranscodeTask2017.h
   include/tencentcloud/vod/v20180717/model/DescribeCurrentPlaylistResponse.h
   include/tencentcloud/vod/v20180717/model/ModifySuperPlayerConfigRequest.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwapOutputFileInfo.h
   include/tencentcloud/vod/v20180717/model/ResetProcedureTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/ContentReviewOcrResult.h
   include/tencentcloud/vod/v20180717/model/ComposeMediaResponse.h
@@ -259,6 +261,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ModifyLLMComprehendTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/DescribeAigcFaceInfoAsyncInput.h
   include/tencentcloud/vod/v20180717/model/AiAnalysisTaskClassificationOutput.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwapOutput.h
   include/tencentcloud/vod/v20180717/model/CreateKnowledgeBaseRequest.h
   include/tencentcloud/vod/v20180717/model/UserDefineAsrTextReviewTemplateInfo.h
   include/tencentcloud/vod/v20180717/model/FileDeleteTask.h
@@ -305,7 +308,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/SplitMediaTaskConfig.h
   include/tencentcloud/vod/v20180717/model/TEHDConfig.h
   include/tencentcloud/vod/v20180717/model/PlayStatFileInfo.h
-  include/tencentcloud/vod/v20180717/model/ModifyMediaInfoRequest.h
+  include/tencentcloud/vod/v20180717/model/FaceSwapPerson.h
   include/tencentcloud/vod/v20180717/model/MediaProcessTaskAdaptiveDynamicStreamingResult.h
   include/tencentcloud/vod/v20180717/model/FrameRateWithDenInfo.h
   include/tencentcloud/vod/v20180717/model/DeleteTranscodeTemplateRequest.h
@@ -331,6 +334,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/CreateVodDomainRequest.h
   include/tencentcloud/vod/v20180717/model/OcrFullTextConfigureInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/DeleteRoundPlayRequest.h
+  include/tencentcloud/vod/v20180717/model/ModifyMediaInfoRequest.h
   include/tencentcloud/vod/v20180717/model/SuperResolutionInfo.h
   include/tencentcloud/vod/v20180717/model/MediaImageSpriteInfo.h
   include/tencentcloud/vod/v20180717/model/EnhanceMediaQualityRequest.h
@@ -616,6 +620,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ExtractTraceWatermarkTaskOutput.h
   include/tencentcloud/vod/v20180717/model/MediaProcessTaskCoverBySnapshotResult.h
   include/tencentcloud/vod/v20180717/model/CreateWatermarkTemplateRequest.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwap.h
   include/tencentcloud/vod/v20180717/model/BlackWhiteEdgeConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/SortBy.h
   include/tencentcloud/vod/v20180717/model/AdvancedSuperResolutionConfig.h
@@ -629,6 +634,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DescribeDrmKeyProviderInfoRequest.h
   include/tencentcloud/vod/v20180717/model/AigcAudioTaskOutputFileInfo.h
   include/tencentcloud/vod/v20180717/model/CreateImageProcessingTemplateResponse.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwap.h
   include/tencentcloud/vod/v20180717/model/ComposeMediaTask.h
   include/tencentcloud/vod/v20180717/model/HeadTailConfigureInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/ImageScale.h
@@ -641,11 +647,13 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/TranscodePlayInfo2017.h
   include/tencentcloud/vod/v20180717/model/SplitMediaTask.h
   include/tencentcloud/vod/v20180717/model/ComposeMediaTaskInput.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwapInput.h
   include/tencentcloud/vod/v20180717/model/ModifyQualityInspectTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/DesignVoiceAsyncResponse.h
   include/tencentcloud/vod/v20180717/model/SceneAigcVideoTask.h
   include/tencentcloud/vod/v20180717/model/ProcessImageAsyncInputExtendedParameter.h
   include/tencentcloud/vod/v20180717/model/AnimatedGraphicTaskInput.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwapOutput.h
   include/tencentcloud/vod/v20180717/model/MosaicInput.h
   include/tencentcloud/vod/v20180717/model/AIAnalysisTemplateItem.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskObjectResultItem.h
@@ -771,6 +779,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ModifySubAppIdInfoRequest.h
   include/tencentcloud/vod/v20180717/model/RebuildMediaTargetVideoStream.h
   include/tencentcloud/vod/v20180717/model/VoiceConfigureInfo.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwapOutputFileInfo.h
   include/tencentcloud/vod/v20180717/model/SetCLSPushTargetResponse.h
   include/tencentcloud/vod/v20180717/model/MediaTrackItem.h
   include/tencentcloud/vod/v20180717/model/MPSAIAnalysisTemplateForUpdate.h
@@ -811,6 +820,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DeleteKnowledgeBaseResponse.h
   include/tencentcloud/vod/v20180717/model/AigcVideoTaskInputSubjectInfo.h
   include/tencentcloud/vod/v20180717/model/AiAnalysisTaskClassificationResult.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwapOutputConfig.h
   include/tencentcloud/vod/v20180717/model/PoliticalImgReviewTemplateInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/AigcImageTaskInputFileInfo.h
   include/tencentcloud/vod/v20180717/model/UserDefineOcrTextReviewTemplateInfo.h
@@ -898,6 +908,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/PlayStatInfo.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskAsrTranslateResultOutput.h
   include/tencentcloud/vod/v20180717/model/PoliticalImgReviewTemplateInfo.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwapInput.h
   include/tencentcloud/vod/v20180717/model/MPSSelectingSubtitleAreasConfig.h
   include/tencentcloud/vod/v20180717/model/PoliticalConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/HighlightsConfigureInfo.h
@@ -1282,6 +1293,7 @@ set(vod_src
   src/v20180717/model/SvgWatermarkInput.cpp
   src/v20180717/model/CreateTranscodeTemplateRequest.cpp
   src/v20180717/model/MPSSubtitleEmbedConfig.cpp
+  src/v20180717/model/VideoFaceSwapOutputConfig.cpp
   src/v20180717/model/AudioTrackItem.cpp
   src/v20180717/model/MediaAiAnalysisHighlightItem.cpp
   src/v20180717/model/ProcessMediaByProcedureRequest.cpp
@@ -1358,6 +1370,7 @@ set(vod_src
   src/v20180717/model/TranscodeTask2017.cpp
   src/v20180717/model/DescribeCurrentPlaylistResponse.cpp
   src/v20180717/model/ModifySuperPlayerConfigRequest.cpp
+  src/v20180717/model/VideoCharacterSwapOutputFileInfo.cpp
   src/v20180717/model/ResetProcedureTemplateRequest.cpp
   src/v20180717/model/ContentReviewOcrResult.cpp
   src/v20180717/model/ComposeMediaResponse.cpp
@@ -1468,6 +1481,7 @@ set(vod_src
   src/v20180717/model/ModifyLLMComprehendTemplateResponse.cpp
   src/v20180717/model/DescribeAigcFaceInfoAsyncInput.cpp
   src/v20180717/model/AiAnalysisTaskClassificationOutput.cpp
+  src/v20180717/model/VideoCharacterSwapOutput.cpp
   src/v20180717/model/CreateKnowledgeBaseRequest.cpp
   src/v20180717/model/UserDefineAsrTextReviewTemplateInfo.cpp
   src/v20180717/model/FileDeleteTask.cpp
@@ -1514,7 +1528,7 @@ set(vod_src
   src/v20180717/model/SplitMediaTaskConfig.cpp
   src/v20180717/model/TEHDConfig.cpp
   src/v20180717/model/PlayStatFileInfo.cpp
-  src/v20180717/model/ModifyMediaInfoRequest.cpp
+  src/v20180717/model/FaceSwapPerson.cpp
   src/v20180717/model/MediaProcessTaskAdaptiveDynamicStreamingResult.cpp
   src/v20180717/model/FrameRateWithDenInfo.cpp
   src/v20180717/model/DeleteTranscodeTemplateRequest.cpp
@@ -1540,6 +1554,7 @@ set(vod_src
   src/v20180717/model/CreateVodDomainRequest.cpp
   src/v20180717/model/OcrFullTextConfigureInfoForUpdate.cpp
   src/v20180717/model/DeleteRoundPlayRequest.cpp
+  src/v20180717/model/ModifyMediaInfoRequest.cpp
   src/v20180717/model/SuperResolutionInfo.cpp
   src/v20180717/model/MediaImageSpriteInfo.cpp
   src/v20180717/model/EnhanceMediaQualityRequest.cpp
@@ -1825,6 +1840,7 @@ set(vod_src
   src/v20180717/model/ExtractTraceWatermarkTaskOutput.cpp
   src/v20180717/model/MediaProcessTaskCoverBySnapshotResult.cpp
   src/v20180717/model/CreateWatermarkTemplateRequest.cpp
+  src/v20180717/model/VideoFaceSwap.cpp
   src/v20180717/model/BlackWhiteEdgeConfigureInfo.cpp
   src/v20180717/model/SortBy.cpp
   src/v20180717/model/AdvancedSuperResolutionConfig.cpp
@@ -1838,6 +1854,7 @@ set(vod_src
   src/v20180717/model/DescribeDrmKeyProviderInfoRequest.cpp
   src/v20180717/model/AigcAudioTaskOutputFileInfo.cpp
   src/v20180717/model/CreateImageProcessingTemplateResponse.cpp
+  src/v20180717/model/VideoCharacterSwap.cpp
   src/v20180717/model/ComposeMediaTask.cpp
   src/v20180717/model/HeadTailConfigureInfoForUpdate.cpp
   src/v20180717/model/ImageScale.cpp
@@ -1850,11 +1867,13 @@ set(vod_src
   src/v20180717/model/TranscodePlayInfo2017.cpp
   src/v20180717/model/SplitMediaTask.cpp
   src/v20180717/model/ComposeMediaTaskInput.cpp
+  src/v20180717/model/VideoCharacterSwapInput.cpp
   src/v20180717/model/ModifyQualityInspectTemplateRequest.cpp
   src/v20180717/model/DesignVoiceAsyncResponse.cpp
   src/v20180717/model/SceneAigcVideoTask.cpp
   src/v20180717/model/ProcessImageAsyncInputExtendedParameter.cpp
   src/v20180717/model/AnimatedGraphicTaskInput.cpp
+  src/v20180717/model/VideoFaceSwapOutput.cpp
   src/v20180717/model/MosaicInput.cpp
   src/v20180717/model/AIAnalysisTemplateItem.cpp
   src/v20180717/model/AiRecognitionTaskObjectResultItem.cpp
@@ -1980,6 +1999,7 @@ set(vod_src
   src/v20180717/model/ModifySubAppIdInfoRequest.cpp
   src/v20180717/model/RebuildMediaTargetVideoStream.cpp
   src/v20180717/model/VoiceConfigureInfo.cpp
+  src/v20180717/model/VideoFaceSwapOutputFileInfo.cpp
   src/v20180717/model/SetCLSPushTargetResponse.cpp
   src/v20180717/model/MediaTrackItem.cpp
   src/v20180717/model/MPSAIAnalysisTemplateForUpdate.cpp
@@ -2020,6 +2040,7 @@ set(vod_src
   src/v20180717/model/DeleteKnowledgeBaseResponse.cpp
   src/v20180717/model/AigcVideoTaskInputSubjectInfo.cpp
   src/v20180717/model/AiAnalysisTaskClassificationResult.cpp
+  src/v20180717/model/VideoCharacterSwapOutputConfig.cpp
   src/v20180717/model/PoliticalImgReviewTemplateInfoForUpdate.cpp
   src/v20180717/model/AigcImageTaskInputFileInfo.cpp
   src/v20180717/model/UserDefineOcrTextReviewTemplateInfo.cpp
@@ -2107,6 +2128,7 @@ set(vod_src
   src/v20180717/model/PlayStatInfo.cpp
   src/v20180717/model/AiRecognitionTaskAsrTranslateResultOutput.cpp
   src/v20180717/model/PoliticalImgReviewTemplateInfo.cpp
+  src/v20180717/model/VideoFaceSwapInput.cpp
   src/v20180717/model/MPSSelectingSubtitleAreasConfig.cpp
   src/v20180717/model/PoliticalConfigureInfo.cpp
   src/v20180717/model/HighlightsConfigureInfo.cpp

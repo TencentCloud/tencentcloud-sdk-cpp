@@ -35,7 +35,10 @@ ImageCache::ImageCache() :
     m_imageRegistryCredentialsHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_imageCacheTypeHasBeenSet(false),
-    m_snapshotterHasBeenSet(false)
+    m_snapshotterHasBeenSet(false),
+    m_imageCacheSizeRangeHasBeenSet(false),
+    m_snapshotDiskSizeHasBeenSet(false),
+    m_snapshotUsedSizeMiBHasBeenSet(false)
 {
 }
 
@@ -227,6 +230,43 @@ CoreInternalOutcome ImageCache::Deserialize(const rapidjson::Value &value)
         m_snapshotterHasBeenSet = true;
     }
 
+    if (value.HasMember("ImageCacheSizeRange") && !value["ImageCacheSizeRange"].IsNull())
+    {
+        if (!value["ImageCacheSizeRange"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `ImageCache.ImageCacheSizeRange` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_imageCacheSizeRange.Deserialize(value["ImageCacheSizeRange"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_imageCacheSizeRangeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SnapshotDiskSize") && !value["SnapshotDiskSize"].IsNull())
+    {
+        if (!value["SnapshotDiskSize"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ImageCache.SnapshotDiskSize` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_snapshotDiskSize = value["SnapshotDiskSize"].GetUint64();
+        m_snapshotDiskSizeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SnapshotUsedSizeMiB") && !value["SnapshotUsedSizeMiB"].IsNull())
+    {
+        if (!value["SnapshotUsedSizeMiB"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ImageCache.SnapshotUsedSizeMiB` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_snapshotUsedSizeMiB = value["SnapshotUsedSizeMiB"].GetUint64();
+        m_snapshotUsedSizeMiBHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -378,6 +418,31 @@ void ImageCache::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "Snapshotter";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_snapshotter.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_imageCacheSizeRangeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ImageCacheSizeRange";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_imageCacheSizeRange.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_snapshotDiskSizeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SnapshotDiskSize";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_snapshotDiskSize, allocator);
+    }
+
+    if (m_snapshotUsedSizeMiBHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SnapshotUsedSizeMiB";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_snapshotUsedSizeMiB, allocator);
     }
 
 }
@@ -621,5 +686,53 @@ void ImageCache::SetSnapshotter(const string& _snapshotter)
 bool ImageCache::SnapshotterHasBeenSet() const
 {
     return m_snapshotterHasBeenSet;
+}
+
+ImageCacheSizeRange ImageCache::GetImageCacheSizeRange() const
+{
+    return m_imageCacheSizeRange;
+}
+
+void ImageCache::SetImageCacheSizeRange(const ImageCacheSizeRange& _imageCacheSizeRange)
+{
+    m_imageCacheSizeRange = _imageCacheSizeRange;
+    m_imageCacheSizeRangeHasBeenSet = true;
+}
+
+bool ImageCache::ImageCacheSizeRangeHasBeenSet() const
+{
+    return m_imageCacheSizeRangeHasBeenSet;
+}
+
+uint64_t ImageCache::GetSnapshotDiskSize() const
+{
+    return m_snapshotDiskSize;
+}
+
+void ImageCache::SetSnapshotDiskSize(const uint64_t& _snapshotDiskSize)
+{
+    m_snapshotDiskSize = _snapshotDiskSize;
+    m_snapshotDiskSizeHasBeenSet = true;
+}
+
+bool ImageCache::SnapshotDiskSizeHasBeenSet() const
+{
+    return m_snapshotDiskSizeHasBeenSet;
+}
+
+uint64_t ImageCache::GetSnapshotUsedSizeMiB() const
+{
+    return m_snapshotUsedSizeMiB;
+}
+
+void ImageCache::SetSnapshotUsedSizeMiB(const uint64_t& _snapshotUsedSizeMiB)
+{
+    m_snapshotUsedSizeMiB = _snapshotUsedSizeMiB;
+    m_snapshotUsedSizeMiBHasBeenSet = true;
+}
+
+bool ImageCache::SnapshotUsedSizeMiBHasBeenSet() const
+{
+    return m_snapshotUsedSizeMiBHasBeenSet;
 }
 

@@ -166,6 +166,7 @@ set(tke_public_header_model
   include/tencentcloud/tke/v20180525/model/Tag.h
   include/tencentcloud/tke/v20180525/model/DescribePrometheusAgentInstancesRequest.h
   include/tencentcloud/tke/v20180525/model/ModifyClusterAttributeRequest.h
+  include/tencentcloud/tke/v20180525/model/ImageCacheSizeRange.h
   include/tencentcloud/tke/v20180525/model/KubeJarvisStateInspectionResult.h
   include/tencentcloud/tke/v20180525/model/DescribeClusterRoutesResponse.h
   include/tencentcloud/tke/v20180525/model/DescribeClustersRequest.h
@@ -1018,6 +1019,7 @@ set(tke_src
   src/v20180525/model/Tag.cpp
   src/v20180525/model/DescribePrometheusAgentInstancesRequest.cpp
   src/v20180525/model/ModifyClusterAttributeRequest.cpp
+  src/v20180525/model/ImageCacheSizeRange.cpp
   src/v20180525/model/KubeJarvisStateInspectionResult.cpp
   src/v20180525/model/DescribeClusterRoutesResponse.cpp
   src/v20180525/model/DescribeClustersRequest.cpp

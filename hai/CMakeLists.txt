@@ -66,6 +66,7 @@ set(hai_public_header_model
   include/tencentcloud/hai/v20230812/model/DescribeServicesRequest.h
   include/tencentcloud/hai/v20230812/model/DescribeInstanceNetworkStatusRequest.h
   include/tencentcloud/hai/v20230812/model/MuskPromptInfo.h
+  include/tencentcloud/hai/v20230812/model/UpdateInferServiceRenewFlagRequest.h
   include/tencentcloud/hai/v20230812/model/InquirePriceRunInstancesRequest.h
   include/tencentcloud/hai/v20230812/model/RoleStatusInfo.h
   include/tencentcloud/hai/v20230812/model/EnvParam.h
@@ -84,6 +85,7 @@ set(hai_public_header_model
   include/tencentcloud/hai/v20230812/model/ResizeInstanceDiskResponse.h
   include/tencentcloud/hai/v20230812/model/InquirePriceUpdateServiceConfigsResponse.h
   include/tencentcloud/hai/v20230812/model/ProbeInfo.h
+  include/tencentcloud/hai/v20230812/model/UpdateInferServiceRenewFlagResponse.h
   include/tencentcloud/hai/v20230812/model/DescribeModelsRequest.h
   include/tencentcloud/hai/v20230812/model/CreateMuskPromptRequest.h
   include/tencentcloud/hai/v20230812/model/ItemPrice.h
@@ -165,6 +167,7 @@ set(hai_src
   src/v20230812/model/DescribeServicesRequest.cpp
   src/v20230812/model/DescribeInstanceNetworkStatusRequest.cpp
   src/v20230812/model/MuskPromptInfo.cpp
+  src/v20230812/model/UpdateInferServiceRenewFlagRequest.cpp
   src/v20230812/model/InquirePriceRunInstancesRequest.cpp
   src/v20230812/model/RoleStatusInfo.cpp
   src/v20230812/model/EnvParam.cpp
@@ -183,6 +186,7 @@ set(hai_src
   src/v20230812/model/ResizeInstanceDiskResponse.cpp
   src/v20230812/model/InquirePriceUpdateServiceConfigsResponse.cpp
   src/v20230812/model/ProbeInfo.cpp
+  src/v20230812/model/UpdateInferServiceRenewFlagResponse.cpp
   src/v20230812/model/DescribeModelsRequest.cpp
   src/v20230812/model/CreateMuskPromptRequest.cpp
   src/v20230812/model/ItemPrice.cpp

@@ -1390,6 +1390,56 @@ HaiClient::TerminateInstancesOutcomeCallable HaiClient::TerminateInstancesCallab
     return prom->get_future();
 }
 
+HaiClient::UpdateInferServiceRenewFlagOutcome HaiClient::UpdateInferServiceRenewFlag(const UpdateInferServiceRenewFlagRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateInferServiceRenewFlag");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateInferServiceRenewFlagResponse rsp = UpdateInferServiceRenewFlagResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateInferServiceRenewFlagOutcome(rsp);
+        else
+            return UpdateInferServiceRenewFlagOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateInferServiceRenewFlagOutcome(outcome.GetError());
+    }
+}
+
+void HaiClient::UpdateInferServiceRenewFlagAsync(const UpdateInferServiceRenewFlagRequest& request, const UpdateInferServiceRenewFlagAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateInferServiceRenewFlagRequest&;
+    using Resp = UpdateInferServiceRenewFlagResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateInferServiceRenewFlag", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+HaiClient::UpdateInferServiceRenewFlagOutcomeCallable HaiClient::UpdateInferServiceRenewFlagCallable(const UpdateInferServiceRenewFlagRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateInferServiceRenewFlagOutcome>>();
+    UpdateInferServiceRenewFlagAsync(
+    request,
+    [prom](
+        const HaiClient*,
+        const UpdateInferServiceRenewFlagRequest&,
+        UpdateInferServiceRenewFlagOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 HaiClient::UpdateServiceConfigsOutcome HaiClient::UpdateServiceConfigs(const UpdateServiceConfigsRequest &request)
 {
     auto outcome = MakeRequest(request, "UpdateServiceConfigs");

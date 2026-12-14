@@ -28,6 +28,7 @@
 #include <tencentcloud/emr/v20190103/model/ExternalService.h>
 #include <tencentcloud/emr/v20190103/model/MultiZoneSetting.h>
 #include <tencentcloud/emr/v20190103/model/CustomMetaDBInfo.h>
+#include <tencentcloud/emr/v20190103/model/ExternalKdcInfo.h>
 
 
 namespace TencentCloud
@@ -469,6 +470,48 @@ namespace TencentCloud
                      */
                     bool MetaDBGroupInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>kdc来源</p>
+                     * @return KdcSource <p>kdc来源</p>
+                     * 
+                     */
+                    std::string GetKdcSource() const;
+
+                    /**
+                     * 设置<p>kdc来源</p>
+                     * @param _kdcSource <p>kdc来源</p>
+                     * 
+                     */
+                    void SetKdcSource(const std::string& _kdcSource);
+
+                    /**
+                     * 判断参数 KdcSource 是否已赋值
+                     * @return KdcSource 是否已赋值
+                     * 
+                     */
+                    bool KdcSourceHasBeenSet() const;
+
+                    /**
+                     * 获取<p>外部kdc信息</p>
+                     * @return ExternalKdcInfo <p>外部kdc信息</p>
+                     * 
+                     */
+                    ExternalKdcInfo GetExternalKdcInfo() const;
+
+                    /**
+                     * 设置<p>外部kdc信息</p>
+                     * @param _externalKdcInfo <p>外部kdc信息</p>
+                     * 
+                     */
+                    void SetExternalKdcInfo(const ExternalKdcInfo& _externalKdcInfo);
+
+                    /**
+                     * 判断参数 ExternalKdcInfo 是否已赋值
+                     * @return ExternalKdcInfo 是否已赋值
+                     * 
+                     */
+                    bool ExternalKdcInfoHasBeenSet() const;
+
                 private:
 
                     /**
@@ -590,6 +633,18 @@ namespace TencentCloud
                      */
                     std::vector<CustomMetaDBInfo> m_metaDBGroupInfo;
                     bool m_metaDBGroupInfoHasBeenSet;
+
+                    /**
+                     * <p>kdc来源</p>
+                     */
+                    std::string m_kdcSource;
+                    bool m_kdcSourceHasBeenSet;
+
+                    /**
+                     * <p>外部kdc信息</p>
+                     */
+                    ExternalKdcInfo m_externalKdcInfo;
+                    bool m_externalKdcInfoHasBeenSet;
 
                 };
             }

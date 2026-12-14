@@ -384,15 +384,15 @@ namespace TencentCloud
                     bool ExpiredOnHasBeenSet() const;
 
                     /**
-                     * 获取<p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
-                     * @return JumpToDetail <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * 获取<p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
+                     * @return JumpToDetail <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
                      * 
                      */
                     bool GetJumpToDetail() const;
 
                     /**
-                     * 设置<p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
-                     * @param _jumpToDetail <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * 设置<p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
+                     * @param _jumpToDetail <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
                      * 
                      */
                     void SetJumpToDetail(const bool& _jumpToDetail);
@@ -503,7 +503,7 @@ namespace TencentCloud
                     bool m_expiredOnHasBeenSet;
 
                     /**
-                     * <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+                     * <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
                      */
                     bool m_jumpToDetail;
                     bool m_jumpToDetailHasBeenSet;

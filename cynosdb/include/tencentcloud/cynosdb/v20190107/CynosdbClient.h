@@ -419,6 +419,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/ModifyResourcePackageNameResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyResourcePackagesDeductionPriorityRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyResourcePackagesDeductionPriorityResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/ModifySSLRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/ModifySSLResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyServerlessStrategyRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyServerlessStrategyResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifySnapBackupCrossRegionConfigRequest.h>
@@ -1125,6 +1127,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyResourcePackagesDeductionPriorityResponse> ModifyResourcePackagesDeductionPriorityOutcome;
                 typedef std::future<ModifyResourcePackagesDeductionPriorityOutcome> ModifyResourcePackagesDeductionPriorityOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::ModifyResourcePackagesDeductionPriorityRequest&, ModifyResourcePackagesDeductionPriorityOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyResourcePackagesDeductionPriorityAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifySSLResponse> ModifySSLOutcome;
+                typedef std::future<ModifySSLOutcome> ModifySSLOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::ModifySSLRequest&, ModifySSLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySSLAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyServerlessStrategyResponse> ModifyServerlessStrategyOutcome;
                 typedef std::future<ModifyServerlessStrategyOutcome> ModifyServerlessStrategyOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::ModifyServerlessStrategyRequest&, ModifyServerlessStrategyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyServerlessStrategyAsyncHandler;
@@ -3056,6 +3061,15 @@ namespace TencentCloud
                 ModifyResourcePackagesDeductionPriorityOutcome ModifyResourcePackagesDeductionPriority(const Model::ModifyResourcePackagesDeductionPriorityRequest &request);
                 void ModifyResourcePackagesDeductionPriorityAsync(const Model::ModifyResourcePackagesDeductionPriorityRequest& request, const ModifyResourcePackagesDeductionPriorityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyResourcePackagesDeductionPriorityOutcomeCallable ModifyResourcePackagesDeductionPriorityCallable(const Model::ModifyResourcePackagesDeductionPriorityRequest& request);
+
+                /**
+                 *更换SSL证书
+                 * @param req ModifySSLRequest
+                 * @return ModifySSLOutcome
+                 */
+                ModifySSLOutcome ModifySSL(const Model::ModifySSLRequest &request);
+                void ModifySSLAsync(const Model::ModifySSLRequest& request, const ModifySSLAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifySSLOutcomeCallable ModifySSLCallable(const Model::ModifySSLRequest& request);
 
                 /**
                  *修改serverless策略

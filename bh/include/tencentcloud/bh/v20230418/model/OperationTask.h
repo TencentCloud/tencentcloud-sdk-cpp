@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取运维任务主键ID
-                     * @return Id 运维任务主键ID
+                     * 获取<p>运维任务主键ID</p>
+                     * @return Id <p>运维任务主键ID</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置运维任务主键ID
-                     * @param _id 运维任务主键ID
+                     * 设置<p>运维任务主键ID</p>
+                     * @param _id <p>运维任务主键ID</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取运维任务ID
-                     * @return OperationId 运维任务ID
+                     * 获取<p>运维任务ID</p>
+                     * @return OperationId <p>运维任务ID</p>
                      * 
                      */
                     std::string GetOperationId() const;
 
                     /**
-                     * 设置运维任务ID
-                     * @param _operationId 运维任务ID
+                     * 设置<p>运维任务ID</p>
+                     * @param _operationId <p>运维任务ID</p>
                      * 
                      */
                     void SetOperationId(const std::string& _operationId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool OperationIdHasBeenSet() const;
 
                     /**
-                     * 获取运维任务名称
-                     * @return Name 运维任务名称
+                     * 获取<p>运维任务名称</p>
+                     * @return Name <p>运维任务名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置运维任务名称
-                     * @param _name 运维任务名称
+                     * 设置<p>运维任务名称</p>
+                     * @param _name <p>运维任务名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取创建用户
-                     * @return UserName 创建用户
+                     * 获取<p>创建用户</p>
+                     * @return UserName <p>创建用户</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置创建用户
-                     * @param _userName 创建用户
+                     * 设置<p>创建用户</p>
+                     * @param _userName <p>创建用户</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取运维人员姓名
-                     * @return RealName 运维人员姓名
+                     * 获取<p>运维人员姓名</p>
+                     * @return RealName <p>运维人员姓名</p>
                      * 
                      */
                     std::string GetRealName() const;
 
                     /**
-                     * 设置运维人员姓名
-                     * @param _realName 运维人员姓名
+                     * 设置<p>运维人员姓名</p>
+                     * @param _realName <p>运维人员姓名</p>
                      * 
                      */
                     void SetRealName(const std::string& _realName);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool RealNameHasBeenSet() const;
 
                     /**
-                     * 获取任务类型，1 - 手工执行任务， 2 - 周期性任务
-                     * @return Type 任务类型，1 - 手工执行任务， 2 - 周期性任务
+                     * 获取<p>任务类型，1 - 手工执行任务， 2 - 周期性任务</p>
+                     * @return Type <p>任务类型，1 - 手工执行任务， 2 - 周期性任务</p>
                      * 
                      */
                     uint64_t GetType() const;
 
                     /**
-                     * 设置任务类型，1 - 手工执行任务， 2 - 周期性任务
-                     * @param _type 任务类型，1 - 手工执行任务， 2 - 周期性任务
+                     * 设置<p>任务类型，1 - 手工执行任务， 2 - 周期性任务</p>
+                     * @param _type <p>任务类型，1 - 手工执行任务， 2 - 周期性任务</p>
                      * 
                      */
                     void SetType(const uint64_t& _type);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取周期性任务执行间隔，单位天
-                     * @return Period 周期性任务执行间隔，单位天
+                     * 获取<p>周期性任务执行间隔时间</p><p>单位：天</p>
+                     * @return Period <p>周期性任务执行间隔时间</p><p>单位：天</p>
                      * 
                      */
                     uint64_t GetPeriod() const;
 
                     /**
-                     * 设置周期性任务执行间隔，单位天
-                     * @param _period 周期性任务执行间隔，单位天
+                     * 设置<p>周期性任务执行间隔时间</p><p>单位：天</p>
+                     * @param _period <p>周期性任务执行间隔时间</p><p>单位：天</p>
                      * 
                      */
                     void SetPeriod(const uint64_t& _period);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool PeriodHasBeenSet() const;
 
                     /**
-                     * 获取执行账户
-                     * @return NextTime 执行账户
+                     * 获取<p>下次执行时间</p>
+                     * @return NextTime <p>下次执行时间</p>
                      * 
                      */
                     std::string GetNextTime() const;
 
                     /**
-                     * 设置执行账户
-                     * @param _nextTime 执行账户
+                     * 设置<p>下次执行时间</p>
+                     * @param _nextTime <p>下次执行时间</p>
                      * 
                      */
                     void SetNextTime(const std::string& _nextTime);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool NextTimeHasBeenSet() const;
 
                     /**
-                     * 获取下一次执行时间
-                     * @return FirstTime 下一次执行时间
+                     * 获取<p>首次执行时间</p>
+                     * @return FirstTime <p>首次执行时间</p>
                      * 
                      */
                     std::string GetFirstTime() const;
 
                     /**
-                     * 设置下一次执行时间
-                     * @param _firstTime 下一次执行时间
+                     * 设置<p>首次执行时间</p>
+                     * @param _firstTime <p>首次执行时间</p>
                      * 
                      */
                     void SetFirstTime(const std::string& _firstTime);
@@ -238,55 +238,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 运维任务主键ID
+                     * <p>运维任务主键ID</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 运维任务ID
+                     * <p>运维任务ID</p>
                      */
                     std::string m_operationId;
                     bool m_operationIdHasBeenSet;
 
                     /**
-                     * 运维任务名称
+                     * <p>运维任务名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 创建用户
+                     * <p>创建用户</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * 运维人员姓名
+                     * <p>运维人员姓名</p>
                      */
                     std::string m_realName;
                     bool m_realNameHasBeenSet;
 
                     /**
-                     * 任务类型，1 - 手工执行任务， 2 - 周期性任务
+                     * <p>任务类型，1 - 手工执行任务， 2 - 周期性任务</p>
                      */
                     uint64_t m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 周期性任务执行间隔，单位天
+                     * <p>周期性任务执行间隔时间</p><p>单位：天</p>
                      */
                     uint64_t m_period;
                     bool m_periodHasBeenSet;
 
                     /**
-                     * 执行账户
+                     * <p>下次执行时间</p>
                      */
                     std::string m_nextTime;
                     bool m_nextTimeHasBeenSet;
 
                     /**
-                     * 下一次执行时间
+                     * <p>首次执行时间</p>
                      */
                     std::string m_firstTime;
                     bool m_firstTimeHasBeenSet;

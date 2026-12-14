@@ -8540,6 +8540,106 @@ CsipClient::DescribeAIAgentCredentialLocationListOutcomeCallable CsipClient::Des
     return prom->get_future();
 }
 
+CsipClient::DescribeAIAgentHostListOutcome CsipClient::DescribeAIAgentHostList(const DescribeAIAgentHostListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIAgentHostList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIAgentHostListResponse rsp = DescribeAIAgentHostListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIAgentHostListOutcome(rsp);
+        else
+            return DescribeAIAgentHostListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIAgentHostListOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeAIAgentHostListAsync(const DescribeAIAgentHostListRequest& request, const DescribeAIAgentHostListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIAgentHostListRequest&;
+    using Resp = DescribeAIAgentHostListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIAgentHostList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeAIAgentHostListOutcomeCallable CsipClient::DescribeAIAgentHostListCallable(const DescribeAIAgentHostListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIAgentHostListOutcome>>();
+    DescribeAIAgentHostListAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeAIAgentHostListRequest&,
+        DescribeAIAgentHostListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeAIAgentOverviewOutcome CsipClient::DescribeAIAgentOverview(const DescribeAIAgentOverviewRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIAgentOverview");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIAgentOverviewResponse rsp = DescribeAIAgentOverviewResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIAgentOverviewOutcome(rsp);
+        else
+            return DescribeAIAgentOverviewOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIAgentOverviewOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeAIAgentOverviewAsync(const DescribeAIAgentOverviewRequest& request, const DescribeAIAgentOverviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIAgentOverviewRequest&;
+    using Resp = DescribeAIAgentOverviewResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIAgentOverview", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeAIAgentOverviewOutcomeCallable CsipClient::DescribeAIAgentOverviewCallable(const DescribeAIAgentOverviewRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIAgentOverviewOutcome>>();
+    DescribeAIAgentOverviewAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeAIAgentOverviewRequest&,
+        DescribeAIAgentOverviewOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeAIAgentSkillListOutcome CsipClient::DescribeAIAgentSkillList(const DescribeAIAgentSkillListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeAIAgentSkillList");

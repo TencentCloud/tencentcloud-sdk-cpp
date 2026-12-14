@@ -51,15 +51,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据源数字Id
-                     * @return Id 数据源数字Id
+                     * 获取<p>数据源数字Id</p>
+                     * @return Id <p>数据源数字Id</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置数据源数字Id
-                     * @param _id 数据源数字Id
+                     * 设置<p>数据源数字Id</p>
+                     * @param _id <p>数据源数字Id</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -72,15 +72,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取数据源字符串Id
-                     * @return DatasourceConnectionId 数据源字符串Id
+                     * 获取<p>数据源字符串Id</p>
+                     * @return DatasourceConnectionId <p>数据源字符串Id</p>
                      * 
                      */
                     std::string GetDatasourceConnectionId() const;
 
                     /**
-                     * 设置数据源字符串Id
-                     * @param _datasourceConnectionId 数据源字符串Id
+                     * 设置<p>数据源字符串Id</p>
+                     * @param _datasourceConnectionId <p>数据源字符串Id</p>
                      * 
                      */
                     void SetDatasourceConnectionId(const std::string& _datasourceConnectionId);
@@ -93,15 +93,15 @@ namespace TencentCloud
                     bool DatasourceConnectionIdHasBeenSet() const;
 
                     /**
-                     * 获取数据源名称
-                     * @return DatasourceConnectionName 数据源名称
+                     * 获取<p>数据源名称</p>
+                     * @return DatasourceConnectionName <p>数据源名称</p>
                      * 
                      */
                     std::string GetDatasourceConnectionName() const;
 
                     /**
-                     * 设置数据源名称
-                     * @param _datasourceConnectionName 数据源名称
+                     * 设置<p>数据源名称</p>
+                     * @param _datasourceConnectionName <p>数据源名称</p>
                      * 
                      */
                     void SetDatasourceConnectionName(const std::string& _datasourceConnectionName);
@@ -114,15 +114,15 @@ namespace TencentCloud
                     bool DatasourceConnectionNameHasBeenSet() const;
 
                     /**
-                     * 获取数据源描述
-                     * @return DatasourceConnectionDesc 数据源描述
+                     * 获取<p>数据源描述</p>
+                     * @return DatasourceConnectionDesc <p>数据源描述</p>
                      * 
                      */
                     std::string GetDatasourceConnectionDesc() const;
 
                     /**
-                     * 设置数据源描述
-                     * @param _datasourceConnectionDesc 数据源描述
+                     * 设置<p>数据源描述</p>
+                     * @param _datasourceConnectionDesc <p>数据源描述</p>
                      * 
                      */
                     void SetDatasourceConnectionDesc(const std::string& _datasourceConnectionDesc);
@@ -135,15 +135,15 @@ namespace TencentCloud
                     bool DatasourceConnectionDescHasBeenSet() const;
 
                     /**
-                     * 获取数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
-                     * @return DatasourceConnectionType 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
+                     * 获取<p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
+                     * @return DatasourceConnectionType <p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
                      * 
                      */
                     std::string GetDatasourceConnectionType() const;
 
                     /**
-                     * 设置数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
-                     * @param _datasourceConnectionType 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
+                     * 设置<p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
+                     * @param _datasourceConnectionType <p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
                      * 
                      */
                     void SetDatasourceConnectionType(const std::string& _datasourceConnectionType);
@@ -156,18 +156,18 @@ namespace TencentCloud
                     bool DatasourceConnectionTypeHasBeenSet() const;
 
                     /**
-                     * 获取数据源属性
+                     * 获取<p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DatasourceConnectionConfig 数据源属性
+                     * @return DatasourceConnectionConfig <p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     DatasourceConnectionConfig GetDatasourceConnectionConfig() const;
 
                     /**
-                     * 设置数据源属性
+                     * 设置<p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _datasourceConnectionConfig 数据源属性
+                     * @param _datasourceConnectionConfig <p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -181,15 +181,15 @@ namespace TencentCloud
                     bool DatasourceConnectionConfigHasBeenSet() const;
 
                     /**
-                     * 获取数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
-                     * @return State 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
+                     * 获取<p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
+                     * @return State <p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
                      * 
                      */
                     int64_t GetState() const;
 
                     /**
-                     * 设置数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
-                     * @param _state 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
+                     * 设置<p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
+                     * @param _state <p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
                      * 
                      */
                     void SetState(const int64_t& _state);
@@ -202,15 +202,15 @@ namespace TencentCloud
                     bool StateHasBeenSet() const;
 
                     /**
-                     * 获取地域
-                     * @return Region 地域
+                     * 获取<p>地域</p>
+                     * @return Region <p>地域</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置地域
-                     * @param _region 地域
+                     * 设置<p>地域</p>
+                     * @param _region <p>地域</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -223,15 +223,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取用户AppId
-                     * @return AppId 用户AppId
+                     * 获取<p>用户AppId</p>
+                     * @return AppId <p>用户AppId</p>
                      * 
                      */
                     std::string GetAppId() const;
 
                     /**
-                     * 设置用户AppId
-                     * @param _appId 用户AppId
+                     * 设置<p>用户AppId</p>
+                     * @param _appId <p>用户AppId</p>
                      * 
                      */
                     void SetAppId(const std::string& _appId);
@@ -244,15 +244,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取数据源创建时间
-                     * @return CreateTime 数据源创建时间
+                     * 获取<p>数据源创建时间</p>
+                     * @return CreateTime <p>数据源创建时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置数据源创建时间
-                     * @param _createTime 数据源创建时间
+                     * 设置<p>数据源创建时间</p>
+                     * @param _createTime <p>数据源创建时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -265,15 +265,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取数据源最近一次更新时间
-                     * @return UpdateTime 数据源最近一次更新时间
+                     * 获取<p>数据源最近一次更新时间</p>
+                     * @return UpdateTime <p>数据源最近一次更新时间</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置数据源最近一次更新时间
-                     * @param _updateTime 数据源最近一次更新时间
+                     * 设置<p>数据源最近一次更新时间</p>
+                     * @param _updateTime <p>数据源最近一次更新时间</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -286,15 +286,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取数据源同步失败原因
-                     * @return Message 数据源同步失败原因
+                     * 获取<p>数据源同步失败原因</p>
+                     * @return Message <p>数据源同步失败原因</p>
                      * 
                      */
                     std::string GetMessage() const;
 
                     /**
-                     * 设置数据源同步失败原因
-                     * @param _message 数据源同步失败原因
+                     * 设置<p>数据源同步失败原因</p>
+                     * @param _message <p>数据源同步失败原因</p>
                      * 
                      */
                     void SetMessage(const std::string& _message);
@@ -307,18 +307,18 @@ namespace TencentCloud
                     bool MessageHasBeenSet() const;
 
                     /**
-                     * 获取数据源绑定的计算引擎信息
+                     * 获取<p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DataEngines 数据源绑定的计算引擎信息
+                     * @return DataEngines <p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<DataEngineInfo> GetDataEngines() const;
 
                     /**
-                     * 设置数据源绑定的计算引擎信息
+                     * 设置<p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _dataEngines 数据源绑定的计算引擎信息
+                     * @param _dataEngines <p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -332,15 +332,15 @@ namespace TencentCloud
                     bool DataEnginesHasBeenSet() const;
 
                     /**
-                     * 获取创建人
-                     * @return UserAlias 创建人
+                     * 获取<p>创建人</p>
+                     * @return UserAlias <p>创建人</p>
                      * 
                      */
                     std::string GetUserAlias() const;
 
                     /**
-                     * 设置创建人
-                     * @param _userAlias 创建人
+                     * 设置<p>创建人</p>
+                     * @param _userAlias <p>创建人</p>
                      * 
                      */
                     void SetUserAlias(const std::string& _userAlias);
@@ -353,18 +353,18 @@ namespace TencentCloud
                     bool UserAliasHasBeenSet() const;
 
                     /**
-                     * 获取网络配置列表
+                     * 获取<p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return NetworkConnectionSet 网络配置列表
+                     * @return NetworkConnectionSet <p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::vector<NetworkConnection> GetNetworkConnectionSet() const;
 
                     /**
-                     * 设置网络配置列表
+                     * 设置<p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _networkConnectionSet 网络配置列表
+                     * @param _networkConnectionSet <p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -378,15 +378,15 @@ namespace TencentCloud
                     bool NetworkConnectionSetHasBeenSet() const;
 
                     /**
-                     * 获取连通性状态：0（未测试，默认）、1（正常）、2（失败）
-                     * @return ConnectivityState 连通性状态：0（未测试，默认）、1（正常）、2（失败）
+                     * 获取<p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
+                     * @return ConnectivityState <p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
                      * 
                      */
                     uint64_t GetConnectivityState() const;
 
                     /**
-                     * 设置连通性状态：0（未测试，默认）、1（正常）、2（失败）
-                     * @param _connectivityState 连通性状态：0（未测试，默认）、1（正常）、2（失败）
+                     * 设置<p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
+                     * @param _connectivityState <p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
                      * 
                      */
                     void SetConnectivityState(const uint64_t& _connectivityState);
@@ -399,15 +399,15 @@ namespace TencentCloud
                     bool ConnectivityStateHasBeenSet() const;
 
                     /**
-                     * 获取连通性测试提示信息
-                     * @return ConnectivityTips 连通性测试提示信息
+                     * 获取<p>连通性测试提示信息</p>
+                     * @return ConnectivityTips <p>连通性测试提示信息</p>
                      * 
                      */
                     std::string GetConnectivityTips() const;
 
                     /**
-                     * 设置连通性测试提示信息
-                     * @param _connectivityTips 连通性测试提示信息
+                     * 设置<p>连通性测试提示信息</p>
+                     * @param _connectivityTips <p>连通性测试提示信息</p>
                      * 
                      */
                     void SetConnectivityTips(const std::string& _connectivityTips);
@@ -420,15 +420,15 @@ namespace TencentCloud
                     bool ConnectivityTipsHasBeenSet() const;
 
                     /**
-                     * 获取自定义参数
-                     * @return CustomConfig 自定义参数
+                     * 获取<p>自定义参数</p>
+                     * @return CustomConfig <p>自定义参数</p>
                      * 
                      */
                     std::vector<CustomConfig> GetCustomConfig() const;
 
                     /**
-                     * 设置自定义参数
-                     * @param _customConfig 自定义参数
+                     * 设置<p>自定义参数</p>
+                     * @param _customConfig <p>自定义参数</p>
                      * 
                      */
                     void SetCustomConfig(const std::vector<CustomConfig>& _customConfig);
@@ -441,15 +441,15 @@ namespace TencentCloud
                     bool CustomConfigHasBeenSet() const;
 
                     /**
-                     * 获取是否允许回退
-                     * @return AllowRollback 是否允许回退
+                     * 获取<p>是否允许回退</p>
+                     * @return AllowRollback <p>是否允许回退</p>
                      * 
                      */
                     bool GetAllowRollback() const;
 
                     /**
-                     * 设置是否允许回退
-                     * @param _allowRollback 是否允许回退
+                     * 设置<p>是否允许回退</p>
+                     * @param _allowRollback <p>是否允许回退</p>
                      * 
                      */
                     void SetAllowRollback(const bool& _allowRollback);
@@ -461,124 +461,178 @@ namespace TencentCloud
                      */
                     bool AllowRollbackHasBeenSet() const;
 
+                    /**
+                     * 获取<p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+                     * @return CatalogTenantType <p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+                     * 
+                     */
+                    int64_t GetCatalogTenantType() const;
+
+                    /**
+                     * 设置<p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+                     * @param _catalogTenantType <p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+                     * 
+                     */
+                    void SetCatalogTenantType(const int64_t& _catalogTenantType);
+
+                    /**
+                     * 判断参数 CatalogTenantType 是否已赋值
+                     * @return CatalogTenantType 是否已赋值
+                     * 
+                     */
+                    bool CatalogTenantTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否支持多租</p>
+                     * @return SupportTccMultiTenant <p>是否支持多租</p>
+                     * 
+                     */
+                    bool GetSupportTccMultiTenant() const;
+
+                    /**
+                     * 设置<p>是否支持多租</p>
+                     * @param _supportTccMultiTenant <p>是否支持多租</p>
+                     * 
+                     */
+                    void SetSupportTccMultiTenant(const bool& _supportTccMultiTenant);
+
+                    /**
+                     * 判断参数 SupportTccMultiTenant 是否已赋值
+                     * @return SupportTccMultiTenant 是否已赋值
+                     * 
+                     */
+                    bool SupportTccMultiTenantHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 数据源数字Id
+                     * <p>数据源数字Id</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 数据源字符串Id
+                     * <p>数据源字符串Id</p>
                      */
                     std::string m_datasourceConnectionId;
                     bool m_datasourceConnectionIdHasBeenSet;
 
                     /**
-                     * 数据源名称
+                     * <p>数据源名称</p>
                      */
                     std::string m_datasourceConnectionName;
                     bool m_datasourceConnectionNameHasBeenSet;
 
                     /**
-                     * 数据源描述
+                     * <p>数据源描述</p>
                      */
                     std::string m_datasourceConnectionDesc;
                     bool m_datasourceConnectionDescHasBeenSet;
 
                     /**
-                     * 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
+                     * <p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
                      */
                     std::string m_datasourceConnectionType;
                     bool m_datasourceConnectionTypeHasBeenSet;
 
                     /**
-                     * 数据源属性
+                     * <p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     DatasourceConnectionConfig m_datasourceConnectionConfig;
                     bool m_datasourceConnectionConfigHasBeenSet;
 
                     /**
-                     * 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
+                     * <p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
                      */
                     int64_t m_state;
                     bool m_stateHasBeenSet;
 
                     /**
-                     * 地域
+                     * <p>地域</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * 用户AppId
+                     * <p>用户AppId</p>
                      */
                     std::string m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * 数据源创建时间
+                     * <p>数据源创建时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 数据源最近一次更新时间
+                     * <p>数据源最近一次更新时间</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * 数据源同步失败原因
+                     * <p>数据源同步失败原因</p>
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;
 
                     /**
-                     * 数据源绑定的计算引擎信息
+                     * <p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<DataEngineInfo> m_dataEngines;
                     bool m_dataEnginesHasBeenSet;
 
                     /**
-                     * 创建人
+                     * <p>创建人</p>
                      */
                     std::string m_userAlias;
                     bool m_userAliasHasBeenSet;
 
                     /**
-                     * 网络配置列表
+                     * <p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<NetworkConnection> m_networkConnectionSet;
                     bool m_networkConnectionSetHasBeenSet;
 
                     /**
-                     * 连通性状态：0（未测试，默认）、1（正常）、2（失败）
+                     * <p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
                      */
                     uint64_t m_connectivityState;
                     bool m_connectivityStateHasBeenSet;
 
                     /**
-                     * 连通性测试提示信息
+                     * <p>连通性测试提示信息</p>
                      */
                     std::string m_connectivityTips;
                     bool m_connectivityTipsHasBeenSet;
 
                     /**
-                     * 自定义参数
+                     * <p>自定义参数</p>
                      */
                     std::vector<CustomConfig> m_customConfig;
                     bool m_customConfigHasBeenSet;
 
                     /**
-                     * 是否允许回退
+                     * <p>是否允许回退</p>
                      */
                     bool m_allowRollback;
                     bool m_allowRollbackHasBeenSet;
+
+                    /**
+                     * <p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+                     */
+                    int64_t m_catalogTenantType;
+                    bool m_catalogTenantTypeHasBeenSet;
+
+                    /**
+                     * <p>是否支持多租</p>
+                     */
+                    bool m_supportTccMultiTenant;
+                    bool m_supportTccMultiTenantHasBeenSet;
 
                 };
             }

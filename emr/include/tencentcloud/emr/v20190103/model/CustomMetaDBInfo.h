@@ -214,6 +214,27 @@ namespace TencentCloud
                      */
                     bool LinkInstanceIdHasBeenSet() const;
 
+                    /**
+                     * 获取
+                     * @return Clustertype 
+                     * @deprecated
+                     */
+                    std::string GetClustertype() const;
+
+                    /**
+                     * 设置
+                     * @param _clustertype 
+                     * @deprecated
+                     */
+                    void SetClustertype(const std::string& _clustertype);
+
+                    /**
+                     * 判断参数 Clustertype 是否已赋值
+                     * @return Clustertype 是否已赋值
+                     * @deprecated
+                     */
+                    bool ClustertypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -263,6 +284,12 @@ namespace TencentCloud
                      */
                     std::string m_linkInstanceId;
                     bool m_linkInstanceIdHasBeenSet;
+
+                    /**
+                     * 
+                     */
+                    std::string m_clustertype;
+                    bool m_clustertypeHasBeenSet;
 
                 };
             }

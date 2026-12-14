@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取参数key
-                     * @return PKey 参数key
+                     * 获取<p>参数key</p>
+                     * @return PKey <p>参数key</p>
                      * 
                      */
                     std::string GetPKey() const;
 
                     /**
-                     * 设置参数key
-                     * @param _pKey 参数key
+                     * 设置<p>参数key</p>
+                     * @param _pKey <p>参数key</p>
                      * 
                      */
                     void SetPKey(const std::string& _pKey);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PKeyHasBeenSet() const;
 
                     /**
-                     * 获取参数value
-                     * @return PValue 参数value
+                     * 获取<p>参数value</p>
+                     * @return PValue <p>参数value</p>
                      * 
                      */
                     std::string GetPValue() const;
 
                     /**
-                     * 设置参数value
-                     * @param _pValue 参数value
+                     * 设置<p>参数value</p>
+                     * @param _pValue <p>参数value</p>
                      * 
                      */
                     void SetPValue(const std::string& _pValue);
@@ -88,19 +88,46 @@ namespace TencentCloud
                      */
                     bool PValueHasBeenSet() const;
 
+                    /**
+                     * 获取<p>提示信息</p>
+                     * @return Tips <p>提示信息</p>
+                     * 
+                     */
+                    std::string GetTips() const;
+
+                    /**
+                     * 设置<p>提示信息</p>
+                     * @param _tips <p>提示信息</p>
+                     * 
+                     */
+                    void SetTips(const std::string& _tips);
+
+                    /**
+                     * 判断参数 Tips 是否已赋值
+                     * @return Tips 是否已赋值
+                     * 
+                     */
+                    bool TipsHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 参数key
+                     * <p>参数key</p>
                      */
                     std::string m_pKey;
                     bool m_pKeyHasBeenSet;
 
                     /**
-                     * 参数value
+                     * <p>参数value</p>
                      */
                     std::string m_pValue;
                     bool m_pValueHasBeenSet;
+
+                    /**
+                     * <p>提示信息</p>
+                     */
+                    std::string m_tips;
+                    bool m_tipsHasBeenSet;
 
                 };
             }

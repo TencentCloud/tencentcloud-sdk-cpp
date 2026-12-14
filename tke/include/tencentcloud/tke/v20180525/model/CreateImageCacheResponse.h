@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取镜像缓存Id
-                     * @return ImageCacheId 镜像缓存Id
+                     * 获取<p>镜像缓存Id</p>
+                     * @return ImageCacheId <p>镜像缓存Id</p>
                      * 
                      */
                     std::string GetImageCacheId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 镜像缓存Id
+                     * <p>镜像缓存Id</p>
                      */
                     std::string m_imageCacheId;
                     bool m_imageCacheIdHasBeenSet;

@@ -295,15 +295,15 @@ namespace TencentCloud
                     bool OverwriteHasBeenSet() const;
 
                     /**
-                     * 获取<p>同步周期，30～60000之间的整数</p>
-                     * @return SyncPeriod <p>同步周期，30～60000之间的整数</p>
+                     * 获取<p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
+                     * @return SyncPeriod <p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
                      * 
                      */
                     uint64_t GetSyncPeriod() const;
 
                     /**
-                     * 设置<p>同步周期，30～60000之间的整数</p>
-                     * @param _syncPeriod <p>同步周期，30～60000之间的整数</p>
+                     * 设置<p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
+                     * @param _syncPeriod <p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
                      * 
                      */
                     void SetSyncPeriod(const uint64_t& _syncPeriod);
@@ -558,7 +558,7 @@ namespace TencentCloud
                     bool m_overwriteHasBeenSet;
 
                     /**
-                     * <p>同步周期，30～60000之间的整数</p>
+                     * <p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
                      */
                     uint64_t m_syncPeriod;
                     bool m_syncPeriodHasBeenSet;

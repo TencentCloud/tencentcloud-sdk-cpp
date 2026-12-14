@@ -40,6 +40,7 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryScopeSummary.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MemoryEvolutionConflict.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CapabilityIntro.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/MessageEvent.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/TriggerScheduledTaskRequest.h
@@ -133,6 +134,7 @@ set(workbuddyenterprise_public_header_model
   include/tencentcloud/workbuddyenterprise/v20260709/model/MessageEventMessage.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeScheduledTaskLogListResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/ModifyAgentA2AConfigRequest.h
+  include/tencentcloud/workbuddyenterprise/v20260709/model/CapabilityBlock.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/DescribeAgentMemoryEvolutionResponse.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentSessionRequest.h
   include/tencentcloud/workbuddyenterprise/v20260709/model/CreateAgentVersionFromSourceRequest.h
@@ -179,6 +181,7 @@ set(workbuddyenterprise_src
   src/v20260709/model/DescribeScheduledTaskRequest.cpp
   src/v20260709/model/MemoryScopeSummary.cpp
   src/v20260709/model/MemoryEvolutionConflict.cpp
+  src/v20260709/model/CapabilityIntro.cpp
   src/v20260709/model/MessageEvent.cpp
   src/v20260709/model/DescribeAgentRequest.cpp
   src/v20260709/model/TriggerScheduledTaskRequest.cpp
@@ -272,6 +275,7 @@ set(workbuddyenterprise_src
   src/v20260709/model/MessageEventMessage.cpp
   src/v20260709/model/DescribeScheduledTaskLogListResponse.cpp
   src/v20260709/model/ModifyAgentA2AConfigRequest.cpp
+  src/v20260709/model/CapabilityBlock.cpp
   src/v20260709/model/DescribeAgentMemoryEvolutionResponse.cpp
   src/v20260709/model/CreateAgentSessionRequest.cpp
   src/v20260709/model/CreateAgentVersionFromSourceRequest.cpp

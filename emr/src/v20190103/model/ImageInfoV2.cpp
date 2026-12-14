@@ -33,7 +33,8 @@ ImageInfoV2::ImageInfoV2() :
     m_usernameHasBeenSet(false),
     m_passwordHasBeenSet(false),
     m_imagePullSecretHasBeenSet(false),
-    m_imagePullPolicyHasBeenSet(false)
+    m_imagePullPolicyHasBeenSet(false),
+    m_userNameHasBeenSet(false)
 {
 }
 
@@ -179,6 +180,16 @@ CoreInternalOutcome ImageInfoV2::Deserialize(const rapidjson::Value &value)
         m_imagePullPolicyHasBeenSet = true;
     }
 
+    if (value.HasMember("UserName") && !value["UserName"].IsNull())
+    {
+        if (!value["UserName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ImageInfoV2.UserName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_userName = string(value["UserName"].GetString());
+        m_userNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -289,6 +300,14 @@ void ImageInfoV2::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "ImagePullPolicy";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_imagePullPolicy.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_userName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -500,5 +519,21 @@ void ImageInfoV2::SetImagePullPolicy(const string& _imagePullPolicy)
 bool ImageInfoV2::ImagePullPolicyHasBeenSet() const
 {
     return m_imagePullPolicyHasBeenSet;
+}
+
+string ImageInfoV2::GetUserName() const
+{
+    return m_userName;
+}
+
+void ImageInfoV2::SetUserName(const string& _userName)
+{
+    m_userName = _userName;
+    m_userNameHasBeenSet = true;
+}
+
+bool ImageInfoV2::UserNameHasBeenSet() const
+{
+    return m_userNameHasBeenSet;
 }
 

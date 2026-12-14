@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取字段名称
-                     * @return Name 字段名称
+                     * 获取<p>字段名称</p>
+                     * @return Name <p>字段名称</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置字段名称
-                     * @param _name 字段名称
+                     * 设置<p>字段名称</p>
+                     * @param _name <p>字段名称</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取过滤字段值
-                     * @return Values 过滤字段值
+                     * 获取<p>过滤字段值</p>
+                     * @return Values <p>过滤字段值</p>
                      * 
                      */
                     std::vector<std::string> GetValues() const;
 
                     /**
-                     * 设置过滤字段值
-                     * @param _values 过滤字段值
+                     * 设置<p>过滤字段值</p>
+                     * @param _values <p>过滤字段值</p>
                      * 
                      */
                     void SetValues(const std::vector<std::string>& _values);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 字段名称
+                     * <p>字段名称</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 过滤字段值
+                     * <p>过滤字段值</p>
                      */
                     std::vector<std::string> m_values;
                     bool m_valuesHasBeenSet;

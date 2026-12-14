@@ -467,15 +467,15 @@ namespace TencentCloud
                     bool DeviceDepartmentNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>会话大小</p>
-                     * @return Size <p>会话大小</p>
+                     * 获取<p>会话大小</p><p>单位：Byte</p>
+                     * @return Size <p>会话大小</p><p>单位：Byte</p>
                      * 
                      */
                     uint64_t GetSize() const;
 
                     /**
-                     * 设置<p>会话大小</p>
-                     * @param _size <p>会话大小</p>
+                     * 设置<p>会话大小</p><p>单位：Byte</p>
+                     * @param _size <p>会话大小</p><p>单位：Byte</p>
                      * 
                      */
                     void SetSize(const uint64_t& _size);
@@ -652,7 +652,7 @@ namespace TencentCloud
                     bool m_deviceDepartmentNameHasBeenSet;
 
                     /**
-                     * <p>会话大小</p>
+                     * <p>会话大小</p><p>单位：Byte</p>
                      */
                     uint64_t m_size;
                     bool m_sizeHasBeenSet;

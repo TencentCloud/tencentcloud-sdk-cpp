@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取每页条目数量，默认20，最大500
-                     * @return Limit 每页条目数量，默认20，最大500
+                     * 获取<p>每页条目数量，默认20，最大500</p>
+                     * @return Limit <p>每页条目数量，默认20，最大500</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页条目数量，默认20，最大500
-                     * @param _limit 每页条目数量，默认20，最大500
+                     * 设置<p>每页条目数量，默认20，最大500</p>
+                     * @param _limit <p>每页条目数量，默认20，最大500</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取过滤数组
-                     * @return Filters 过滤数组
+                     * 获取<p>条件过滤</p>
+                     * @return Filters <p>条件过滤</p>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置过滤数组
-                     * @param _filters 过滤数组
+                     * 设置<p>条件过滤</p>
+                     * @param _filters <p>条件过滤</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移位置，默认值为0
-                     * @return Offset 分页偏移位置，默认值为0
+                     * 获取<p>分页偏移位置，默认值为0</p>
+                     * @return Offset <p>分页偏移位置，默认值为0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移位置，默认值为0
-                     * @param _offset 分页偏移位置，默认值为0
+                     * 设置<p>分页偏移位置，默认值为0</p>
+                     * @param _offset <p>分页偏移位置，默认值为0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -109,19 +109,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 每页条目数量，默认20，最大500
+                     * <p>每页条目数量，默认20，最大500</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 过滤数组
+                     * <p>条件过滤</p>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 分页偏移位置，默认值为0
+                     * <p>分页偏移位置，默认值为0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;

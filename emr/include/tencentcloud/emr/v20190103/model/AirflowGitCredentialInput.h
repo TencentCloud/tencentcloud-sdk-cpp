@@ -88,6 +88,27 @@ namespace TencentCloud
                      */
                     bool TokenHasBeenSet() const;
 
+                    /**
+                     * 获取<p>用户名</p>
+                     * @return UserName <p>用户名</p>
+                     * 
+                     */
+                    std::string GetUserName() const;
+
+                    /**
+                     * 设置<p>用户名</p>
+                     * @param _userName <p>用户名</p>
+                     * 
+                     */
+                    void SetUserName(const std::string& _userName);
+
+                    /**
+                     * 判断参数 UserName 是否已赋值
+                     * @return UserName 是否已赋值
+                     * 
+                     */
+                    bool UserNameHasBeenSet() const;
+
                 private:
 
                     /**
@@ -101,6 +122,12 @@ namespace TencentCloud
                      */
                     std::string m_token;
                     bool m_tokenHasBeenSet;
+
+                    /**
+                     * <p>用户名</p>
+                     */
+                    std::string m_userName;
+                    bool m_userNameHasBeenSet;
 
                 };
             }

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取内部Ip
-                     * @return PrivateIp 内部Ip
+                     * 获取<p>内部Ip</p>
+                     * @return PrivateIp <p>内部Ip</p>
                      * 
                      */
                     std::string GetPrivateIp() const;
 
                     /**
-                     * 设置内部Ip
-                     * @param _privateIp 内部Ip
+                     * 设置<p>内部Ip</p>
+                     * @param _privateIp <p>内部Ip</p>
                      * 
                      */
                     void SetPrivateIp(const std::string& _privateIp);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PrivateIpHasBeenSet() const;
 
                     /**
-                     * 获取外部Ip
-                     * @return PublicIp 外部Ip
+                     * 获取<p>外部Ip</p>
+                     * @return PublicIp <p>外部Ip</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置外部Ip
-                     * @param _publicIp 外部Ip
+                     * 设置<p>外部Ip</p>
+                     * @param _publicIp <p>外部Ip</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PublicIpHasBeenSet() const;
 
                     /**
-                     * 获取用户名，长度不超过20
-                     * @return UserName 用户名，长度不超过20
+                     * 获取<p>用户名，长度不超过20</p>
+                     * @return UserName <p>用户名，长度不超过20</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置用户名，长度不超过20
-                     * @param _userName 用户名，长度不超过20
+                     * 设置<p>用户名，长度不超过20</p>
+                     * @param _userName <p>用户名，长度不超过20</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取账号，长度不超过64
-                     * @return Account 账号，长度不超过64
+                     * 获取<p>账号，长度不超过64</p>
+                     * @return Account <p>账号，长度不超过64</p>
                      * 
                      */
                     std::string GetAccount() const;
 
                     /**
-                     * 设置账号，长度不超过64
-                     * @param _account 账号，长度不超过64
+                     * 设置<p>账号，长度不超过64</p>
+                     * @param _account <p>账号，长度不超过64</p>
                      * 
                      */
                     void SetAccount(const std::string& _account);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool AccountHasBeenSet() const;
 
                     /**
-                     * 获取来源Ip
-                     * @return FromIp 来源Ip
+                     * 获取<p>来源Ip</p>
+                     * @return FromIp <p>来源Ip</p>
                      * 
                      */
                     std::string GetFromIp() const;
 
                     /**
-                     * 设置来源Ip
-                     * @param _fromIp 来源Ip
+                     * 设置<p>来源Ip</p>
+                     * @param _fromIp <p>来源Ip</p>
                      * 
                      */
                     void SetFromIp(const std::string& _fromIp);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool FromIpHasBeenSet() const;
 
                     /**
-                     * 获取搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
-                     * @return StartTime 搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
+                     * 获取<p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
+                     * @return StartTime <p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
-                     * @param _startTime 搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
+                     * 设置<p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
+                     * @param _startTime <p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取搜索区间的结束时间
-                     * @return EndTime 搜索区间的结束时间
+                     * 获取<p>搜索区间的结束时间</p>
+                     * @return EndTime <p>搜索区间的结束时间</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置搜索区间的结束时间
-                     * @param _endTime 搜索区间的结束时间
+                     * 设置<p>搜索区间的结束时间</p>
+                     * @param _endTime <p>搜索区间的结束时间</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
-                     * @return Kind 会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
+                     * 获取<p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
+                     * @return Kind <p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
                      * 
                      */
                     uint64_t GetKind() const;
 
                     /**
-                     * 设置会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
-                     * @param _kind 会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
+                     * 设置<p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
+                     * @param _kind <p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
                      * 
                      */
                     void SetKind(const uint64_t& _kind);
@@ -211,15 +211,15 @@ namespace TencentCloud
                     bool KindHasBeenSet() const;
 
                     /**
-                     * 获取偏移量
-                     * @return Offset 偏移量
+                     * 获取<p>偏移量</p>
+                     * @return Offset <p>偏移量</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置偏移量
-                     * @param _offset 偏移量
+                     * 设置<p>偏移量</p>
+                     * @param _offset <p>偏移量</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -232,15 +232,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取分页的页内记录数，默认为20，最大200
-                     * @return Limit 分页的页内记录数，默认为20，最大200
+                     * 获取<p>分页的页内记录数，默认为20，最大200</p>
+                     * @return Limit <p>分页的页内记录数，默认为20，最大200</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置分页的页内记录数，默认为20，最大200
-                     * @param _limit 分页的页内记录数，默认为20，最大200
+                     * 设置<p>分页的页内记录数，默认为20，最大200</p>
+                     * @param _limit <p>分页的页内记录数，默认为20，最大200</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -253,15 +253,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取姓名，长度不超过20
-                     * @return RealName 姓名，长度不超过20
+                     * 获取<p>姓名，长度不超过20</p>
+                     * @return RealName <p>姓名，长度不超过20</p>
                      * 
                      */
                     std::string GetRealName() const;
 
                     /**
-                     * 设置姓名，长度不超过20
-                     * @param _realName 姓名，长度不超过20
+                     * 设置<p>姓名，长度不超过20</p>
+                     * @param _realName <p>姓名，长度不超过20</p>
                      * 
                      */
                     void SetRealName(const std::string& _realName);
@@ -274,15 +274,15 @@ namespace TencentCloud
                     bool RealNameHasBeenSet() const;
 
                     /**
-                     * 获取主机名，长度不超过64
-                     * @return DeviceName 主机名，长度不超过64
+                     * 获取<p>主机名，长度不超过64</p>
+                     * @return DeviceName <p>主机名，长度不超过64</p>
                      * 
                      */
                     std::string GetDeviceName() const;
 
                     /**
-                     * 设置主机名，长度不超过64
-                     * @param _deviceName 主机名，长度不超过64
+                     * 设置<p>主机名，长度不超过64</p>
+                     * @param _deviceName <p>主机名，长度不超过64</p>
                      * 
                      */
                     void SetDeviceName(const std::string& _deviceName);
@@ -295,15 +295,15 @@ namespace TencentCloud
                     bool DeviceNameHasBeenSet() const;
 
                     /**
-                     * 获取状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
-                     * @return Status 状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
+                     * 获取<p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
+                     * @return Status <p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
-                     * @param _status 状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
+                     * 设置<p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
+                     * @param _status <p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -316,15 +316,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取状态，1为活跃，2为结束，3为强制离线
-                     * @return StatusSet 状态，1为活跃，2为结束，3为强制离线
+                     * 获取<p>状态，1为活跃，2为结束，3为强制离线</p>
+                     * @return StatusSet <p>状态，1为活跃，2为结束，3为强制离线</p>
                      * 
                      */
                     std::vector<uint64_t> GetStatusSet() const;
 
                     /**
-                     * 设置状态，1为活跃，2为结束，3为强制离线
-                     * @param _statusSet 状态，1为活跃，2为结束，3为强制离线
+                     * 设置<p>状态，1为活跃，2为结束，3为强制离线</p>
+                     * @param _statusSet <p>状态，1为活跃，2为结束，3为强制离线</p>
                      * 
                      */
                     void SetStatusSet(const std::vector<uint64_t>& _statusSet);
@@ -337,15 +337,15 @@ namespace TencentCloud
                     bool StatusSetHasBeenSet() const;
 
                     /**
-                     * 获取若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
-                     * @return Id 若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
+                     * 获取<p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
+                     * @return Id <p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
                      * 
                      */
                     std::string GetId() const;
 
                     /**
-                     * 设置若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
-                     * @param _id 若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
+                     * 设置<p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
+                     * @param _id <p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
                      * 
                      */
                     void SetId(const std::string& _id);
@@ -358,15 +358,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取应用资产类型, 1-web
-                     * @return AppAssetKindSet 应用资产类型, 1-web
+                     * 获取<p>应用资产类型, 1-web</p>
+                     * @return AppAssetKindSet <p>应用资产类型, 1-web</p>
                      * 
                      */
                     std::vector<uint64_t> GetAppAssetKindSet() const;
 
                     /**
-                     * 设置应用资产类型, 1-web
-                     * @param _appAssetKindSet 应用资产类型, 1-web
+                     * 设置<p>应用资产类型, 1-web</p>
+                     * @param _appAssetKindSet <p>应用资产类型, 1-web</p>
                      * 
                      */
                     void SetAppAssetKindSet(const std::vector<uint64_t>& _appAssetKindSet);
@@ -379,15 +379,15 @@ namespace TencentCloud
                     bool AppAssetKindSetHasBeenSet() const;
 
                     /**
-                     * 获取应用资产Url
-                     * @return AppAssetUrl 应用资产Url
+                     * 获取<p>应用资产Url</p>
+                     * @return AppAssetUrl <p>应用资产Url</p>
                      * 
                      */
                     std::string GetAppAssetUrl() const;
 
                     /**
-                     * 设置应用资产Url
-                     * @param _appAssetUrl 应用资产Url
+                     * 设置<p>应用资产Url</p>
+                     * @param _appAssetUrl <p>应用资产Url</p>
                      * 
                      */
                     void SetAppAssetUrl(const std::string& _appAssetUrl);
@@ -400,15 +400,15 @@ namespace TencentCloud
                     bool AppAssetUrlHasBeenSet() const;
 
                     /**
-                     * 获取资产类型
-                     * @return DeviceKind 资产类型
+                     * 获取<p>资产类型</p>
+                     * @return DeviceKind <p>资产类型</p>
                      * 
                      */
                     std::string GetDeviceKind() const;
 
                     /**
-                     * 设置资产类型
-                     * @param _deviceKind 资产类型
+                     * 设置<p>资产类型</p>
+                     * @param _deviceKind <p>资产类型</p>
                      * 
                      */
                     void SetDeviceKind(const std::string& _deviceKind);
@@ -421,15 +421,15 @@ namespace TencentCloud
                     bool DeviceKindHasBeenSet() const;
 
                     /**
-                     * 获取资产类型 Linux, EKS,TKE
-                     * @return DeviceKindSet 资产类型 Linux, EKS,TKE
+                     * 获取<p>资产类型 Linux, EKS,TKE</p>
+                     * @return DeviceKindSet <p>资产类型 Linux, EKS,TKE</p>
                      * 
                      */
                     std::vector<std::string> GetDeviceKindSet() const;
 
                     /**
-                     * 设置资产类型 Linux, EKS,TKE
-                     * @param _deviceKindSet 资产类型 Linux, EKS,TKE
+                     * 设置<p>资产类型 Linux, EKS,TKE</p>
+                     * @param _deviceKindSet <p>资产类型 Linux, EKS,TKE</p>
                      * 
                      */
                     void SetDeviceKindSet(const std::vector<std::string>& _deviceKindSet);
@@ -444,115 +444,115 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 内部Ip
+                     * <p>内部Ip</p>
                      */
                     std::string m_privateIp;
                     bool m_privateIpHasBeenSet;
 
                     /**
-                     * 外部Ip
+                     * <p>外部Ip</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
 
                     /**
-                     * 用户名，长度不超过20
+                     * <p>用户名，长度不超过20</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * 账号，长度不超过64
+                     * <p>账号，长度不超过64</p>
                      */
                     std::string m_account;
                     bool m_accountHasBeenSet;
 
                     /**
-                     * 来源Ip
+                     * <p>来源Ip</p>
                      */
                     std::string m_fromIp;
                     bool m_fromIpHasBeenSet;
 
                     /**
-                     * 搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
+                     * <p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * 搜索区间的结束时间
+                     * <p>搜索区间的结束时间</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * 会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
+                     * <p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
                      */
                     uint64_t m_kind;
                     bool m_kindHasBeenSet;
 
                     /**
-                     * 偏移量
+                     * <p>偏移量</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 分页的页内记录数，默认为20，最大200
+                     * <p>分页的页内记录数，默认为20，最大200</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 姓名，长度不超过20
+                     * <p>姓名，长度不超过20</p>
                      */
                     std::string m_realName;
                     bool m_realNameHasBeenSet;
 
                     /**
-                     * 主机名，长度不超过64
+                     * <p>主机名，长度不超过64</p>
                      */
                     std::string m_deviceName;
                     bool m_deviceNameHasBeenSet;
 
                     /**
-                     * 状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
+                     * <p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 状态，1为活跃，2为结束，3为强制离线
+                     * <p>状态，1为活跃，2为结束，3为强制离线</p>
                      */
                     std::vector<uint64_t> m_statusSet;
                     bool m_statusSetHasBeenSet;
 
                     /**
-                     * 若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
+                     * <p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 应用资产类型, 1-web
+                     * <p>应用资产类型, 1-web</p>
                      */
                     std::vector<uint64_t> m_appAssetKindSet;
                     bool m_appAssetKindSetHasBeenSet;
 
                     /**
-                     * 应用资产Url
+                     * <p>应用资产Url</p>
                      */
                     std::string m_appAssetUrl;
                     bool m_appAssetUrlHasBeenSet;
 
                     /**
-                     * 资产类型
+                     * <p>资产类型</p>
                      */
                     std::string m_deviceKind;
                     bool m_deviceKindHasBeenSet;
 
                     /**
-                     * 资产类型 Linux, EKS,TKE
+                     * <p>资产类型 Linux, EKS,TKE</p>
                      */
                     std::vector<std::string> m_deviceKindSet;
                     bool m_deviceKindSetHasBeenSet;

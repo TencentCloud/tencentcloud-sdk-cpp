@@ -21,7 +21,8 @@ using namespace TencentCloud::Tcb::V20180608::Model;
 using namespace std;
 
 CloudAppFilter::CloudAppFilter() :
-    m_serviceNameListHasBeenSet(false)
+    m_serviceNameListHasBeenSet(false),
+    m_deployTypesHasBeenSet(false)
 {
 }
 
@@ -41,6 +42,19 @@ CoreInternalOutcome CloudAppFilter::Deserialize(const rapidjson::Value &value)
             m_serviceNameList.push_back((*itr).GetString());
         }
         m_serviceNameListHasBeenSet = true;
+    }
+
+    if (value.HasMember("DeployTypes") && !value["DeployTypes"].IsNull())
+    {
+        if (!value["DeployTypes"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `CloudAppFilter.DeployTypes` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["DeployTypes"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_deployTypes.push_back((*itr).GetString());
+        }
+        m_deployTypesHasBeenSet = true;
     }
 
 
@@ -63,6 +77,19 @@ void CloudAppFilter::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         }
     }
 
+    if (m_deployTypesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeployTypes";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_deployTypes.begin(); itr != m_deployTypes.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
 }
 
 
@@ -80,5 +107,21 @@ void CloudAppFilter::SetServiceNameList(const vector<string>& _serviceNameList)
 bool CloudAppFilter::ServiceNameListHasBeenSet() const
 {
     return m_serviceNameListHasBeenSet;
+}
+
+vector<string> CloudAppFilter::GetDeployTypes() const
+{
+    return m_deployTypes;
+}
+
+void CloudAppFilter::SetDeployTypes(const vector<string>& _deployTypes)
+{
+    m_deployTypes = _deployTypes;
+    m_deployTypesHasBeenSet = true;
+}
+
+bool CloudAppFilter::DeployTypesHasBeenSet() const
+{
+    return m_deployTypesHasBeenSet;
 }
 

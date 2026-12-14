@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取操作是否成功
-                     * @return Status 操作是否成功
+                     * 获取<p>操作是否成功</p>
+                     * @return Status <p>操作是否成功</p>
                      * 
                      */
                     bool GetStatus() const;
 
                     /**
-                     * 设置操作是否成功
-                     * @param _status 操作是否成功
+                     * 设置<p>操作是否成功</p>
+                     * @param _status <p>操作是否成功</p>
                      * 
                      */
                     void SetStatus(const bool& _status);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 操作是否成功
+                     * <p>操作是否成功</p>
                      */
                     bool m_status;
                     bool m_statusHasBeenSet;

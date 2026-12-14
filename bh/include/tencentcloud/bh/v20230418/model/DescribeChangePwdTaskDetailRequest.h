@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取改密任务Id
-                     * @return OperationId 改密任务Id
+                     * 获取<p>改密任务Id</p>
+                     * @return OperationId <p>改密任务Id</p>
                      * 
                      */
                     std::string GetOperationId() const;
 
                     /**
-                     * 设置改密任务Id
-                     * @param _operationId 改密任务Id
+                     * 设置<p>改密任务Id</p>
+                     * @param _operationId <p>改密任务Id</p>
                      * 
                      */
                     void SetOperationId(const std::string& _operationId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool OperationIdHasBeenSet() const;
 
                     /**
-                     * 获取所属部门ID，如：“1.2.3”
-                     * @return DepartmentId 所属部门ID，如：“1.2.3”
+                     * 获取<p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+                     * @return DepartmentId <p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
                      * 
                      */
                     std::string GetDepartmentId() const;
 
                     /**
-                     * 设置所属部门ID，如：“1.2.3”
-                     * @param _departmentId 所属部门ID，如：“1.2.3”
+                     * 设置<p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+                     * @param _departmentId <p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
                      * 
                      */
                     void SetDepartmentId(const std::string& _departmentId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool DepartmentIdHasBeenSet() const;
 
                     /**
-                     * 获取过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
-                     * @return Filters 过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
+                     * 获取<p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
+                     * @return Filters <p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
-                     * @param _filters 过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
+                     * 设置<p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
+                     * @param _filters <p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移位置，默认0
-                     * @return Offset 分页偏移位置，默认0
+                     * 获取<p>分页偏移位置，默认0</p>
+                     * @return Offset <p>分页偏移位置，默认0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移位置，默认0
-                     * @param _offset 分页偏移位置，默认0
+                     * 设置<p>分页偏移位置，默认0</p>
+                     * @param _offset <p>分页偏移位置，默认0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取每页条目。默认20
-                     * @return Limit 每页条目。默认20
+                     * 获取<p>每页条目。默认20</p>
+                     * @return Limit <p>每页条目。默认20</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页条目。默认20
-                     * @param _limit 每页条目。默认20
+                     * 设置<p>每页条目。默认20</p>
+                     * @param _limit <p>每页条目。默认20</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -151,31 +151,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 改密任务Id
+                     * <p>改密任务Id</p>
                      */
                     std::string m_operationId;
                     bool m_operationIdHasBeenSet;
 
                     /**
-                     * 所属部门ID，如：“1.2.3”
+                     * <p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
                      */
                     std::string m_departmentId;
                     bool m_departmentIdHasBeenSet;
 
                     /**
-                     * 过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
+                     * <p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * 分页偏移位置，默认0
+                     * <p>分页偏移位置，默认0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 每页条目。默认20
+                     * <p>每页条目。默认20</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;

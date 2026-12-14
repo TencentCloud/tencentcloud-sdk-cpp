@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户名
-                     * @return UserName 用户名
+                     * 获取<p>用户名</p>
+                     * @return UserName <p>用户名</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置用户名
-                     * @param _userName 用户名
+                     * 设置<p>用户名</p>
+                     * @param _userName <p>用户名</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取姓名
-                     * @return RealName 姓名
+                     * 获取<p>姓名</p>
+                     * @return RealName <p>姓名</p>
                      * 
                      */
                     std::string GetRealName() const;
 
                     /**
-                     * 设置姓名
-                     * @param _realName 姓名
+                     * 设置<p>姓名</p>
+                     * @param _realName <p>姓名</p>
                      * 
                      */
                     void SetRealName(const std::string& _realName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool RealNameHasBeenSet() const;
 
                     /**
-                     * 获取主机账号
-                     * @return Account 主机账号
+                     * 获取<p>主机账号</p>
+                     * @return Account <p>主机账号</p>
                      * 
                      */
                     std::string GetAccount() const;
 
                     /**
-                     * 设置主机账号
-                     * @param _account 主机账号
+                     * 设置<p>主机账号</p>
+                     * @param _account <p>主机账号</p>
                      * 
                      */
                     void SetAccount(const std::string& _account);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AccountHasBeenSet() const;
 
                     /**
-                     * 获取开始时间
-                     * @return StartTime 开始时间
+                     * 获取<p>开始时间</p>
+                     * @return StartTime <p>开始时间</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置开始时间
-                     * @param _startTime 开始时间
+                     * 设置<p>开始时间</p>
+                     * @param _startTime <p>开始时间</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取结束时间
-                     * @return EndTime 结束时间
+                     * 获取<p>结束时间</p>
+                     * @return EndTime <p>结束时间</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置结束时间
-                     * @param _endTime 结束时间
+                     * 设置<p>结束时间</p>
+                     * @param _endTime <p>结束时间</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取会话大小
-                     * @return Size 会话大小
+                     * 获取<p>会话大小</p><p>单位：Byte</p>
+                     * @return Size <p>会话大小</p><p>单位：Byte</p>
                      * 
                      */
                     uint64_t GetSize() const;
 
                     /**
-                     * 设置会话大小
-                     * @param _size 会话大小
+                     * 设置<p>会话大小</p><p>单位：Byte</p>
+                     * @param _size <p>会话大小</p><p>单位：Byte</p>
                      * 
                      */
                     void SetSize(const uint64_t& _size);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool SizeHasBeenSet() const;
 
                     /**
-                     * 获取设备ID
-                     * @return InstanceId 设备ID
+                     * 获取<p>设备ID</p>
+                     * @return InstanceId <p>设备ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置设备ID
-                     * @param _instanceId 设备ID
+                     * 设置<p>设备ID</p>
+                     * @param _instanceId <p>设备ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取设备名
-                     * @return DeviceName 设备名
+                     * 获取<p>设备名</p>
+                     * @return DeviceName <p>设备名</p>
                      * 
                      */
                     std::string GetDeviceName() const;
 
                     /**
-                     * 设置设备名
-                     * @param _deviceName 设备名
+                     * 设置<p>设备名</p>
+                     * @param _deviceName <p>设备名</p>
                      * 
                      */
                     void SetDeviceName(const std::string& _deviceName);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool DeviceNameHasBeenSet() const;
 
                     /**
-                     * 获取内部Ip
-                     * @return PrivateIp 内部Ip
+                     * 获取<p>内部Ip</p>
+                     * @return PrivateIp <p>内部Ip</p>
                      * 
                      */
                     std::string GetPrivateIp() const;
 
                     /**
-                     * 设置内部Ip
-                     * @param _privateIp 内部Ip
+                     * 设置<p>内部Ip</p>
+                     * @param _privateIp <p>内部Ip</p>
                      * 
                      */
                     void SetPrivateIp(const std::string& _privateIp);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool PrivateIpHasBeenSet() const;
 
                     /**
-                     * 获取外部Ip
-                     * @return PublicIp 外部Ip
+                     * 获取<p>外部Ip</p>
+                     * @return PublicIp <p>外部Ip</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置外部Ip
-                     * @param _publicIp 外部Ip
+                     * 设置<p>外部Ip</p>
+                     * @param _publicIp <p>外部Ip</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool PublicIpHasBeenSet() const;
 
                     /**
-                     * 获取来源Ip
-                     * @return FromIp 来源Ip
+                     * 获取<p>来源Ip</p>
+                     * @return FromIp <p>来源Ip</p>
                      * 
                      */
                     std::string GetFromIp() const;
 
                     /**
-                     * 设置来源Ip
-                     * @param _fromIp 来源Ip
+                     * 设置<p>来源Ip</p>
+                     * @param _fromIp <p>来源Ip</p>
                      * 
                      */
                     void SetFromIp(const std::string& _fromIp);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool FromIpHasBeenSet() const;
 
                     /**
-                     * 获取会话持续时长
-                     * @return Duration 会话持续时长
+                     * 获取<p>会话持续时长</p><p>单位：秒</p>
+                     * @return Duration <p>会话持续时长</p><p>单位：秒</p>
                      * 
                      */
                     double GetDuration() const;
 
                     /**
-                     * 设置会话持续时长
-                     * @param _duration 会话持续时长
+                     * 设置<p>会话持续时长</p><p>单位：秒</p>
+                     * @param _duration <p>会话持续时长</p><p>单位：秒</p>
                      * 
                      */
                     void SetDuration(const double& _duration);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool DurationHasBeenSet() const;
 
                     /**
-                     * 获取该会话内命令数量 ，搜索图形会话时该字段无意义
-                     * @return Count 该会话内命令数量 ，搜索图形会话时该字段无意义
+                     * 获取<p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
+                     * @return Count <p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
                      * 
                      */
                     uint64_t GetCount() const;
 
                     /**
-                     * 设置该会话内命令数量 ，搜索图形会话时该字段无意义
-                     * @param _count 该会话内命令数量 ，搜索图形会话时该字段无意义
+                     * 设置<p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
+                     * @param _count <p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
                      * 
                      */
                     void SetCount(const uint64_t& _count);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool CountHasBeenSet() const;
 
                     /**
-                     * 获取该会话内高危命令数，搜索图形时该字段无意义
-                     * @return DangerCount 该会话内高危命令数，搜索图形时该字段无意义
+                     * 获取<p>该会话内高危命令数，搜索图形时该字段无意义</p>
+                     * @return DangerCount <p>该会话内高危命令数，搜索图形时该字段无意义</p>
                      * 
                      */
                     uint64_t GetDangerCount() const;
 
                     /**
-                     * 设置该会话内高危命令数，搜索图形时该字段无意义
-                     * @param _dangerCount 该会话内高危命令数，搜索图形时该字段无意义
+                     * 设置<p>该会话内高危命令数，搜索图形时该字段无意义</p>
+                     * @param _dangerCount <p>该会话内高危命令数，搜索图形时该字段无意义</p>
                      * 
                      */
                     void SetDangerCount(const uint64_t& _dangerCount);
@@ -341,15 +341,15 @@ namespace TencentCloud
                     bool DangerCountHasBeenSet() const;
 
                     /**
-                     * 获取会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
-                     * @return Status 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
+                     * 获取<p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
+                     * @return Status <p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
-                     * @param _status 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
+                     * 设置<p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
+                     * @param _status <p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取会话Id
-                     * @return Id 会话Id
+                     * 获取<p>会话Id</p>
+                     * @return Id <p>会话Id</p>
                      * 
                      */
                     std::string GetId() const;
 
                     /**
-                     * 设置会话Id
-                     * @param _id 会话Id
+                     * 设置<p>会话Id</p>
+                     * @param _id <p>会话Id</p>
                      * 
                      */
                     void SetId(const std::string& _id);
@@ -383,15 +383,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取设备所属的地域
-                     * @return ApCode 设备所属的地域
+                     * 获取<p>设备所属的地域</p>
+                     * @return ApCode <p>设备所属的地域</p>
                      * 
                      */
                     std::string GetApCode() const;
 
                     /**
-                     * 设置设备所属的地域
-                     * @param _apCode 设备所属的地域
+                     * 设置<p>设备所属的地域</p>
+                     * @param _apCode <p>设备所属的地域</p>
                      * 
                      */
                     void SetApCode(const std::string& _apCode);
@@ -404,15 +404,15 @@ namespace TencentCloud
                     bool ApCodeHasBeenSet() const;
 
                     /**
-                     * 获取会话协议
-                     * @return Protocol 会话协议
+                     * 获取<p>会话协议</p>
+                     * @return Protocol <p>会话协议</p>
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置会话协议
-                     * @param _protocol 会话协议
+                     * 设置<p>会话协议</p>
+                     * @param _protocol <p>会话协议</p>
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -425,15 +425,15 @@ namespace TencentCloud
                     bool ProtocolHasBeenSet() const;
 
                     /**
-                     * 获取应用资产类型：1-web
-                     * @return AppAssetKind 应用资产类型：1-web
+                     * 获取<p>应用资产类型：1-web</p>
+                     * @return AppAssetKind <p>应用资产类型：1-web</p>
                      * 
                      */
                     uint64_t GetAppAssetKind() const;
 
                     /**
-                     * 设置应用资产类型：1-web
-                     * @param _appAssetKind 应用资产类型：1-web
+                     * 设置<p>应用资产类型：1-web</p>
+                     * @param _appAssetKind <p>应用资产类型：1-web</p>
                      * 
                      */
                     void SetAppAssetKind(const uint64_t& _appAssetKind);
@@ -446,15 +446,15 @@ namespace TencentCloud
                     bool AppAssetKindHasBeenSet() const;
 
                     /**
-                     * 获取应用资产url
-                     * @return AppAssetUrl 应用资产url
+                     * 获取<p>应用资产url</p>
+                     * @return AppAssetUrl <p>应用资产url</p>
                      * 
                      */
                     std::string GetAppAssetUrl() const;
 
                     /**
-                     * 设置应用资产url
-                     * @param _appAssetUrl 应用资产url
+                     * 设置<p>应用资产url</p>
+                     * @param _appAssetUrl <p>应用资产url</p>
                      * 
                      */
                     void SetAppAssetUrl(const std::string& _appAssetUrl);
@@ -467,15 +467,15 @@ namespace TencentCloud
                     bool AppAssetUrlHasBeenSet() const;
 
                     /**
-                     * 获取回放类型 默认0, 1-rfb 2-mp4 3-ssh
-                     * @return ReplayType 回放类型 默认0, 1-rfb 2-mp4 3-ssh
+                     * 获取<p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
+                     * @return ReplayType <p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
                      * 
                      */
                     uint64_t GetReplayType() const;
 
                     /**
-                     * 设置回放类型 默认0, 1-rfb 2-mp4 3-ssh
-                     * @param _replayType 回放类型 默认0, 1-rfb 2-mp4 3-ssh
+                     * 设置<p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
+                     * @param _replayType <p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
                      * 
                      */
                     void SetReplayType(const uint64_t& _replayType);
@@ -488,15 +488,15 @@ namespace TencentCloud
                     bool ReplayTypeHasBeenSet() const;
 
                     /**
-                     * 获取会话资产类型
-                     * @return DeviceKind 会话资产类型
+                     * 获取<p>会话资产类型</p>
+                     * @return DeviceKind <p>会话资产类型</p>
                      * 
                      */
                     std::string GetDeviceKind() const;
 
                     /**
-                     * 设置会话资产类型
-                     * @param _deviceKind 会话资产类型
+                     * 设置<p>会话资产类型</p>
+                     * @param _deviceKind <p>会话资产类型</p>
                      * 
                      */
                     void SetDeviceKind(const std::string& _deviceKind);
@@ -509,15 +509,15 @@ namespace TencentCloud
                     bool DeviceKindHasBeenSet() const;
 
                     /**
-                     * 获取K8S集群命名空间
-                     * @return Namespace K8S集群命名空间
+                     * 获取<p>K8S集群命名空间</p>
+                     * @return Namespace <p>K8S集群命名空间</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置K8S集群命名空间
-                     * @param _namespace K8S集群命名空间
+                     * 设置<p>K8S集群命名空间</p>
+                     * @param _namespace <p>K8S集群命名空间</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -530,15 +530,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取K8S集群工作负载
-                     * @return Workload K8S集群工作负载
+                     * 获取<p>K8S集群工作负载</p>
+                     * @return Workload <p>K8S集群工作负载</p>
                      * 
                      */
                     std::string GetWorkload() const;
 
                     /**
-                     * 设置K8S集群工作负载
-                     * @param _workload K8S集群工作负载
+                     * 设置<p>K8S集群工作负载</p>
+                     * @param _workload <p>K8S集群工作负载</p>
                      * 
                      */
                     void SetWorkload(const std::string& _workload);
@@ -551,15 +551,15 @@ namespace TencentCloud
                     bool WorkloadHasBeenSet() const;
 
                     /**
-                     * 获取K8S集群容器名称
-                     * @return PodName K8S集群容器名称
+                     * 获取<p>K8S集群容器名称</p>
+                     * @return PodName <p>K8S集群容器名称</p>
                      * 
                      */
                     std::string GetPodName() const;
 
                     /**
-                     * 设置K8S集群容器名称
-                     * @param _podName K8S集群容器名称
+                     * 设置<p>K8S集群容器名称</p>
+                     * @param _podName <p>K8S集群容器名称</p>
                      * 
                      */
                     void SetPodName(const std::string& _podName);
@@ -572,15 +572,15 @@ namespace TencentCloud
                     bool PodNameHasBeenSet() const;
 
                     /**
-                     * 获取访问方式 1-直链 2-客户端 3-web 大部分情况下是2
-                     * @return Mode 访问方式 1-直链 2-客户端 3-web 大部分情况下是2
+                     * 获取<p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
+                     * @return Mode <p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
                      * 
                      */
                     uint64_t GetMode() const;
 
                     /**
-                     * 设置访问方式 1-直链 2-客户端 3-web 大部分情况下是2
-                     * @param _mode 访问方式 1-直链 2-客户端 3-web 大部分情况下是2
+                     * 设置<p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
+                     * @param _mode <p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
                      * 
                      */
                     void SetMode(const uint64_t& _mode);
@@ -593,15 +593,15 @@ namespace TencentCloud
                     bool ModeHasBeenSet() const;
 
                     /**
-                     * 获取是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
-                     * @return DisableMonitor 是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
+                     * 获取<p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
+                     * @return DisableMonitor <p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
                      * 
                      */
                     int64_t GetDisableMonitor() const;
 
                     /**
-                     * 设置是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
-                     * @param _disableMonitor 是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
+                     * 设置<p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
+                     * @param _disableMonitor <p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
                      * 
                      */
                     void SetDisableMonitor(const int64_t& _disableMonitor);
@@ -614,15 +614,15 @@ namespace TencentCloud
                     bool DisableMonitorHasBeenSet() const;
 
                     /**
-                     * 获取实时入带宽，单位Mbps
-                     * @return RealTimeBandwidthIn 实时入带宽，单位Mbps
+                     * 获取<p>实时入带宽，单位Mbps</p>
+                     * @return RealTimeBandwidthIn <p>实时入带宽，单位Mbps</p>
                      * 
                      */
                     double GetRealTimeBandwidthIn() const;
 
                     /**
-                     * 设置实时入带宽，单位Mbps
-                     * @param _realTimeBandwidthIn 实时入带宽，单位Mbps
+                     * 设置<p>实时入带宽，单位Mbps</p>
+                     * @param _realTimeBandwidthIn <p>实时入带宽，单位Mbps</p>
                      * 
                      */
                     void SetRealTimeBandwidthIn(const double& _realTimeBandwidthIn);
@@ -635,15 +635,15 @@ namespace TencentCloud
                     bool RealTimeBandwidthInHasBeenSet() const;
 
                     /**
-                     * 获取实时出带宽，单位Mbps
-                     * @return RealTimeBandwidthOut 实时出带宽，单位Mbps
+                     * 获取<p>实时出带宽，单位Mbps</p>
+                     * @return RealTimeBandwidthOut <p>实时出带宽，单位Mbps</p>
                      * 
                      */
                     double GetRealTimeBandwidthOut() const;
 
                     /**
-                     * 设置实时出带宽，单位Mbps
-                     * @param _realTimeBandwidthOut 实时出带宽，单位Mbps
+                     * 设置<p>实时出带宽，单位Mbps</p>
+                     * @param _realTimeBandwidthOut <p>实时出带宽，单位Mbps</p>
                      * 
                      */
                     void SetRealTimeBandwidthOut(const double& _realTimeBandwidthOut);
@@ -658,175 +658,175 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 用户名
+                     * <p>用户名</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * 姓名
+                     * <p>姓名</p>
                      */
                     std::string m_realName;
                     bool m_realNameHasBeenSet;
 
                     /**
-                     * 主机账号
+                     * <p>主机账号</p>
                      */
                     std::string m_account;
                     bool m_accountHasBeenSet;
 
                     /**
-                     * 开始时间
+                     * <p>开始时间</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * 结束时间
+                     * <p>结束时间</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * 会话大小
+                     * <p>会话大小</p><p>单位：Byte</p>
                      */
                     uint64_t m_size;
                     bool m_sizeHasBeenSet;
 
                     /**
-                     * 设备ID
+                     * <p>设备ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * 设备名
+                     * <p>设备名</p>
                      */
                     std::string m_deviceName;
                     bool m_deviceNameHasBeenSet;
 
                     /**
-                     * 内部Ip
+                     * <p>内部Ip</p>
                      */
                     std::string m_privateIp;
                     bool m_privateIpHasBeenSet;
 
                     /**
-                     * 外部Ip
+                     * <p>外部Ip</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
 
                     /**
-                     * 来源Ip
+                     * <p>来源Ip</p>
                      */
                     std::string m_fromIp;
                     bool m_fromIpHasBeenSet;
 
                     /**
-                     * 会话持续时长
+                     * <p>会话持续时长</p><p>单位：秒</p>
                      */
                     double m_duration;
                     bool m_durationHasBeenSet;
 
                     /**
-                     * 该会话内命令数量 ，搜索图形会话时该字段无意义
+                     * <p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
                      */
                     uint64_t m_count;
                     bool m_countHasBeenSet;
 
                     /**
-                     * 该会话内高危命令数，搜索图形时该字段无意义
+                     * <p>该会话内高危命令数，搜索图形时该字段无意义</p>
                      */
                     uint64_t m_dangerCount;
                     bool m_dangerCountHasBeenSet;
 
                     /**
-                     * 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
+                     * <p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 会话Id
+                     * <p>会话Id</p>
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 设备所属的地域
+                     * <p>设备所属的地域</p>
                      */
                     std::string m_apCode;
                     bool m_apCodeHasBeenSet;
 
                     /**
-                     * 会话协议
+                     * <p>会话协议</p>
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;
 
                     /**
-                     * 应用资产类型：1-web
+                     * <p>应用资产类型：1-web</p>
                      */
                     uint64_t m_appAssetKind;
                     bool m_appAssetKindHasBeenSet;
 
                     /**
-                     * 应用资产url
+                     * <p>应用资产url</p>
                      */
                     std::string m_appAssetUrl;
                     bool m_appAssetUrlHasBeenSet;
 
                     /**
-                     * 回放类型 默认0, 1-rfb 2-mp4 3-ssh
+                     * <p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
                      */
                     uint64_t m_replayType;
                     bool m_replayTypeHasBeenSet;
 
                     /**
-                     * 会话资产类型
+                     * <p>会话资产类型</p>
                      */
                     std::string m_deviceKind;
                     bool m_deviceKindHasBeenSet;
 
                     /**
-                     * K8S集群命名空间
+                     * <p>K8S集群命名空间</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * K8S集群工作负载
+                     * <p>K8S集群工作负载</p>
                      */
                     std::string m_workload;
                     bool m_workloadHasBeenSet;
 
                     /**
-                     * K8S集群容器名称
+                     * <p>K8S集群容器名称</p>
                      */
                     std::string m_podName;
                     bool m_podNameHasBeenSet;
 
                     /**
-                     * 访问方式 1-直链 2-客户端 3-web 大部分情况下是2
+                     * <p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
                      */
                     uint64_t m_mode;
                     bool m_modeHasBeenSet;
 
                     /**
-                     * 是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
+                     * <p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
                      */
                     int64_t m_disableMonitor;
                     bool m_disableMonitorHasBeenSet;
 
                     /**
-                     * 实时入带宽，单位Mbps
+                     * <p>实时入带宽，单位Mbps</p>
                      */
                     double m_realTimeBandwidthIn;
                     bool m_realTimeBandwidthInHasBeenSet;
 
                     /**
-                     * 实时出带宽，单位Mbps
+                     * <p>实时出带宽，单位Mbps</p>
                      */
                     double m_realTimeBandwidthOut;
                     bool m_realTimeBandwidthOutHasBeenSet;

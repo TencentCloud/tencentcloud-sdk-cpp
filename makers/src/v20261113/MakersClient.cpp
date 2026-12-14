@@ -290,6 +290,106 @@ MakersClient::CreateDeploymentOutcomeCallable MakersClient::CreateDeploymentCall
     return prom->get_future();
 }
 
+MakersClient::CreateEnvironmentOutcome MakersClient::CreateEnvironment(const CreateEnvironmentRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEnvironment");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEnvironmentResponse rsp = CreateEnvironmentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEnvironmentOutcome(rsp);
+        else
+            return CreateEnvironmentOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEnvironmentOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::CreateEnvironmentAsync(const CreateEnvironmentRequest& request, const CreateEnvironmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEnvironmentRequest&;
+    using Resp = CreateEnvironmentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEnvironment", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::CreateEnvironmentOutcomeCallable MakersClient::CreateEnvironmentCallable(const CreateEnvironmentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEnvironmentOutcome>>();
+    CreateEnvironmentAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const CreateEnvironmentRequest&,
+        CreateEnvironmentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::CreateEventSubscriptionsOutcome MakersClient::CreateEventSubscriptions(const CreateEventSubscriptionsRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateEventSubscriptions");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateEventSubscriptionsResponse rsp = CreateEventSubscriptionsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateEventSubscriptionsOutcome(rsp);
+        else
+            return CreateEventSubscriptionsOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateEventSubscriptionsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::CreateEventSubscriptionsAsync(const CreateEventSubscriptionsRequest& request, const CreateEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateEventSubscriptionsRequest&;
+    using Resp = CreateEventSubscriptionsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateEventSubscriptions", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::CreateEventSubscriptionsOutcomeCallable MakersClient::CreateEventSubscriptionsCallable(const CreateEventSubscriptionsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateEventSubscriptionsOutcome>>();
+    CreateEventSubscriptionsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const CreateEventSubscriptionsRequest&,
+        CreateEventSubscriptionsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::CreateProjectOutcome MakersClient::CreateProject(const CreateProjectRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateProject");
@@ -482,6 +582,106 @@ MakersClient::DeleteDatabaseOutcomeCallable MakersClient::DeleteDatabaseCallable
         const MakersClient*,
         const DeleteDatabaseRequest&,
         DeleteDatabaseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DeleteEnvironmentOutcome MakersClient::DeleteEnvironment(const DeleteEnvironmentRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEnvironment");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEnvironmentResponse rsp = DeleteEnvironmentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEnvironmentOutcome(rsp);
+        else
+            return DeleteEnvironmentOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEnvironmentOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DeleteEnvironmentAsync(const DeleteEnvironmentRequest& request, const DeleteEnvironmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEnvironmentRequest&;
+    using Resp = DeleteEnvironmentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEnvironment", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DeleteEnvironmentOutcomeCallable MakersClient::DeleteEnvironmentCallable(const DeleteEnvironmentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEnvironmentOutcome>>();
+    DeleteEnvironmentAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DeleteEnvironmentRequest&,
+        DeleteEnvironmentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DeleteEventSubscriptionsOutcome MakersClient::DeleteEventSubscriptions(const DeleteEventSubscriptionsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEventSubscriptions");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEventSubscriptionsResponse rsp = DeleteEventSubscriptionsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEventSubscriptionsOutcome(rsp);
+        else
+            return DeleteEventSubscriptionsOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEventSubscriptionsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DeleteEventSubscriptionsAsync(const DeleteEventSubscriptionsRequest& request, const DeleteEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEventSubscriptionsRequest&;
+    using Resp = DeleteEventSubscriptionsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEventSubscriptions", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DeleteEventSubscriptionsOutcomeCallable MakersClient::DeleteEventSubscriptionsCallable(const DeleteEventSubscriptionsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEventSubscriptionsOutcome>>();
+    DeleteEventSubscriptionsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DeleteEventSubscriptionsRequest&,
+        DeleteEventSubscriptionsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1340,6 +1540,56 @@ MakersClient::DescribeEnvironmentsOutcomeCallable MakersClient::DescribeEnvironm
     return prom->get_future();
 }
 
+MakersClient::DescribeEventSubscriptionsOutcome MakersClient::DescribeEventSubscriptions(const DescribeEventSubscriptionsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEventSubscriptions");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEventSubscriptionsResponse rsp = DescribeEventSubscriptionsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEventSubscriptionsOutcome(rsp);
+        else
+            return DescribeEventSubscriptionsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEventSubscriptionsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeEventSubscriptionsAsync(const DescribeEventSubscriptionsRequest& request, const DescribeEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEventSubscriptionsRequest&;
+    using Resp = DescribeEventSubscriptionsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEventSubscriptions", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeEventSubscriptionsOutcomeCallable MakersClient::DescribeEventSubscriptionsCallable(const DescribeEventSubscriptionsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEventSubscriptionsOutcome>>();
+    DescribeEventSubscriptionsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeEventSubscriptionsRequest&,
+        DescribeEventSubscriptionsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DescribeProjectDatabasesOutcome MakersClient::DescribeProjectDatabases(const DescribeProjectDatabasesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeProjectDatabases");
@@ -1832,6 +2082,106 @@ MakersClient::ModifyDatabaseBindingOutcomeCallable MakersClient::ModifyDatabaseB
         const MakersClient*,
         const ModifyDatabaseBindingRequest&,
         ModifyDatabaseBindingOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::ModifyEnvironmentOutcome MakersClient::ModifyEnvironment(const ModifyEnvironmentRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyEnvironment");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyEnvironmentResponse rsp = ModifyEnvironmentResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyEnvironmentOutcome(rsp);
+        else
+            return ModifyEnvironmentOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyEnvironmentOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ModifyEnvironmentAsync(const ModifyEnvironmentRequest& request, const ModifyEnvironmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyEnvironmentRequest&;
+    using Resp = ModifyEnvironmentResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyEnvironment", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ModifyEnvironmentOutcomeCallable MakersClient::ModifyEnvironmentCallable(const ModifyEnvironmentRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyEnvironmentOutcome>>();
+    ModifyEnvironmentAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ModifyEnvironmentRequest&,
+        ModifyEnvironmentOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::ModifyEventSubscriptionsOutcome MakersClient::ModifyEventSubscriptions(const ModifyEventSubscriptionsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyEventSubscriptions");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyEventSubscriptionsResponse rsp = ModifyEventSubscriptionsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyEventSubscriptionsOutcome(rsp);
+        else
+            return ModifyEventSubscriptionsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyEventSubscriptionsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ModifyEventSubscriptionsAsync(const ModifyEventSubscriptionsRequest& request, const ModifyEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyEventSubscriptionsRequest&;
+    using Resp = ModifyEventSubscriptionsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyEventSubscriptions", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ModifyEventSubscriptionsOutcomeCallable MakersClient::ModifyEventSubscriptionsCallable(const ModifyEventSubscriptionsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyEventSubscriptionsOutcome>>();
+    ModifyEventSubscriptionsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ModifyEventSubscriptionsRequest&,
+        ModifyEventSubscriptionsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

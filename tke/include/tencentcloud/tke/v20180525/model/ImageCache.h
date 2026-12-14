@@ -27,6 +27,7 @@
 #include <tencentcloud/tke/v20180525/model/ImageCacheEvent.h>
 #include <tencentcloud/tke/v20180525/model/ImageRegistryCredential.h>
 #include <tencentcloud/tke/v20180525/model/Tag.h>
+#include <tencentcloud/tke/v20180525/model/ImageCacheSizeRange.h>
 
 
 namespace TencentCloud
@@ -50,15 +51,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取镜像缓存Id
-                     * @return ImageCacheId 镜像缓存Id
+                     * 获取<p>镜像缓存Id</p>
+                     * @return ImageCacheId <p>镜像缓存Id</p>
                      * 
                      */
                     std::string GetImageCacheId() const;
 
                     /**
-                     * 设置镜像缓存Id
-                     * @param _imageCacheId 镜像缓存Id
+                     * 设置<p>镜像缓存Id</p>
+                     * @param _imageCacheId <p>镜像缓存Id</p>
                      * 
                      */
                     void SetImageCacheId(const std::string& _imageCacheId);
@@ -71,15 +72,15 @@ namespace TencentCloud
                     bool ImageCacheIdHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存名称
-                     * @return ImageCacheName 镜像缓存名称
+                     * 获取<p>镜像缓存名称</p>
+                     * @return ImageCacheName <p>镜像缓存名称</p>
                      * 
                      */
                     std::string GetImageCacheName() const;
 
                     /**
-                     * 设置镜像缓存名称
-                     * @param _imageCacheName 镜像缓存名称
+                     * 设置<p>镜像缓存名称</p>
+                     * @param _imageCacheName <p>镜像缓存名称</p>
                      * 
                      */
                     void SetImageCacheName(const std::string& _imageCacheName);
@@ -92,15 +93,15 @@ namespace TencentCloud
                     bool ImageCacheNameHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存大小。单位：GiB
-                     * @return ImageCacheSize 镜像缓存大小。单位：GiB
+                     * 获取<p>镜像缓存大小。单位：GiB</p>
+                     * @return ImageCacheSize <p>镜像缓存大小。单位：GiB</p>
                      * 
                      */
                     uint64_t GetImageCacheSize() const;
 
                     /**
-                     * 设置镜像缓存大小。单位：GiB
-                     * @param _imageCacheSize 镜像缓存大小。单位：GiB
+                     * 设置<p>镜像缓存大小。单位：GiB</p>
+                     * @param _imageCacheSize <p>镜像缓存大小。单位：GiB</p>
                      * 
                      */
                     void SetImageCacheSize(const uint64_t& _imageCacheSize);
@@ -113,15 +114,15 @@ namespace TencentCloud
                     bool ImageCacheSizeHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存包含的镜像列表
-                     * @return Images 镜像缓存包含的镜像列表
+                     * 获取<p>镜像缓存包含的镜像列表</p>
+                     * @return Images <p>镜像缓存包含的镜像列表</p>
                      * 
                      */
                     std::vector<std::string> GetImages() const;
 
                     /**
-                     * 设置镜像缓存包含的镜像列表
-                     * @param _images 镜像缓存包含的镜像列表
+                     * 设置<p>镜像缓存包含的镜像列表</p>
+                     * @param _images <p>镜像缓存包含的镜像列表</p>
                      * 
                      */
                     void SetImages(const std::vector<std::string>& _images);
@@ -134,15 +135,15 @@ namespace TencentCloud
                     bool ImagesHasBeenSet() const;
 
                     /**
-                     * 获取创建时间
-                     * @return CreationTime 创建时间
+                     * 获取<p>创建时间</p>
+                     * @return CreationTime <p>创建时间</p>
                      * 
                      */
                     std::string GetCreationTime() const;
 
                     /**
-                     * 设置创建时间
-                     * @param _creationTime 创建时间
+                     * 设置<p>创建时间</p>
+                     * @param _creationTime <p>创建时间</p>
                      * 
                      */
                     void SetCreationTime(const std::string& _creationTime);
@@ -155,15 +156,15 @@ namespace TencentCloud
                     bool CreationTimeHasBeenSet() const;
 
                     /**
-                     * 获取到期时间
-                     * @return ExpireDateTime 到期时间
+                     * 获取<p>到期时间</p>
+                     * @return ExpireDateTime <p>到期时间</p>
                      * 
                      */
                     std::string GetExpireDateTime() const;
 
                     /**
-                     * 设置到期时间
-                     * @param _expireDateTime 到期时间
+                     * 设置<p>到期时间</p>
+                     * @param _expireDateTime <p>到期时间</p>
                      * 
                      */
                     void SetExpireDateTime(const std::string& _expireDateTime);
@@ -176,15 +177,15 @@ namespace TencentCloud
                     bool ExpireDateTimeHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存事件信息
-                     * @return Events 镜像缓存事件信息
+                     * 获取<p>镜像缓存事件信息</p>
+                     * @return Events <p>镜像缓存事件信息</p>
                      * 
                      */
                     std::vector<ImageCacheEvent> GetEvents() const;
 
                     /**
-                     * 设置镜像缓存事件信息
-                     * @param _events 镜像缓存事件信息
+                     * 设置<p>镜像缓存事件信息</p>
+                     * @param _events <p>镜像缓存事件信息</p>
                      * 
                      */
                     void SetEvents(const std::vector<ImageCacheEvent>& _events);
@@ -197,15 +198,15 @@ namespace TencentCloud
                     bool EventsHasBeenSet() const;
 
                     /**
-                     * 获取最新一次匹配到镜像缓存的时间
-                     * @return LastMatchedTime 最新一次匹配到镜像缓存的时间
+                     * 获取<p>最新一次匹配到镜像缓存的时间</p>
+                     * @return LastMatchedTime <p>最新一次匹配到镜像缓存的时间</p>
                      * 
                      */
                     std::string GetLastMatchedTime() const;
 
                     /**
-                     * 设置最新一次匹配到镜像缓存的时间
-                     * @param _lastMatchedTime 最新一次匹配到镜像缓存的时间
+                     * 设置<p>最新一次匹配到镜像缓存的时间</p>
+                     * @param _lastMatchedTime <p>最新一次匹配到镜像缓存的时间</p>
                      * 
                      */
                     void SetLastMatchedTime(const std::string& _lastMatchedTime);
@@ -218,15 +219,15 @@ namespace TencentCloud
                     bool LastMatchedTimeHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存对应的快照Id
-                     * @return SnapshotId 镜像缓存对应的快照Id
+                     * 获取<p>镜像缓存对应的快照Id</p>
+                     * @return SnapshotId <p>镜像缓存对应的快照Id</p>
                      * 
                      */
                     std::string GetSnapshotId() const;
 
                     /**
-                     * 设置镜像缓存对应的快照Id
-                     * @param _snapshotId 镜像缓存对应的快照Id
+                     * 设置<p>镜像缓存对应的快照Id</p>
+                     * @param _snapshotId <p>镜像缓存对应的快照Id</p>
                      * 
                      */
                     void SetSnapshotId(const std::string& _snapshotId);
@@ -239,39 +240,15 @@ namespace TencentCloud
                     bool SnapshotIdHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
-                     * @return Status 镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
+                     * 获取<p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
+                     * @return Status <p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
-                     * @param _status 镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
+                     * 设置<p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
+                     * @param _status <p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -284,15 +261,15 @@ UpdateFailed：更新失败
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-                     * @return RetentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+                     * 获取<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+                     * @return RetentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
                      * 
                      */
                     uint64_t GetRetentionDays() const;
 
                     /**
-                     * 设置镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-                     * @param _retentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+                     * 设置<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+                     * @param _retentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
                      * 
                      */
                     void SetRetentionDays(const uint64_t& _retentionDays);
@@ -305,15 +282,15 @@ UpdateFailed：更新失败
                     bool RetentionDaysHasBeenSet() const;
 
                     /**
-                     * 获取镜像拉取凭证
-                     * @return ImageRegistryCredentials 镜像拉取凭证
+                     * 获取<p>镜像拉取凭证</p>
+                     * @return ImageRegistryCredentials <p>镜像拉取凭证</p>
                      * 
                      */
                     std::vector<ImageRegistryCredential> GetImageRegistryCredentials() const;
 
                     /**
-                     * 设置镜像拉取凭证
-                     * @param _imageRegistryCredentials 镜像拉取凭证
+                     * 设置<p>镜像拉取凭证</p>
+                     * @param _imageRegistryCredentials <p>镜像拉取凭证</p>
                      * 
                      */
                     void SetImageRegistryCredentials(const std::vector<ImageRegistryCredential>& _imageRegistryCredentials);
@@ -326,15 +303,15 @@ UpdateFailed：更新失败
                     bool ImageRegistryCredentialsHasBeenSet() const;
 
                     /**
-                     * 获取腾讯云标签
-                     * @return Tags 腾讯云标签
+                     * 获取<p>腾讯云标签</p>
+                     * @return Tags <p>腾讯云标签</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置腾讯云标签
-                     * @param _tags 腾讯云标签
+                     * 设置<p>腾讯云标签</p>
+                     * @param _tags <p>腾讯云标签</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -347,15 +324,15 @@ UpdateFailed：更新失败
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存类型
-                     * @return ImageCacheType 镜像缓存类型
+                     * 获取<p>镜像缓存类型</p>
+                     * @return ImageCacheType <p>镜像缓存类型</p>
                      * 
                      */
                     std::string GetImageCacheType() const;
 
                     /**
-                     * 设置镜像缓存类型
-                     * @param _imageCacheType 镜像缓存类型
+                     * 设置<p>镜像缓存类型</p>
+                     * @param _imageCacheType <p>镜像缓存类型</p>
                      * 
                      */
                     void SetImageCacheType(const std::string& _imageCacheType);
@@ -368,15 +345,15 @@ UpdateFailed：更新失败
                     bool ImageCacheTypeHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存所属snapshotter类型
-                     * @return Snapshotter 镜像缓存所属snapshotter类型
+                     * 获取<p>镜像缓存所属snapshotter类型</p>
+                     * @return Snapshotter <p>镜像缓存所属snapshotter类型</p>
                      * 
                      */
                     std::string GetSnapshotter() const;
 
                     /**
-                     * 设置镜像缓存所属snapshotter类型
-                     * @param _snapshotter 镜像缓存所属snapshotter类型
+                     * 设置<p>镜像缓存所属snapshotter类型</p>
+                     * @param _snapshotter <p>镜像缓存所属snapshotter类型</p>
                      * 
                      */
                     void SetSnapshotter(const std::string& _snapshotter);
@@ -388,103 +365,178 @@ UpdateFailed：更新失败
                      */
                     bool SnapshotterHasBeenSet() const;
 
+                    /**
+                     * 获取<p>镜像缓存盘的动态容量区间</p>
+                     * @return ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+                     * 
+                     */
+                    ImageCacheSizeRange GetImageCacheSizeRange() const;
+
+                    /**
+                     * 设置<p>镜像缓存盘的动态容量区间</p>
+                     * @param _imageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+                     * 
+                     */
+                    void SetImageCacheSizeRange(const ImageCacheSizeRange& _imageCacheSizeRange);
+
+                    /**
+                     * 判断参数 ImageCacheSizeRange 是否已赋值
+                     * @return ImageCacheSizeRange 是否已赋值
+                     * 
+                     */
+                    bool ImageCacheSizeRangeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+                     * @return SnapshotDiskSize <p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+                     * 
+                     */
+                    uint64_t GetSnapshotDiskSize() const;
+
+                    /**
+                     * 设置<p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+                     * @param _snapshotDiskSize <p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+                     * 
+                     */
+                    void SetSnapshotDiskSize(const uint64_t& _snapshotDiskSize);
+
+                    /**
+                     * 判断参数 SnapshotDiskSize 是否已赋值
+                     * @return SnapshotDiskSize 是否已赋值
+                     * 
+                     */
+                    bool SnapshotDiskSizeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+                     * @return SnapshotUsedSizeMiB <p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+                     * 
+                     */
+                    uint64_t GetSnapshotUsedSizeMiB() const;
+
+                    /**
+                     * 设置<p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+                     * @param _snapshotUsedSizeMiB <p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+                     * 
+                     */
+                    void SetSnapshotUsedSizeMiB(const uint64_t& _snapshotUsedSizeMiB);
+
+                    /**
+                     * 判断参数 SnapshotUsedSizeMiB 是否已赋值
+                     * @return SnapshotUsedSizeMiB 是否已赋值
+                     * 
+                     */
+                    bool SnapshotUsedSizeMiBHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 镜像缓存Id
+                     * <p>镜像缓存Id</p>
                      */
                     std::string m_imageCacheId;
                     bool m_imageCacheIdHasBeenSet;
 
                     /**
-                     * 镜像缓存名称
+                     * <p>镜像缓存名称</p>
                      */
                     std::string m_imageCacheName;
                     bool m_imageCacheNameHasBeenSet;
 
                     /**
-                     * 镜像缓存大小。单位：GiB
+                     * <p>镜像缓存大小。单位：GiB</p>
                      */
                     uint64_t m_imageCacheSize;
                     bool m_imageCacheSizeHasBeenSet;
 
                     /**
-                     * 镜像缓存包含的镜像列表
+                     * <p>镜像缓存包含的镜像列表</p>
                      */
                     std::vector<std::string> m_images;
                     bool m_imagesHasBeenSet;
 
                     /**
-                     * 创建时间
+                     * <p>创建时间</p>
                      */
                     std::string m_creationTime;
                     bool m_creationTimeHasBeenSet;
 
                     /**
-                     * 到期时间
+                     * <p>到期时间</p>
                      */
                     std::string m_expireDateTime;
                     bool m_expireDateTimeHasBeenSet;
 
                     /**
-                     * 镜像缓存事件信息
+                     * <p>镜像缓存事件信息</p>
                      */
                     std::vector<ImageCacheEvent> m_events;
                     bool m_eventsHasBeenSet;
 
                     /**
-                     * 最新一次匹配到镜像缓存的时间
+                     * <p>最新一次匹配到镜像缓存的时间</p>
                      */
                     std::string m_lastMatchedTime;
                     bool m_lastMatchedTimeHasBeenSet;
 
                     /**
-                     * 镜像缓存对应的快照Id
+                     * <p>镜像缓存对应的快照Id</p>
                      */
                     std::string m_snapshotId;
                     bool m_snapshotIdHasBeenSet;
 
                     /**
-                     * 镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
+                     * <p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+                     * <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
                      */
                     uint64_t m_retentionDays;
                     bool m_retentionDaysHasBeenSet;
 
                     /**
-                     * 镜像拉取凭证
+                     * <p>镜像拉取凭证</p>
                      */
                     std::vector<ImageRegistryCredential> m_imageRegistryCredentials;
                     bool m_imageRegistryCredentialsHasBeenSet;
 
                     /**
-                     * 腾讯云标签
+                     * <p>腾讯云标签</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * 镜像缓存类型
+                     * <p>镜像缓存类型</p>
                      */
                     std::string m_imageCacheType;
                     bool m_imageCacheTypeHasBeenSet;
 
                     /**
-                     * 镜像缓存所属snapshotter类型
+                     * <p>镜像缓存所属snapshotter类型</p>
                      */
                     std::string m_snapshotter;
                     bool m_snapshotterHasBeenSet;
+
+                    /**
+                     * <p>镜像缓存盘的动态容量区间</p>
+                     */
+                    ImageCacheSizeRange m_imageCacheSizeRange;
+                    bool m_imageCacheSizeRangeHasBeenSet;
+
+                    /**
+                     * <p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+                     */
+                    uint64_t m_snapshotDiskSize;
+                    bool m_snapshotDiskSizeHasBeenSet;
+
+                    /**
+                     * <p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+                     */
+                    uint64_t m_snapshotUsedSizeMiB;
+                    bool m_snapshotUsedSizeMiBHasBeenSet;
 
                 };
             }

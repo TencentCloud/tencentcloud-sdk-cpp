@@ -310,7 +310,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/CrossRegionBackupItem.h
   include/tencentcloud/cynosdb/v20190107/model/ExportInstanceSlowQueriesRequest.h
   include/tencentcloud/cynosdb/v20190107/model/RestartLibraDBInstanceResponse.h
-  include/tencentcloud/cynosdb/v20190107/model/ParamItem.h
+  include/tencentcloud/cynosdb/v20190107/model/ModifySSLRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ResumeServerlessResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DeleteBackupVaultResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeBackupDownloadUserRestrictionResponse.h
@@ -413,6 +413,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeLibraDBForwardConfigRequest.h
   include/tencentcloud/cynosdb/v20190107/model/CynosdbErrorLogItem.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyVipVportRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/ParamItem.h
   include/tencentcloud/cynosdb/v20190107/model/InstanceAbility.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyDBInstanceSecurityGroupsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeClusterParamLogsResponse.h
@@ -548,6 +549,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeClusterPeriodScalePolicyRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyLibraDBClusterAccountPrivilegeRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeProxyZoneStocksRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/ModifySSLResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeDBSecurityGroupsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DeleteParamTemplateResponse.h
   include/tencentcloud/cynosdb/v20190107/model/CreateClusterPeriodScalePolicyRequest.h
@@ -996,7 +998,7 @@ set(cynosdb_src
   src/v20190107/model/CrossRegionBackupItem.cpp
   src/v20190107/model/ExportInstanceSlowQueriesRequest.cpp
   src/v20190107/model/RestartLibraDBInstanceResponse.cpp
-  src/v20190107/model/ParamItem.cpp
+  src/v20190107/model/ModifySSLRequest.cpp
   src/v20190107/model/ResumeServerlessResponse.cpp
   src/v20190107/model/DeleteBackupVaultResponse.cpp
   src/v20190107/model/DescribeBackupDownloadUserRestrictionResponse.cpp
@@ -1099,6 +1101,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeLibraDBForwardConfigRequest.cpp
   src/v20190107/model/CynosdbErrorLogItem.cpp
   src/v20190107/model/ModifyVipVportRequest.cpp
+  src/v20190107/model/ParamItem.cpp
   src/v20190107/model/InstanceAbility.cpp
   src/v20190107/model/ModifyDBInstanceSecurityGroupsResponse.cpp
   src/v20190107/model/DescribeClusterParamLogsResponse.cpp
@@ -1234,6 +1237,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeClusterPeriodScalePolicyRequest.cpp
   src/v20190107/model/ModifyLibraDBClusterAccountPrivilegeRequest.cpp
   src/v20190107/model/DescribeProxyZoneStocksRequest.cpp
+  src/v20190107/model/ModifySSLResponse.cpp
   src/v20190107/model/DescribeDBSecurityGroupsResponse.cpp
   src/v20190107/model/DeleteParamTemplateResponse.cpp
   src/v20190107/model/CreateClusterPeriodScalePolicyRequest.cpp

@@ -42,7 +42,9 @@ InquiryPriceCreateInstanceRequest::InquiryPriceCreateInstanceRequest() :
     m_multiZoneSettingsHasBeenSet(false),
     m_defaultMetaVersionHasBeenSet(false),
     m_needCdbAuditHasBeenSet(false),
-    m_metaDBGroupInfoHasBeenSet(false)
+    m_metaDBGroupInfoHasBeenSet(false),
+    m_kdcSourceHasBeenSet(false),
+    m_externalKdcInfoHasBeenSet(false)
 {
 }
 
@@ -241,6 +243,23 @@ string InquiryPriceCreateInstanceRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_kdcSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KdcSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_kdcSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_externalKdcInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExternalKdcInfo";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_externalKdcInfo.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -569,6 +588,38 @@ void InquiryPriceCreateInstanceRequest::SetMetaDBGroupInfo(const vector<CustomMe
 bool InquiryPriceCreateInstanceRequest::MetaDBGroupInfoHasBeenSet() const
 {
     return m_metaDBGroupInfoHasBeenSet;
+}
+
+string InquiryPriceCreateInstanceRequest::GetKdcSource() const
+{
+    return m_kdcSource;
+}
+
+void InquiryPriceCreateInstanceRequest::SetKdcSource(const string& _kdcSource)
+{
+    m_kdcSource = _kdcSource;
+    m_kdcSourceHasBeenSet = true;
+}
+
+bool InquiryPriceCreateInstanceRequest::KdcSourceHasBeenSet() const
+{
+    return m_kdcSourceHasBeenSet;
+}
+
+ExternalKdcInfo InquiryPriceCreateInstanceRequest::GetExternalKdcInfo() const
+{
+    return m_externalKdcInfo;
+}
+
+void InquiryPriceCreateInstanceRequest::SetExternalKdcInfo(const ExternalKdcInfo& _externalKdcInfo)
+{
+    m_externalKdcInfo = _externalKdcInfo;
+    m_externalKdcInfoHasBeenSet = true;
+}
+
+bool InquiryPriceCreateInstanceRequest::ExternalKdcInfoHasBeenSet() const
+{
+    return m_externalKdcInfoHasBeenSet;
 }
 
 

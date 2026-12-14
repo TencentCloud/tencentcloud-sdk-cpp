@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
-                     * @return Sid <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+                     * 获取<p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
+                     * @return Sid <p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
                      * 
                      */
                     std::string GetSid() const;
 
                     /**
-                     * 设置<p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
-                     * @param _sid <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+                     * 设置<p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
+                     * @param _sid <p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
                      * 
                      */
                     void SetSid(const std::string& _sid);
@@ -214,7 +214,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+                     * <p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
                      */
                     std::string m_sid;
                     bool m_sidHasBeenSet;

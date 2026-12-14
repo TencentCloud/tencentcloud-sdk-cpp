@@ -363,6 +363,10 @@
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentCredentialListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentCredentialLocationListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentCredentialLocationListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentHostListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentHostListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentOverviewRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentOverviewResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentSkillListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentSkillListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAnalysisFileDownloadURLRequest.h>
@@ -2129,6 +2133,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeAIAgentCredentialLocationListResponse> DescribeAIAgentCredentialLocationListOutcome;
                 typedef std::future<DescribeAIAgentCredentialLocationListOutcome> DescribeAIAgentCredentialLocationListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentCredentialLocationListRequest&, DescribeAIAgentCredentialLocationListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentCredentialLocationListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAIAgentHostListResponse> DescribeAIAgentHostListOutcome;
+                typedef std::future<DescribeAIAgentHostListOutcome> DescribeAIAgentHostListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentHostListRequest&, DescribeAIAgentHostListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentHostListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAIAgentOverviewResponse> DescribeAIAgentOverviewOutcome;
+                typedef std::future<DescribeAIAgentOverviewOutcome> DescribeAIAgentOverviewOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentOverviewRequest&, DescribeAIAgentOverviewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentOverviewAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAIAgentSkillListResponse> DescribeAIAgentSkillListOutcome;
                 typedef std::future<DescribeAIAgentSkillListOutcome> DescribeAIAgentSkillListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentSkillListRequest&, DescribeAIAgentSkillListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentSkillListAsyncHandler;
@@ -5528,6 +5538,24 @@ namespace TencentCloud
                 DescribeAIAgentCredentialLocationListOutcome DescribeAIAgentCredentialLocationList(const Model::DescribeAIAgentCredentialLocationListRequest &request);
                 void DescribeAIAgentCredentialLocationListAsync(const Model::DescribeAIAgentCredentialLocationListRequest& request, const DescribeAIAgentCredentialLocationListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeAIAgentCredentialLocationListOutcomeCallable DescribeAIAgentCredentialLocationListCallable(const Model::DescribeAIAgentCredentialLocationListRequest& request);
+
+                /**
+                 *获取 AI Agent 主机列表，含主机标识、主机基础信息（机器类型、公网/内网 IP、标签、云主机唯一标识和地域）、主机上的 Agent 列表（名称/模型）、元数据风险、识别时间与识别方式、沙箱信息（插件状态、各模块规则生效状态/规则数/未处理告警数）、技能扫描未处理告警数与付费版本。筛选支持：InstanceID/InstanceId（精确）、InstanceName（模糊，按资产名搜索）、AgentName（精确，多值 OR）、Quuid（云主机唯一标识，多值 OR）、MachineType（机器类型，多值 OR）、Region（地域，精确）、TagList（资产标签名，多值 OR；出参为 TagItems 结构化标签列表）、PayStatus（付费版本，多值 OR，可选值与出参枚举一致：BASIC/PRO/ULTIMATE/CHEAP_PRO）；多维筛选之间为 AND
+                 * @param req DescribeAIAgentHostListRequest
+                 * @return DescribeAIAgentHostListOutcome
+                 */
+                DescribeAIAgentHostListOutcome DescribeAIAgentHostList(const Model::DescribeAIAgentHostListRequest &request);
+                void DescribeAIAgentHostListAsync(const Model::DescribeAIAgentHostListRequest& request, const DescribeAIAgentHostListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAIAgentHostListOutcomeCallable DescribeAIAgentHostListCallable(const Model::DescribeAIAgentHostListRequest& request);
+
+                /**
+                 *获取 AI Agent 概览统计数据，含 AI Agent 资产统计、沙箱模块规则开启/生效覆盖与告警统计、技能扫描告警统计、资产凭据统计
+                 * @param req DescribeAIAgentOverviewRequest
+                 * @return DescribeAIAgentOverviewOutcome
+                 */
+                DescribeAIAgentOverviewOutcome DescribeAIAgentOverview(const Model::DescribeAIAgentOverviewRequest &request);
+                void DescribeAIAgentOverviewAsync(const Model::DescribeAIAgentOverviewRequest& request, const DescribeAIAgentOverviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAIAgentOverviewOutcomeCallable DescribeAIAgentOverviewCallable(const Model::DescribeAIAgentOverviewRequest& request);
 
                 /**
                  *获取 AI Agent skill 列表

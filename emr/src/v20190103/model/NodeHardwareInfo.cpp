@@ -91,7 +91,8 @@ NodeHardwareInfo::NodeHardwareInfo() :
     m_cUDAVersionHasBeenSet(false),
     m_cUDNNVersionHasBeenSet(false),
     m_instanceTypeHasBeenSet(false),
-    m_agentInstalledHasBeenSet(false)
+    m_agentInstalledHasBeenSet(false),
+    m_autoScaleGroupNameHasBeenSet(false)
 {
 }
 
@@ -857,6 +858,16 @@ CoreInternalOutcome NodeHardwareInfo::Deserialize(const rapidjson::Value &value)
         m_agentInstalledHasBeenSet = true;
     }
 
+    if (value.HasMember("AutoScaleGroupName") && !value["AutoScaleGroupName"].IsNull())
+    {
+        if (!value["AutoScaleGroupName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NodeHardwareInfo.AutoScaleGroupName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_autoScaleGroupName = string(value["AutoScaleGroupName"].GetString());
+        m_autoScaleGroupNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1458,6 +1469,14 @@ void NodeHardwareInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "AgentInstalled";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_agentInstalled, allocator);
+    }
+
+    if (m_autoScaleGroupNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AutoScaleGroupName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_autoScaleGroupName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -2597,5 +2616,21 @@ void NodeHardwareInfo::SetAgentInstalled(const bool& _agentInstalled)
 bool NodeHardwareInfo::AgentInstalledHasBeenSet() const
 {
     return m_agentInstalledHasBeenSet;
+}
+
+string NodeHardwareInfo::GetAutoScaleGroupName() const
+{
+    return m_autoScaleGroupName;
+}
+
+void NodeHardwareInfo::SetAutoScaleGroupName(const string& _autoScaleGroupName)
+{
+    m_autoScaleGroupName = _autoScaleGroupName;
+    m_autoScaleGroupNameHasBeenSet = true;
+}
+
+bool NodeHardwareInfo::AutoScaleGroupNameHasBeenSet() const
+{
+    return m_autoScaleGroupNameHasBeenSet;
 }
 

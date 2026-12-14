@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool VoiceGenderHasBeenSet() const;
 
                     /**
-                     * 获取<p>语言类型：</p><p>1-中文</p>
-                     * @return VoiceLanguage <p>语言类型：</p><p>1-中文</p>
+                     * 获取<p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
+                     * @return VoiceLanguage <p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
                      * 
                      */
                     int64_t GetVoiceLanguage() const;
 
                     /**
-                     * 设置<p>语言类型：</p><p>1-中文</p>
-                     * @param _voiceLanguage <p>语言类型：</p><p>1-中文</p>
+                     * 设置<p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
+                     * @param _voiceLanguage <p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
                      * 
                      */
                     void SetVoiceLanguage(const int64_t& _voiceLanguage);
@@ -336,7 +336,7 @@ namespace TencentCloud
                     bool m_voiceGenderHasBeenSet;
 
                     /**
-                     * <p>语言类型：</p><p>1-中文</p>
+                     * <p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
                      */
                     int64_t m_voiceLanguage;
                     bool m_voiceLanguageHasBeenSet;

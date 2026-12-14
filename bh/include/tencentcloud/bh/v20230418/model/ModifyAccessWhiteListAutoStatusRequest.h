@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取true：放开自动添加IP；false：不放开自动添加IP
-                     * @return AllowAuto true：放开自动添加IP；false：不放开自动添加IP
+                     * 获取<p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
+                     * @return AllowAuto <p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
                      * 
                      */
                     bool GetAllowAuto() const;
 
                     /**
-                     * 设置true：放开自动添加IP；false：不放开自动添加IP
-                     * @param _allowAuto true：放开自动添加IP；false：不放开自动添加IP
+                     * 设置<p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
+                     * @param _allowAuto <p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
                      * 
                      */
                     void SetAllowAuto(const bool& _allowAuto);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * true：放开自动添加IP；false：不放开自动添加IP
+                     * <p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
                      */
                     bool m_allowAuto;
                     bool m_allowAutoHasBeenSet;

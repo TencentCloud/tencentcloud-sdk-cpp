@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取访问权限ID集合
-                     * @return IdSet 访问权限ID集合
+                     * 获取<p>访问权限ID集合</p>
+                     * @return IdSet <p>访问权限ID集合</p>
                      * 
                      */
                     std::vector<uint64_t> GetIdSet() const;
 
                     /**
-                     * 设置访问权限ID集合
-                     * @param _idSet 访问权限ID集合
+                     * 设置<p>访问权限ID集合</p>
+                     * @param _idSet <p>访问权限ID集合</p>
                      * 
                      */
                     void SetIdSet(const std::vector<uint64_t>& _idSet);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool IdSetHasBeenSet() const;
 
                     /**
-                     * 获取访问权限名称，模糊查询，最长64字符
-                     * @return Name 访问权限名称，模糊查询，最长64字符
+                     * 获取<p>访问权限名称，模糊查询，最长64字符</p>
+                     * @return Name <p>访问权限名称，模糊查询，最长64字符</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置访问权限名称，模糊查询，最长64字符
-                     * @param _name 访问权限名称，模糊查询，最长64字符
+                     * 设置<p>访问权限名称，模糊查询，最长64字符</p>
+                     * @param _name <p>访问权限名称，模糊查询，最长64字符</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取分页偏移位置，默认值为0
-                     * @return Offset 分页偏移位置，默认值为0
+                     * 获取<p>分页偏移位置，默认值为0</p>
+                     * @return Offset <p>分页偏移位置，默认值为0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置分页偏移位置，默认值为0
-                     * @param _offset 分页偏移位置，默认值为0
+                     * 设置<p>分页偏移位置，默认值为0</p>
+                     * @param _offset <p>分页偏移位置，默认值为0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取每页条目数量，默认20，最大500
-                     * @return Limit 每页条目数量，默认20，最大500
+                     * 获取<p>每页条目数量，默认20，最大500</p>
+                     * @return Limit <p>每页条目数量，默认20，最大500</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置每页条目数量，默认20，最大500
-                     * @param _limit 每页条目数量，默认20，最大500
+                     * 设置<p>每页条目数量，默认20，最大500</p>
+                     * @param _limit <p>每页条目数量，默认20，最大500</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取是否根据Name进行精确查询，默认值false
-                     * @return Exact 是否根据Name进行精确查询，默认值false
+                     * 获取<p>是否根据Name进行精确查询，默认值false</p>
+                     * @return Exact <p>是否根据Name进行精确查询，默认值false</p>
                      * 
                      */
                     bool GetExact() const;
 
                     /**
-                     * 设置是否根据Name进行精确查询，默认值false
-                     * @param _exact 是否根据Name进行精确查询，默认值false
+                     * 设置<p>是否根据Name进行精确查询，默认值false</p>
+                     * @param _exact <p>是否根据Name进行精确查询，默认值false</p>
                      * 
                      */
                     void SetExact(const bool& _exact);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool ExactHasBeenSet() const;
 
                     /**
-                     * 获取有访问权限的用户ID集合
-                     * @return AuthorizedUserIdSet 有访问权限的用户ID集合
+                     * 获取<p>有访问权限的用户ID集合</p>
+                     * @return AuthorizedUserIdSet <p>有访问权限的用户ID集合</p>
                      * 
                      */
                     std::vector<uint64_t> GetAuthorizedUserIdSet() const;
 
                     /**
-                     * 设置有访问权限的用户ID集合
-                     * @param _authorizedUserIdSet 有访问权限的用户ID集合
+                     * 设置<p>有访问权限的用户ID集合</p>
+                     * @param _authorizedUserIdSet <p>有访问权限的用户ID集合</p>
                      * 
                      */
                     void SetAuthorizedUserIdSet(const std::vector<uint64_t>& _authorizedUserIdSet);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool AuthorizedUserIdSetHasBeenSet() const;
 
                     /**
-                     * 获取有访问权限的资产ID集合
-                     * @return AuthorizedDeviceIdSet 有访问权限的资产ID集合
+                     * 获取<p>有访问权限的资产ID集合</p>
+                     * @return AuthorizedDeviceIdSet <p>有访问权限的资产ID集合</p>
                      * 
                      */
                     std::vector<uint64_t> GetAuthorizedDeviceIdSet() const;
 
                     /**
-                     * 设置有访问权限的资产ID集合
-                     * @param _authorizedDeviceIdSet 有访问权限的资产ID集合
+                     * 设置<p>有访问权限的资产ID集合</p>
+                     * @param _authorizedDeviceIdSet <p>有访问权限的资产ID集合</p>
                      * 
                      */
                     void SetAuthorizedDeviceIdSet(const std::vector<uint64_t>& _authorizedDeviceIdSet);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool AuthorizedDeviceIdSetHasBeenSet() const;
 
                     /**
-                     * 获取有访问权限的应用资产ID集合
-                     * @return AuthorizedAppAssetIdSet 有访问权限的应用资产ID集合
+                     * 获取<p>有访问权限的应用资产ID集合</p>
+                     * @return AuthorizedAppAssetIdSet <p>有访问权限的应用资产ID集合</p>
                      * 
                      */
                     std::vector<uint64_t> GetAuthorizedAppAssetIdSet() const;
 
                     /**
-                     * 设置有访问权限的应用资产ID集合
-                     * @param _authorizedAppAssetIdSet 有访问权限的应用资产ID集合
+                     * 设置<p>有访问权限的应用资产ID集合</p>
+                     * @param _authorizedAppAssetIdSet <p>有访问权限的应用资产ID集合</p>
                      * 
                      */
                     void SetAuthorizedAppAssetIdSet(const std::vector<uint64_t>& _authorizedAppAssetIdSet);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool AuthorizedAppAssetIdSetHasBeenSet() const;
 
                     /**
-                     * 获取访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-                     * @return Status 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * 获取<p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
+                     * @return Status <p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-                     * @param _status 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * 设置<p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
+                     * @param _status <p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-                     * @return StatusSet 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * 获取<p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+                     * @return StatusSet <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
                      * 
                      */
                     std::vector<uint64_t> GetStatusSet() const;
 
                     /**
-                     * 设置访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-                     * @param _statusSet 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * 设置<p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+                     * @param _statusSet <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
                      * 
                      */
                     void SetStatusSet(const std::vector<uint64_t>& _statusSet);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool StatusSetHasBeenSet() const;
 
                     /**
-                     * 获取部门ID，用于过滤属于某个部门的访问权限
-                     * @return DepartmentId 部门ID，用于过滤属于某个部门的访问权限
+                     * 获取<p>部门ID，用于过滤属于某个部门的访问权限</p>
+                     * @return DepartmentId <p>部门ID，用于过滤属于某个部门的访问权限</p>
                      * 
                      */
                     std::string GetDepartmentId() const;
 
                     /**
-                     * 设置部门ID，用于过滤属于某个部门的访问权限
-                     * @param _departmentId 部门ID，用于过滤属于某个部门的访问权限
+                     * 设置<p>部门ID，用于过滤属于某个部门的访问权限</p>
+                     * @param _departmentId <p>部门ID，用于过滤属于某个部门的访问权限</p>
                      * 
                      */
                     void SetDepartmentId(const std::string& _departmentId);
@@ -275,15 +275,15 @@ namespace TencentCloud
                     bool DepartmentIdHasBeenSet() const;
 
                     /**
-                     * 获取是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
-                     * @return ExactAccount 是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
+                     * 获取<p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
+                     * @return ExactAccount <p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
                      * 
                      */
                     bool GetExactAccount() const;
 
                     /**
-                     * 设置是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
-                     * @param _exactAccount 是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
+                     * 设置<p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
+                     * @param _exactAccount <p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
                      * 
                      */
                     void SetExactAccount(const bool& _exactAccount);
@@ -296,15 +296,15 @@ namespace TencentCloud
                     bool ExactAccountHasBeenSet() const;
 
                     /**
-                     * 获取过滤数组
-                     * @return Filters 过滤数组
+                     * 获取<p>过滤数组</p>
+                     * @return Filters <p>过滤数组</p>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置过滤数组
-                     * @param _filters 过滤数组
+                     * 设置<p>过滤数组</p>
+                     * @param _filters <p>过滤数组</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -319,79 +319,79 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 访问权限ID集合
+                     * <p>访问权限ID集合</p>
                      */
                     std::vector<uint64_t> m_idSet;
                     bool m_idSetHasBeenSet;
 
                     /**
-                     * 访问权限名称，模糊查询，最长64字符
+                     * <p>访问权限名称，模糊查询，最长64字符</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 分页偏移位置，默认值为0
+                     * <p>分页偏移位置，默认值为0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 每页条目数量，默认20，最大500
+                     * <p>每页条目数量，默认20，最大500</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * 是否根据Name进行精确查询，默认值false
+                     * <p>是否根据Name进行精确查询，默认值false</p>
                      */
                     bool m_exact;
                     bool m_exactHasBeenSet;
 
                     /**
-                     * 有访问权限的用户ID集合
+                     * <p>有访问权限的用户ID集合</p>
                      */
                     std::vector<uint64_t> m_authorizedUserIdSet;
                     bool m_authorizedUserIdSetHasBeenSet;
 
                     /**
-                     * 有访问权限的资产ID集合
+                     * <p>有访问权限的资产ID集合</p>
                      */
                     std::vector<uint64_t> m_authorizedDeviceIdSet;
                     bool m_authorizedDeviceIdSetHasBeenSet;
 
                     /**
-                     * 有访问权限的应用资产ID集合
+                     * <p>有访问权限的应用资产ID集合</p>
                      */
                     std::vector<uint64_t> m_authorizedAppAssetIdSet;
                     bool m_authorizedAppAssetIdSetHasBeenSet;
 
                     /**
-                     * 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * <p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+                     * <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
                      */
                     std::vector<uint64_t> m_statusSet;
                     bool m_statusSetHasBeenSet;
 
                     /**
-                     * 部门ID，用于过滤属于某个部门的访问权限
+                     * <p>部门ID，用于过滤属于某个部门的访问权限</p>
                      */
                     std::string m_departmentId;
                     bool m_departmentIdHasBeenSet;
 
                     /**
-                     * 是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
+                     * <p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
                      */
                     bool m_exactAccount;
                     bool m_exactAccountHasBeenSet;
 
                     /**
-                     * 过滤数组
+                     * <p>过滤数组</p>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;

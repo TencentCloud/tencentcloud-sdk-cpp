@@ -23,6 +23,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/tke/v20180525/model/ImageRegistryCredential.h>
 #include <tencentcloud/tke/v20180525/model/Tag.h>
+#include <tencentcloud/tke/v20180525/model/ImageCacheSizeRange.h>
 
 
 namespace TencentCloud
@@ -45,15 +46,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取镜像缓存ID
-                     * @return ImageCacheId 镜像缓存ID
+                     * 获取<p>镜像缓存ID</p>
+                     * @return ImageCacheId <p>镜像缓存ID</p>
                      * 
                      */
                     std::string GetImageCacheId() const;
 
                     /**
-                     * 设置镜像缓存ID
-                     * @param _imageCacheId 镜像缓存ID
+                     * 设置<p>镜像缓存ID</p>
+                     * @param _imageCacheId <p>镜像缓存ID</p>
                      * 
                      */
                     void SetImageCacheId(const std::string& _imageCacheId);
@@ -66,15 +67,15 @@ namespace TencentCloud
                     bool ImageCacheIdHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存名称
-                     * @return ImageCacheName 镜像缓存名称
+                     * 获取<p>镜像缓存名称</p>
+                     * @return ImageCacheName <p>镜像缓存名称</p>
                      * 
                      */
                     std::string GetImageCacheName() const;
 
                     /**
-                     * 设置镜像缓存名称
-                     * @param _imageCacheName 镜像缓存名称
+                     * 设置<p>镜像缓存名称</p>
+                     * @param _imageCacheName <p>镜像缓存名称</p>
                      * 
                      */
                     void SetImageCacheName(const std::string& _imageCacheName);
@@ -87,15 +88,15 @@ namespace TencentCloud
                     bool ImageCacheNameHasBeenSet() const;
 
                     /**
-                     * 获取镜像仓库凭证数组
-                     * @return ImageRegistryCredentials 镜像仓库凭证数组
+                     * 获取<p>镜像仓库凭证数组</p>
+                     * @return ImageRegistryCredentials <p>镜像仓库凭证数组</p>
                      * 
                      */
                     std::vector<ImageRegistryCredential> GetImageRegistryCredentials() const;
 
                     /**
-                     * 设置镜像仓库凭证数组
-                     * @param _imageRegistryCredentials 镜像仓库凭证数组
+                     * 设置<p>镜像仓库凭证数组</p>
+                     * @param _imageRegistryCredentials <p>镜像仓库凭证数组</p>
                      * 
                      */
                     void SetImageRegistryCredentials(const std::vector<ImageRegistryCredential>& _imageRegistryCredentials);
@@ -108,15 +109,15 @@ namespace TencentCloud
                     bool ImageRegistryCredentialsHasBeenSet() const;
 
                     /**
-                     * 获取用于制作镜像缓存的容器镜像列表
-                     * @return Images 用于制作镜像缓存的容器镜像列表
+                     * 获取<p>用于制作镜像缓存的容器镜像列表</p>
+                     * @return Images <p>用于制作镜像缓存的容器镜像列表</p>
                      * 
                      */
                     std::vector<std::string> GetImages() const;
 
                     /**
-                     * 设置用于制作镜像缓存的容器镜像列表
-                     * @param _images 用于制作镜像缓存的容器镜像列表
+                     * 设置<p>用于制作镜像缓存的容器镜像列表</p>
+                     * @param _images <p>用于制作镜像缓存的容器镜像列表</p>
                      * 
                      */
                     void SetImages(const std::vector<std::string>& _images);
@@ -129,15 +130,15 @@ namespace TencentCloud
                     bool ImagesHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
-                     * @return ImageCacheSize 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+                     * 获取<p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+                     * @return ImageCacheSize <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
                      * 
                      */
                     uint64_t GetImageCacheSize() const;
 
                     /**
-                     * 设置镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
-                     * @param _imageCacheSize 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+                     * 设置<p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+                     * @param _imageCacheSize <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
                      * 
                      */
                     void SetImageCacheSize(const uint64_t& _imageCacheSize);
@@ -150,15 +151,15 @@ namespace TencentCloud
                     bool ImageCacheSizeHasBeenSet() const;
 
                     /**
-                     * 获取镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-                     * @return RetentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+                     * 获取<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+                     * @return RetentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
                      * 
                      */
                     uint64_t GetRetentionDays() const;
 
                     /**
-                     * 设置镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-                     * @param _retentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+                     * 设置<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+                     * @param _retentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
                      * 
                      */
                     void SetRetentionDays(const uint64_t& _retentionDays);
@@ -171,15 +172,15 @@ namespace TencentCloud
                     bool RetentionDaysHasBeenSet() const;
 
                     /**
-                     * 获取安全组Id
-                     * @return SecurityGroupIds 安全组Id
+                     * 获取<p>安全组Id</p>
+                     * @return SecurityGroupIds <p>安全组Id</p>
                      * 
                      */
                     std::vector<std::string> GetSecurityGroupIds() const;
 
                     /**
-                     * 设置安全组Id
-                     * @param _securityGroupIds 安全组Id
+                     * 设置<p>安全组Id</p>
+                     * @param _securityGroupIds <p>安全组Id</p>
                      * 
                      */
                     void SetSecurityGroupIds(const std::vector<std::string>& _securityGroupIds);
@@ -192,15 +193,15 @@ namespace TencentCloud
                     bool SecurityGroupIdsHasBeenSet() const;
 
                     /**
-                     * 获取腾讯云标签
-                     * @return Tags 腾讯云标签
+                     * 获取<p>腾讯云标签</p>
+                     * @return Tags <p>腾讯云标签</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置腾讯云标签
-                     * @param _tags 腾讯云标签
+                     * 设置<p>腾讯云标签</p>
+                     * @param _tags <p>腾讯云标签</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -212,55 +213,82 @@ namespace TencentCloud
                      */
                     bool TagsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>镜像缓存盘的动态容量区间</p>
+                     * @return ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+                     * 
+                     */
+                    ImageCacheSizeRange GetImageCacheSizeRange() const;
+
+                    /**
+                     * 设置<p>镜像缓存盘的动态容量区间</p>
+                     * @param _imageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+                     * 
+                     */
+                    void SetImageCacheSizeRange(const ImageCacheSizeRange& _imageCacheSizeRange);
+
+                    /**
+                     * 判断参数 ImageCacheSizeRange 是否已赋值
+                     * @return ImageCacheSizeRange 是否已赋值
+                     * 
+                     */
+                    bool ImageCacheSizeRangeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 镜像缓存ID
+                     * <p>镜像缓存ID</p>
                      */
                     std::string m_imageCacheId;
                     bool m_imageCacheIdHasBeenSet;
 
                     /**
-                     * 镜像缓存名称
+                     * <p>镜像缓存名称</p>
                      */
                     std::string m_imageCacheName;
                     bool m_imageCacheNameHasBeenSet;
 
                     /**
-                     * 镜像仓库凭证数组
+                     * <p>镜像仓库凭证数组</p>
                      */
                     std::vector<ImageRegistryCredential> m_imageRegistryCredentials;
                     bool m_imageRegistryCredentialsHasBeenSet;
 
                     /**
-                     * 用于制作镜像缓存的容器镜像列表
+                     * <p>用于制作镜像缓存的容器镜像列表</p>
                      */
                     std::vector<std::string> m_images;
                     bool m_imagesHasBeenSet;
 
                     /**
-                     * 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+                     * <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
                      */
                     uint64_t m_imageCacheSize;
                     bool m_imageCacheSizeHasBeenSet;
 
                     /**
-                     * 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+                     * <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
                      */
                     uint64_t m_retentionDays;
                     bool m_retentionDaysHasBeenSet;
 
                     /**
-                     * 安全组Id
+                     * <p>安全组Id</p>
                      */
                     std::vector<std::string> m_securityGroupIds;
                     bool m_securityGroupIdsHasBeenSet;
 
                     /**
-                     * 腾讯云标签
+                     * <p>腾讯云标签</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
+
+                    /**
+                     * <p>镜像缓存盘的动态容量区间</p>
+                     */
+                    ImageCacheSizeRange m_imageCacheSizeRange;
+                    bool m_imageCacheSizeRangeHasBeenSet;
 
                 };
             }

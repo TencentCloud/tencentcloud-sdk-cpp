@@ -27,6 +27,7 @@
 #include <tencentcloud/cls/v20201016/model/SourceTopicConfig.h>
 #include <tencentcloud/cls/v20201016/model/TargetTopicConfig.h>
 #include <tencentcloud/cls/v20201016/model/DeliverRule.h>
+#include <tencentcloud/cls/v20201016/model/AppendFieldConfigInfo.h>
 
 
 namespace TencentCloud
@@ -322,6 +323,27 @@ namespace TencentCloud
                      */
                     bool UpdateTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>日志附加信息配置</p>
+                     * @return AppendFieldConfig <p>日志附加信息配置</p>
+                     * 
+                     */
+                    AppendFieldConfigInfo GetAppendFieldConfig() const;
+
+                    /**
+                     * 设置<p>日志附加信息配置</p>
+                     * @param _appendFieldConfig <p>日志附加信息配置</p>
+                     * 
+                     */
+                    void SetAppendFieldConfig(const AppendFieldConfigInfo& _appendFieldConfig);
+
+                    /**
+                     * 判断参数 AppendFieldConfig 是否已赋值
+                     * @return AppendFieldConfig 是否已赋值
+                     * 
+                     */
+                    bool AppendFieldConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -401,6 +423,12 @@ namespace TencentCloud
                      */
                     uint64_t m_updateTime;
                     bool m_updateTimeHasBeenSet;
+
+                    /**
+                     * <p>日志附加信息配置</p>
+                     */
+                    AppendFieldConfigInfo m_appendFieldConfig;
+                    bool m_appendFieldConfigHasBeenSet;
 
                 };
             }

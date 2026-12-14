@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户组名，最大长度32字符
-                     * @return Name 用户组名，最大长度32字符
+                     * 获取<p>用户组名，最大长度32字符</p>
+                     * @return Name <p>用户组名，最大长度32字符</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置用户组名，最大长度32字符
-                     * @param _name 用户组名，最大长度32字符
+                     * 设置<p>用户组名，最大长度32字符</p>
+                     * @param _name <p>用户组名，最大长度32字符</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取用户组所属部门的ID，如：1.2.3
-                     * @return DepartmentId 用户组所属部门的ID，如：1.2.3
+                     * 获取<p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+                     * @return DepartmentId <p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
                      * 
                      */
                     std::string GetDepartmentId() const;
 
                     /**
-                     * 设置用户组所属部门的ID，如：1.2.3
-                     * @param _departmentId 用户组所属部门的ID，如：1.2.3
+                     * 设置<p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+                     * @param _departmentId <p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
                      * 
                      */
                     void SetDepartmentId(const std::string& _departmentId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 用户组名，最大长度32字符
+                     * <p>用户组名，最大长度32字符</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 用户组所属部门的ID，如：1.2.3
+                     * <p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
                      */
                     std::string m_departmentId;
                     bool m_departmentIdHasBeenSet;

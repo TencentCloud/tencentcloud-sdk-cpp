@@ -31,6 +31,7 @@
 #include <tencentcloud/emr/v20190103/model/EmrProductConfigDetail.h>
 #include <tencentcloud/emr/v20190103/model/ClusterRelationMeta.h>
 #include <tencentcloud/emr/v20190103/model/CustomMetaDBInfo.h>
+#include <tencentcloud/emr/v20190103/model/CFSVolumeInfo.h>
 
 
 namespace TencentCloud
@@ -1114,6 +1115,111 @@ namespace TencentCloud
                      */
                     bool MetaDBGroupInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否开启实例保护</p>
+                     * @return IsTerminateProtection <p>是否开启实例保护</p>
+                     * 
+                     */
+                    bool GetIsTerminateProtection() const;
+
+                    /**
+                     * 设置<p>是否开启实例保护</p>
+                     * @param _isTerminateProtection <p>是否开启实例保护</p>
+                     * 
+                     */
+                    void SetIsTerminateProtection(const bool& _isTerminateProtection);
+
+                    /**
+                     * 判断参数 IsTerminateProtection 是否已赋值
+                     * @return IsTerminateProtection 是否已赋值
+                     * 
+                     */
+                    bool IsTerminateProtectionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>CFS挂载信息</p>
+                     * @return CFSVolumeList <p>CFS挂载信息</p>
+                     * 
+                     */
+                    std::vector<CFSVolumeInfo> GetCFSVolumeList() const;
+
+                    /**
+                     * 设置<p>CFS挂载信息</p>
+                     * @param _cFSVolumeList <p>CFS挂载信息</p>
+                     * 
+                     */
+                    void SetCFSVolumeList(const std::vector<CFSVolumeInfo>& _cFSVolumeList);
+
+                    /**
+                     * 判断参数 CFSVolumeList 是否已赋值
+                     * @return CFSVolumeList 是否已赋值
+                     * 
+                     */
+                    bool CFSVolumeListHasBeenSet() const;
+
+                    /**
+                     * 获取<p>集群是否支持多db场景</p>
+                     * @return SupportMultiDB <p>集群是否支持多db场景</p>
+                     * 
+                     */
+                    bool GetSupportMultiDB() const;
+
+                    /**
+                     * 设置<p>集群是否支持多db场景</p>
+                     * @param _supportMultiDB <p>集群是否支持多db场景</p>
+                     * 
+                     */
+                    void SetSupportMultiDB(const bool& _supportMultiDB);
+
+                    /**
+                     * 判断参数 SupportMultiDB 是否已赋值
+                     * @return SupportMultiDB 是否已赋值
+                     * 
+                     */
+                    bool SupportMultiDBHasBeenSet() const;
+
+                    /**
+                     * 获取<p>元数据库信息</p>
+                     * @return MetaDB <p>元数据库信息</p>
+                     * 
+                     */
+                    std::string GetMetaDB() const;
+
+                    /**
+                     * 设置<p>元数据库信息</p>
+                     * @param _metaDB <p>元数据库信息</p>
+                     * 
+                     */
+                    void SetMetaDB(const std::string& _metaDB);
+
+                    /**
+                     * 判断参数 MetaDB 是否已赋值
+                     * @return MetaDB 是否已赋值
+                     * 
+                     */
+                    bool MetaDBHasBeenSet() const;
+
+                    /**
+                     * 获取<p>KDC来源</p>
+                     * @return KdcSource <p>KDC来源</p>
+                     * 
+                     */
+                    std::string GetKdcSource() const;
+
+                    /**
+                     * 设置<p>KDC来源</p>
+                     * @param _kdcSource <p>KDC来源</p>
+                     * 
+                     */
+                    void SetKdcSource(const std::string& _kdcSource);
+
+                    /**
+                     * 判断参数 KdcSource 是否已赋值
+                     * @return KdcSource 是否已赋值
+                     * 
+                     */
+                    bool KdcSourceHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1417,6 +1523,36 @@ namespace TencentCloud
                      */
                     std::vector<CustomMetaDBInfo> m_metaDBGroupInfo;
                     bool m_metaDBGroupInfoHasBeenSet;
+
+                    /**
+                     * <p>是否开启实例保护</p>
+                     */
+                    bool m_isTerminateProtection;
+                    bool m_isTerminateProtectionHasBeenSet;
+
+                    /**
+                     * <p>CFS挂载信息</p>
+                     */
+                    std::vector<CFSVolumeInfo> m_cFSVolumeList;
+                    bool m_cFSVolumeListHasBeenSet;
+
+                    /**
+                     * <p>集群是否支持多db场景</p>
+                     */
+                    bool m_supportMultiDB;
+                    bool m_supportMultiDBHasBeenSet;
+
+                    /**
+                     * <p>元数据库信息</p>
+                     */
+                    std::string m_metaDB;
+                    bool m_metaDBHasBeenSet;
+
+                    /**
+                     * <p>KDC来源</p>
+                     */
+                    std::string m_kdcSource;
+                    bool m_kdcSourceHasBeenSet;
 
                 };
             }

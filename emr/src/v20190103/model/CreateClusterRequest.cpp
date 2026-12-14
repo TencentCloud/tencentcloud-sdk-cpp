@@ -52,7 +52,10 @@ CreateClusterRequest::CreateClusterRequest() :
     m_partitionNumberHasBeenSet(false),
     m_webUiVersionHasBeenSet(false),
     m_enableCbsSysEncryptFlagHasBeenSet(false),
-    m_metaDBGroupInfoHasBeenSet(false)
+    m_metaDBGroupInfoHasBeenSet(false),
+    m_cFSVolumesHasBeenSet(false),
+    m_kdcSourceHasBeenSet(false),
+    m_externalKdcInfoHasBeenSet(false)
 {
 }
 
@@ -357,6 +360,38 @@ string CreateClusterRequest::ToJsonString() const
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_cFSVolumesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CFSVolumes";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_cFSVolumes.begin(); itr != m_cFSVolumes.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_kdcSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KdcSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_kdcSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_externalKdcInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExternalKdcInfo";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_externalKdcInfo.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -845,6 +880,54 @@ void CreateClusterRequest::SetMetaDBGroupInfo(const vector<CustomMetaDBInfo>& _m
 bool CreateClusterRequest::MetaDBGroupInfoHasBeenSet() const
 {
     return m_metaDBGroupInfoHasBeenSet;
+}
+
+vector<CFSVolume> CreateClusterRequest::GetCFSVolumes() const
+{
+    return m_cFSVolumes;
+}
+
+void CreateClusterRequest::SetCFSVolumes(const vector<CFSVolume>& _cFSVolumes)
+{
+    m_cFSVolumes = _cFSVolumes;
+    m_cFSVolumesHasBeenSet = true;
+}
+
+bool CreateClusterRequest::CFSVolumesHasBeenSet() const
+{
+    return m_cFSVolumesHasBeenSet;
+}
+
+string CreateClusterRequest::GetKdcSource() const
+{
+    return m_kdcSource;
+}
+
+void CreateClusterRequest::SetKdcSource(const string& _kdcSource)
+{
+    m_kdcSource = _kdcSource;
+    m_kdcSourceHasBeenSet = true;
+}
+
+bool CreateClusterRequest::KdcSourceHasBeenSet() const
+{
+    return m_kdcSourceHasBeenSet;
+}
+
+ExternalKdcInfo CreateClusterRequest::GetExternalKdcInfo() const
+{
+    return m_externalKdcInfo;
+}
+
+void CreateClusterRequest::SetExternalKdcInfo(const ExternalKdcInfo& _externalKdcInfo)
+{
+    m_externalKdcInfo = _externalKdcInfo;
+    m_externalKdcInfoHasBeenSet = true;
+}
+
+bool CreateClusterRequest::ExternalKdcInfoHasBeenSet() const
+{
+    return m_externalKdcInfoHasBeenSet;
 }
 
 

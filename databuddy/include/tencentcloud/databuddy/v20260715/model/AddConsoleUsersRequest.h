@@ -43,15 +43,36 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>用户 UIN 列表，单次最多100个</p>
-                     * @return UserUins <p>用户 UIN 列表，单次最多100个</p>
+                     * 获取<p>角色 ID 列表，可通过 ListConsoleRoles 接口获取</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul>
+                     * @return RoleIds <p>角色 ID 列表，可通过 ListConsoleRoles 接口获取</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul>
+                     * 
+                     */
+                    std::vector<std::string> GetRoleIds() const;
+
+                    /**
+                     * 设置<p>角色 ID 列表，可通过 ListConsoleRoles 接口获取</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul>
+                     * @param _roleIds <p>角色 ID 列表，可通过 ListConsoleRoles 接口获取</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul>
+                     * 
+                     */
+                    void SetRoleIds(const std::vector<std::string>& _roleIds);
+
+                    /**
+                     * 判断参数 RoleIds 是否已赋值
+                     * @return RoleIds 是否已赋值
+                     * 
+                     */
+                    bool RoleIdsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>用户 UIN 列表，单次最多100个，与 UserNames 二选一必传，同时传入或均不传入将返回错误。仅支持添加 CAM 中已存在的账号。</p>
+                     * @return UserUins <p>用户 UIN 列表，单次最多100个，与 UserNames 二选一必传，同时传入或均不传入将返回错误。仅支持添加 CAM 中已存在的账号。</p>
                      * 
                      */
                     std::vector<std::string> GetUserUins() const;
 
                     /**
-                     * 设置<p>用户 UIN 列表，单次最多100个</p>
-                     * @param _userUins <p>用户 UIN 列表，单次最多100个</p>
+                     * 设置<p>用户 UIN 列表，单次最多100个，与 UserNames 二选一必传，同时传入或均不传入将返回错误。仅支持添加 CAM 中已存在的账号。</p>
+                     * @param _userUins <p>用户 UIN 列表，单次最多100个，与 UserNames 二选一必传，同时传入或均不传入将返回错误。仅支持添加 CAM 中已存在的账号。</p>
                      * 
                      */
                     void SetUserUins(const std::vector<std::string>& _userUins);
@@ -64,39 +85,72 @@ namespace TencentCloud
                     bool UserUinsHasBeenSet() const;
 
                     /**
-                     * 获取<p>角色 ID 列表</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul><p>可通过 ListConsoleRoles 接口获取</p>
-                     * @return RoleIds <p>角色 ID 列表</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul><p>可通过 ListConsoleRoles 接口获取</p>
+                     * 获取<p>要创建的角色SSO账号名列表，与 UserUins 二选一必传，同时传入或均不传入将返回错误</p><p>入参限制：字母、数字以及 +=,.@-_ 字符，最长 64 个字符</p>
+                     * @return UserNames <p>要创建的角色SSO账号名列表，与 UserUins 二选一必传，同时传入或均不传入将返回错误</p><p>入参限制：字母、数字以及 +=,.@-_ 字符，最长 64 个字符</p>
                      * 
                      */
-                    std::vector<std::string> GetRoleIds() const;
+                    std::vector<std::string> GetUserNames() const;
 
                     /**
-                     * 设置<p>角色 ID 列表</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul><p>可通过 ListConsoleRoles 接口获取</p>
-                     * @param _roleIds <p>角色 ID 列表</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul><p>可通过 ListConsoleRoles 接口获取</p>
+                     * 设置<p>要创建的角色SSO账号名列表，与 UserUins 二选一必传，同时传入或均不传入将返回错误</p><p>入参限制：字母、数字以及 +=,.@-_ 字符，最长 64 个字符</p>
+                     * @param _userNames <p>要创建的角色SSO账号名列表，与 UserUins 二选一必传，同时传入或均不传入将返回错误</p><p>入参限制：字母、数字以及 +=,.@-_ 字符，最长 64 个字符</p>
                      * 
                      */
-                    void SetRoleIds(const std::vector<std::string>& _roleIds);
+                    void SetUserNames(const std::vector<std::string>& _userNames);
 
                     /**
-                     * 判断参数 RoleIds 是否已赋值
-                     * @return RoleIds 是否已赋值
+                     * 判断参数 UserNames 是否已赋值
+                     * @return UserNames 是否已赋值
                      * 
                      */
-                    bool RoleIdsHasBeenSet() const;
+                    bool UserNamesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Cam角色ID</p><p>身份提供商类型为SAML，且支持控制台登录的角色ID，您可以调用GetRole接口获取Role id：https://cloud.tencent.com/document/product/598/36221</p>
+                     * @return CamRoleId <p>Cam角色ID</p><p>身份提供商类型为SAML，且支持控制台登录的角色ID，您可以调用GetRole接口获取Role id：https://cloud.tencent.com/document/product/598/36221</p>
+                     * 
+                     */
+                    std::string GetCamRoleId() const;
+
+                    /**
+                     * 设置<p>Cam角色ID</p><p>身份提供商类型为SAML，且支持控制台登录的角色ID，您可以调用GetRole接口获取Role id：https://cloud.tencent.com/document/product/598/36221</p>
+                     * @param _camRoleId <p>Cam角色ID</p><p>身份提供商类型为SAML，且支持控制台登录的角色ID，您可以调用GetRole接口获取Role id：https://cloud.tencent.com/document/product/598/36221</p>
+                     * 
+                     */
+                    void SetCamRoleId(const std::string& _camRoleId);
+
+                    /**
+                     * 判断参数 CamRoleId 是否已赋值
+                     * @return CamRoleId 是否已赋值
+                     * 
+                     */
+                    bool CamRoleIdHasBeenSet() const;
 
                 private:
 
                     /**
-                     * <p>用户 UIN 列表，单次最多100个</p>
+                     * <p>角色 ID 列表，可通过 ListConsoleRoles 接口获取</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul>
+                     */
+                    std::vector<std::string> m_roleIds;
+                    bool m_roleIdsHasBeenSet;
+
+                    /**
+                     * <p>用户 UIN 列表，单次最多100个，与 UserNames 二选一必传，同时传入或均不传入将返回错误。仅支持添加 CAM 中已存在的账号。</p>
                      */
                     std::vector<std::string> m_userUins;
                     bool m_userUinsHasBeenSet;
 
                     /**
-                     * <p>角色 ID 列表</p><p>枚举值：</p><ul><li>2001： 控制台管理员</li><li>2002： 控制台成员</li></ul><p>可通过 ListConsoleRoles 接口获取</p>
+                     * <p>要创建的角色SSO账号名列表，与 UserUins 二选一必传，同时传入或均不传入将返回错误</p><p>入参限制：字母、数字以及 +=,.@-_ 字符，最长 64 个字符</p>
                      */
-                    std::vector<std::string> m_roleIds;
-                    bool m_roleIdsHasBeenSet;
+                    std::vector<std::string> m_userNames;
+                    bool m_userNamesHasBeenSet;
+
+                    /**
+                     * <p>Cam角色ID</p><p>身份提供商类型为SAML，且支持控制台登录的角色ID，您可以调用GetRole接口获取Role id：https://cloud.tencent.com/document/product/598/36221</p>
+                     */
+                    std::string m_camRoleId;
+                    bool m_camRoleIdHasBeenSet;
 
                 };
             }

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户名
-                     * @return UserName 用户名
+                     * 获取<p>用户名</p>
+                     * @return UserName <p>用户名</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置用户名
-                     * @param _userName 用户名
+                     * 设置<p>用户名</p>
+                     * @param _userName <p>用户名</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取用户所属的组
-                     * @return UserGroup 用户所属的组
+                     * 获取<p>用户所属的组</p>
+                     * @return UserGroup <p>用户所属的组</p>
                      * 
                      */
                     std::string GetUserGroup() const;
 
                     /**
-                     * 设置用户所属的组
-                     * @param _userGroup 用户所属的组
+                     * 设置<p>用户所属的组</p>
+                     * @param _userGroup <p>用户所属的组</p>
                      * 
                      */
                     void SetUserGroup(const std::string& _userGroup);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UserGroupHasBeenSet() const;
 
                     /**
-                     * 获取密码
-                     * @return PassWord 密码
+                     * 获取<p>密码</p>
+                     * @return PassWord <p>密码</p>
                      * 
                      */
                     std::string GetPassWord() const;
 
                     /**
-                     * 设置密码
-                     * @param _passWord 密码
+                     * 设置<p>密码</p>
+                     * @param _passWord <p>密码</p>
                      * 
                      */
                     void SetPassWord(const std::string& _passWord);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool PassWordHasBeenSet() const;
 
                     /**
-                     * 获取备注
-                     * @return ReMark 备注
+                     * 获取<p>备注</p>
+                     * @return ReMark <p>备注</p>
                      * 
                      */
                     std::string GetReMark() const;
 
                     /**
-                     * 设置备注
-                     * @param _reMark 备注
+                     * 设置<p>备注</p>
+                     * @param _reMark <p>备注</p>
                      * 
                      */
                     void SetReMark(const std::string& _reMark);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool ReMarkHasBeenSet() const;
 
                     /**
-                     * 获取用户副组
-                     * @return Groups 用户副组
+                     * 获取<p>用户副组</p>
+                     * @return Groups <p>用户副组</p>
                      * 
                      */
                     std::vector<std::string> GetGroups() const;
 
                     /**
-                     * 设置用户副组
-                     * @param _groups 用户副组
+                     * 设置<p>用户副组</p>
+                     * @param _groups <p>用户副组</p>
                      * 
                      */
                     void SetGroups(const std::vector<std::string>& _groups);
@@ -151,37 +151,91 @@ namespace TencentCloud
                      */
                     bool GroupsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>密码</p>
+                     * @return Password <p>密码</p>
+                     * 
+                     */
+                    std::string GetPassword() const;
+
+                    /**
+                     * 设置<p>密码</p>
+                     * @param _password <p>密码</p>
+                     * 
+                     */
+                    void SetPassword(const std::string& _password);
+
+                    /**
+                     * 判断参数 Password 是否已赋值
+                     * @return Password 是否已赋值
+                     * 
+                     */
+                    bool PasswordHasBeenSet() const;
+
+                    /**
+                     * 获取<p>备注</p>
+                     * @return Remark <p>备注</p>
+                     * 
+                     */
+                    std::string GetRemark() const;
+
+                    /**
+                     * 设置<p>备注</p>
+                     * @param _remark <p>备注</p>
+                     * 
+                     */
+                    void SetRemark(const std::string& _remark);
+
+                    /**
+                     * 判断参数 Remark 是否已赋值
+                     * @return Remark 是否已赋值
+                     * 
+                     */
+                    bool RemarkHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 用户名
+                     * <p>用户名</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * 用户所属的组
+                     * <p>用户所属的组</p>
                      */
                     std::string m_userGroup;
                     bool m_userGroupHasBeenSet;
 
                     /**
-                     * 密码
+                     * <p>密码</p>
                      */
                     std::string m_passWord;
                     bool m_passWordHasBeenSet;
 
                     /**
-                     * 备注
+                     * <p>备注</p>
                      */
                     std::string m_reMark;
                     bool m_reMarkHasBeenSet;
 
                     /**
-                     * 用户副组
+                     * <p>用户副组</p>
                      */
                     std::vector<std::string> m_groups;
                     bool m_groupsHasBeenSet;
+
+                    /**
+                     * <p>密码</p>
+                     */
+                    std::string m_password;
+                    bool m_passwordHasBeenSet;
+
+                    /**
+                     * <p>备注</p>
+                     */
+                    std::string m_remark;
+                    bool m_remarkHasBeenSet;
 
                 };
             }

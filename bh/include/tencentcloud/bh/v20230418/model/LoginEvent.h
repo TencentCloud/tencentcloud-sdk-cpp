@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取用户名
-                     * @return UserName 用户名
+                     * 获取<p>用户名</p>
+                     * @return UserName <p>用户名</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置用户名
-                     * @param _userName 用户名
+                     * 设置<p>用户名</p>
+                     * @param _userName <p>用户名</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取姓名
-                     * @return RealName 姓名
+                     * 获取<p>姓名</p>
+                     * @return RealName <p>姓名</p>
                      * 
                      */
                     std::string GetRealName() const;
 
                     /**
-                     * 设置姓名
-                     * @param _realName 姓名
+                     * 设置<p>姓名</p>
+                     * @param _realName <p>姓名</p>
                      * 
                      */
                     void SetRealName(const std::string& _realName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool RealNameHasBeenSet() const;
 
                     /**
-                     * 获取操作时间
-                     * @return Time 操作时间
+                     * 获取<p>操作时间</p>
+                     * @return Time <p>操作时间</p>
                      * 
                      */
                     std::string GetTime() const;
 
                     /**
-                     * 设置操作时间
-                     * @param _time 操作时间
+                     * 设置<p>操作时间</p>
+                     * @param _time <p>操作时间</p>
                      * 
                      */
                     void SetTime(const std::string& _time);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TimeHasBeenSet() const;
 
                     /**
-                     * 获取来源IP
-                     * @return SourceIp 来源IP
+                     * 获取<p>来源IP</p>
+                     * @return SourceIp <p>来源IP</p>
                      * 
                      */
                     std::string GetSourceIp() const;
 
                     /**
-                     * 设置来源IP
-                     * @param _sourceIp 来源IP
+                     * 设置<p>来源IP</p>
+                     * @param _sourceIp <p>来源IP</p>
                      * 
                      */
                     void SetSourceIp(const std::string& _sourceIp);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool SourceIpHasBeenSet() const;
 
                     /**
-                     * 获取登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
-                     * @return Entry 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
+                     * 获取<p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
+                     * @return Entry <p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
                      * 
                      */
                     uint64_t GetEntry() const;
 
                     /**
-                     * 设置登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
-                     * @param _entry 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
+                     * 设置<p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
+                     * @param _entry <p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
                      * 
                      */
                     void SetEntry(const uint64_t& _entry);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool EntryHasBeenSet() const;
 
                     /**
-                     * 获取操作结果，1-成功，2-失败
-                     * @return Result 操作结果，1-成功，2-失败
+                     * 获取<p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
+                     * @return Result <p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
                      * 
                      */
                     uint64_t GetResult() const;
 
                     /**
-                     * 设置操作结果，1-成功，2-失败
-                     * @param _result 操作结果，1-成功，2-失败
+                     * 设置<p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
+                     * @param _result <p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
                      * 
                      */
                     void SetResult(const uint64_t& _result);
@@ -175,37 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 用户名
+                     * <p>用户名</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * 姓名
+                     * <p>姓名</p>
                      */
                     std::string m_realName;
                     bool m_realNameHasBeenSet;
 
                     /**
-                     * 操作时间
+                     * <p>操作时间</p>
                      */
                     std::string m_time;
                     bool m_timeHasBeenSet;
 
                     /**
-                     * 来源IP
+                     * <p>来源IP</p>
                      */
                     std::string m_sourceIp;
                     bool m_sourceIpHasBeenSet;
 
                     /**
-                     * 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
+                     * <p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
                      */
                     uint64_t m_entry;
                     bool m_entryHasBeenSet;
 
                     /**
-                     * 操作结果，1-成功，2-失败
+                     * <p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
                      */
                     uint64_t m_result;
                     bool m_resultHasBeenSet;

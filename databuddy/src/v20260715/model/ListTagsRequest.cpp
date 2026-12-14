@@ -28,7 +28,6 @@ ListTagsRequest::ListTagsRequest() :
     m_tagNamesHasBeenSet(false),
     m_controlHasBeenSet(false),
     m_typesHasBeenSet(false),
-    m_keyWordHasBeenSet(false),
     m_orderByHasBeenSet(false),
     m_sourceTypesHasBeenSet(false),
     m_securityTypesHasBeenSet(false),
@@ -100,14 +99,6 @@ string ListTagsRequest::ToJsonString() const
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
         }
-    }
-
-    if (m_keyWordHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "KeyWord";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_keyWord.c_str(), allocator).Move(), allocator);
     }
 
     if (m_orderByHasBeenSet)
@@ -275,22 +266,6 @@ void ListTagsRequest::SetTypes(const vector<int64_t>& _types)
 bool ListTagsRequest::TypesHasBeenSet() const
 {
     return m_typesHasBeenSet;
-}
-
-string ListTagsRequest::GetKeyWord() const
-{
-    return m_keyWord;
-}
-
-void ListTagsRequest::SetKeyWord(const string& _keyWord)
-{
-    m_keyWord = _keyWord;
-    m_keyWordHasBeenSet = true;
-}
-
-bool ListTagsRequest::KeyWordHasBeenSet() const
-{
-    return m_keyWordHasBeenSet;
 }
 
 vector<string> ListTagsRequest::GetOrderBy() const

@@ -23,7 +23,10 @@ using TencentCloud::CoreInternalOutcome;
 using namespace TencentCloud::Tdmq::V20200217::Model;
 using namespace std;
 
-DescribeRabbitMQPrometheusEndpointResponse::DescribeRabbitMQPrometheusEndpointResponse()
+DescribeRabbitMQPrometheusEndpointResponse::DescribeRabbitMQPrometheusEndpointResponse() :
+    m_statusHasBeenSet(false),
+    m_errorMessageHasBeenSet(false),
+    m_prometheusEndpointInfoHasBeenSet(false)
 {
 }
 
@@ -61,6 +64,43 @@ CoreInternalOutcome DescribeRabbitMQPrometheusEndpointResponse::Deserialize(cons
     }
 
 
+    if (rsp.HasMember("Status") && !rsp["Status"].IsNull())
+    {
+        if (!rsp["Status"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `Status` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_status = string(rsp["Status"].GetString());
+        m_statusHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("ErrorMessage") && !rsp["ErrorMessage"].IsNull())
+    {
+        if (!rsp["ErrorMessage"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ErrorMessage` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_errorMessage = string(rsp["ErrorMessage"].GetString());
+        m_errorMessageHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("PrometheusEndpointInfo") && !rsp["PrometheusEndpointInfo"].IsNull())
+    {
+        if (!rsp["PrometheusEndpointInfo"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `PrometheusEndpointInfo` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_prometheusEndpointInfo.Deserialize(rsp["PrometheusEndpointInfo"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_prometheusEndpointInfoHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -70,6 +110,31 @@ string DescribeRabbitMQPrometheusEndpointResponse::ToJsonString() const
     rapidjson::Document value;
     value.SetObject();
     rapidjson::Document::AllocatorType& allocator = value.GetAllocator();
+
+    if (m_statusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Status";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_errorMessageHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ErrorMessage";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_errorMessage.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_prometheusEndpointInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrometheusEndpointInfo";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_prometheusEndpointInfo.ToJsonObject(value[key.c_str()], allocator);
+    }
 
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
@@ -82,5 +147,35 @@ string DescribeRabbitMQPrometheusEndpointResponse::ToJsonString() const
     return buffer.GetString();
 }
 
+
+string DescribeRabbitMQPrometheusEndpointResponse::GetStatus() const
+{
+    return m_status;
+}
+
+bool DescribeRabbitMQPrometheusEndpointResponse::StatusHasBeenSet() const
+{
+    return m_statusHasBeenSet;
+}
+
+string DescribeRabbitMQPrometheusEndpointResponse::GetErrorMessage() const
+{
+    return m_errorMessage;
+}
+
+bool DescribeRabbitMQPrometheusEndpointResponse::ErrorMessageHasBeenSet() const
+{
+    return m_errorMessageHasBeenSet;
+}
+
+PrometheusEndpointInfo DescribeRabbitMQPrometheusEndpointResponse::GetPrometheusEndpointInfo() const
+{
+    return m_prometheusEndpointInfo;
+}
+
+bool DescribeRabbitMQPrometheusEndpointResponse::PrometheusEndpointInfoHasBeenSet() const
+{
+    return m_prometheusEndpointInfoHasBeenSet;
+}
 
 

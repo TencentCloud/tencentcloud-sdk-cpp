@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取自增id
-                     * @return Id 自增id
+                     * 获取<p>自增id</p>
+                     * @return Id <p>自增id</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置自增id
-                     * @param _id 自增id
+                     * 设置<p>自增id</p>
+                     * @param _id <p>自增id</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取网络域id
-                     * @return DomainId 网络域id
+                     * 获取<p>网络域id</p>
+                     * @return DomainId <p>网络域id</p>
                      * 
                      */
                     std::string GetDomainId() const;
 
                     /**
-                     * 设置网络域id
-                     * @param _domainId 网络域id
+                     * 设置<p>网络域id</p>
+                     * @param _domainId <p>网络域id</p>
                      * 
                      */
                     void SetDomainId(const std::string& _domainId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DomainIdHasBeenSet() const;
 
                     /**
-                     * 获取网络域名称
-                     * @return DomainName 网络域名称
+                     * 获取<p>网络域名称</p>
+                     * @return DomainName <p>网络域名称</p>
                      * 
                      */
                     std::string GetDomainName() const;
 
                     /**
-                     * 设置网络域名称
-                     * @param _domainName 网络域名称
+                     * 设置<p>网络域名称</p>
+                     * @param _domainName <p>网络域名称</p>
                      * 
                      */
                     void SetDomainName(const std::string& _domainName);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool DomainNameHasBeenSet() const;
 
                     /**
-                     * 获取堡垒机id
-                     * @return ResourceId 堡垒机id
+                     * 获取<p>堡垒机id</p>
+                     * @return ResourceId <p>堡垒机id</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置堡垒机id
-                     * @param _resourceId 堡垒机id
+                     * 设置<p>堡垒机id</p>
+                     * @param _resourceId <p>堡垒机id</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取ip，网段
-                     * @return WhiteIpSet ip，网段
+                     * 获取<p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
+                     * @return WhiteIpSet <p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
                      * 
                      */
                     std::vector<std::string> GetWhiteIpSet() const;
 
                     /**
-                     * 设置ip，网段
-                     * @param _whiteIpSet ip，网段
+                     * 设置<p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
+                     * @param _whiteIpSet <p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
                      * 
                      */
                     void SetWhiteIpSet(const std::vector<std::string>& _whiteIpSet);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool WhiteIpSetHasBeenSet() const;
 
                     /**
-                     * 获取是否启用  默认 1启用 0禁用
-                     * @return Enabled 是否启用  默认 1启用 0禁用
+                     * 获取<p>是否启用  默认 1启用 0禁用</p>
+                     * @return Enabled <p>是否启用  默认 1启用 0禁用</p>
                      * 
                      */
                     uint64_t GetEnabled() const;
 
                     /**
-                     * 设置是否启用  默认 1启用 0禁用
-                     * @param _enabled 是否启用  默认 1启用 0禁用
+                     * 设置<p>是否启用  默认 1启用 0禁用</p>
+                     * @param _enabled <p>是否启用  默认 1启用 0禁用</p>
                      * 
                      */
                     void SetEnabled(const uint64_t& _enabled);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool EnabledHasBeenSet() const;
 
                     /**
-                     * 获取状态 0-已断开  1-已连接
-                     * @return Status 状态 0-已断开  1-已连接
+                     * 获取<p>状态 0-已断开  1-已连接</p>
+                     * @return Status <p>状态 0-已断开  1-已连接</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置状态 0-已断开  1-已连接
-                     * @param _status 状态 0-已断开  1-已连接
+                     * 设置<p>状态 0-已断开  1-已连接</p>
+                     * @param _status <p>状态 0-已断开  1-已连接</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取网络域创建时间
-                     * @return CreateTime 网络域创建时间
+                     * 获取<p>网络域创建时间</p>
+                     * @return CreateTime <p>网络域创建时间</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置网络域创建时间
-                     * @param _createTime 网络域创建时间
+                     * 设置<p>网络域创建时间</p>
+                     * @param _createTime <p>网络域创建时间</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
-                     * @return Default 是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+                     * 获取<p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
+                     * @return Default <p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
                      * 
                      */
                     uint64_t GetDefault() const;
 
                     /**
-                     * 设置是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
-                     * @param _default 是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+                     * 设置<p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
+                     * @param _default <p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
                      * 
                      */
                     void SetDefault(const uint64_t& _default);
@@ -238,55 +238,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 自增id
+                     * <p>自增id</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 网络域id
+                     * <p>网络域id</p>
                      */
                     std::string m_domainId;
                     bool m_domainIdHasBeenSet;
 
                     /**
-                     * 网络域名称
+                     * <p>网络域名称</p>
                      */
                     std::string m_domainName;
                     bool m_domainNameHasBeenSet;
 
                     /**
-                     * 堡垒机id
+                     * <p>堡垒机id</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * ip，网段
+                     * <p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
                      */
                     std::vector<std::string> m_whiteIpSet;
                     bool m_whiteIpSetHasBeenSet;
 
                     /**
-                     * 是否启用  默认 1启用 0禁用
+                     * <p>是否启用  默认 1启用 0禁用</p>
                      */
                     uint64_t m_enabled;
                     bool m_enabledHasBeenSet;
 
                     /**
-                     * 状态 0-已断开  1-已连接
+                     * <p>状态 0-已断开  1-已连接</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 网络域创建时间
+                     * <p>网络域创建时间</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+                     * <p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
                      */
                     uint64_t m_default;
                     bool m_defaultHasBeenSet;

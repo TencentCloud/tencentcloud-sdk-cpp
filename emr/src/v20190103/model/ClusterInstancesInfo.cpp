@@ -69,7 +69,12 @@ ClusterInstancesInfo::ClusterInstancesInfo() :
     m_clusterRelationInfoListHasBeenSet(false),
     m_redisIdHasBeenSet(false),
     m_isIOHungSelfRecoveryHasBeenSet(false),
-    m_metaDBGroupInfoHasBeenSet(false)
+    m_metaDBGroupInfoHasBeenSet(false),
+    m_isTerminateProtectionHasBeenSet(false),
+    m_cFSVolumeListHasBeenSet(false),
+    m_supportMultiDBHasBeenSet(false),
+    m_metaDBHasBeenSet(false),
+    m_kdcSourceHasBeenSet(false)
 {
 }
 
@@ -632,6 +637,66 @@ CoreInternalOutcome ClusterInstancesInfo::Deserialize(const rapidjson::Value &va
         m_metaDBGroupInfoHasBeenSet = true;
     }
 
+    if (value.HasMember("IsTerminateProtection") && !value["IsTerminateProtection"].IsNull())
+    {
+        if (!value["IsTerminateProtection"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ClusterInstancesInfo.IsTerminateProtection` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isTerminateProtection = value["IsTerminateProtection"].GetBool();
+        m_isTerminateProtectionHasBeenSet = true;
+    }
+
+    if (value.HasMember("CFSVolumeList") && !value["CFSVolumeList"].IsNull())
+    {
+        if (!value["CFSVolumeList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ClusterInstancesInfo.CFSVolumeList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["CFSVolumeList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            CFSVolumeInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_cFSVolumeList.push_back(item);
+        }
+        m_cFSVolumeListHasBeenSet = true;
+    }
+
+    if (value.HasMember("SupportMultiDB") && !value["SupportMultiDB"].IsNull())
+    {
+        if (!value["SupportMultiDB"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `ClusterInstancesInfo.SupportMultiDB` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_supportMultiDB = value["SupportMultiDB"].GetBool();
+        m_supportMultiDBHasBeenSet = true;
+    }
+
+    if (value.HasMember("MetaDB") && !value["MetaDB"].IsNull())
+    {
+        if (!value["MetaDB"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ClusterInstancesInfo.MetaDB` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_metaDB = string(value["MetaDB"].GetString());
+        m_metaDBHasBeenSet = true;
+    }
+
+    if (value.HasMember("KdcSource") && !value["KdcSource"].IsNull())
+    {
+        if (!value["KdcSource"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ClusterInstancesInfo.KdcSource` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_kdcSource = string(value["KdcSource"].GetString());
+        m_kdcSourceHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1066,6 +1131,53 @@ void ClusterInstancesInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_isTerminateProtectionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsTerminateProtection";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isTerminateProtection, allocator);
+    }
+
+    if (m_cFSVolumeListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CFSVolumeList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_cFSVolumeList.begin(); itr != m_cFSVolumeList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_supportMultiDBHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SupportMultiDB";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_supportMultiDB, allocator);
+    }
+
+    if (m_metaDBHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MetaDB";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_metaDB.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_kdcSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KdcSource";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_kdcSource.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1853,5 +1965,85 @@ void ClusterInstancesInfo::SetMetaDBGroupInfo(const vector<CustomMetaDBInfo>& _m
 bool ClusterInstancesInfo::MetaDBGroupInfoHasBeenSet() const
 {
     return m_metaDBGroupInfoHasBeenSet;
+}
+
+bool ClusterInstancesInfo::GetIsTerminateProtection() const
+{
+    return m_isTerminateProtection;
+}
+
+void ClusterInstancesInfo::SetIsTerminateProtection(const bool& _isTerminateProtection)
+{
+    m_isTerminateProtection = _isTerminateProtection;
+    m_isTerminateProtectionHasBeenSet = true;
+}
+
+bool ClusterInstancesInfo::IsTerminateProtectionHasBeenSet() const
+{
+    return m_isTerminateProtectionHasBeenSet;
+}
+
+vector<CFSVolumeInfo> ClusterInstancesInfo::GetCFSVolumeList() const
+{
+    return m_cFSVolumeList;
+}
+
+void ClusterInstancesInfo::SetCFSVolumeList(const vector<CFSVolumeInfo>& _cFSVolumeList)
+{
+    m_cFSVolumeList = _cFSVolumeList;
+    m_cFSVolumeListHasBeenSet = true;
+}
+
+bool ClusterInstancesInfo::CFSVolumeListHasBeenSet() const
+{
+    return m_cFSVolumeListHasBeenSet;
+}
+
+bool ClusterInstancesInfo::GetSupportMultiDB() const
+{
+    return m_supportMultiDB;
+}
+
+void ClusterInstancesInfo::SetSupportMultiDB(const bool& _supportMultiDB)
+{
+    m_supportMultiDB = _supportMultiDB;
+    m_supportMultiDBHasBeenSet = true;
+}
+
+bool ClusterInstancesInfo::SupportMultiDBHasBeenSet() const
+{
+    return m_supportMultiDBHasBeenSet;
+}
+
+string ClusterInstancesInfo::GetMetaDB() const
+{
+    return m_metaDB;
+}
+
+void ClusterInstancesInfo::SetMetaDB(const string& _metaDB)
+{
+    m_metaDB = _metaDB;
+    m_metaDBHasBeenSet = true;
+}
+
+bool ClusterInstancesInfo::MetaDBHasBeenSet() const
+{
+    return m_metaDBHasBeenSet;
+}
+
+string ClusterInstancesInfo::GetKdcSource() const
+{
+    return m_kdcSource;
+}
+
+void ClusterInstancesInfo::SetKdcSource(const string& _kdcSource)
+{
+    m_kdcSource = _kdcSource;
+    m_kdcSourceHasBeenSet = true;
+}
+
+bool ClusterInstancesInfo::KdcSourceHasBeenSet() const
+{
+    return m_kdcSourceHasBeenSet;
 }
 

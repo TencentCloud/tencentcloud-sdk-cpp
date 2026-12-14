@@ -24,7 +24,8 @@ using namespace TencentCloud::Emr::V20190103::Model;
 using namespace std;
 
 DescribeMetaDBInfoResponse::DescribeMetaDBInfoResponse() :
-    m_metaDBGroupInfoHasBeenSet(false)
+    m_metaDBGroupInfoHasBeenSet(false),
+    m_tCQASoftwareListHasBeenSet(false)
 {
 }
 
@@ -82,6 +83,26 @@ CoreInternalOutcome DescribeMetaDBInfoResponse::Deserialize(const string &payloa
         m_metaDBGroupInfoHasBeenSet = true;
     }
 
+    if (rsp.HasMember("TCQASoftwareList") && !rsp["TCQASoftwareList"].IsNull())
+    {
+        if (!rsp["TCQASoftwareList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `TCQASoftwareList` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["TCQASoftwareList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            TCQASoftware item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_tCQASoftwareList.push_back(item);
+        }
+        m_tCQASoftwareListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -101,6 +122,21 @@ string DescribeMetaDBInfoResponse::ToJsonString() const
 
         int i=0;
         for (auto itr = m_metaDBGroupInfo.begin(); itr != m_metaDBGroupInfo.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_tCQASoftwareListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TCQASoftwareList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_tCQASoftwareList.begin(); itr != m_tCQASoftwareList.end(); ++itr, ++i)
         {
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
@@ -127,6 +163,16 @@ vector<CustomMetaDBInfo> DescribeMetaDBInfoResponse::GetMetaDBGroupInfo() const
 bool DescribeMetaDBInfoResponse::MetaDBGroupInfoHasBeenSet() const
 {
     return m_metaDBGroupInfoHasBeenSet;
+}
+
+vector<TCQASoftware> DescribeMetaDBInfoResponse::GetTCQASoftwareList() const
+{
+    return m_tCQASoftwareList;
+}
+
+bool DescribeMetaDBInfoResponse::TCQASoftwareListHasBeenSet() const
+{
+    return m_tCQASoftwareListHasBeenSet;
 }
 
 

@@ -39,7 +39,9 @@ DatasourceConnectionInfo::DatasourceConnectionInfo() :
     m_connectivityStateHasBeenSet(false),
     m_connectivityTipsHasBeenSet(false),
     m_customConfigHasBeenSet(false),
-    m_allowRollbackHasBeenSet(false)
+    m_allowRollbackHasBeenSet(false),
+    m_catalogTenantTypeHasBeenSet(false),
+    m_supportTccMultiTenantHasBeenSet(false)
 {
 }
 
@@ -275,6 +277,26 @@ CoreInternalOutcome DatasourceConnectionInfo::Deserialize(const rapidjson::Value
         m_allowRollbackHasBeenSet = true;
     }
 
+    if (value.HasMember("CatalogTenantType") && !value["CatalogTenantType"].IsNull())
+    {
+        if (!value["CatalogTenantType"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `DatasourceConnectionInfo.CatalogTenantType` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_catalogTenantType = value["CatalogTenantType"].GetInt64();
+        m_catalogTenantTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SupportTccMultiTenant") && !value["SupportTccMultiTenant"].IsNull())
+    {
+        if (!value["SupportTccMultiTenant"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `DatasourceConnectionInfo.SupportTccMultiTenant` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_supportTccMultiTenant = value["SupportTccMultiTenant"].GetBool();
+        m_supportTccMultiTenantHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -454,6 +476,22 @@ void DatasourceConnectionInfo::ToJsonObject(rapidjson::Value &value, rapidjson::
         string key = "AllowRollback";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_allowRollback, allocator);
+    }
+
+    if (m_catalogTenantTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CatalogTenantType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_catalogTenantType, allocator);
+    }
+
+    if (m_supportTccMultiTenantHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SupportTccMultiTenant";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_supportTccMultiTenant, allocator);
     }
 
 }
@@ -761,5 +799,37 @@ void DatasourceConnectionInfo::SetAllowRollback(const bool& _allowRollback)
 bool DatasourceConnectionInfo::AllowRollbackHasBeenSet() const
 {
     return m_allowRollbackHasBeenSet;
+}
+
+int64_t DatasourceConnectionInfo::GetCatalogTenantType() const
+{
+    return m_catalogTenantType;
+}
+
+void DatasourceConnectionInfo::SetCatalogTenantType(const int64_t& _catalogTenantType)
+{
+    m_catalogTenantType = _catalogTenantType;
+    m_catalogTenantTypeHasBeenSet = true;
+}
+
+bool DatasourceConnectionInfo::CatalogTenantTypeHasBeenSet() const
+{
+    return m_catalogTenantTypeHasBeenSet;
+}
+
+bool DatasourceConnectionInfo::GetSupportTccMultiTenant() const
+{
+    return m_supportTccMultiTenant;
+}
+
+void DatasourceConnectionInfo::SetSupportTccMultiTenant(const bool& _supportTccMultiTenant)
+{
+    m_supportTccMultiTenant = _supportTccMultiTenant;
+    m_supportTccMultiTenantHasBeenSet = true;
+}
+
+bool DatasourceConnectionInfo::SupportTccMultiTenantHasBeenSet() const
+{
+    return m_supportTccMultiTenantHasBeenSet;
 }
 

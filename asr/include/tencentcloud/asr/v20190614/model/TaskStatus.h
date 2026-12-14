@@ -245,6 +245,48 @@ namespace TencentCloud
                      */
                     bool SpeakerContextIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>本音频的语种（仅用于 16k_auto_lang）</p>
+                     * @return LangType <p>本音频的语种（仅用于 16k_auto_lang）</p>
+                     * 
+                     */
+                    std::string GetLangType() const;
+
+                    /**
+                     * 设置<p>本音频的语种（仅用于 16k_auto_lang）</p>
+                     * @param _langType <p>本音频的语种（仅用于 16k_auto_lang）</p>
+                     * 
+                     */
+                    void SetLangType(const std::string& _langType);
+
+                    /**
+                     * 判断参数 LangType 是否已赋值
+                     * @return LangType 是否已赋值
+                     * 
+                     */
+                    bool LangTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+                     * @return EngineModelType <p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+                     * 
+                     */
+                    std::string GetEngineModelType() const;
+
+                    /**
+                     * 设置<p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+                     * @param _engineModelType <p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+                     * 
+                     */
+                    void SetEngineModelType(const std::string& _engineModelType);
+
+                    /**
+                     * 判断参数 EngineModelType 是否已赋值
+                     * @return EngineModelType 是否已赋值
+                     * 
+                     */
+                    bool EngineModelTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -302,6 +344,18 @@ namespace TencentCloud
                      */
                     std::string m_speakerContextId;
                     bool m_speakerContextIdHasBeenSet;
+
+                    /**
+                     * <p>本音频的语种（仅用于 16k_auto_lang）</p>
+                     */
+                    std::string m_langType;
+                    bool m_langTypeHasBeenSet;
+
+                    /**
+                     * <p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+                     */
+                    std::string m_engineModelType;
+                    bool m_engineModelTypeHasBeenSet;
 
                 };
             }

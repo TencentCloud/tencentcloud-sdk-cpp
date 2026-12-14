@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
-                     * @return Source 技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+                     * 获取<p>技能来源：builtin、custom</p>
+                     * @return Source <p>技能来源：builtin、custom</p>
                      * 
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
-                     * @param _source 技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+                     * 设置<p>技能来源：builtin、custom</p>
+                     * @param _source <p>技能来源：builtin、custom</p>
                      * 
                      */
                     void SetSource(const std::string& _source);
@@ -240,15 +240,15 @@ namespace TencentCloud
                     bool SkillVersionHasBeenSet() const;
 
                     /**
-                     * 获取创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
-                     * @return CreateTime 创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
+                     * 获取<p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+                     * @return CreateTime <p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
-                     * @param _createTime 创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
+                     * 设置<p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+                     * @param _createTime <p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -261,15 +261,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
-                     * @return UpdateTime 更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+                     * 获取<p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+                     * @return UpdateTime <p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
-                     * @param _updateTime 更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+                     * 设置<p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+                     * @param _updateTime <p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -281,10 +281,52 @@ namespace TencentCloud
                      */
                     bool UpdateTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>启停状态：enabled、disabled</p>
+                     * @return Status <p>启停状态：enabled、disabled</p>
+                     * 
+                     */
+                    std::string GetStatus() const;
+
+                    /**
+                     * 设置<p>启停状态：enabled、disabled</p>
+                     * @param _status <p>启停状态：enabled、disabled</p>
+                     * 
+                     */
+                    void SetStatus(const std::string& _status);
+
+                    /**
+                     * 判断参数 Status 是否已赋值
+                     * @return Status 是否已赋值
+                     * 
+                     */
+                    bool StatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+                     * @return ScanStatus <p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+                     * 
+                     */
+                    std::string GetScanStatus() const;
+
+                    /**
+                     * 设置<p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+                     * @param _scanStatus <p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+                     * 
+                     */
+                    void SetScanStatus(const std::string& _scanStatus);
+
+                    /**
+                     * 判断参数 ScanStatus 是否已赋值
+                     * @return ScanStatus 是否已赋值
+                     * 
+                     */
+                    bool ScanStatusHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+                     * <p>技能来源：builtin、custom</p>
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;
@@ -339,16 +381,28 @@ namespace TencentCloud
                     bool m_skillVersionHasBeenSet;
 
                     /**
-                     * 创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
+                     * <p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * 更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+                     * <p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
+
+                    /**
+                     * <p>启停状态：enabled、disabled</p>
+                     */
+                    std::string m_status;
+                    bool m_statusHasBeenSet;
+
+                    /**
+                     * <p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+                     */
+                    std::string m_scanStatus;
+                    bool m_scanStatusHasBeenSet;
 
                 };
             }

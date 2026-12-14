@@ -87,7 +87,9 @@ DataEngineInfo::DataEngineInfo() :
     m_instanceModelHasBeenSet(false),
     m_nodeNumHasBeenSet(false),
     m_sizeWithElasticHasBeenSet(false),
-    m_maxElasticSizeHasBeenSet(false)
+    m_maxElasticSizeHasBeenSet(false),
+    m_engineTenantTypeHasBeenSet(false),
+    m_supportTccMultiTenantHasBeenSet(false)
 {
 }
 
@@ -827,6 +829,26 @@ CoreInternalOutcome DataEngineInfo::Deserialize(const rapidjson::Value &value)
         m_maxElasticSizeHasBeenSet = true;
     }
 
+    if (value.HasMember("EngineTenantType") && !value["EngineTenantType"].IsNull())
+    {
+        if (!value["EngineTenantType"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `DataEngineInfo.EngineTenantType` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_engineTenantType = value["EngineTenantType"].GetInt64();
+        m_engineTenantTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("SupportTccMultiTenant") && !value["SupportTccMultiTenant"].IsNull())
+    {
+        if (!value["SupportTccMultiTenant"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `DataEngineInfo.SupportTccMultiTenant` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_supportTccMultiTenant = value["SupportTccMultiTenant"].GetBool();
+        m_supportTccMultiTenantHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -1398,6 +1420,22 @@ void DataEngineInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "MaxElasticSize";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_maxElasticSize, allocator);
+    }
+
+    if (m_engineTenantTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EngineTenantType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_engineTenantType, allocator);
+    }
+
+    if (m_supportTccMultiTenantHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SupportTccMultiTenant";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_supportTccMultiTenant, allocator);
     }
 
 }
@@ -2473,5 +2511,37 @@ void DataEngineInfo::SetMaxElasticSize(const uint64_t& _maxElasticSize)
 bool DataEngineInfo::MaxElasticSizeHasBeenSet() const
 {
     return m_maxElasticSizeHasBeenSet;
+}
+
+int64_t DataEngineInfo::GetEngineTenantType() const
+{
+    return m_engineTenantType;
+}
+
+void DataEngineInfo::SetEngineTenantType(const int64_t& _engineTenantType)
+{
+    m_engineTenantType = _engineTenantType;
+    m_engineTenantTypeHasBeenSet = true;
+}
+
+bool DataEngineInfo::EngineTenantTypeHasBeenSet() const
+{
+    return m_engineTenantTypeHasBeenSet;
+}
+
+bool DataEngineInfo::GetSupportTccMultiTenant() const
+{
+    return m_supportTccMultiTenant;
+}
+
+void DataEngineInfo::SetSupportTccMultiTenant(const bool& _supportTccMultiTenant)
+{
+    m_supportTccMultiTenant = _supportTccMultiTenant;
+    m_supportTccMultiTenantHasBeenSet = true;
+}
+
+bool DataEngineInfo::SupportTccMultiTenantHasBeenSet() const
+{
+    return m_supportTccMultiTenantHasBeenSet;
 }
 

@@ -31,7 +31,9 @@ SkillItem::SkillItem() :
     m_skillIdHasBeenSet(false),
     m_skillVersionHasBeenSet(false),
     m_createTimeHasBeenSet(false),
-    m_updateTimeHasBeenSet(false)
+    m_updateTimeHasBeenSet(false),
+    m_statusHasBeenSet(false),
+    m_scanStatusHasBeenSet(false)
 {
 }
 
@@ -150,6 +152,26 @@ CoreInternalOutcome SkillItem::Deserialize(const rapidjson::Value &value)
         m_updateTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("Status") && !value["Status"].IsNull())
+    {
+        if (!value["Status"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SkillItem.Status` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_status = string(value["Status"].GetString());
+        m_statusHasBeenSet = true;
+    }
+
+    if (value.HasMember("ScanStatus") && !value["ScanStatus"].IsNull())
+    {
+        if (!value["ScanStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SkillItem.ScanStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_scanStatus = string(value["ScanStatus"].GetString());
+        m_scanStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -243,6 +265,22 @@ void SkillItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "UpdateTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_updateTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_statusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Status";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_status.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_scanStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScanStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_scanStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -422,5 +460,37 @@ void SkillItem::SetUpdateTime(const string& _updateTime)
 bool SkillItem::UpdateTimeHasBeenSet() const
 {
     return m_updateTimeHasBeenSet;
+}
+
+string SkillItem::GetStatus() const
+{
+    return m_status;
+}
+
+void SkillItem::SetStatus(const string& _status)
+{
+    m_status = _status;
+    m_statusHasBeenSet = true;
+}
+
+bool SkillItem::StatusHasBeenSet() const
+{
+    return m_statusHasBeenSet;
+}
+
+string SkillItem::GetScanStatus() const
+{
+    return m_scanStatus;
+}
+
+void SkillItem::SetScanStatus(const string& _scanStatus)
+{
+    m_scanStatus = _scanStatus;
+    m_scanStatusHasBeenSet = true;
+}
+
+bool SkillItem::ScanStatusHasBeenSet() const
+{
+    return m_scanStatusHasBeenSet;
 }
 

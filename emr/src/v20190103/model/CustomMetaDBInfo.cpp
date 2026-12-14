@@ -28,7 +28,8 @@ CustomMetaDBInfo::CustomMetaDBInfo() :
     m_unifyMetaInstanceIdHasBeenSet(false),
     m_componentsHasBeenSet(false),
     m_defaultMetaVersionHasBeenSet(false),
-    m_linkInstanceIdHasBeenSet(false)
+    m_linkInstanceIdHasBeenSet(false),
+    m_clustertypeHasBeenSet(false)
 {
 }
 
@@ -120,6 +121,16 @@ CoreInternalOutcome CustomMetaDBInfo::Deserialize(const rapidjson::Value &value)
         m_linkInstanceIdHasBeenSet = true;
     }
 
+    if (value.HasMember("Clustertype") && !value["Clustertype"].IsNull())
+    {
+        if (!value["Clustertype"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CustomMetaDBInfo.Clustertype` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_clustertype = string(value["Clustertype"].GetString());
+        m_clustertypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -194,6 +205,14 @@ void CustomMetaDBInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "LinkInstanceId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_linkInstanceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_clustertypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Clustertype";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_clustertype.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -325,5 +344,21 @@ void CustomMetaDBInfo::SetLinkInstanceId(const string& _linkInstanceId)
 bool CustomMetaDBInfo::LinkInstanceIdHasBeenSet() const
 {
     return m_linkInstanceIdHasBeenSet;
+}
+
+string CustomMetaDBInfo::GetClustertype() const
+{
+    return m_clustertype;
+}
+
+void CustomMetaDBInfo::SetClustertype(const string& _clustertype)
+{
+    m_clustertype = _clustertype;
+    m_clustertypeHasBeenSet = true;
+}
+
+bool CustomMetaDBInfo::ClustertypeHasBeenSet() const
+{
+    return m_clustertypeHasBeenSet;
 }
 

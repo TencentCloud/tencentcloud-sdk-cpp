@@ -65,7 +65,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/CreateDlcDeliverResponse.h
   include/tencentcloud/cls/v20201016/model/CreateConsumerGroupRequest.h
   include/tencentcloud/cls/v20201016/model/ModifyResourceGraphEntityTopicsRelationResponse.h
-  include/tencentcloud/cls/v20201016/model/AgentTopicInfo.h
+  include/tencentcloud/cls/v20201016/model/DescribeLogHistogramResponse.h
   include/tencentcloud/cls/v20201016/model/Label.h
   include/tencentcloud/cls/v20201016/model/ModifyMachineGroupResponse.h
   include/tencentcloud/cls/v20201016/model/RuleInfo.h
@@ -150,6 +150,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/SearchLogInfos.h
   include/tencentcloud/cls/v20201016/model/DescribeKafkaConsumerPreviewRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeAgentApplicationsRequest.h
+  include/tencentcloud/cls/v20201016/model/CustomField.h
   include/tencentcloud/cls/v20201016/model/CreateDeliverCloudFunctionResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeDashboardsResponse.h
   include/tencentcloud/cls/v20201016/model/CompressInfo.h
@@ -187,6 +188,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DescribeClusterMetricConfigsResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeWebCallbacksRequest.h
   include/tencentcloud/cls/v20201016/model/DescribeKafkaConsumerGroupListResponse.h
+  include/tencentcloud/cls/v20201016/model/AppendFieldConfigInfo.h
   include/tencentcloud/cls/v20201016/model/ConsumerContent.h
   include/tencentcloud/cls/v20201016/model/CreateMetricSubscribeResponse.h
   include/tencentcloud/cls/v20201016/model/DescribeMachinesRequest.h
@@ -266,7 +268,7 @@ set(cls_public_header_model
   include/tencentcloud/cls/v20201016/model/DescribeMachineGroupConfigsResponse.h
   include/tencentcloud/cls/v20201016/model/CheckRechargeKafkaServerRequest.h
   include/tencentcloud/cls/v20201016/model/DeleteDashboardSubscribeResponse.h
-  include/tencentcloud/cls/v20201016/model/DescribeLogHistogramResponse.h
+  include/tencentcloud/cls/v20201016/model/AgentTopicInfo.h
   include/tencentcloud/cls/v20201016/model/DescribeConsumerGroupsRequest.h
   include/tencentcloud/cls/v20201016/model/ConsoleAccount.h
   include/tencentcloud/cls/v20201016/model/DlcTableInfo.h
@@ -752,7 +754,7 @@ set(cls_src
   src/v20201016/model/CreateDlcDeliverResponse.cpp
   src/v20201016/model/CreateConsumerGroupRequest.cpp
   src/v20201016/model/ModifyResourceGraphEntityTopicsRelationResponse.cpp
-  src/v20201016/model/AgentTopicInfo.cpp
+  src/v20201016/model/DescribeLogHistogramResponse.cpp
   src/v20201016/model/Label.cpp
   src/v20201016/model/ModifyMachineGroupResponse.cpp
   src/v20201016/model/RuleInfo.cpp
@@ -837,6 +839,7 @@ set(cls_src
   src/v20201016/model/SearchLogInfos.cpp
   src/v20201016/model/DescribeKafkaConsumerPreviewRequest.cpp
   src/v20201016/model/DescribeAgentApplicationsRequest.cpp
+  src/v20201016/model/CustomField.cpp
   src/v20201016/model/CreateDeliverCloudFunctionResponse.cpp
   src/v20201016/model/DescribeDashboardsResponse.cpp
   src/v20201016/model/CompressInfo.cpp
@@ -874,6 +877,7 @@ set(cls_src
   src/v20201016/model/DescribeClusterMetricConfigsResponse.cpp
   src/v20201016/model/DescribeWebCallbacksRequest.cpp
   src/v20201016/model/DescribeKafkaConsumerGroupListResponse.cpp
+  src/v20201016/model/AppendFieldConfigInfo.cpp
   src/v20201016/model/ConsumerContent.cpp
   src/v20201016/model/CreateMetricSubscribeResponse.cpp
   src/v20201016/model/DescribeMachinesRequest.cpp
@@ -953,7 +957,7 @@ set(cls_src
   src/v20201016/model/DescribeMachineGroupConfigsResponse.cpp
   src/v20201016/model/CheckRechargeKafkaServerRequest.cpp
   src/v20201016/model/DeleteDashboardSubscribeResponse.cpp
-  src/v20201016/model/DescribeLogHistogramResponse.cpp
+  src/v20201016/model/AgentTopicInfo.cpp
   src/v20201016/model/DescribeConsumerGroupsRequest.cpp
   src/v20201016/model/ConsoleAccount.cpp
   src/v20201016/model/DlcTableInfo.cpp

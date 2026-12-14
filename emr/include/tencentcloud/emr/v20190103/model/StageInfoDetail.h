@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取步骤
-                     * @return Stage 步骤
+                     * 获取<p>步骤</p>
+                     * @return Stage <p>步骤</p>
                      * 
                      */
                     std::string GetStage() const;
 
                     /**
-                     * 设置步骤
-                     * @param _stage 步骤
+                     * 设置<p>步骤</p>
+                     * @param _stage <p>步骤</p>
                      * 
                      */
                     void SetStage(const std::string& _stage);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool StageHasBeenSet() const;
 
                     /**
-                     * 获取步骤名
-                     * @return Name 步骤名
+                     * 获取<p>步骤名</p>
+                     * @return Name <p>步骤名</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置步骤名
-                     * @param _name 步骤名
+                     * 设置<p>步骤名</p>
+                     * @param _name <p>步骤名</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取是否展示
-                     * @return IsShow 是否展示
+                     * 获取<p>是否展示</p>
+                     * @return IsShow <p>是否展示</p>
                      * 
                      */
                     bool GetIsShow() const;
 
                     /**
-                     * 设置是否展示
-                     * @param _isShow 是否展示
+                     * 设置<p>是否展示</p>
+                     * @param _isShow <p>是否展示</p>
                      * 
                      */
                     void SetIsShow(const bool& _isShow);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IsShowHasBeenSet() const;
 
                     /**
-                     * 获取是否子流程
-                     * @return IsSubFlow 是否子流程
+                     * 获取<p>是否子流程</p>
+                     * @return IsSubFlow <p>是否子流程</p>
                      * 
                      */
                     bool GetIsSubFlow() const;
 
                     /**
-                     * 设置是否子流程
-                     * @param _isSubFlow 是否子流程
+                     * 设置<p>是否子流程</p>
+                     * @param _isSubFlow <p>是否子流程</p>
                      * 
                      */
                     void SetIsSubFlow(const bool& _isSubFlow);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool IsSubFlowHasBeenSet() const;
 
                     /**
-                     * 获取子流程标签
-                     * @return SubFlowFlag 子流程标签
+                     * 获取<p>子流程标签</p>
+                     * @return SubFlowFlag <p>子流程标签</p>
                      * 
                      */
                     std::string GetSubFlowFlag() const;
 
                     /**
-                     * 设置子流程标签
-                     * @param _subFlowFlag 子流程标签
+                     * 设置<p>子流程标签</p>
+                     * @param _subFlowFlag <p>子流程标签</p>
                      * 
                      */
                     void SetSubFlowFlag(const std::string& _subFlowFlag);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool SubFlowFlagHasBeenSet() const;
 
                     /**
-                     * 获取步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
-                     * @return Status 步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
+                     * 获取<p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
+                     * @return Status <p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
-                     * @param _status 步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
+                     * 设置<p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
+                     * @param _status <p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取步骤运行状态描述
-                     * @return Desc 步骤运行状态描述
+                     * 获取<p>步骤运行状态描述</p>
+                     * @return Desc <p>步骤运行状态描述</p>
                      * 
                      */
                     std::string GetDesc() const;
 
                     /**
-                     * 设置步骤运行状态描述
-                     * @param _desc 步骤运行状态描述
+                     * 设置<p>步骤运行状态描述</p>
+                     * @param _desc <p>步骤运行状态描述</p>
                      * 
                      */
                     void SetDesc(const std::string& _desc);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool DescHasBeenSet() const;
 
                     /**
-                     * 获取运行进度
-                     * @return Progress 运行进度
+                     * 获取<p>运行进度</p>
+                     * @return Progress <p>运行进度</p>
                      * 
                      */
                     double GetProgress() const;
 
                     /**
-                     * 设置运行进度
-                     * @param _progress 运行进度
+                     * 设置<p>运行进度</p>
+                     * @param _progress <p>运行进度</p>
                      * 
                      */
                     void SetProgress(const double& _progress);
@@ -215,18 +215,18 @@ namespace TencentCloud
                     bool ProgressHasBeenSet() const;
 
                     /**
-                     * 获取开始时间
+                     * 获取<p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Starttime 开始时间
+                     * @return Starttime <p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetStarttime() const;
 
                     /**
-                     * 设置开始时间
+                     * 设置<p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _starttime 开始时间
+                     * @param _starttime <p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -240,18 +240,18 @@ namespace TencentCloud
                     bool StarttimeHasBeenSet() const;
 
                     /**
-                     * 获取结束时间
+                     * 获取<p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Endtime 结束时间
+                     * @return Endtime <p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetEndtime() const;
 
                     /**
-                     * 设置结束时间
+                     * 设置<p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _endtime 结束时间
+                     * @param _endtime <p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -265,15 +265,15 @@ namespace TencentCloud
                     bool EndtimeHasBeenSet() const;
 
                     /**
-                     * 获取是否有详情信息
-                     * @return HadWoodDetail 是否有详情信息
+                     * 获取<p>是否有详情信息</p>
+                     * @return HadWoodDetail <p>是否有详情信息</p>
                      * 
                      */
                     bool GetHadWoodDetail() const;
 
                     /**
-                     * 设置是否有详情信息
-                     * @param _hadWoodDetail 是否有详情信息
+                     * 设置<p>是否有详情信息</p>
+                     * @param _hadWoodDetail <p>是否有详情信息</p>
                      * 
                      */
                     void SetHadWoodDetail(const bool& _hadWoodDetail);
@@ -286,15 +286,15 @@ namespace TencentCloud
                     bool HadWoodDetailHasBeenSet() const;
 
                     /**
-                     * 获取Wood子流程Id
-                     * @return WoodJobId Wood子流程Id
+                     * 获取<p>Wood子流程Id</p>
+                     * @return WoodJobId <p>Wood子流程Id</p>
                      * 
                      */
                     uint64_t GetWoodJobId() const;
 
                     /**
-                     * 设置Wood子流程Id
-                     * @param _woodJobId Wood子流程Id
+                     * 设置<p>Wood子流程Id</p>
+                     * @param _woodJobId <p>Wood子流程Id</p>
                      * 
                      */
                     void SetWoodJobId(const uint64_t& _woodJobId);
@@ -307,15 +307,15 @@ namespace TencentCloud
                     bool WoodJobIdHasBeenSet() const;
 
                     /**
-                     * 获取多语言版本Key
-                     * @return LanguageKey 多语言版本Key
+                     * 获取<p>多语言版本Key</p>
+                     * @return LanguageKey <p>多语言版本Key</p>
                      * 
                      */
                     std::string GetLanguageKey() const;
 
                     /**
-                     * 设置多语言版本Key
-                     * @param _languageKey 多语言版本Key
+                     * 设置<p>多语言版本Key</p>
+                     * @param _languageKey <p>多语言版本Key</p>
                      * 
                      */
                     void SetLanguageKey(const std::string& _languageKey);
@@ -328,15 +328,15 @@ namespace TencentCloud
                     bool LanguageKeyHasBeenSet() const;
 
                     /**
-                     * 获取如果stage失败，失败原因
-                     * @return FailedReason 如果stage失败，失败原因
+                     * 获取<p>如果stage失败，失败原因</p>
+                     * @return FailedReason <p>如果stage失败，失败原因</p>
                      * 
                      */
                     std::string GetFailedReason() const;
 
                     /**
-                     * 设置如果stage失败，失败原因
-                     * @param _failedReason 如果stage失败，失败原因
+                     * 设置<p>如果stage失败，失败原因</p>
+                     * @param _failedReason <p>如果stage失败，失败原因</p>
                      * 
                      */
                     void SetFailedReason(const std::string& _failedReason);
@@ -349,15 +349,15 @@ namespace TencentCloud
                     bool FailedReasonHasBeenSet() const;
 
                     /**
-                     * 获取步骤耗时
-                     * @return TimeConsuming 步骤耗时
+                     * 获取<p>步骤耗时</p>
+                     * @return TimeConsuming <p>步骤耗时</p>
                      * 
                      */
                     std::string GetTimeConsuming() const;
 
                     /**
-                     * 设置步骤耗时
-                     * @param _timeConsuming 步骤耗时
+                     * 设置<p>步骤耗时</p>
+                     * @param _timeConsuming <p>步骤耗时</p>
                      * 
                      */
                     void SetTimeConsuming(const std::string& _timeConsuming);
@@ -370,15 +370,15 @@ namespace TencentCloud
                     bool TimeConsumingHasBeenSet() const;
 
                     /**
-                     * 获取id，前端用
-                     * @return Id id，前端用
+                     * 获取<p>id，前端用</p>
+                     * @return Id <p>id，前端用</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置id，前端用
-                     * @param _id id，前端用
+                     * 设置<p>id，前端用</p>
+                     * @param _id <p>id，前端用</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -390,105 +390,159 @@ namespace TencentCloud
                      */
                     bool IdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>开始时间</p>
+                     * @return EndTime <p>开始时间</p>
+                     * 
+                     */
+                    std::string GetEndTime() const;
+
+                    /**
+                     * 设置<p>开始时间</p>
+                     * @param _endTime <p>开始时间</p>
+                     * 
+                     */
+                    void SetEndTime(const std::string& _endTime);
+
+                    /**
+                     * 判断参数 EndTime 是否已赋值
+                     * @return EndTime 是否已赋值
+                     * 
+                     */
+                    bool EndTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>结束时间</p>
+                     * @return StartTime <p>结束时间</p>
+                     * 
+                     */
+                    std::string GetStartTime() const;
+
+                    /**
+                     * 设置<p>结束时间</p>
+                     * @param _startTime <p>结束时间</p>
+                     * 
+                     */
+                    void SetStartTime(const std::string& _startTime);
+
+                    /**
+                     * 判断参数 StartTime 是否已赋值
+                     * @return StartTime 是否已赋值
+                     * 
+                     */
+                    bool StartTimeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 步骤
+                     * <p>步骤</p>
                      */
                     std::string m_stage;
                     bool m_stageHasBeenSet;
 
                     /**
-                     * 步骤名
+                     * <p>步骤名</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 是否展示
+                     * <p>是否展示</p>
                      */
                     bool m_isShow;
                     bool m_isShowHasBeenSet;
 
                     /**
-                     * 是否子流程
+                     * <p>是否子流程</p>
                      */
                     bool m_isSubFlow;
                     bool m_isSubFlowHasBeenSet;
 
                     /**
-                     * 子流程标签
+                     * <p>子流程标签</p>
                      */
                     std::string m_subFlowFlag;
                     bool m_subFlowFlagHasBeenSet;
 
                     /**
-                     * 步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
+                     * <p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 步骤运行状态描述
+                     * <p>步骤运行状态描述</p>
                      */
                     std::string m_desc;
                     bool m_descHasBeenSet;
 
                     /**
-                     * 运行进度
+                     * <p>运行进度</p>
                      */
                     double m_progress;
                     bool m_progressHasBeenSet;
 
                     /**
-                     * 开始时间
+                     * <p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_starttime;
                     bool m_starttimeHasBeenSet;
 
                     /**
-                     * 结束时间
+                     * <p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_endtime;
                     bool m_endtimeHasBeenSet;
 
                     /**
-                     * 是否有详情信息
+                     * <p>是否有详情信息</p>
                      */
                     bool m_hadWoodDetail;
                     bool m_hadWoodDetailHasBeenSet;
 
                     /**
-                     * Wood子流程Id
+                     * <p>Wood子流程Id</p>
                      */
                     uint64_t m_woodJobId;
                     bool m_woodJobIdHasBeenSet;
 
                     /**
-                     * 多语言版本Key
+                     * <p>多语言版本Key</p>
                      */
                     std::string m_languageKey;
                     bool m_languageKeyHasBeenSet;
 
                     /**
-                     * 如果stage失败，失败原因
+                     * <p>如果stage失败，失败原因</p>
                      */
                     std::string m_failedReason;
                     bool m_failedReasonHasBeenSet;
 
                     /**
-                     * 步骤耗时
+                     * <p>步骤耗时</p>
                      */
                     std::string m_timeConsuming;
                     bool m_timeConsumingHasBeenSet;
 
                     /**
-                     * id，前端用
+                     * <p>id，前端用</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
+
+                    /**
+                     * <p>开始时间</p>
+                     */
+                    std::string m_endTime;
+                    bool m_endTimeHasBeenSet;
+
+                    /**
+                     * <p>结束时间</p>
+                     */
+                    std::string m_startTime;
+                    bool m_startTimeHasBeenSet;
 
                 };
             }

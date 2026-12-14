@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool SubnetIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>资源类型。取值:standard/pro</p>
-                     * @return ResourceEdition <p>资源类型。取值:standard/pro</p>
+                     * 获取<p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
+                     * @return ResourceEdition <p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
                      * 
                      */
                     std::string GetResourceEdition() const;
 
                     /**
-                     * 设置<p>资源类型。取值:standard/pro</p>
-                     * @param _resourceEdition <p>资源类型。取值:standard/pro</p>
+                     * 设置<p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
+                     * @param _resourceEdition <p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
                      * 
                      */
                     void SetResourceEdition(const std::string& _resourceEdition);
@@ -378,7 +378,7 @@ namespace TencentCloud
                     bool m_subnetIdHasBeenSet;
 
                     /**
-                     * <p>资源类型。取值:standard/pro</p>
+                     * <p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
                      */
                     std::string m_resourceEdition;
                     bool m_resourceEditionHasBeenSet;

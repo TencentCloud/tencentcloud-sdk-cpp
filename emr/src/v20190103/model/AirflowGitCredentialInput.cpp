@@ -22,7 +22,8 @@ using namespace std;
 
 AirflowGitCredentialInput::AirflowGitCredentialInput() :
     m_usernameHasBeenSet(false),
-    m_tokenHasBeenSet(false)
+    m_tokenHasBeenSet(false),
+    m_userNameHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,16 @@ CoreInternalOutcome AirflowGitCredentialInput::Deserialize(const rapidjson::Valu
         m_tokenHasBeenSet = true;
     }
 
+    if (value.HasMember("UserName") && !value["UserName"].IsNull())
+    {
+        if (!value["UserName"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AirflowGitCredentialInput.UserName` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_userName = string(value["UserName"].GetString());
+        m_userNameHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -72,6 +83,14 @@ void AirflowGitCredentialInput::ToJsonObject(rapidjson::Value &value, rapidjson:
         string key = "Token";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_token.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_userNameHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "UserName";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_userName.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -107,5 +126,21 @@ void AirflowGitCredentialInput::SetToken(const string& _token)
 bool AirflowGitCredentialInput::TokenHasBeenSet() const
 {
     return m_tokenHasBeenSet;
+}
+
+string AirflowGitCredentialInput::GetUserName() const
+{
+    return m_userName;
+}
+
+void AirflowGitCredentialInput::SetUserName(const string& _userName)
+{
+    m_userName = _userName;
+    m_userNameHasBeenSet = true;
+}
+
+bool AirflowGitCredentialInput::UserNameHasBeenSet() const
+{
+    return m_userNameHasBeenSet;
 }
 

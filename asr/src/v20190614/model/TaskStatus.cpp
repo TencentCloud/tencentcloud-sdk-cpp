@@ -29,7 +29,9 @@ TaskStatus::TaskStatus() :
     m_resultDetailHasBeenSet(false),
     m_audioDurationHasBeenSet(false),
     m_llmResultsHasBeenSet(false),
-    m_speakerContextIdHasBeenSet(false)
+    m_speakerContextIdHasBeenSet(false),
+    m_langTypeHasBeenSet(false),
+    m_engineModelTypeHasBeenSet(false)
 {
 }
 
@@ -148,6 +150,26 @@ CoreInternalOutcome TaskStatus::Deserialize(const rapidjson::Value &value)
         m_speakerContextIdHasBeenSet = true;
     }
 
+    if (value.HasMember("LangType") && !value["LangType"].IsNull())
+    {
+        if (!value["LangType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TaskStatus.LangType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_langType = string(value["LangType"].GetString());
+        m_langTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("EngineModelType") && !value["EngineModelType"].IsNull())
+    {
+        if (!value["EngineModelType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TaskStatus.EngineModelType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_engineModelType = string(value["EngineModelType"].GetString());
+        m_engineModelTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -239,6 +261,22 @@ void TaskStatus::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "SpeakerContextId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_speakerContextId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_langTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LangType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_langType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_engineModelTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EngineModelType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_engineModelType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -386,5 +424,37 @@ void TaskStatus::SetSpeakerContextId(const string& _speakerContextId)
 bool TaskStatus::SpeakerContextIdHasBeenSet() const
 {
     return m_speakerContextIdHasBeenSet;
+}
+
+string TaskStatus::GetLangType() const
+{
+    return m_langType;
+}
+
+void TaskStatus::SetLangType(const string& _langType)
+{
+    m_langType = _langType;
+    m_langTypeHasBeenSet = true;
+}
+
+bool TaskStatus::LangTypeHasBeenSet() const
+{
+    return m_langTypeHasBeenSet;
+}
+
+string TaskStatus::GetEngineModelType() const
+{
+    return m_engineModelType;
+}
+
+void TaskStatus::SetEngineModelType(const string& _engineModelType)
+{
+    m_engineModelType = _engineModelType;
+    m_engineModelTypeHasBeenSet = true;
+}
+
+bool TaskStatus::EngineModelTypeHasBeenSet() const
+{
+    return m_engineModelTypeHasBeenSet;
 }
 

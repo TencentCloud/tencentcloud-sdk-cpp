@@ -33,7 +33,9 @@ PreExecuteFileSetting::PreExecuteFileSetting() :
     m_cosSecretIdHasBeenSet(false),
     m_cosSecretKeyHasBeenSet(false),
     m_appIdHasBeenSet(false),
-    m_remarkHasBeenSet(false)
+    m_remarkHasBeenSet(false),
+    m_nodeTypesHasBeenSet(false),
+    m_failurePolicyHasBeenSet(false)
 {
 }
 
@@ -172,6 +174,29 @@ CoreInternalOutcome PreExecuteFileSetting::Deserialize(const rapidjson::Value &v
         m_remarkHasBeenSet = true;
     }
 
+    if (value.HasMember("NodeTypes") && !value["NodeTypes"].IsNull())
+    {
+        if (!value["NodeTypes"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `PreExecuteFileSetting.NodeTypes` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["NodeTypes"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_nodeTypes.push_back((*itr).GetString());
+        }
+        m_nodeTypesHasBeenSet = true;
+    }
+
+    if (value.HasMember("FailurePolicy") && !value["FailurePolicy"].IsNull())
+    {
+        if (!value["FailurePolicy"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PreExecuteFileSetting.FailurePolicy` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_failurePolicy = string(value["FailurePolicy"].GetString());
+        m_failurePolicyHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -281,6 +306,27 @@ void PreExecuteFileSetting::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "Remark";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_remark.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_nodeTypesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "NodeTypes";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_nodeTypes.begin(); itr != m_nodeTypes.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_failurePolicyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FailurePolicy";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_failurePolicy.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -492,5 +538,37 @@ void PreExecuteFileSetting::SetRemark(const string& _remark)
 bool PreExecuteFileSetting::RemarkHasBeenSet() const
 {
     return m_remarkHasBeenSet;
+}
+
+vector<string> PreExecuteFileSetting::GetNodeTypes() const
+{
+    return m_nodeTypes;
+}
+
+void PreExecuteFileSetting::SetNodeTypes(const vector<string>& _nodeTypes)
+{
+    m_nodeTypes = _nodeTypes;
+    m_nodeTypesHasBeenSet = true;
+}
+
+bool PreExecuteFileSetting::NodeTypesHasBeenSet() const
+{
+    return m_nodeTypesHasBeenSet;
+}
+
+string PreExecuteFileSetting::GetFailurePolicy() const
+{
+    return m_failurePolicy;
+}
+
+void PreExecuteFileSetting::SetFailurePolicy(const string& _failurePolicy)
+{
+    m_failurePolicy = _failurePolicy;
+    m_failurePolicyHasBeenSet = true;
+}
+
+bool PreExecuteFileSetting::FailurePolicyHasBeenSet() const
+{
+    return m_failurePolicyHasBeenSet;
 }
 

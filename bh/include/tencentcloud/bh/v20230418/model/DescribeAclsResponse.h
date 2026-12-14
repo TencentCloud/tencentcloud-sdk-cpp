@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取访问权限总数
-                     * @return TotalCount 访问权限总数
+                     * 获取<p>访问权限总数</p>
+                     * @return TotalCount <p>访问权限总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取访问权限列表
-                     * @return AclSet 访问权限列表
+                     * 获取<p>访问权限列表</p>
+                     * @return AclSet <p>访问权限列表</p>
                      * 
                      */
                     std::vector<Acl> GetAclSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 访问权限总数
+                     * <p>访问权限总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 访问权限列表
+                     * <p>访问权限列表</p>
                      */
                     std::vector<Acl> m_aclSet;
                     bool m_aclSetHasBeenSet;

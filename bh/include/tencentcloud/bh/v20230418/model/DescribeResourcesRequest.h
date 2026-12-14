@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ApCodeHasBeenSet() const;
 
                     /**
-                     * 获取<p>按照堡垒机开通的 VPC 实例ID查询</p>
-                     * @return VpcId <p>按照堡垒机开通的 VPC 实例ID查询</p>
+                     * 获取<p>堡垒机开通时指定的VPC ID</p>
+                     * @return VpcId <p>堡垒机开通时指定的VPC ID</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置<p>按照堡垒机开通的 VPC 实例ID查询</p>
-                     * @param _vpcId <p>按照堡垒机开通的 VPC 实例ID查询</p>
+                     * 设置<p>堡垒机开通时指定的VPC ID</p>
+                     * @param _vpcId <p>堡垒机开通时指定的VPC ID</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -156,7 +156,7 @@ namespace TencentCloud
                     bool m_apCodeHasBeenSet;
 
                     /**
-                     * <p>按照堡垒机开通的 VPC 实例ID查询</p>
+                     * <p>堡垒机开通时指定的VPC ID</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;

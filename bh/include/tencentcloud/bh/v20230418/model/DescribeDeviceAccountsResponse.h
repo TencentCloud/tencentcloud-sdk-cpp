@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取记录总数
-                     * @return TotalCount 记录总数
+                     * 获取<p>记录总数</p>
+                     * @return TotalCount <p>记录总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取账号信息列表
-                     * @return DeviceAccountSet 账号信息列表
+                     * 获取<p>账号信息列表</p>
+                     * @return DeviceAccountSet <p>账号信息列表</p>
                      * 
                      */
                     std::vector<DeviceAccount> GetDeviceAccountSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 记录总数
+                     * <p>记录总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 账号信息列表
+                     * <p>账号信息列表</p>
                      */
                     std::vector<DeviceAccount> m_deviceAccountSet;
                     bool m_deviceAccountSetHasBeenSet;

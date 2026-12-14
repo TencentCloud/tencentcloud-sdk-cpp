@@ -22,6 +22,7 @@
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/emr/v20190103/model/CustomMetaDBInfo.h>
+#include <tencentcloud/emr/v20190103/model/TCQASoftware.h>
 
 
 namespace TencentCloud
@@ -58,6 +59,20 @@ namespace TencentCloud
                      */
                     bool MetaDBGroupInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>TCQA元数据信息</p>
+                     * @return TCQASoftwareList <p>TCQA元数据信息</p>
+                     * 
+                     */
+                    std::vector<TCQASoftware> GetTCQASoftwareList() const;
+
+                    /**
+                     * 判断参数 TCQASoftwareList 是否已赋值
+                     * @return TCQASoftwareList 是否已赋值
+                     * 
+                     */
+                    bool TCQASoftwareListHasBeenSet() const;
+
                 private:
 
                     /**
@@ -65,6 +80,12 @@ namespace TencentCloud
                      */
                     std::vector<CustomMetaDBInfo> m_metaDBGroupInfo;
                     bool m_metaDBGroupInfoHasBeenSet;
+
+                    /**
+                     * <p>TCQA元数据信息</p>
+                     */
+                    std::vector<TCQASoftware> m_tCQASoftwareList;
+                    bool m_tCQASoftwareListHasBeenSet;
 
                 };
             }

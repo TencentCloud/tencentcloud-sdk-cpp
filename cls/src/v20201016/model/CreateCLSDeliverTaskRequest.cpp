@@ -28,7 +28,8 @@ CreateCLSDeliverTaskRequest::CreateCLSDeliverTaskRequest() :
     m_targetTopicConfigHasBeenSet(false),
     m_deliverRuleHasBeenSet(false),
     m_complianceHasBeenSet(false),
-    m_hasServicesLogHasBeenSet(false)
+    m_hasServicesLogHasBeenSet(false),
+    m_appendFieldConfigHasBeenSet(false)
 {
 }
 
@@ -88,6 +89,15 @@ string CreateCLSDeliverTaskRequest::ToJsonString() const
         string key = "HasServicesLog";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_hasServicesLog, allocator);
+    }
+
+    if (m_appendFieldConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AppendFieldConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_appendFieldConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -192,6 +202,22 @@ void CreateCLSDeliverTaskRequest::SetHasServicesLog(const uint64_t& _hasServices
 bool CreateCLSDeliverTaskRequest::HasServicesLogHasBeenSet() const
 {
     return m_hasServicesLogHasBeenSet;
+}
+
+AppendFieldConfigInfo CreateCLSDeliverTaskRequest::GetAppendFieldConfig() const
+{
+    return m_appendFieldConfig;
+}
+
+void CreateCLSDeliverTaskRequest::SetAppendFieldConfig(const AppendFieldConfigInfo& _appendFieldConfig)
+{
+    m_appendFieldConfig = _appendFieldConfig;
+    m_appendFieldConfigHasBeenSet = true;
+}
+
+bool CreateCLSDeliverTaskRequest::AppendFieldConfigHasBeenSet() const
+{
+    return m_appendFieldConfigHasBeenSet;
 }
 
 

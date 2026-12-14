@@ -1110,7 +1110,7 @@ namespace TencentCloud
                 DescribeSparkApplicationsOutcomeCallable DescribeSparkApplicationsCallable(const Model::DescribeSparkApplicationsRequest& request);
 
                 /**
-                 *查询Spark查询信息列表
+                 *查询Spark查询信息列表。本接口仅支持查询 EMR on CVM 集群的 Spark 查询数据；查询 EMR on TKE 集群（容器集群）的 Spark 应用列表请使用 DescribeSparkApplications 接口。
                  * @param req DescribeSparkQueriesRequest
                  * @return DescribeSparkQueriesOutcome
                  */

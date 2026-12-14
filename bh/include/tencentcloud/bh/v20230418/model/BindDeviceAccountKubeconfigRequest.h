@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取容器账号Id
-                     * @return Id 容器账号Id
+                     * 获取<p>容器账号Id</p>
+                     * @return Id <p>容器账号Id</p>
                      * 
                      */
                     uint64_t GetId() const;
 
                     /**
-                     * 设置容器账号Id
-                     * @param _id 容器账号Id
+                     * 设置<p>容器账号Id</p>
+                     * @param _id <p>容器账号Id</p>
                      * 
                      */
                     void SetId(const uint64_t& _id);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取容器账号凭据
-                     * @return Kubeconfig 容器账号凭据
+                     * 获取<p>容器账号凭据</p>
+                     * @return Kubeconfig <p>容器账号凭据</p>
                      * 
                      */
                     std::string GetKubeconfig() const;
 
                     /**
-                     * 设置容器账号凭据
-                     * @param _kubeconfig 容器账号凭据
+                     * 设置<p>容器账号凭据</p>
+                     * @param _kubeconfig <p>容器账号凭据</p>
                      * 
                      */
                     void SetKubeconfig(const std::string& _kubeconfig);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool KubeconfigHasBeenSet() const;
 
                     /**
-                     * 获取托管维度。1-集群
-                     * @return ManageDimension 托管维度。1-集群
+                     * 获取<p>托管维度（未使用）</p>
+                     * @return ManageDimension <p>托管维度（未使用）</p>
                      * 
                      */
                     uint64_t GetManageDimension() const;
 
                     /**
-                     * 设置托管维度。1-集群
-                     * @param _manageDimension 托管维度。1-集群
+                     * 设置<p>托管维度（未使用）</p>
+                     * @param _manageDimension <p>托管维度（未使用）</p>
                      * 
                      */
                     void SetManageDimension(const uint64_t& _manageDimension);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 容器账号Id
+                     * <p>容器账号Id</p>
                      */
                     uint64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * 容器账号凭据
+                     * <p>容器账号凭据</p>
                      */
                     std::string m_kubeconfig;
                     bool m_kubeconfigHasBeenSet;
 
                     /**
-                     * 托管维度。1-集群
+                     * <p>托管维度（未使用）</p>
                      */
                     uint64_t m_manageDimension;
                     bool m_manageDimensionHasBeenSet;
