@@ -24,7 +24,8 @@ using namespace TencentCloud::Emr::V20190103::Model;
 using namespace std;
 
 AddShellScriptTaskResponse::AddShellScriptTaskResponse() :
-    m_flowIdHasBeenSet(false)
+    m_flowIdHasBeenSet(false),
+    m_scheduleIdHasBeenSet(false)
 {
 }
 
@@ -72,6 +73,16 @@ CoreInternalOutcome AddShellScriptTaskResponse::Deserialize(const string &payloa
         m_flowIdHasBeenSet = true;
     }
 
+    if (rsp.HasMember("ScheduleId") && !rsp["ScheduleId"].IsNull())
+    {
+        if (!rsp["ScheduleId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ScheduleId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_scheduleId = string(rsp["ScheduleId"].GetString());
+        m_scheduleIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -88,6 +99,14 @@ string AddShellScriptTaskResponse::ToJsonString() const
         string key = "FlowId";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_flowId, allocator);
+    }
+
+    if (m_scheduleIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_scheduleId.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -110,6 +129,16 @@ int64_t AddShellScriptTaskResponse::GetFlowId() const
 bool AddShellScriptTaskResponse::FlowIdHasBeenSet() const
 {
     return m_flowIdHasBeenSet;
+}
+
+string AddShellScriptTaskResponse::GetScheduleId() const
+{
+    return m_scheduleId;
+}
+
+bool AddShellScriptTaskResponse::ScheduleIdHasBeenSet() const
+{
+    return m_scheduleIdHasBeenSet;
 }
 
 

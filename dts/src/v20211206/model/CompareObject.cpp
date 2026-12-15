@@ -23,7 +23,8 @@ using namespace std;
 CompareObject::CompareObject() :
     m_objectModeHasBeenSet(false),
     m_objectItemsHasBeenSet(false),
-    m_advancedObjectsHasBeenSet(false)
+    m_advancedObjectsHasBeenSet(false),
+    m_extraAttrHasBeenSet(false)
 {
 }
 
@@ -75,6 +76,26 @@ CoreInternalOutcome CompareObject::Deserialize(const rapidjson::Value &value)
         m_advancedObjectsHasBeenSet = true;
     }
 
+    if (value.HasMember("ExtraAttr") && !value["ExtraAttr"].IsNull())
+    {
+        if (!value["ExtraAttr"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `CompareObject.ExtraAttr` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ExtraAttr"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            CompareKeyValuePairOpt item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_extraAttr.push_back(item);
+        }
+        m_extraAttrHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -115,6 +136,21 @@ void CompareObject::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         for (auto itr = m_advancedObjects.begin(); itr != m_advancedObjects.end(); ++itr)
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_extraAttrHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExtraAttr";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_extraAttr.begin(); itr != m_extraAttr.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
     }
 
@@ -167,5 +203,21 @@ void CompareObject::SetAdvancedObjects(const vector<string>& _advancedObjects)
 bool CompareObject::AdvancedObjectsHasBeenSet() const
 {
     return m_advancedObjectsHasBeenSet;
+}
+
+vector<CompareKeyValuePairOpt> CompareObject::GetExtraAttr() const
+{
+    return m_extraAttr;
+}
+
+void CompareObject::SetExtraAttr(const vector<CompareKeyValuePairOpt>& _extraAttr)
+{
+    m_extraAttr = _extraAttr;
+    m_extraAttrHasBeenSet = true;
+}
+
+bool CompareObject::ExtraAttrHasBeenSet() const
+{
+    return m_extraAttrHasBeenSet;
 }
 

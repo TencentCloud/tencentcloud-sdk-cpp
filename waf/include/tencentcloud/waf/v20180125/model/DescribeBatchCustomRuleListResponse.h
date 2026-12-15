@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取操作成功
-                     * @return Data 操作成功
+                     * 获取批量自定义规则列表数据
+                     * @return Data 批量自定义规则列表数据
                      * 
                      */
                     BatchCustomRuleListData GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 操作成功
+                     * 批量自定义规则列表数据
                      */
                     BatchCustomRuleListData m_data;
                     bool m_dataHasBeenSet;

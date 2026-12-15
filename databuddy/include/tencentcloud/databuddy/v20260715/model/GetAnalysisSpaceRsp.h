@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/databuddy/v20260715/model/AnalysisSpacePermissionInfo.h>
+#include <tencentcloud/databuddy/v20260715/model/AnalysisAgentHealth.h>
 
 
 namespace TencentCloud
@@ -445,6 +446,90 @@ namespace TencentCloud
                      */
                     bool AvatarHasBeenSet() const;
 
+                    /**
+                     * 获取健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+                     * @return Health 健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+                     * 
+                     */
+                    AnalysisAgentHealth GetHealth() const;
+
+                    /**
+                     * 设置健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+                     * @param _health 健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+                     * 
+                     */
+                    void SetHealth(const AnalysisAgentHealth& _health);
+
+                    /**
+                     * 判断参数 Health 是否已赋值
+                     * @return Health 是否已赋值
+                     * 
+                     */
+                    bool HealthHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+                     * @return PrepareStatus <p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+                     * 
+                     */
+                    std::string GetPrepareStatus() const;
+
+                    /**
+                     * 设置<p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+                     * @param _prepareStatus <p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+                     * 
+                     */
+                    void SetPrepareStatus(const std::string& _prepareStatus);
+
+                    /**
+                     * 判断参数 PrepareStatus 是否已赋值
+                     * @return PrepareStatus 是否已赋值
+                     * 
+                     */
+                    bool PrepareStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * @return PrepareError <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * 
+                     */
+                    std::string GetPrepareError() const;
+
+                    /**
+                     * 设置<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * @param _prepareError <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     * 
+                     */
+                    void SetPrepareError(const std::string& _prepareError);
+
+                    /**
+                     * 判断参数 PrepareError 是否已赋值
+                     * @return PrepareError 是否已赋值
+                     * 
+                     */
+                    bool PrepareErrorHasBeenSet() const;
+
+                    /**
+                     * 获取<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+                     * @return ReportStyle <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+                     * 
+                     */
+                    std::string GetReportStyle() const;
+
+                    /**
+                     * 设置<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+                     * @param _reportStyle <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+                     * 
+                     */
+                    void SetReportStyle(const std::string& _reportStyle);
+
+                    /**
+                     * 判断参数 ReportStyle 是否已赋值
+                     * @return ReportStyle 是否已赋值
+                     * 
+                     */
+                    bool ReportStyleHasBeenSet() const;
+
                 private:
 
                     /**
@@ -559,6 +644,30 @@ namespace TencentCloud
                      */
                     std::string m_avatar;
                     bool m_avatarHasBeenSet;
+
+                    /**
+                     * 健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+                     */
+                    AnalysisAgentHealth m_health;
+                    bool m_healthHasBeenSet;
+
+                    /**
+                     * <p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+                     */
+                    std::string m_prepareStatus;
+                    bool m_prepareStatusHasBeenSet;
+
+                    /**
+                     * <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+                     */
+                    std::string m_prepareError;
+                    bool m_prepareErrorHasBeenSet;
+
+                    /**
+                     * <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+                     */
+                    std::string m_reportStyle;
+                    bool m_reportStyleHasBeenSet;
 
                 };
             }

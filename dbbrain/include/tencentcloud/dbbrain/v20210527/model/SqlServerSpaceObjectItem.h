@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * SQL Server 产品空间对象项（单表明细）。字段命名与 MySQL 同构（TableSchema/TableName/Engine/TableRows/TotalLength/DataLength/IndexLength/DataFree，单位 MB），无 FragRatio / PhysicalFileSize。
+                * SQL Server 产品空间对象项。字段结构与 MysqlSpaceObjectItem 同构，无 FragRatio / PhysicalFileSize。库级查询额外返回 LogLength（日志空间，MB），恒等式：DataLength + LogLength = TotalLength。
                 */
                 class SqlServerSpaceObjectItem : public AbstractModel
                 {
@@ -47,18 +47,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>数据库名。</p>
+                     * 获取数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TableSchema <p>数据库名。</p>
+                     * @return TableSchema 数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetTableSchema() const;
 
                     /**
-                     * 设置<p>数据库名。</p>
+                     * 设置数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tableSchema <p>数据库名。</p>
+                     * @param _tableSchema 数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -72,18 +72,18 @@ namespace TencentCloud
                     bool TableSchemaHasBeenSet() const;
 
                     /**
-                     * 获取<p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+                     * 获取表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TableName <p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+                     * @return TableName 表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetTableName() const;
 
                     /**
-                     * 设置<p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+                     * 设置表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tableName <p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+                     * @param _tableName 表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -97,18 +97,18 @@ namespace TencentCloud
                     bool TableNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>存储引擎标识，固定为 SqlServer。</p>
+                     * 获取存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Engine <p>存储引擎标识，固定为 SqlServer。</p>
+                     * @return Engine 存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetEngine() const;
 
                     /**
-                     * 设置<p>存储引擎标识，固定为 SqlServer。</p>
+                     * 设置存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _engine <p>存储引擎标识，固定为 SqlServer。</p>
+                     * @param _engine 存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -122,18 +122,18 @@ namespace TencentCloud
                     bool EngineHasBeenSet() const;
 
                     /**
-                     * 获取<p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+                     * 获取表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TableStatus <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+                     * @return TableStatus 表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetTableStatus() const;
 
                     /**
-                     * 设置<p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+                     * 设置表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tableStatus <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+                     * @param _tableStatus 表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -147,18 +147,18 @@ namespace TencentCloud
                     bool TableStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>行数。</p>
+                     * 获取行数。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TableRows <p>行数。</p>
+                     * @return TableRows 行数。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     int64_t GetTableRows() const;
 
                     /**
-                     * 设置<p>行数。</p>
+                     * 设置行数。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _tableRows <p>行数。</p>
+                     * @param _tableRows 行数。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -172,18 +172,18 @@ namespace TencentCloud
                     bool TableRowsHasBeenSet() const;
 
                     /**
-                     * 获取<p>总使用空间（MB）。</p>
+                     * 获取总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return TotalLength <p>总使用空间（MB）。</p>
+                     * @return TotalLength 总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetTotalLength() const;
 
                     /**
-                     * 设置<p>总使用空间（MB）。</p>
+                     * 设置总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _totalLength <p>总使用空间（MB）。</p>
+                     * @param _totalLength 总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -197,18 +197,18 @@ namespace TencentCloud
                     bool TotalLengthHasBeenSet() const;
 
                     /**
-                     * 获取<p>数据空间（MB）。</p>
+                     * 获取数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DataLength <p>数据空间（MB）。</p>
+                     * @return DataLength 数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetDataLength() const;
 
                     /**
-                     * 设置<p>数据空间（MB）。</p>
+                     * 设置数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _dataLength <p>数据空间（MB）。</p>
+                     * @param _dataLength 数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -222,18 +222,18 @@ namespace TencentCloud
                     bool DataLengthHasBeenSet() const;
 
                     /**
-                     * 获取<p>索引空间（MB）。</p>
+                     * 获取索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return IndexLength <p>索引空间（MB）。</p>
+                     * @return IndexLength 索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetIndexLength() const;
 
                     /**
-                     * 设置<p>索引空间（MB）。</p>
+                     * 设置索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _indexLength <p>索引空间（MB）。</p>
+                     * @param _indexLength 索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -247,18 +247,43 @@ namespace TencentCloud
                     bool IndexLengthHasBeenSet() const;
 
                     /**
-                     * 获取<p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+                     * 获取日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return DataFree <p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+                     * @return LogLength 日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    double GetLogLength() const;
+
+                    /**
+                     * 设置日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @param _logLength 日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    void SetLogLength(const double& _logLength);
+
+                    /**
+                     * 判断参数 LogLength 是否已赋值
+                     * @return LogLength 是否已赋值
+                     * 
+                     */
+                    bool LogLengthHasBeenSet() const;
+
+                    /**
+                     * 获取碎片空间（MB），对应保留空洞 reserved-used。
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return DataFree 碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     double GetDataFree() const;
 
                     /**
-                     * 设置<p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+                     * 设置碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _dataFree <p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+                     * @param _dataFree 碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -274,63 +299,70 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>数据库名。</p>
+                     * 数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_tableSchema;
                     bool m_tableSchemaHasBeenSet;
 
                     /**
-                     * <p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+                     * 表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_tableName;
                     bool m_tableNameHasBeenSet;
 
                     /**
-                     * <p>存储引擎标识，固定为 SqlServer。</p>
+                     * 存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_engine;
                     bool m_engineHasBeenSet;
 
                     /**
-                     * <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+                     * 表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_tableStatus;
                     bool m_tableStatusHasBeenSet;
 
                     /**
-                     * <p>行数。</p>
+                     * 行数。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     int64_t m_tableRows;
                     bool m_tableRowsHasBeenSet;
 
                     /**
-                     * <p>总使用空间（MB）。</p>
+                     * 总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_totalLength;
                     bool m_totalLengthHasBeenSet;
 
                     /**
-                     * <p>数据空间（MB）。</p>
+                     * 数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_dataLength;
                     bool m_dataLengthHasBeenSet;
 
                     /**
-                     * <p>索引空间（MB）。</p>
+                     * 索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_indexLength;
                     bool m_indexLengthHasBeenSet;
 
                     /**
-                     * <p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+                     * 日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    double m_logLength;
+                    bool m_logLengthHasBeenSet;
+
+                    /**
+                     * 碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     double m_dataFree;

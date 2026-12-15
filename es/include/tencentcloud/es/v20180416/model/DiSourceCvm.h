@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据源所属vpc id，创建后不允许修改
-                     * @return VpcId 数据源所属vpc id，创建后不允许修改
+                     * 获取<p>数据源所属vpc id，创建后不允许修改</p>
+                     * @return VpcId <p>数据源所属vpc id，创建后不允许修改</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置数据源所属vpc id，创建后不允许修改
-                     * @param _vpcId 数据源所属vpc id，创建后不允许修改
+                     * 设置<p>数据源所属vpc id，创建后不允许修改</p>
+                     * @param _vpcId <p>数据源所属vpc id，创建后不允许修改</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取cvm列表
-                     * @return CvmIds cvm列表
+                     * 获取<p>cvm列表</p>
+                     * @return CvmIds <p>cvm列表</p>
                      * 
                      */
                     std::vector<std::string> GetCvmIds() const;
 
                     /**
-                     * 设置cvm列表
-                     * @param _cvmIds cvm列表
+                     * 设置<p>cvm列表</p>
+                     * @param _cvmIds <p>cvm列表</p>
                      * 
                      */
                     void SetCvmIds(const std::vector<std::string>& _cvmIds);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CvmIdsHasBeenSet() const;
 
                     /**
-                     * 获取采集路径列表，支持通配符
-                     * @return LogPaths 采集路径列表，支持通配符
+                     * 获取<p>采集路径列表，支持通配符</p>
+                     * @return LogPaths <p>采集路径列表，支持通配符</p>
                      * 
                      */
                     std::vector<std::string> GetLogPaths() const;
 
                     /**
-                     * 设置采集路径列表，支持通配符
-                     * @param _logPaths 采集路径列表，支持通配符
+                     * 设置<p>采集路径列表，支持通配符</p>
+                     * @param _logPaths <p>采集路径列表，支持通配符</p>
                      * 
                      */
                     void SetLogPaths(const std::vector<std::string>& _logPaths);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据源所属vpc id，创建后不允许修改
+                     * <p>数据源所属vpc id，创建后不允许修改</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * cvm列表
+                     * <p>cvm列表</p>
                      */
                     std::vector<std::string> m_cvmIds;
                     bool m_cvmIdsHasBeenSet;
 
                     /**
-                     * 采集路径列表，支持通配符
+                     * <p>采集路径列表，支持通配符</p>
                      */
                     std::vector<std::string> m_logPaths;
                     bool m_logPathsHasBeenSet;

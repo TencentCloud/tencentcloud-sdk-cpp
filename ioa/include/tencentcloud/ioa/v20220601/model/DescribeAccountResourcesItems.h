@@ -347,18 +347,18 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取资源名称
+                     * 获取<p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AreaName 资源名称
+                     * @return AreaName <p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetAreaName() const;
 
                     /**
-                     * 设置资源名称
+                     * 设置<p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _areaName 资源名称
+                     * @param _areaName <p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -458,7 +458,7 @@ namespace TencentCloud
                     bool m_idHasBeenSet;
 
                     /**
-                     * 资源名称
+                     * <p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_areaName;

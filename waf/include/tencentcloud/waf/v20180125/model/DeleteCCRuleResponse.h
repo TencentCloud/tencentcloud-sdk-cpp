@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取一般为null
-                     * @return Data 一般为null
+                     * 获取删除结果信息，正常情况下为null
+                     * @return Data 删除结果信息，正常情况下为null
                      * 
                      */
                     std::string GetData() const;
@@ -74,7 +74,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 一般为null
+                     * 删除结果信息，正常情况下为null
                      */
                     std::string m_data;
                     bool m_dataHasBeenSet;

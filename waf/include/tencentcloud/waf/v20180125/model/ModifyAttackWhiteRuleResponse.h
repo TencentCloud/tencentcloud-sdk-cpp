@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则总数
-                     * @return RuleId 规则总数
+                     * 获取被修改的规则ID
+                     * @return RuleId 被修改的规则ID
                      * 
                      */
                     uint64_t GetRuleId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 规则总数
+                     * 被修改的规则ID
                      */
                     uint64_t m_ruleId;
                     bool m_ruleIdHasBeenSet;

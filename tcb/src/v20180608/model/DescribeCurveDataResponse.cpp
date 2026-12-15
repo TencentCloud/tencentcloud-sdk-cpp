@@ -31,7 +31,8 @@ DescribeCurveDataResponse::DescribeCurveDataResponse() :
     m_valuesHasBeenSet(false),
     m_timeHasBeenSet(false),
     m_newValuesHasBeenSet(false),
-    m_statisticsHasBeenSet(false)
+    m_statisticsHasBeenSet(false),
+    m_curveDataListHasBeenSet(false)
 {
 }
 
@@ -158,6 +159,26 @@ CoreInternalOutcome DescribeCurveDataResponse::Deserialize(const string &payload
         m_statisticsHasBeenSet = true;
     }
 
+    if (rsp.HasMember("CurveDataList") && !rsp["CurveDataList"].IsNull())
+    {
+        if (!rsp["CurveDataList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `CurveDataList` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["CurveDataList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            CurveDataItem item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_curveDataList.push_back(item);
+        }
+        m_curveDataListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -245,6 +266,21 @@ string DescribeCurveDataResponse::ToJsonString() const
         string key = "Statistics";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_statistics.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_curveDataListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CurveDataList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_curveDataList.begin(); itr != m_curveDataList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -337,6 +373,16 @@ string DescribeCurveDataResponse::GetStatistics() const
 bool DescribeCurveDataResponse::StatisticsHasBeenSet() const
 {
     return m_statisticsHasBeenSet;
+}
+
+vector<CurveDataItem> DescribeCurveDataResponse::GetCurveDataList() const
+{
+    return m_curveDataList;
+}
+
+bool DescribeCurveDataResponse::CurveDataListHasBeenSet() const
+{
+    return m_curveDataListHasBeenSet;
 }
 
 

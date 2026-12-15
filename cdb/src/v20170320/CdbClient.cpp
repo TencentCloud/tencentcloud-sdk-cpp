@@ -5790,6 +5790,56 @@ CdbClient::IsolateDBInstanceOutcomeCallable CdbClient::IsolateDBInstanceCallable
     return prom->get_future();
 }
 
+CdbClient::LockAccountOutcome CdbClient::LockAccount(const LockAccountRequest &request)
+{
+    auto outcome = MakeRequest(request, "LockAccount");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        LockAccountResponse rsp = LockAccountResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return LockAccountOutcome(rsp);
+        else
+            return LockAccountOutcome(o.GetError());
+    }
+    else
+    {
+        return LockAccountOutcome(outcome.GetError());
+    }
+}
+
+void CdbClient::LockAccountAsync(const LockAccountRequest& request, const LockAccountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const LockAccountRequest&;
+    using Resp = LockAccountResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "LockAccount", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CdbClient::LockAccountOutcomeCallable CdbClient::LockAccountCallable(const LockAccountRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<LockAccountOutcome>>();
+    LockAccountAsync(
+    request,
+    [prom](
+        const CdbClient*,
+        const LockAccountRequest&,
+        LockAccountOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CdbClient::ModifyAccountDescriptionOutcome CdbClient::ModifyAccountDescription(const ModifyAccountDescriptionRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyAccountDescription");
@@ -8782,6 +8832,56 @@ CdbClient::SwitchForUpgradeOutcomeCallable CdbClient::SwitchForUpgradeCallable(c
         const CdbClient*,
         const SwitchForUpgradeRequest&,
         SwitchForUpgradeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CdbClient::UnlockAccountOutcome CdbClient::UnlockAccount(const UnlockAccountRequest &request)
+{
+    auto outcome = MakeRequest(request, "UnlockAccount");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UnlockAccountResponse rsp = UnlockAccountResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UnlockAccountOutcome(rsp);
+        else
+            return UnlockAccountOutcome(o.GetError());
+    }
+    else
+    {
+        return UnlockAccountOutcome(outcome.GetError());
+    }
+}
+
+void CdbClient::UnlockAccountAsync(const UnlockAccountRequest& request, const UnlockAccountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UnlockAccountRequest&;
+    using Resp = UnlockAccountResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UnlockAccount", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CdbClient::UnlockAccountOutcomeCallable CdbClient::UnlockAccountCallable(const UnlockAccountRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UnlockAccountOutcome>>();
+    UnlockAccountAsync(
+    request,
+    [prom](
+        const CdbClient*,
+        const UnlockAccountRequest&,
+        UnlockAccountOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

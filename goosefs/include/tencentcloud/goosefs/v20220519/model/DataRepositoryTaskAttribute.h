@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 数据流通任务属性
+                * 数据流动任务属性
                 */
                 class DataRepositoryTaskAttribute : public AbstractModel
                 {
@@ -591,6 +591,48 @@ namespace TencentCloud
                      */
                     bool CustomSrcPathHasBeenSet() const;
 
+                    /**
+                     * 获取<p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+                     * @return FilePerSec <p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+                     * 
+                     */
+                    uint64_t GetFilePerSec() const;
+
+                    /**
+                     * 设置<p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+                     * @param _filePerSec <p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+                     * 
+                     */
+                    void SetFilePerSec(const uint64_t& _filePerSec);
+
+                    /**
+                     * 判断参数 FilePerSec 是否已赋值
+                     * @return FilePerSec 是否已赋值
+                     * 
+                     */
+                    bool FilePerSecHasBeenSet() const;
+
+                    /**
+                     * 获取<p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+                     * @return BytesPerSec <p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+                     * 
+                     */
+                    uint64_t GetBytesPerSec() const;
+
+                    /**
+                     * 设置<p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+                     * @param _bytesPerSec <p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+                     * 
+                     */
+                    void SetBytesPerSec(const uint64_t& _bytesPerSec);
+
+                    /**
+                     * 判断参数 BytesPerSec 是否已赋值
+                     * @return BytesPerSec 是否已赋值
+                     * 
+                     */
+                    bool BytesPerSecHasBeenSet() const;
+
                 private:
 
                     /**
@@ -747,6 +789,18 @@ namespace TencentCloud
                      */
                     std::string m_customSrcPath;
                     bool m_customSrcPathHasBeenSet;
+
+                    /**
+                     * <p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+                     */
+                    uint64_t m_filePerSec;
+                    bool m_filePerSecHasBeenSet;
+
+                    /**
+                     * <p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+                     */
+                    uint64_t m_bytesPerSec;
+                    bool m_bytesPerSecHasBeenSet;
 
                 };
             }

@@ -197,6 +197,8 @@
 #include <tencentcloud/es/v20180416/model/UpdatePluginsResponse.h>
 #include <tencentcloud/es/v20180416/model/UpdateRequestTargetNodeTypesRequest.h>
 #include <tencentcloud/es/v20180416/model/UpdateRequestTargetNodeTypesResponse.h>
+#include <tencentcloud/es/v20180416/model/UpdateServerlessDiRequest.h>
+#include <tencentcloud/es/v20180416/model/UpdateServerlessDiResponse.h>
 #include <tencentcloud/es/v20180416/model/UpdateServerlessInstanceRequest.h>
 #include <tencentcloud/es/v20180416/model/UpdateServerlessInstanceResponse.h>
 #include <tencentcloud/es/v20180416/model/UpdateServerlessSpaceRequest.h>
@@ -480,6 +482,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateRequestTargetNodeTypesResponse> UpdateRequestTargetNodeTypesOutcome;
                 typedef std::future<UpdateRequestTargetNodeTypesOutcome> UpdateRequestTargetNodeTypesOutcomeCallable;
                 typedef std::function<void(const EsClient*, const Model::UpdateRequestTargetNodeTypesRequest&, UpdateRequestTargetNodeTypesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateRequestTargetNodeTypesAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateServerlessDiResponse> UpdateServerlessDiOutcome;
+                typedef std::future<UpdateServerlessDiOutcome> UpdateServerlessDiOutcomeCallable;
+                typedef std::function<void(const EsClient*, const Model::UpdateServerlessDiRequest&, UpdateServerlessDiOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateServerlessDiAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateServerlessInstanceResponse> UpdateServerlessInstanceOutcome;
                 typedef std::future<UpdateServerlessInstanceOutcome> UpdateServerlessInstanceOutcomeCallable;
                 typedef std::function<void(const EsClient*, const Model::UpdateServerlessInstanceRequest&, UpdateServerlessInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateServerlessInstanceAsyncHandler;
@@ -1290,6 +1295,15 @@ namespace TencentCloud
                 UpdateRequestTargetNodeTypesOutcome UpdateRequestTargetNodeTypes(const Model::UpdateRequestTargetNodeTypesRequest &request);
                 void UpdateRequestTargetNodeTypesAsync(const Model::UpdateRequestTargetNodeTypesRequest& request, const UpdateRequestTargetNodeTypesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UpdateRequestTargetNodeTypesOutcomeCallable UpdateRequestTargetNodeTypesCallable(const Model::UpdateRequestTargetNodeTypesRequest& request);
+
+                /**
+                 *更新serverless数据接入
+                 * @param req UpdateServerlessDiRequest
+                 * @return UpdateServerlessDiOutcome
+                 */
+                UpdateServerlessDiOutcome UpdateServerlessDi(const Model::UpdateServerlessDiRequest &request);
+                void UpdateServerlessDiAsync(const Model::UpdateServerlessDiRequest& request, const UpdateServerlessDiAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateServerlessDiOutcomeCallable UpdateServerlessDiCallable(const Model::UpdateServerlessDiRequest& request);
 
                 /**
                  *更新Serverless索引

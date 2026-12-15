@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DeleteAllHasBeenSet() const;
 
                     /**
-                     * 获取数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
-                     * @return SourceType 数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
+                     * 获取数据来源，'batch'表示批量黑白名单规则，'custom'或空/不传表示单域名黑白名单规则
+                     * @return SourceType 数据来源，'batch'表示批量黑白名单规则，'custom'或空/不传表示单域名黑白名单规则
                      * 
                      */
                     std::string GetSourceType() const;
 
                     /**
-                     * 设置数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
-                     * @param _sourceType 数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
+                     * 设置数据来源，'batch'表示批量黑白名单规则，'custom'或空/不传表示单域名黑白名单规则
+                     * @param _sourceType 数据来源，'batch'表示批量黑白名单规则，'custom'或空/不传表示单域名黑白名单规则
                      * 
                      */
                     void SetSourceType(const std::string& _sourceType);
@@ -168,7 +168,7 @@ namespace TencentCloud
                     bool m_deleteAllHasBeenSet;
 
                     /**
-                     * 数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
+                     * 数据来源，'batch'表示批量黑白名单规则，'custom'或空/不传表示单域名黑白名单规则
                      */
                     std::string m_sourceType;
                     bool m_sourceTypeHasBeenSet;

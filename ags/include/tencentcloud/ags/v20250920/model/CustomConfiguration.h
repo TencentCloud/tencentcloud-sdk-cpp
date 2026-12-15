@@ -30,6 +30,8 @@
 #include <tencentcloud/ags/v20250920/model/ProbeConfiguration.h>
 #include <tencentcloud/ags/v20250920/model/DNSConfig.h>
 #include <tencentcloud/ags/v20250920/model/SecurityContext.h>
+#include <tencentcloud/ags/v20250920/model/LivenessProbeConfiguration.h>
+#include <tencentcloud/ags/v20250920/model/RestartConfiguration.h>
 
 
 namespace TencentCloud
@@ -262,6 +264,69 @@ namespace TencentCloud
                      */
                     bool SecurityContextHasBeenSet() const;
 
+                    /**
+                     * 获取<p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+                     * @return LivenessProbe <p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+                     * 
+                     */
+                    LivenessProbeConfiguration GetLivenessProbe() const;
+
+                    /**
+                     * 设置<p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+                     * @param _livenessProbe <p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+                     * 
+                     */
+                    void SetLivenessProbe(const LivenessProbeConfiguration& _livenessProbe);
+
+                    /**
+                     * 判断参数 LivenessProbe 是否已赋值
+                     * @return LivenessProbe 是否已赋值
+                     * 
+                     */
+                    bool LivenessProbeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+                     * @return RestartPolicy <p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+                     * 
+                     */
+                    std::string GetRestartPolicy() const;
+
+                    /**
+                     * 设置<p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+                     * @param _restartPolicy <p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+                     * 
+                     */
+                    void SetRestartPolicy(const std::string& _restartPolicy);
+
+                    /**
+                     * 判断参数 RestartPolicy 是否已赋值
+                     * @return RestartPolicy 是否已赋值
+                     * 
+                     */
+                    bool RestartPolicyHasBeenSet() const;
+
+                    /**
+                     * 获取<p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+                     * @return RestartConfig <p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+                     * 
+                     */
+                    RestartConfiguration GetRestartConfig() const;
+
+                    /**
+                     * 设置<p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+                     * @param _restartConfig <p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+                     * 
+                     */
+                    void SetRestartConfig(const RestartConfiguration& _restartConfig);
+
+                    /**
+                     * 判断参数 RestartConfig 是否已赋值
+                     * @return RestartConfig 是否已赋值
+                     * 
+                     */
+                    bool RestartConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -323,6 +388,24 @@ namespace TencentCloud
                      */
                     SecurityContext m_securityContext;
                     bool m_securityContextHasBeenSet;
+
+                    /**
+                     * <p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+                     */
+                    LivenessProbeConfiguration m_livenessProbe;
+                    bool m_livenessProbeHasBeenSet;
+
+                    /**
+                     * <p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+                     */
+                    std::string m_restartPolicy;
+                    bool m_restartPolicyHasBeenSet;
+
+                    /**
+                     * <p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+                     */
+                    RestartConfiguration m_restartConfig;
+                    bool m_restartConfigHasBeenSet;
 
                 };
             }

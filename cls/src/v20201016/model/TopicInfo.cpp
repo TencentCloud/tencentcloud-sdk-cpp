@@ -49,7 +49,8 @@ TopicInfo::TopicInfo() :
     m_effectiveDateHasBeenSet(false),
     m_isSourceFromHasBeenSet(false),
     m_billingModeHasBeenSet(false),
-    m_newBillingModeHasBeenSet(false)
+    m_newBillingModeHasBeenSet(false),
+    m_enableClsAuditLogHasBeenSet(false)
 {
 }
 
@@ -372,6 +373,16 @@ CoreInternalOutcome TopicInfo::Deserialize(const rapidjson::Value &value)
         m_newBillingModeHasBeenSet = true;
     }
 
+    if (value.HasMember("EnableClsAuditLog") && !value["EnableClsAuditLog"].IsNull())
+    {
+        if (!value["EnableClsAuditLog"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `TopicInfo.EnableClsAuditLog` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_enableClsAuditLog = value["EnableClsAuditLog"].GetBool();
+        m_enableClsAuditLogHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -618,6 +629,14 @@ void TopicInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         string key = "NewBillingMode";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_newBillingMode, allocator);
+    }
+
+    if (m_enableClsAuditLogHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnableClsAuditLog";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_enableClsAuditLog, allocator);
     }
 
 }
@@ -1085,5 +1104,21 @@ void TopicInfo::SetNewBillingMode(const uint64_t& _newBillingMode)
 bool TopicInfo::NewBillingModeHasBeenSet() const
 {
     return m_newBillingModeHasBeenSet;
+}
+
+bool TopicInfo::GetEnableClsAuditLog() const
+{
+    return m_enableClsAuditLog;
+}
+
+void TopicInfo::SetEnableClsAuditLog(const bool& _enableClsAuditLog)
+{
+    m_enableClsAuditLog = _enableClsAuditLog;
+    m_enableClsAuditLogHasBeenSet = true;
+}
+
+bool TopicInfo::EnableClsAuditLogHasBeenSet() const
+{
+    return m_enableClsAuditLogHasBeenSet;
 }
 

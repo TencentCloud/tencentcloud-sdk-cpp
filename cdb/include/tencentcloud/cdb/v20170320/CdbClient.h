@@ -253,6 +253,8 @@
 #include <tencentcloud/cdb/v20170320/model/InquiryPriceUpgradeInstancesResponse.h>
 #include <tencentcloud/cdb/v20170320/model/IsolateDBInstanceRequest.h>
 #include <tencentcloud/cdb/v20170320/model/IsolateDBInstanceResponse.h>
+#include <tencentcloud/cdb/v20170320/model/LockAccountRequest.h>
+#include <tencentcloud/cdb/v20170320/model/LockAccountResponse.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyAccountDescriptionRequest.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyAccountDescriptionResponse.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyAccountHostRequest.h>
@@ -373,6 +375,8 @@
 #include <tencentcloud/cdb/v20170320/model/SwitchDrInstanceToMasterResponse.h>
 #include <tencentcloud/cdb/v20170320/model/SwitchForUpgradeRequest.h>
 #include <tencentcloud/cdb/v20170320/model/SwitchForUpgradeResponse.h>
+#include <tencentcloud/cdb/v20170320/model/UnlockAccountRequest.h>
+#include <tencentcloud/cdb/v20170320/model/UnlockAccountResponse.h>
 #include <tencentcloud/cdb/v20170320/model/UpgradeCDBProxyVersionRequest.h>
 #include <tencentcloud/cdb/v20170320/model/UpgradeCDBProxyVersionResponse.h>
 #include <tencentcloud/cdb/v20170320/model/UpgradeDBInstanceRequest.h>
@@ -742,6 +746,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::IsolateDBInstanceResponse> IsolateDBInstanceOutcome;
                 typedef std::future<IsolateDBInstanceOutcome> IsolateDBInstanceOutcomeCallable;
                 typedef std::function<void(const CdbClient*, const Model::IsolateDBInstanceRequest&, IsolateDBInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> IsolateDBInstanceAsyncHandler;
+                typedef Outcome<Core::Error, Model::LockAccountResponse> LockAccountOutcome;
+                typedef std::future<LockAccountOutcome> LockAccountOutcomeCallable;
+                typedef std::function<void(const CdbClient*, const Model::LockAccountRequest&, LockAccountOutcome, const std::shared_ptr<const AsyncCallerContext>&)> LockAccountAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAccountDescriptionResponse> ModifyAccountDescriptionOutcome;
                 typedef std::future<ModifyAccountDescriptionOutcome> ModifyAccountDescriptionOutcomeCallable;
                 typedef std::function<void(const CdbClient*, const Model::ModifyAccountDescriptionRequest&, ModifyAccountDescriptionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAccountDescriptionAsyncHandler;
@@ -922,6 +929,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::SwitchForUpgradeResponse> SwitchForUpgradeOutcome;
                 typedef std::future<SwitchForUpgradeOutcome> SwitchForUpgradeOutcomeCallable;
                 typedef std::function<void(const CdbClient*, const Model::SwitchForUpgradeRequest&, SwitchForUpgradeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SwitchForUpgradeAsyncHandler;
+                typedef Outcome<Core::Error, Model::UnlockAccountResponse> UnlockAccountOutcome;
+                typedef std::future<UnlockAccountOutcome> UnlockAccountOutcomeCallable;
+                typedef std::function<void(const CdbClient*, const Model::UnlockAccountRequest&, UnlockAccountOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnlockAccountAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpgradeCDBProxyVersionResponse> UpgradeCDBProxyVersionOutcome;
                 typedef std::future<UpgradeCDBProxyVersionOutcome> UpgradeCDBProxyVersionOutcomeCallable;
                 typedef std::function<void(const CdbClient*, const Model::UpgradeCDBProxyVersionRequest&, UpgradeCDBProxyVersionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpgradeCDBProxyVersionAsyncHandler;
@@ -2008,6 +2018,15 @@ namespace TencentCloud
                 IsolateDBInstanceOutcomeCallable IsolateDBInstanceCallable(const Model::IsolateDBInstanceRequest& request);
 
                 /**
+                 *本接口（LockAccount）用于锁定云数据库MySQL账号。锁定后账号无法登录，并自动断开主实例所有存量连接。然后尝试依次断开RO、DR的存量链接。仅本地盘实例（MySQL 5.7/8.0/8.4）支持。
+                 * @param req LockAccountRequest
+                 * @return LockAccountOutcome
+                 */
+                LockAccountOutcome LockAccount(const Model::LockAccountRequest &request);
+                void LockAccountAsync(const Model::LockAccountRequest& request, const LockAccountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                LockAccountOutcomeCallable LockAccountCallable(const Model::LockAccountRequest& request);
+
+                /**
                  *本接口(ModifyAccountDescription)用于修改云数据库账户的备注信息。
                  * @param req ModifyAccountDescriptionRequest
                  * @return ModifyAccountDescriptionOutcome
@@ -2575,6 +2594,15 @@ namespace TencentCloud
                 SwitchForUpgradeOutcome SwitchForUpgrade(const Model::SwitchForUpgradeRequest &request);
                 void SwitchForUpgradeAsync(const Model::SwitchForUpgradeRequest& request, const SwitchForUpgradeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 SwitchForUpgradeOutcomeCallable SwitchForUpgradeCallable(const Model::SwitchForUpgradeRequest& request);
+
+                /**
+                 *本接口（UnlockAccount）用于解锁云数据库MySQL账号。解锁后账号恢复正常登录。仅本地盘实例（MySQL 5.7/8.0/8.4）支持
+                 * @param req UnlockAccountRequest
+                 * @return UnlockAccountOutcome
+                 */
+                UnlockAccountOutcome UnlockAccount(const Model::UnlockAccountRequest &request);
+                void UnlockAccountAsync(const Model::UnlockAccountRequest& request, const UnlockAccountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UnlockAccountOutcomeCallable UnlockAccountCallable(const Model::UnlockAccountRequest& request);
 
                 /**
                  *本接口（UpgradeCDBProxyVersion）用于升级数据库代理版本。

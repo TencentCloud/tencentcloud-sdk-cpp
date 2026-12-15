@@ -197,11 +197,13 @@ set(tcb_public_header_model
   include/tencentcloud/tcb/v20180608/model/PlatformPkgCreditsUsage.h
   include/tencentcloud/tcb/v20180608/model/DescribeCreateMySQLResultResponse.h
   include/tencentcloud/tcb/v20180608/model/DeleteUsersRequest.h
+  include/tencentcloud/tcb/v20180608/model/CurveDataItem.h
   include/tencentcloud/tcb/v20180608/model/SearchClsLogResponse.h
   include/tencentcloud/tcb/v20180608/model/BuildRunner.h
   include/tencentcloud/tcb/v20180608/model/DescribeAuthConfigResponse.h
   include/tencentcloud/tcb/v20180608/model/ModifyAuthUserResponse.h
   include/tencentcloud/tcb/v20180608/model/HTTPServiceCachePurgeTask.h
+  include/tencentcloud/tcb/v20180608/model/CurveResource.h
   include/tencentcloud/tcb/v20180608/model/PreviewPGUserMigrationsResponse.h
   include/tencentcloud/tcb/v20180608/model/CreateMySQLRequest.h
   include/tencentcloud/tcb/v20180608/model/PasswordUpdateLoginConfig.h
@@ -656,11 +658,13 @@ set(tcb_src
   src/v20180608/model/PlatformPkgCreditsUsage.cpp
   src/v20180608/model/DescribeCreateMySQLResultResponse.cpp
   src/v20180608/model/DeleteUsersRequest.cpp
+  src/v20180608/model/CurveDataItem.cpp
   src/v20180608/model/SearchClsLogResponse.cpp
   src/v20180608/model/BuildRunner.cpp
   src/v20180608/model/DescribeAuthConfigResponse.cpp
   src/v20180608/model/ModifyAuthUserResponse.cpp
   src/v20180608/model/HTTPServiceCachePurgeTask.cpp
+  src/v20180608/model/CurveResource.cpp
   src/v20180608/model/PreviewPGUserMigrationsResponse.cpp
   src/v20180608/model/CreateMySQLRequest.cpp
   src/v20180608/model/PasswordUpdateLoginConfig.cpp

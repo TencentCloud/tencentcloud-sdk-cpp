@@ -4390,6 +4390,56 @@ EsClient::UpdateRequestTargetNodeTypesOutcomeCallable EsClient::UpdateRequestTar
     return prom->get_future();
 }
 
+EsClient::UpdateServerlessDiOutcome EsClient::UpdateServerlessDi(const UpdateServerlessDiRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateServerlessDi");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateServerlessDiResponse rsp = UpdateServerlessDiResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateServerlessDiOutcome(rsp);
+        else
+            return UpdateServerlessDiOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateServerlessDiOutcome(outcome.GetError());
+    }
+}
+
+void EsClient::UpdateServerlessDiAsync(const UpdateServerlessDiRequest& request, const UpdateServerlessDiAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateServerlessDiRequest&;
+    using Resp = UpdateServerlessDiResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateServerlessDi", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+EsClient::UpdateServerlessDiOutcomeCallable EsClient::UpdateServerlessDiCallable(const UpdateServerlessDiRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateServerlessDiOutcome>>();
+    UpdateServerlessDiAsync(
+    request,
+    [prom](
+        const EsClient*,
+        const UpdateServerlessDiRequest&,
+        UpdateServerlessDiOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 EsClient::UpdateServerlessInstanceOutcome EsClient::UpdateServerlessInstance(const UpdateServerlessInstanceRequest &request)
 {
     auto outcome = MakeRequest(request, "UpdateServerlessInstance");

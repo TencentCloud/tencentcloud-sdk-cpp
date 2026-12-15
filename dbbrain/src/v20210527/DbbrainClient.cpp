@@ -3090,6 +3090,56 @@ DbbrainClient::DescribeNoPrimaryKeyTablesOutcomeCallable DbbrainClient::Describe
     return prom->get_future();
 }
 
+DbbrainClient::DescribeProcessListV2Outcome DbbrainClient::DescribeProcessListV2(const DescribeProcessListV2Request &request)
+{
+    auto outcome = MakeRequest(request, "DescribeProcessListV2");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeProcessListV2Response rsp = DescribeProcessListV2Response();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeProcessListV2Outcome(rsp);
+        else
+            return DescribeProcessListV2Outcome(o.GetError());
+    }
+    else
+    {
+        return DescribeProcessListV2Outcome(outcome.GetError());
+    }
+}
+
+void DbbrainClient::DescribeProcessListV2Async(const DescribeProcessListV2Request& request, const DescribeProcessListV2AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeProcessListV2Request&;
+    using Resp = DescribeProcessListV2Response;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeProcessListV2", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DbbrainClient::DescribeProcessListV2OutcomeCallable DbbrainClient::DescribeProcessListV2Callable(const DescribeProcessListV2Request &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeProcessListV2Outcome>>();
+    DescribeProcessListV2Async(
+    request,
+    [prom](
+        const DbbrainClient*,
+        const DescribeProcessListV2Request&,
+        DescribeProcessListV2Outcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DbbrainClient::DescribeProxyProcessStatisticsOutcome DbbrainClient::DescribeProxyProcessStatistics(const DescribeProxyProcessStatisticsRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeProxyProcessStatistics");

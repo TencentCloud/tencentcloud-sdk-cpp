@@ -27,6 +27,7 @@ DescribeTopSpaceTablesV2Response::DescribeTopSpaceTablesV2Response() :
     m_mysqlObjectsHasBeenSet(false),
     m_postgresObjectsHasBeenSet(false),
     m_mongodbObjectsHasBeenSet(false),
+    m_sqlServerObjectsHasBeenSet(false),
     m_timestampHasBeenSet(false)
 {
 }
@@ -125,6 +126,26 @@ CoreInternalOutcome DescribeTopSpaceTablesV2Response::Deserialize(const string &
         m_mongodbObjectsHasBeenSet = true;
     }
 
+    if (rsp.HasMember("SqlServerObjects") && !rsp["SqlServerObjects"].IsNull())
+    {
+        if (!rsp["SqlServerObjects"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `SqlServerObjects` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["SqlServerObjects"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            SqlServerSpaceObjectItem item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_sqlServerObjects.push_back(item);
+        }
+        m_sqlServerObjectsHasBeenSet = true;
+    }
+
     if (rsp.HasMember("Timestamp") && !rsp["Timestamp"].IsNull())
     {
         if (!rsp["Timestamp"].IsInt64())
@@ -190,6 +211,21 @@ string DescribeTopSpaceTablesV2Response::ToJsonString() const
         }
     }
 
+    if (m_sqlServerObjectsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SqlServerObjects";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_sqlServerObjects.begin(); itr != m_sqlServerObjects.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
     if (m_timestampHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -238,6 +274,16 @@ vector<MongoDBTableSpaceItem> DescribeTopSpaceTablesV2Response::GetMongodbObject
 bool DescribeTopSpaceTablesV2Response::MongodbObjectsHasBeenSet() const
 {
     return m_mongodbObjectsHasBeenSet;
+}
+
+vector<SqlServerSpaceObjectItem> DescribeTopSpaceTablesV2Response::GetSqlServerObjects() const
+{
+    return m_sqlServerObjects;
+}
+
+bool DescribeTopSpaceTablesV2Response::SqlServerObjectsHasBeenSet() const
+{
+    return m_sqlServerObjectsHasBeenSet;
 }
 
 int64_t DescribeTopSpaceTablesV2Response::GetTimestamp() const

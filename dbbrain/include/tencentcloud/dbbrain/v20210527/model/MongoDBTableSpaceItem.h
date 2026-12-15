@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * MongoDB 产品集合级空间对象项，包含顶层标识字段与嵌套 Collection 明细。
+                * MongoDB 产品表级（集合级）空间对象项，描述单个集合的空间使用统计信息。
                 */
                 class MongoDBTableSpaceItem : public AbstractModel
                 {

@@ -24,6 +24,7 @@
 #include <tencentcloud/dbbrain/v20210527/model/MysqlSpaceObjectItem.h>
 #include <tencentcloud/dbbrain/v20210527/model/PostgresSpaceObjectItem.h>
 #include <tencentcloud/dbbrain/v20210527/model/MongoDBTableSpaceItem.h>
+#include <tencentcloud/dbbrain/v20210527/model/SqlServerSpaceObjectItem.h>
 
 
 namespace TencentCloud
@@ -95,6 +96,22 @@ namespace TencentCloud
                     bool MongodbObjectsHasBeenSet() const;
 
                     /**
+                     * 获取<p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * @return SqlServerObjects <p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     * 
+                     */
+                    std::vector<SqlServerSpaceObjectItem> GetSqlServerObjects() const;
+
+                    /**
+                     * 判断参数 SqlServerObjects 是否已赋值
+                     * @return SqlServerObjects 是否已赋值
+                     * 
+                     */
+                    bool SqlServerObjectsHasBeenSet() const;
+
+                    /**
                      * 获取<p>数据采集时间戳（秒）。</p>
                      * @return Timestamp <p>数据采集时间戳（秒）。</p>
                      * 
@@ -130,6 +147,13 @@ namespace TencentCloud
                      */
                     std::vector<MongoDBTableSpaceItem> m_mongodbObjects;
                     bool m_mongodbObjectsHasBeenSet;
+
+                    /**
+                     * <p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+                     */
+                    std::vector<SqlServerSpaceObjectItem> m_sqlServerObjects;
+                    bool m_sqlServerObjectsHasBeenSet;
 
                     /**
                      * <p>数据采集时间戳（秒）。</p>

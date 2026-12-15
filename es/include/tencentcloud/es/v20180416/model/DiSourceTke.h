@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据源所属vpc id，创建后不允许修改
-                     * @return VpcId 数据源所属vpc id，创建后不允许修改
+                     * 获取<p>数据源所属vpc id，创建后不允许修改</p>
+                     * @return VpcId <p>数据源所属vpc id，创建后不允许修改</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置数据源所属vpc id，创建后不允许修改
-                     * @param _vpcId 数据源所属vpc id，创建后不允许修改
+                     * 设置<p>数据源所属vpc id，创建后不允许修改</p>
+                     * @param _vpcId <p>数据源所属vpc id，创建后不允许修改</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取tke实例id，创建后不允许修改
-                     * @return TkeId tke实例id，创建后不允许修改
+                     * 获取<p>tke实例id，创建后不允许修改</p>
+                     * @return TkeId <p>tke实例id，创建后不允许修改</p>
                      * 
                      */
                     std::string GetTkeId() const;
 
                     /**
-                     * 设置tke实例id，创建后不允许修改
-                     * @param _tkeId tke实例id，创建后不允许修改
+                     * 设置<p>tke实例id，创建后不允许修改</p>
+                     * @param _tkeId <p>tke实例id，创建后不允许修改</p>
                      * 
                      */
                     void SetTkeId(const std::string& _tkeId);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool TkeIdHasBeenSet() const;
 
                     /**
-                     * 获取tke包含的命名空间
-                     * @return IncludeNamespaces tke包含的命名空间
+                     * 获取<p>tke包含的命名空间</p>
+                     * @return IncludeNamespaces <p>tke包含的命名空间</p>
                      * 
                      */
                     std::vector<std::string> GetIncludeNamespaces() const;
 
                     /**
-                     * 设置tke包含的命名空间
-                     * @param _includeNamespaces tke包含的命名空间
+                     * 设置<p>tke包含的命名空间</p>
+                     * @param _includeNamespaces <p>tke包含的命名空间</p>
                      * 
                      */
                     void SetIncludeNamespaces(const std::vector<std::string>& _includeNamespaces);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool IncludeNamespacesHasBeenSet() const;
 
                     /**
-                     * 获取tke不包含的命名空间
-                     * @return ExcludeNamespaces tke不包含的命名空间
+                     * 获取<p>tke不包含的命名空间</p>
+                     * @return ExcludeNamespaces <p>tke不包含的命名空间</p>
                      * 
                      */
                     std::vector<std::string> GetExcludeNamespaces() const;
 
                     /**
-                     * 设置tke不包含的命名空间
-                     * @param _excludeNamespaces tke不包含的命名空间
+                     * 设置<p>tke不包含的命名空间</p>
+                     * @param _excludeNamespaces <p>tke不包含的命名空间</p>
                      * 
                      */
                     void SetExcludeNamespaces(const std::vector<std::string>& _excludeNamespaces);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ExcludeNamespacesHasBeenSet() const;
 
                     /**
-                     * 获取tke容器名称
-                     * @return ContainerName tke容器名称
+                     * 获取<p>tke容器名称</p>
+                     * @return ContainerName <p>tke容器名称</p>
                      * 
                      */
                     std::string GetContainerName() const;
 
                     /**
-                     * 设置tke容器名称
-                     * @param _containerName tke容器名称
+                     * 设置<p>tke容器名称</p>
+                     * @param _containerName <p>tke容器名称</p>
                      * 
                      */
                     void SetContainerName(const std::string& _containerName);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool ContainerNameHasBeenSet() const;
 
                     /**
-                     * 获取tke日志内容过滤
-                     * @return LogFilters tke日志内容过滤
+                     * 获取<p>tke日志内容过滤</p>
+                     * @return LogFilters <p>tke日志内容过滤</p>
                      * 
                      */
                     std::string GetLogFilters() const;
 
                     /**
-                     * 设置tke日志内容过滤
-                     * @param _logFilters tke日志内容过滤
+                     * 设置<p>tke日志内容过滤</p>
+                     * @param _logFilters <p>tke日志内容过滤</p>
                      * 
                      */
                     void SetLogFilters(const std::string& _logFilters);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool LogFiltersHasBeenSet() const;
 
                     /**
-                     * 获取tke beats配置项
-                     * @return ConfigContent tke beats配置项
+                     * 获取<p>tke beats配置项</p>
+                     * @return ConfigContent <p>tke beats配置项</p>
                      * 
                      */
                     std::string GetConfigContent() const;
 
                     /**
-                     * 设置tke beats配置项
-                     * @param _configContent tke beats配置项
+                     * 设置<p>tke beats配置项</p>
+                     * @param _configContent <p>tke beats配置项</p>
                      * 
                      */
                     void SetConfigContent(const std::string& _configContent);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool ConfigContentHasBeenSet() const;
 
                     /**
-                     * 获取tke pod标签
-                     * @return PodLabel tke pod标签
+                     * 获取<p>tke pod标签</p>
+                     * @return PodLabel <p>tke pod标签</p>
                      * 
                      */
                     std::vector<DiSourceTkePodLabel> GetPodLabel() const;
 
                     /**
-                     * 设置tke pod标签
-                     * @param _podLabel tke pod标签
+                     * 设置<p>tke pod标签</p>
+                     * @param _podLabel <p>tke pod标签</p>
                      * 
                      */
                     void SetPodLabel(const std::vector<DiSourceTkePodLabel>& _podLabel);
@@ -216,15 +216,15 @@ namespace TencentCloud
                     bool PodLabelHasBeenSet() const;
 
                     /**
-                     * 获取/
-                     * @return InputType /
+                     * 获取<p>/</p>
+                     * @return InputType <p>/</p>
                      * 
                      */
                     std::string GetInputType() const;
 
                     /**
-                     * 设置/
-                     * @param _inputType /
+                     * 设置<p>/</p>
+                     * @param _inputType <p>/</p>
                      * 
                      */
                     void SetInputType(const std::string& _inputType);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool InputTypeHasBeenSet() const;
 
                     /**
-                     * 获取tke 日志采集路径
-                     * @return InputPath tke 日志采集路径
+                     * 获取<p>tke 日志采集路径</p>
+                     * @return InputPath <p>tke 日志采集路径</p>
                      * 
                      */
                     std::string GetInputPath() const;
 
                     /**
-                     * 设置tke 日志采集路径
-                     * @param _inputPath tke 日志采集路径
+                     * 设置<p>tke 日志采集路径</p>
+                     * @param _inputPath <p>tke 日志采集路径</p>
                      * 
                      */
                     void SetInputPath(const std::string& _inputPath);
@@ -260,61 +260,61 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据源所属vpc id，创建后不允许修改
+                     * <p>数据源所属vpc id，创建后不允许修改</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * tke实例id，创建后不允许修改
+                     * <p>tke实例id，创建后不允许修改</p>
                      */
                     std::string m_tkeId;
                     bool m_tkeIdHasBeenSet;
 
                     /**
-                     * tke包含的命名空间
+                     * <p>tke包含的命名空间</p>
                      */
                     std::vector<std::string> m_includeNamespaces;
                     bool m_includeNamespacesHasBeenSet;
 
                     /**
-                     * tke不包含的命名空间
+                     * <p>tke不包含的命名空间</p>
                      */
                     std::vector<std::string> m_excludeNamespaces;
                     bool m_excludeNamespacesHasBeenSet;
 
                     /**
-                     * tke容器名称
+                     * <p>tke容器名称</p>
                      */
                     std::string m_containerName;
                     bool m_containerNameHasBeenSet;
 
                     /**
-                     * tke日志内容过滤
+                     * <p>tke日志内容过滤</p>
                      */
                     std::string m_logFilters;
                     bool m_logFiltersHasBeenSet;
 
                     /**
-                     * tke beats配置项
+                     * <p>tke beats配置项</p>
                      */
                     std::string m_configContent;
                     bool m_configContentHasBeenSet;
 
                     /**
-                     * tke pod标签
+                     * <p>tke pod标签</p>
                      */
                     std::vector<DiSourceTkePodLabel> m_podLabel;
                     bool m_podLabelHasBeenSet;
 
                     /**
-                     * /
+                     * <p>/</p>
                      */
                     std::string m_inputType;
                     bool m_inputTypeHasBeenSet;
 
                     /**
-                     * tke 日志采集路径
+                     * <p>tke 日志采集路径</p>
                      */
                     std::string m_inputPath;
                     bool m_inputPathHasBeenSet;

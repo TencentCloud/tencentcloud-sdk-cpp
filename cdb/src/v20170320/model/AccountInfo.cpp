@@ -28,7 +28,8 @@ AccountInfo::AccountInfo() :
     m_modifyPasswordTimeHasBeenSet(false),
     m_createTimeHasBeenSet(false),
     m_maxUserConnectionsHasBeenSet(false),
-    m_openCamHasBeenSet(false)
+    m_openCamHasBeenSet(false),
+    m_accountLockStatusHasBeenSet(false)
 {
 }
 
@@ -117,6 +118,16 @@ CoreInternalOutcome AccountInfo::Deserialize(const rapidjson::Value &value)
         m_openCamHasBeenSet = true;
     }
 
+    if (value.HasMember("AccountLockStatus") && !value["AccountLockStatus"].IsNull())
+    {
+        if (!value["AccountLockStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AccountInfo.AccountLockStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_accountLockStatus = string(value["AccountLockStatus"].GetString());
+        m_accountLockStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -186,6 +197,14 @@ void AccountInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::All
         string key = "OpenCam";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_openCam, allocator);
+    }
+
+    if (m_accountLockStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountLockStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_accountLockStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -317,5 +336,21 @@ void AccountInfo::SetOpenCam(const bool& _openCam)
 bool AccountInfo::OpenCamHasBeenSet() const
 {
     return m_openCamHasBeenSet;
+}
+
+string AccountInfo::GetAccountLockStatus() const
+{
+    return m_accountLockStatus;
+}
+
+void AccountInfo::SetAccountLockStatus(const string& _accountLockStatus)
+{
+    m_accountLockStatus = _accountLockStatus;
+    m_accountLockStatusHasBeenSet = true;
+}
+
+bool AccountInfo::AccountLockStatusHasBeenSet() const
+{
+    return m_accountLockStatusHasBeenSet;
 }
 

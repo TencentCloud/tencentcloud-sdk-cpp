@@ -57,6 +57,20 @@ namespace TencentCloud
                      */
                     bool FlowIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>周期任务id</p>
+                     * @return ScheduleId <p>周期任务id</p>
+                     * 
+                     */
+                    std::string GetScheduleId() const;
+
+                    /**
+                     * 判断参数 ScheduleId 是否已赋值
+                     * @return ScheduleId 是否已赋值
+                     * 
+                     */
+                    bool ScheduleIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -64,6 +78,12 @@ namespace TencentCloud
                      */
                     int64_t m_flowId;
                     bool m_flowIdHasBeenSet;
+
+                    /**
+                     * <p>周期任务id</p>
+                     */
+                    std::string m_scheduleId;
+                    bool m_scheduleIdHasBeenSet;
 
                 };
             }

@@ -64,27 +64,6 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>手机号国际区号，国内为86</p>
-                     * @return CountryCode <p>手机号国际区号，国内为86</p>
-                     * 
-                     */
-                    std::string GetCountryCode() const;
-
-                    /**
-                     * 设置<p>手机号国际区号，国内为86</p>
-                     * @param _countryCode <p>手机号国际区号，国内为86</p>
-                     * 
-                     */
-                    void SetCountryCode(const std::string& _countryCode);
-
-                    /**
-                     * 判断参数 CountryCode 是否已赋值
-                     * @return CountryCode 是否已赋值
-                     * 
-                     */
-                    bool CountryCodeHasBeenSet() const;
-
-                    /**
                      * 获取<p>邮箱，例如：57<strong>*</strong>@qq.com</p>
                      * @return Email <p>邮箱，例如：57<strong>*</strong>@qq.com</p>
                      * 
@@ -104,6 +83,27 @@ namespace TencentCloud
                      * 
                      */
                     bool EmailHasBeenSet() const;
+
+                    /**
+                     * 获取<p>手机号国际区号，国内为86</p>
+                     * @return CountryCode <p>手机号国际区号，国内为86</p>
+                     * 
+                     */
+                    std::string GetCountryCode() const;
+
+                    /**
+                     * 设置<p>手机号国际区号，国内为86</p>
+                     * @param _countryCode <p>手机号国际区号，国内为86</p>
+                     * 
+                     */
+                    void SetCountryCode(const std::string& _countryCode);
+
+                    /**
+                     * 判断参数 CountryCode 是否已赋值
+                     * @return CountryCode 是否已赋值
+                     * 
+                     */
+                    bool CountryCodeHasBeenSet() const;
 
                     /**
                      * 获取<p>手机号码, 例如：132****2492</p>
@@ -156,16 +156,16 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>手机号国际区号，国内为86</p>
-                     */
-                    std::string m_countryCode;
-                    bool m_countryCodeHasBeenSet;
-
-                    /**
                      * <p>邮箱，例如：57<strong>*</strong>@qq.com</p>
                      */
                     std::string m_email;
                     bool m_emailHasBeenSet;
+
+                    /**
+                     * <p>手机号国际区号，国内为86</p>
+                     */
+                    std::string m_countryCode;
+                    bool m_countryCodeHasBeenSet;
 
                     /**
                      * <p>手机号码, 例如：132****2492</p>

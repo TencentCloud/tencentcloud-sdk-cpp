@@ -214,6 +214,27 @@ namespace TencentCloud
                      */
                     bool OpenCamHasBeenSet() const;
 
+                    /**
+                     * 获取<p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+                     * @return AccountLockStatus <p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+                     * 
+                     */
+                    std::string GetAccountLockStatus() const;
+
+                    /**
+                     * 设置<p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+                     * @param _accountLockStatus <p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+                     * 
+                     */
+                    void SetAccountLockStatus(const std::string& _accountLockStatus);
+
+                    /**
+                     * 判断参数 AccountLockStatus 是否已赋值
+                     * @return AccountLockStatus 是否已赋值
+                     * 
+                     */
+                    bool AccountLockStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -263,6 +284,12 @@ namespace TencentCloud
                      */
                     bool m_openCam;
                     bool m_openCamHasBeenSet;
+
+                    /**
+                     * <p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+                     */
+                    std::string m_accountLockStatus;
+                    bool m_accountLockStatusHasBeenSet;
 
                 };
             }

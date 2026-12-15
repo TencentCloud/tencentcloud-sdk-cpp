@@ -288,6 +288,7 @@ set(emr_public_header_model
   include/tencentcloud/emr/v20190103/model/ModifyBootScriptRequest.h
   include/tencentcloud/emr/v20190103/model/FlowParamsDesc.h
   include/tencentcloud/emr/v20190103/model/ModifyYarnDeployResponse.h
+  include/tencentcloud/emr/v20190103/model/Cycle.h
   include/tencentcloud/emr/v20190103/model/DescribeMetaDBInfoRequest.h
   include/tencentcloud/emr/v20190103/model/UserManagerUserBriefInfo.h
   include/tencentcloud/emr/v20190103/model/Placement.h
@@ -742,6 +743,7 @@ set(emr_src
   src/v20190103/model/ModifyBootScriptRequest.cpp
   src/v20190103/model/FlowParamsDesc.cpp
   src/v20190103/model/ModifyYarnDeployResponse.cpp
+  src/v20190103/model/Cycle.cpp
   src/v20190103/model/DescribeMetaDBInfoRequest.cpp
   src/v20190103/model/UserManagerUserBriefInfo.cpp
   src/v20190103/model/Placement.cpp

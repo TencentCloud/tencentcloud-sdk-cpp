@@ -173,18 +173,18 @@ namespace TencentCloud
                     bool GroupNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>关联服务器名称(只支持32位)</p>
+                     * 获取<p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return AccountId <p>关联服务器名称(只支持32位)</p>
+                     * @return AccountId <p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     uint64_t GetAccountId() const;
 
                     /**
-                     * 设置<p>关联服务器名称(只支持32位)</p>
+                     * 设置<p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _accountId <p>关联服务器名称(只支持32位)</p>
+                     * @param _accountId <p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -460,7 +460,7 @@ namespace TencentCloud
                     bool m_groupNameHasBeenSet;
 
                     /**
-                     * <p>关联服务器名称(只支持32位)</p>
+                     * <p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     uint64_t m_accountId;

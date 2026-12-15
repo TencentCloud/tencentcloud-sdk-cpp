@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取数据流通任务列表
-                     * @return DataRepositoryTaskList 数据流通任务列表
+                     * 获取<p>数据流动任务列表</p>
+                     * @return DataRepositoryTaskList <p>数据流动任务列表</p>
                      * 
                      */
                     std::vector<DataRepositoryTaskAttribute> GetDataRepositoryTaskList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DataRepositoryTaskListHasBeenSet() const;
 
                     /**
-                     * 获取任务总数
-                     * @return TotalCount 任务总数
+                     * 获取<p>任务总数</p>
+                     * @return TotalCount <p>任务总数</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 数据流通任务列表
+                     * <p>数据流动任务列表</p>
                      */
                     std::vector<DataRepositoryTaskAttribute> m_dataRepositoryTaskList;
                     bool m_dataRepositoryTaskListHasBeenSet;
 
                     /**
-                     * 任务总数
+                     * <p>任务总数</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

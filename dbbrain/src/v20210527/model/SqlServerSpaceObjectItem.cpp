@@ -29,6 +29,7 @@ SqlServerSpaceObjectItem::SqlServerSpaceObjectItem() :
     m_totalLengthHasBeenSet(false),
     m_dataLengthHasBeenSet(false),
     m_indexLengthHasBeenSet(false),
+    m_logLengthHasBeenSet(false),
     m_dataFreeHasBeenSet(false)
 {
 }
@@ -118,6 +119,16 @@ CoreInternalOutcome SqlServerSpaceObjectItem::Deserialize(const rapidjson::Value
         m_indexLengthHasBeenSet = true;
     }
 
+    if (value.HasMember("LogLength") && !value["LogLength"].IsNull())
+    {
+        if (!value["LogLength"].IsLosslessDouble())
+        {
+            return CoreInternalOutcome(Core::Error("response `SqlServerSpaceObjectItem.LogLength` IsLosslessDouble=false incorrectly").SetRequestId(requestId));
+        }
+        m_logLength = value["LogLength"].GetDouble();
+        m_logLengthHasBeenSet = true;
+    }
+
     if (value.HasMember("DataFree") && !value["DataFree"].IsNull())
     {
         if (!value["DataFree"].IsLosslessDouble())
@@ -197,6 +208,14 @@ void SqlServerSpaceObjectItem::ToJsonObject(rapidjson::Value &value, rapidjson::
         string key = "IndexLength";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_indexLength, allocator);
+    }
+
+    if (m_logLengthHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LogLength";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_logLength, allocator);
     }
 
     if (m_dataFreeHasBeenSet)
@@ -336,6 +355,22 @@ void SqlServerSpaceObjectItem::SetIndexLength(const double& _indexLength)
 bool SqlServerSpaceObjectItem::IndexLengthHasBeenSet() const
 {
     return m_indexLengthHasBeenSet;
+}
+
+double SqlServerSpaceObjectItem::GetLogLength() const
+{
+    return m_logLength;
+}
+
+void SqlServerSpaceObjectItem::SetLogLength(const double& _logLength)
+{
+    m_logLength = _logLength;
+    m_logLengthHasBeenSet = true;
+}
+
+bool SqlServerSpaceObjectItem::LogLengthHasBeenSet() const
+{
+    return m_logLengthHasBeenSet;
 }
 
 double SqlServerSpaceObjectItem::GetDataFree() const

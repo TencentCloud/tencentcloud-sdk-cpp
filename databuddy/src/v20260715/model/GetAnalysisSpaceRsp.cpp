@@ -38,7 +38,11 @@ GetAnalysisSpaceRsp::GetAnalysisSpaceRsp() :
     m_welcomeMessageHasBeenSet(false),
     m_showSqlHasBeenSet(false),
     m_ownerNameHasBeenSet(false),
-    m_avatarHasBeenSet(false)
+    m_avatarHasBeenSet(false),
+    m_healthHasBeenSet(false),
+    m_prepareStatusHasBeenSet(false),
+    m_prepareErrorHasBeenSet(false),
+    m_reportStyleHasBeenSet(false)
 {
 }
 
@@ -237,6 +241,53 @@ CoreInternalOutcome GetAnalysisSpaceRsp::Deserialize(const rapidjson::Value &val
         m_avatarHasBeenSet = true;
     }
 
+    if (value.HasMember("Health") && !value["Health"].IsNull())
+    {
+        if (!value["Health"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `GetAnalysisSpaceRsp.Health` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_health.Deserialize(value["Health"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_healthHasBeenSet = true;
+    }
+
+    if (value.HasMember("PrepareStatus") && !value["PrepareStatus"].IsNull())
+    {
+        if (!value["PrepareStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `GetAnalysisSpaceRsp.PrepareStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_prepareStatus = string(value["PrepareStatus"].GetString());
+        m_prepareStatusHasBeenSet = true;
+    }
+
+    if (value.HasMember("PrepareError") && !value["PrepareError"].IsNull())
+    {
+        if (!value["PrepareError"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `GetAnalysisSpaceRsp.PrepareError` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_prepareError = string(value["PrepareError"].GetString());
+        m_prepareErrorHasBeenSet = true;
+    }
+
+    if (value.HasMember("ReportStyle") && !value["ReportStyle"].IsNull())
+    {
+        if (!value["ReportStyle"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `GetAnalysisSpaceRsp.ReportStyle` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_reportStyle = string(value["ReportStyle"].GetString());
+        m_reportStyleHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -392,6 +443,39 @@ void GetAnalysisSpaceRsp::ToJsonObject(rapidjson::Value &value, rapidjson::Docum
         string key = "Avatar";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_avatar.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_healthHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Health";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_health.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_prepareStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrepareStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_prepareStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_prepareErrorHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrepareError";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_prepareError.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_reportStyleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReportStyle";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_reportStyle.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -683,5 +767,69 @@ void GetAnalysisSpaceRsp::SetAvatar(const string& _avatar)
 bool GetAnalysisSpaceRsp::AvatarHasBeenSet() const
 {
     return m_avatarHasBeenSet;
+}
+
+AnalysisAgentHealth GetAnalysisSpaceRsp::GetHealth() const
+{
+    return m_health;
+}
+
+void GetAnalysisSpaceRsp::SetHealth(const AnalysisAgentHealth& _health)
+{
+    m_health = _health;
+    m_healthHasBeenSet = true;
+}
+
+bool GetAnalysisSpaceRsp::HealthHasBeenSet() const
+{
+    return m_healthHasBeenSet;
+}
+
+string GetAnalysisSpaceRsp::GetPrepareStatus() const
+{
+    return m_prepareStatus;
+}
+
+void GetAnalysisSpaceRsp::SetPrepareStatus(const string& _prepareStatus)
+{
+    m_prepareStatus = _prepareStatus;
+    m_prepareStatusHasBeenSet = true;
+}
+
+bool GetAnalysisSpaceRsp::PrepareStatusHasBeenSet() const
+{
+    return m_prepareStatusHasBeenSet;
+}
+
+string GetAnalysisSpaceRsp::GetPrepareError() const
+{
+    return m_prepareError;
+}
+
+void GetAnalysisSpaceRsp::SetPrepareError(const string& _prepareError)
+{
+    m_prepareError = _prepareError;
+    m_prepareErrorHasBeenSet = true;
+}
+
+bool GetAnalysisSpaceRsp::PrepareErrorHasBeenSet() const
+{
+    return m_prepareErrorHasBeenSet;
+}
+
+string GetAnalysisSpaceRsp::GetReportStyle() const
+{
+    return m_reportStyle;
+}
+
+void GetAnalysisSpaceRsp::SetReportStyle(const string& _reportStyle)
+{
+    m_reportStyle = _reportStyle;
+    m_reportStyleHasBeenSet = true;
+}
+
+bool GetAnalysisSpaceRsp::ReportStyleHasBeenSet() const
+{
+    return m_reportStyleHasBeenSet;
 }
 

@@ -45,7 +45,9 @@ DataRepositoryTaskAttribute::DataRepositoryTaskAttribute() :
     m_outputBucketHasBeenSet(false),
     m_outputPrefixHasBeenSet(false),
     m_enableCustomSrcPathHasBeenSet(false),
-    m_customSrcPathHasBeenSet(false)
+    m_customSrcPathHasBeenSet(false),
+    m_filePerSecHasBeenSet(false),
+    m_bytesPerSecHasBeenSet(false)
 {
 }
 
@@ -304,6 +306,26 @@ CoreInternalOutcome DataRepositoryTaskAttribute::Deserialize(const rapidjson::Va
         m_customSrcPathHasBeenSet = true;
     }
 
+    if (value.HasMember("FilePerSec") && !value["FilePerSec"].IsNull())
+    {
+        if (!value["FilePerSec"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `DataRepositoryTaskAttribute.FilePerSec` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_filePerSec = value["FilePerSec"].GetUint64();
+        m_filePerSecHasBeenSet = true;
+    }
+
+    if (value.HasMember("BytesPerSec") && !value["BytesPerSec"].IsNull())
+    {
+        if (!value["BytesPerSec"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `DataRepositoryTaskAttribute.BytesPerSec` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_bytesPerSec = value["BytesPerSec"].GetUint64();
+        m_bytesPerSecHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -509,6 +531,22 @@ void DataRepositoryTaskAttribute::ToJsonObject(rapidjson::Value &value, rapidjso
         string key = "CustomSrcPath";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_customSrcPath.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_filePerSecHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FilePerSec";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_filePerSec, allocator);
+    }
+
+    if (m_bytesPerSecHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BytesPerSec";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_bytesPerSec, allocator);
     }
 
 }
@@ -912,5 +950,37 @@ void DataRepositoryTaskAttribute::SetCustomSrcPath(const string& _customSrcPath)
 bool DataRepositoryTaskAttribute::CustomSrcPathHasBeenSet() const
 {
     return m_customSrcPathHasBeenSet;
+}
+
+uint64_t DataRepositoryTaskAttribute::GetFilePerSec() const
+{
+    return m_filePerSec;
+}
+
+void DataRepositoryTaskAttribute::SetFilePerSec(const uint64_t& _filePerSec)
+{
+    m_filePerSec = _filePerSec;
+    m_filePerSecHasBeenSet = true;
+}
+
+bool DataRepositoryTaskAttribute::FilePerSecHasBeenSet() const
+{
+    return m_filePerSecHasBeenSet;
+}
+
+uint64_t DataRepositoryTaskAttribute::GetBytesPerSec() const
+{
+    return m_bytesPerSec;
+}
+
+void DataRepositoryTaskAttribute::SetBytesPerSec(const uint64_t& _bytesPerSec)
+{
+    m_bytesPerSec = _bytesPerSec;
+    m_bytesPerSecHasBeenSet = true;
+}
+
+bool DataRepositoryTaskAttribute::BytesPerSecHasBeenSet() const
+{
+    return m_bytesPerSecHasBeenSet;
 }
 

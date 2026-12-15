@@ -49,19 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取字段Key
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return FieldKey 字段Key
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>条件字段名，须为该接口条件字段声明中已注册的 Key；与 Option、Value 组成叶子条件，Groups 为空时生效，未注册会返回字段未注册错误</p>
+                     * @return FieldKey <p>条件字段名，须为该接口条件字段声明中已注册的 Key；与 Option、Value 组成叶子条件，Groups 为空时生效，未注册会返回字段未注册错误</p>
                      * 
                      */
                     std::string GetFieldKey() const;
 
                     /**
-                     * 设置字段Key
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _fieldKey 字段Key
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 设置<p>条件字段名，须为该接口条件字段声明中已注册的 Key；与 Option、Value 组成叶子条件，Groups 为空时生效，未注册会返回字段未注册错误</p>
+                     * @param _fieldKey <p>条件字段名，须为该接口条件字段声明中已注册的 Key；与 Option、Value 组成叶子条件，Groups 为空时生效，未注册会返回字段未注册错误</p>
                      * 
                      */
                     void SetFieldKey(const std::string& _fieldKey);
@@ -74,19 +70,15 @@ namespace TencentCloud
                     bool FieldKeyHasBeenSet() const;
 
                     /**
-                     * 获取选项（eq:等于,neq:不等于,like,nlike,gt:大于,lt:小于,egt:大于等于,elt:小于等于）
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Option 选项（eq:等于,neq:不等于,like,nlike,gt:大于,lt:小于,egt:大于等于,elt:小于等于）
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>条件操作符。通用取值：eq、neq、like、nlike、ilike（包含文本，不区分大小写）、nilike、gt、lt、egt、elt、any（数组列）；like/ilike 按字面子串匹配，% 与 _ 会转义。具体字段可用操作符以该接口条件字段声明的子集为准，未声明的操作符会被拒绝</p>
+                     * @return Option <p>条件操作符。通用取值：eq、neq、like、nlike、ilike（包含文本，不区分大小写）、nilike、gt、lt、egt、elt、any（数组列）；like/ilike 按字面子串匹配，% 与 _ 会转义。具体字段可用操作符以该接口条件字段声明的子集为准，未声明的操作符会被拒绝</p>
                      * 
                      */
                     std::string GetOption() const;
 
                     /**
-                     * 设置选项（eq:等于,neq:不等于,like,nlike,gt:大于,lt:小于,egt:大于等于,elt:小于等于）
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _option 选项（eq:等于,neq:不等于,like,nlike,gt:大于,lt:小于,egt:大于等于,elt:小于等于）
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 设置<p>条件操作符。通用取值：eq、neq、like、nlike、ilike（包含文本，不区分大小写）、nilike、gt、lt、egt、elt、any（数组列）；like/ilike 按字面子串匹配，% 与 _ 会转义。具体字段可用操作符以该接口条件字段声明的子集为准，未声明的操作符会被拒绝</p>
+                     * @param _option <p>条件操作符。通用取值：eq、neq、like、nlike、ilike（包含文本，不区分大小写）、nilike、gt、lt、egt、elt、any（数组列）；like/ilike 按字面子串匹配，% 与 _ 会转义。具体字段可用操作符以该接口条件字段声明的子集为准，未声明的操作符会被拒绝</p>
                      * 
                      */
                     void SetOption(const std::string& _option);
@@ -99,19 +91,15 @@ namespace TencentCloud
                     bool OptionHasBeenSet() const;
 
                     /**
-                     * 获取值
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Value 值
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>条件值列表，同一条件多个值之间按 OR 连接（等价 IN 语义）；为空时该条件被跳过；模糊匹配时自动包裹 % 并转义通配符</p>
+                     * @return Value <p>条件值列表，同一条件多个值之间按 OR 连接（等价 IN 语义）；为空时该条件被跳过；模糊匹配时自动包裹 % 并转义通配符</p>
                      * 
                      */
                     std::vector<std::string> GetValue() const;
 
                     /**
-                     * 设置值
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _value 值
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 设置<p>条件值列表，同一条件多个值之间按 OR 连接（等价 IN 语义）；为空时该条件被跳过；模糊匹配时自动包裹 % 并转义通配符</p>
+                     * @param _value <p>条件值列表，同一条件多个值之间按 OR 连接（等价 IN 语义）；为空时该条件被跳过；模糊匹配时自动包裹 % 并转义通配符</p>
                      * 
                      */
                     void SetValue(const std::vector<std::string>& _value);
@@ -124,19 +112,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取嵌套条件组
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return Groups 嵌套条件组
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>嵌套条件组，递归引用本结构；非空时本节点为分组节点，组内条件由本节点的 RelateOption 连接，叶子节点传空数组</p>
+                     * @return Groups <p>嵌套条件组，递归引用本结构；非空时本节点为分组节点，组内条件由本节点的 RelateOption 连接，叶子节点传空数组</p>
                      * 
                      */
                     std::vector<std::shared_ptr<RulePayloadItem>> GetGroups() const;
 
                     /**
-                     * 设置嵌套条件组
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _groups 嵌套条件组
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 设置<p>嵌套条件组，递归引用本结构；非空时本节点为分组节点，组内条件由本节点的 RelateOption 连接，叶子节点传空数组</p>
+                     * @param _groups <p>嵌套条件组，递归引用本结构；非空时本节点为分组节点，组内条件由本节点的 RelateOption 连接，叶子节点传空数组</p>
                      * 
                      */
                     void SetGroups(const std::vector<std::shared_ptr<RulePayloadItem>>& _groups);
@@ -149,19 +133,15 @@ namespace TencentCloud
                     bool GroupsHasBeenSet() const;
 
                     /**
-                     * 获取RelateOption 关系操作符（and/or），用于根级别条件关系
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return RelateOption RelateOption 关系操作符（and/or），用于根级别条件关系
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>组内条件关系操作符，取值 and 或 or，用于当前节点下多个子条件（含嵌套组）的连接；子条件多于 1 个时必须显式指定</p>
+                     * @return RelateOption <p>组内条件关系操作符，取值 and 或 or，用于当前节点下多个子条件（含嵌套组）的连接；子条件多于 1 个时必须显式指定</p>
                      * 
                      */
                     std::string GetRelateOption() const;
 
                     /**
-                     * 设置RelateOption 关系操作符（and/or），用于根级别条件关系
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _relateOption RelateOption 关系操作符（and/or），用于根级别条件关系
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 设置<p>组内条件关系操作符，取值 and 或 or，用于当前节点下多个子条件（含嵌套组）的连接；子条件多于 1 个时必须显式指定</p>
+                     * @param _relateOption <p>组内条件关系操作符，取值 and 或 or，用于当前节点下多个子条件（含嵌套组）的连接；子条件多于 1 个时必须显式指定</p>
                      * 
                      */
                     void SetRelateOption(const std::string& _relateOption);
@@ -174,19 +154,15 @@ namespace TencentCloud
                     bool RelateOptionHasBeenSet() const;
 
                     /**
-                     * 获取值类型
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ValueType 值类型
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 获取<p>条件值类型，取值 string、int、float、bool、json；用于条件值的校验与转换</p>
+                     * @return ValueType <p>条件值类型，取值 string、int、float、bool、json；用于条件值的校验与转换</p>
                      * 
                      */
                     std::string GetValueType() const;
 
                     /**
-                     * 设置值类型
-注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _valueType 值类型
-注意：此字段可能返回 null，表示取不到有效值。
+                     * 设置<p>条件值类型，取值 string、int、float、bool、json；用于条件值的校验与转换</p>
+                     * @param _valueType <p>条件值类型，取值 string、int、float、bool、json；用于条件值的校验与转换</p>
                      * 
                      */
                     void SetValueType(const std::string& _valueType);
@@ -201,43 +177,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 字段Key
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>条件字段名，须为该接口条件字段声明中已注册的 Key；与 Option、Value 组成叶子条件，Groups 为空时生效，未注册会返回字段未注册错误</p>
                      */
                     std::string m_fieldKey;
                     bool m_fieldKeyHasBeenSet;
 
                     /**
-                     * 选项（eq:等于,neq:不等于,like,nlike,gt:大于,lt:小于,egt:大于等于,elt:小于等于）
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>条件操作符。通用取值：eq、neq、like、nlike、ilike（包含文本，不区分大小写）、nilike、gt、lt、egt、elt、any（数组列）；like/ilike 按字面子串匹配，% 与 _ 会转义。具体字段可用操作符以该接口条件字段声明的子集为准，未声明的操作符会被拒绝</p>
                      */
                     std::string m_option;
                     bool m_optionHasBeenSet;
 
                     /**
-                     * 值
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>条件值列表，同一条件多个值之间按 OR 连接（等价 IN 语义）；为空时该条件被跳过；模糊匹配时自动包裹 % 并转义通配符</p>
                      */
                     std::vector<std::string> m_value;
                     bool m_valueHasBeenSet;
 
                     /**
-                     * 嵌套条件组
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>嵌套条件组，递归引用本结构；非空时本节点为分组节点，组内条件由本节点的 RelateOption 连接，叶子节点传空数组</p>
                      */
                     std::vector<std::shared_ptr<RulePayloadItem>> m_groups;
                     bool m_groupsHasBeenSet;
 
                     /**
-                     * RelateOption 关系操作符（and/or），用于根级别条件关系
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>组内条件关系操作符，取值 and 或 or，用于当前节点下多个子条件（含嵌套组）的连接；子条件多于 1 个时必须显式指定</p>
                      */
                     std::string m_relateOption;
                     bool m_relateOptionHasBeenSet;
 
                     /**
-                     * 值类型
-注意：此字段可能返回 null，表示取不到有效值。
+                     * <p>条件值类型，取值 string、int、float、bool、json；用于条件值的校验与转换</p>
                      */
                     std::string m_valueType;
                     bool m_valueTypeHasBeenSet;

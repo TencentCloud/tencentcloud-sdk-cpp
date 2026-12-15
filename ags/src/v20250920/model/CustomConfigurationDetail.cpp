@@ -31,7 +31,10 @@ CustomConfigurationDetail::CustomConfigurationDetail() :
     m_resourcesHasBeenSet(false),
     m_probeHasBeenSet(false),
     m_dNSConfigHasBeenSet(false),
-    m_securityContextHasBeenSet(false)
+    m_securityContextHasBeenSet(false),
+    m_livenessProbeHasBeenSet(false),
+    m_restartPolicyHasBeenSet(false),
+    m_restartConfigHasBeenSet(false)
 {
 }
 
@@ -204,6 +207,50 @@ CoreInternalOutcome CustomConfigurationDetail::Deserialize(const rapidjson::Valu
         m_securityContextHasBeenSet = true;
     }
 
+    if (value.HasMember("LivenessProbe") && !value["LivenessProbe"].IsNull())
+    {
+        if (!value["LivenessProbe"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CustomConfigurationDetail.LivenessProbe` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_livenessProbe.Deserialize(value["LivenessProbe"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_livenessProbeHasBeenSet = true;
+    }
+
+    if (value.HasMember("RestartPolicy") && !value["RestartPolicy"].IsNull())
+    {
+        if (!value["RestartPolicy"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CustomConfigurationDetail.RestartPolicy` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_restartPolicy = string(value["RestartPolicy"].GetString());
+        m_restartPolicyHasBeenSet = true;
+    }
+
+    if (value.HasMember("RestartConfig") && !value["RestartConfig"].IsNull())
+    {
+        if (!value["RestartConfig"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `CustomConfigurationDetail.RestartConfig` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_restartConfig.Deserialize(value["RestartConfig"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_restartConfigHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -325,6 +372,32 @@ void CustomConfigurationDetail::ToJsonObject(rapidjson::Value &value, rapidjson:
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_securityContext.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_livenessProbeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LivenessProbe";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_livenessProbe.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_restartPolicyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RestartPolicy";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_restartPolicy.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_restartConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RestartConfig";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_restartConfig.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -504,5 +577,53 @@ void CustomConfigurationDetail::SetSecurityContext(const SecurityContext& _secur
 bool CustomConfigurationDetail::SecurityContextHasBeenSet() const
 {
     return m_securityContextHasBeenSet;
+}
+
+LivenessProbeConfiguration CustomConfigurationDetail::GetLivenessProbe() const
+{
+    return m_livenessProbe;
+}
+
+void CustomConfigurationDetail::SetLivenessProbe(const LivenessProbeConfiguration& _livenessProbe)
+{
+    m_livenessProbe = _livenessProbe;
+    m_livenessProbeHasBeenSet = true;
+}
+
+bool CustomConfigurationDetail::LivenessProbeHasBeenSet() const
+{
+    return m_livenessProbeHasBeenSet;
+}
+
+string CustomConfigurationDetail::GetRestartPolicy() const
+{
+    return m_restartPolicy;
+}
+
+void CustomConfigurationDetail::SetRestartPolicy(const string& _restartPolicy)
+{
+    m_restartPolicy = _restartPolicy;
+    m_restartPolicyHasBeenSet = true;
+}
+
+bool CustomConfigurationDetail::RestartPolicyHasBeenSet() const
+{
+    return m_restartPolicyHasBeenSet;
+}
+
+RestartConfiguration CustomConfigurationDetail::GetRestartConfig() const
+{
+    return m_restartConfig;
+}
+
+void CustomConfigurationDetail::SetRestartConfig(const RestartConfiguration& _restartConfig)
+{
+    m_restartConfig = _restartConfig;
+    m_restartConfigHasBeenSet = true;
+}
+
+bool CustomConfigurationDetail::RestartConfigHasBeenSet() const
+{
+    return m_restartConfigHasBeenSet;
 }
 

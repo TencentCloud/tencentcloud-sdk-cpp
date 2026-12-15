@@ -29,6 +29,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeQuotaOverviewRequest.h
   include/tencentcloud/ags/v20250920/model/CloudSkillSourceInput.h
   include/tencentcloud/ags/v20250920/model/CreatePreCacheImageTaskResponse.h
+  include/tencentcloud/ags/v20250920/model/RestartConfiguration.h
   include/tencentcloud/ags/v20250920/model/QuotaResourceInfo.h
   include/tencentcloud/ags/v20250920/model/CfsSpec.h
   include/tencentcloud/ags/v20250920/model/CreateVolumeRequest.h
@@ -94,6 +95,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DeletePreCacheImageCleanupPolicyRequest.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxToolListResponse.h
   include/tencentcloud/ags/v20250920/model/CosSource.h
+  include/tencentcloud/ags/v20250920/model/UpdateSandboxInstanceRequest.h
   include/tencentcloud/ags/v20250920/model/CreateSandboxSnapshotResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeGPUResourceGroupsResponse.h
   include/tencentcloud/ags/v20250920/model/DescribeQuotaOverviewResponse.h
@@ -124,7 +126,7 @@ set(ags_public_header_model
   include/tencentcloud/ags/v20250920/model/DescribeRegistryRequest.h
   include/tencentcloud/ags/v20250920/model/DeleteRegistryResponse.h
   include/tencentcloud/ags/v20250920/model/CreateDeploymentResponse.h
-  include/tencentcloud/ags/v20250920/model/UpdateSandboxInstanceRequest.h
+  include/tencentcloud/ags/v20250920/model/LivenessProbeConfiguration.h
   include/tencentcloud/ags/v20250920/model/DescribeSandboxInstanceListResponse.h
   include/tencentcloud/ags/v20250920/model/EventInfo.h
   include/tencentcloud/ags/v20250920/model/GetSkillPackageUploadURLResponse.h
@@ -273,6 +275,7 @@ set(ags_src
   src/v20250920/model/DescribeQuotaOverviewRequest.cpp
   src/v20250920/model/CloudSkillSourceInput.cpp
   src/v20250920/model/CreatePreCacheImageTaskResponse.cpp
+  src/v20250920/model/RestartConfiguration.cpp
   src/v20250920/model/QuotaResourceInfo.cpp
   src/v20250920/model/CfsSpec.cpp
   src/v20250920/model/CreateVolumeRequest.cpp
@@ -338,6 +341,7 @@ set(ags_src
   src/v20250920/model/DeletePreCacheImageCleanupPolicyRequest.cpp
   src/v20250920/model/DescribeSandboxToolListResponse.cpp
   src/v20250920/model/CosSource.cpp
+  src/v20250920/model/UpdateSandboxInstanceRequest.cpp
   src/v20250920/model/CreateSandboxSnapshotResponse.cpp
   src/v20250920/model/DescribeGPUResourceGroupsResponse.cpp
   src/v20250920/model/DescribeQuotaOverviewResponse.cpp
@@ -368,7 +372,7 @@ set(ags_src
   src/v20250920/model/DescribeRegistryRequest.cpp
   src/v20250920/model/DeleteRegistryResponse.cpp
   src/v20250920/model/CreateDeploymentResponse.cpp
-  src/v20250920/model/UpdateSandboxInstanceRequest.cpp
+  src/v20250920/model/LivenessProbeConfiguration.cpp
   src/v20250920/model/DescribeSandboxInstanceListResponse.cpp
   src/v20250920/model/EventInfo.cpp
   src/v20250920/model/GetSkillPackageUploadURLResponse.cpp

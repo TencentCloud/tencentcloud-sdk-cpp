@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取版本：clb-waf, spart-waf
-                     * @return Edition 版本：clb-waf, spart-waf
+                     * 获取版本：clb-waf, sparta-waf
+                     * @return Edition 版本：clb-waf, sparta-waf
                      * 
                      */
                     std::string GetEdition() const;
 
                     /**
-                     * 设置版本：clb-waf, spart-waf
-                     * @param _edition 版本：clb-waf, spart-waf
+                     * 设置版本：clb-waf, sparta-waf
+                     * @param _edition 版本：clb-waf, sparta-waf
                      * 
                      */
                     void SetEdition(const std::string& _edition);
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_valueHasBeenSet;
 
                     /**
-                     * 版本：clb-waf, spart-waf
+                     * 版本：clb-waf, sparta-waf
                      */
                     std::string m_edition;
                     bool m_editionHasBeenSet;

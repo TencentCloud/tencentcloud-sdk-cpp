@@ -48,43 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取源站类型，取值有：
-<li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li>
-<li>COS：腾讯云 COS 对象存储源站；</li>
-<li>AWS_S3：AWS S3 对象存储源站；</li>
-<li>ORIGIN_GROUP：源站组类型源站；</li>
-<li>VOD：云点播；</li>
-<li>SPACE：源站卸载，当前仅白名单开放；</li>
-<li>LB：负载均衡，当前仅白名单开放。</li>
-                     * @return OriginType 源站类型，取值有：
-<li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li>
-<li>COS：腾讯云 COS 对象存储源站；</li>
-<li>AWS_S3：AWS S3 对象存储源站；</li>
-<li>ORIGIN_GROUP：源站组类型源站；</li>
-<li>VOD：云点播；</li>
-<li>SPACE：源站卸载，当前仅白名单开放；</li>
-<li>LB：负载均衡，当前仅白名单开放。</li>
+                     * 获取<p>源站类型，取值有：</p><li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li><li>COS：腾讯云 COS 对象存储源站；</li><li>AWS_S3：AWS S3 对象存储源站；</li><li>ORIGIN_GROUP：源站组类型源站；</li><li>VOD：云点播；</li><li>SPACE：源站卸载，当前仅白名单开放；</li><li>LB：负载均衡，当前仅白名单开放。</li>
+                     * @return OriginType <p>源站类型，取值有：</p><li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li><li>COS：腾讯云 COS 对象存储源站；</li><li>AWS_S3：AWS S3 对象存储源站；</li><li>ORIGIN_GROUP：源站组类型源站；</li><li>VOD：云点播；</li><li>SPACE：源站卸载，当前仅白名单开放；</li><li>LB：负载均衡，当前仅白名单开放。</li>
                      * 
                      */
                     std::string GetOriginType() const;
 
                     /**
-                     * 设置源站类型，取值有：
-<li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li>
-<li>COS：腾讯云 COS 对象存储源站；</li>
-<li>AWS_S3：AWS S3 对象存储源站；</li>
-<li>ORIGIN_GROUP：源站组类型源站；</li>
-<li>VOD：云点播；</li>
-<li>SPACE：源站卸载，当前仅白名单开放；</li>
-<li>LB：负载均衡，当前仅白名单开放。</li>
-                     * @param _originType 源站类型，取值有：
-<li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li>
-<li>COS：腾讯云 COS 对象存储源站；</li>
-<li>AWS_S3：AWS S3 对象存储源站；</li>
-<li>ORIGIN_GROUP：源站组类型源站；</li>
-<li>VOD：云点播；</li>
-<li>SPACE：源站卸载，当前仅白名单开放；</li>
-<li>LB：负载均衡，当前仅白名单开放。</li>
+                     * 设置<p>源站类型，取值有：</p><li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li><li>COS：腾讯云 COS 对象存储源站；</li><li>AWS_S3：AWS S3 对象存储源站；</li><li>ORIGIN_GROUP：源站组类型源站；</li><li>VOD：云点播；</li><li>SPACE：源站卸载，当前仅白名单开放；</li><li>LB：负载均衡，当前仅白名单开放。</li>
+                     * @param _originType <p>源站类型，取值有：</p><li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li><li>COS：腾讯云 COS 对象存储源站；</li><li>AWS_S3：AWS S3 对象存储源站；</li><li>ORIGIN_GROUP：源站组类型源站；</li><li>VOD：云点播；</li><li>SPACE：源站卸载，当前仅白名单开放；</li><li>LB：负载均衡，当前仅白名单开放。</li>
                      * 
                      */
                     void SetOriginType(const std::string& _originType);
@@ -97,43 +69,15 @@ namespace TencentCloud
                     bool OriginTypeHasBeenSet() const;
 
                     /**
-                     * 获取源站地址，根据 OriginType 的取值分为以下情况：
-<li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li>
-<li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li>
-<li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li>
-<li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；如果引用了其它站点的源站组，格式为{源站组 ID}@{ZoneID}。例如：og-testorigin@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li>
-<li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
-                     * @return Origin 源站地址，根据 OriginType 的取值分为以下情况：
-<li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li>
-<li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li>
-<li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li>
-<li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；如果引用了其它站点的源站组，格式为{源站组 ID}@{ZoneID}。例如：og-testorigin@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li>
-<li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
+                     * 获取<p>源站地址，根据 OriginType 的取值分为以下情况：</p><li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li><li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li><li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li><li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；支持跨站点引用其他站点的源站组 ID</li><li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li><li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；支持跨站点引用其他站点的负载均衡实例 ID；</li><li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
+                     * @return Origin <p>源站地址，根据 OriginType 的取值分为以下情况：</p><li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li><li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li><li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li><li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；支持跨站点引用其他站点的源站组 ID</li><li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li><li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；支持跨站点引用其他站点的负载均衡实例 ID；</li><li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
                      * 
                      */
                     std::string GetOrigin() const;
 
                     /**
-                     * 设置源站地址，根据 OriginType 的取值分为以下情况：
-<li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li>
-<li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li>
-<li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li>
-<li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；如果引用了其它站点的源站组，格式为{源站组 ID}@{ZoneID}。例如：og-testorigin@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li>
-<li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
-                     * @param _origin 源站地址，根据 OriginType 的取值分为以下情况：
-<li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li>
-<li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li>
-<li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li>
-<li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；如果引用了其它站点的源站组，格式为{源站组 ID}@{ZoneID}。例如：og-testorigin@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li>
-<li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
+                     * 设置<p>源站地址，根据 OriginType 的取值分为以下情况：</p><li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li><li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li><li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li><li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；支持跨站点引用其他站点的源站组 ID</li><li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li><li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；支持跨站点引用其他站点的负载均衡实例 ID；</li><li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
+                     * @param _origin <p>源站地址，根据 OriginType 的取值分为以下情况：</p><li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li><li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li><li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li><li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；支持跨站点引用其他站点的源站组 ID</li><li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li><li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；支持跨站点引用其他站点的负载均衡实例 ID；</li><li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
                      * 
                      */
                     void SetOrigin(const std::string& _origin);
@@ -146,15 +90,15 @@ namespace TencentCloud
                     bool OriginHasBeenSet() const;
 
                     /**
-                     * 获取备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。
-                     * @return BackupOrigin 备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。
+                     * 获取<p>备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。</p>
+                     * @return BackupOrigin <p>备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。</p>
                      * 
                      */
                     std::string GetBackupOrigin() const;
 
                     /**
-                     * 设置备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。
-                     * @param _backupOrigin 备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。
+                     * 设置<p>备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。</p>
+                     * @param _backupOrigin <p>备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。</p>
                      * 
                      */
                     void SetBackupOrigin(const std::string& _backupOrigin);
@@ -167,23 +111,15 @@ namespace TencentCloud
                     bool BackupOriginHasBeenSet() const;
 
                     /**
-                     * 获取指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：
-<li>on：使用私有鉴权；</li>
-<li>off：不使用私有鉴权。</li>不填写时，默认值为off。
-                     * @return PrivateAccess 指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：
-<li>on：使用私有鉴权；</li>
-<li>off：不使用私有鉴权。</li>不填写时，默认值为off。
+                     * 获取<p>指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：</p><li>on：使用私有鉴权；</li><li>off：不使用私有鉴权。</li>不填写时，默认值为off。
+                     * @return PrivateAccess <p>指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：</p><li>on：使用私有鉴权；</li><li>off：不使用私有鉴权。</li>不填写时，默认值为off。
                      * 
                      */
                     std::string GetPrivateAccess() const;
 
                     /**
-                     * 设置指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：
-<li>on：使用私有鉴权；</li>
-<li>off：不使用私有鉴权。</li>不填写时，默认值为off。
-                     * @param _privateAccess 指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：
-<li>on：使用私有鉴权；</li>
-<li>off：不使用私有鉴权。</li>不填写时，默认值为off。
+                     * 设置<p>指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：</p><li>on：使用私有鉴权；</li><li>off：不使用私有鉴权。</li>不填写时，默认值为off。
+                     * @param _privateAccess <p>指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：</p><li>on：使用私有鉴权；</li><li>off：不使用私有鉴权。</li>不填写时，默认值为off。
                      * 
                      */
                     void SetPrivateAccess(const std::string& _privateAccess);
@@ -196,15 +132,15 @@ namespace TencentCloud
                     bool PrivateAccessHasBeenSet() const;
 
                     /**
-                     * 获取私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
-                     * @return PrivateParameters 私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
+                     * 获取<p>私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。</p>
+                     * @return PrivateParameters <p>私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。</p>
                      * 
                      */
                     std::vector<PrivateParameter> GetPrivateParameters() const;
 
                     /**
-                     * 设置私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
-                     * @param _privateParameters 私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
+                     * 设置<p>私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。</p>
+                     * @param _privateParameters <p>私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。</p>
                      * 
                      */
                     void SetPrivateParameters(const std::vector<PrivateParameter>& _privateParameters);
@@ -217,27 +153,15 @@ namespace TencentCloud
                     bool PrivateParametersHasBeenSet() const;
 
                     /**
-                     * 获取自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。
-当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。
-当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。
-当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。
-                     * @return HostHeader 自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。
-当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。
-当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。
-当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。
+                     * 获取<p>自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。<br>当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。<br>当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。<br>当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。</p>
+                     * @return HostHeader <p>自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。<br>当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。<br>当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。<br>当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。</p>
                      * 
                      */
                     std::string GetHostHeader() const;
 
                     /**
-                     * 设置自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。
-当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。
-当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。
-当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。
-                     * @param _hostHeader 自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。
-当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。
-当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。
-当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。
+                     * 设置<p>自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。<br>当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。<br>当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。<br>当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。</p>
+                     * @param _hostHeader <p>自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。<br>当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。<br>当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。<br>当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。</p>
                      * 
                      */
                     void SetHostHeader(const std::string& _hostHeader);
@@ -250,15 +174,15 @@ namespace TencentCloud
                     bool HostHeaderHasBeenSet() const;
 
                     /**
-                     * 获取VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。
-                     * @return VodeoSubAppId VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。
+                     * 获取<p>VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。</p>
+                     * @return VodeoSubAppId <p>VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。</p>
                      * @deprecated
                      */
                     int64_t GetVodeoSubAppId() const;
 
                     /**
-                     * 设置VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。
-                     * @param _vodeoSubAppId VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。
+                     * 设置<p>VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。</p>
+                     * @param _vodeoSubAppId <p>VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。</p>
                      * @deprecated
                      */
                     void SetVodeoSubAppId(const int64_t& _vodeoSubAppId);
@@ -271,23 +195,15 @@ namespace TencentCloud
                     bool VodeoSubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： 
-<li>All：当前应用下所有存储桶；</li> 
-<li>Bucket：指定的某一个存储桶。</li>
-                     * @return VodeoDistributionRange VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： 
-<li>All：当前应用下所有存储桶；</li> 
-<li>Bucket：指定的某一个存储桶。</li>
+                     * 获取<p>VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： </p><li>All：当前应用下所有存储桶；</li> <li>Bucket：指定的某一个存储桶。</li>
+                     * @return VodeoDistributionRange <p>VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： </p><li>All：当前应用下所有存储桶；</li> <li>Bucket：指定的某一个存储桶。</li>
                      * @deprecated
                      */
                     std::string GetVodeoDistributionRange() const;
 
                     /**
-                     * 设置VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： 
-<li>All：当前应用下所有存储桶；</li> 
-<li>Bucket：指定的某一个存储桶。</li>
-                     * @param _vodeoDistributionRange VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： 
-<li>All：当前应用下所有存储桶；</li> 
-<li>Bucket：指定的某一个存储桶。</li>
+                     * 设置<p>VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： </p><li>All：当前应用下所有存储桶；</li> <li>Bucket：指定的某一个存储桶。</li>
+                     * @param _vodeoDistributionRange <p>VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： </p><li>All：当前应用下所有存储桶；</li> <li>Bucket：指定的某一个存储桶。</li>
                      * @deprecated
                      */
                     void SetVodeoDistributionRange(const std::string& _vodeoDistributionRange);
@@ -300,15 +216,15 @@ namespace TencentCloud
                     bool VodeoDistributionRangeHasBeenSet() const;
 
                     /**
-                     * 获取VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。
-                     * @return VodeoBucketId VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。
+                     * 获取<p>VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。</p>
+                     * @return VodeoBucketId <p>VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。</p>
                      * @deprecated
                      */
                     std::string GetVodeoBucketId() const;
 
                     /**
-                     * 设置VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。
-                     * @param _vodeoBucketId VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。
+                     * 设置<p>VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。</p>
+                     * @param _vodeoBucketId <p>VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。</p>
                      * @deprecated
                      */
                     void SetVodeoBucketId(const std::string& _vodeoBucketId);
@@ -321,15 +237,15 @@ namespace TencentCloud
                     bool VodeoBucketIdHasBeenSet() const;
 
                     /**
-                     * 获取云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。
-                     * @return VodOriginScope 云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。
+                     * 获取<p>云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。</p>
+                     * @return VodOriginScope <p>云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。</p>
                      * 
                      */
                     std::string GetVodOriginScope() const;
 
                     /**
-                     * 设置云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。
-                     * @param _vodOriginScope 云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。
+                     * 设置<p>云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。</p>
+                     * @param _vodOriginScope <p>云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。</p>
                      * 
                      */
                     void SetVodOriginScope(const std::string& _vodOriginScope);
@@ -342,15 +258,15 @@ namespace TencentCloud
                     bool VodOriginScopeHasBeenSet() const;
 
                     /**
-                     * 获取VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
-                     * @return VodBucketId VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
+                     * 获取<p>VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。</p>
+                     * @return VodBucketId <p>VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。</p>
                      * 
                      */
                     std::string GetVodBucketId() const;
 
                     /**
-                     * 设置VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
-                     * @param _vodBucketId VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
+                     * 设置<p>VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。</p>
+                     * @param _vodBucketId <p>VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。</p>
                      * 
                      */
                     void SetVodBucketId(const std::string& _vodBucketId);
@@ -365,88 +281,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 源站类型，取值有：
-<li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li>
-<li>COS：腾讯云 COS 对象存储源站；</li>
-<li>AWS_S3：AWS S3 对象存储源站；</li>
-<li>ORIGIN_GROUP：源站组类型源站；</li>
-<li>VOD：云点播；</li>
-<li>SPACE：源站卸载，当前仅白名单开放；</li>
-<li>LB：负载均衡，当前仅白名单开放。</li>
+                     * <p>源站类型，取值有：</p><li>IP_DOMAIN：IPV4、IPV6 或域名类型源站；</li><li>COS：腾讯云 COS 对象存储源站；</li><li>AWS_S3：AWS S3 对象存储源站；</li><li>ORIGIN_GROUP：源站组类型源站；</li><li>VOD：云点播；</li><li>SPACE：源站卸载，当前仅白名单开放；</li><li>LB：负载均衡，当前仅白名单开放。</li>
                      */
                     std::string m_originType;
                     bool m_originTypeHasBeenSet;
 
                     /**
-                     * 源站地址，根据 OriginType 的取值分为以下情况：
-<li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li>
-<li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li>
-<li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li>
-<li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；如果引用了其它站点的源站组，格式为{源站组 ID}@{ZoneID}。例如：og-testorigin@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li>
-<li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy；</li>
-<li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
+                     * <p>源站地址，根据 OriginType 的取值分为以下情况：</p><li>当 OriginType = IP_DOMAIN 时，该参数为 IPv4、IPv6 地址或域名；</li><li>当 OriginType = COS 时，该参数为 COS 桶的访问域名；</li><li>当 OriginType = AWS_S3，该参数为 S3 桶的访问域名；</li><li>当 OriginType = ORIGIN_GROUP 时，该参数为源站组 ID；支持跨站点引用其他站点的源站组 ID</li><li>当 OriginType = VOD 时，该参数为云点播应用 ID；</li><li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；支持跨站点引用其他站点的负载均衡实例 ID；</li><li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
                      */
                     std::string m_origin;
                     bool m_originHasBeenSet;
 
                     /**
-                     * 备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。
+                     * <p>备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。</p>
                      */
                     std::string m_backupOrigin;
                     bool m_backupOriginHasBeenSet;
 
                     /**
-                     * 指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：
-<li>on：使用私有鉴权；</li>
-<li>off：不使用私有鉴权。</li>不填写时，默认值为off。
+                     * <p>指定是否允许访问私有对象存储源站，该参数仅当源站类型 OriginType = COS 或 AWS_S3 时会生效，取值有：</p><li>on：使用私有鉴权；</li><li>off：不使用私有鉴权。</li>不填写时，默认值为off。
                      */
                     std::string m_privateAccess;
                     bool m_privateAccessHasBeenSet;
 
                     /**
-                     * 私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
+                     * <p>私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。</p>
                      */
                     std::vector<PrivateParameter> m_privateParameters;
                     bool m_privateParametersHasBeenSet;
 
                     /**
-                     * 自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。
-当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。
-当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。
-当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。
+                     * <p>自定义回源 HOST 头，该参数仅当 OriginType = IP_DOMAIN 时生效。当 OriginType 是其它类型源站时，不需要传入该参数，否则会报错。<br>当 OriginType = COS 或 AWS_S3 时，回源 HOST 头将与源站域名保持一致。<br>当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。<br>当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。</p>
                      */
                     std::string m_hostHeader;
                     bool m_hostHeaderHasBeenSet;
 
                     /**
-                     * VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。
+                     * <p>VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。</p>
                      */
                     int64_t m_vodeoSubAppId;
                     bool m_vodeoSubAppIdHasBeenSet;
 
                     /**
-                     * VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： 
-<li>All：当前应用下所有存储桶；</li> 
-<li>Bucket：指定的某一个存储桶。</li>
+                     * <p>VODEO 分发范围，该参数当 OriginType = VODEO 时必填。取值有： </p><li>All：当前应用下所有存储桶；</li> <li>Bucket：指定的某一个存储桶。</li>
                      */
                     std::string m_vodeoDistributionRange;
                     bool m_vodeoDistributionRangeHasBeenSet;
 
                     /**
-                     * VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。
+                     * <p>VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。</p>
                      */
                     std::string m_vodeoBucketId;
                     bool m_vodeoBucketIdHasBeenSet;
 
                     /**
-                     * 云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。
+                     * <p>云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。</p>
                      */
                     std::string m_vodOriginScope;
                     bool m_vodOriginScopeHasBeenSet;
 
                     /**
-                     * VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
+                     * <p>VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。</p>
                      */
                     std::string m_vodBucketId;
                     bool m_vodBucketIdHasBeenSet;

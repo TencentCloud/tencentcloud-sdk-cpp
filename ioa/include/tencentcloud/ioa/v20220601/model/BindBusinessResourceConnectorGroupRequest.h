@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
-                     * @return ServiceId 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
+                     * 获取<p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
+                     * @return ServiceId <p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
                      * 
                      */
                     int64_t GetServiceId() const;
 
                     /**
-                     * 设置要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
-                     * @param _serviceId 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
+                     * 设置<p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
+                     * @param _serviceId <p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
                      * 
                      */
                     void SetServiceId(const int64_t& _serviceId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ServiceIdHasBeenSet() const;
 
                     /**
-                     * 获取业务资源要绑定的连接器id
-                     * @return ConnectorGroupId 业务资源要绑定的连接器id
+                     * 获取<p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
+                     * @return ConnectorGroupId <p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
                      * 
                      */
                     std::string GetConnectorGroupId() const;
 
                     /**
-                     * 设置业务资源要绑定的连接器id
-                     * @param _connectorGroupId 业务资源要绑定的连接器id
+                     * 设置<p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
+                     * @param _connectorGroupId <p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
                      * 
                      */
                     void SetConnectorGroupId(const std::string& _connectorGroupId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
+                     * <p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
                      */
                     int64_t m_serviceId;
                     bool m_serviceIdHasBeenSet;
 
                     /**
-                     * 业务资源要绑定的连接器id
+                     * <p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
                      */
                     std::string m_connectorGroupId;
                     bool m_connectorGroupIdHasBeenSet;

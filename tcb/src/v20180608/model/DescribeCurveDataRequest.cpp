@@ -31,7 +31,8 @@ DescribeCurveDataRequest::DescribeCurveDataRequest() :
     m_wxAppIdHasBeenSet(false),
     m_subresourceIDHasBeenSet(false),
     m_thirdResourceHasBeenSet(false),
-    m_periodHasBeenSet(false)
+    m_periodHasBeenSet(false),
+    m_resourcesHasBeenSet(false)
 {
 }
 
@@ -112,6 +113,21 @@ string DescribeCurveDataRequest::ToJsonString() const
         string key = "Period";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_period, allocator);
+    }
+
+    if (m_resourcesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Resources";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_resources.begin(); itr != m_resources.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
     }
 
 
@@ -264,6 +280,22 @@ void DescribeCurveDataRequest::SetPeriod(const uint64_t& _period)
 bool DescribeCurveDataRequest::PeriodHasBeenSet() const
 {
     return m_periodHasBeenSet;
+}
+
+vector<CurveResource> DescribeCurveDataRequest::GetResources() const
+{
+    return m_resources;
+}
+
+void DescribeCurveDataRequest::SetResources(const vector<CurveResource>& _resources)
+{
+    m_resources = _resources;
+    m_resourcesHasBeenSet = true;
+}
+
+bool DescribeCurveDataRequest::ResourcesHasBeenSet() const
+{
+    return m_resourcesHasBeenSet;
 }
 
 

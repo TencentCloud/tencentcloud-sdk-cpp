@@ -89,6 +89,7 @@ set(es_public_header_model
   include/tencentcloud/es/v20180416/model/TagInfo.h
   include/tencentcloud/es/v20180416/model/DescribeClusterSnapshotRequest.h
   include/tencentcloud/es/v20180416/model/MetricMapByIndexId.h
+  include/tencentcloud/es/v20180416/model/UpdateServerlessDiRequest.h
   include/tencentcloud/es/v20180416/model/UpdateInstancePublicAccessResponse.h
   include/tencentcloud/es/v20180416/model/DescribeAutoScaleDiskInfoResponse.h
   include/tencentcloud/es/v20180416/model/DescribeInstancesResponse.h
@@ -157,6 +158,7 @@ set(es_public_header_model
   include/tencentcloud/es/v20180416/model/UpdateServerlessInstanceResponse.h
   include/tencentcloud/es/v20180416/model/RequestInstancesByGetRequest.h
   include/tencentcloud/es/v20180416/model/DescribeForceMergeTaskRequest.h
+  include/tencentcloud/es/v20180416/model/UpdateServerlessDiResponse.h
   include/tencentcloud/es/v20180416/model/QueryIpTraceLogResponse.h
   include/tencentcloud/es/v20180416/model/EventTypeInfo.h
   include/tencentcloud/es/v20180416/model/SubTaskDetail.h
@@ -199,6 +201,7 @@ set(es_public_header_model
   include/tencentcloud/es/v20180416/model/DescribeIndexListResponse.h
   include/tencentcloud/es/v20180416/model/StopLogstashPipelinesRequest.h
   include/tencentcloud/es/v20180416/model/DescribeClusterDiskRangeRequest.h
+  include/tencentcloud/es/v20180416/model/DiSinkServerless.h
   include/tencentcloud/es/v20180416/model/UpgradeLicenseResponse.h
   include/tencentcloud/es/v20180416/model/DescribeLogstashInstanceOperationsRequest.h
   include/tencentcloud/es/v20180416/model/QueryIpTraceLogRequest.h
@@ -424,6 +427,7 @@ set(es_src
   src/v20180416/model/TagInfo.cpp
   src/v20180416/model/DescribeClusterSnapshotRequest.cpp
   src/v20180416/model/MetricMapByIndexId.cpp
+  src/v20180416/model/UpdateServerlessDiRequest.cpp
   src/v20180416/model/UpdateInstancePublicAccessResponse.cpp
   src/v20180416/model/DescribeAutoScaleDiskInfoResponse.cpp
   src/v20180416/model/DescribeInstancesResponse.cpp
@@ -492,6 +496,7 @@ set(es_src
   src/v20180416/model/UpdateServerlessInstanceResponse.cpp
   src/v20180416/model/RequestInstancesByGetRequest.cpp
   src/v20180416/model/DescribeForceMergeTaskRequest.cpp
+  src/v20180416/model/UpdateServerlessDiResponse.cpp
   src/v20180416/model/QueryIpTraceLogResponse.cpp
   src/v20180416/model/EventTypeInfo.cpp
   src/v20180416/model/SubTaskDetail.cpp
@@ -534,6 +539,7 @@ set(es_src
   src/v20180416/model/DescribeIndexListResponse.cpp
   src/v20180416/model/StopLogstashPipelinesRequest.cpp
   src/v20180416/model/DescribeClusterDiskRangeRequest.cpp
+  src/v20180416/model/DiSinkServerless.cpp
   src/v20180416/model/UpgradeLicenseResponse.cpp
   src/v20180416/model/DescribeLogstashInstanceOperationsRequest.cpp
   src/v20180416/model/QueryIpTraceLogRequest.cpp

@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CUDA版本信息
-                     * @return CUDA CUDA版本信息
+                     * 获取<p>CUDA版本信息</p>
+                     * @return CUDA <p>CUDA版本信息</p>
                      * 
                      */
                     DriverVersion GetCUDA() const;
 
                     /**
-                     * 设置CUDA版本信息
-                     * @param _cUDA CUDA版本信息
+                     * 设置<p>CUDA版本信息</p>
+                     * @param _cUDA <p>CUDA版本信息</p>
                      * 
                      */
                     void SetCUDA(const DriverVersion& _cUDA);
@@ -71,15 +71,15 @@ namespace TencentCloud
                     bool CUDAHasBeenSet() const;
 
                     /**
-                     * 获取cuDNN版本信息
-                     * @return CUDNN cuDNN版本信息
+                     * 获取<p>cuDNN版本信息</p>
+                     * @return CUDNN <p>cuDNN版本信息</p>
                      * 
                      */
                     CUDNN GetCUDNN() const;
 
                     /**
-                     * 设置cuDNN版本信息
-                     * @param _cUDNN cuDNN版本信息
+                     * 设置<p>cuDNN版本信息</p>
+                     * @param _cUDNN <p>cuDNN版本信息</p>
                      * 
                      */
                     void SetCUDNN(const CUDNN& _cUDNN);
@@ -92,15 +92,15 @@ namespace TencentCloud
                     bool CUDNNHasBeenSet() const;
 
                     /**
-                     * 获取自定义GPU驱动信息
-                     * @return CustomDriver 自定义GPU驱动信息
+                     * 获取<p>自定义GPU驱动信息</p>
+                     * @return CustomDriver <p>自定义GPU驱动信息</p>
                      * 
                      */
                     CustomDriver GetCustomDriver() const;
 
                     /**
-                     * 设置自定义GPU驱动信息
-                     * @param _customDriver 自定义GPU驱动信息
+                     * 设置<p>自定义GPU驱动信息</p>
+                     * @param _customDriver <p>自定义GPU驱动信息</p>
                      * 
                      */
                     void SetCustomDriver(const CustomDriver& _customDriver);
@@ -113,15 +113,15 @@ namespace TencentCloud
                     bool CustomDriverHasBeenSet() const;
 
                     /**
-                     * 获取GPU驱动版本信息
-                     * @return Driver GPU驱动版本信息
+                     * 获取<p>GPU驱动版本信息</p>
+                     * @return Driver <p>GPU驱动版本信息</p>
                      * 
                      */
                     DriverVersion GetDriver() const;
 
                     /**
-                     * 设置GPU驱动版本信息
-                     * @param _driver GPU驱动版本信息
+                     * 设置<p>GPU驱动版本信息</p>
+                     * @param _driver <p>GPU驱动版本信息</p>
                      * 
                      */
                     void SetDriver(const DriverVersion& _driver);
@@ -134,15 +134,15 @@ namespace TencentCloud
                     bool DriverHasBeenSet() const;
 
                     /**
-                     * 获取是否启用MIG特性
-                     * @return MIGEnable 是否启用MIG特性
+                     * 获取<p>是否启用MIG特性</p>
+                     * @return MIGEnable <p>是否启用MIG特性</p>
                      * 
                      */
                     bool GetMIGEnable() const;
 
                     /**
-                     * 设置是否启用MIG特性
-                     * @param _mIGEnable 是否启用MIG特性
+                     * 设置<p>是否启用MIG特性</p>
+                     * @param _mIGEnable <p>是否启用MIG特性</p>
                      * 
                      */
                     void SetMIGEnable(const bool& _mIGEnable);
@@ -157,31 +157,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CUDA版本信息
+                     * <p>CUDA版本信息</p>
                      */
                     DriverVersion m_cUDA;
                     bool m_cUDAHasBeenSet;
 
                     /**
-                     * cuDNN版本信息
+                     * <p>cuDNN版本信息</p>
                      */
                     CUDNN m_cUDNN;
                     bool m_cUDNNHasBeenSet;
 
                     /**
-                     * 自定义GPU驱动信息
+                     * <p>自定义GPU驱动信息</p>
                      */
                     CustomDriver m_customDriver;
                     bool m_customDriverHasBeenSet;
 
                     /**
-                     * GPU驱动版本信息
+                     * <p>GPU驱动版本信息</p>
                      */
                     DriverVersion m_driver;
                     bool m_driverHasBeenSet;
 
                     /**
-                     * 是否启用MIG特性
+                     * <p>是否启用MIG特性</p>
                      */
                     bool m_mIGEnable;
                     bool m_mIGEnableHasBeenSet;

@@ -65,10 +65,10 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取删除的规则ID
+                     * 获取删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
-                     * @return RuleId 删除的规则ID
+                     * @return RuleId 删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
                      * 
@@ -76,10 +76,10 @@ namespace TencentCloud
                     std::string GetRuleId() const;
 
                     /**
-                     * 设置删除的规则ID
+                     * 设置删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
-                     * @param _ruleId 删除的规则ID
+                     * @param _ruleId 删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
                      * 
@@ -148,7 +148,7 @@ namespace TencentCloud
                     bool m_domainHasBeenSet;
 
                     /**
-                     * 删除的规则ID
+                     * 删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
                      */

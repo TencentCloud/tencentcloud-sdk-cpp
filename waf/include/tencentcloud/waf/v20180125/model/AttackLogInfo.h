@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取攻击日志的详情内容
-                     * @return Content 攻击日志的详情内容
+                     * 获取<p>攻击日志的详情内容</p>
+                     * @return Content <p>攻击日志的详情内容</p>
                      * 
                      */
                     std::string GetContent() const;
 
                     /**
-                     * 设置攻击日志的详情内容
-                     * @param _content 攻击日志的详情内容
+                     * 设置<p>攻击日志的详情内容</p>
+                     * @param _content <p>攻击日志的详情内容</p>
                      * 
                      */
                     void SetContent(const std::string& _content);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ContentHasBeenSet() const;
 
                     /**
-                     * 获取CLS返回内容
-                     * @return FileName CLS返回内容
+                     * 获取<p>日志文件名称</p>
+                     * @return FileName <p>日志文件名称</p>
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
-                     * 设置CLS返回内容
-                     * @param _fileName CLS返回内容
+                     * 设置<p>日志文件名称</p>
+                     * @param _fileName <p>日志文件名称</p>
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool FileNameHasBeenSet() const;
 
                     /**
-                     * 获取CLS返回内容
-                     * @return Source CLS返回内容
+                     * 获取<p>日志来源</p>
+                     * @return Source <p>日志来源</p>
                      * 
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置CLS返回内容
-                     * @param _source CLS返回内容
+                     * 设置<p>日志来源</p>
+                     * @param _source <p>日志来源</p>
                      * 
                      */
                     void SetSource(const std::string& _source);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取CLS返回内容
-                     * @return TimeStamp CLS返回内容
+                     * 获取<p>日志时间</p>
+                     * @return TimeStamp <p>日志时间</p>
                      * 
                      */
                     std::string GetTimeStamp() const;
 
                     /**
-                     * 设置CLS返回内容
-                     * @param _timeStamp CLS返回内容
+                     * 设置<p>日志时间</p>
+                     * @param _timeStamp <p>日志时间</p>
                      * 
                      */
                     void SetTimeStamp(const std::string& _timeStamp);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 攻击日志的详情内容
+                     * <p>攻击日志的详情内容</p>
                      */
                     std::string m_content;
                     bool m_contentHasBeenSet;
 
                     /**
-                     * CLS返回内容
+                     * <p>日志文件名称</p>
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;
 
                     /**
-                     * CLS返回内容
+                     * <p>日志来源</p>
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * CLS返回内容
+                     * <p>日志时间</p>
                      */
                     std::string m_timeStamp;
                     bool m_timeStampHasBeenSet;

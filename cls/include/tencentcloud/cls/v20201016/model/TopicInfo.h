@@ -658,6 +658,27 @@ namespace TencentCloud
                      */
                     bool NewBillingModeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否开启查询记录日志</p>
+                     * @return EnableClsAuditLog <p>是否开启查询记录日志</p>
+                     * 
+                     */
+                    bool GetEnableClsAuditLog() const;
+
+                    /**
+                     * 设置<p>是否开启查询记录日志</p>
+                     * @param _enableClsAuditLog <p>是否开启查询记录日志</p>
+                     * 
+                     */
+                    void SetEnableClsAuditLog(const bool& _enableClsAuditLog);
+
+                    /**
+                     * 判断参数 EnableClsAuditLog 是否已赋值
+                     * @return EnableClsAuditLog 是否已赋值
+                     * 
+                     */
+                    bool EnableClsAuditLogHasBeenSet() const;
+
                 private:
 
                     /**
@@ -833,6 +854,12 @@ namespace TencentCloud
                      */
                     uint64_t m_newBillingMode;
                     bool m_newBillingModeHasBeenSet;
+
+                    /**
+                     * <p>是否开启查询记录日志</p>
+                     */
+                    bool m_enableClsAuditLog;
+                    bool m_enableClsAuditLogHasBeenSet;
 
                 };
             }

@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/tcb/v20180608/model/CurveDataItem.h>
 
 
 namespace TencentCloud
@@ -155,6 +156,20 @@ namespace TencentCloud
                      */
                     bool StatisticsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>批量返回的资源的监控曲线列表</p>
+                     * @return CurveDataList <p>批量返回的资源的监控曲线列表</p>
+                     * 
+                     */
+                    std::vector<CurveDataItem> GetCurveDataList() const;
+
+                    /**
+                     * 判断参数 CurveDataList 是否已赋值
+                     * @return CurveDataList 是否已赋值
+                     * 
+                     */
+                    bool CurveDataListHasBeenSet() const;
+
                 private:
 
                     /**
@@ -204,6 +219,12 @@ namespace TencentCloud
                      */
                     std::string m_statistics;
                     bool m_statisticsHasBeenSet;
+
+                    /**
+                     * <p>批量返回的资源的监控曲线列表</p>
+                     */
+                    std::vector<CurveDataItem> m_curveDataList;
+                    bool m_curveDataListHasBeenSet;
 
                 };
             }

@@ -404,6 +404,27 @@ namespace TencentCloud
                      */
                     bool MessageHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否开启删除保护</p>
+                     * @return DeleteProtected <p>是否开启删除保护</p>
+                     * 
+                     */
+                    bool GetDeleteProtected() const;
+
+                    /**
+                     * 设置<p>是否开启删除保护</p>
+                     * @param _deleteProtected <p>是否开启删除保护</p>
+                     * 
+                     */
+                    void SetDeleteProtected(const bool& _deleteProtected);
+
+                    /**
+                     * 判断参数 DeleteProtected 是否已赋值
+                     * @return DeleteProtected 是否已赋值
+                     * 
+                     */
+                    bool DeleteProtectedHasBeenSet() const;
+
                 private:
 
                     /**
@@ -507,6 +528,12 @@ namespace TencentCloud
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;
+
+                    /**
+                     * <p>是否开启删除保护</p>
+                     */
+                    bool m_deleteProtected;
+                    bool m_deleteProtectedHasBeenSet;
 
                 };
             }

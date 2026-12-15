@@ -27,7 +27,11 @@ AddShellScriptTaskRequest::AddShellScriptTaskRequest() :
     m_hostUUIDListHasBeenSet(false),
     m_customTaskNameHasBeenSet(false),
     m_shellFileListHasBeenSet(false),
-    m_timeOutHasBeenSet(false)
+    m_timeOutHasBeenSet(false),
+    m_cycleHasBeenSet(false),
+    m_startDateHasBeenSet(false),
+    m_endDateHasBeenSet(false),
+    m_executeTypeHasBeenSet(false)
 {
 }
 
@@ -88,6 +92,39 @@ string AddShellScriptTaskRequest::ToJsonString() const
         string key = "TimeOut";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_timeOut, allocator);
+    }
+
+    if (m_cycleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Cycle";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_cycle.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_startDateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StartDate";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_startDate.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_endDateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EndDate";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_endDate.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_executeTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExecuteType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_executeType, allocator);
     }
 
 
@@ -176,6 +213,70 @@ void AddShellScriptTaskRequest::SetTimeOut(const int64_t& _timeOut)
 bool AddShellScriptTaskRequest::TimeOutHasBeenSet() const
 {
     return m_timeOutHasBeenSet;
+}
+
+Cycle AddShellScriptTaskRequest::GetCycle() const
+{
+    return m_cycle;
+}
+
+void AddShellScriptTaskRequest::SetCycle(const Cycle& _cycle)
+{
+    m_cycle = _cycle;
+    m_cycleHasBeenSet = true;
+}
+
+bool AddShellScriptTaskRequest::CycleHasBeenSet() const
+{
+    return m_cycleHasBeenSet;
+}
+
+string AddShellScriptTaskRequest::GetStartDate() const
+{
+    return m_startDate;
+}
+
+void AddShellScriptTaskRequest::SetStartDate(const string& _startDate)
+{
+    m_startDate = _startDate;
+    m_startDateHasBeenSet = true;
+}
+
+bool AddShellScriptTaskRequest::StartDateHasBeenSet() const
+{
+    return m_startDateHasBeenSet;
+}
+
+string AddShellScriptTaskRequest::GetEndDate() const
+{
+    return m_endDate;
+}
+
+void AddShellScriptTaskRequest::SetEndDate(const string& _endDate)
+{
+    m_endDate = _endDate;
+    m_endDateHasBeenSet = true;
+}
+
+bool AddShellScriptTaskRequest::EndDateHasBeenSet() const
+{
+    return m_endDateHasBeenSet;
+}
+
+int64_t AddShellScriptTaskRequest::GetExecuteType() const
+{
+    return m_executeType;
+}
+
+void AddShellScriptTaskRequest::SetExecuteType(const int64_t& _executeType)
+{
+    m_executeType = _executeType;
+    m_executeTypeHasBeenSet = true;
+}
+
+bool AddShellScriptTaskRequest::ExecuteTypeHasBeenSet() const
+{
+    return m_executeTypeHasBeenSet;
 }
 
 

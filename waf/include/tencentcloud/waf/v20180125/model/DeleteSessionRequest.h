@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取clb-waf 或者 sprta-waf
-                     * @return Edition clb-waf 或者 sprta-waf
+                     * 获取clb-waf 或者 sparta-waf
+                     * @return Edition clb-waf 或者 sparta-waf
                      * 
                      */
                     std::string GetEdition() const;
 
                     /**
-                     * 设置clb-waf 或者 sprta-waf
-                     * @param _edition clb-waf 或者 sprta-waf
+                     * 设置clb-waf 或者 sparta-waf
+                     * @param _edition clb-waf 或者 sparta-waf
                      * 
                      */
                     void SetEdition(const std::string& _edition);
@@ -114,7 +114,7 @@ namespace TencentCloud
                     bool m_domainHasBeenSet;
 
                     /**
-                     * clb-waf 或者 sprta-waf
+                     * clb-waf 或者 sparta-waf
                      */
                     std::string m_edition;
                     bool m_editionHasBeenSet;

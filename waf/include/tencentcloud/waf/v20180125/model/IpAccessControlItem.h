@@ -216,15 +216,15 @@ namespace TencentCloud
                     bool ValidStatusHasBeenSet() const;
 
                     /**
-                     * 获取55000001
-                     * @return RuleId 55000001
+                     * 获取黑白名单规则ID
+                     * @return RuleId 黑白名单规则ID
                      * 
                      */
                     uint64_t GetRuleId() const;
 
                     /**
-                     * 设置55000001
-                     * @param _ruleId 55000001
+                     * 设置黑白名单规则ID
+                     * @param _ruleId 黑白名单规则ID
                      * 
                      */
                     void SetRuleId(const uint64_t& _ruleId);
@@ -392,7 +392,7 @@ namespace TencentCloud
                     bool m_validStatusHasBeenSet;
 
                     /**
-                     * 55000001
+                     * 黑白名单规则ID
                      */
                     uint64_t m_ruleId;
                     bool m_ruleIdHasBeenSet;

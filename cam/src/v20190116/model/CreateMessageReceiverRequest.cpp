@@ -24,8 +24,8 @@ using namespace std;
 
 CreateMessageReceiverRequest::CreateMessageReceiverRequest() :
     m_nameHasBeenSet(false),
-    m_countryCodeHasBeenSet(false),
     m_emailHasBeenSet(false),
+    m_countryCodeHasBeenSet(false),
     m_phoneNumberHasBeenSet(false),
     m_remarkHasBeenSet(false)
 {
@@ -46,20 +46,20 @@ string CreateMessageReceiverRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_name.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_countryCodeHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "CountryCode";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_countryCode.c_str(), allocator).Move(), allocator);
-    }
-
     if (m_emailHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "Email";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_email.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_countryCodeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CountryCode";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_countryCode.c_str(), allocator).Move(), allocator);
     }
 
     if (m_phoneNumberHasBeenSet)
@@ -102,22 +102,6 @@ bool CreateMessageReceiverRequest::NameHasBeenSet() const
     return m_nameHasBeenSet;
 }
 
-string CreateMessageReceiverRequest::GetCountryCode() const
-{
-    return m_countryCode;
-}
-
-void CreateMessageReceiverRequest::SetCountryCode(const string& _countryCode)
-{
-    m_countryCode = _countryCode;
-    m_countryCodeHasBeenSet = true;
-}
-
-bool CreateMessageReceiverRequest::CountryCodeHasBeenSet() const
-{
-    return m_countryCodeHasBeenSet;
-}
-
 string CreateMessageReceiverRequest::GetEmail() const
 {
     return m_email;
@@ -132,6 +116,22 @@ void CreateMessageReceiverRequest::SetEmail(const string& _email)
 bool CreateMessageReceiverRequest::EmailHasBeenSet() const
 {
     return m_emailHasBeenSet;
+}
+
+string CreateMessageReceiverRequest::GetCountryCode() const
+{
+    return m_countryCode;
+}
+
+void CreateMessageReceiverRequest::SetCountryCode(const string& _countryCode)
+{
+    m_countryCode = _countryCode;
+    m_countryCodeHasBeenSet = true;
+}
+
+bool CreateMessageReceiverRequest::CountryCodeHasBeenSet() const
+{
+    return m_countryCodeHasBeenSet;
 }
 
 string CreateMessageReceiverRequest::GetPhoneNumber() const

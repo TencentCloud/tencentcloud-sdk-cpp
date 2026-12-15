@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取账户分响应对象集合
-                     * @return Items 账户分响应对象集合
+                     * 获取<p>账户分组响应对象集合</p>
+                     * @return Items <p>账户分组响应对象集合</p>
                      * 
                      */
                     std::vector<DescribeAccountGroupsData> GetItems() const;
 
                     /**
-                     * 设置账户分响应对象集合
-                     * @param _items 账户分响应对象集合
+                     * 设置<p>账户分组响应对象集合</p>
+                     * @param _items <p>账户分组响应对象集合</p>
                      * 
                      */
                     void SetItems(const std::vector<DescribeAccountGroupsData>& _items);
@@ -93,7 +93,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 账户分响应对象集合
+                     * <p>账户分组响应对象集合</p>
                      */
                     std::vector<DescribeAccountGroupsData> m_items;
                     bool m_itemsHasBeenSet;

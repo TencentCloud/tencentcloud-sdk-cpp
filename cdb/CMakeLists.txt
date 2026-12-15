@@ -69,6 +69,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/DescribeInstanceParamRecordsRequest.h
   include/tencentcloud/cdb/v20170320/model/StopRollbackResponse.h
   include/tencentcloud/cdb/v20170320/model/CreateCdbProxyAddressRequest.h
+  include/tencentcloud/cdb/v20170320/model/UnlockAccountRequest.h
   include/tencentcloud/cdb/v20170320/model/DeleteRotationPasswordResponse.h
   include/tencentcloud/cdb/v20170320/model/AnalyzeAuditLogsRequest.h
   include/tencentcloud/cdb/v20170320/model/ModifyBackupEncryptionStatusResponse.h
@@ -78,6 +79,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/ProxyAllocation.h
   include/tencentcloud/cdb/v20170320/model/DescribeCageListResponse.h
   include/tencentcloud/cdb/v20170320/model/StopCpuExpandRequest.h
+  include/tencentcloud/cdb/v20170320/model/LockAccountResponse.h
   include/tencentcloud/cdb/v20170320/model/DescribeInstancePasswordComplexityRequest.h
   include/tencentcloud/cdb/v20170320/model/ModifyDBInstanceNameRequest.h
   include/tencentcloud/cdb/v20170320/model/TagInfoUnit.h
@@ -463,6 +465,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/OpenDBInstanceEncryptionResponse.h
   include/tencentcloud/cdb/v20170320/model/CdbZoneDataResult.h
   include/tencentcloud/cdb/v20170320/model/SqlFileInfo.h
+  include/tencentcloud/cdb/v20170320/model/UpgradeCDBProxyVersionRequest.h
   include/tencentcloud/cdb/v20170320/model/RoGroupAttr.h
   include/tencentcloud/cdb/v20170320/model/UpgradeCDBProxyVersionResponse.h
   include/tencentcloud/cdb/v20170320/model/ModifyAccountDescriptionRequest.h
@@ -493,6 +496,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/Parameter.h
   include/tencentcloud/cdb/v20170320/model/RollbackInstancesInfo.h
   include/tencentcloud/cdb/v20170320/model/DeleteTimeWindowRequest.h
+  include/tencentcloud/cdb/v20170320/model/LockAccountRequest.h
   include/tencentcloud/cdb/v20170320/model/SwitchCDBProxyResponse.h
   include/tencentcloud/cdb/v20170320/model/RestartDBInstancesRequest.h
   include/tencentcloud/cdb/v20170320/model/AggregationCondition.h
@@ -500,7 +504,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/DeleteBackupRequest.h
   include/tencentcloud/cdb/v20170320/model/ModifyNameOrDescByDpIdRequest.h
   include/tencentcloud/cdb/v20170320/model/UpgradeDBInstanceResponse.h
-  include/tencentcloud/cdb/v20170320/model/UpgradeCDBProxyVersionRequest.h
+  include/tencentcloud/cdb/v20170320/model/UnlockAccountResponse.h
   include/tencentcloud/cdb/v20170320/model/DeleteAuditRuleTemplatesResponse.h
   include/tencentcloud/cdb/v20170320/model/DescribeDeviceMonitorInfoResponse.h
   include/tencentcloud/cdb/v20170320/model/InstanceChargePrepaid.h
@@ -559,6 +563,7 @@ set(cdb_src
   src/v20170320/model/DescribeInstanceParamRecordsRequest.cpp
   src/v20170320/model/StopRollbackResponse.cpp
   src/v20170320/model/CreateCdbProxyAddressRequest.cpp
+  src/v20170320/model/UnlockAccountRequest.cpp
   src/v20170320/model/DeleteRotationPasswordResponse.cpp
   src/v20170320/model/AnalyzeAuditLogsRequest.cpp
   src/v20170320/model/ModifyBackupEncryptionStatusResponse.cpp
@@ -568,6 +573,7 @@ set(cdb_src
   src/v20170320/model/ProxyAllocation.cpp
   src/v20170320/model/DescribeCageListResponse.cpp
   src/v20170320/model/StopCpuExpandRequest.cpp
+  src/v20170320/model/LockAccountResponse.cpp
   src/v20170320/model/DescribeInstancePasswordComplexityRequest.cpp
   src/v20170320/model/ModifyDBInstanceNameRequest.cpp
   src/v20170320/model/TagInfoUnit.cpp
@@ -953,6 +959,7 @@ set(cdb_src
   src/v20170320/model/OpenDBInstanceEncryptionResponse.cpp
   src/v20170320/model/CdbZoneDataResult.cpp
   src/v20170320/model/SqlFileInfo.cpp
+  src/v20170320/model/UpgradeCDBProxyVersionRequest.cpp
   src/v20170320/model/RoGroupAttr.cpp
   src/v20170320/model/UpgradeCDBProxyVersionResponse.cpp
   src/v20170320/model/ModifyAccountDescriptionRequest.cpp
@@ -983,6 +990,7 @@ set(cdb_src
   src/v20170320/model/Parameter.cpp
   src/v20170320/model/RollbackInstancesInfo.cpp
   src/v20170320/model/DeleteTimeWindowRequest.cpp
+  src/v20170320/model/LockAccountRequest.cpp
   src/v20170320/model/SwitchCDBProxyResponse.cpp
   src/v20170320/model/RestartDBInstancesRequest.cpp
   src/v20170320/model/AggregationCondition.cpp
@@ -990,7 +998,7 @@ set(cdb_src
   src/v20170320/model/DeleteBackupRequest.cpp
   src/v20170320/model/ModifyNameOrDescByDpIdRequest.cpp
   src/v20170320/model/UpgradeDBInstanceResponse.cpp
-  src/v20170320/model/UpgradeCDBProxyVersionRequest.cpp
+  src/v20170320/model/UnlockAccountResponse.cpp
   src/v20170320/model/DeleteAuditRuleTemplatesResponse.cpp
   src/v20170320/model/DescribeDeviceMonitorInfoResponse.cpp
   src/v20170320/model/InstanceChargePrepaid.cpp

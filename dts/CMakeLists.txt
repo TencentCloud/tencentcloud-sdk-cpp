@@ -79,6 +79,7 @@ set(dts_public_header_model
   include/tencentcloud/dts/v20211206/model/CreateCheckSyncJobRequest.h
   include/tencentcloud/dts/v20211206/model/StopSyncCompareRequest.h
   include/tencentcloud/dts/v20211206/model/DescribeModifyCheckSyncJobResultResponse.h
+  include/tencentcloud/dts/v20211206/model/CompareKeyValuePairOpt.h
   include/tencentcloud/dts/v20211206/model/StartModifySyncJobResponse.h
   include/tencentcloud/dts/v20211206/model/DescribeSubscribeReturnableRequest.h
   include/tencentcloud/dts/v20211206/model/DescribeMigrationDetailRequest.h
@@ -406,6 +407,7 @@ set(dts_src
   src/v20211206/model/CreateCheckSyncJobRequest.cpp
   src/v20211206/model/StopSyncCompareRequest.cpp
   src/v20211206/model/DescribeModifyCheckSyncJobResultResponse.cpp
+  src/v20211206/model/CompareKeyValuePairOpt.cpp
   src/v20211206/model/StartModifySyncJobResponse.cpp
   src/v20211206/model/DescribeSubscribeReturnableRequest.cpp
   src/v20211206/model/DescribeMigrationDetailRequest.cpp

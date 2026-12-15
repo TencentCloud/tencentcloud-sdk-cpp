@@ -37,7 +37,8 @@ HPCCluster::HPCCluster() :
     m_confirmDeadlineHasBeenSet(false),
     m_statusReasonHasBeenSet(false),
     m_isolateTimeHasBeenSet(false),
-    m_messageHasBeenSet(false)
+    m_messageHasBeenSet(false),
+    m_deleteProtectedHasBeenSet(false)
 {
 }
 
@@ -226,6 +227,16 @@ CoreInternalOutcome HPCCluster::Deserialize(const rapidjson::Value &value)
         m_messageHasBeenSet = true;
     }
 
+    if (value.HasMember("DeleteProtected") && !value["DeleteProtected"].IsNull())
+    {
+        if (!value["DeleteProtected"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `HPCCluster.DeleteProtected` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_deleteProtected = value["DeleteProtected"].GetBool();
+        m_deleteProtectedHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -374,6 +385,14 @@ void HPCCluster::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allo
         string key = "Message";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_message.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_deleteProtectedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeleteProtected";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_deleteProtected, allocator);
     }
 
 }
@@ -649,5 +668,21 @@ void HPCCluster::SetMessage(const string& _message)
 bool HPCCluster::MessageHasBeenSet() const
 {
     return m_messageHasBeenSet;
+}
+
+bool HPCCluster::GetDeleteProtected() const
+{
+    return m_deleteProtected;
+}
+
+void HPCCluster::SetDeleteProtected(const bool& _deleteProtected)
+{
+    m_deleteProtected = _deleteProtected;
+    m_deleteProtectedHasBeenSet = true;
+}
+
+bool HPCCluster::DeleteProtectedHasBeenSet() const
+{
+    return m_deleteProtectedHasBeenSet;
 }
 

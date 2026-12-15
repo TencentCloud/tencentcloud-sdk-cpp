@@ -199,8 +199,8 @@ namespace TencentCloud
                     bool WatermarkHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
-                     * @return Electron <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
+                     * 获取<p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
+                     * @return Electron <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
                      * 
                      */
                     GeneralCardWarnInfo GetElectron() const;
@@ -281,7 +281,7 @@ namespace TencentCloud
                     bool m_watermarkHasBeenSet;
 
                     /**
-                     * <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
+                     * <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
                      */
                     GeneralCardWarnInfo m_electron;
                     bool m_electronHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 会话统计的维度信息,可以多个维度
+                * 会话统计维度定义。
                 */
                 class StatDimension : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取维度名称，目前仅支持：SqlTag。
-                     * @return Dimension 维度名称，目前仅支持：SqlTag。
+                     * 获取<p>维度名称，目前仅支持：SqlTag。</p>
+                     * @return Dimension <p>维度名称，目前仅支持：SqlTag。</p>
                      * 
                      */
                     std::string GetDimension() const;
 
                     /**
-                     * 设置维度名称，目前仅支持：SqlTag。
-                     * @param _dimension 维度名称，目前仅支持：SqlTag。
+                     * 设置<p>维度名称，目前仅支持：SqlTag。</p>
+                     * @param _dimension <p>维度名称，目前仅支持：SqlTag。</p>
                      * 
                      */
                     void SetDimension(const std::string& _dimension);
@@ -68,35 +68,15 @@ namespace TencentCloud
                     bool DimensionHasBeenSet() const;
 
                     /**
-                     * 获取SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
-                     * @return Data SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+                     * 获取<p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
+                     * @return Data <p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
                      * 
                      */
                     std::vector<std::string> GetData() const;
 
                     /**
-                     * 设置SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
-                     * @param _data SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+                     * 设置<p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
+                     * @param _data <p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
                      * 
                      */
                     void SetData(const std::vector<std::string>& _data);
@@ -111,18 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 维度名称，目前仅支持：SqlTag。
+                     * <p>维度名称，目前仅支持：SqlTag。</p>
                      */
                     std::string m_dimension;
                     bool m_dimensionHasBeenSet;
 
                     /**
-                     * SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+                     * <p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
                      */
                     std::vector<std::string> m_data;
                     bool m_dataHasBeenSet;

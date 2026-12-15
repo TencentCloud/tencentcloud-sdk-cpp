@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>资源队列ID</p>
-                     * @return Id <p>资源队列ID</p>
+                     * 获取资源队列ID
+                     * @return Id 资源队列ID
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置<p>资源队列ID</p>
-                     * @param _id <p>资源队列ID</p>
+                     * 设置资源队列ID
+                     * @param _id 资源队列ID
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>分区编码</p>
-                     * @return PartitionCode <p>分区编码</p>
+                     * 获取分区编码
+                     * @return PartitionCode 分区编码
                      * 
                      */
                     std::string GetPartitionCode() const;
 
                     /**
-                     * 设置<p>分区编码</p>
-                     * @param _partitionCode <p>分区编码</p>
+                     * 设置分区编码
+                     * @param _partitionCode 分区编码
                      * 
                      */
                     void SetPartitionCode(const std::string& _partitionCode);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool PartitionCodeHasBeenSet() const;
 
                     /**
-                     * 获取<p>队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic</p>
-                     * @return QueueName <p>队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic</p>
+                     * 获取队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic
+                     * @return QueueName 队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic
                      * 
                      */
                     std::string GetQueueName() const;
 
                     /**
-                     * 设置<p>队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic</p>
-                     * @param _queueName <p>队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic</p>
+                     * 设置队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic
+                     * @param _queueName 队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic
                      * 
                      */
                     void SetQueueName(const std::string& _queueName);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool QueueNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复</p>
-                     * @return Alias <p>队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复</p>
+                     * 获取队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复
+                     * @return Alias 队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复
                      * 
                      */
                     std::string GetAlias() const;
 
                     /**
-                     * 设置<p>队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复</p>
-                     * @param _alias <p>队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复</p>
+                     * 设置队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复
+                     * @param _alias 队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复
                      * 
                      */
                     void SetAlias(const std::string& _alias);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool AliasHasBeenSet() const;
 
                     /**
-                     * 获取<p>队列描述</p>
-                     * @return Description <p>队列描述</p>
+                     * 获取队列描述
+                     * @return Description 队列描述
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置<p>队列描述</p>
-                     * @param _description <p>队列描述</p>
+                     * 设置队列描述
+                     * @param _description 队列描述
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取<p>资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
-                     * @return ResourceUsages <p>资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+                     * 获取资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
+                     * @return ResourceUsages 资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
                      * 
                      */
                     std::vector<ResourceUsage> GetResourceUsages() const;
 
                     /**
-                     * 设置<p>资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
-                     * @param _resourceUsages <p>资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+                     * 设置资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
+                     * @param _resourceUsages 资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
                      * 
                      */
                     void SetResourceUsages(const std::vector<ResourceUsage>& _resourceUsages);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool ResourceUsagesHasBeenSet() const;
 
                     /**
-                     * 获取<p>队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
-                     * @return QueueType <p>队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+                     * 获取队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
+                     * @return QueueType 队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
                      * 
                      */
                     int64_t GetQueueType() const;
 
                     /**
-                     * 设置<p>队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
-                     * @param _queueType <p>队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+                     * 设置队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
+                     * @param _queueType 队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
                      * 
                      */
                     void SetQueueType(const int64_t& _queueType);
@@ -235,43 +235,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>资源队列ID</p>
+                     * 资源队列ID
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>分区编码</p>
+                     * 分区编码
                      */
                     std::string m_partitionCode;
                     bool m_partitionCodeHasBeenSet;
 
                     /**
-                     * <p>队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic</p>
+                     * 队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic
                      */
                     std::string m_queueName;
                     bool m_queueNameHasBeenSet;
 
                     /**
-                     * <p>队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复</p>
+                     * 队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复
                      */
                     std::string m_alias;
                     bool m_aliasHasBeenSet;
 
                     /**
-                     * <p>队列描述</p>
+                     * 队列描述
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * <p>资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+                     * 资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
                      */
                     std::vector<ResourceUsage> m_resourceUsages;
                     bool m_resourceUsagesHasBeenSet;
 
                     /**
-                     * <p>队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+                     * 队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
                      */
                     int64_t m_queueType;
                     bool m_queueTypeHasBeenSet;

@@ -569,15 +569,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取forever
-                     * @return JobType forever
+                     * 获取定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
+                     * @return JobType 定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
                      * 
                      */
                     std::string GetJobType() const;
 
                     /**
-                     * 设置forever
-                     * @param _jobType forever
+                     * 设置定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
+                     * @param _jobType 定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
                      * 
                      */
                     void SetJobType(const std::string& _jobType);
@@ -590,15 +590,15 @@ namespace TencentCloud
                     bool JobTypeHasBeenSet() const;
 
                     /**
-                     * 获取无
-                     * @return JobDateTime 无
+                     * 获取定时或周期任务时间配置
+                     * @return JobDateTime 定时或周期任务时间配置
                      * 
                      */
                     JobDateTime GetJobDateTime() const;
 
                     /**
-                     * 设置无
-                     * @param _jobDateTime 无
+                     * 设置定时或周期任务时间配置
+                     * @param _jobDateTime 定时或周期任务时间配置
                      * 
                      */
                     void SetJobDateTime(const JobDateTime& _jobDateTime);
@@ -611,15 +611,15 @@ namespace TencentCloud
                     bool JobDateTimeHasBeenSet() const;
 
                     /**
-                     * 获取0
-                     * @return ExpireTime 0
+                     * 获取规则过期时间（秒级Unix时间戳），0表示永不过期
+                     * @return ExpireTime 规则过期时间（秒级Unix时间戳），0表示永不过期
                      * 
                      */
                     uint64_t GetExpireTime() const;
 
                     /**
-                     * 设置0
-                     * @param _expireTime 0
+                     * 设置规则过期时间（秒级Unix时间戳），0表示永不过期
+                     * @param _expireTime 规则过期时间（秒级Unix时间戳），0表示永不过期
                      * 
                      */
                     void SetExpireTime(const uint64_t& _expireTime);
@@ -805,19 +805,19 @@ namespace TencentCloud
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * forever
+                     * 定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
                      */
                     std::string m_jobType;
                     bool m_jobTypeHasBeenSet;
 
                     /**
-                     * 无
+                     * 定时或周期任务时间配置
                      */
                     JobDateTime m_jobDateTime;
                     bool m_jobDateTimeHasBeenSet;
 
                     /**
-                     * 0
+                     * 规则过期时间（秒级Unix时间戳），0表示永不过期
                      */
                     uint64_t m_expireTime;
                     bool m_expireTimeHasBeenSet;
