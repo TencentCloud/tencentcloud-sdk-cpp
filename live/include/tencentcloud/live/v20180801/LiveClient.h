@@ -275,6 +275,8 @@
 #include <tencentcloud/live/v20180801/model/DescribeDeliverBandwidthListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverLogDownListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverLogDownListResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeDomainBlackWhiteIpListRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeDomainBlackWhiteIpListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeGroupProIspPlayInfoListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeGroupProIspPlayInfoListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeHttpStatusInfoListRequest.h>
@@ -981,6 +983,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeDeliverLogDownListResponse> DescribeDeliverLogDownListOutcome;
                 typedef std::future<DescribeDeliverLogDownListOutcome> DescribeDeliverLogDownListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeDeliverLogDownListRequest&, DescribeDeliverLogDownListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDeliverLogDownListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDomainBlackWhiteIpListResponse> DescribeDomainBlackWhiteIpListOutcome;
+                typedef std::future<DescribeDomainBlackWhiteIpListOutcome> DescribeDomainBlackWhiteIpListOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeDomainBlackWhiteIpListRequest&, DescribeDomainBlackWhiteIpListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDomainBlackWhiteIpListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeGroupProIspPlayInfoListResponse> DescribeGroupProIspPlayInfoListOutcome;
                 typedef std::future<DescribeGroupProIspPlayInfoListOutcome> DescribeGroupProIspPlayInfoListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeGroupProIspPlayInfoListRequest&, DescribeGroupProIspPlayInfoListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeGroupProIspPlayInfoListAsyncHandler;
@@ -2660,6 +2665,15 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
                 DescribeDeliverLogDownListOutcome DescribeDeliverLogDownList(const Model::DescribeDeliverLogDownListRequest &request);
                 void DescribeDeliverLogDownListAsync(const Model::DescribeDeliverLogDownListRequest& request, const DescribeDeliverLogDownListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeDeliverLogDownListOutcomeCallable DescribeDeliverLogDownListCallable(const Model::DescribeDeliverLogDownListRequest& request);
+
+                /**
+                 *获取播放域名，ip 访问控制，黑白名单信息。
+                 * @param req DescribeDomainBlackWhiteIpListRequest
+                 * @return DescribeDomainBlackWhiteIpListOutcome
+                 */
+                DescribeDomainBlackWhiteIpListOutcome DescribeDomainBlackWhiteIpList(const Model::DescribeDomainBlackWhiteIpListRequest &request);
+                void DescribeDomainBlackWhiteIpListAsync(const Model::DescribeDomainBlackWhiteIpListRequest& request, const DescribeDomainBlackWhiteIpListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDomainBlackWhiteIpListOutcomeCallable DescribeDomainBlackWhiteIpListCallable(const Model::DescribeDomainBlackWhiteIpListRequest& request);
 
                 /**
                  *该接口为监控数据接口，数据采集及统计方式与计费数据不同，仅供运营分析使用，不能用于计费对账参考。

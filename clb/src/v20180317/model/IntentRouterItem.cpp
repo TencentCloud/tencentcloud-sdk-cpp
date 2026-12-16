@@ -28,7 +28,8 @@ IntentRouterItem::IntentRouterItem() :
     m_statusHasBeenSet(false),
     m_tiersHasBeenSet(false),
     m_decisionModelConfigHasBeenSet(false),
-    m_updatedTimeHasBeenSet(false)
+    m_updatedTimeHasBeenSet(false),
+    m_decisionThresholdHasBeenSet(false)
 {
 }
 
@@ -134,6 +135,16 @@ CoreInternalOutcome IntentRouterItem::Deserialize(const rapidjson::Value &value)
         m_updatedTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("DecisionThreshold") && !value["DecisionThreshold"].IsNull())
+    {
+        if (!value["DecisionThreshold"].IsLosslessDouble())
+        {
+            return CoreInternalOutcome(Core::Error("response `IntentRouterItem.DecisionThreshold` IsLosslessDouble=false incorrectly").SetRequestId(requestId));
+        }
+        m_decisionThreshold = value["DecisionThreshold"].GetDouble();
+        m_decisionThresholdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -211,6 +222,14 @@ void IntentRouterItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document
         string key = "UpdatedTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_updatedTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_decisionThresholdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DecisionThreshold";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_decisionThreshold, allocator);
     }
 
 }
@@ -342,5 +361,21 @@ void IntentRouterItem::SetUpdatedTime(const string& _updatedTime)
 bool IntentRouterItem::UpdatedTimeHasBeenSet() const
 {
     return m_updatedTimeHasBeenSet;
+}
+
+double IntentRouterItem::GetDecisionThreshold() const
+{
+    return m_decisionThreshold;
+}
+
+void IntentRouterItem::SetDecisionThreshold(const double& _decisionThreshold)
+{
+    m_decisionThreshold = _decisionThreshold;
+    m_decisionThresholdHasBeenSet = true;
+}
+
+bool IntentRouterItem::DecisionThresholdHasBeenSet() const
+{
+    return m_decisionThresholdHasBeenSet;
 }
 

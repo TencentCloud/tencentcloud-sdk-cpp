@@ -22,7 +22,8 @@ using namespace std;
 
 TierItem::TierItem() :
     m_modelsHasBeenSet(false),
-    m_tierNameHasBeenSet(false)
+    m_tierNameHasBeenSet(false),
+    m_tierDescriptionHasBeenSet(false)
 {
 }
 
@@ -54,6 +55,16 @@ CoreInternalOutcome TierItem::Deserialize(const rapidjson::Value &value)
         m_tierNameHasBeenSet = true;
     }
 
+    if (value.HasMember("TierDescription") && !value["TierDescription"].IsNull())
+    {
+        if (!value["TierDescription"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TierItem.TierDescription` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_tierDescription = string(value["TierDescription"].GetString());
+        m_tierDescriptionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -80,6 +91,14 @@ void TierItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "TierName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_tierName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_tierDescriptionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TierDescription";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_tierDescription.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -115,5 +134,21 @@ void TierItem::SetTierName(const string& _tierName)
 bool TierItem::TierNameHasBeenSet() const
 {
     return m_tierNameHasBeenSet;
+}
+
+string TierItem::GetTierDescription() const
+{
+    return m_tierDescription;
+}
+
+void TierItem::SetTierDescription(const string& _tierDescription)
+{
+    m_tierDescription = _tierDescription;
+    m_tierDescriptionHasBeenSet = true;
+}
+
+bool TierItem::TierDescriptionHasBeenSet() const
+{
+    return m_tierDescriptionHasBeenSet;
 }
 

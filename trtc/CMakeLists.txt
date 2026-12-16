@@ -34,7 +34,7 @@ set(trtc_public_header_model
   include/tencentcloud/trtc/v20190722/model/AsyncTTSTextSegment.h
   include/tencentcloud/trtc/v20190722/model/McuRecordParams.h
   include/tencentcloud/trtc/v20190722/model/MixLayout.h
-  include/tencentcloud/trtc/v20190722/model/McuVideoParams.h
+  include/tencentcloud/trtc/v20190722/model/CreateImageModerationSyncResponse.h
   include/tencentcloud/trtc/v20190722/model/DescribeTRTCRealTimeScaleDataRequest.h
   include/tencentcloud/trtc/v20190722/model/RegisterTRTCVoicePrintResponse.h
   include/tencentcloud/trtc/v20190722/model/STTConfig.h
@@ -115,6 +115,7 @@ set(trtc_public_header_model
   include/tencentcloud/trtc/v20190722/model/AmbientSound.h
   include/tencentcloud/trtc/v20190722/model/CreateRecognizeVocabV3Request.h
   include/tencentcloud/trtc/v20190722/model/DescribeRecordStatisticRequest.h
+  include/tencentcloud/trtc/v20190722/model/McuVideoParams.h
   include/tencentcloud/trtc/v20190722/model/BatchDeleteTRTCVoicePrintRequest.h
   include/tencentcloud/trtc/v20190722/model/StorageParams.h
   include/tencentcloud/trtc/v20190722/model/CloudVod.h
@@ -317,6 +318,7 @@ set(trtc_public_header_model
   include/tencentcloud/trtc/v20190722/model/DescribeVoiceConversationResponse.h
   include/tencentcloud/trtc/v20190722/model/SeriesInfos.h
   include/tencentcloud/trtc/v20190722/model/RemoveUserByStrRoomIdRequest.h
+  include/tencentcloud/trtc/v20190722/model/CreateImageModerationSyncRequest.h
   include/tencentcloud/trtc/v20190722/model/WaterMarkTimestamp.h
   include/tencentcloud/trtc/v20190722/model/UpdateRecognizeVocabV3Response.h
   include/tencentcloud/trtc/v20190722/model/TranscriptionParam.h
@@ -374,7 +376,7 @@ set(trtc_src
   src/v20190722/model/AsyncTTSTextSegment.cpp
   src/v20190722/model/McuRecordParams.cpp
   src/v20190722/model/MixLayout.cpp
-  src/v20190722/model/McuVideoParams.cpp
+  src/v20190722/model/CreateImageModerationSyncResponse.cpp
   src/v20190722/model/DescribeTRTCRealTimeScaleDataRequest.cpp
   src/v20190722/model/RegisterTRTCVoicePrintResponse.cpp
   src/v20190722/model/STTConfig.cpp
@@ -455,6 +457,7 @@ set(trtc_src
   src/v20190722/model/AmbientSound.cpp
   src/v20190722/model/CreateRecognizeVocabV3Request.cpp
   src/v20190722/model/DescribeRecordStatisticRequest.cpp
+  src/v20190722/model/McuVideoParams.cpp
   src/v20190722/model/BatchDeleteTRTCVoicePrintRequest.cpp
   src/v20190722/model/StorageParams.cpp
   src/v20190722/model/CloudVod.cpp
@@ -657,6 +660,7 @@ set(trtc_src
   src/v20190722/model/DescribeVoiceConversationResponse.cpp
   src/v20190722/model/SeriesInfos.cpp
   src/v20190722/model/RemoveUserByStrRoomIdRequest.cpp
+  src/v20190722/model/CreateImageModerationSyncRequest.cpp
   src/v20190722/model/WaterMarkTimestamp.cpp
   src/v20190722/model/UpdateRecognizeVocabV3Response.cpp
   src/v20190722/model/TranscriptionParam.cpp

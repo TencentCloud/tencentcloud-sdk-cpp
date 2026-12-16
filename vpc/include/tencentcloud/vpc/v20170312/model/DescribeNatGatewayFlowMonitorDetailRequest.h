@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：`2019-03-24T10:51:23+08:00`。
-                     * @return TimePoint 时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：`2019-03-24T10:51:23+08:00`。
+                     * 获取<p>时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：<code>2019-03-24T10:51:23+08:00</code>。</p>
+                     * @return TimePoint <p>时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：<code>2019-03-24T10:51:23+08:00</code>。</p>
                      * 
                      */
                     std::string GetTimePoint() const;
 
                     /**
-                     * 设置时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：`2019-03-24T10:51:23+08:00`。
-                     * @param _timePoint 时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：`2019-03-24T10:51:23+08:00`。
+                     * 设置<p>时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：<code>2019-03-24T10:51:23+08:00</code>。</p>
+                     * @param _timePoint <p>时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：<code>2019-03-24T10:51:23+08:00</code>。</p>
                      * 
                      */
                     void SetTimePoint(const std::string& _timePoint);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TimePointHasBeenSet() const;
 
                     /**
-                     * 获取NAT网关的ID，形如：`nat-ig8xpno8`。
-                     * @return NatGatewayId NAT网关的ID，形如：`nat-ig8xpno8`。
+                     * 获取<p>NAT网关的ID，形如：<code>nat-ig8xpno8</code>。</p>
+                     * @return NatGatewayId <p>NAT网关的ID，形如：<code>nat-ig8xpno8</code>。</p>
                      * 
                      */
                     std::string GetNatGatewayId() const;
 
                     /**
-                     * 设置NAT网关的ID，形如：`nat-ig8xpno8`。
-                     * @param _natGatewayId NAT网关的ID，形如：`nat-ig8xpno8`。
+                     * 设置<p>NAT网关的ID，形如：<code>nat-ig8xpno8</code>。</p>
+                     * @param _natGatewayId <p>NAT网关的ID，形如：<code>nat-ig8xpno8</code>。</p>
                      * 
                      */
                     void SetNatGatewayId(const std::string& _natGatewayId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NatGatewayIdHasBeenSet() const;
 
                     /**
-                     * 获取展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。
-                     * @return TopN 展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。
+                     * 获取<p>展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。</p>
+                     * @return TopN <p>展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。</p>
                      * 
                      */
                     int64_t GetTopN() const;
 
                     /**
-                     * 设置展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。
-                     * @param _topN 展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。
+                     * 设置<p>展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。</p>
+                     * @param _topN <p>展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。</p>
                      * 
                      */
                     void SetTopN(const int64_t& _topN);
@@ -106,15 +106,36 @@ namespace TencentCloud
                     bool TopNHasBeenSet() const;
 
                     /**
-                     * 获取排序字段。支持：入包量`InPkg`、出包量`OutPkg`、入流量`InTraffic`、出流量`OutTraffic`，标准型nat额外支持 并发连接数`ConcurrentConnectionCount` 、新建连接速率`NewConnectionRate`。默认值`OutTraffic`。
-                     * @return OrderField 排序字段。支持：入包量`InPkg`、出包量`OutPkg`、入流量`InTraffic`、出流量`OutTraffic`，标准型nat额外支持 并发连接数`ConcurrentConnectionCount` 、新建连接速率`NewConnectionRate`。默认值`OutTraffic`。
+                     * 获取<p>VPC内部IPv4地址，精确匹配</p>
+                     * @return PrivateIpAddress <p>VPC内部IPv4地址，精确匹配</p>
+                     * 
+                     */
+                    std::string GetPrivateIpAddress() const;
+
+                    /**
+                     * 设置<p>VPC内部IPv4地址，精确匹配</p>
+                     * @param _privateIpAddress <p>VPC内部IPv4地址，精确匹配</p>
+                     * 
+                     */
+                    void SetPrivateIpAddress(const std::string& _privateIpAddress);
+
+                    /**
+                     * 判断参数 PrivateIpAddress 是否已赋值
+                     * @return PrivateIpAddress 是否已赋值
+                     * 
+                     */
+                    bool PrivateIpAddressHasBeenSet() const;
+
+                    /**
+                     * 获取<p>排序字段。支持：入包量<code>InPkg</code>、出包量<code>OutPkg</code>、入流量<code>InTraffic</code>、出流量<code>OutTraffic</code>，标准型nat额外支持 并发连接数<code>ConcurrentConnectionCount</code> 、新建连接速率<code>NewConnectionRate</code>。默认值<code>OutTraffic</code>。</p>
+                     * @return OrderField <p>排序字段。支持：入包量<code>InPkg</code>、出包量<code>OutPkg</code>、入流量<code>InTraffic</code>、出流量<code>OutTraffic</code>，标准型nat额外支持 并发连接数<code>ConcurrentConnectionCount</code> 、新建连接速率<code>NewConnectionRate</code>。默认值<code>OutTraffic</code>。</p>
                      * 
                      */
                     std::string GetOrderField() const;
 
                     /**
-                     * 设置排序字段。支持：入包量`InPkg`、出包量`OutPkg`、入流量`InTraffic`、出流量`OutTraffic`，标准型nat额外支持 并发连接数`ConcurrentConnectionCount` 、新建连接速率`NewConnectionRate`。默认值`OutTraffic`。
-                     * @param _orderField 排序字段。支持：入包量`InPkg`、出包量`OutPkg`、入流量`InTraffic`、出流量`OutTraffic`，标准型nat额外支持 并发连接数`ConcurrentConnectionCount` 、新建连接速率`NewConnectionRate`。默认值`OutTraffic`。
+                     * 设置<p>排序字段。支持：入包量<code>InPkg</code>、出包量<code>OutPkg</code>、入流量<code>InTraffic</code>、出流量<code>OutTraffic</code>，标准型nat额外支持 并发连接数<code>ConcurrentConnectionCount</code> 、新建连接速率<code>NewConnectionRate</code>。默认值<code>OutTraffic</code>。</p>
+                     * @param _orderField <p>排序字段。支持：入包量<code>InPkg</code>、出包量<code>OutPkg</code>、入流量<code>InTraffic</code>、出流量<code>OutTraffic</code>，标准型nat额外支持 并发连接数<code>ConcurrentConnectionCount</code> 、新建连接速率<code>NewConnectionRate</code>。默认值<code>OutTraffic</code>。</p>
                      * 
                      */
                     void SetOrderField(const std::string& _orderField);
@@ -127,15 +148,15 @@ namespace TencentCloud
                     bool OrderFieldHasBeenSet() const;
 
                     /**
-                     * 获取聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。
-                     * @return AggregationTimeRange 聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。
+                     * 获取<p>聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。</p>
+                     * @return AggregationTimeRange <p>聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。</p>
                      * 
                      */
                     int64_t GetAggregationTimeRange() const;
 
                     /**
-                     * 设置聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。
-                     * @param _aggregationTimeRange 聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。
+                     * 设置<p>聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。</p>
+                     * @param _aggregationTimeRange <p>聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。</p>
                      * 
                      */
                     void SetAggregationTimeRange(const int64_t& _aggregationTimeRange);
@@ -148,15 +169,15 @@ namespace TencentCloud
                     bool AggregationTimeRangeHasBeenSet() const;
 
                     /**
-                     * 获取是否查询全部指标。默认值：True，表示查询全部指标。
-                     * @return AllMetricMode 是否查询全部指标。默认值：True，表示查询全部指标。
+                     * 获取<p>是否查询全部指标。默认值：True，表示查询全部指标。</p>
+                     * @return AllMetricMode <p>是否查询全部指标。默认值：True，表示查询全部指标。</p>
                      * 
                      */
                     bool GetAllMetricMode() const;
 
                     /**
-                     * 设置是否查询全部指标。默认值：True，表示查询全部指标。
-                     * @param _allMetricMode 是否查询全部指标。默认值：True，表示查询全部指标。
+                     * 设置<p>是否查询全部指标。默认值：True，表示查询全部指标。</p>
+                     * @param _allMetricMode <p>是否查询全部指标。默认值：True，表示查询全部指标。</p>
                      * 
                      */
                     void SetAllMetricMode(const bool& _allMetricMode);
@@ -171,37 +192,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：`2019-03-24T10:51:23+08:00`。
+                     * <p>时间点。表示要查询的时刻。聚合粒度为60、300时，会查询最近一个整分钟开始的聚合周期；聚合粒度为3600时，会查询最近一个整点开始的聚合周期；聚合粒度为86400时，会查询最近一个整天开始的聚合周期。形如：<code>2019-03-24T10:51:23+08:00</code>。</p>
                      */
                     std::string m_timePoint;
                     bool m_timePointHasBeenSet;
 
                     /**
-                     * NAT网关的ID，形如：`nat-ig8xpno8`。
+                     * <p>NAT网关的ID，形如：<code>nat-ig8xpno8</code>。</p>
                      */
                     std::string m_natGatewayId;
                     bool m_natGatewayIdHasBeenSet;
 
                     /**
-                     * 展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。
+                     * <p>展示排序靠前的数据。默认值：10，表示默认展示排序前 10 的数据。最大值：100。</p>
                      */
                     int64_t m_topN;
                     bool m_topNHasBeenSet;
 
                     /**
-                     * 排序字段。支持：入包量`InPkg`、出包量`OutPkg`、入流量`InTraffic`、出流量`OutTraffic`，标准型nat额外支持 并发连接数`ConcurrentConnectionCount` 、新建连接速率`NewConnectionRate`。默认值`OutTraffic`。
+                     * <p>VPC内部IPv4地址，精确匹配</p>
+                     */
+                    std::string m_privateIpAddress;
+                    bool m_privateIpAddressHasBeenSet;
+
+                    /**
+                     * <p>排序字段。支持：入包量<code>InPkg</code>、出包量<code>OutPkg</code>、入流量<code>InTraffic</code>、出流量<code>OutTraffic</code>，标准型nat额外支持 并发连接数<code>ConcurrentConnectionCount</code> 、新建连接速率<code>NewConnectionRate</code>。默认值<code>OutTraffic</code>。</p>
                      */
                     std::string m_orderField;
                     bool m_orderFieldHasBeenSet;
 
                     /**
-                     * 聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。
+                     * <p>聚合时间粒度。支持：60、300、3600、86400，即按照1分钟、5分钟、1小时、1天进行聚合查询。</p>
                      */
                     int64_t m_aggregationTimeRange;
                     bool m_aggregationTimeRangeHasBeenSet;
 
                     /**
-                     * 是否查询全部指标。默认值：True，表示查询全部指标。
+                     * <p>是否查询全部指标。默认值：True，表示查询全部指标。</p>
                      */
                     bool m_allMetricMode;
                     bool m_allMetricModeHasBeenSet;

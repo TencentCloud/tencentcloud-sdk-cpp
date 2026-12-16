@@ -41,6 +41,8 @@
 #include <tencentcloud/trtc/v20190722/model/CreateCloudSliceTaskResponse.h>
 #include <tencentcloud/trtc/v20190722/model/CreateCloudTranscriptionRequest.h>
 #include <tencentcloud/trtc/v20190722/model/CreateCloudTranscriptionResponse.h>
+#include <tencentcloud/trtc/v20190722/model/CreateImageModerationSyncRequest.h>
+#include <tencentcloud/trtc/v20190722/model/CreateImageModerationSyncResponse.h>
 #include <tencentcloud/trtc/v20190722/model/CreateLiveStreamModerationRequest.h>
 #include <tencentcloud/trtc/v20190722/model/CreateLiveStreamModerationResponse.h>
 #include <tencentcloud/trtc/v20190722/model/CreatePictureRequest.h>
@@ -262,6 +264,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateCloudTranscriptionResponse> CreateCloudTranscriptionOutcome;
                 typedef std::future<CreateCloudTranscriptionOutcome> CreateCloudTranscriptionOutcomeCallable;
                 typedef std::function<void(const TrtcClient*, const Model::CreateCloudTranscriptionRequest&, CreateCloudTranscriptionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCloudTranscriptionAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateImageModerationSyncResponse> CreateImageModerationSyncOutcome;
+                typedef std::future<CreateImageModerationSyncOutcome> CreateImageModerationSyncOutcomeCallable;
+                typedef std::function<void(const TrtcClient*, const Model::CreateImageModerationSyncRequest&, CreateImageModerationSyncOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageModerationSyncAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateLiveStreamModerationResponse> CreateLiveStreamModerationOutcome;
                 typedef std::future<CreateLiveStreamModerationOutcome> CreateLiveStreamModerationOutcomeCallable;
                 typedef std::function<void(const TrtcClient*, const Model::CreateLiveStreamModerationRequest&, CreateLiveStreamModerationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLiveStreamModerationAsyncHandler;
@@ -640,6 +645,15 @@ namespace TencentCloud
                 CreateCloudTranscriptionOutcome CreateCloudTranscription(const Model::CreateCloudTranscriptionRequest &request);
                 void CreateCloudTranscriptionAsync(const Model::CreateCloudTranscriptionRequest& request, const CreateCloudTranscriptionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateCloudTranscriptionOutcomeCallable CreateCloudTranscriptionCallable(const Model::CreateCloudTranscriptionRequest& request);
+
+                /**
+                 *图片同步内容理解接口
+                 * @param req CreateImageModerationSyncRequest
+                 * @return CreateImageModerationSyncOutcome
+                 */
+                CreateImageModerationSyncOutcome CreateImageModerationSync(const Model::CreateImageModerationSyncRequest &request);
+                void CreateImageModerationSyncAsync(const Model::CreateImageModerationSyncRequest& request, const CreateImageModerationSyncAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateImageModerationSyncOutcomeCallable CreateImageModerationSyncCallable(const Model::CreateImageModerationSyncRequest& request);
 
                 /**
                  *启动一路直播流审核。服务端异步拉流、定频截帧、音频切片、送审，通过回调返回结果。一次一个任务（一路流）。您可以通过此接口实现如下目标：

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取符合条件的对象数。
-                     * @return TotalCount 符合条件的对象数。
+                     * 获取<p>符合条件的对象数。</p>
+                     * @return TotalCount <p>符合条件的对象数。</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取网关流量监控明细。
-                     * @return NatGatewayFlowMonitorDetailSet 网关流量监控明细。
+                     * 获取<p>网关流量监控明细。</p>
+                     * @return NatGatewayFlowMonitorDetailSet <p>网关流量监控明细。</p>
                      * 
                      */
                     std::vector<NatGatewayFlowMonitorDetail> GetNatGatewayFlowMonitorDetailSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 符合条件的对象数。
+                     * <p>符合条件的对象数。</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 网关流量监控明细。
+                     * <p>网关流量监控明细。</p>
                      */
                     std::vector<NatGatewayFlowMonitorDetail> m_natGatewayFlowMonitorDetailSet;
                     bool m_natGatewayFlowMonitorDetailSetHasBeenSet;

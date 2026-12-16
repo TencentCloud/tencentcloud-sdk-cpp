@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
-                     * @return PushChannel <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
+                     * 获取<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
+                     * @return PushChannel <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
                      * 
                      */
                     int64_t GetPushChannel() const;
 
                     /**
-                     * 设置<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
-                     * @param _pushChannel <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
+                     * 设置<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
+                     * @param _pushChannel <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
                      * 
                      */
                     void SetPushChannel(const int64_t& _pushChannel);
@@ -133,7 +133,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
+                     * <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
                      */
                     int64_t m_pushChannel;
                     bool m_pushChannelHasBeenSet;

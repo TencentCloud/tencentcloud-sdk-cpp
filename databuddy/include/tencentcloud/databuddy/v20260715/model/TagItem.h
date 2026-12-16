@@ -342,6 +342,69 @@ namespace TencentCloud
                      */
                     bool MaskPolicyHasBeenSet() const;
 
+                    /**
+                     * 获取是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+                     * @return IsDeleted 是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+                     * 
+                     */
+                    bool GetIsDeleted() const;
+
+                    /**
+                     * 设置是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+                     * @param _isDeleted 是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+                     * 
+                     */
+                    void SetIsDeleted(const bool& _isDeleted);
+
+                    /**
+                     * 判断参数 IsDeleted 是否已赋值
+                     * @return IsDeleted 是否已赋值
+                     * 
+                     */
+                    bool IsDeletedHasBeenSet() const;
+
+                    /**
+                     * 获取删除人 UIN（仅 IsDeleted=true 时有值）
+                     * @return DeletedBy 删除人 UIN（仅 IsDeleted=true 时有值）
+                     * 
+                     */
+                    std::string GetDeletedBy() const;
+
+                    /**
+                     * 设置删除人 UIN（仅 IsDeleted=true 时有值）
+                     * @param _deletedBy 删除人 UIN（仅 IsDeleted=true 时有值）
+                     * 
+                     */
+                    void SetDeletedBy(const std::string& _deletedBy);
+
+                    /**
+                     * 判断参数 DeletedBy 是否已赋值
+                     * @return DeletedBy 是否已赋值
+                     * 
+                     */
+                    bool DeletedByHasBeenSet() const;
+
+                    /**
+                     * 获取删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+                     * @return DeletedTime 删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+                     * 
+                     */
+                    std::string GetDeletedTime() const;
+
+                    /**
+                     * 设置删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+                     * @param _deletedTime 删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+                     * 
+                     */
+                    void SetDeletedTime(const std::string& _deletedTime);
+
+                    /**
+                     * 判断参数 DeletedTime 是否已赋值
+                     * @return DeletedTime 是否已赋值
+                     * 
+                     */
+                    bool DeletedTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -427,6 +490,24 @@ namespace TencentCloud
                      */
                     TagMaskPolicyBrief m_maskPolicy;
                     bool m_maskPolicyHasBeenSet;
+
+                    /**
+                     * 是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+                     */
+                    bool m_isDeleted;
+                    bool m_isDeletedHasBeenSet;
+
+                    /**
+                     * 删除人 UIN（仅 IsDeleted=true 时有值）
+                     */
+                    std::string m_deletedBy;
+                    bool m_deletedByHasBeenSet;
+
+                    /**
+                     * 删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+                     */
+                    std::string m_deletedTime;
+                    bool m_deletedTimeHasBeenSet;
 
                 };
             }

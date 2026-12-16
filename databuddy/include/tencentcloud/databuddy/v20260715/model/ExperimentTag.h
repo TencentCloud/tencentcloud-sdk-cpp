@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 实验标签
+                * 实验标签（调用方自定义的 key/value 键值对，非数据资产标签）
                 */
                 class ExperimentTag : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取标签键
-                     * @return Key 标签键
+                     * 获取标签键（调用方自定义，系统保留 key 会被忽略）
+                     * @return Key 标签键（调用方自定义，系统保留 key 会被忽略）
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置标签键
-                     * @param _key 标签键
+                     * 设置标签键（调用方自定义，系统保留 key 会被忽略）
+                     * @param _key 标签键（调用方自定义，系统保留 key 会被忽略）
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取标签值
-                     * @return Value 标签值
+                     * 获取标签值（调用方自定义）
+                     * @return Value 标签值（调用方自定义）
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置标签值
-                     * @param _value 标签值
+                     * 设置标签值（调用方自定义）
+                     * @param _value 标签值（调用方自定义）
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 标签键
+                     * 标签键（调用方自定义，系统保留 key 会被忽略）
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * 标签值
+                     * 标签值（调用方自定义）
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;

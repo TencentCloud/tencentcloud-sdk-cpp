@@ -273,6 +273,90 @@ namespace TencentCloud
                      */
                     bool ArchVersionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+                     * @return ClientRequestId <p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+                     * 
+                     */
+                    std::string GetClientRequestId() const;
+
+                    /**
+                     * 设置<p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+                     * @param _clientRequestId <p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+                     * 
+                     */
+                    void SetClientRequestId(const std::string& _clientRequestId);
+
+                    /**
+                     * 判断参数 ClientRequestId 是否已赋值
+                     * @return ClientRequestId 是否已赋值
+                     * 
+                     */
+                    bool ClientRequestIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+                     * @return Operation <p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+                     * 
+                     */
+                    std::string GetOperation() const;
+
+                    /**
+                     * 设置<p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+                     * @param _operation <p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+                     * 
+                     */
+                    void SetOperation(const std::string& _operation);
+
+                    /**
+                     * 判断参数 Operation 是否已赋值
+                     * @return Operation 是否已赋值
+                     * 
+                     */
+                    bool OperationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>目标排队消息 ID，run_now 必填</p>
+                     * @return QueueId <p>目标排队消息 ID，run_now 必填</p>
+                     * 
+                     */
+                    std::string GetQueueId() const;
+
+                    /**
+                     * 设置<p>目标排队消息 ID，run_now 必填</p>
+                     * @param _queueId <p>目标排队消息 ID，run_now 必填</p>
+                     * 
+                     */
+                    void SetQueueId(const std::string& _queueId);
+
+                    /**
+                     * 判断参数 QueueId 是否已赋值
+                     * @return QueueId 是否已赋值
+                     * 
+                     */
+                    bool QueueIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>立即执行幂等键，重试保持不变，run_now 必填</p>
+                     * @return CommandId <p>立即执行幂等键，重试保持不变，run_now 必填</p>
+                     * 
+                     */
+                    std::string GetCommandId() const;
+
+                    /**
+                     * 设置<p>立即执行幂等键，重试保持不变，run_now 必填</p>
+                     * @param _commandId <p>立即执行幂等键，重试保持不变，run_now 必填</p>
+                     * 
+                     */
+                    void SetCommandId(const std::string& _commandId);
+
+                    /**
+                     * 判断参数 CommandId 是否已赋值
+                     * @return CommandId 是否已赋值
+                     * 
+                     */
+                    bool CommandIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -340,6 +424,30 @@ namespace TencentCloud
                      */
                     std::string m_archVersion;
                     bool m_archVersionHasBeenSet;
+
+                    /**
+                     * <p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+                     */
+                    std::string m_clientRequestId;
+                    bool m_clientRequestIdHasBeenSet;
+
+                    /**
+                     * <p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+                     */
+                    std::string m_operation;
+                    bool m_operationHasBeenSet;
+
+                    /**
+                     * <p>目标排队消息 ID，run_now 必填</p>
+                     */
+                    std::string m_queueId;
+                    bool m_queueIdHasBeenSet;
+
+                    /**
+                     * <p>立即执行幂等键，重试保持不变，run_now 必填</p>
+                     */
+                    std::string m_commandId;
+                    bool m_commandIdHasBeenSet;
 
                 };
             }

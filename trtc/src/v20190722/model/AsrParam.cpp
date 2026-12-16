@@ -22,13 +22,15 @@ using namespace std;
 
 AsrParam::AsrParam() :
     m_langHasBeenSet(false),
+    m_modelTypeHasBeenSet(false),
     m_vadSilenceTimeHasBeenSet(false),
     m_hotWordListHasBeenSet(false),
     m_alternativeLanguageHasBeenSet(false),
     m_vadLevelHasBeenSet(false),
     m_filterDirtyHasBeenSet(false),
     m_filterModalHasBeenSet(false),
-    m_filterPuncHasBeenSet(false)
+    m_filterPuncHasBeenSet(false),
+    m_asrExtendParamsHasBeenSet(false)
 {
 }
 
@@ -45,6 +47,16 @@ CoreInternalOutcome AsrParam::Deserialize(const rapidjson::Value &value)
         }
         m_lang = string(value["Lang"].GetString());
         m_langHasBeenSet = true;
+    }
+
+    if (value.HasMember("ModelType") && !value["ModelType"].IsNull())
+    {
+        if (!value["ModelType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AsrParam.ModelType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_modelType = string(value["ModelType"].GetString());
+        m_modelTypeHasBeenSet = true;
     }
 
     if (value.HasMember("VadSilenceTime") && !value["VadSilenceTime"].IsNull())
@@ -120,6 +132,16 @@ CoreInternalOutcome AsrParam::Deserialize(const rapidjson::Value &value)
         m_filterPuncHasBeenSet = true;
     }
 
+    if (value.HasMember("AsrExtendParams") && !value["AsrExtendParams"].IsNull())
+    {
+        if (!value["AsrExtendParams"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AsrParam.AsrExtendParams` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_asrExtendParams = string(value["AsrExtendParams"].GetString());
+        m_asrExtendParamsHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -133,6 +155,14 @@ void AsrParam::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "Lang";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_lang.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_modelTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ModelType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_modelType.c_str(), allocator).Move(), allocator);
     }
 
     if (m_vadSilenceTimeHasBeenSet)
@@ -196,6 +226,14 @@ void AsrParam::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         value.AddMember(iKey, m_filterPunc, allocator);
     }
 
+    if (m_asrExtendParamsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AsrExtendParams";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_asrExtendParams.c_str(), allocator).Move(), allocator);
+    }
+
 }
 
 
@@ -213,6 +251,22 @@ void AsrParam::SetLang(const string& _lang)
 bool AsrParam::LangHasBeenSet() const
 {
     return m_langHasBeenSet;
+}
+
+string AsrParam::GetModelType() const
+{
+    return m_modelType;
+}
+
+void AsrParam::SetModelType(const string& _modelType)
+{
+    m_modelType = _modelType;
+    m_modelTypeHasBeenSet = true;
+}
+
+bool AsrParam::ModelTypeHasBeenSet() const
+{
+    return m_modelTypeHasBeenSet;
 }
 
 uint64_t AsrParam::GetVadSilenceTime() const
@@ -325,5 +379,21 @@ void AsrParam::SetFilterPunc(const uint64_t& _filterPunc)
 bool AsrParam::FilterPuncHasBeenSet() const
 {
     return m_filterPuncHasBeenSet;
+}
+
+string AsrParam::GetAsrExtendParams() const
+{
+    return m_asrExtendParams;
+}
+
+void AsrParam::SetAsrExtendParams(const string& _asrExtendParams)
+{
+    m_asrExtendParams = _asrExtendParams;
+    m_asrExtendParamsHasBeenSet = true;
+}
+
+bool AsrParam::AsrExtendParamsHasBeenSet() const
+{
+    return m_asrExtendParamsHasBeenSet;
 }
 

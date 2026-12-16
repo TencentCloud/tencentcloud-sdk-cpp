@@ -33,7 +33,11 @@ ChatAIRequest::ChatAIRequest() :
     m_agentTypeHasBeenSet(false),
     m_oldRecordIdHasBeenSet(false),
     m_knowledgeBaseIdsHasBeenSet(false),
-    m_archVersionHasBeenSet(false)
+    m_archVersionHasBeenSet(false),
+    m_clientRequestIdHasBeenSet(false),
+    m_operationHasBeenSet(false),
+    m_queueIdHasBeenSet(false),
+    m_commandIdHasBeenSet(false)
 {
 }
 
@@ -140,6 +144,38 @@ string ChatAIRequest::ToJsonString() const
         string key = "ArchVersion";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_archVersion.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_clientRequestIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ClientRequestId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_clientRequestId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_operationHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Operation";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_operation.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_queueIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "QueueId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_queueId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_commandIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CommandId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_commandId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -324,6 +360,70 @@ void ChatAIRequest::SetArchVersion(const string& _archVersion)
 bool ChatAIRequest::ArchVersionHasBeenSet() const
 {
     return m_archVersionHasBeenSet;
+}
+
+string ChatAIRequest::GetClientRequestId() const
+{
+    return m_clientRequestId;
+}
+
+void ChatAIRequest::SetClientRequestId(const string& _clientRequestId)
+{
+    m_clientRequestId = _clientRequestId;
+    m_clientRequestIdHasBeenSet = true;
+}
+
+bool ChatAIRequest::ClientRequestIdHasBeenSet() const
+{
+    return m_clientRequestIdHasBeenSet;
+}
+
+string ChatAIRequest::GetOperation() const
+{
+    return m_operation;
+}
+
+void ChatAIRequest::SetOperation(const string& _operation)
+{
+    m_operation = _operation;
+    m_operationHasBeenSet = true;
+}
+
+bool ChatAIRequest::OperationHasBeenSet() const
+{
+    return m_operationHasBeenSet;
+}
+
+string ChatAIRequest::GetQueueId() const
+{
+    return m_queueId;
+}
+
+void ChatAIRequest::SetQueueId(const string& _queueId)
+{
+    m_queueId = _queueId;
+    m_queueIdHasBeenSet = true;
+}
+
+bool ChatAIRequest::QueueIdHasBeenSet() const
+{
+    return m_queueIdHasBeenSet;
+}
+
+string ChatAIRequest::GetCommandId() const
+{
+    return m_commandId;
+}
+
+void ChatAIRequest::SetCommandId(const string& _commandId)
+{
+    m_commandId = _commandId;
+    m_commandIdHasBeenSet = true;
+}
+
+bool ChatAIRequest::CommandIdHasBeenSet() const
+{
+    return m_commandIdHasBeenSet;
 }
 
 

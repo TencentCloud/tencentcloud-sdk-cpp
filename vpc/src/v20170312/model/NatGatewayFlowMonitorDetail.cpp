@@ -27,7 +27,9 @@ NatGatewayFlowMonitorDetail::NatGatewayFlowMonitorDetail() :
     m_inTrafficHasBeenSet(false),
     m_outTrafficHasBeenSet(false),
     m_concurrentConnectionCountHasBeenSet(false),
-    m_newConnectionRateHasBeenSet(false)
+    m_newConnectionRateHasBeenSet(false),
+    m_inBandwidthLimitHasBeenSet(false),
+    m_outBandwidthLimitHasBeenSet(false)
 {
 }
 
@@ -106,6 +108,26 @@ CoreInternalOutcome NatGatewayFlowMonitorDetail::Deserialize(const rapidjson::Va
         m_newConnectionRateHasBeenSet = true;
     }
 
+    if (value.HasMember("InBandwidthLimit") && !value["InBandwidthLimit"].IsNull())
+    {
+        if (!value["InBandwidthLimit"].IsLosslessDouble())
+        {
+            return CoreInternalOutcome(Core::Error("response `NatGatewayFlowMonitorDetail.InBandwidthLimit` IsLosslessDouble=false incorrectly").SetRequestId(requestId));
+        }
+        m_inBandwidthLimit = value["InBandwidthLimit"].GetDouble();
+        m_inBandwidthLimitHasBeenSet = true;
+    }
+
+    if (value.HasMember("OutBandwidthLimit") && !value["OutBandwidthLimit"].IsNull())
+    {
+        if (!value["OutBandwidthLimit"].IsLosslessDouble())
+        {
+            return CoreInternalOutcome(Core::Error("response `NatGatewayFlowMonitorDetail.OutBandwidthLimit` IsLosslessDouble=false incorrectly").SetRequestId(requestId));
+        }
+        m_outBandwidthLimit = value["OutBandwidthLimit"].GetDouble();
+        m_outBandwidthLimitHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -167,6 +189,22 @@ void NatGatewayFlowMonitorDetail::ToJsonObject(rapidjson::Value &value, rapidjso
         string key = "NewConnectionRate";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_newConnectionRate, allocator);
+    }
+
+    if (m_inBandwidthLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InBandwidthLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_inBandwidthLimit, allocator);
+    }
+
+    if (m_outBandwidthLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "OutBandwidthLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_outBandwidthLimit, allocator);
     }
 
 }
@@ -282,5 +320,37 @@ void NatGatewayFlowMonitorDetail::SetNewConnectionRate(const uint64_t& _newConne
 bool NatGatewayFlowMonitorDetail::NewConnectionRateHasBeenSet() const
 {
     return m_newConnectionRateHasBeenSet;
+}
+
+double NatGatewayFlowMonitorDetail::GetInBandwidthLimit() const
+{
+    return m_inBandwidthLimit;
+}
+
+void NatGatewayFlowMonitorDetail::SetInBandwidthLimit(const double& _inBandwidthLimit)
+{
+    m_inBandwidthLimit = _inBandwidthLimit;
+    m_inBandwidthLimitHasBeenSet = true;
+}
+
+bool NatGatewayFlowMonitorDetail::InBandwidthLimitHasBeenSet() const
+{
+    return m_inBandwidthLimitHasBeenSet;
+}
+
+double NatGatewayFlowMonitorDetail::GetOutBandwidthLimit() const
+{
+    return m_outBandwidthLimit;
+}
+
+void NatGatewayFlowMonitorDetail::SetOutBandwidthLimit(const double& _outBandwidthLimit)
+{
+    m_outBandwidthLimit = _outBandwidthLimit;
+    m_outBandwidthLimitHasBeenSet = true;
+}
+
+bool NatGatewayFlowMonitorDetail::OutBandwidthLimitHasBeenSet() const
+{
+    return m_outBandwidthLimitHasBeenSet;
 }
 

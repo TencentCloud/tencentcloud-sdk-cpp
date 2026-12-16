@@ -6340,6 +6340,56 @@ LiveClient::DescribeDeliverLogDownListOutcomeCallable LiveClient::DescribeDelive
     return prom->get_future();
 }
 
+LiveClient::DescribeDomainBlackWhiteIpListOutcome LiveClient::DescribeDomainBlackWhiteIpList(const DescribeDomainBlackWhiteIpListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDomainBlackWhiteIpList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDomainBlackWhiteIpListResponse rsp = DescribeDomainBlackWhiteIpListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDomainBlackWhiteIpListOutcome(rsp);
+        else
+            return DescribeDomainBlackWhiteIpListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDomainBlackWhiteIpListOutcome(outcome.GetError());
+    }
+}
+
+void LiveClient::DescribeDomainBlackWhiteIpListAsync(const DescribeDomainBlackWhiteIpListRequest& request, const DescribeDomainBlackWhiteIpListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDomainBlackWhiteIpListRequest&;
+    using Resp = DescribeDomainBlackWhiteIpListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDomainBlackWhiteIpList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+LiveClient::DescribeDomainBlackWhiteIpListOutcomeCallable LiveClient::DescribeDomainBlackWhiteIpListCallable(const DescribeDomainBlackWhiteIpListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDomainBlackWhiteIpListOutcome>>();
+    DescribeDomainBlackWhiteIpListAsync(
+    request,
+    [prom](
+        const LiveClient*,
+        const DescribeDomainBlackWhiteIpListRequest&,
+        DescribeDomainBlackWhiteIpListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 LiveClient::DescribeGroupProIspPlayInfoListOutcome LiveClient::DescribeGroupProIspPlayInfoList(const DescribeGroupProIspPlayInfoListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeGroupProIspPlayInfoList");

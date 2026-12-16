@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取来源`IP`。
-                     * @return PrivateIpAddress 来源`IP`。
+                     * 获取<p>来源<code>IP</code>。</p>
+                     * @return PrivateIpAddress <p>来源<code>IP</code>。</p>
                      * 
                      */
                     std::string GetPrivateIpAddress() const;
 
                     /**
-                     * 设置来源`IP`。
-                     * @param _privateIpAddress 来源`IP`。
+                     * 设置<p>来源<code>IP</code>。</p>
+                     * @param _privateIpAddress <p>来源<code>IP</code>。</p>
                      * 
                      */
                     void SetPrivateIpAddress(const std::string& _privateIpAddress);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PrivateIpAddressHasBeenSet() const;
 
                     /**
-                     * 获取入包量。
-                     * @return InPkg 入包量。
+                     * 获取<p>入包量。</p>
+                     * @return InPkg <p>入包量。</p>
                      * 
                      */
                     uint64_t GetInPkg() const;
 
                     /**
-                     * 设置入包量。
-                     * @param _inPkg 入包量。
+                     * 设置<p>入包量。</p>
+                     * @param _inPkg <p>入包量。</p>
                      * 
                      */
                     void SetInPkg(const uint64_t& _inPkg);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool InPkgHasBeenSet() const;
 
                     /**
-                     * 获取出包量。
-                     * @return OutPkg 出包量。
+                     * 获取<p>出包量。</p>
+                     * @return OutPkg <p>出包量。</p>
                      * 
                      */
                     uint64_t GetOutPkg() const;
 
                     /**
-                     * 设置出包量。
-                     * @param _outPkg 出包量。
+                     * 设置<p>出包量。</p>
+                     * @param _outPkg <p>出包量。</p>
                      * 
                      */
                     void SetOutPkg(const uint64_t& _outPkg);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool OutPkgHasBeenSet() const;
 
                     /**
-                     * 获取入流量，单位：`Byte`。
-                     * @return InTraffic 入流量，单位：`Byte`。
+                     * 获取<p>入流量，单位：<code>Byte</code>。</p>
+                     * @return InTraffic <p>入流量，单位：<code>Byte</code>。</p>
                      * 
                      */
                     uint64_t GetInTraffic() const;
 
                     /**
-                     * 设置入流量，单位：`Byte`。
-                     * @param _inTraffic 入流量，单位：`Byte`。
+                     * 设置<p>入流量，单位：<code>Byte</code>。</p>
+                     * @param _inTraffic <p>入流量，单位：<code>Byte</code>。</p>
                      * 
                      */
                     void SetInTraffic(const uint64_t& _inTraffic);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool InTrafficHasBeenSet() const;
 
                     /**
-                     * 获取出流量，单位：`Byte`。
-                     * @return OutTraffic 出流量，单位：`Byte`。
+                     * 获取<p>出流量，单位：<code>Byte</code>。</p>
+                     * @return OutTraffic <p>出流量，单位：<code>Byte</code>。</p>
                      * 
                      */
                     uint64_t GetOutTraffic() const;
 
                     /**
-                     * 设置出流量，单位：`Byte`。
-                     * @param _outTraffic 出流量，单位：`Byte`。
+                     * 设置<p>出流量，单位：<code>Byte</code>。</p>
+                     * @param _outTraffic <p>出流量，单位：<code>Byte</code>。</p>
                      * 
                      */
                     void SetOutTraffic(const uint64_t& _outTraffic);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool OutTrafficHasBeenSet() const;
 
                     /**
-                     * 获取并发连接数。仅标准型nat支持此参数。
-                     * @return ConcurrentConnectionCount 并发连接数。仅标准型nat支持此参数。
+                     * 获取<p>并发连接数。仅标准型nat支持此参数。</p>
+                     * @return ConcurrentConnectionCount <p>并发连接数。仅标准型nat支持此参数。</p>
                      * 
                      */
                     uint64_t GetConcurrentConnectionCount() const;
 
                     /**
-                     * 设置并发连接数。仅标准型nat支持此参数。
-                     * @param _concurrentConnectionCount 并发连接数。仅标准型nat支持此参数。
+                     * 设置<p>并发连接数。仅标准型nat支持此参数。</p>
+                     * @param _concurrentConnectionCount <p>并发连接数。仅标准型nat支持此参数。</p>
                      * 
                      */
                     void SetConcurrentConnectionCount(const uint64_t& _concurrentConnectionCount);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool ConcurrentConnectionCountHasBeenSet() const;
 
                     /**
-                     * 获取新建连接速率。仅标准型nat支持此参数。
-                     * @return NewConnectionRate 新建连接速率。仅标准型nat支持此参数。
+                     * 获取<p>新建连接速率。仅标准型nat支持此参数。</p>
+                     * @return NewConnectionRate <p>新建连接速率。仅标准型nat支持此参数。</p>
                      * 
                      */
                     uint64_t GetNewConnectionRate() const;
 
                     /**
-                     * 设置新建连接速率。仅标准型nat支持此参数。
-                     * @param _newConnectionRate 新建连接速率。仅标准型nat支持此参数。
+                     * 设置<p>新建连接速率。仅标准型nat支持此参数。</p>
+                     * @param _newConnectionRate <p>新建连接速率。仅标准型nat支持此参数。</p>
                      * 
                      */
                     void SetNewConnectionRate(const uint64_t& _newConnectionRate);
@@ -193,49 +193,103 @@ namespace TencentCloud
                      */
                     bool NewConnectionRateHasBeenSet() const;
 
+                    /**
+                     * 获取<p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * @return InBandwidthLimit <p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * 
+                     */
+                    double GetInBandwidthLimit() const;
+
+                    /**
+                     * 设置<p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * @param _inBandwidthLimit <p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * 
+                     */
+                    void SetInBandwidthLimit(const double& _inBandwidthLimit);
+
+                    /**
+                     * 判断参数 InBandwidthLimit 是否已赋值
+                     * @return InBandwidthLimit 是否已赋值
+                     * 
+                     */
+                    bool InBandwidthLimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * @return OutBandwidthLimit <p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * 
+                     */
+                    double GetOutBandwidthLimit() const;
+
+                    /**
+                     * 设置<p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * @param _outBandwidthLimit <p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     * 
+                     */
+                    void SetOutBandwidthLimit(const double& _outBandwidthLimit);
+
+                    /**
+                     * 判断参数 OutBandwidthLimit 是否已赋值
+                     * @return OutBandwidthLimit 是否已赋值
+                     * 
+                     */
+                    bool OutBandwidthLimitHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 来源`IP`。
+                     * <p>来源<code>IP</code>。</p>
                      */
                     std::string m_privateIpAddress;
                     bool m_privateIpAddressHasBeenSet;
 
                     /**
-                     * 入包量。
+                     * <p>入包量。</p>
                      */
                     uint64_t m_inPkg;
                     bool m_inPkgHasBeenSet;
 
                     /**
-                     * 出包量。
+                     * <p>出包量。</p>
                      */
                     uint64_t m_outPkg;
                     bool m_outPkgHasBeenSet;
 
                     /**
-                     * 入流量，单位：`Byte`。
+                     * <p>入流量，单位：<code>Byte</code>。</p>
                      */
                     uint64_t m_inTraffic;
                     bool m_inTrafficHasBeenSet;
 
                     /**
-                     * 出流量，单位：`Byte`。
+                     * <p>出流量，单位：<code>Byte</code>。</p>
                      */
                     uint64_t m_outTraffic;
                     bool m_outTrafficHasBeenSet;
 
                     /**
-                     * 并发连接数。仅标准型nat支持此参数。
+                     * <p>并发连接数。仅标准型nat支持此参数。</p>
                      */
                     uint64_t m_concurrentConnectionCount;
                     bool m_concurrentConnectionCountHasBeenSet;
 
                     /**
-                     * 新建连接速率。仅标准型nat支持此参数。
+                     * <p>新建连接速率。仅标准型nat支持此参数。</p>
                      */
                     uint64_t m_newConnectionRate;
                     bool m_newConnectionRateHasBeenSet;
+
+                    /**
+                     * <p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     */
+                    double m_inBandwidthLimit;
+                    bool m_inBandwidthLimitHasBeenSet;
+
+                    /**
+                     * <p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+                     */
+                    double m_outBandwidthLimit;
+                    bool m_outBandwidthLimitHasBeenSet;
 
                 };
             }

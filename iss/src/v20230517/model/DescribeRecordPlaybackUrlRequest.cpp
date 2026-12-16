@@ -27,7 +27,8 @@ DescribeRecordPlaybackUrlRequest::DescribeRecordPlaybackUrlRequest() :
     m_startTimeHasBeenSet(false),
     m_endTimeHasBeenSet(false),
     m_isInternalHasBeenSet(false),
-    m_correctTimestampHasBeenSet(false)
+    m_correctTimestampHasBeenSet(false),
+    m_scaleHasBeenSet(false)
 {
 }
 
@@ -76,6 +77,14 @@ string DescribeRecordPlaybackUrlRequest::ToJsonString() const
         string key = "CorrectTimestamp";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_correctTimestamp, allocator);
+    }
+
+    if (m_scaleHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Scale";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_scale, allocator);
     }
 
 
@@ -164,6 +173,22 @@ void DescribeRecordPlaybackUrlRequest::SetCorrectTimestamp(const bool& _correctT
 bool DescribeRecordPlaybackUrlRequest::CorrectTimestampHasBeenSet() const
 {
     return m_correctTimestampHasBeenSet;
+}
+
+double DescribeRecordPlaybackUrlRequest::GetScale() const
+{
+    return m_scale;
+}
+
+void DescribeRecordPlaybackUrlRequest::SetScale(const double& _scale)
+{
+    m_scale = _scale;
+    m_scaleHasBeenSet = true;
+}
+
+bool DescribeRecordPlaybackUrlRequest::ScaleHasBeenSet() const
+{
+    return m_scaleHasBeenSet;
 }
 
 

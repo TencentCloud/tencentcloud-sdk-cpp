@@ -800,6 +800,27 @@ namespace TencentCloud
                      */
                     bool TagsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>原始URL</p>
+                     * @return RawResourceUrl <p>原始URL</p>
+                     * 
+                     */
+                    std::string GetRawResourceUrl() const;
+
+                    /**
+                     * 设置<p>原始URL</p>
+                     * @param _rawResourceUrl <p>原始URL</p>
+                     * 
+                     */
+                    void SetRawResourceUrl(const std::string& _rawResourceUrl);
+
+                    /**
+                     * 判断参数 RawResourceUrl 是否已赋值
+                     * @return RawResourceUrl 是否已赋值
+                     * 
+                     */
+                    bool RawResourceUrlHasBeenSet() const;
+
                 private:
 
                     /**
@@ -1015,6 +1036,12 @@ namespace TencentCloud
                      */
                     std::vector<StringKeyValue> m_tags;
                     bool m_tagsHasBeenSet;
+
+                    /**
+                     * <p>原始URL</p>
+                     */
+                    std::string m_rawResourceUrl;
+                    bool m_rawResourceUrlHasBeenSet;
 
                 };
             }

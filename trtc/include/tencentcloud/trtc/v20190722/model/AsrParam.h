@@ -68,6 +68,27 @@ namespace TencentCloud
                     bool LangHasBeenSet() const;
 
                     /**
+                     * 获取<p>ASR模型类型。ASR模型高级参数，使用请联系我们技术人员。</p>
+                     * @return ModelType <p>ASR模型类型。ASR模型高级参数，使用请联系我们技术人员。</p>
+                     * 
+                     */
+                    std::string GetModelType() const;
+
+                    /**
+                     * 设置<p>ASR模型类型。ASR模型高级参数，使用请联系我们技术人员。</p>
+                     * @param _modelType <p>ASR模型类型。ASR模型高级参数，使用请联系我们技术人员。</p>
+                     * 
+                     */
+                    void SetModelType(const std::string& _modelType);
+
+                    /**
+                     * 判断参数 ModelType 是否已赋值
+                     * @return ModelType 是否已赋值
+                     * 
+                     */
+                    bool ModelTypeHasBeenSet() const;
+
+                    /**
                      * 获取<p>语音识别vad的时间，范围为240-2000，默认为1000，单位为ms。更小的值会让语音识别分句更快。<br>示例值：1000</p>
                      * @return VadSilenceTime <p>语音识别vad的时间，范围为240-2000，默认为1000，单位为ms。更小的值会让语音识别分句更快。<br>示例值：1000</p>
                      * 
@@ -214,6 +235,27 @@ namespace TencentCloud
                      */
                     bool FilterPuncHasBeenSet() const;
 
+                    /**
+                     * 获取<p>ASR模型扩展参数。</p>
+                     * @return AsrExtendParams <p>ASR模型扩展参数。</p>
+                     * 
+                     */
+                    std::string GetAsrExtendParams() const;
+
+                    /**
+                     * 设置<p>ASR模型扩展参数。</p>
+                     * @param _asrExtendParams <p>ASR模型扩展参数。</p>
+                     * 
+                     */
+                    void SetAsrExtendParams(const std::string& _asrExtendParams);
+
+                    /**
+                     * 判断参数 AsrExtendParams 是否已赋值
+                     * @return AsrExtendParams 是否已赋值
+                     * 
+                     */
+                    bool AsrExtendParamsHasBeenSet() const;
+
                 private:
 
                     /**
@@ -221,6 +263,12 @@ namespace TencentCloud
                      */
                     std::string m_lang;
                     bool m_langHasBeenSet;
+
+                    /**
+                     * <p>ASR模型类型。ASR模型高级参数，使用请联系我们技术人员。</p>
+                     */
+                    std::string m_modelType;
+                    bool m_modelTypeHasBeenSet;
 
                     /**
                      * <p>语音识别vad的时间，范围为240-2000，默认为1000，单位为ms。更小的值会让语音识别分句更快。<br>示例值：1000</p>
@@ -263,6 +311,12 @@ namespace TencentCloud
                      */
                     uint64_t m_filterPunc;
                     bool m_filterPuncHasBeenSet;
+
+                    /**
+                     * <p>ASR模型扩展参数。</p>
+                     */
+                    std::string m_asrExtendParams;
+                    bool m_asrExtendParamsHasBeenSet;
 
                 };
             }

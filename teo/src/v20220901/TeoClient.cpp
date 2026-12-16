@@ -340,6 +340,56 @@ TeoClient::CheckFreeCertificateVerificationOutcomeCallable TeoClient::CheckFreeC
     return prom->get_future();
 }
 
+TeoClient::CheckResourceOutcome TeoClient::CheckResource(const CheckResourceRequest &request)
+{
+    auto outcome = MakeRequest(request, "CheckResource");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CheckResourceResponse rsp = CheckResourceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CheckResourceOutcome(rsp);
+        else
+            return CheckResourceOutcome(o.GetError());
+    }
+    else
+    {
+        return CheckResourceOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::CheckResourceAsync(const CheckResourceRequest& request, const CheckResourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CheckResourceRequest&;
+    using Resp = CheckResourceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CheckResource", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::CheckResourceOutcomeCallable TeoClient::CheckResourceCallable(const CheckResourceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CheckResourceOutcome>>();
+    CheckResourceAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const CheckResourceRequest&,
+        CheckResourceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TeoClient::ConfirmMultiPathGatewayOriginACLOutcome TeoClient::ConfirmMultiPathGatewayOriginACL(const ConfirmMultiPathGatewayOriginACLRequest &request)
 {
     auto outcome = MakeRequest(request, "ConfirmMultiPathGatewayOriginACL");
@@ -1582,6 +1632,56 @@ TeoClient::CreateLogAnalysisDownloadTaskOutcomeCallable TeoClient::CreateLogAnal
         const TeoClient*,
         const CreateLogAnalysisDownloadTaskRequest&,
         CreateLogAnalysisDownloadTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TeoClient::CreateLogStoreOutcome TeoClient::CreateLogStore(const CreateLogStoreRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLogStore");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLogStoreResponse rsp = CreateLogStoreResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLogStoreOutcome(rsp);
+        else
+            return CreateLogStoreOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLogStoreOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::CreateLogStoreAsync(const CreateLogStoreRequest& request, const CreateLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLogStoreRequest&;
+    using Resp = CreateLogStoreResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLogStore", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::CreateLogStoreOutcomeCallable TeoClient::CreateLogStoreCallable(const CreateLogStoreRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLogStoreOutcome>>();
+    CreateLogStoreAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const CreateLogStoreRequest&,
+        CreateLogStoreOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3382,6 +3482,56 @@ TeoClient::DeleteLoadBalancerOutcomeCallable TeoClient::DeleteLoadBalancerCallab
         const TeoClient*,
         const DeleteLoadBalancerRequest&,
         DeleteLoadBalancerOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TeoClient::DeleteLogStoreOutcome TeoClient::DeleteLogStore(const DeleteLogStoreRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLogStore");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLogStoreResponse rsp = DeleteLogStoreResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLogStoreOutcome(rsp);
+        else
+            return DeleteLogStoreOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLogStoreOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::DeleteLogStoreAsync(const DeleteLogStoreRequest& request, const DeleteLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLogStoreRequest&;
+    using Resp = DeleteLogStoreResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLogStore", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::DeleteLogStoreOutcomeCallable TeoClient::DeleteLogStoreCallable(const DeleteLogStoreRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLogStoreOutcome>>();
+    DeleteLogStoreAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const DeleteLogStoreRequest&,
+        DeleteLogStoreOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -6532,6 +6682,56 @@ TeoClient::DescribeLogAnalysisStatisticsOutcomeCallable TeoClient::DescribeLogAn
         const TeoClient*,
         const DescribeLogAnalysisStatisticsRequest&,
         DescribeLogAnalysisStatisticsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TeoClient::DescribeLogStoresOutcome TeoClient::DescribeLogStores(const DescribeLogStoresRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLogStores");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLogStoresResponse rsp = DescribeLogStoresResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLogStoresOutcome(rsp);
+        else
+            return DescribeLogStoresOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLogStoresOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::DescribeLogStoresAsync(const DescribeLogStoresRequest& request, const DescribeLogStoresAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLogStoresRequest&;
+    using Resp = DescribeLogStoresResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLogStores", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::DescribeLogStoresOutcomeCallable TeoClient::DescribeLogStoresCallable(const DescribeLogStoresRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLogStoresOutcome>>();
+    DescribeLogStoresAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const DescribeLogStoresRequest&,
+        DescribeLogStoresOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -10882,6 +11082,56 @@ TeoClient::ModifyLoadBalancerOutcomeCallable TeoClient::ModifyLoadBalancerCallab
         const TeoClient*,
         const ModifyLoadBalancerRequest&,
         ModifyLoadBalancerOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TeoClient::ModifyLogStoreOutcome TeoClient::ModifyLogStore(const ModifyLogStoreRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyLogStore");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyLogStoreResponse rsp = ModifyLogStoreResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyLogStoreOutcome(rsp);
+        else
+            return ModifyLogStoreOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyLogStoreOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::ModifyLogStoreAsync(const ModifyLogStoreRequest& request, const ModifyLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyLogStoreRequest&;
+    using Resp = ModifyLogStoreResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyLogStore", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::ModifyLogStoreOutcomeCallable TeoClient::ModifyLogStoreCallable(const ModifyLogStoreRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyLogStoreOutcome>>();
+    ModifyLogStoreAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const ModifyLogStoreRequest&,
+        ModifyLogStoreOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

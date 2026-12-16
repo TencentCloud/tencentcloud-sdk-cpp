@@ -25,7 +25,8 @@ using namespace std;
 CreateAgentSessionRequest::CreateAgentSessionRequest() :
     m_agentIdHasBeenSet(false),
     m_versionIdHasBeenSet(false),
-    m_metricEntryHasBeenSet(false)
+    m_metricEntryHasBeenSet(false),
+    m_sessionConfigHasBeenSet(false)
 {
 }
 
@@ -58,6 +59,15 @@ string CreateAgentSessionRequest::ToJsonString() const
         string key = "MetricEntry";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_metricEntry.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_sessionConfigHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SessionConfig";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_sessionConfig.ToJsonObject(d[key.c_str()], allocator);
     }
 
 
@@ -114,6 +124,22 @@ void CreateAgentSessionRequest::SetMetricEntry(const string& _metricEntry)
 bool CreateAgentSessionRequest::MetricEntryHasBeenSet() const
 {
     return m_metricEntryHasBeenSet;
+}
+
+SessionConfig CreateAgentSessionRequest::GetSessionConfig() const
+{
+    return m_sessionConfig;
+}
+
+void CreateAgentSessionRequest::SetSessionConfig(const SessionConfig& _sessionConfig)
+{
+    m_sessionConfig = _sessionConfig;
+    m_sessionConfigHasBeenSet = true;
+}
+
+bool CreateAgentSessionRequest::SessionConfigHasBeenSet() const
+{
+    return m_sessionConfigHasBeenSet;
 }
 
 

@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PGSpecHasBeenSet() const;
 
                     /**
-                     * 获取<p>磁盘大小</p><p>单位：GB</p>
-                     * @return PGStorage <p>磁盘大小</p><p>单位：GB</p>
+                     * 获取<p>磁盘大小；取值必须大于或等于20且为10的倍数。</p><p>单位：GB</p>
+                     * @return PGStorage <p>磁盘大小；取值必须大于或等于20且为10的倍数。</p><p>单位：GB</p>
                      * 
                      */
                     int64_t GetPGStorage() const;
 
                     /**
-                     * 设置<p>磁盘大小</p><p>单位：GB</p>
-                     * @param _pGStorage <p>磁盘大小</p><p>单位：GB</p>
+                     * 设置<p>磁盘大小；取值必须大于或等于20且为10的倍数。</p><p>单位：GB</p>
+                     * @param _pGStorage <p>磁盘大小；取值必须大于或等于20且为10的倍数。</p><p>单位：GB</p>
                      * 
                      */
                     void SetPGStorage(const int64_t& _pGStorage);
@@ -118,7 +118,7 @@ namespace TencentCloud
                     bool m_pGSpecHasBeenSet;
 
                     /**
-                     * <p>磁盘大小</p><p>单位：GB</p>
+                     * <p>磁盘大小；取值必须大于或等于20且为10的倍数。</p><p>单位：GB</p>
                      */
                     int64_t m_pGStorage;
                     bool m_pGStorageHasBeenSet;

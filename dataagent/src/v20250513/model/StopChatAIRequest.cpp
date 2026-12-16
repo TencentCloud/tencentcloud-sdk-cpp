@@ -24,7 +24,9 @@ using namespace std;
 
 StopChatAIRequest::StopChatAIRequest() :
     m_sessionIdHasBeenSet(false),
-    m_instanceIdHasBeenSet(false)
+    m_instanceIdHasBeenSet(false),
+    m_projectIdHasBeenSet(false),
+    m_runIdHasBeenSet(false)
 {
 }
 
@@ -49,6 +51,22 @@ string StopChatAIRequest::ToJsonString() const
         string key = "InstanceId";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_instanceId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_projectIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ProjectId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_projectId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_runIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RunId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_runId.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -89,6 +107,38 @@ void StopChatAIRequest::SetInstanceId(const string& _instanceId)
 bool StopChatAIRequest::InstanceIdHasBeenSet() const
 {
     return m_instanceIdHasBeenSet;
+}
+
+string StopChatAIRequest::GetProjectId() const
+{
+    return m_projectId;
+}
+
+void StopChatAIRequest::SetProjectId(const string& _projectId)
+{
+    m_projectId = _projectId;
+    m_projectIdHasBeenSet = true;
+}
+
+bool StopChatAIRequest::ProjectIdHasBeenSet() const
+{
+    return m_projectIdHasBeenSet;
+}
+
+string StopChatAIRequest::GetRunId() const
+{
+    return m_runId;
+}
+
+void StopChatAIRequest::SetRunId(const string& _runId)
+{
+    m_runId = _runId;
+    m_runIdHasBeenSet = true;
+}
+
+bool StopChatAIRequest::RunIdHasBeenSet() const
+{
+    return m_runIdHasBeenSet;
 }
 
 

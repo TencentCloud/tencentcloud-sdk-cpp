@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取会话
-                     * @return SessionId 会话
+                     * 获取<p>会话</p>
+                     * @return SessionId <p>会话</p>
                      * 
                      */
                     std::string GetSessionId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 会话
+                     * <p>会话</p>
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;

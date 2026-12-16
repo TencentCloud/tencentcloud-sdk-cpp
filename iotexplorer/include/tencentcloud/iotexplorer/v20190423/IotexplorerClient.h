@@ -129,6 +129,8 @@
 #include <tencentcloud/iotexplorer/v20190423/model/CreateTopicRuleResponse.h>
 #include <tencentcloud/iotexplorer/v20190423/model/DeleteCloudStorageEventRequest.h>
 #include <tencentcloud/iotexplorer/v20190423/model/DeleteCloudStorageEventResponse.h>
+#include <tencentcloud/iotexplorer/v20190423/model/DeleteCloudStorageVideoRequest.h>
+#include <tencentcloud/iotexplorer/v20190423/model/DeleteCloudStorageVideoResponse.h>
 #include <tencentcloud/iotexplorer/v20190423/model/DeleteDeviceRequest.h>
 #include <tencentcloud/iotexplorer/v20190423/model/DeleteDeviceResponse.h>
 #include <tencentcloud/iotexplorer/v20190423/model/DeleteDeviceSDPRequest.h>
@@ -716,6 +718,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteCloudStorageEventResponse> DeleteCloudStorageEventOutcome;
                 typedef std::future<DeleteCloudStorageEventOutcome> DeleteCloudStorageEventOutcomeCallable;
                 typedef std::function<void(const IotexplorerClient*, const Model::DeleteCloudStorageEventRequest&, DeleteCloudStorageEventOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudStorageEventAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteCloudStorageVideoResponse> DeleteCloudStorageVideoOutcome;
+                typedef std::future<DeleteCloudStorageVideoOutcome> DeleteCloudStorageVideoOutcomeCallable;
+                typedef std::function<void(const IotexplorerClient*, const Model::DeleteCloudStorageVideoRequest&, DeleteCloudStorageVideoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCloudStorageVideoAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteDeviceResponse> DeleteDeviceOutcome;
                 typedef std::future<DeleteDeviceOutcome> DeleteDeviceOutcomeCallable;
                 typedef std::function<void(const IotexplorerClient*, const Model::DeleteDeviceRequest&, DeleteDeviceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteDeviceAsyncHandler;
@@ -1854,6 +1859,15 @@ namespace TencentCloud
                 DeleteCloudStorageEventOutcome DeleteCloudStorageEvent(const Model::DeleteCloudStorageEventRequest &request);
                 void DeleteCloudStorageEventAsync(const Model::DeleteCloudStorageEventRequest& request, const DeleteCloudStorageEventAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteCloudStorageEventOutcomeCallable DeleteCloudStorageEventCallable(const Model::DeleteCloudStorageEventRequest& request);
+
+                /**
+                 *删除云存视频
+                 * @param req DeleteCloudStorageVideoRequest
+                 * @return DeleteCloudStorageVideoOutcome
+                 */
+                DeleteCloudStorageVideoOutcome DeleteCloudStorageVideo(const Model::DeleteCloudStorageVideoRequest &request);
+                void DeleteCloudStorageVideoAsync(const Model::DeleteCloudStorageVideoRequest& request, const DeleteCloudStorageVideoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteCloudStorageVideoOutcomeCallable DeleteCloudStorageVideoCallable(const Model::DeleteCloudStorageVideoRequest& request);
 
                 /**
                  *删除设备

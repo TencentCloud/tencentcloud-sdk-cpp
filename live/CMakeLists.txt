@@ -566,6 +566,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CreateRecordTaskResponse.h
   include/tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveDomainCertBindingsRequest.h
+  include/tencentcloud/live/v20180801/model/DescribeDomainBlackWhiteIpListResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveRecordTemplateRequest.h
   include/tencentcloud/live/v20180801/model/CreateVideoRedrawTaskResponse.h
   include/tencentcloud/live/v20180801/model/AddCasterOutputInfoResponse.h
@@ -634,6 +635,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/ModifyCasterMarkPicInfoResponse.h
   include/tencentcloud/live/v20180801/model/PlaySumStatInfo.h
   include/tencentcloud/live/v20180801/model/DeleteAuditKeywordsResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeLiveDomainResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveAvatarTemporaryScriptListRequest.h
   include/tencentcloud/live/v20180801/model/RefererAuthConfig.h
   include/tencentcloud/live/v20180801/model/TranscodeDetailInfo.h
@@ -711,7 +713,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CreateAvatarEditingLiveRequest.h
   include/tencentcloud/live/v20180801/model/DescribeMonitorReportRequest.h
   include/tencentcloud/live/v20180801/model/DescribeAllStreamPlayInfoListRequest.h
-  include/tencentcloud/live/v20180801/model/DescribeLiveDomainResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeDomainBlackWhiteIpListRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveXP2PDetailInfoListRequest.h
   include/tencentcloud/live/v20180801/model/DescribePullTransformPushInfoListResponse.h
   include/tencentcloud/live/v20180801/model/CreateCasterPgmFromPvwRequest.h
@@ -1278,6 +1280,7 @@ set(live_src
   src/v20180801/model/CreateRecordTaskResponse.cpp
   src/v20180801/model/DescribeCustomDictTemplatesRequest.cpp
   src/v20180801/model/DescribeLiveDomainCertBindingsRequest.cpp
+  src/v20180801/model/DescribeDomainBlackWhiteIpListResponse.cpp
   src/v20180801/model/CreateLiveRecordTemplateRequest.cpp
   src/v20180801/model/CreateVideoRedrawTaskResponse.cpp
   src/v20180801/model/AddCasterOutputInfoResponse.cpp
@@ -1346,6 +1349,7 @@ set(live_src
   src/v20180801/model/ModifyCasterMarkPicInfoResponse.cpp
   src/v20180801/model/PlaySumStatInfo.cpp
   src/v20180801/model/DeleteAuditKeywordsResponse.cpp
+  src/v20180801/model/DescribeLiveDomainResponse.cpp
   src/v20180801/model/DescribeLiveAvatarTemporaryScriptListRequest.cpp
   src/v20180801/model/RefererAuthConfig.cpp
   src/v20180801/model/TranscodeDetailInfo.cpp
@@ -1423,7 +1427,7 @@ set(live_src
   src/v20180801/model/CreateAvatarEditingLiveRequest.cpp
   src/v20180801/model/DescribeMonitorReportRequest.cpp
   src/v20180801/model/DescribeAllStreamPlayInfoListRequest.cpp
-  src/v20180801/model/DescribeLiveDomainResponse.cpp
+  src/v20180801/model/DescribeDomainBlackWhiteIpListRequest.cpp
   src/v20180801/model/DescribeLiveXP2PDetailInfoListRequest.cpp
   src/v20180801/model/DescribePullTransformPushInfoListResponse.cpp
   src/v20180801/model/CreateCasterPgmFromPvwRequest.cpp

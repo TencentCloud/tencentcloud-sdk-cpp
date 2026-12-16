@@ -12090,6 +12090,56 @@ VodClient::VerifyDomainRecordOutcomeCallable VodClient::VerifyDomainRecordCallab
     return prom->get_future();
 }
 
+VodClient::VideoCharacterSwapOutcome VodClient::VideoCharacterSwap(const VideoCharacterSwapRequest &request)
+{
+    auto outcome = MakeRequest(request, "VideoCharacterSwap");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        VideoCharacterSwapResponse rsp = VideoCharacterSwapResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return VideoCharacterSwapOutcome(rsp);
+        else
+            return VideoCharacterSwapOutcome(o.GetError());
+    }
+    else
+    {
+        return VideoCharacterSwapOutcome(outcome.GetError());
+    }
+}
+
+void VodClient::VideoCharacterSwapAsync(const VideoCharacterSwapRequest& request, const VideoCharacterSwapAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const VideoCharacterSwapRequest&;
+    using Resp = VideoCharacterSwapResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "VideoCharacterSwap", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+VodClient::VideoCharacterSwapOutcomeCallable VodClient::VideoCharacterSwapCallable(const VideoCharacterSwapRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<VideoCharacterSwapOutcome>>();
+    VideoCharacterSwapAsync(
+    request,
+    [prom](
+        const VodClient*,
+        const VideoCharacterSwapRequest&,
+        VideoCharacterSwapOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 VodClient::VideoDepthEstimationOutcome VodClient::VideoDepthEstimation(const VideoDepthEstimationRequest &request)
 {
     auto outcome = MakeRequest(request, "VideoDepthEstimation");
@@ -12132,6 +12182,56 @@ VodClient::VideoDepthEstimationOutcomeCallable VodClient::VideoDepthEstimationCa
         const VodClient*,
         const VideoDepthEstimationRequest&,
         VideoDepthEstimationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+VodClient::VideoFaceSwapOutcome VodClient::VideoFaceSwap(const VideoFaceSwapRequest &request)
+{
+    auto outcome = MakeRequest(request, "VideoFaceSwap");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        VideoFaceSwapResponse rsp = VideoFaceSwapResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return VideoFaceSwapOutcome(rsp);
+        else
+            return VideoFaceSwapOutcome(o.GetError());
+    }
+    else
+    {
+        return VideoFaceSwapOutcome(outcome.GetError());
+    }
+}
+
+void VodClient::VideoFaceSwapAsync(const VideoFaceSwapRequest& request, const VideoFaceSwapAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const VideoFaceSwapRequest&;
+    using Resp = VideoFaceSwapResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "VideoFaceSwap", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+VodClient::VideoFaceSwapOutcomeCallable VodClient::VideoFaceSwapCallable(const VideoFaceSwapRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<VideoFaceSwapOutcome>>();
+    VideoFaceSwapAsync(
+    request,
+    [prom](
+        const VodClient*,
+        const VideoFaceSwapRequest&,
+        VideoFaceSwapOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

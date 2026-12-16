@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Catalog名称
-                     * @return Catalog Catalog名称
+                     * 获取Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+                     * @return Catalog Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
                      * 
                      */
                     std::string GetCatalog() const;
 
                     /**
-                     * 设置Catalog名称
-                     * @param _catalog Catalog名称
+                     * 设置Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+                     * @param _catalog Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
                      * 
                      */
                     void SetCatalog(const std::string& _catalog);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool CatalogHasBeenSet() const;
 
                     /**
-                     * 获取Schema名称
-                     * @return Schema Schema名称
+                     * 获取Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+                     * @return Schema Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
                      * 
                      */
                     std::string GetSchema() const;
 
                     /**
-                     * 设置Schema名称
-                     * @param _schema Schema名称
+                     * 设置Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+                     * @param _schema Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
                      * 
                      */
                     void SetSchema(const std::string& _schema);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool SchemaHasBeenSet() const;
 
                     /**
-                     * 获取Table名称
-                     * @return Table Table名称
+                     * 获取Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+                     * @return Table Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
                      * 
                      */
                     std::string GetTable() const;
 
                     /**
-                     * 设置Table名称
-                     * @param _table Table名称
+                     * 设置Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+                     * @param _table Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
                      * 
                      */
                     void SetTable(const std::string& _table);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool TableHasBeenSet() const;
 
                     /**
-                     * 获取目标标签列
-                     * @return TargetLabel 目标标签列
+                     * 获取目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
+                     * @return TargetLabel 目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
                      * 
                      */
                     Label GetTargetLabel() const;
 
                     /**
-                     * 设置目标标签列
-                     * @param _targetLabel 目标标签列
+                     * 设置目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
+                     * @param _targetLabel 目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
                      * 
                      */
                     void SetTargetLabel(const Label& _targetLabel);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool TargetLabelHasBeenSet() const;
 
                     /**
-                     * 获取忽略的列
-                     * @return DiscardedLabels 忽略的列
+                     * 获取忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @return DiscardedLabels 忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     std::vector<Label> GetDiscardedLabels() const;
 
                     /**
-                     * 设置忽略的列
-                     * @param _discardedLabels 忽略的列
+                     * 设置忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @param _discardedLabels 忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     void SetDiscardedLabels(const std::vector<Label>& _discardedLabels);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool DiscardedLabelsHasBeenSet() const;
 
                     /**
-                     * 获取预测列
-                     * @return PredictionLabel 预测列
+                     * 获取时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @return PredictionLabel 时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     Label GetPredictionLabel() const;
 
                     /**
-                     * 设置预测列
-                     * @param _predictionLabel 预测列
+                     * 设置时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @param _predictionLabel 时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     void SetPredictionLabel(const Label& _predictionLabel);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool ForecastHorizonHasBeenSet() const;
 
                     /**
-                     * 获取结果集Catalog名称
-                     * @return StorageCatalog 结果集Catalog名称
+                     * 获取结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+                     * @return StorageCatalog 结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
                      * 
                      */
                     std::string GetStorageCatalog() const;
 
                     /**
-                     * 设置结果集Catalog名称
-                     * @param _storageCatalog 结果集Catalog名称
+                     * 设置结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+                     * @param _storageCatalog 结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
                      * 
                      */
                     void SetStorageCatalog(const std::string& _storageCatalog);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool StorageCatalogHasBeenSet() const;
 
                     /**
-                     * 获取结果集Schema名称
-                     * @return StorageSchema 结果集Schema名称
+                     * 获取结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+                     * @return StorageSchema 结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
                      * 
                      */
                     std::string GetStorageSchema() const;
 
                     /**
-                     * 设置结果集Schema名称
-                     * @param _storageSchema 结果集Schema名称
+                     * 设置结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+                     * @param _storageSchema 结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
                      * 
                      */
                     void SetStorageSchema(const std::string& _storageSchema);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool StorageSchemaHasBeenSet() const;
 
                     /**
-                     * 获取结果集Table名称
-                     * @return StorageTable 结果集Table名称
+                     * 获取结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+                     * @return StorageTable 结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
                      * 
                      */
                     std::string GetStorageTable() const;
 
                     /**
-                     * 设置结果集Table名称
-                     * @param _storageTable 结果集Table名称
+                     * 设置结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+                     * @param _storageTable 结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
                      * 
                      */
                     void SetStorageTable(const std::string& _storageTable);
@@ -280,15 +280,15 @@ namespace TencentCloud
                     bool StorageTableHasBeenSet() const;
 
                     /**
-                     * 获取选中的列
-                     * @return SelectedLabels 选中的列
+                     * 获取选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @return SelectedLabels 选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     std::vector<Label> GetSelectedLabels() const;
 
                     /**
-                     * 设置选中的列
-                     * @param _selectedLabels 选中的列
+                     * 设置选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @param _selectedLabels 选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     void SetSelectedLabels(const std::vector<Label>& _selectedLabels);
@@ -324,37 +324,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Catalog名称
+                     * Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
                      */
                     std::string m_catalog;
                     bool m_catalogHasBeenSet;
 
                     /**
-                     * Schema名称
+                     * Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
                      */
                     std::string m_schema;
                     bool m_schemaHasBeenSet;
 
                     /**
-                     * Table名称
+                     * Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
                      */
                     std::string m_table;
                     bool m_tableHasBeenSet;
 
                     /**
-                     * 目标标签列
+                     * 目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
                      */
                     Label m_targetLabel;
                     bool m_targetLabelHasBeenSet;
 
                     /**
-                     * 忽略的列
+                     * 忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      */
                     std::vector<Label> m_discardedLabels;
                     bool m_discardedLabelsHasBeenSet;
 
                     /**
-                     * 预测列
+                     * 时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      */
                     Label m_predictionLabel;
                     bool m_predictionLabelHasBeenSet;
@@ -372,25 +372,25 @@ namespace TencentCloud
                     bool m_forecastHorizonHasBeenSet;
 
                     /**
-                     * 结果集Catalog名称
+                     * 结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
                      */
                     std::string m_storageCatalog;
                     bool m_storageCatalogHasBeenSet;
 
                     /**
-                     * 结果集Schema名称
+                     * 结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
                      */
                     std::string m_storageSchema;
                     bool m_storageSchemaHasBeenSet;
 
                     /**
-                     * 结果集Table名称
+                     * 结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
                      */
                     std::string m_storageTable;
                     bool m_storageTableHasBeenSet;
 
                     /**
-                     * 选中的列
+                     * 选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      */
                     std::vector<Label> m_selectedLabels;
                     bool m_selectedLabelsHasBeenSet;

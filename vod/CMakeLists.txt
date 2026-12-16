@@ -306,6 +306,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DescribeDailyMostPlayedStatResponse.h
   include/tencentcloud/vod/v20180717/model/ModifyAIRecognitionTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/SplitMediaTaskConfig.h
+  include/tencentcloud/vod/v20180717/model/WatermarkCycleConfigForUpdate.h
   include/tencentcloud/vod/v20180717/model/TEHDConfig.h
   include/tencentcloud/vod/v20180717/model/PlayStatFileInfo.h
   include/tencentcloud/vod/v20180717/model/FaceSwapPerson.h
@@ -366,6 +367,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DescribeProcessImageAsyncTemplatesRequest.h
   include/tencentcloud/vod/v20180717/model/AigcImageOutputConfig.h
   include/tencentcloud/vod/v20180717/model/ProcessImageAsyncRequest.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwapRequest.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskOcrWordsResult.h
   include/tencentcloud/vod/v20180717/model/PornAsrReviewTemplateInfo.h
   include/tencentcloud/vod/v20180717/model/CloneViralContent.h
@@ -673,6 +675,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ModifyVodDomainConfigRequest.h
   include/tencentcloud/vod/v20180717/model/AiSampleTagOperation.h
   include/tencentcloud/vod/v20180717/model/ComplexAdaptiveDynamicStreamingTaskOutput.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwapResponse.h
   include/tencentcloud/vod/v20180717/model/MPSSubtitleShadowConfig.h
   include/tencentcloud/vod/v20180717/model/ComplexAdaptiveDynamicStreamingTaskResult.h
   include/tencentcloud/vod/v20180717/model/ConfirmEventsRequest.h
@@ -1156,7 +1159,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/AigcTextDetailData.h
   include/tencentcloud/vod/v20180717/model/FileDeleteResultItem.h
   include/tencentcloud/vod/v20180717/model/CommitUploadRequest.h
-  include/tencentcloud/vod/v20180717/model/WatermarkCycleConfigForUpdate.h
+  include/tencentcloud/vod/v20180717/model/VideoFaceSwapResponse.h
   include/tencentcloud/vod/v20180717/model/SnapshotByTimeOffsetTask2017.h
   include/tencentcloud/vod/v20180717/model/CreateAigcHunyuan3DTaskResponse.h
   include/tencentcloud/vod/v20180717/model/AigcHunyuan3DMultiViewImageInfo.h
@@ -1219,6 +1222,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/CreateReviewTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkTask.h
   include/tencentcloud/vod/v20180717/model/CreateSceneAigcVideoTaskRequest.h
+  include/tencentcloud/vod/v20180717/model/VideoCharacterSwapRequest.h
   include/tencentcloud/vod/v20180717/model/DeleteWatermarkTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/DeleteQualityInspectTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/SubtitleInfoInput.h
@@ -1526,6 +1530,7 @@ set(vod_src
   src/v20180717/model/DescribeDailyMostPlayedStatResponse.cpp
   src/v20180717/model/ModifyAIRecognitionTemplateResponse.cpp
   src/v20180717/model/SplitMediaTaskConfig.cpp
+  src/v20180717/model/WatermarkCycleConfigForUpdate.cpp
   src/v20180717/model/TEHDConfig.cpp
   src/v20180717/model/PlayStatFileInfo.cpp
   src/v20180717/model/FaceSwapPerson.cpp
@@ -1586,6 +1591,7 @@ set(vod_src
   src/v20180717/model/DescribeProcessImageAsyncTemplatesRequest.cpp
   src/v20180717/model/AigcImageOutputConfig.cpp
   src/v20180717/model/ProcessImageAsyncRequest.cpp
+  src/v20180717/model/VideoFaceSwapRequest.cpp
   src/v20180717/model/AiRecognitionTaskOcrWordsResult.cpp
   src/v20180717/model/PornAsrReviewTemplateInfo.cpp
   src/v20180717/model/CloneViralContent.cpp
@@ -1893,6 +1899,7 @@ set(vod_src
   src/v20180717/model/ModifyVodDomainConfigRequest.cpp
   src/v20180717/model/AiSampleTagOperation.cpp
   src/v20180717/model/ComplexAdaptiveDynamicStreamingTaskOutput.cpp
+  src/v20180717/model/VideoCharacterSwapResponse.cpp
   src/v20180717/model/MPSSubtitleShadowConfig.cpp
   src/v20180717/model/ComplexAdaptiveDynamicStreamingTaskResult.cpp
   src/v20180717/model/ConfirmEventsRequest.cpp
@@ -2376,7 +2383,7 @@ set(vod_src
   src/v20180717/model/AigcTextDetailData.cpp
   src/v20180717/model/FileDeleteResultItem.cpp
   src/v20180717/model/CommitUploadRequest.cpp
-  src/v20180717/model/WatermarkCycleConfigForUpdate.cpp
+  src/v20180717/model/VideoFaceSwapResponse.cpp
   src/v20180717/model/SnapshotByTimeOffsetTask2017.cpp
   src/v20180717/model/CreateAigcHunyuan3DTaskResponse.cpp
   src/v20180717/model/AigcHunyuan3DMultiViewImageInfo.cpp
@@ -2439,6 +2446,7 @@ set(vod_src
   src/v20180717/model/CreateReviewTemplateResponse.cpp
   src/v20180717/model/ExtractCopyRightWatermarkTask.cpp
   src/v20180717/model/CreateSceneAigcVideoTaskRequest.cpp
+  src/v20180717/model/VideoCharacterSwapRequest.cpp
   src/v20180717/model/DeleteWatermarkTemplateResponse.cpp
   src/v20180717/model/DeleteQualityInspectTemplateRequest.cpp
   src/v20180717/model/SubtitleInfoInput.cpp

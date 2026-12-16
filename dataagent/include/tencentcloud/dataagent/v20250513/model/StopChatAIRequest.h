@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取会话ID
-                     * @return SessionId 会话ID
+                     * 获取<p>会话ID</p>
+                     * @return SessionId <p>会话ID</p>
                      * 
                      */
                     std::string GetSessionId() const;
 
                     /**
-                     * 设置会话ID
-                     * @param _sessionId 会话ID
+                     * 设置<p>会话ID</p>
+                     * @param _sessionId <p>会话ID</p>
                      * 
                      */
                     void SetSessionId(const std::string& _sessionId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SessionIdHasBeenSet() const;
 
                     /**
-                     * 获取实例ID
-                     * @return InstanceId 实例ID
+                     * 获取<p>实例ID</p>
+                     * @return InstanceId <p>实例ID</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置实例ID
-                     * @param _instanceId 实例ID
+                     * 设置<p>实例ID</p>
+                     * @param _instanceId <p>实例ID</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -84,19 +84,73 @@ namespace TencentCloud
                      */
                     bool InstanceIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>项目id</p>
+                     * @return ProjectId <p>项目id</p>
+                     * 
+                     */
+                    std::string GetProjectId() const;
+
+                    /**
+                     * 设置<p>项目id</p>
+                     * @param _projectId <p>项目id</p>
+                     * 
+                     */
+                    void SetProjectId(const std::string& _projectId);
+
+                    /**
+                     * 判断参数 ProjectId 是否已赋值
+                     * @return ProjectId 是否已赋值
+                     * 
+                     */
+                    bool ProjectIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>指定停止某个 Run；省略时停止当前活动 Run</p>
+                     * @return RunId <p>指定停止某个 Run；省略时停止当前活动 Run</p>
+                     * 
+                     */
+                    std::string GetRunId() const;
+
+                    /**
+                     * 设置<p>指定停止某个 Run；省略时停止当前活动 Run</p>
+                     * @param _runId <p>指定停止某个 Run；省略时停止当前活动 Run</p>
+                     * 
+                     */
+                    void SetRunId(const std::string& _runId);
+
+                    /**
+                     * 判断参数 RunId 是否已赋值
+                     * @return RunId 是否已赋值
+                     * 
+                     */
+                    bool RunIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 会话ID
+                     * <p>会话ID</p>
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;
 
                     /**
-                     * 实例ID
+                     * <p>实例ID</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
+
+                    /**
+                     * <p>项目id</p>
+                     */
+                    std::string m_projectId;
+                    bool m_projectIdHasBeenSet;
+
+                    /**
+                     * <p>指定停止某个 Run；省略时停止当前活动 Run</p>
+                     */
+                    std::string m_runId;
+                    bool m_runIdHasBeenSet;
 
                 };
             }

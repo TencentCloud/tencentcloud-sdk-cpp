@@ -60,7 +60,8 @@ EventView::EventView() :
     m_browserHasBeenSet(false),
     m_environmentHasBeenSet(false),
     m_measurementsHasBeenSet(false),
-    m_tagsHasBeenSet(false)
+    m_tagsHasBeenSet(false),
+    m_rawResourceUrlHasBeenSet(false)
 {
 }
 
@@ -519,6 +520,16 @@ CoreInternalOutcome EventView::Deserialize(const rapidjson::Value &value)
         m_tagsHasBeenSet = true;
     }
 
+    if (value.HasMember("RawResourceUrl") && !value["RawResourceUrl"].IsNull())
+    {
+        if (!value["RawResourceUrl"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `EventView.RawResourceUrl` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_rawResourceUrl = string(value["RawResourceUrl"].GetString());
+        m_rawResourceUrlHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -879,6 +890,14 @@ void EventView::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
         }
+    }
+
+    if (m_rawResourceUrlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RawResourceUrl";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_rawResourceUrl.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -1522,5 +1541,21 @@ void EventView::SetTags(const vector<StringKeyValue>& _tags)
 bool EventView::TagsHasBeenSet() const
 {
     return m_tagsHasBeenSet;
+}
+
+string EventView::GetRawResourceUrl() const
+{
+    return m_rawResourceUrl;
+}
+
+void EventView::SetRawResourceUrl(const string& _rawResourceUrl)
+{
+    m_rawResourceUrl = _rawResourceUrl;
+    m_rawResourceUrlHasBeenSet = true;
+}
+
+bool EventView::RawResourceUrlHasBeenSet() const
+{
+    return m_rawResourceUrlHasBeenSet;
 }
 

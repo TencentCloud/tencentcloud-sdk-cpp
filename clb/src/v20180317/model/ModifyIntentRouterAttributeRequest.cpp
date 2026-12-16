@@ -28,7 +28,8 @@ ModifyIntentRouterAttributeRequest::ModifyIntentRouterAttributeRequest() :
     m_routeNameHasBeenSet(false),
     m_routerDescribeHasBeenSet(false),
     m_tiersHasBeenSet(false),
-    m_decisionModelConfigHasBeenSet(false)
+    m_decisionModelConfigHasBeenSet(false),
+    m_decisionThresholdHasBeenSet(false)
 {
 }
 
@@ -93,6 +94,14 @@ string ModifyIntentRouterAttributeRequest::ToJsonString() const
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_decisionModelConfig.ToJsonObject(d[key.c_str()], allocator);
+    }
+
+    if (m_decisionThresholdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DecisionThreshold";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_decisionThreshold, allocator);
     }
 
 
@@ -197,6 +206,22 @@ void ModifyIntentRouterAttributeRequest::SetDecisionModelConfig(const IntentRout
 bool ModifyIntentRouterAttributeRequest::DecisionModelConfigHasBeenSet() const
 {
     return m_decisionModelConfigHasBeenSet;
+}
+
+double ModifyIntentRouterAttributeRequest::GetDecisionThreshold() const
+{
+    return m_decisionThreshold;
+}
+
+void ModifyIntentRouterAttributeRequest::SetDecisionThreshold(const double& _decisionThreshold)
+{
+    m_decisionThreshold = _decisionThreshold;
+    m_decisionThresholdHasBeenSet = true;
+}
+
+bool ModifyIntentRouterAttributeRequest::DecisionThresholdHasBeenSet() const
+{
+    return m_decisionThresholdHasBeenSet;
 }
 
 

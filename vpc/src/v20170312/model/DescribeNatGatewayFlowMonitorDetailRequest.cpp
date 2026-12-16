@@ -26,6 +26,7 @@ DescribeNatGatewayFlowMonitorDetailRequest::DescribeNatGatewayFlowMonitorDetailR
     m_timePointHasBeenSet(false),
     m_natGatewayIdHasBeenSet(false),
     m_topNHasBeenSet(false),
+    m_privateIpAddressHasBeenSet(false),
     m_orderFieldHasBeenSet(false),
     m_aggregationTimeRangeHasBeenSet(false),
     m_allMetricModeHasBeenSet(false)
@@ -61,6 +62,14 @@ string DescribeNatGatewayFlowMonitorDetailRequest::ToJsonString() const
         string key = "TopN";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_topN, allocator);
+    }
+
+    if (m_privateIpAddressHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PrivateIpAddress";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_privateIpAddress.c_str(), allocator).Move(), allocator);
     }
 
     if (m_orderFieldHasBeenSet)
@@ -141,6 +150,22 @@ void DescribeNatGatewayFlowMonitorDetailRequest::SetTopN(const int64_t& _topN)
 bool DescribeNatGatewayFlowMonitorDetailRequest::TopNHasBeenSet() const
 {
     return m_topNHasBeenSet;
+}
+
+string DescribeNatGatewayFlowMonitorDetailRequest::GetPrivateIpAddress() const
+{
+    return m_privateIpAddress;
+}
+
+void DescribeNatGatewayFlowMonitorDetailRequest::SetPrivateIpAddress(const string& _privateIpAddress)
+{
+    m_privateIpAddress = _privateIpAddress;
+    m_privateIpAddressHasBeenSet = true;
+}
+
+bool DescribeNatGatewayFlowMonitorDetailRequest::PrivateIpAddressHasBeenSet() const
+{
+    return m_privateIpAddressHasBeenSet;
 }
 
 string DescribeNatGatewayFlowMonitorDetailRequest::GetOrderField() const

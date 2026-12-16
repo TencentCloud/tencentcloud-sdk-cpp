@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取列名
-                     * @return ColumnName 列名
+                     * 获取列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @return ColumnName 列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     std::string GetColumnName() const;
 
                     /**
-                     * 设置列名
-                     * @param _columnName 列名
+                     * 设置列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+                     * @param _columnName 列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      * 
                      */
                     void SetColumnName(const std::string& _columnName);
@@ -112,7 +112,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 列名
+                     * 列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
                      */
                     std::string m_columnName;
                     bool m_columnNameHasBeenSet;

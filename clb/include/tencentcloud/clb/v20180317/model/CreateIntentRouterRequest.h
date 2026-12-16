@@ -149,6 +149,27 @@ namespace TencentCloud
                      */
                     bool DecisionModelConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+                     * @return DecisionThreshold <p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+                     * 
+                     */
+                    double GetDecisionThreshold() const;
+
+                    /**
+                     * 设置<p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+                     * @param _decisionThreshold <p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+                     * 
+                     */
+                    void SetDecisionThreshold(const double& _decisionThreshold);
+
+                    /**
+                     * 判断参数 DecisionThreshold 是否已赋值
+                     * @return DecisionThreshold 是否已赋值
+                     * 
+                     */
+                    bool DecisionThresholdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -180,6 +201,12 @@ namespace TencentCloud
                      */
                     IntentRouterDecisionModelConfig m_decisionModelConfig;
                     bool m_decisionModelConfigHasBeenSet;
+
+                    /**
+                     * <p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+                     */
+                    double m_decisionThreshold;
+                    bool m_decisionThresholdHasBeenSet;
 
                 };
             }

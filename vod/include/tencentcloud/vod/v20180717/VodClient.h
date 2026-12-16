@@ -505,8 +505,12 @@
 #include <tencentcloud/vod/v20180717/model/UpdateVoiceResponse.h>
 #include <tencentcloud/vod/v20180717/model/VerifyDomainRecordRequest.h>
 #include <tencentcloud/vod/v20180717/model/VerifyDomainRecordResponse.h>
+#include <tencentcloud/vod/v20180717/model/VideoCharacterSwapRequest.h>
+#include <tencentcloud/vod/v20180717/model/VideoCharacterSwapResponse.h>
 #include <tencentcloud/vod/v20180717/model/VideoDepthEstimationRequest.h>
 #include <tencentcloud/vod/v20180717/model/VideoDepthEstimationResponse.h>
+#include <tencentcloud/vod/v20180717/model/VideoFaceSwapRequest.h>
+#include <tencentcloud/vod/v20180717/model/VideoFaceSwapResponse.h>
 #include <tencentcloud/vod/v20180717/model/WeChatMiniProgramPublishRequest.h>
 #include <tencentcloud/vod/v20180717/model/WeChatMiniProgramPublishResponse.h>
 
@@ -1246,9 +1250,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::VerifyDomainRecordResponse> VerifyDomainRecordOutcome;
                 typedef std::future<VerifyDomainRecordOutcome> VerifyDomainRecordOutcomeCallable;
                 typedef std::function<void(const VodClient*, const Model::VerifyDomainRecordRequest&, VerifyDomainRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VerifyDomainRecordAsyncHandler;
+                typedef Outcome<Core::Error, Model::VideoCharacterSwapResponse> VideoCharacterSwapOutcome;
+                typedef std::future<VideoCharacterSwapOutcome> VideoCharacterSwapOutcomeCallable;
+                typedef std::function<void(const VodClient*, const Model::VideoCharacterSwapRequest&, VideoCharacterSwapOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VideoCharacterSwapAsyncHandler;
                 typedef Outcome<Core::Error, Model::VideoDepthEstimationResponse> VideoDepthEstimationOutcome;
                 typedef std::future<VideoDepthEstimationOutcome> VideoDepthEstimationOutcomeCallable;
                 typedef std::function<void(const VodClient*, const Model::VideoDepthEstimationRequest&, VideoDepthEstimationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VideoDepthEstimationAsyncHandler;
+                typedef Outcome<Core::Error, Model::VideoFaceSwapResponse> VideoFaceSwapOutcome;
+                typedef std::future<VideoFaceSwapOutcome> VideoFaceSwapOutcomeCallable;
+                typedef std::function<void(const VodClient*, const Model::VideoFaceSwapRequest&, VideoFaceSwapOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VideoFaceSwapAsyncHandler;
                 typedef Outcome<Core::Error, Model::WeChatMiniProgramPublishResponse> WeChatMiniProgramPublishOutcome;
                 typedef std::future<WeChatMiniProgramPublishOutcome> WeChatMiniProgramPublishOutcomeCallable;
                 typedef std::function<void(const VodClient*, const Model::WeChatMiniProgramPublishRequest&, WeChatMiniProgramPublishOutcome, const std::shared_ptr<const AsyncCallerContext>&)> WeChatMiniProgramPublishAsyncHandler;
@@ -3826,6 +3836,15 @@ namespace TencentCloud
                 VerifyDomainRecordOutcomeCallable VerifyDomainRecordCallable(const Model::VerifyDomainRecordRequest& request);
 
                 /**
+                 *该接口用于视频重制，接口调用会产生实际费用。
+                 * @param req VideoCharacterSwapRequest
+                 * @return VideoCharacterSwapOutcome
+                 */
+                VideoCharacterSwapOutcome VideoCharacterSwap(const Model::VideoCharacterSwapRequest &request);
+                void VideoCharacterSwapAsync(const Model::VideoCharacterSwapRequest& request, const VideoCharacterSwapAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                VideoCharacterSwapOutcomeCallable VideoCharacterSwapCallable(const Model::VideoCharacterSwapRequest& request);
+
+                /**
                  *视频深度估计接口。输入视频，输出灰度深度视频，白色为近、黑色为远。深度值为单视频内归一化的相对深度。输出存储由 OutputConfig 控制，默认临时存储 7 天后过期。任务提交成功后返回任务 ID，可通过 DescribeTaskDetail 查询结果
                  * @param req VideoDepthEstimationRequest
                  * @return VideoDepthEstimationOutcome
@@ -3833,6 +3852,15 @@ namespace TencentCloud
                 VideoDepthEstimationOutcome VideoDepthEstimation(const Model::VideoDepthEstimationRequest &request);
                 void VideoDepthEstimationAsync(const Model::VideoDepthEstimationRequest& request, const VideoDepthEstimationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 VideoDepthEstimationOutcomeCallable VideoDepthEstimationCallable(const Model::VideoDepthEstimationRequest& request);
+
+                /**
+                 *该接口用于视频形象重制，接口调用会产生实际费用。
+                 * @param req VideoFaceSwapRequest
+                 * @return VideoFaceSwapOutcome
+                 */
+                VideoFaceSwapOutcome VideoFaceSwap(const Model::VideoFaceSwapRequest &request);
+                void VideoFaceSwapAsync(const Model::VideoFaceSwapRequest& request, const VideoFaceSwapAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                VideoFaceSwapOutcomeCallable VideoFaceSwapCallable(const Model::VideoFaceSwapRequest& request);
 
                 /**
                  *将点播视频发布到微信小程序，供微信小程序播放器播放。

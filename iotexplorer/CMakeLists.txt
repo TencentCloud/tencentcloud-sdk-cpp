@@ -59,6 +59,7 @@ set(iotexplorer_public_header_model
   include/tencentcloud/iotexplorer/v20190423/model/DescribeActivateLicenseServiceResponse.h
   include/tencentcloud/iotexplorer/v20190423/model/RenewTWeSeeSubscriptionRequest.h
   include/tencentcloud/iotexplorer/v20190423/model/DeleteProductPrivateCAResponse.h
+  include/tencentcloud/iotexplorer/v20190423/model/DeleteCloudStorageVideoResponse.h
   include/tencentcloud/iotexplorer/v20190423/model/CreateCloudStorageAIServiceTaskRequest.h
   include/tencentcloud/iotexplorer/v20190423/model/DescribeCloudStorageOrderRequest.h
   include/tencentcloud/iotexplorer/v20190423/model/CreateTWeTalkAgentRequest.h
@@ -308,6 +309,7 @@ set(iotexplorer_public_header_model
   include/tencentcloud/iotexplorer/v20190423/model/DescribeTWeSeePersonResponse.h
   include/tencentcloud/iotexplorer/v20190423/model/AppDeviceInfo.h
   include/tencentcloud/iotexplorer/v20190423/model/BatchDescribeTWeSeeOrdersResult.h
+  include/tencentcloud/iotexplorer/v20190423/model/DeleteCloudStorageVideoRequest.h
   include/tencentcloud/iotexplorer/v20190423/model/DescribeCloudStorageResponse.h
   include/tencentcloud/iotexplorer/v20190423/model/ModifyTWeSeePersonRequest.h
   include/tencentcloud/iotexplorer/v20190423/model/TalkAgentBinding.h
@@ -728,6 +730,7 @@ set(iotexplorer_src
   src/v20190423/model/DescribeActivateLicenseServiceResponse.cpp
   src/v20190423/model/RenewTWeSeeSubscriptionRequest.cpp
   src/v20190423/model/DeleteProductPrivateCAResponse.cpp
+  src/v20190423/model/DeleteCloudStorageVideoResponse.cpp
   src/v20190423/model/CreateCloudStorageAIServiceTaskRequest.cpp
   src/v20190423/model/DescribeCloudStorageOrderRequest.cpp
   src/v20190423/model/CreateTWeTalkAgentRequest.cpp
@@ -977,6 +980,7 @@ set(iotexplorer_src
   src/v20190423/model/DescribeTWeSeePersonResponse.cpp
   src/v20190423/model/AppDeviceInfo.cpp
   src/v20190423/model/BatchDescribeTWeSeeOrdersResult.cpp
+  src/v20190423/model/DeleteCloudStorageVideoRequest.cpp
   src/v20190423/model/DescribeCloudStorageResponse.cpp
   src/v20190423/model/ModifyTWeSeePersonRequest.cpp
   src/v20190423/model/TalkAgentBinding.cpp

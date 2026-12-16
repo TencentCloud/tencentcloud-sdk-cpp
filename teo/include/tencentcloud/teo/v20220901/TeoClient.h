@@ -35,6 +35,8 @@
 #include <tencentcloud/teo/v20220901/model/CheckCnameStatusResponse.h>
 #include <tencentcloud/teo/v20220901/model/CheckFreeCertificateVerificationRequest.h>
 #include <tencentcloud/teo/v20220901/model/CheckFreeCertificateVerificationResponse.h>
+#include <tencentcloud/teo/v20220901/model/CheckResourceRequest.h>
+#include <tencentcloud/teo/v20220901/model/CheckResourceResponse.h>
 #include <tencentcloud/teo/v20220901/model/ConfirmMultiPathGatewayOriginACLRequest.h>
 #include <tencentcloud/teo/v20220901/model/ConfirmMultiPathGatewayOriginACLResponse.h>
 #include <tencentcloud/teo/v20220901/model/ConfirmOriginACLUpdateRequest.h>
@@ -85,6 +87,8 @@
 #include <tencentcloud/teo/v20220901/model/CreateLoadBalancerResponse.h>
 #include <tencentcloud/teo/v20220901/model/CreateLogAnalysisDownloadTaskRequest.h>
 #include <tencentcloud/teo/v20220901/model/CreateLogAnalysisDownloadTaskResponse.h>
+#include <tencentcloud/teo/v20220901/model/CreateLogStoreRequest.h>
+#include <tencentcloud/teo/v20220901/model/CreateLogStoreResponse.h>
 #include <tencentcloud/teo/v20220901/model/CreateMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/CreateMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/CreateMultiPathGatewayLineRequest.h>
@@ -157,6 +161,8 @@
 #include <tencentcloud/teo/v20220901/model/DeleteL7AccRulesResponse.h>
 #include <tencentcloud/teo/v20220901/model/DeleteLoadBalancerRequest.h>
 #include <tencentcloud/teo/v20220901/model/DeleteLoadBalancerResponse.h>
+#include <tencentcloud/teo/v20220901/model/DeleteLogStoreRequest.h>
+#include <tencentcloud/teo/v20220901/model/DeleteLogStoreResponse.h>
 #include <tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayLineRequest.h>
@@ -283,6 +289,8 @@
 #include <tencentcloud/teo/v20220901/model/DescribeLogAnalysisDownloadTasksResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeLogAnalysisStatisticsRequest.h>
 #include <tencentcloud/teo/v20220901/model/DescribeLogAnalysisStatisticsResponse.h>
+#include <tencentcloud/teo/v20220901/model/DescribeLogStoresRequest.h>
+#include <tencentcloud/teo/v20220901/model/DescribeLogStoresResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayLineRequest.h>
@@ -457,6 +465,8 @@
 #include <tencentcloud/teo/v20220901/model/ModifyL7AccSettingResponse.h>
 #include <tencentcloud/teo/v20220901/model/ModifyLoadBalancerRequest.h>
 #include <tencentcloud/teo/v20220901/model/ModifyLoadBalancerResponse.h>
+#include <tencentcloud/teo/v20220901/model/ModifyLogStoreRequest.h>
+#include <tencentcloud/teo/v20220901/model/ModifyLogStoreResponse.h>
 #include <tencentcloud/teo/v20220901/model/ModifyMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/ModifyMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/ModifyMultiPathGatewayLineRequest.h>
@@ -547,6 +557,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CheckFreeCertificateVerificationResponse> CheckFreeCertificateVerificationOutcome;
                 typedef std::future<CheckFreeCertificateVerificationOutcome> CheckFreeCertificateVerificationOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::CheckFreeCertificateVerificationRequest&, CheckFreeCertificateVerificationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CheckFreeCertificateVerificationAsyncHandler;
+                typedef Outcome<Core::Error, Model::CheckResourceResponse> CheckResourceOutcome;
+                typedef std::future<CheckResourceOutcome> CheckResourceOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::CheckResourceRequest&, CheckResourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CheckResourceAsyncHandler;
                 typedef Outcome<Core::Error, Model::ConfirmMultiPathGatewayOriginACLResponse> ConfirmMultiPathGatewayOriginACLOutcome;
                 typedef std::future<ConfirmMultiPathGatewayOriginACLOutcome> ConfirmMultiPathGatewayOriginACLOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::ConfirmMultiPathGatewayOriginACLRequest&, ConfirmMultiPathGatewayOriginACLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ConfirmMultiPathGatewayOriginACLAsyncHandler;
@@ -622,6 +635,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateLogAnalysisDownloadTaskResponse> CreateLogAnalysisDownloadTaskOutcome;
                 typedef std::future<CreateLogAnalysisDownloadTaskOutcome> CreateLogAnalysisDownloadTaskOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::CreateLogAnalysisDownloadTaskRequest&, CreateLogAnalysisDownloadTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLogAnalysisDownloadTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLogStoreResponse> CreateLogStoreOutcome;
+                typedef std::future<CreateLogStoreOutcome> CreateLogStoreOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::CreateLogStoreRequest&, CreateLogStoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLogStoreAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateMultiPathGatewayResponse> CreateMultiPathGatewayOutcome;
                 typedef std::future<CreateMultiPathGatewayOutcome> CreateMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::CreateMultiPathGatewayRequest&, CreateMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateMultiPathGatewayAsyncHandler;
@@ -730,6 +746,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteLoadBalancerResponse> DeleteLoadBalancerOutcome;
                 typedef std::future<DeleteLoadBalancerOutcome> DeleteLoadBalancerOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DeleteLoadBalancerRequest&, DeleteLoadBalancerOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLoadBalancerAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLogStoreResponse> DeleteLogStoreOutcome;
+                typedef std::future<DeleteLogStoreOutcome> DeleteLogStoreOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::DeleteLogStoreRequest&, DeleteLogStoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLogStoreAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteMultiPathGatewayResponse> DeleteMultiPathGatewayOutcome;
                 typedef std::future<DeleteMultiPathGatewayOutcome> DeleteMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DeleteMultiPathGatewayRequest&, DeleteMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteMultiPathGatewayAsyncHandler;
@@ -919,6 +938,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisStatisticsResponse> DescribeLogAnalysisStatisticsOutcome;
                 typedef std::future<DescribeLogAnalysisStatisticsOutcome> DescribeLogAnalysisStatisticsOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DescribeLogAnalysisStatisticsRequest&, DescribeLogAnalysisStatisticsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisStatisticsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogStoresResponse> DescribeLogStoresOutcome;
+                typedef std::future<DescribeLogStoresOutcome> DescribeLogStoresOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::DescribeLogStoresRequest&, DescribeLogStoresOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogStoresAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeMultiPathGatewayResponse> DescribeMultiPathGatewayOutcome;
                 typedef std::future<DescribeMultiPathGatewayOutcome> DescribeMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DescribeMultiPathGatewayRequest&, DescribeMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMultiPathGatewayAsyncHandler;
@@ -1180,6 +1202,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyLoadBalancerResponse> ModifyLoadBalancerOutcome;
                 typedef std::future<ModifyLoadBalancerOutcome> ModifyLoadBalancerOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::ModifyLoadBalancerRequest&, ModifyLoadBalancerOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLoadBalancerAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogStoreResponse> ModifyLogStoreOutcome;
+                typedef std::future<ModifyLogStoreOutcome> ModifyLogStoreOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::ModifyLogStoreRequest&, ModifyLogStoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogStoreAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyMultiPathGatewayResponse> ModifyMultiPathGatewayOutcome;
                 typedef std::future<ModifyMultiPathGatewayOutcome> ModifyMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::ModifyMultiPathGatewayRequest&, ModifyMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyMultiPathGatewayAsyncHandler;
@@ -1335,6 +1360,15 @@ namespace TencentCloud
                 CheckFreeCertificateVerificationOutcome CheckFreeCertificateVerification(const Model::CheckFreeCertificateVerificationRequest &request);
                 void CheckFreeCertificateVerificationAsync(const Model::CheckFreeCertificateVerificationRequest& request, const CheckFreeCertificateVerificationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CheckFreeCertificateVerificationOutcomeCallable CheckFreeCertificateVerificationCallable(const Model::CheckFreeCertificateVerificationRequest& request);
+
+                /**
+                 *检查资源是否存在
+                 * @param req CheckResourceRequest
+                 * @return CheckResourceOutcome
+                 */
+                CheckResourceOutcome CheckResource(const Model::CheckResourceRequest &request);
+                void CheckResourceAsync(const Model::CheckResourceRequest& request, const CheckResourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CheckResourceOutcomeCallable CheckResourceCallable(const Model::CheckResourceRequest& request);
 
                 /**
                  *本接口用于多通道安全加速网关回源 IP 网段发生变更时，确认已将最新回源 IP 网段更新至源站防火墙。
@@ -1576,6 +1610,16 @@ CNAME 模式接入时，若您未完成站点归属权校验，本接口将为�
                 CreateLogAnalysisDownloadTaskOutcomeCallable CreateLogAnalysisDownloadTaskCallable(const Model::CreateLogAnalysisDownloadTaskRequest& request);
 
                 /**
+                 *通过本接口创建 EdgeOne 日志库，创建时需要指定站点（`ZoneId`）、数据地区（`Area`）、日志类型（`LogType`）和日志留存时长（`RetentionDays`），创建成功会返回日志集 ID（`LogStoreId`）。
+同一 `ZoneId` 在同一 `LogType` + `Area` 组合下，只允许创建一个日志库。
+                 * @param req CreateLogStoreRequest
+                 * @return CreateLogStoreOutcome
+                 */
+                CreateLogStoreOutcome CreateLogStore(const Model::CreateLogStoreRequest &request);
+                void CreateLogStoreAsync(const Model::CreateLogStoreRequest& request, const CreateLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLogStoreOutcomeCallable CreateLogStoreCallable(const Model::CreateLogStoreRequest& request);
+
+                /**
                  *通过本接口创建多通道安全加速网关，包括云上网关（腾讯云创建和管理的网关）和自有网关（用户部署的私有网关），需要通过接口 DescribeMultiPathGateway，查询状态为 online 即创建成功。
                  * @param req CreateMultiPathGatewayRequest
                  * @return CreateMultiPathGatewayOutcome
@@ -1661,10 +1705,10 @@ CNAME 模式接入时，若您未完成站点归属权校验，本接口将为�
 | --- | --- |
 | 四层代理日志、边缘函数运行日志 | `custom_endpoint`、`s3`、`aws_s3` 三选一 |
 
-当 `TaskType` 为 `log_analysis` 时：
+当 `TaskType` 为 `log_analysis` 或 `edgeone_logstore` 时：
 
 - 仅支持 `LogType` 为 `l7-access-logs` 或 `web-attack`。
-- 同一 `ZoneId` + `Area` 下，每种 `LogType` 仅允许创建一个任务。
+- 同一 `ZoneId` + `Area` 下，每种 `LogType` 仅允许创建一个任务，`log_analysis`  与 `edgeone_logstore` 两种类型互斥。
 
 **建议**：创建前先通过 [DescribeRealtimeLogDeliveryTasks](https://cloud.tencent.com/document/product/1552/104110) 接口查询已有任务，避免重复添加。
                  * @param req CreateRealtimeLogDeliveryTaskRequest
@@ -1921,6 +1965,17 @@ CNAME 模式接入时，若您未完成站点归属权校验，本接口将为�
                 DeleteLoadBalancerOutcome DeleteLoadBalancer(const Model::DeleteLoadBalancerRequest &request);
                 void DeleteLoadBalancerAsync(const Model::DeleteLoadBalancerRequest& request, const DeleteLoadBalancerAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteLoadBalancerOutcomeCallable DeleteLoadBalancerCallable(const Model::DeleteLoadBalancerRequest& request);
+
+                /**
+                 *通过本接口删除 EdgeOne 日志库。通过传入  `ZoneId + LogStoreId` 删除指定日志库。
+删除时会检查待删除的日志库  `LogStore.DataSources` 中是否还存在数据来源，若存在会拒绝删除并返回 `ResourceInUse.LogStoreInUse` 。
+若需要删除存在数据来源的日志库，需要先进行数据来源清理，可根据 `LogStore.DataSources` 中的信息，通过 `DescribeRealtimeLogDeliveryTasks` 接口找到对应的实时日志推送任务，删除推送任务或者修改推送任务目的地。
+                 * @param req DeleteLogStoreRequest
+                 * @return DeleteLogStoreOutcome
+                 */
+                DeleteLogStoreOutcome DeleteLogStore(const Model::DeleteLogStoreRequest &request);
+                void DeleteLogStoreAsync(const Model::DeleteLogStoreRequest& request, const DeleteLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLogStoreOutcomeCallable DeleteLogStoreCallable(const Model::DeleteLogStoreRequest& request);
 
                 /**
                  *通过本接口删除多通道安全加速网关，包括自有网关和云上网关。
@@ -2507,6 +2562,15 @@ CNAME 模式接入时，若您未完成站点归属权校验，本接口将为�
                 DescribeLogAnalysisStatisticsOutcome DescribeLogAnalysisStatistics(const Model::DescribeLogAnalysisStatisticsRequest &request);
                 void DescribeLogAnalysisStatisticsAsync(const Model::DescribeLogAnalysisStatisticsRequest& request, const DescribeLogAnalysisStatisticsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeLogAnalysisStatisticsOutcomeCallable DescribeLogAnalysisStatisticsCallable(const Model::DescribeLogAnalysisStatisticsRequest& request);
+
+                /**
+                 *通过本接口查询 EdgeOne 日志库列表，支持通过日志库 ID（log-store-id）, 日志类型（log-type）， 数据区域（area）等多个查询条件进行数据过滤，查询支持分页。
+                 * @param req DescribeLogStoresRequest
+                 * @return DescribeLogStoresOutcome
+                 */
+                DescribeLogStoresOutcome DescribeLogStores(const Model::DescribeLogStoresRequest &request);
+                void DescribeLogStoresAsync(const Model::DescribeLogStoresRequest& request, const DescribeLogStoresAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogStoresOutcomeCallable DescribeLogStoresCallable(const Model::DescribeLogStoresRequest& request);
 
                 /**
                  *通过本接口查询多通道安全加速网关详情。如名称、网关 ID、IP、端口、类型等。
@@ -3333,6 +3397,17 @@ CNAME 模式接入时，若您未完成站点归属权校验，本接口将为�
                 ModifyLoadBalancerOutcome ModifyLoadBalancer(const Model::ModifyLoadBalancerRequest &request);
                 void ModifyLoadBalancerAsync(const Model::ModifyLoadBalancerRequest& request, const ModifyLoadBalancerAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyLoadBalancerOutcomeCallable ModifyLoadBalancerCallable(const Model::ModifyLoadBalancerRequest& request);
+
+                /**
+                 *通过本接口修改日志库。
+根据站点ID （ZoneId）和日志库 ID（LogStoreId）可指定修改对应日志库的配置，待修改的日志库 ID 可通过 `DescribeLogStores` 接口进行查询。
+当前可支持修改日志库内日志留存时长（RetentionDays）。
+                 * @param req ModifyLogStoreRequest
+                 * @return ModifyLogStoreOutcome
+                 */
+                ModifyLogStoreOutcome ModifyLogStore(const Model::ModifyLogStoreRequest &request);
+                void ModifyLogStoreAsync(const Model::ModifyLogStoreRequest& request, const ModifyLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogStoreOutcomeCallable ModifyLogStoreCallable(const Model::ModifyLogStoreRequest& request);
 
                 /**
                  *通过本接口修改多通道安全加速网关信息，如名称、网关 ID、IP、端口等。

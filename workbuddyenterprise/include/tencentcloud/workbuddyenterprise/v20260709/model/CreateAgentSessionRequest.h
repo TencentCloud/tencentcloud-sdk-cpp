@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/workbuddyenterprise/v20260709/model/SessionConfig.h>
 
 
 namespace TencentCloud
@@ -105,6 +106,27 @@ namespace TencentCloud
                      */
                     bool MetricEntryHasBeenSet() const;
 
+                    /**
+                     * 获取会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+                     * @return SessionConfig 会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+                     * 
+                     */
+                    SessionConfig GetSessionConfig() const;
+
+                    /**
+                     * 设置会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+                     * @param _sessionConfig 会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+                     * 
+                     */
+                    void SetSessionConfig(const SessionConfig& _sessionConfig);
+
+                    /**
+                     * 判断参数 SessionConfig 是否已赋值
+                     * @return SessionConfig 是否已赋值
+                     * 
+                     */
+                    bool SessionConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -124,6 +146,12 @@ namespace TencentCloud
                      */
                     std::string m_metricEntry;
                     bool m_metricEntryHasBeenSet;
+
+                    /**
+                     * 会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+                     */
+                    SessionConfig m_sessionConfig;
+                    bool m_sessionConfigHasBeenSet;
 
                 };
             }

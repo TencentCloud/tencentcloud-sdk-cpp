@@ -34,7 +34,10 @@ TagItem::TagItem() :
     m_typeHasBeenSet(false),
     m_sourceTypeHasBeenSet(false),
     m_securityTypesHasBeenSet(false),
-    m_maskPolicyHasBeenSet(false)
+    m_maskPolicyHasBeenSet(false),
+    m_isDeletedHasBeenSet(false),
+    m_deletedByHasBeenSet(false),
+    m_deletedTimeHasBeenSet(false)
 {
 }
 
@@ -203,6 +206,36 @@ CoreInternalOutcome TagItem::Deserialize(const rapidjson::Value &value)
         m_maskPolicyHasBeenSet = true;
     }
 
+    if (value.HasMember("IsDeleted") && !value["IsDeleted"].IsNull())
+    {
+        if (!value["IsDeleted"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `TagItem.IsDeleted` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isDeleted = value["IsDeleted"].GetBool();
+        m_isDeletedHasBeenSet = true;
+    }
+
+    if (value.HasMember("DeletedBy") && !value["DeletedBy"].IsNull())
+    {
+        if (!value["DeletedBy"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TagItem.DeletedBy` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_deletedBy = string(value["DeletedBy"].GetString());
+        m_deletedByHasBeenSet = true;
+    }
+
+    if (value.HasMember("DeletedTime") && !value["DeletedTime"].IsNull())
+    {
+        if (!value["DeletedTime"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TagItem.DeletedTime` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_deletedTime = string(value["DeletedTime"].GetString());
+        m_deletedTimeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -333,6 +366,30 @@ void TagItem::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Allocat
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_maskPolicy.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_isDeletedHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsDeleted";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isDeleted, allocator);
+    }
+
+    if (m_deletedByHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeletedBy";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_deletedBy.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_deletedTimeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeletedTime";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_deletedTime.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -560,5 +617,53 @@ void TagItem::SetMaskPolicy(const TagMaskPolicyBrief& _maskPolicy)
 bool TagItem::MaskPolicyHasBeenSet() const
 {
     return m_maskPolicyHasBeenSet;
+}
+
+bool TagItem::GetIsDeleted() const
+{
+    return m_isDeleted;
+}
+
+void TagItem::SetIsDeleted(const bool& _isDeleted)
+{
+    m_isDeleted = _isDeleted;
+    m_isDeletedHasBeenSet = true;
+}
+
+bool TagItem::IsDeletedHasBeenSet() const
+{
+    return m_isDeletedHasBeenSet;
+}
+
+string TagItem::GetDeletedBy() const
+{
+    return m_deletedBy;
+}
+
+void TagItem::SetDeletedBy(const string& _deletedBy)
+{
+    m_deletedBy = _deletedBy;
+    m_deletedByHasBeenSet = true;
+}
+
+bool TagItem::DeletedByHasBeenSet() const
+{
+    return m_deletedByHasBeenSet;
+}
+
+string TagItem::GetDeletedTime() const
+{
+    return m_deletedTime;
+}
+
+void TagItem::SetDeletedTime(const string& _deletedTime)
+{
+    m_deletedTime = _deletedTime;
+    m_deletedTimeHasBeenSet = true;
+}
+
+bool TagItem::DeletedTimeHasBeenSet() const
+{
+    return m_deletedTimeHasBeenSet;
 }
 

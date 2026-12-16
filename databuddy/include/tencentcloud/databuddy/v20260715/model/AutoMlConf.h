@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * AutoML配置
+                * AutoML配置（仅 Type 为 CLASSIFICATION/REGRESSION/FORECASTING 时需要）。未传时默认值：MaxRuntimeMinutes=60、MaxRunCount=100、MaxConcurrency=1；EvaluationMetric 与 SearchSpace 的默认值见字段说明
                 */
                 class AutoMlConf : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取评估指标：acc/auc/f1/mse/mae/rmse
-                     * @return EvaluationMetric 评估指标：acc/auc/f1/mse/mae/rmse
+                     * 获取评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
+                     * @return EvaluationMetric 评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
                      * 
                      */
                     std::string GetEvaluationMetric() const;
 
                     /**
-                     * 设置评估指标：acc/auc/f1/mse/mae/rmse
-                     * @param _evaluationMetric 评估指标：acc/auc/f1/mse/mae/rmse
+                     * 设置评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
+                     * @param _evaluationMetric 评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
                      * 
                      */
                     void SetEvaluationMetric(const std::string& _evaluationMetric);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EvaluationMetricHasBeenSet() const;
 
                     /**
-                     * 获取搜索空间列表
-                     * @return SearchSpace 搜索空间列表
+                     * 获取搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
+                     * @return SearchSpace 搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
                      * 
                      */
                     std::vector<std::string> GetSearchSpace() const;
 
                     /**
-                     * 设置搜索空间列表
-                     * @param _searchSpace 搜索空间列表
+                     * 设置搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
+                     * @param _searchSpace 搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
                      * 
                      */
                     void SetSearchSpace(const std::vector<std::string>& _searchSpace);
@@ -154,13 +154,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 评估指标：acc/auc/f1/mse/mae/rmse
+                     * 评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
                      */
                     std::string m_evaluationMetric;
                     bool m_evaluationMetricHasBeenSet;
 
                     /**
-                     * 搜索空间列表
+                     * 搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
                      */
                     std::vector<std::string> m_searchSpace;
                     bool m_searchSpaceHasBeenSet;

@@ -490,6 +490,56 @@ TrtcClient::CreateCloudTranscriptionOutcomeCallable TrtcClient::CreateCloudTrans
     return prom->get_future();
 }
 
+TrtcClient::CreateImageModerationSyncOutcome TrtcClient::CreateImageModerationSync(const CreateImageModerationSyncRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateImageModerationSync");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateImageModerationSyncResponse rsp = CreateImageModerationSyncResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateImageModerationSyncOutcome(rsp);
+        else
+            return CreateImageModerationSyncOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateImageModerationSyncOutcome(outcome.GetError());
+    }
+}
+
+void TrtcClient::CreateImageModerationSyncAsync(const CreateImageModerationSyncRequest& request, const CreateImageModerationSyncAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateImageModerationSyncRequest&;
+    using Resp = CreateImageModerationSyncResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateImageModerationSync", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TrtcClient::CreateImageModerationSyncOutcomeCallable TrtcClient::CreateImageModerationSyncCallable(const CreateImageModerationSyncRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateImageModerationSyncOutcome>>();
+    CreateImageModerationSyncAsync(
+    request,
+    [prom](
+        const TrtcClient*,
+        const CreateImageModerationSyncRequest&,
+        CreateImageModerationSyncOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TrtcClient::CreateLiveStreamModerationOutcome TrtcClient::CreateLiveStreamModeration(const CreateLiveStreamModerationRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateLiveStreamModeration");
