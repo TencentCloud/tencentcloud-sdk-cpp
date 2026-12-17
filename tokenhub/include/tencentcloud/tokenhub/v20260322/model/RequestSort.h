@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 排序条件
+                * <p>排序条件</p>
                 */
                 class RequestSort : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取排序字段名称。
-                     * @return Name 排序字段名称。
+                     * 获取<p>排序字段名称。</p>
+                     * @return Name <p>排序字段名称。</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置排序字段名称。
-                     * @param _name 排序字段名称。
+                     * 设置<p>排序字段名称。</p>
+                     * @param _name <p>排序字段名称。</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取排序方向。取值：ASC（升序）、DESC（降序）。
-                     * @return Order 排序方向。取值：ASC（升序）、DESC（降序）。
+                     * 获取<p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
+                     * @return Order <p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置排序方向。取值：ASC（升序）、DESC（降序）。
-                     * @param _order 排序方向。取值：ASC（升序）、DESC（降序）。
+                     * 设置<p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
+                     * @param _order <p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 排序字段名称。
+                     * <p>排序字段名称。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 排序方向。取值：ASC（升序）、DESC（降序）。
+                     * <p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;

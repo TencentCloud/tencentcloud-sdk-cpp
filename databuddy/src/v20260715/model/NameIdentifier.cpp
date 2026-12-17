@@ -26,7 +26,8 @@ NameIdentifier::NameIdentifier() :
     m_catalogSourceHasBeenSet(false),
     m_statusHasBeenSet(false),
     m_connectionIdHasBeenSet(false),
-    m_connectionNameHasBeenSet(false)
+    m_connectionNameHasBeenSet(false),
+    m_connectionTypeHasBeenSet(false)
 {
 }
 
@@ -98,6 +99,16 @@ CoreInternalOutcome NameIdentifier::Deserialize(const rapidjson::Value &value)
         m_connectionNameHasBeenSet = true;
     }
 
+    if (value.HasMember("ConnectionType") && !value["ConnectionType"].IsNull())
+    {
+        if (!value["ConnectionType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `NameIdentifier.ConnectionType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_connectionType = string(value["ConnectionType"].GetString());
+        m_connectionTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -156,6 +167,14 @@ void NameIdentifier::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "ConnectionName";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_connectionName.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_connectionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConnectionType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_connectionType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -255,5 +274,21 @@ void NameIdentifier::SetConnectionName(const string& _connectionName)
 bool NameIdentifier::ConnectionNameHasBeenSet() const
 {
     return m_connectionNameHasBeenSet;
+}
+
+string NameIdentifier::GetConnectionType() const
+{
+    return m_connectionType;
+}
+
+void NameIdentifier::SetConnectionType(const string& _connectionType)
+{
+    m_connectionType = _connectionType;
+    m_connectionTypeHasBeenSet = true;
+}
+
+bool NameIdentifier::ConnectionTypeHasBeenSet() const
+{
+    return m_connectionTypeHasBeenSet;
 }
 

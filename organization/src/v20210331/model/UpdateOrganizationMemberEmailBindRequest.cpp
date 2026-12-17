@@ -27,7 +27,8 @@ UpdateOrganizationMemberEmailBindRequest::UpdateOrganizationMemberEmailBindReque
     m_bindIdHasBeenSet(false),
     m_emailHasBeenSet(false),
     m_countryCodeHasBeenSet(false),
-    m_phoneHasBeenSet(false)
+    m_phoneHasBeenSet(false),
+    m_isSyncReceiverHasBeenSet(false)
 {
 }
 
@@ -76,6 +77,14 @@ string UpdateOrganizationMemberEmailBindRequest::ToJsonString() const
         string key = "Phone";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_phone.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_isSyncReceiverHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsSyncReceiver";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_isSyncReceiver, allocator);
     }
 
 
@@ -164,6 +173,22 @@ void UpdateOrganizationMemberEmailBindRequest::SetPhone(const string& _phone)
 bool UpdateOrganizationMemberEmailBindRequest::PhoneHasBeenSet() const
 {
     return m_phoneHasBeenSet;
+}
+
+bool UpdateOrganizationMemberEmailBindRequest::GetIsSyncReceiver() const
+{
+    return m_isSyncReceiver;
+}
+
+void UpdateOrganizationMemberEmailBindRequest::SetIsSyncReceiver(const bool& _isSyncReceiver)
+{
+    m_isSyncReceiver = _isSyncReceiver;
+    m_isSyncReceiverHasBeenSet = true;
+}
+
+bool UpdateOrganizationMemberEmailBindRequest::IsSyncReceiverHasBeenSet() const
+{
+    return m_isSyncReceiverHasBeenSet;
 }
 
 

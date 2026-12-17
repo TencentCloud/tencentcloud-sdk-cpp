@@ -90,6 +90,56 @@ MakersClient::BindDatabaseOutcomeCallable MakersClient::BindDatabaseCallable(con
     return prom->get_future();
 }
 
+MakersClient::BindKVNamespaceToProjectOutcome MakersClient::BindKVNamespaceToProject(const BindKVNamespaceToProjectRequest &request)
+{
+    auto outcome = MakeRequest(request, "BindKVNamespaceToProject");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BindKVNamespaceToProjectResponse rsp = BindKVNamespaceToProjectResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BindKVNamespaceToProjectOutcome(rsp);
+        else
+            return BindKVNamespaceToProjectOutcome(o.GetError());
+    }
+    else
+    {
+        return BindKVNamespaceToProjectOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::BindKVNamespaceToProjectAsync(const BindKVNamespaceToProjectRequest& request, const BindKVNamespaceToProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BindKVNamespaceToProjectRequest&;
+    using Resp = BindKVNamespaceToProjectResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BindKVNamespaceToProject", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::BindKVNamespaceToProjectOutcomeCallable MakersClient::BindKVNamespaceToProjectCallable(const BindKVNamespaceToProjectRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BindKVNamespaceToProjectOutcome>>();
+    BindKVNamespaceToProjectAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const BindKVNamespaceToProjectRequest&,
+        BindKVNamespaceToProjectOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::BlockProjectOutcome MakersClient::BlockProject(const BlockProjectRequest &request)
 {
     auto outcome = MakeRequest(request, "BlockProject");
@@ -390,6 +440,56 @@ MakersClient::CreateEventSubscriptionsOutcomeCallable MakersClient::CreateEventS
     return prom->get_future();
 }
 
+MakersClient::CreateKVNamespaceOutcome MakersClient::CreateKVNamespace(const CreateKVNamespaceRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateKVNamespace");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateKVNamespaceResponse rsp = CreateKVNamespaceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateKVNamespaceOutcome(rsp);
+        else
+            return CreateKVNamespaceOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateKVNamespaceOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::CreateKVNamespaceAsync(const CreateKVNamespaceRequest& request, const CreateKVNamespaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateKVNamespaceRequest&;
+    using Resp = CreateKVNamespaceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateKVNamespace", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::CreateKVNamespaceOutcomeCallable MakersClient::CreateKVNamespaceCallable(const CreateKVNamespaceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateKVNamespaceOutcome>>();
+    CreateKVNamespaceAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const CreateKVNamespaceRequest&,
+        CreateKVNamespaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::CreateProjectOutcome MakersClient::CreateProject(const CreateProjectRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateProject");
@@ -682,6 +782,106 @@ MakersClient::DeleteEventSubscriptionsOutcomeCallable MakersClient::DeleteEventS
         const MakersClient*,
         const DeleteEventSubscriptionsRequest&,
         DeleteEventSubscriptionsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DeleteKVNamespaceOutcome MakersClient::DeleteKVNamespace(const DeleteKVNamespaceRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteKVNamespace");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteKVNamespaceResponse rsp = DeleteKVNamespaceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteKVNamespaceOutcome(rsp);
+        else
+            return DeleteKVNamespaceOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteKVNamespaceOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DeleteKVNamespaceAsync(const DeleteKVNamespaceRequest& request, const DeleteKVNamespaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteKVNamespaceRequest&;
+    using Resp = DeleteKVNamespaceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteKVNamespace", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DeleteKVNamespaceOutcomeCallable MakersClient::DeleteKVNamespaceCallable(const DeleteKVNamespaceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteKVNamespaceOutcome>>();
+    DeleteKVNamespaceAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DeleteKVNamespaceRequest&,
+        DeleteKVNamespaceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DeleteKVRecordOutcome MakersClient::DeleteKVRecord(const DeleteKVRecordRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteKVRecord");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteKVRecordResponse rsp = DeleteKVRecordResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteKVRecordOutcome(rsp);
+        else
+            return DeleteKVRecordOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteKVRecordOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DeleteKVRecordAsync(const DeleteKVRecordRequest& request, const DeleteKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteKVRecordRequest&;
+    using Resp = DeleteKVRecordResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteKVRecord", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DeleteKVRecordOutcomeCallable MakersClient::DeleteKVRecordCallable(const DeleteKVRecordRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteKVRecordOutcome>>();
+    DeleteKVRecordAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DeleteKVRecordRequest&,
+        DeleteKVRecordOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1590,6 +1790,206 @@ MakersClient::DescribeEventSubscriptionsOutcomeCallable MakersClient::DescribeEv
     return prom->get_future();
 }
 
+MakersClient::DescribeKVBindingsOutcome MakersClient::DescribeKVBindings(const DescribeKVBindingsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeKVBindings");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeKVBindingsResponse rsp = DescribeKVBindingsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeKVBindingsOutcome(rsp);
+        else
+            return DescribeKVBindingsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeKVBindingsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeKVBindingsAsync(const DescribeKVBindingsRequest& request, const DescribeKVBindingsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeKVBindingsRequest&;
+    using Resp = DescribeKVBindingsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeKVBindings", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeKVBindingsOutcomeCallable MakersClient::DescribeKVBindingsCallable(const DescribeKVBindingsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeKVBindingsOutcome>>();
+    DescribeKVBindingsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeKVBindingsRequest&,
+        DescribeKVBindingsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeKVKeysOutcome MakersClient::DescribeKVKeys(const DescribeKVKeysRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeKVKeys");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeKVKeysResponse rsp = DescribeKVKeysResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeKVKeysOutcome(rsp);
+        else
+            return DescribeKVKeysOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeKVKeysOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeKVKeysAsync(const DescribeKVKeysRequest& request, const DescribeKVKeysAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeKVKeysRequest&;
+    using Resp = DescribeKVKeysResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeKVKeys", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeKVKeysOutcomeCallable MakersClient::DescribeKVKeysCallable(const DescribeKVKeysRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeKVKeysOutcome>>();
+    DescribeKVKeysAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeKVKeysRequest&,
+        DescribeKVKeysOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeKVNamespacesOutcome MakersClient::DescribeKVNamespaces(const DescribeKVNamespacesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeKVNamespaces");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeKVNamespacesResponse rsp = DescribeKVNamespacesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeKVNamespacesOutcome(rsp);
+        else
+            return DescribeKVNamespacesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeKVNamespacesOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeKVNamespacesAsync(const DescribeKVNamespacesRequest& request, const DescribeKVNamespacesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeKVNamespacesRequest&;
+    using Resp = DescribeKVNamespacesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeKVNamespaces", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeKVNamespacesOutcomeCallable MakersClient::DescribeKVNamespacesCallable(const DescribeKVNamespacesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeKVNamespacesOutcome>>();
+    DescribeKVNamespacesAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeKVNamespacesRequest&,
+        DescribeKVNamespacesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribeKVRecordOutcome MakersClient::DescribeKVRecord(const DescribeKVRecordRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeKVRecord");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeKVRecordResponse rsp = DescribeKVRecordResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeKVRecordOutcome(rsp);
+        else
+            return DescribeKVRecordOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeKVRecordOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribeKVRecordAsync(const DescribeKVRecordRequest& request, const DescribeKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeKVRecordRequest&;
+    using Resp = DescribeKVRecordResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeKVRecord", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribeKVRecordOutcomeCallable MakersClient::DescribeKVRecordCallable(const DescribeKVRecordRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeKVRecordOutcome>>();
+    DescribeKVRecordAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribeKVRecordRequest&,
+        DescribeKVRecordOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DescribeProjectDatabasesOutcome MakersClient::DescribeProjectDatabases(const DescribeProjectDatabasesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeProjectDatabases");
@@ -2340,6 +2740,56 @@ MakersClient::ModifyZoneCustomDomainEnvOutcomeCallable MakersClient::ModifyZoneC
     return prom->get_future();
 }
 
+MakersClient::PutKVRecordOutcome MakersClient::PutKVRecord(const PutKVRecordRequest &request)
+{
+    auto outcome = MakeRequest(request, "PutKVRecord");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        PutKVRecordResponse rsp = PutKVRecordResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return PutKVRecordOutcome(rsp);
+        else
+            return PutKVRecordOutcome(o.GetError());
+    }
+    else
+    {
+        return PutKVRecordOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::PutKVRecordAsync(const PutKVRecordRequest& request, const PutKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const PutKVRecordRequest&;
+    using Resp = PutKVRecordResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "PutKVRecord", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::PutKVRecordOutcomeCallable MakersClient::PutKVRecordCallable(const PutKVRecordRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<PutKVRecordOutcome>>();
+    PutKVRecordAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const PutKVRecordRequest&,
+        PutKVRecordOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::RevealDatabaseCredentialOutcome MakersClient::RevealDatabaseCredential(const RevealDatabaseCredentialRequest &request)
 {
     auto outcome = MakeRequest(request, "RevealDatabaseCredential");
@@ -2532,6 +2982,56 @@ MakersClient::UnbindDatabaseOutcomeCallable MakersClient::UnbindDatabaseCallable
         const MakersClient*,
         const UnbindDatabaseRequest&,
         UnbindDatabaseOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::UnbindKVNamespaceFromProjectOutcome MakersClient::UnbindKVNamespaceFromProject(const UnbindKVNamespaceFromProjectRequest &request)
+{
+    auto outcome = MakeRequest(request, "UnbindKVNamespaceFromProject");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UnbindKVNamespaceFromProjectResponse rsp = UnbindKVNamespaceFromProjectResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UnbindKVNamespaceFromProjectOutcome(rsp);
+        else
+            return UnbindKVNamespaceFromProjectOutcome(o.GetError());
+    }
+    else
+    {
+        return UnbindKVNamespaceFromProjectOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::UnbindKVNamespaceFromProjectAsync(const UnbindKVNamespaceFromProjectRequest& request, const UnbindKVNamespaceFromProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UnbindKVNamespaceFromProjectRequest&;
+    using Resp = UnbindKVNamespaceFromProjectResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UnbindKVNamespaceFromProject", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::UnbindKVNamespaceFromProjectOutcomeCallable MakersClient::UnbindKVNamespaceFromProjectCallable(const UnbindKVNamespaceFromProjectRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UnbindKVNamespaceFromProjectOutcome>>();
+    UnbindKVNamespaceFromProjectAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const UnbindKVNamespaceFromProjectRequest&,
+        UnbindKVNamespaceFromProjectOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

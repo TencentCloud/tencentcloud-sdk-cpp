@@ -231,6 +231,27 @@ namespace TencentCloud
                      */
                     bool EnableTableCellCoordHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Markdown文件中图片返回的形式。仅当ResultType=2或9时生效。</p><ul><li>0:markdown中图片以链接+文本内容返回。</li><li>1:markdown中图片以链接形式返回。</li><li>2:markdown中图片以图片中提取的文本内容返回。</li></ul><p>默认值：0</p>
+                     * @return MarkdownImageResponseType <p>Markdown文件中图片返回的形式。仅当ResultType=2或9时生效。</p><ul><li>0:markdown中图片以链接+文本内容返回。</li><li>1:markdown中图片以链接形式返回。</li><li>2:markdown中图片以图片中提取的文本内容返回。</li></ul><p>默认值：0</p>
+                     * 
+                     */
+                    int64_t GetMarkdownImageResponseType() const;
+
+                    /**
+                     * 设置<p>Markdown文件中图片返回的形式。仅当ResultType=2或9时生效。</p><ul><li>0:markdown中图片以链接+文本内容返回。</li><li>1:markdown中图片以链接形式返回。</li><li>2:markdown中图片以图片中提取的文本内容返回。</li></ul><p>默认值：0</p>
+                     * @param _markdownImageResponseType <p>Markdown文件中图片返回的形式。仅当ResultType=2或9时生效。</p><ul><li>0:markdown中图片以链接+文本内容返回。</li><li>1:markdown中图片以链接形式返回。</li><li>2:markdown中图片以图片中提取的文本内容返回。</li></ul><p>默认值：0</p>
+                     * 
+                     */
+                    void SetMarkdownImageResponseType(const int64_t& _markdownImageResponseType);
+
+                    /**
+                     * 判断参数 MarkdownImageResponseType 是否已赋值
+                     * @return MarkdownImageResponseType 是否已赋值
+                     * 
+                     */
+                    bool MarkdownImageResponseTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -286,6 +307,12 @@ namespace TencentCloud
                      */
                     bool m_enableTableCellCoord;
                     bool m_enableTableCellCoordHasBeenSet;
+
+                    /**
+                     * <p>Markdown文件中图片返回的形式。仅当ResultType=2或9时生效。</p><ul><li>0:markdown中图片以链接+文本内容返回。</li><li>1:markdown中图片以链接形式返回。</li><li>2:markdown中图片以图片中提取的文本内容返回。</li></ul><p>默认值：0</p>
+                     */
+                    int64_t m_markdownImageResponseType;
+                    bool m_markdownImageResponseTypeHasBeenSet;
 
                 };
             }

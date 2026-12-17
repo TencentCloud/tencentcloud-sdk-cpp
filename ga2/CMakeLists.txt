@@ -54,6 +54,7 @@ set(ga2_public_header_model
   include/tencentcloud/ga2/v20250115/model/CreateListenerAdditionalCertRequest.h
   include/tencentcloud/ga2/v20250115/model/DeleteListenerAdditionalCertRequest.h
   include/tencentcloud/ga2/v20250115/model/DescribeGlobalAcceleratorsRequest.h
+  include/tencentcloud/ga2/v20250115/model/DescribeGlobalAcceleratorAclPoliciesResponse.h
   include/tencentcloud/ga2/v20250115/model/DeleteGlobalAcceleratorAclRuleRequest.h
   include/tencentcloud/ga2/v20250115/model/Tag.h
   include/tencentcloud/ga2/v20250115/model/ModifyAccelerateAreasResponse.h
@@ -120,7 +121,7 @@ set(ga2_public_header_model
   include/tencentcloud/ga2/v20250115/model/CreateAcceleratorAreasInfo.h
   include/tencentcloud/ga2/v20250115/model/DeleteAccelerateAreasResponse.h
   include/tencentcloud/ga2/v20250115/model/DescribeGlobalAcceleratorAclPoliciesRequest.h
-  include/tencentcloud/ga2/v20250115/model/DescribeGlobalAcceleratorAclPoliciesResponse.h
+  include/tencentcloud/ga2/v20250115/model/EndpointConfigurationInfo.h
   include/tencentcloud/ga2/v20250115/model/ModifyForwardingRuleResponse.h
   include/tencentcloud/ga2/v20250115/model/ModifyAccelerateAreasRequest.h
   include/tencentcloud/ga2/v20250115/model/CreateGlobalAcceleratorResponse.h
@@ -171,6 +172,7 @@ set(ga2_src
   src/v20250115/model/CreateListenerAdditionalCertRequest.cpp
   src/v20250115/model/DeleteListenerAdditionalCertRequest.cpp
   src/v20250115/model/DescribeGlobalAcceleratorsRequest.cpp
+  src/v20250115/model/DescribeGlobalAcceleratorAclPoliciesResponse.cpp
   src/v20250115/model/DeleteGlobalAcceleratorAclRuleRequest.cpp
   src/v20250115/model/Tag.cpp
   src/v20250115/model/ModifyAccelerateAreasResponse.cpp
@@ -237,7 +239,7 @@ set(ga2_src
   src/v20250115/model/CreateAcceleratorAreasInfo.cpp
   src/v20250115/model/DeleteAccelerateAreasResponse.cpp
   src/v20250115/model/DescribeGlobalAcceleratorAclPoliciesRequest.cpp
-  src/v20250115/model/DescribeGlobalAcceleratorAclPoliciesResponse.cpp
+  src/v20250115/model/EndpointConfigurationInfo.cpp
   src/v20250115/model/ModifyForwardingRuleResponse.cpp
   src/v20250115/model/ModifyAccelerateAreasRequest.cpp
   src/v20250115/model/CreateGlobalAcceleratorResponse.cpp

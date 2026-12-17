@@ -22,7 +22,8 @@ using namespace std;
 
 RuleCondition::RuleCondition() :
     m_ruleConditionTypeHasBeenSet(false),
-    m_ruleConditionValueHasBeenSet(false)
+    m_ruleConditionValueHasBeenSet(false),
+    m_pathMatchTypeHasBeenSet(false)
 {
 }
 
@@ -54,6 +55,16 @@ CoreInternalOutcome RuleCondition::Deserialize(const rapidjson::Value &value)
         m_ruleConditionValueHasBeenSet = true;
     }
 
+    if (value.HasMember("PathMatchType") && !value["PathMatchType"].IsNull())
+    {
+        if (!value["PathMatchType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RuleCondition.PathMatchType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_pathMatchType = string(value["PathMatchType"].GetString());
+        m_pathMatchTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -80,6 +91,14 @@ void RuleCondition::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         {
             value[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
+    }
+
+    if (m_pathMatchTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PathMatchType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_pathMatchType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -115,5 +134,21 @@ void RuleCondition::SetRuleConditionValue(const vector<string>& _ruleConditionVa
 bool RuleCondition::RuleConditionValueHasBeenSet() const
 {
     return m_ruleConditionValueHasBeenSet;
+}
+
+string RuleCondition::GetPathMatchType() const
+{
+    return m_pathMatchType;
+}
+
+void RuleCondition::SetPathMatchType(const string& _pathMatchType)
+{
+    m_pathMatchType = _pathMatchType;
+    m_pathMatchTypeHasBeenSet = true;
+}
+
+bool RuleCondition::PathMatchTypeHasBeenSet() const
+{
+    return m_pathMatchTypeHasBeenSet;
 }
 

@@ -29,10 +29,18 @@ AuthUser::AuthUser() :
     m_phoneHasBeenSet(false),
     m_phoneConfirmedAtHasBeenSet(false),
     m_confirmedAtHasBeenSet(false),
+    m_confirmationSentAtHasBeenSet(false),
+    m_recoverySentAtHasBeenSet(false),
+    m_emailChangeSentAtHasBeenSet(false),
     m_appMetadataHasBeenSet(false),
     m_userMetadataHasBeenSet(false),
+    m_bannedUntilHasBeenSet(false),
+    m_isAnonymousHasBeenSet(false),
+    m_isSsoUserHasBeenSet(false),
     m_createdAtHasBeenSet(false),
     m_updatedAtHasBeenSet(false),
+    m_lastSignInAtHasBeenSet(false),
+    m_deletedAtHasBeenSet(false),
     m_identitiesHasBeenSet(false)
 {
 }
@@ -122,6 +130,36 @@ CoreInternalOutcome AuthUser::Deserialize(const rapidjson::Value &value)
         m_confirmedAtHasBeenSet = true;
     }
 
+    if (value.HasMember("ConfirmationSentAt") && !value["ConfirmationSentAt"].IsNull())
+    {
+        if (!value["ConfirmationSentAt"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.ConfirmationSentAt` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_confirmationSentAt = string(value["ConfirmationSentAt"].GetString());
+        m_confirmationSentAtHasBeenSet = true;
+    }
+
+    if (value.HasMember("RecoverySentAt") && !value["RecoverySentAt"].IsNull())
+    {
+        if (!value["RecoverySentAt"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.RecoverySentAt` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_recoverySentAt = string(value["RecoverySentAt"].GetString());
+        m_recoverySentAtHasBeenSet = true;
+    }
+
+    if (value.HasMember("EmailChangeSentAt") && !value["EmailChangeSentAt"].IsNull())
+    {
+        if (!value["EmailChangeSentAt"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.EmailChangeSentAt` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_emailChangeSentAt = string(value["EmailChangeSentAt"].GetString());
+        m_emailChangeSentAtHasBeenSet = true;
+    }
+
     if (value.HasMember("AppMetadata") && !value["AppMetadata"].IsNull())
     {
         if (!value["AppMetadata"].IsString())
@@ -142,6 +180,36 @@ CoreInternalOutcome AuthUser::Deserialize(const rapidjson::Value &value)
         m_userMetadataHasBeenSet = true;
     }
 
+    if (value.HasMember("BannedUntil") && !value["BannedUntil"].IsNull())
+    {
+        if (!value["BannedUntil"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.BannedUntil` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_bannedUntil = string(value["BannedUntil"].GetString());
+        m_bannedUntilHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsAnonymous") && !value["IsAnonymous"].IsNull())
+    {
+        if (!value["IsAnonymous"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.IsAnonymous` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isAnonymous = value["IsAnonymous"].GetBool();
+        m_isAnonymousHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsSsoUser") && !value["IsSsoUser"].IsNull())
+    {
+        if (!value["IsSsoUser"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.IsSsoUser` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isSsoUser = value["IsSsoUser"].GetBool();
+        m_isSsoUserHasBeenSet = true;
+    }
+
     if (value.HasMember("CreatedAt") && !value["CreatedAt"].IsNull())
     {
         if (!value["CreatedAt"].IsString())
@@ -160,6 +228,26 @@ CoreInternalOutcome AuthUser::Deserialize(const rapidjson::Value &value)
         }
         m_updatedAt = string(value["UpdatedAt"].GetString());
         m_updatedAtHasBeenSet = true;
+    }
+
+    if (value.HasMember("LastSignInAt") && !value["LastSignInAt"].IsNull())
+    {
+        if (!value["LastSignInAt"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.LastSignInAt` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_lastSignInAt = string(value["LastSignInAt"].GetString());
+        m_lastSignInAtHasBeenSet = true;
+    }
+
+    if (value.HasMember("DeletedAt") && !value["DeletedAt"].IsNull())
+    {
+        if (!value["DeletedAt"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AuthUser.DeletedAt` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_deletedAt = string(value["DeletedAt"].GetString());
+        m_deletedAtHasBeenSet = true;
     }
 
     if (value.HasMember("Identities") && !value["Identities"].IsNull())
@@ -253,6 +341,30 @@ void AuthUser::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         value.AddMember(iKey, rapidjson::Value(m_confirmedAt.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_confirmationSentAtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConfirmationSentAt";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_confirmationSentAt.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_recoverySentAtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RecoverySentAt";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_recoverySentAt.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_emailChangeSentAtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EmailChangeSentAt";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_emailChangeSentAt.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_appMetadataHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -269,6 +381,30 @@ void AuthUser::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         value.AddMember(iKey, rapidjson::Value(m_userMetadata.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_bannedUntilHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "BannedUntil";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_bannedUntil.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_isAnonymousHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsAnonymous";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isAnonymous, allocator);
+    }
+
+    if (m_isSsoUserHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsSsoUser";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isSsoUser, allocator);
+    }
+
     if (m_createdAtHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -283,6 +419,22 @@ void AuthUser::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "UpdatedAt";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_updatedAt.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_lastSignInAtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LastSignInAt";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_lastSignInAt.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_deletedAtHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DeletedAt";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_deletedAt.c_str(), allocator).Move(), allocator);
     }
 
     if (m_identitiesHasBeenSet)
@@ -431,6 +583,54 @@ bool AuthUser::ConfirmedAtHasBeenSet() const
     return m_confirmedAtHasBeenSet;
 }
 
+string AuthUser::GetConfirmationSentAt() const
+{
+    return m_confirmationSentAt;
+}
+
+void AuthUser::SetConfirmationSentAt(const string& _confirmationSentAt)
+{
+    m_confirmationSentAt = _confirmationSentAt;
+    m_confirmationSentAtHasBeenSet = true;
+}
+
+bool AuthUser::ConfirmationSentAtHasBeenSet() const
+{
+    return m_confirmationSentAtHasBeenSet;
+}
+
+string AuthUser::GetRecoverySentAt() const
+{
+    return m_recoverySentAt;
+}
+
+void AuthUser::SetRecoverySentAt(const string& _recoverySentAt)
+{
+    m_recoverySentAt = _recoverySentAt;
+    m_recoverySentAtHasBeenSet = true;
+}
+
+bool AuthUser::RecoverySentAtHasBeenSet() const
+{
+    return m_recoverySentAtHasBeenSet;
+}
+
+string AuthUser::GetEmailChangeSentAt() const
+{
+    return m_emailChangeSentAt;
+}
+
+void AuthUser::SetEmailChangeSentAt(const string& _emailChangeSentAt)
+{
+    m_emailChangeSentAt = _emailChangeSentAt;
+    m_emailChangeSentAtHasBeenSet = true;
+}
+
+bool AuthUser::EmailChangeSentAtHasBeenSet() const
+{
+    return m_emailChangeSentAtHasBeenSet;
+}
+
 string AuthUser::GetAppMetadata() const
 {
     return m_appMetadata;
@@ -463,6 +663,54 @@ bool AuthUser::UserMetadataHasBeenSet() const
     return m_userMetadataHasBeenSet;
 }
 
+string AuthUser::GetBannedUntil() const
+{
+    return m_bannedUntil;
+}
+
+void AuthUser::SetBannedUntil(const string& _bannedUntil)
+{
+    m_bannedUntil = _bannedUntil;
+    m_bannedUntilHasBeenSet = true;
+}
+
+bool AuthUser::BannedUntilHasBeenSet() const
+{
+    return m_bannedUntilHasBeenSet;
+}
+
+bool AuthUser::GetIsAnonymous() const
+{
+    return m_isAnonymous;
+}
+
+void AuthUser::SetIsAnonymous(const bool& _isAnonymous)
+{
+    m_isAnonymous = _isAnonymous;
+    m_isAnonymousHasBeenSet = true;
+}
+
+bool AuthUser::IsAnonymousHasBeenSet() const
+{
+    return m_isAnonymousHasBeenSet;
+}
+
+bool AuthUser::GetIsSsoUser() const
+{
+    return m_isSsoUser;
+}
+
+void AuthUser::SetIsSsoUser(const bool& _isSsoUser)
+{
+    m_isSsoUser = _isSsoUser;
+    m_isSsoUserHasBeenSet = true;
+}
+
+bool AuthUser::IsSsoUserHasBeenSet() const
+{
+    return m_isSsoUserHasBeenSet;
+}
+
 string AuthUser::GetCreatedAt() const
 {
     return m_createdAt;
@@ -493,6 +741,38 @@ void AuthUser::SetUpdatedAt(const string& _updatedAt)
 bool AuthUser::UpdatedAtHasBeenSet() const
 {
     return m_updatedAtHasBeenSet;
+}
+
+string AuthUser::GetLastSignInAt() const
+{
+    return m_lastSignInAt;
+}
+
+void AuthUser::SetLastSignInAt(const string& _lastSignInAt)
+{
+    m_lastSignInAt = _lastSignInAt;
+    m_lastSignInAtHasBeenSet = true;
+}
+
+bool AuthUser::LastSignInAtHasBeenSet() const
+{
+    return m_lastSignInAtHasBeenSet;
+}
+
+string AuthUser::GetDeletedAt() const
+{
+    return m_deletedAt;
+}
+
+void AuthUser::SetDeletedAt(const string& _deletedAt)
+{
+    m_deletedAt = _deletedAt;
+    m_deletedAtHasBeenSet = true;
+}
+
+bool AuthUser::DeletedAtHasBeenSet() const
+{
+    return m_deletedAtHasBeenSet;
 }
 
 vector<AuthIdentity> AuthUser::GetIdentities() const

@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/vpc/v20170312/model/Filter.h>
 
 
 namespace TencentCloud
@@ -43,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取云联网 ID
-                     * @return CcnId 云联网 ID
+                     * 获取<p>云联网 ID</p>
+                     * @return CcnId <p>云联网 ID</p>
                      * 
                      */
                     std::string GetCcnId() const;
 
                     /**
-                     * 设置云联网 ID
-                     * @param _ccnId 云联网 ID
+                     * 设置<p>云联网 ID</p>
+                     * @param _ccnId <p>云联网 ID</p>
                      * 
                      */
                     void SetCcnId(const std::string& _ccnId);
@@ -64,15 +65,36 @@ namespace TencentCloud
                     bool CcnIdHasBeenSet() const;
 
                     /**
-                     * 获取偏移量
-                     * @return Offset 偏移量
+                     * 获取<p>过滤条件</p>
+                     * @return Filters <p>过滤条件</p>
+                     * 
+                     */
+                    std::vector<Filter> GetFilters() const;
+
+                    /**
+                     * 设置<p>过滤条件</p>
+                     * @param _filters <p>过滤条件</p>
+                     * 
+                     */
+                    void SetFilters(const std::vector<Filter>& _filters);
+
+                    /**
+                     * 判断参数 Filters 是否已赋值
+                     * @return Filters 是否已赋值
+                     * 
+                     */
+                    bool FiltersHasBeenSet() const;
+
+                    /**
+                     * 获取<p>偏移量</p>
+                     * @return Offset <p>偏移量</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置偏移量
-                     * @param _offset 偏移量
+                     * 设置<p>偏移量</p>
+                     * @param _offset <p>偏移量</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -85,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取返回数量
-                     * @return Limit 返回数量
+                     * 获取<p>返回数量</p>
+                     * @return Limit <p>返回数量</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置返回数量
-                     * @param _limit 返回数量
+                     * 设置<p>返回数量</p>
+                     * @param _limit <p>返回数量</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -108,19 +130,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 云联网 ID
+                     * <p>云联网 ID</p>
                      */
                     std::string m_ccnId;
                     bool m_ccnIdHasBeenSet;
 
                     /**
-                     * 偏移量
+                     * <p>过滤条件</p>
+                     */
+                    std::vector<Filter> m_filters;
+                    bool m_filtersHasBeenSet;
+
+                    /**
+                     * <p>偏移量</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * 返回数量
+                     * <p>返回数量</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;

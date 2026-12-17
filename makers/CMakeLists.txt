@@ -30,6 +30,7 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/BindDatabaseResponse.h
   include/tencentcloud/makers/v20261113/model/CustomDomainInput.h
   include/tencentcloud/makers/v20261113/model/DescribeZoneL7AnalysisDataResponse.h
+  include/tencentcloud/makers/v20261113/model/BindKVNamespaceToProjectRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeTimingFunctionAnalysisDataResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeAgentMetricsByZoneRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeProjectDatabasesResponse.h
@@ -38,39 +39,47 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/AgentMetricChart.h
   include/tencentcloud/makers/v20261113/model/UnbindDatabaseRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeCosTempTokenResponse.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVRecordResponse.h
   include/tencentcloud/makers/v20261113/model/CreateEventSubscriptionsResponse.h
   include/tencentcloud/makers/v20261113/model/Project.h
   include/tencentcloud/makers/v20261113/model/DescribeEventSubscriptionsRequest.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVNamespacesResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeTimingFunctionRequestCountDataResponse.h
   include/tencentcloud/makers/v20261113/model/DnsVerification.h
+  include/tencentcloud/makers/v20261113/model/PutKVRecordRequest.h
   include/tencentcloud/makers/v20261113/model/EventSubscription.h
   include/tencentcloud/makers/v20261113/model/DeleteTokensRequest.h
   include/tencentcloud/makers/v20261113/model/CreateEnvironmentResponse.h
   include/tencentcloud/makers/v20261113/model/CreateZoneCustomDomainRequest.h
-  include/tencentcloud/makers/v20261113/model/CreateDatabaseRequest.h
+  include/tencentcloud/makers/v20261113/model/DeleteKVNamespaceResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeEnvironmentsRequest.h
   include/tencentcloud/makers/v20261113/model/AgentOverviewItem.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVKeysRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeCosTempTokenRequest.h
   include/tencentcloud/makers/v20261113/model/CreateProjectRequest.h
   include/tencentcloud/makers/v20261113/model/TenantTokenData.h
-  include/tencentcloud/makers/v20261113/model/CreateDatabaseResponse.h
+  include/tencentcloud/makers/v20261113/model/DescribeDeploymentLogResponse.h
   include/tencentcloud/makers/v20261113/model/ProjectDeployment.h
   include/tencentcloud/makers/v20261113/model/CosCredentials.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionMetricsSeries.h
   include/tencentcloud/makers/v20261113/model/CustomDomainItem.h
   include/tencentcloud/makers/v20261113/model/DescribeDatabaseBindingsRequest.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionProjectRequestCountScope.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVBindingsResponse.h
   include/tencentcloud/makers/v20261113/model/L7AnalysisDataItem.h
   include/tencentcloud/makers/v20261113/model/AgentMetricPoint.h
   include/tencentcloud/makers/v20261113/model/DeleteEventSubscriptionsResponse.h
+  include/tencentcloud/makers/v20261113/model/CreateKVNamespaceResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeDatabaseQuotaRequest.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionStatusCodePoint.h
   include/tencentcloud/makers/v20261113/model/DeleteProjectEnvsRequest.h
   include/tencentcloud/makers/v20261113/model/DeleteProjectEnvsResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeDatabaseQuotaResponse.h
+  include/tencentcloud/makers/v20261113/model/UnbindKVNamespaceFromProjectRequest.h
   include/tencentcloud/makers/v20261113/model/CreateTenantTokenRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeProjectEnvsResponse.h
   include/tencentcloud/makers/v20261113/model/DeleteDatabaseResponse.h
+  include/tencentcloud/makers/v20261113/model/KVBindingItem.h
   include/tencentcloud/makers/v20261113/model/DescribeCloudFunctionProjectRequestCountRequest.h
   include/tencentcloud/makers/v20261113/model/SwitchConfig.h
   include/tencentcloud/makers/v20261113/model/ModifyDatabaseBindingRequest.h
@@ -82,6 +91,7 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/FileVerification.h
   include/tencentcloud/makers/v20261113/model/CreateProjectResponse.h
   include/tencentcloud/makers/v20261113/model/TimingDetail.h
+  include/tencentcloud/makers/v20261113/model/CreateKVNamespaceRequest.h
   include/tencentcloud/makers/v20261113/model/DeleteProjectResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeCloudFunctionMetricsRequest.h
   include/tencentcloud/makers/v20261113/model/DatabaseTable.h
@@ -102,10 +112,12 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/DescribeDatabaseObjectsResponse.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionMaxAvgPoint.h
   include/tencentcloud/makers/v20261113/model/BlockProjectRequest.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVBindingsRequest.h
   include/tencentcloud/makers/v20261113/model/DatabaseBinding.h
   include/tencentcloud/makers/v20261113/model/CancelDeploymentRequest.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionPathTopItem.h
   include/tencentcloud/makers/v20261113/model/ModifyProjectEnvsRequest.h
+  include/tencentcloud/makers/v20261113/model/DeleteKVRecordRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeEnvironmentsResponse.h
   include/tencentcloud/makers/v20261113/model/NsVerification.h
   include/tencentcloud/makers/v20261113/model/DescribeBlobStatsResponse.h
@@ -116,6 +128,7 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/DeleteDatabaseRequest.h
   include/tencentcloud/makers/v20261113/model/DeleteEnvironmentRequest.h
   include/tencentcloud/makers/v20261113/model/EnvironmentEnvVar.h
+  include/tencentcloud/makers/v20261113/model/UnbindKVNamespaceFromProjectResponse.h
   include/tencentcloud/makers/v20261113/model/CreateZoneCustomDomainResponse.h
   include/tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeTimingL7StatusCategoryDataResponse.h
@@ -124,6 +137,8 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/CloudFunctionErrorRatePoint.h
   include/tencentcloud/makers/v20261113/model/CancelDeploymentResponse.h
   include/tencentcloud/makers/v20261113/model/DeleteEventSubscriptionsRequest.h
+  include/tencentcloud/makers/v20261113/model/PutKVRecordResponse.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVRecordRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeDatabasesResponse.h
   include/tencentcloud/makers/v20261113/model/RotateDatabaseCredentialRequest.h
   include/tencentcloud/makers/v20261113/model/ForceRedirectConfig.h
@@ -131,6 +146,7 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/ProjectEnvVar.h
   include/tencentcloud/makers/v20261113/model/DescribeDatabaseBindingsResponse.h
   include/tencentcloud/makers/v20261113/model/ProjectFilter.h
+  include/tencentcloud/makers/v20261113/model/DeleteKVNamespaceRequest.h
   include/tencentcloud/makers/v20261113/model/BindDatabaseRequest.h
   include/tencentcloud/makers/v20261113/model/OwnershipVerification.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionMetricsData.h
@@ -138,20 +154,25 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/DescribeZoneL7AnalysisDataRequest.h
   include/tencentcloud/makers/v20261113/model/Regions.h
   include/tencentcloud/makers/v20261113/model/DescribeProjectsRequest.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVNamespacesRequest.h
+  include/tencentcloud/makers/v20261113/model/CreateDatabaseRequest.h
   include/tencentcloud/makers/v20261113/model/GroupedTypeValueItem.h
+  include/tencentcloud/makers/v20261113/model/BindKVNamespaceToProjectResponse.h
   include/tencentcloud/makers/v20261113/model/DescribeProjectsResponse.h
-  include/tencentcloud/makers/v20261113/model/CreateEventSubscriptionsRequest.h
+  include/tencentcloud/makers/v20261113/model/DeleteTokensResponse.h
   include/tencentcloud/makers/v20261113/model/Database.h
   include/tencentcloud/makers/v20261113/model/ModifyProjectResponse.h
   include/tencentcloud/makers/v20261113/model/Deployment.h
   include/tencentcloud/makers/v20261113/model/AnalysisFilter.h
   include/tencentcloud/makers/v20261113/model/HstsConfig.h
+  include/tencentcloud/makers/v20261113/model/KVNamespaceItem.h
   include/tencentcloud/makers/v20261113/model/DescribeDeploymentLogRequest.h
-  include/tencentcloud/makers/v20261113/model/DescribeDeploymentLogResponse.h
+  include/tencentcloud/makers/v20261113/model/CreateDatabaseResponse.h
   include/tencentcloud/makers/v20261113/model/BlobStoragePoint.h
   include/tencentcloud/makers/v20261113/model/DescribeZoneCustomDomainsResponse.h
   include/tencentcloud/makers/v20261113/model/ModifyProjectRequest.h
   include/tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvResponse.h
+  include/tencentcloud/makers/v20261113/model/DescribeKVKeysResponse.h
   include/tencentcloud/makers/v20261113/model/DatabaseFilter.h
   include/tencentcloud/makers/v20261113/model/DescribeBlobStatsRequest.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionProjectRequestCountData.h
@@ -170,7 +191,8 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/DescribeCloudFunctionProjectRequestCountResponse.h
   include/tencentcloud/makers/v20261113/model/EnvVar.h
   include/tencentcloud/makers/v20261113/model/DeploymentFilter.h
-  include/tencentcloud/makers/v20261113/model/DeleteTokensResponse.h
+  include/tencentcloud/makers/v20261113/model/CreateEventSubscriptionsRequest.h
+  include/tencentcloud/makers/v20261113/model/DeleteKVRecordResponse.h
   )
 
 set(makers_src
@@ -186,6 +208,7 @@ set(makers_src
   src/v20261113/model/BindDatabaseResponse.cpp
   src/v20261113/model/CustomDomainInput.cpp
   src/v20261113/model/DescribeZoneL7AnalysisDataResponse.cpp
+  src/v20261113/model/BindKVNamespaceToProjectRequest.cpp
   src/v20261113/model/DescribeTimingFunctionAnalysisDataResponse.cpp
   src/v20261113/model/DescribeAgentMetricsByZoneRequest.cpp
   src/v20261113/model/DescribeProjectDatabasesResponse.cpp
@@ -194,39 +217,47 @@ set(makers_src
   src/v20261113/model/AgentMetricChart.cpp
   src/v20261113/model/UnbindDatabaseRequest.cpp
   src/v20261113/model/DescribeCosTempTokenResponse.cpp
+  src/v20261113/model/DescribeKVRecordResponse.cpp
   src/v20261113/model/CreateEventSubscriptionsResponse.cpp
   src/v20261113/model/Project.cpp
   src/v20261113/model/DescribeEventSubscriptionsRequest.cpp
+  src/v20261113/model/DescribeKVNamespacesResponse.cpp
   src/v20261113/model/DescribeTimingFunctionRequestCountDataResponse.cpp
   src/v20261113/model/DnsVerification.cpp
+  src/v20261113/model/PutKVRecordRequest.cpp
   src/v20261113/model/EventSubscription.cpp
   src/v20261113/model/DeleteTokensRequest.cpp
   src/v20261113/model/CreateEnvironmentResponse.cpp
   src/v20261113/model/CreateZoneCustomDomainRequest.cpp
-  src/v20261113/model/CreateDatabaseRequest.cpp
+  src/v20261113/model/DeleteKVNamespaceResponse.cpp
   src/v20261113/model/DescribeEnvironmentsRequest.cpp
   src/v20261113/model/AgentOverviewItem.cpp
+  src/v20261113/model/DescribeKVKeysRequest.cpp
   src/v20261113/model/DescribeCosTempTokenRequest.cpp
   src/v20261113/model/CreateProjectRequest.cpp
   src/v20261113/model/TenantTokenData.cpp
-  src/v20261113/model/CreateDatabaseResponse.cpp
+  src/v20261113/model/DescribeDeploymentLogResponse.cpp
   src/v20261113/model/ProjectDeployment.cpp
   src/v20261113/model/CosCredentials.cpp
   src/v20261113/model/CloudFunctionMetricsSeries.cpp
   src/v20261113/model/CustomDomainItem.cpp
   src/v20261113/model/DescribeDatabaseBindingsRequest.cpp
   src/v20261113/model/CloudFunctionProjectRequestCountScope.cpp
+  src/v20261113/model/DescribeKVBindingsResponse.cpp
   src/v20261113/model/L7AnalysisDataItem.cpp
   src/v20261113/model/AgentMetricPoint.cpp
   src/v20261113/model/DeleteEventSubscriptionsResponse.cpp
+  src/v20261113/model/CreateKVNamespaceResponse.cpp
   src/v20261113/model/DescribeDatabaseQuotaRequest.cpp
   src/v20261113/model/CloudFunctionStatusCodePoint.cpp
   src/v20261113/model/DeleteProjectEnvsRequest.cpp
   src/v20261113/model/DeleteProjectEnvsResponse.cpp
   src/v20261113/model/DescribeDatabaseQuotaResponse.cpp
+  src/v20261113/model/UnbindKVNamespaceFromProjectRequest.cpp
   src/v20261113/model/CreateTenantTokenRequest.cpp
   src/v20261113/model/DescribeProjectEnvsResponse.cpp
   src/v20261113/model/DeleteDatabaseResponse.cpp
+  src/v20261113/model/KVBindingItem.cpp
   src/v20261113/model/DescribeCloudFunctionProjectRequestCountRequest.cpp
   src/v20261113/model/SwitchConfig.cpp
   src/v20261113/model/ModifyDatabaseBindingRequest.cpp
@@ -238,6 +269,7 @@ set(makers_src
   src/v20261113/model/FileVerification.cpp
   src/v20261113/model/CreateProjectResponse.cpp
   src/v20261113/model/TimingDetail.cpp
+  src/v20261113/model/CreateKVNamespaceRequest.cpp
   src/v20261113/model/DeleteProjectResponse.cpp
   src/v20261113/model/DescribeCloudFunctionMetricsRequest.cpp
   src/v20261113/model/DatabaseTable.cpp
@@ -258,10 +290,12 @@ set(makers_src
   src/v20261113/model/DescribeDatabaseObjectsResponse.cpp
   src/v20261113/model/CloudFunctionMaxAvgPoint.cpp
   src/v20261113/model/BlockProjectRequest.cpp
+  src/v20261113/model/DescribeKVBindingsRequest.cpp
   src/v20261113/model/DatabaseBinding.cpp
   src/v20261113/model/CancelDeploymentRequest.cpp
   src/v20261113/model/CloudFunctionPathTopItem.cpp
   src/v20261113/model/ModifyProjectEnvsRequest.cpp
+  src/v20261113/model/DeleteKVRecordRequest.cpp
   src/v20261113/model/DescribeEnvironmentsResponse.cpp
   src/v20261113/model/NsVerification.cpp
   src/v20261113/model/DescribeBlobStatsResponse.cpp
@@ -272,6 +306,7 @@ set(makers_src
   src/v20261113/model/DeleteDatabaseRequest.cpp
   src/v20261113/model/DeleteEnvironmentRequest.cpp
   src/v20261113/model/EnvironmentEnvVar.cpp
+  src/v20261113/model/UnbindKVNamespaceFromProjectResponse.cpp
   src/v20261113/model/CreateZoneCustomDomainResponse.cpp
   src/v20261113/model/ModifyZoneCustomDomainEnvRequest.cpp
   src/v20261113/model/DescribeTimingL7StatusCategoryDataResponse.cpp
@@ -280,6 +315,8 @@ set(makers_src
   src/v20261113/model/CloudFunctionErrorRatePoint.cpp
   src/v20261113/model/CancelDeploymentResponse.cpp
   src/v20261113/model/DeleteEventSubscriptionsRequest.cpp
+  src/v20261113/model/PutKVRecordResponse.cpp
+  src/v20261113/model/DescribeKVRecordRequest.cpp
   src/v20261113/model/DescribeDatabasesResponse.cpp
   src/v20261113/model/RotateDatabaseCredentialRequest.cpp
   src/v20261113/model/ForceRedirectConfig.cpp
@@ -287,6 +324,7 @@ set(makers_src
   src/v20261113/model/ProjectEnvVar.cpp
   src/v20261113/model/DescribeDatabaseBindingsResponse.cpp
   src/v20261113/model/ProjectFilter.cpp
+  src/v20261113/model/DeleteKVNamespaceRequest.cpp
   src/v20261113/model/BindDatabaseRequest.cpp
   src/v20261113/model/OwnershipVerification.cpp
   src/v20261113/model/CloudFunctionMetricsData.cpp
@@ -294,20 +332,25 @@ set(makers_src
   src/v20261113/model/DescribeZoneL7AnalysisDataRequest.cpp
   src/v20261113/model/Regions.cpp
   src/v20261113/model/DescribeProjectsRequest.cpp
+  src/v20261113/model/DescribeKVNamespacesRequest.cpp
+  src/v20261113/model/CreateDatabaseRequest.cpp
   src/v20261113/model/GroupedTypeValueItem.cpp
+  src/v20261113/model/BindKVNamespaceToProjectResponse.cpp
   src/v20261113/model/DescribeProjectsResponse.cpp
-  src/v20261113/model/CreateEventSubscriptionsRequest.cpp
+  src/v20261113/model/DeleteTokensResponse.cpp
   src/v20261113/model/Database.cpp
   src/v20261113/model/ModifyProjectResponse.cpp
   src/v20261113/model/Deployment.cpp
   src/v20261113/model/AnalysisFilter.cpp
   src/v20261113/model/HstsConfig.cpp
+  src/v20261113/model/KVNamespaceItem.cpp
   src/v20261113/model/DescribeDeploymentLogRequest.cpp
-  src/v20261113/model/DescribeDeploymentLogResponse.cpp
+  src/v20261113/model/CreateDatabaseResponse.cpp
   src/v20261113/model/BlobStoragePoint.cpp
   src/v20261113/model/DescribeZoneCustomDomainsResponse.cpp
   src/v20261113/model/ModifyProjectRequest.cpp
   src/v20261113/model/ModifyZoneCustomDomainEnvResponse.cpp
+  src/v20261113/model/DescribeKVKeysResponse.cpp
   src/v20261113/model/DatabaseFilter.cpp
   src/v20261113/model/DescribeBlobStatsRequest.cpp
   src/v20261113/model/CloudFunctionProjectRequestCountData.cpp
@@ -326,7 +369,8 @@ set(makers_src
   src/v20261113/model/DescribeCloudFunctionProjectRequestCountResponse.cpp
   src/v20261113/model/EnvVar.cpp
   src/v20261113/model/DeploymentFilter.cpp
-  src/v20261113/model/DeleteTokensResponse.cpp
+  src/v20261113/model/CreateEventSubscriptionsRequest.cpp
+  src/v20261113/model/DeleteKVRecordResponse.cpp
   )
 
 set(makers_include

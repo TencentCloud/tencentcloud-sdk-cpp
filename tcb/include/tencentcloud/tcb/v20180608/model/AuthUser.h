@@ -216,6 +216,69 @@ namespace TencentCloud
                     bool ConfirmedAtHasBeenSet() const;
 
                     /**
+                     * 获取<p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @return ConfirmationSentAt <p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    std::string GetConfirmationSentAt() const;
+
+                    /**
+                     * 设置<p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @param _confirmationSentAt <p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    void SetConfirmationSentAt(const std::string& _confirmationSentAt);
+
+                    /**
+                     * 判断参数 ConfirmationSentAt 是否已赋值
+                     * @return ConfirmationSentAt 是否已赋值
+                     * 
+                     */
+                    bool ConfirmationSentAtHasBeenSet() const;
+
+                    /**
+                     * 获取<p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @return RecoverySentAt <p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    std::string GetRecoverySentAt() const;
+
+                    /**
+                     * 设置<p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @param _recoverySentAt <p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    void SetRecoverySentAt(const std::string& _recoverySentAt);
+
+                    /**
+                     * 判断参数 RecoverySentAt 是否已赋值
+                     * @return RecoverySentAt 是否已赋值
+                     * 
+                     */
+                    bool RecoverySentAtHasBeenSet() const;
+
+                    /**
+                     * 获取<p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @return EmailChangeSentAt <p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    std::string GetEmailChangeSentAt() const;
+
+                    /**
+                     * 设置<p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @param _emailChangeSentAt <p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    void SetEmailChangeSentAt(const std::string& _emailChangeSentAt);
+
+                    /**
+                     * 判断参数 EmailChangeSentAt 是否已赋值
+                     * @return EmailChangeSentAt 是否已赋值
+                     * 
+                     */
+                    bool EmailChangeSentAtHasBeenSet() const;
+
+                    /**
                      * 获取<p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
                      * @return AppMetadata <p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
                      * 
@@ -258,6 +321,69 @@ namespace TencentCloud
                     bool UserMetadataHasBeenSet() const;
 
                     /**
+                     * 获取<p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @return BannedUntil <p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    std::string GetBannedUntil() const;
+
+                    /**
+                     * 设置<p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @param _bannedUntil <p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    void SetBannedUntil(const std::string& _bannedUntil);
+
+                    /**
+                     * 判断参数 BannedUntil 是否已赋值
+                     * @return BannedUntil 是否已赋值
+                     * 
+                     */
+                    bool BannedUntilHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否匿名用户</p>
+                     * @return IsAnonymous <p>是否匿名用户</p>
+                     * 
+                     */
+                    bool GetIsAnonymous() const;
+
+                    /**
+                     * 设置<p>是否匿名用户</p>
+                     * @param _isAnonymous <p>是否匿名用户</p>
+                     * 
+                     */
+                    void SetIsAnonymous(const bool& _isAnonymous);
+
+                    /**
+                     * 判断参数 IsAnonymous 是否已赋值
+                     * @return IsAnonymous 是否已赋值
+                     * 
+                     */
+                    bool IsAnonymousHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否SSO用户</p>
+                     * @return IsSsoUser <p>是否SSO用户</p>
+                     * 
+                     */
+                    bool GetIsSsoUser() const;
+
+                    /**
+                     * 设置<p>是否SSO用户</p>
+                     * @param _isSsoUser <p>是否SSO用户</p>
+                     * 
+                     */
+                    void SetIsSsoUser(const bool& _isSsoUser);
+
+                    /**
+                     * 判断参数 IsSsoUser 是否已赋值
+                     * @return IsSsoUser 是否已赋值
+                     * 
+                     */
+                    bool IsSsoUserHasBeenSet() const;
+
+                    /**
                      * 获取<p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
                      * @return CreatedAt <p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
                      * 
@@ -298,6 +424,48 @@ namespace TencentCloud
                      * 
                      */
                     bool UpdatedAtHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @return LastSignInAt <p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    std::string GetLastSignInAt() const;
+
+                    /**
+                     * 设置<p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @param _lastSignInAt <p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    void SetLastSignInAt(const std::string& _lastSignInAt);
+
+                    /**
+                     * 判断参数 LastSignInAt 是否已赋值
+                     * @return LastSignInAt 是否已赋值
+                     * 
+                     */
+                    bool LastSignInAtHasBeenSet() const;
+
+                    /**
+                     * 获取<p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @return DeletedAt <p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    std::string GetDeletedAt() const;
+
+                    /**
+                     * 设置<p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * @param _deletedAt <p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     * 
+                     */
+                    void SetDeletedAt(const std::string& _deletedAt);
+
+                    /**
+                     * 判断参数 DeletedAt 是否已赋值
+                     * @return DeletedAt 是否已赋值
+                     * 
+                     */
+                    bool DeletedAtHasBeenSet() const;
 
                     /**
                      * 获取<p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>
@@ -371,6 +539,24 @@ namespace TencentCloud
                     bool m_confirmedAtHasBeenSet;
 
                     /**
+                     * <p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     */
+                    std::string m_confirmationSentAt;
+                    bool m_confirmationSentAtHasBeenSet;
+
+                    /**
+                     * <p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     */
+                    std::string m_recoverySentAt;
+                    bool m_recoverySentAtHasBeenSet;
+
+                    /**
+                     * <p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     */
+                    std::string m_emailChangeSentAt;
+                    bool m_emailChangeSentAtHasBeenSet;
+
+                    /**
                      * <p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
                      */
                     std::string m_appMetadata;
@@ -383,6 +569,24 @@ namespace TencentCloud
                     bool m_userMetadataHasBeenSet;
 
                     /**
+                     * <p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     */
+                    std::string m_bannedUntil;
+                    bool m_bannedUntilHasBeenSet;
+
+                    /**
+                     * <p>是否匿名用户</p>
+                     */
+                    bool m_isAnonymous;
+                    bool m_isAnonymousHasBeenSet;
+
+                    /**
+                     * <p>是否SSO用户</p>
+                     */
+                    bool m_isSsoUser;
+                    bool m_isSsoUserHasBeenSet;
+
+                    /**
                      * <p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
                      */
                     std::string m_createdAt;
@@ -393,6 +597,18 @@ namespace TencentCloud
                      */
                     std::string m_updatedAt;
                     bool m_updatedAtHasBeenSet;
+
+                    /**
+                     * <p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     */
+                    std::string m_lastSignInAt;
+                    bool m_lastSignInAtHasBeenSet;
+
+                    /**
+                     * <p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+                     */
+                    std::string m_deletedAt;
+                    bool m_deletedAtHasBeenSet;
 
                     /**
                      * <p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>

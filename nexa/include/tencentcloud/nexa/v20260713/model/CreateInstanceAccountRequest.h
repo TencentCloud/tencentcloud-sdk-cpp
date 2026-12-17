@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>账号名，长度 1-32 个字符</p>
-                     * @return Name <p>账号名，长度 1-32 个字符</p>
+                     * 获取<p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
+                     * @return Name <p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>账号名，长度 1-32 个字符</p>
-                     * @param _name <p>账号名，长度 1-32 个字符</p>
+                     * 设置<p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
+                     * @param _name <p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -135,7 +135,7 @@ namespace TencentCloud
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * <p>账号名，长度 1-32 个字符</p>
+                     * <p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

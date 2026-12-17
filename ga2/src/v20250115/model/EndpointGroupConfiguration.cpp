@@ -80,7 +80,7 @@ CoreInternalOutcome EndpointGroupConfiguration::Deserialize(const rapidjson::Val
         const rapidjson::Value &tmpValue = value["EndpointConfigurations"];
         for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
         {
-            EndpointConfigurations item;
+            EndpointConfigurationInfo item;
             CoreInternalOutcome outcome = item.Deserialize(*itr);
             if (!outcome.IsSuccess())
             {
@@ -550,12 +550,12 @@ bool EndpointGroupConfiguration::EndpointGroupRegionHasBeenSet() const
     return m_endpointGroupRegionHasBeenSet;
 }
 
-vector<EndpointConfigurations> EndpointGroupConfiguration::GetEndpointConfigurations() const
+vector<EndpointConfigurationInfo> EndpointGroupConfiguration::GetEndpointConfigurations() const
 {
     return m_endpointConfigurations;
 }
 
-void EndpointGroupConfiguration::SetEndpointConfigurations(const vector<EndpointConfigurations>& _endpointConfigurations)
+void EndpointGroupConfiguration::SetEndpointConfigurations(const vector<EndpointConfigurationInfo>& _endpointConfigurations)
 {
     m_endpointConfigurations = _endpointConfigurations;
     m_endpointConfigurationsHasBeenSet = true;

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取允许访问的客户端IP
-                     * @return AuthClientIp 允许访问的客户端IP
+                     * 获取<p>允许访问的客户端IP</p>
+                     * @return AuthClientIp <p>允许访问的客户端IP</p>
                      * 
                      */
                     std::string GetAuthClientIp() const;
 
                     /**
-                     * 设置允许访问的客户端IP
-                     * @param _authClientIp 允许访问的客户端IP
+                     * 设置<p>允许访问的客户端IP</p>
+                     * @param _authClientIp <p>允许访问的客户端IP</p>
                      * 
                      */
                     void SetAuthClientIp(const std::string& _authClientIp);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取读写权限, ro为只读，rw为读写
-                     * @return RWPermission 读写权限, ro为只读，rw为读写
+                     * 获取<p>读写权限, ro为只读，rw为读写</p>
+                     * @return RWPermission <p>读写权限, ro为只读，rw为读写</p>
                      * 
                      */
                     std::string GetRWPermission() const;
 
                     /**
-                     * 设置读写权限, ro为只读，rw为读写
-                     * @param _rWPermission 读写权限, ro为只读，rw为读写
+                     * 设置<p>读写权限, ro为只读，rw为读写</p>
+                     * @param _rWPermission <p>读写权限, ro为只读，rw为读写</p>
                      * 
                      */
                     void SetRWPermission(const std::string& _rWPermission);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool RWPermissionHasBeenSet() const;
 
                     /**
-                     * 获取用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。
-                     * @return UserPermission 用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。
+                     * 获取<p>用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。</p>
+                     * @return UserPermission <p>用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。</p>
                      * 
                      */
                     std::string GetUserPermission() const;
 
                     /**
-                     * 设置用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。
-                     * @param _userPermission 用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。
+                     * 设置<p>用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。</p>
+                     * @param _userPermission <p>用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。</p>
                      * 
                      */
                     void SetUserPermission(const std::string& _userPermission);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool UserPermissionHasBeenSet() const;
 
                     /**
-                     * 获取规则优先级，1-100。 其中 1 为最高，100为最低
-                     * @return Priority 规则优先级，1-100。 其中 1 为最高，100为最低
+                     * 获取<p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
+                     * @return Priority <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
                      * 
                      */
                     uint64_t GetPriority() const;
 
                     /**
-                     * 设置规则优先级，1-100。 其中 1 为最高，100为最低
-                     * @param _priority 规则优先级，1-100。 其中 1 为最高，100为最低
+                     * 设置<p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
+                     * @param _priority <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
                      * 
                      */
                     void SetPriority(const uint64_t& _priority);
@@ -130,31 +130,58 @@ namespace TencentCloud
                      */
                     bool PriorityHasBeenSet() const;
 
+                    /**
+                     * 获取<p>权限组规则备注</p><p>入参限制：1-255个字符</p>
+                     * @return RuleDescription <p>权限组规则备注</p><p>入参限制：1-255个字符</p>
+                     * 
+                     */
+                    std::string GetRuleDescription() const;
+
+                    /**
+                     * 设置<p>权限组规则备注</p><p>入参限制：1-255个字符</p>
+                     * @param _ruleDescription <p>权限组规则备注</p><p>入参限制：1-255个字符</p>
+                     * 
+                     */
+                    void SetRuleDescription(const std::string& _ruleDescription);
+
+                    /**
+                     * 判断参数 RuleDescription 是否已赋值
+                     * @return RuleDescription 是否已赋值
+                     * 
+                     */
+                    bool RuleDescriptionHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 允许访问的客户端IP
+                     * <p>允许访问的客户端IP</p>
                      */
                     std::string m_authClientIp;
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * 读写权限, ro为只读，rw为读写
+                     * <p>读写权限, ro为只读，rw为读写</p>
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;
 
                     /**
-                     * 用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。
+                     * <p>用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。</p>
                      */
                     std::string m_userPermission;
                     bool m_userPermissionHasBeenSet;
 
                     /**
-                     * 规则优先级，1-100。 其中 1 为最高，100为最低
+                     * <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
                      */
                     uint64_t m_priority;
                     bool m_priorityHasBeenSet;
+
+                    /**
+                     * <p>权限组规则备注</p><p>入参限制：1-255个字符</p>
+                     */
+                    std::string m_ruleDescription;
+                    bool m_ruleDescriptionHasBeenSet;
 
                 };
             }

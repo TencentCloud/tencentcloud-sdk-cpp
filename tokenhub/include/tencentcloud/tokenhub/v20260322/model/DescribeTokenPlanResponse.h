@@ -22,6 +22,7 @@
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/tokenhub/v20260322/model/TokenPlanPackageInfo.h>
+#include <tencentcloud/tokenhub/v20260322/model/TokenPlanDowngradeSpec.h>
 #include <tencentcloud/tokenhub/v20260322/model/TokenSummary.h>
 
 
@@ -46,8 +47,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取套餐 ID。
-                     * @return TeamId 套餐 ID。
+                     * 获取<p>套餐 ID。</p>
+                     * @return TeamId <p>套餐 ID。</p>
                      * 
                      */
                     std::string GetTeamId() const;
@@ -60,8 +61,8 @@ namespace TencentCloud
                     bool TeamIdHasBeenSet() const;
 
                     /**
-                     * 获取套餐名称。
-                     * @return Name 套餐名称。
+                     * 获取<p>套餐名称。</p>
+                     * @return Name <p>套餐名称。</p>
                      * 
                      */
                     std::string GetName() const;
@@ -74,8 +75,8 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取主账号 APP ID。
-                     * @return AppId 主账号 APP ID。
+                     * 获取<p>主账号 APP ID。</p>
+                     * @return AppId <p>主账号 APP ID。</p>
                      * 
                      */
                     std::string GetAppId() const;
@@ -88,8 +89,8 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取主账号 UIN。
-                     * @return Uin 主账号 UIN。
+                     * 获取<p>主账号 UIN。</p>
+                     * @return Uin <p>主账号 UIN。</p>
                      * 
                      */
                     std::string GetUin() const;
@@ -102,8 +103,8 @@ namespace TencentCloud
                     bool UinHasBeenSet() const;
 
                     /**
-                     * 获取状态。取值：enable（启用）、disable（停用）。
-                     * @return Status 状态。取值：enable（启用）、disable（停用）。
+                     * 获取<p>状态。取值：enable（启用）、disable（停用）。</p>
+                     * @return Status <p>状态。取值：enable（启用）、disable（停用）。</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -116,8 +117,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。
-                     * @return StopReason 关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。
+                     * 获取<p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
+                     * @return StopReason <p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
                      * 
                      */
                     std::string GetStopReason() const;
@@ -130,8 +131,8 @@ namespace TencentCloud
                     bool StopReasonHasBeenSet() const;
 
                     /**
-                     * 获取可创建APIKey 上限。
-                     * @return ApiKeyMax 可创建APIKey 上限。
+                     * 获取<p>可创建APIKey 上限。</p>
+                     * @return ApiKeyMax <p>可创建APIKey 上限。</p>
                      * 
                      */
                     int64_t GetApiKeyMax() const;
@@ -144,8 +145,8 @@ namespace TencentCloud
                     bool ApiKeyMaxHasBeenSet() const;
 
                     /**
-                     * 获取云计费预付费资源包 ID。
-                     * @return PrepayResourceID 云计费预付费资源包 ID。
+                     * 获取<p>云计费预付费资源包 ID。</p>
+                     * @return PrepayResourceID <p>云计费预付费资源包 ID。</p>
                      * 
                      */
                     std::string GetPrepayResourceID() const;
@@ -158,8 +159,8 @@ namespace TencentCloud
                     bool PrepayResourceIDHasBeenSet() const;
 
                     /**
-                     * 获取创建人，子账号创建的套餐将展示子账号UIN。
-                     * @return Creator 创建人，子账号创建的套餐将展示子账号UIN。
+                     * 获取<p>创建人，子账号创建的套餐将展示子账号UIN。</p>
+                     * @return Creator <p>创建人，子账号创建的套餐将展示子账号UIN。</p>
                      * 
                      */
                     std::string GetCreator() const;
@@ -172,8 +173,8 @@ namespace TencentCloud
                     bool CreatorHasBeenSet() const;
 
                     /**
-                     * 获取创建时间。
-                     * @return CreatedAt 创建时间。
+                     * 获取<p>创建时间。</p>
+                     * @return CreatedAt <p>创建时间。</p>
                      * 
                      */
                     std::string GetCreatedAt() const;
@@ -186,8 +187,8 @@ namespace TencentCloud
                     bool CreatedAtHasBeenSet() const;
 
                     /**
-                     * 获取更新时间。
-                     * @return UpdatedAt 更新时间。
+                     * 获取<p>更新时间。</p>
+                     * @return UpdatedAt <p>更新时间。</p>
                      * 
                      */
                     std::string GetUpdatedAt() const;
@@ -200,8 +201,8 @@ namespace TencentCloud
                     bool UpdatedAtHasBeenSet() const;
 
                     /**
-                     * 获取套餐包基本信息
-                     * @return PackageInfo 套餐包基本信息
+                     * 获取<p>套餐包基本信息</p>
+                     * @return PackageInfo <p>套餐包基本信息</p>
                      * 
                      */
                     TokenPlanPackageInfo GetPackageInfo() const;
@@ -214,8 +215,8 @@ namespace TencentCloud
                     bool PackageInfoHasBeenSet() const;
 
                     /**
-                     * 获取自动续费标识。取值：0（手动续费）、1（自动续费）、2（明确不自动续费）。未绑定预付费资源时不返回。
-                     * @return AutoRenewFlag 自动续费标识。取值：0（手动续费）、1（自动续费）、2（明确不自动续费）。未绑定预付费资源时不返回。
+                     * 获取<p>自动续费标识。取值：0（手动续费）、1（自动续费）、2（明确不自动续费）。未绑定预付费资源时不返回。</p>
+                     * @return AutoRenewFlag <p>自动续费标识。取值：0（手动续费）、1（自动续费）、2（明确不自动续费）。未绑定预付费资源时不返回。</p>
                      * 
                      */
                     int64_t GetAutoRenewFlag() const;
@@ -228,8 +229,22 @@ namespace TencentCloud
                     bool AutoRenewFlagHasBeenSet() const;
 
                     /**
-                     * 获取当前已创建的 API Key 数量
-                     * @return ApiKeyCount 当前已创建的 API Key 数量
+                     * 获取<p>降配预检信息</p>
+                     * @return DowngradeSpec <p>降配预检信息</p>
+                     * 
+                     */
+                    TokenPlanDowngradeSpec GetDowngradeSpec() const;
+
+                    /**
+                     * 判断参数 DowngradeSpec 是否已赋值
+                     * @return DowngradeSpec 是否已赋值
+                     * 
+                     */
+                    bool DowngradeSpecHasBeenSet() const;
+
+                    /**
+                     * 获取<p>当前已创建的 API Key 数量</p>
+                     * @return ApiKeyCount <p>当前已创建的 API Key 数量</p>
                      * 
                      */
                     int64_t GetApiKeyCount() const;
@@ -242,8 +257,8 @@ namespace TencentCloud
                     bool ApiKeyCountHasBeenSet() const;
 
                     /**
-                     * 获取当前周期 Token 用量明细
-                     * @return TokenSummary 当前周期 Token 用量明细
+                     * 获取<p>当前周期 Token 用量明细</p>
+                     * @return TokenSummary <p>当前周期 Token 用量明细</p>
                      * 
                      */
                     TokenSummary GetTokenSummary() const;
@@ -256,8 +271,8 @@ namespace TencentCloud
                     bool TokenSummaryHasBeenSet() const;
 
                     /**
-                     * 获取套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）
-                     * @return ProductType 套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）
+                     * 获取<p>套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）</p>
+                     * @return ProductType <p>套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）</p>
                      * 
                      */
                     std::string GetProductType() const;
@@ -269,103 +284,169 @@ namespace TencentCloud
                      */
                     bool ProductTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>套餐规格规则状态。取值：locked（已锁定，用 SpecChargeMin／SpecChargeStep 选档）、legacy（未记录规则，沿用账号配置）、error（读取失败，不得回退账号配置）。</p><p>枚举值：</p><ul><li>locked： 已锁定，用 SpecChargeMin／SpecChargeStep 选档</li><li>legacy： 未记录规则，沿用账号配置</li><li>error： 读取失败，不得回退账号配置</li></ul>
+                     * @return SpecRuleStatus <p>套餐规格规则状态。取值：locked（已锁定，用 SpecChargeMin／SpecChargeStep 选档）、legacy（未记录规则，沿用账号配置）、error（读取失败，不得回退账号配置）。</p><p>枚举值：</p><ul><li>locked： 已锁定，用 SpecChargeMin／SpecChargeStep 选档</li><li>legacy： 未记录规则，沿用账号配置</li><li>error： 读取失败，不得回退账号配置</li></ul>
+                     * 
+                     */
+                    std::string GetSpecRuleStatus() const;
+
+                    /**
+                     * 判断参数 SpecRuleStatus 是否已赋值
+                     * @return SpecRuleStatus 是否已赋值
+                     * 
+                     */
+                    bool SpecRuleStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>套餐购买时可锁定的最低规格，即该套餐可购买的最低积分额度。后续运营调整客户配置不影响本套餐。仅当 SpecRuleStatus 为 locked 时返回。</p><p>单位：积分</p>
+                     * @return SpecChargeMin <p>套餐购买时可锁定的最低规格，即该套餐可购买的最低积分额度。后续运营调整客户配置不影响本套餐。仅当 SpecRuleStatus 为 locked 时返回。</p><p>单位：积分</p>
+                     * 
+                     */
+                    int64_t GetSpecChargeMin() const;
+
+                    /**
+                     * 判断参数 SpecChargeMin 是否已赋值
+                     * @return SpecChargeMin 是否已赋值
+                     * 
+                     */
+                    bool SpecChargeMinHasBeenSet() const;
+
+                    /**
+                     * 获取<p>套餐购买时刻锁定的递增步长，即相邻两个合法档位之间的积分差值。后续运营调整客户配置不影响本套餐。仅当 SpecRuleStatus 为 locked 时返回。</p><p>单位：积分</p>
+                     * @return SpecChargeStep <p>套餐购买时刻锁定的递增步长，即相邻两个合法档位之间的积分差值。后续运营调整客户配置不影响本套餐。仅当 SpecRuleStatus 为 locked 时返回。</p><p>单位：积分</p>
+                     * 
+                     */
+                    int64_t GetSpecChargeStep() const;
+
+                    /**
+                     * 判断参数 SpecChargeStep 是否已赋值
+                     * @return SpecChargeStep 是否已赋值
+                     * 
+                     */
+                    bool SpecChargeStepHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 套餐 ID。
+                     * <p>套餐 ID。</p>
                      */
                     std::string m_teamId;
                     bool m_teamIdHasBeenSet;
 
                     /**
-                     * 套餐名称。
+                     * <p>套餐名称。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 主账号 APP ID。
+                     * <p>主账号 APP ID。</p>
                      */
                     std::string m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * 主账号 UIN。
+                     * <p>主账号 UIN。</p>
                      */
                     std::string m_uin;
                     bool m_uinHasBeenSet;
 
                     /**
-                     * 状态。取值：enable（启用）、disable（停用）。
+                     * <p>状态。取值：enable（启用）、disable（停用）。</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。
+                     * <p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
                      */
                     std::string m_stopReason;
                     bool m_stopReasonHasBeenSet;
 
                     /**
-                     * 可创建APIKey 上限。
+                     * <p>可创建APIKey 上限。</p>
                      */
                     int64_t m_apiKeyMax;
                     bool m_apiKeyMaxHasBeenSet;
 
                     /**
-                     * 云计费预付费资源包 ID。
+                     * <p>云计费预付费资源包 ID。</p>
                      */
                     std::string m_prepayResourceID;
                     bool m_prepayResourceIDHasBeenSet;
 
                     /**
-                     * 创建人，子账号创建的套餐将展示子账号UIN。
+                     * <p>创建人，子账号创建的套餐将展示子账号UIN。</p>
                      */
                     std::string m_creator;
                     bool m_creatorHasBeenSet;
 
                     /**
-                     * 创建时间。
+                     * <p>创建时间。</p>
                      */
                     std::string m_createdAt;
                     bool m_createdAtHasBeenSet;
 
                     /**
-                     * 更新时间。
+                     * <p>更新时间。</p>
                      */
                     std::string m_updatedAt;
                     bool m_updatedAtHasBeenSet;
 
                     /**
-                     * 套餐包基本信息
+                     * <p>套餐包基本信息</p>
                      */
                     TokenPlanPackageInfo m_packageInfo;
                     bool m_packageInfoHasBeenSet;
 
                     /**
-                     * 自动续费标识。取值：0（手动续费）、1（自动续费）、2（明确不自动续费）。未绑定预付费资源时不返回。
+                     * <p>自动续费标识。取值：0（手动续费）、1（自动续费）、2（明确不自动续费）。未绑定预付费资源时不返回。</p>
                      */
                     int64_t m_autoRenewFlag;
                     bool m_autoRenewFlagHasBeenSet;
 
                     /**
-                     * 当前已创建的 API Key 数量
+                     * <p>降配预检信息</p>
+                     */
+                    TokenPlanDowngradeSpec m_downgradeSpec;
+                    bool m_downgradeSpecHasBeenSet;
+
+                    /**
+                     * <p>当前已创建的 API Key 数量</p>
                      */
                     int64_t m_apiKeyCount;
                     bool m_apiKeyCountHasBeenSet;
 
                     /**
-                     * 当前周期 Token 用量明细
+                     * <p>当前周期 Token 用量明细</p>
                      */
                     TokenSummary m_tokenSummary;
                     bool m_tokenSummaryHasBeenSet;
 
                     /**
-                     * 套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）
+                     * <p>套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）</p>
                      */
                     std::string m_productType;
                     bool m_productTypeHasBeenSet;
+
+                    /**
+                     * <p>套餐规格规则状态。取值：locked（已锁定，用 SpecChargeMin／SpecChargeStep 选档）、legacy（未记录规则，沿用账号配置）、error（读取失败，不得回退账号配置）。</p><p>枚举值：</p><ul><li>locked： 已锁定，用 SpecChargeMin／SpecChargeStep 选档</li><li>legacy： 未记录规则，沿用账号配置</li><li>error： 读取失败，不得回退账号配置</li></ul>
+                     */
+                    std::string m_specRuleStatus;
+                    bool m_specRuleStatusHasBeenSet;
+
+                    /**
+                     * <p>套餐购买时可锁定的最低规格，即该套餐可购买的最低积分额度。后续运营调整客户配置不影响本套餐。仅当 SpecRuleStatus 为 locked 时返回。</p><p>单位：积分</p>
+                     */
+                    int64_t m_specChargeMin;
+                    bool m_specChargeMinHasBeenSet;
+
+                    /**
+                     * <p>套餐购买时刻锁定的递增步长，即相邻两个合法档位之间的积分差值。后续运营调整客户配置不影响本套餐。仅当 SpecRuleStatus 为 locked 时返回。</p><p>单位：积分</p>
+                     */
+                    int64_t m_specChargeStep;
+                    bool m_specChargeStepHasBeenSet;
 
                 };
             }

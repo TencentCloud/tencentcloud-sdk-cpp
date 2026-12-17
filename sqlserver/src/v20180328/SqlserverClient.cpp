@@ -6890,6 +6890,56 @@ SqlserverClient::OpenLogOutcomeCallable SqlserverClient::OpenLogCallable(const O
     return prom->get_future();
 }
 
+SqlserverClient::PauseDBInstanceOutcome SqlserverClient::PauseDBInstance(const PauseDBInstanceRequest &request)
+{
+    auto outcome = MakeRequest(request, "PauseDBInstance");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        PauseDBInstanceResponse rsp = PauseDBInstanceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return PauseDBInstanceOutcome(rsp);
+        else
+            return PauseDBInstanceOutcome(o.GetError());
+    }
+    else
+    {
+        return PauseDBInstanceOutcome(outcome.GetError());
+    }
+}
+
+void SqlserverClient::PauseDBInstanceAsync(const PauseDBInstanceRequest& request, const PauseDBInstanceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const PauseDBInstanceRequest&;
+    using Resp = PauseDBInstanceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "PauseDBInstance", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+SqlserverClient::PauseDBInstanceOutcomeCallable SqlserverClient::PauseDBInstanceCallable(const PauseDBInstanceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<PauseDBInstanceOutcome>>();
+    PauseDBInstanceAsync(
+    request,
+    [prom](
+        const SqlserverClient*,
+        const PauseDBInstanceRequest&,
+        PauseDBInstanceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 SqlserverClient::QueryMigrationCheckProcessOutcome SqlserverClient::QueryMigrationCheckProcess(const QueryMigrationCheckProcessRequest &request)
 {
     auto outcome = MakeRequest(request, "QueryMigrationCheckProcess");
@@ -7482,6 +7532,56 @@ SqlserverClient::StartBackupMigrationOutcomeCallable SqlserverClient::StartBacku
         const SqlserverClient*,
         const StartBackupMigrationRequest&,
         StartBackupMigrationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+SqlserverClient::StartDBInstanceOutcome SqlserverClient::StartDBInstance(const StartDBInstanceRequest &request)
+{
+    auto outcome = MakeRequest(request, "StartDBInstance");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        StartDBInstanceResponse rsp = StartDBInstanceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return StartDBInstanceOutcome(rsp);
+        else
+            return StartDBInstanceOutcome(o.GetError());
+    }
+    else
+    {
+        return StartDBInstanceOutcome(outcome.GetError());
+    }
+}
+
+void SqlserverClient::StartDBInstanceAsync(const StartDBInstanceRequest& request, const StartDBInstanceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const StartDBInstanceRequest&;
+    using Resp = StartDBInstanceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "StartDBInstance", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+SqlserverClient::StartDBInstanceOutcomeCallable SqlserverClient::StartDBInstanceCallable(const StartDBInstanceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<StartDBInstanceOutcome>>();
+    StartDBInstanceAsync(
+    request,
+    [prom](
+        const SqlserverClient*,
+        const StartDBInstanceRequest&,
+        StartDBInstanceOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

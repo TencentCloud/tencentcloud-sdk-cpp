@@ -143,18 +143,18 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取数据源连接ID（仅 CONNECTION 来源时返回）
+                     * 获取<p>数据源连接ID（仅 CONNECTION 来源时返回）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ConnectionId 数据源连接ID（仅 CONNECTION 来源时返回）
+                     * @return ConnectionId <p>数据源连接ID（仅 CONNECTION 来源时返回）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetConnectionId() const;
 
                     /**
-                     * 设置数据源连接ID（仅 CONNECTION 来源时返回）
+                     * 设置<p>数据源连接ID（仅 CONNECTION 来源时返回）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _connectionId 数据源连接ID（仅 CONNECTION 来源时返回）
+                     * @param _connectionId <p>数据源连接ID（仅 CONNECTION 来源时返回）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -168,18 +168,18 @@ namespace TencentCloud
                     bool ConnectionIdHasBeenSet() const;
 
                     /**
-                     * 获取数据源连接名称（仅CatalogSource=CONNECTION）
+                     * 获取<p>数据源连接名称（仅CatalogSource=CONNECTION）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return ConnectionName 数据源连接名称（仅CatalogSource=CONNECTION）
+                     * @return ConnectionName <p>数据源连接名称（仅CatalogSource=CONNECTION）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
                     std::string GetConnectionName() const;
 
                     /**
-                     * 设置数据源连接名称（仅CatalogSource=CONNECTION）
+                     * 设置<p>数据源连接名称（仅CatalogSource=CONNECTION）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @param _connectionName 数据源连接名称（仅CatalogSource=CONNECTION）
+                     * @param _connectionName <p>数据源连接名称（仅CatalogSource=CONNECTION）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -191,6 +191,27 @@ namespace TencentCloud
                      * 
                      */
                     bool ConnectionNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>数据源类型（仅 CONNECTION 来源时返回）</p>
+                     * @return ConnectionType <p>数据源类型（仅 CONNECTION 来源时返回）</p>
+                     * 
+                     */
+                    std::string GetConnectionType() const;
+
+                    /**
+                     * 设置<p>数据源类型（仅 CONNECTION 来源时返回）</p>
+                     * @param _connectionType <p>数据源类型（仅 CONNECTION 来源时返回）</p>
+                     * 
+                     */
+                    void SetConnectionType(const std::string& _connectionType);
+
+                    /**
+                     * 判断参数 ConnectionType 是否已赋值
+                     * @return ConnectionType 是否已赋值
+                     * 
+                     */
+                    bool ConnectionTypeHasBeenSet() const;
 
                 private:
 
@@ -222,18 +243,24 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * 数据源连接ID（仅 CONNECTION 来源时返回）
+                     * <p>数据源连接ID（仅 CONNECTION 来源时返回）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_connectionId;
                     bool m_connectionIdHasBeenSet;
 
                     /**
-                     * 数据源连接名称（仅CatalogSource=CONNECTION）
+                     * <p>数据源连接名称（仅CatalogSource=CONNECTION）</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::string m_connectionName;
                     bool m_connectionNameHasBeenSet;
+
+                    /**
+                     * <p>数据源类型（仅 CONNECTION 来源时返回）</p>
+                     */
+                    std::string m_connectionType;
+                    bool m_connectionTypeHasBeenSet;
 
                 };
             }

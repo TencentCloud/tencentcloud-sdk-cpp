@@ -340,6 +340,56 @@ DatabuddyClient::CreateCatalogOutcomeCallable DatabuddyClient::CreateCatalogCall
     return prom->get_future();
 }
 
+DatabuddyClient::CreateComputeOutcome DatabuddyClient::CreateCompute(const CreateComputeRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateCompute");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateComputeResponse rsp = CreateComputeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateComputeOutcome(rsp);
+        else
+            return CreateComputeOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateComputeOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::CreateComputeAsync(const CreateComputeRequest& request, const CreateComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateComputeRequest&;
+    using Resp = CreateComputeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateCompute", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::CreateComputeOutcomeCallable DatabuddyClient::CreateComputeCallable(const CreateComputeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateComputeOutcome>>();
+    CreateComputeAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const CreateComputeRequest&,
+        CreateComputeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::CreateConsoleGroupOutcome DatabuddyClient::CreateConsoleGroup(const CreateConsoleGroupRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateConsoleGroup");
@@ -2332,6 +2382,56 @@ DatabuddyClient::GetCatalogOutcomeCallable DatabuddyClient::GetCatalogCallable(c
         const DatabuddyClient*,
         const GetCatalogRequest&,
         GetCatalogOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::GetComputeOutcome DatabuddyClient::GetCompute(const GetComputeRequest &request)
+{
+    auto outcome = MakeRequest(request, "GetCompute");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        GetComputeResponse rsp = GetComputeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return GetComputeOutcome(rsp);
+        else
+            return GetComputeOutcome(o.GetError());
+    }
+    else
+    {
+        return GetComputeOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::GetComputeAsync(const GetComputeRequest& request, const GetComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const GetComputeRequest&;
+    using Resp = GetComputeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "GetCompute", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::GetComputeOutcomeCallable DatabuddyClient::GetComputeCallable(const GetComputeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<GetComputeOutcome>>();
+    GetComputeAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const GetComputeRequest&,
+        GetComputeOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -5932,6 +6032,56 @@ DatabuddyClient::UpdateCatalogOutcomeCallable DatabuddyClient::UpdateCatalogCall
         const DatabuddyClient*,
         const UpdateCatalogRequest&,
         UpdateCatalogOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::UpdateComputeOutcome DatabuddyClient::UpdateCompute(const UpdateComputeRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateCompute");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateComputeResponse rsp = UpdateComputeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateComputeOutcome(rsp);
+        else
+            return UpdateComputeOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateComputeOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateComputeAsync(const UpdateComputeRequest& request, const UpdateComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateComputeRequest&;
+    using Resp = UpdateComputeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateCompute", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateComputeOutcomeCallable DatabuddyClient::UpdateComputeCallable(const UpdateComputeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateComputeOutcome>>();
+    UpdateComputeAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateComputeRequest&,
+        UpdateComputeOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

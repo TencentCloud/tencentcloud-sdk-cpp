@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取权限组 ID
-                     * @return PGroupId 权限组 ID
+                     * 获取<p>权限组 ID</p>
+                     * @return PGroupId <p>权限组 ID</p>
                      * 
                      */
                     std::string GetPGroupId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool PGroupIdHasBeenSet() const;
 
                     /**
-                     * 获取规则 ID
-                     * @return RuleId 规则 ID
+                     * 获取<p>规则 ID</p>
+                     * @return RuleId <p>规则 ID</p>
                      * 
                      */
                     std::string GetRuleId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取允许访问的客户端 IP 或者 IP 段
-                     * @return AuthClientIp 允许访问的客户端 IP 或者 IP 段
+                     * 获取<p>允许访问的客户端 IP 或者 IP 段</p>
+                     * @return AuthClientIp <p>允许访问的客户端 IP 或者 IP 段</p>
                      * 
                      */
                     std::string GetAuthClientIp() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取读写权限
-                     * @return RWPermission 读写权限
+                     * 获取<p>读写权限</p>
+                     * @return RWPermission <p>读写权限</p>
                      * 
                      */
                     std::string GetRWPermission() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool RWPermissionHasBeenSet() const;
 
                     /**
-                     * 获取用户权限
-                     * @return UserPermission 用户权限
+                     * 获取<p>用户权限</p>
+                     * @return UserPermission <p>用户权限</p>
                      * 
                      */
                     std::string GetUserPermission() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool UserPermissionHasBeenSet() const;
 
                     /**
-                     * 获取优先级
-                     * @return Priority 优先级
+                     * 获取<p>优先级</p>
+                     * @return Priority <p>优先级</p>
                      * 
                      */
                     int64_t GetPriority() const;
@@ -127,43 +127,63 @@ namespace TencentCloud
                      */
                     bool PriorityHasBeenSet() const;
 
+                    /**
+                     * 获取<p>权限组规则备注描述</p>
+                     * @return RuleDescription <p>权限组规则备注描述</p>
+                     * 
+                     */
+                    std::string GetRuleDescription() const;
+
+                    /**
+                     * 判断参数 RuleDescription 是否已赋值
+                     * @return RuleDescription 是否已赋值
+                     * 
+                     */
+                    bool RuleDescriptionHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 权限组 ID
+                     * <p>权限组 ID</p>
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
 
                     /**
-                     * 规则 ID
+                     * <p>规则 ID</p>
                      */
                     std::string m_ruleId;
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * 允许访问的客户端 IP 或者 IP 段
+                     * <p>允许访问的客户端 IP 或者 IP 段</p>
                      */
                     std::string m_authClientIp;
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * 读写权限
+                     * <p>读写权限</p>
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;
 
                     /**
-                     * 用户权限
+                     * <p>用户权限</p>
                      */
                     std::string m_userPermission;
                     bool m_userPermissionHasBeenSet;
 
                     /**
-                     * 优先级
+                     * <p>优先级</p>
                      */
                     int64_t m_priority;
                     bool m_priorityHasBeenSet;
+
+                    /**
+                     * <p>权限组规则备注描述</p>
+                     */
+                    std::string m_ruleDescription;
+                    bool m_ruleDescriptionHasBeenSet;
 
                 };
             }

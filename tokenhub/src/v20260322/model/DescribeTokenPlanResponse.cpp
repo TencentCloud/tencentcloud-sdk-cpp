@@ -37,9 +37,13 @@ DescribeTokenPlanResponse::DescribeTokenPlanResponse() :
     m_updatedAtHasBeenSet(false),
     m_packageInfoHasBeenSet(false),
     m_autoRenewFlagHasBeenSet(false),
+    m_downgradeSpecHasBeenSet(false),
     m_apiKeyCountHasBeenSet(false),
     m_tokenSummaryHasBeenSet(false),
-    m_productTypeHasBeenSet(false)
+    m_productTypeHasBeenSet(false),
+    m_specRuleStatusHasBeenSet(false),
+    m_specChargeMinHasBeenSet(false),
+    m_specChargeStepHasBeenSet(false)
 {
 }
 
@@ -214,6 +218,23 @@ CoreInternalOutcome DescribeTokenPlanResponse::Deserialize(const string &payload
         m_autoRenewFlagHasBeenSet = true;
     }
 
+    if (rsp.HasMember("DowngradeSpec") && !rsp["DowngradeSpec"].IsNull())
+    {
+        if (!rsp["DowngradeSpec"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `DowngradeSpec` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_downgradeSpec.Deserialize(rsp["DowngradeSpec"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_downgradeSpecHasBeenSet = true;
+    }
+
     if (rsp.HasMember("ApiKeyCount") && !rsp["ApiKeyCount"].IsNull())
     {
         if (!rsp["ApiKeyCount"].IsInt64())
@@ -249,6 +270,36 @@ CoreInternalOutcome DescribeTokenPlanResponse::Deserialize(const string &payload
         }
         m_productType = string(rsp["ProductType"].GetString());
         m_productTypeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("SpecRuleStatus") && !rsp["SpecRuleStatus"].IsNull())
+    {
+        if (!rsp["SpecRuleStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SpecRuleStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_specRuleStatus = string(rsp["SpecRuleStatus"].GetString());
+        m_specRuleStatusHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("SpecChargeMin") && !rsp["SpecChargeMin"].IsNull())
+    {
+        if (!rsp["SpecChargeMin"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SpecChargeMin` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_specChargeMin = rsp["SpecChargeMin"].GetInt64();
+        m_specChargeMinHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("SpecChargeStep") && !rsp["SpecChargeStep"].IsNull())
+    {
+        if (!rsp["SpecChargeStep"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SpecChargeStep` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_specChargeStep = rsp["SpecChargeStep"].GetInt64();
+        m_specChargeStepHasBeenSet = true;
     }
 
 
@@ -366,6 +417,15 @@ string DescribeTokenPlanResponse::ToJsonString() const
         value.AddMember(iKey, m_autoRenewFlag, allocator);
     }
 
+    if (m_downgradeSpecHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DowngradeSpec";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_downgradeSpec.ToJsonObject(value[key.c_str()], allocator);
+    }
+
     if (m_apiKeyCountHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -389,6 +449,30 @@ string DescribeTokenPlanResponse::ToJsonString() const
         string key = "ProductType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_productType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_specRuleStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpecRuleStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_specRuleStatus.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_specChargeMinHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpecChargeMin";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_specChargeMin, allocator);
+    }
+
+    if (m_specChargeStepHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SpecChargeStep";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_specChargeStep, allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -533,6 +617,16 @@ bool DescribeTokenPlanResponse::AutoRenewFlagHasBeenSet() const
     return m_autoRenewFlagHasBeenSet;
 }
 
+TokenPlanDowngradeSpec DescribeTokenPlanResponse::GetDowngradeSpec() const
+{
+    return m_downgradeSpec;
+}
+
+bool DescribeTokenPlanResponse::DowngradeSpecHasBeenSet() const
+{
+    return m_downgradeSpecHasBeenSet;
+}
+
 int64_t DescribeTokenPlanResponse::GetApiKeyCount() const
 {
     return m_apiKeyCount;
@@ -561,6 +655,36 @@ string DescribeTokenPlanResponse::GetProductType() const
 bool DescribeTokenPlanResponse::ProductTypeHasBeenSet() const
 {
     return m_productTypeHasBeenSet;
+}
+
+string DescribeTokenPlanResponse::GetSpecRuleStatus() const
+{
+    return m_specRuleStatus;
+}
+
+bool DescribeTokenPlanResponse::SpecRuleStatusHasBeenSet() const
+{
+    return m_specRuleStatusHasBeenSet;
+}
+
+int64_t DescribeTokenPlanResponse::GetSpecChargeMin() const
+{
+    return m_specChargeMin;
+}
+
+bool DescribeTokenPlanResponse::SpecChargeMinHasBeenSet() const
+{
+    return m_specChargeMinHasBeenSet;
+}
+
+int64_t DescribeTokenPlanResponse::GetSpecChargeStep() const
+{
+    return m_specChargeStep;
+}
+
+bool DescribeTokenPlanResponse::SpecChargeStepHasBeenSet() const
+{
+    return m_specChargeStepHasBeenSet;
 }
 
 

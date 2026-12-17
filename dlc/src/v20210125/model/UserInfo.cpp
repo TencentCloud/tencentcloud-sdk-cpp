@@ -30,7 +30,9 @@ UserInfo::UserInfo() :
     m_isOwnerHasBeenSet(false),
     m_userTypeHasBeenSet(false),
     m_userAliasHasBeenSet(false),
-    m_accountTypeHasBeenSet(false)
+    m_accountTypeHasBeenSet(false),
+    m_policySetLengthHasBeenSet(false),
+    m_workGroupSetLengthHasBeenSet(false)
 {
 }
 
@@ -159,6 +161,26 @@ CoreInternalOutcome UserInfo::Deserialize(const rapidjson::Value &value)
         m_accountTypeHasBeenSet = true;
     }
 
+    if (value.HasMember("PolicySetLength") && !value["PolicySetLength"].IsNull())
+    {
+        if (!value["PolicySetLength"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserInfo.PolicySetLength` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_policySetLength = value["PolicySetLength"].GetUint64();
+        m_policySetLengthHasBeenSet = true;
+    }
+
+    if (value.HasMember("WorkGroupSetLength") && !value["WorkGroupSetLength"].IsNull())
+    {
+        if (!value["WorkGroupSetLength"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `UserInfo.WorkGroupSetLength` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_workGroupSetLength = value["WorkGroupSetLength"].GetUint64();
+        m_workGroupSetLengthHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -258,6 +280,22 @@ void UserInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloca
         string key = "AccountType";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_accountType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_policySetLengthHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "PolicySetLength";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_policySetLength, allocator);
+    }
+
+    if (m_workGroupSetLengthHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WorkGroupSetLength";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_workGroupSetLength, allocator);
     }
 
 }
@@ -421,5 +459,37 @@ void UserInfo::SetAccountType(const string& _accountType)
 bool UserInfo::AccountTypeHasBeenSet() const
 {
     return m_accountTypeHasBeenSet;
+}
+
+uint64_t UserInfo::GetPolicySetLength() const
+{
+    return m_policySetLength;
+}
+
+void UserInfo::SetPolicySetLength(const uint64_t& _policySetLength)
+{
+    m_policySetLength = _policySetLength;
+    m_policySetLengthHasBeenSet = true;
+}
+
+bool UserInfo::PolicySetLengthHasBeenSet() const
+{
+    return m_policySetLengthHasBeenSet;
+}
+
+uint64_t UserInfo::GetWorkGroupSetLength() const
+{
+    return m_workGroupSetLength;
+}
+
+void UserInfo::SetWorkGroupSetLength(const uint64_t& _workGroupSetLength)
+{
+    m_workGroupSetLength = _workGroupSetLength;
+    m_workGroupSetLengthHasBeenSet = true;
+}
+
+bool UserInfo::WorkGroupSetLengthHasBeenSet() const
+{
+    return m_workGroupSetLengthHasBeenSet;
 }
 

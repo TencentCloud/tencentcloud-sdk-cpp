@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取套餐 ID。可通过 DescribeTokenPlanList 接口获取。
-                     * @return TeamId 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+                     * 获取<p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
+                     * @return TeamId <p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
                      * 
                      */
                     std::string GetTeamId() const;
 
                     /**
-                     * 设置套餐 ID。可通过 DescribeTokenPlanList 接口获取。
-                     * @param _teamId 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+                     * 设置<p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
+                     * @param _teamId <p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
                      * 
                      */
                     void SetTeamId(const std::string& _teamId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+                     * <p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
                      */
                     std::string m_teamId;
                     bool m_teamIdHasBeenSet;

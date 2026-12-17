@@ -197,6 +197,27 @@ namespace TencentCloud
                      */
                     bool PodSSHInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+                     * @return DisableSharedPublicAccess <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+                     * 
+                     */
+                    bool GetDisableSharedPublicAccess() const;
+
+                    /**
+                     * 设置<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+                     * @param _disableSharedPublicAccess <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+                     * 
+                     */
+                    void SetDisableSharedPublicAccess(const bool& _disableSharedPublicAccess);
+
+                    /**
+                     * 判断参数 DisableSharedPublicAccess 是否已赋值
+                     * @return DisableSharedPublicAccess 是否已赋值
+                     * 
+                     */
+                    bool DisableSharedPublicAccessHasBeenSet() const;
+
                 private:
 
                     /**
@@ -240,6 +261,12 @@ namespace TencentCloud
                      */
                     PodSSHInfo m_podSSHInfo;
                     bool m_podSSHInfoHasBeenSet;
+
+                    /**
+                     * <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+                     */
+                    bool m_disableSharedPublicAccess;
+                    bool m_disableSharedPublicAccessHasBeenSet;
 
                 };
             }

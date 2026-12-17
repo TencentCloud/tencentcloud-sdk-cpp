@@ -25,7 +25,8 @@ PGroupRuleInfo::PGroupRuleInfo() :
     m_authClientIpHasBeenSet(false),
     m_rWPermissionHasBeenSet(false),
     m_userPermissionHasBeenSet(false),
-    m_priorityHasBeenSet(false)
+    m_priorityHasBeenSet(false),
+    m_ruleDescriptionHasBeenSet(false)
 {
 }
 
@@ -84,6 +85,16 @@ CoreInternalOutcome PGroupRuleInfo::Deserialize(const rapidjson::Value &value)
         m_priorityHasBeenSet = true;
     }
 
+    if (value.HasMember("RuleDescription") && !value["RuleDescription"].IsNull())
+    {
+        if (!value["RuleDescription"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `PGroupRuleInfo.RuleDescription` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_ruleDescription = string(value["RuleDescription"].GetString());
+        m_ruleDescriptionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -129,6 +140,14 @@ void PGroupRuleInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "Priority";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_priority, allocator);
+    }
+
+    if (m_ruleDescriptionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RuleDescription";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_ruleDescription.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -212,5 +231,21 @@ void PGroupRuleInfo::SetPriority(const int64_t& _priority)
 bool PGroupRuleInfo::PriorityHasBeenSet() const
 {
     return m_priorityHasBeenSet;
+}
+
+string PGroupRuleInfo::GetRuleDescription() const
+{
+    return m_ruleDescription;
+}
+
+void PGroupRuleInfo::SetRuleDescription(const string& _ruleDescription)
+{
+    m_ruleDescription = _ruleDescription;
+    m_ruleDescriptionHasBeenSet = true;
+}
+
+bool PGroupRuleInfo::RuleDescriptionHasBeenSet() const
+{
+    return m_ruleDescriptionHasBeenSet;
 }
 

@@ -45,7 +45,8 @@ CrossBorderCompliance::CrossBorderCompliance() :
     m_createdTimeHasBeenSet(false),
     m_legalPersonIdHasBeenSet(false),
     m_legalPersonIdCardHasBeenSet(false),
-    m_whiteListFlagHasBeenSet(false)
+    m_whiteListFlagHasBeenSet(false),
+    m_accountTypeHasBeenSet(false)
 {
 }
 
@@ -304,6 +305,16 @@ CoreInternalOutcome CrossBorderCompliance::Deserialize(const rapidjson::Value &v
         m_whiteListFlagHasBeenSet = true;
     }
 
+    if (value.HasMember("AccountType") && !value["AccountType"].IsNull())
+    {
+        if (!value["AccountType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CrossBorderCompliance.AccountType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_accountType = string(value["AccountType"].GetString());
+        m_accountTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -509,6 +520,14 @@ void CrossBorderCompliance::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "WhiteListFlag";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_whiteListFlag, allocator);
+    }
+
+    if (m_accountTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_accountType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -912,5 +931,21 @@ void CrossBorderCompliance::SetWhiteListFlag(const bool& _whiteListFlag)
 bool CrossBorderCompliance::WhiteListFlagHasBeenSet() const
 {
     return m_whiteListFlagHasBeenSet;
+}
+
+string CrossBorderCompliance::GetAccountType() const
+{
+    return m_accountType;
+}
+
+void CrossBorderCompliance::SetAccountType(const string& _accountType)
+{
+    m_accountType = _accountType;
+    m_accountTypeHasBeenSet = true;
+}
+
+bool CrossBorderCompliance::AccountTypeHasBeenSet() const
+{
+    return m_accountTypeHasBeenSet;
 }
 

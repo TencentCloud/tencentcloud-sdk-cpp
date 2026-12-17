@@ -50,7 +50,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ModifyApiSecSensitiveRuleResponse.h
   include/tencentcloud/waf/v20180125/model/CCRuleItem.h
   include/tencentcloud/waf/v20180125/model/DescribeCertificateVerifyResultResponse.h
-  include/tencentcloud/waf/v20180125/model/ModifyUserSignatureRuleResponse.h
+  include/tencentcloud/waf/v20180125/model/CustomPageItem.h
   include/tencentcloud/waf/v20180125/model/ModifyApiAnalyzeStatusRequest.h
   include/tencentcloud/waf/v20180125/model/InstanceBriefInfo.h
   include/tencentcloud/waf/v20180125/model/DescribeWafAutoDenyRulesRequest.h
@@ -72,10 +72,12 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeModuleStatusResponse.h
   include/tencentcloud/waf/v20180125/model/AccessKeyValueInfo.h
   include/tencentcloud/waf/v20180125/model/LLMOptionsItem.h
+  include/tencentcloud/waf/v20180125/model/DescribeLogHistogramResponse.h
   include/tencentcloud/waf/v20180125/model/KVInt.h
   include/tencentcloud/waf/v20180125/model/ProtectGroupInfo.h
   include/tencentcloud/waf/v20180125/model/AddAntiInfoLeakRulesRequest.h
   include/tencentcloud/waf/v20180125/model/BotToken.h
+  include/tencentcloud/waf/v20180125/model/AddBlockPageResponse.h
   include/tencentcloud/waf/v20180125/model/UpdateRateLimitV2Request.h
   include/tencentcloud/waf/v20180125/model/DeleteAttackWhiteRuleResponse.h
   include/tencentcloud/waf/v20180125/model/LLMRisks.h
@@ -140,7 +142,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/Rule.h
   include/tencentcloud/waf/v20180125/model/DescribePostCKafkaFlowsResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyLLMKeywordLibraryResponse.h
-  include/tencentcloud/waf/v20180125/model/Strategy.h
+  include/tencentcloud/waf/v20180125/model/AddBlockPageRequest.h
   include/tencentcloud/waf/v20180125/model/RemoveBypassAllRuleRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyOwaspDomainUpdateStatusRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeLLMSdkAccessResponse.h
@@ -171,6 +173,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ModifySpartaProtectionRequest.h
   include/tencentcloud/waf/v20180125/model/LLMImageTrendItem.h
   include/tencentcloud/waf/v20180125/model/DeleteAttackDownloadRecordRequest.h
+  include/tencentcloud/waf/v20180125/model/ModifyUserSignatureRuleResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeAntiFakeRulesRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeVipInfoRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeExportsResponse.h
@@ -185,9 +188,10 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/CreatePostCKafkaFlowResponse.h
   include/tencentcloud/waf/v20180125/model/FieldWriteConfig.h
   include/tencentcloud/waf/v20180125/model/LLMTokenUsage.h
+  include/tencentcloud/waf/v20180125/model/DeleteBlockPageRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyWafThreatenIntelligenceResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeUserDomainInfoResponse.h
-  include/tencentcloud/waf/v20180125/model/QueryBypassAllStatusResponse.h
+  include/tencentcloud/waf/v20180125/model/AddResponsePageRequest.h
   include/tencentcloud/waf/v20180125/model/MatchOption.h
   include/tencentcloud/waf/v20180125/model/ModifyOwaspRuleTypeActionResponse.h
   include/tencentcloud/waf/v20180125/model/LoadBalancer.h
@@ -260,7 +264,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ModifyBotStatusRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyHostFlowModeRequest.h
   include/tencentcloud/waf/v20180125/model/GetOrganizationRoleResponse.h
-  include/tencentcloud/waf/v20180125/model/DescribeLogHistogramResponse.h
+  include/tencentcloud/waf/v20180125/model/CustomHeader.h
   include/tencentcloud/waf/v20180125/model/LLMSensitiveValueLevel.h
   include/tencentcloud/waf/v20180125/model/CreateHostRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyInstanceAttackLogPostRequest.h
@@ -269,6 +273,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeApiSecSensitiveRuleListRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyCustomWhiteRuleResponse.h
   include/tencentcloud/waf/v20180125/model/SearchItem.h
+  include/tencentcloud/waf/v20180125/model/DescribePortsResponse.h
   include/tencentcloud/waf/v20180125/model/ApiPkg.h
   include/tencentcloud/waf/v20180125/model/ModifyBotSceneStatusRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeAreaBanSupportAreasResponse.h
@@ -280,6 +285,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeUserSignatureClassResponse.h
   include/tencentcloud/waf/v20180125/model/DescribePortsRequest.h
   include/tencentcloud/waf/v20180125/model/DeleteOwaspWhiteRuleRequest.h
+  include/tencentcloud/waf/v20180125/model/DescribeCustomPageResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyLLMWafDLPRuleResponse.h
   include/tencentcloud/waf/v20180125/model/AreaBanRule.h
   include/tencentcloud/waf/v20180125/model/DescribeTlsVersionRequest.h
@@ -314,6 +320,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/BatchIpAccessControlItem.h
   include/tencentcloud/waf/v20180125/model/UserWhiteRule.h
   include/tencentcloud/waf/v20180125/model/PortInfo.h
+  include/tencentcloud/waf/v20180125/model/AddResponsePageResponse.h
   include/tencentcloud/waf/v20180125/model/AddAttackWhiteRuleRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyProtectionLevelResponse.h
   include/tencentcloud/waf/v20180125/model/ApiSecSensitiveRule.h
@@ -327,6 +334,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/PromptDetectResult.h
   include/tencentcloud/waf/v20180125/model/ModifyOwaspRuleTypeActionRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyWafThreatenIntelligenceRequest.h
+  include/tencentcloud/waf/v20180125/model/Strategy.h
   include/tencentcloud/waf/v20180125/model/DescribeApiListVersionTwoRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyInstanceQpsLimitResponse.h
   include/tencentcloud/waf/v20180125/model/ReqUserRule.h
@@ -357,10 +365,12 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ApiSecSensitiveWhiteField.h
   include/tencentcloud/waf/v20180125/model/DescribeRuleLimitResponse.h
   include/tencentcloud/waf/v20180125/model/DeleteProtectGroupRequest.h
+  include/tencentcloud/waf/v20180125/model/QueryBypassAllStatusResponse.h
   include/tencentcloud/waf/v20180125/model/LimitPath.h
   include/tencentcloud/waf/v20180125/model/TLSVersion.h
   include/tencentcloud/waf/v20180125/model/DescribeBatchCustomWhiteRulesResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyOwaspRuleTypeLevelRequest.h
+  include/tencentcloud/waf/v20180125/model/DeleteResponsePageResponse.h
   include/tencentcloud/waf/v20180125/model/GetInstanceQpsLimitRequest.h
   include/tencentcloud/waf/v20180125/model/LLMMonPkg.h
   include/tencentcloud/waf/v20180125/model/ModifyOwaspDomainUpdateStatusResponse.h
@@ -380,6 +390,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeIpHitItemsResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyHostResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyLLMWafDLPRuleRequest.h
+  include/tencentcloud/waf/v20180125/model/DescribeCustomPageRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeCertificateVerifyResultRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeUserCdcClbWafRegionsRequest.h
   include/tencentcloud/waf/v20180125/model/ParamCompareList.h
@@ -479,7 +490,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/TimedJob.h
   include/tencentcloud/waf/v20180125/model/SwitchElasticModeRequest.h
   include/tencentcloud/waf/v20180125/model/DomainPackageNew.h
-  include/tencentcloud/waf/v20180125/model/ModifyDomainsCLSStatusResponse.h
+  include/tencentcloud/waf/v20180125/model/DescribeCustomPageRuleResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyBotStatusResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyCustomRuleStatusResponse.h
   include/tencentcloud/waf/v20180125/model/CreateExportRequest.h
@@ -539,6 +550,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ModifyUserLevelRequest.h
   include/tencentcloud/waf/v20180125/model/DeleteProtectGroupDomainResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeCCRuleRequest.h
+  include/tencentcloud/waf/v20180125/model/ModifyDomainsCLSStatusRequest.h
   include/tencentcloud/waf/v20180125/model/BatchOperateUserSignatureRulesRequest.h
   include/tencentcloud/waf/v20180125/model/IntentDetectResult.h
   include/tencentcloud/waf/v20180125/model/GetAttackDownloadRecordsResponse.h
@@ -562,7 +574,9 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeAccessExportsResponse.h
   include/tencentcloud/waf/v20180125/model/DeleteCustomRuleResponse.h
   include/tencentcloud/waf/v20180125/model/SkillScanCapabilityTag.h
+  include/tencentcloud/waf/v20180125/model/ModifyOwaspRuleTypeLevelResponse.h
   include/tencentcloud/waf/v20180125/model/UpstreamRule.h
+  include/tencentcloud/waf/v20180125/model/DeleteBlockPageResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeHistogramRequest.h
   include/tencentcloud/waf/v20180125/model/DeleteCCRuleResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeAreaBanAreasRsp.h
@@ -591,11 +605,11 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ModifyUserSignatureRuleV2Response.h
   include/tencentcloud/waf/v20180125/model/AccessLogItems.h
   include/tencentcloud/waf/v20180125/model/ModifyInstanceNameRequest.h
-  include/tencentcloud/waf/v20180125/model/DescribePortsResponse.h
+  include/tencentcloud/waf/v20180125/model/DescribeCiphersDetailRequest.h
   include/tencentcloud/waf/v20180125/model/DedicatedIPPkg.h
   include/tencentcloud/waf/v20180125/model/ModifyBatchCustomWhiteRuleResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeProtectGroupRequest.h
-  include/tencentcloud/waf/v20180125/model/ModifyOwaspRuleTypeLevelResponse.h
+  include/tencentcloud/waf/v20180125/model/ModifyDomainsCLSStatusResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyDomainWhiteRuleRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeLLMContentSecCheckResponse.h
   include/tencentcloud/waf/v20180125/model/DescribePeakPointsRequest.h
@@ -615,7 +629,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeAntiInfoLeakageRulesResponse.h
   include/tencentcloud/waf/v20180125/model/AddAreaBanAreasResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeScanIpResponse.h
-  include/tencentcloud/waf/v20180125/model/DescribeSkillSecScanResultRequest.h
+  include/tencentcloud/waf/v20180125/model/CustomPageRuleItem.h
   include/tencentcloud/waf/v20180125/model/OwaspRule.h
   include/tencentcloud/waf/v20180125/model/GetAttackHistogramRequest.h
   include/tencentcloud/waf/v20180125/model/RuleList.h
@@ -626,11 +640,11 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/ModifyCustomWhiteRuleRequest.h
   include/tencentcloud/waf/v20180125/model/DeleteCustomWhiteRuleRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyInstanceRenewFlagResponse.h
-  include/tencentcloud/waf/v20180125/model/ModifySpartaProtectionResponse.h
+  include/tencentcloud/waf/v20180125/model/DescribeSkillSecScanResultRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyOwaspRuleTypeStatusResponse.h
   include/tencentcloud/waf/v20180125/model/AddAttackWhiteRuleResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeApiAggregateTopNResponse.h
-  include/tencentcloud/waf/v20180125/model/ImportIpAccessControlResponse.h
+  include/tencentcloud/waf/v20180125/model/DescribeCustomPageRuleRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeWafThreatenIntelligenceResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeTopicsResponse.h
   include/tencentcloud/waf/v20180125/model/BatchCustomWhiteRule.h
@@ -645,6 +659,7 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeExportsRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyAreaBanAreasRequest.h
   include/tencentcloud/waf/v20180125/model/ModifyModuleStatusResponse.h
+  include/tencentcloud/waf/v20180125/model/DeleteResponsePageRequest.h
   include/tencentcloud/waf/v20180125/model/RuleDetail.h
   include/tencentcloud/waf/v20180125/model/InOutputBotUCBRule.h
   include/tencentcloud/waf/v20180125/model/AttackLogInfo.h
@@ -687,7 +702,6 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/EnableClientMsgResponse.h
   include/tencentcloud/waf/v20180125/model/DestroyPostCKafkaFlowResponse.h
   include/tencentcloud/waf/v20180125/model/ModifyLLMContentRuleStatusRequest.h
-  include/tencentcloud/waf/v20180125/model/DescribeCiphersDetailRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeDomainVerifyResultResponse.h
   include/tencentcloud/waf/v20180125/model/AddCustomRuleRequest.h
   include/tencentcloud/waf/v20180125/model/DeleteCCRuleRequest.h
@@ -712,13 +726,14 @@ set(waf_public_header_model
   include/tencentcloud/waf/v20180125/model/DescribeBotSceneOverviewResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeVipInfoResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeLLMKeywordLibraryResponse.h
+  include/tencentcloud/waf/v20180125/model/ModifySpartaProtectionResponse.h
   include/tencentcloud/waf/v20180125/model/ProtectGroupDomainInfo.h
   include/tencentcloud/waf/v20180125/model/TokenVerifyRule.h
   include/tencentcloud/waf/v20180125/model/BotTopItem.h
   include/tencentcloud/waf/v20180125/model/DescribeRuleLimitRequest.h
   include/tencentcloud/waf/v20180125/model/UrlHitInfo.h
   include/tencentcloud/waf/v20180125/model/LimitMethod.h
-  include/tencentcloud/waf/v20180125/model/ModifyDomainsCLSStatusRequest.h
+  include/tencentcloud/waf/v20180125/model/ImportIpAccessControlResponse.h
   include/tencentcloud/waf/v20180125/model/DeleteAccessExportRequest.h
   include/tencentcloud/waf/v20180125/model/DescribeTlsVersionResponse.h
   include/tencentcloud/waf/v20180125/model/DescribeDomainWhiteRulesResponse.h
@@ -780,7 +795,7 @@ set(waf_src
   src/v20180125/model/ModifyApiSecSensitiveRuleResponse.cpp
   src/v20180125/model/CCRuleItem.cpp
   src/v20180125/model/DescribeCertificateVerifyResultResponse.cpp
-  src/v20180125/model/ModifyUserSignatureRuleResponse.cpp
+  src/v20180125/model/CustomPageItem.cpp
   src/v20180125/model/ModifyApiAnalyzeStatusRequest.cpp
   src/v20180125/model/InstanceBriefInfo.cpp
   src/v20180125/model/DescribeWafAutoDenyRulesRequest.cpp
@@ -802,10 +817,12 @@ set(waf_src
   src/v20180125/model/DescribeModuleStatusResponse.cpp
   src/v20180125/model/AccessKeyValueInfo.cpp
   src/v20180125/model/LLMOptionsItem.cpp
+  src/v20180125/model/DescribeLogHistogramResponse.cpp
   src/v20180125/model/KVInt.cpp
   src/v20180125/model/ProtectGroupInfo.cpp
   src/v20180125/model/AddAntiInfoLeakRulesRequest.cpp
   src/v20180125/model/BotToken.cpp
+  src/v20180125/model/AddBlockPageResponse.cpp
   src/v20180125/model/UpdateRateLimitV2Request.cpp
   src/v20180125/model/DeleteAttackWhiteRuleResponse.cpp
   src/v20180125/model/LLMRisks.cpp
@@ -870,7 +887,7 @@ set(waf_src
   src/v20180125/model/Rule.cpp
   src/v20180125/model/DescribePostCKafkaFlowsResponse.cpp
   src/v20180125/model/ModifyLLMKeywordLibraryResponse.cpp
-  src/v20180125/model/Strategy.cpp
+  src/v20180125/model/AddBlockPageRequest.cpp
   src/v20180125/model/RemoveBypassAllRuleRequest.cpp
   src/v20180125/model/ModifyOwaspDomainUpdateStatusRequest.cpp
   src/v20180125/model/DescribeLLMSdkAccessResponse.cpp
@@ -901,6 +918,7 @@ set(waf_src
   src/v20180125/model/ModifySpartaProtectionRequest.cpp
   src/v20180125/model/LLMImageTrendItem.cpp
   src/v20180125/model/DeleteAttackDownloadRecordRequest.cpp
+  src/v20180125/model/ModifyUserSignatureRuleResponse.cpp
   src/v20180125/model/DescribeAntiFakeRulesRequest.cpp
   src/v20180125/model/DescribeVipInfoRequest.cpp
   src/v20180125/model/DescribeExportsResponse.cpp
@@ -915,9 +933,10 @@ set(waf_src
   src/v20180125/model/CreatePostCKafkaFlowResponse.cpp
   src/v20180125/model/FieldWriteConfig.cpp
   src/v20180125/model/LLMTokenUsage.cpp
+  src/v20180125/model/DeleteBlockPageRequest.cpp
   src/v20180125/model/ModifyWafThreatenIntelligenceResponse.cpp
   src/v20180125/model/DescribeUserDomainInfoResponse.cpp
-  src/v20180125/model/QueryBypassAllStatusResponse.cpp
+  src/v20180125/model/AddResponsePageRequest.cpp
   src/v20180125/model/MatchOption.cpp
   src/v20180125/model/ModifyOwaspRuleTypeActionResponse.cpp
   src/v20180125/model/LoadBalancer.cpp
@@ -990,7 +1009,7 @@ set(waf_src
   src/v20180125/model/ModifyBotStatusRequest.cpp
   src/v20180125/model/ModifyHostFlowModeRequest.cpp
   src/v20180125/model/GetOrganizationRoleResponse.cpp
-  src/v20180125/model/DescribeLogHistogramResponse.cpp
+  src/v20180125/model/CustomHeader.cpp
   src/v20180125/model/LLMSensitiveValueLevel.cpp
   src/v20180125/model/CreateHostRequest.cpp
   src/v20180125/model/ModifyInstanceAttackLogPostRequest.cpp
@@ -999,6 +1018,7 @@ set(waf_src
   src/v20180125/model/DescribeApiSecSensitiveRuleListRequest.cpp
   src/v20180125/model/ModifyCustomWhiteRuleResponse.cpp
   src/v20180125/model/SearchItem.cpp
+  src/v20180125/model/DescribePortsResponse.cpp
   src/v20180125/model/ApiPkg.cpp
   src/v20180125/model/ModifyBotSceneStatusRequest.cpp
   src/v20180125/model/DescribeAreaBanSupportAreasResponse.cpp
@@ -1010,6 +1030,7 @@ set(waf_src
   src/v20180125/model/DescribeUserSignatureClassResponse.cpp
   src/v20180125/model/DescribePortsRequest.cpp
   src/v20180125/model/DeleteOwaspWhiteRuleRequest.cpp
+  src/v20180125/model/DescribeCustomPageResponse.cpp
   src/v20180125/model/ModifyLLMWafDLPRuleResponse.cpp
   src/v20180125/model/AreaBanRule.cpp
   src/v20180125/model/DescribeTlsVersionRequest.cpp
@@ -1044,6 +1065,7 @@ set(waf_src
   src/v20180125/model/BatchIpAccessControlItem.cpp
   src/v20180125/model/UserWhiteRule.cpp
   src/v20180125/model/PortInfo.cpp
+  src/v20180125/model/AddResponsePageResponse.cpp
   src/v20180125/model/AddAttackWhiteRuleRequest.cpp
   src/v20180125/model/ModifyProtectionLevelResponse.cpp
   src/v20180125/model/ApiSecSensitiveRule.cpp
@@ -1057,6 +1079,7 @@ set(waf_src
   src/v20180125/model/PromptDetectResult.cpp
   src/v20180125/model/ModifyOwaspRuleTypeActionRequest.cpp
   src/v20180125/model/ModifyWafThreatenIntelligenceRequest.cpp
+  src/v20180125/model/Strategy.cpp
   src/v20180125/model/DescribeApiListVersionTwoRequest.cpp
   src/v20180125/model/ModifyInstanceQpsLimitResponse.cpp
   src/v20180125/model/ReqUserRule.cpp
@@ -1087,10 +1110,12 @@ set(waf_src
   src/v20180125/model/ApiSecSensitiveWhiteField.cpp
   src/v20180125/model/DescribeRuleLimitResponse.cpp
   src/v20180125/model/DeleteProtectGroupRequest.cpp
+  src/v20180125/model/QueryBypassAllStatusResponse.cpp
   src/v20180125/model/LimitPath.cpp
   src/v20180125/model/TLSVersion.cpp
   src/v20180125/model/DescribeBatchCustomWhiteRulesResponse.cpp
   src/v20180125/model/ModifyOwaspRuleTypeLevelRequest.cpp
+  src/v20180125/model/DeleteResponsePageResponse.cpp
   src/v20180125/model/GetInstanceQpsLimitRequest.cpp
   src/v20180125/model/LLMMonPkg.cpp
   src/v20180125/model/ModifyOwaspDomainUpdateStatusResponse.cpp
@@ -1110,6 +1135,7 @@ set(waf_src
   src/v20180125/model/DescribeIpHitItemsResponse.cpp
   src/v20180125/model/ModifyHostResponse.cpp
   src/v20180125/model/ModifyLLMWafDLPRuleRequest.cpp
+  src/v20180125/model/DescribeCustomPageRequest.cpp
   src/v20180125/model/DescribeCertificateVerifyResultRequest.cpp
   src/v20180125/model/DescribeUserCdcClbWafRegionsRequest.cpp
   src/v20180125/model/ParamCompareList.cpp
@@ -1209,7 +1235,7 @@ set(waf_src
   src/v20180125/model/TimedJob.cpp
   src/v20180125/model/SwitchElasticModeRequest.cpp
   src/v20180125/model/DomainPackageNew.cpp
-  src/v20180125/model/ModifyDomainsCLSStatusResponse.cpp
+  src/v20180125/model/DescribeCustomPageRuleResponse.cpp
   src/v20180125/model/ModifyBotStatusResponse.cpp
   src/v20180125/model/ModifyCustomRuleStatusResponse.cpp
   src/v20180125/model/CreateExportRequest.cpp
@@ -1269,6 +1295,7 @@ set(waf_src
   src/v20180125/model/ModifyUserLevelRequest.cpp
   src/v20180125/model/DeleteProtectGroupDomainResponse.cpp
   src/v20180125/model/DescribeCCRuleRequest.cpp
+  src/v20180125/model/ModifyDomainsCLSStatusRequest.cpp
   src/v20180125/model/BatchOperateUserSignatureRulesRequest.cpp
   src/v20180125/model/IntentDetectResult.cpp
   src/v20180125/model/GetAttackDownloadRecordsResponse.cpp
@@ -1292,7 +1319,9 @@ set(waf_src
   src/v20180125/model/DescribeAccessExportsResponse.cpp
   src/v20180125/model/DeleteCustomRuleResponse.cpp
   src/v20180125/model/SkillScanCapabilityTag.cpp
+  src/v20180125/model/ModifyOwaspRuleTypeLevelResponse.cpp
   src/v20180125/model/UpstreamRule.cpp
+  src/v20180125/model/DeleteBlockPageResponse.cpp
   src/v20180125/model/DescribeHistogramRequest.cpp
   src/v20180125/model/DeleteCCRuleResponse.cpp
   src/v20180125/model/DescribeAreaBanAreasRsp.cpp
@@ -1321,11 +1350,11 @@ set(waf_src
   src/v20180125/model/ModifyUserSignatureRuleV2Response.cpp
   src/v20180125/model/AccessLogItems.cpp
   src/v20180125/model/ModifyInstanceNameRequest.cpp
-  src/v20180125/model/DescribePortsResponse.cpp
+  src/v20180125/model/DescribeCiphersDetailRequest.cpp
   src/v20180125/model/DedicatedIPPkg.cpp
   src/v20180125/model/ModifyBatchCustomWhiteRuleResponse.cpp
   src/v20180125/model/DescribeProtectGroupRequest.cpp
-  src/v20180125/model/ModifyOwaspRuleTypeLevelResponse.cpp
+  src/v20180125/model/ModifyDomainsCLSStatusResponse.cpp
   src/v20180125/model/ModifyDomainWhiteRuleRequest.cpp
   src/v20180125/model/DescribeLLMContentSecCheckResponse.cpp
   src/v20180125/model/DescribePeakPointsRequest.cpp
@@ -1345,7 +1374,7 @@ set(waf_src
   src/v20180125/model/DescribeAntiInfoLeakageRulesResponse.cpp
   src/v20180125/model/AddAreaBanAreasResponse.cpp
   src/v20180125/model/DescribeScanIpResponse.cpp
-  src/v20180125/model/DescribeSkillSecScanResultRequest.cpp
+  src/v20180125/model/CustomPageRuleItem.cpp
   src/v20180125/model/OwaspRule.cpp
   src/v20180125/model/GetAttackHistogramRequest.cpp
   src/v20180125/model/RuleList.cpp
@@ -1356,11 +1385,11 @@ set(waf_src
   src/v20180125/model/ModifyCustomWhiteRuleRequest.cpp
   src/v20180125/model/DeleteCustomWhiteRuleRequest.cpp
   src/v20180125/model/ModifyInstanceRenewFlagResponse.cpp
-  src/v20180125/model/ModifySpartaProtectionResponse.cpp
+  src/v20180125/model/DescribeSkillSecScanResultRequest.cpp
   src/v20180125/model/ModifyOwaspRuleTypeStatusResponse.cpp
   src/v20180125/model/AddAttackWhiteRuleResponse.cpp
   src/v20180125/model/DescribeApiAggregateTopNResponse.cpp
-  src/v20180125/model/ImportIpAccessControlResponse.cpp
+  src/v20180125/model/DescribeCustomPageRuleRequest.cpp
   src/v20180125/model/DescribeWafThreatenIntelligenceResponse.cpp
   src/v20180125/model/DescribeTopicsResponse.cpp
   src/v20180125/model/BatchCustomWhiteRule.cpp
@@ -1375,6 +1404,7 @@ set(waf_src
   src/v20180125/model/DescribeExportsRequest.cpp
   src/v20180125/model/ModifyAreaBanAreasRequest.cpp
   src/v20180125/model/ModifyModuleStatusResponse.cpp
+  src/v20180125/model/DeleteResponsePageRequest.cpp
   src/v20180125/model/RuleDetail.cpp
   src/v20180125/model/InOutputBotUCBRule.cpp
   src/v20180125/model/AttackLogInfo.cpp
@@ -1417,7 +1447,6 @@ set(waf_src
   src/v20180125/model/EnableClientMsgResponse.cpp
   src/v20180125/model/DestroyPostCKafkaFlowResponse.cpp
   src/v20180125/model/ModifyLLMContentRuleStatusRequest.cpp
-  src/v20180125/model/DescribeCiphersDetailRequest.cpp
   src/v20180125/model/DescribeDomainVerifyResultResponse.cpp
   src/v20180125/model/AddCustomRuleRequest.cpp
   src/v20180125/model/DeleteCCRuleRequest.cpp
@@ -1442,13 +1471,14 @@ set(waf_src
   src/v20180125/model/DescribeBotSceneOverviewResponse.cpp
   src/v20180125/model/DescribeVipInfoResponse.cpp
   src/v20180125/model/DescribeLLMKeywordLibraryResponse.cpp
+  src/v20180125/model/ModifySpartaProtectionResponse.cpp
   src/v20180125/model/ProtectGroupDomainInfo.cpp
   src/v20180125/model/TokenVerifyRule.cpp
   src/v20180125/model/BotTopItem.cpp
   src/v20180125/model/DescribeRuleLimitRequest.cpp
   src/v20180125/model/UrlHitInfo.cpp
   src/v20180125/model/LimitMethod.cpp
-  src/v20180125/model/ModifyDomainsCLSStatusRequest.cpp
+  src/v20180125/model/ImportIpAccessControlResponse.cpp
   src/v20180125/model/DeleteAccessExportRequest.cpp
   src/v20180125/model/DescribeTlsVersionResponse.cpp
   src/v20180125/model/DescribeDomainWhiteRulesResponse.cpp

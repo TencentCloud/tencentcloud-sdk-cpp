@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 过滤条件
+                * <p>过滤条件</p>
                 */
                 class RequestFilter : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取过滤字段名称。
-                     * @return Name 过滤字段名称。
+                     * 获取<p>过滤字段名称。</p>
+                     * @return Name <p>过滤字段名称。</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置过滤字段名称。
-                     * @param _name 过滤字段名称。
+                     * 设置<p>过滤字段名称。</p>
+                     * @param _name <p>过滤字段名称。</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
-                     * @return Op 过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
+                     * 获取<p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
+                     * @return Op <p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
                      * 
                      */
                     std::string GetOp() const;
 
                     /**
-                     * 设置过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
-                     * @param _op 过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
+                     * 设置<p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
+                     * @param _op <p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
                      * 
                      */
                     void SetOp(const std::string& _op);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool OpHasBeenSet() const;
 
                     /**
-                     * 获取过滤值列表。最多支持 10 个。
-                     * @return Values 过滤值列表。最多支持 10 个。
+                     * 获取<p>过滤值列表。最多支持 10 个。</p>
+                     * @return Values <p>过滤值列表。最多支持 10 个。</p>
                      * 
                      */
                     std::vector<std::string> GetValues() const;
 
                     /**
-                     * 设置过滤值列表。最多支持 10 个。
-                     * @param _values 过滤值列表。最多支持 10 个。
+                     * 设置<p>过滤值列表。最多支持 10 个。</p>
+                     * @param _values <p>过滤值列表。最多支持 10 个。</p>
                      * 
                      */
                     void SetValues(const std::vector<std::string>& _values);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 过滤字段名称。
+                     * <p>过滤字段名称。</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
+                     * <p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
                      */
                     std::string m_op;
                     bool m_opHasBeenSet;
 
                     /**
-                     * 过滤值列表。最多支持 10 个。
+                     * <p>过滤值列表。最多支持 10 个。</p>
                      */
                     std::vector<std::string> m_values;
                     bool m_valuesHasBeenSet;

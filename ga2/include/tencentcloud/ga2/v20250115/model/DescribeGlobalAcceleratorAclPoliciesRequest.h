@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GlobalAcceleratorIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>偏移量。默认值为0。</p>
-                     * @return Offset <p>偏移量。默认值为0。</p>
+                     * 获取<p>偏移量</p><p>默认值：0</p>
+                     * @return Offset <p>偏移量</p><p>默认值：0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>偏移量。默认值为0。</p>
-                     * @param _offset <p>偏移量。默认值为0。</p>
+                     * 设置<p>偏移量</p><p>默认值：0</p>
+                     * @param _offset <p>偏移量</p><p>默认值：0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>返回数量，默认值为20，最大值为200。</p>
-                     * @return Limit <p>返回数量，默认值为20，最大值为200。</p>
+                     * 获取<p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
+                     * @return Limit <p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
                      * 
                      */
                     std::string GetLimit() const;
 
                     /**
-                     * 设置<p>返回数量，默认值为20，最大值为200。</p>
-                     * @param _limit <p>返回数量，默认值为20，最大值为200。</p>
+                     * 设置<p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
+                     * @param _limit <p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
                      * 
                      */
                     void SetLimit(const std::string& _limit);
@@ -114,13 +114,13 @@ namespace TencentCloud
                     bool m_globalAcceleratorIdHasBeenSet;
 
                     /**
-                     * <p>偏移量。默认值为0。</p>
+                     * <p>偏移量</p><p>默认值：0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>返回数量，默认值为20，最大值为200。</p>
+                     * <p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
                      */
                     std::string m_limit;
                     bool m_limitHasBeenSet;

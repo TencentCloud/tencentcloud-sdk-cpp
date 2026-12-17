@@ -35,6 +35,8 @@
 #include <tencentcloud/waf/v20180125/model/AddBatchCustomRuleResponse.h>
 #include <tencentcloud/waf/v20180125/model/AddBatchCustomWhiteRuleRequest.h>
 #include <tencentcloud/waf/v20180125/model/AddBatchCustomWhiteRuleResponse.h>
+#include <tencentcloud/waf/v20180125/model/AddBlockPageRequest.h>
+#include <tencentcloud/waf/v20180125/model/AddBlockPageResponse.h>
 #include <tencentcloud/waf/v20180125/model/AddBypassAllRuleRequest.h>
 #include <tencentcloud/waf/v20180125/model/AddBypassAllRuleResponse.h>
 #include <tencentcloud/waf/v20180125/model/AddCustomRuleRequest.h>
@@ -45,6 +47,8 @@
 #include <tencentcloud/waf/v20180125/model/AddDomainWhiteRuleResponse.h>
 #include <tencentcloud/waf/v20180125/model/AddLLMSdkAccessRequest.h>
 #include <tencentcloud/waf/v20180125/model/AddLLMSdkAccessResponse.h>
+#include <tencentcloud/waf/v20180125/model/AddResponsePageRequest.h>
+#include <tencentcloud/waf/v20180125/model/AddResponsePageResponse.h>
 #include <tencentcloud/waf/v20180125/model/AddSpartaProtectionRequest.h>
 #include <tencentcloud/waf/v20180125/model/AddSpartaProtectionResponse.h>
 #include <tencentcloud/waf/v20180125/model/BatchOperateUserSignatureRulesRequest.h>
@@ -91,6 +95,8 @@
 #include <tencentcloud/waf/v20180125/model/DeleteBatchCustomWhiteRuleResponse.h>
 #include <tencentcloud/waf/v20180125/model/DeleteBatchIpAccessControlRequest.h>
 #include <tencentcloud/waf/v20180125/model/DeleteBatchIpAccessControlResponse.h>
+#include <tencentcloud/waf/v20180125/model/DeleteBlockPageRequest.h>
+#include <tencentcloud/waf/v20180125/model/DeleteBlockPageResponse.h>
 #include <tencentcloud/waf/v20180125/model/DeleteBotSceneUCBRuleRequest.h>
 #include <tencentcloud/waf/v20180125/model/DeleteBotSceneUCBRuleResponse.h>
 #include <tencentcloud/waf/v20180125/model/DeleteCCRuleRequest.h>
@@ -125,6 +131,8 @@
 #include <tencentcloud/waf/v20180125/model/DeleteProtectGroupDomainResponse.h>
 #include <tencentcloud/waf/v20180125/model/DeleteRateLimitsV2Request.h>
 #include <tencentcloud/waf/v20180125/model/DeleteRateLimitsV2Response.h>
+#include <tencentcloud/waf/v20180125/model/DeleteResponsePageRequest.h>
+#include <tencentcloud/waf/v20180125/model/DeleteResponsePageResponse.h>
 #include <tencentcloud/waf/v20180125/model/DeleteSessionRequest.h>
 #include <tencentcloud/waf/v20180125/model/DeleteSessionResponse.h>
 #include <tencentcloud/waf/v20180125/model/DeleteSpartaProtectionRequest.h>
@@ -193,6 +201,10 @@
 #include <tencentcloud/waf/v20180125/model/DescribeCertificateVerifyResultResponse.h>
 #include <tencentcloud/waf/v20180125/model/DescribeCiphersDetailRequest.h>
 #include <tencentcloud/waf/v20180125/model/DescribeCiphersDetailResponse.h>
+#include <tencentcloud/waf/v20180125/model/DescribeCustomPageRequest.h>
+#include <tencentcloud/waf/v20180125/model/DescribeCustomPageResponse.h>
+#include <tencentcloud/waf/v20180125/model/DescribeCustomPageRuleRequest.h>
+#include <tencentcloud/waf/v20180125/model/DescribeCustomPageRuleResponse.h>
 #include <tencentcloud/waf/v20180125/model/DescribeCustomRuleListRequest.h>
 #include <tencentcloud/waf/v20180125/model/DescribeCustomRuleListResponse.h>
 #include <tencentcloud/waf/v20180125/model/DescribeCustomWhiteRuleRequest.h>
@@ -549,6 +561,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::AddBatchCustomWhiteRuleResponse> AddBatchCustomWhiteRuleOutcome;
                 typedef std::future<AddBatchCustomWhiteRuleOutcome> AddBatchCustomWhiteRuleOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::AddBatchCustomWhiteRuleRequest&, AddBatchCustomWhiteRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddBatchCustomWhiteRuleAsyncHandler;
+                typedef Outcome<Core::Error, Model::AddBlockPageResponse> AddBlockPageOutcome;
+                typedef std::future<AddBlockPageOutcome> AddBlockPageOutcomeCallable;
+                typedef std::function<void(const WafClient*, const Model::AddBlockPageRequest&, AddBlockPageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddBlockPageAsyncHandler;
                 typedef Outcome<Core::Error, Model::AddBypassAllRuleResponse> AddBypassAllRuleOutcome;
                 typedef std::future<AddBypassAllRuleOutcome> AddBypassAllRuleOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::AddBypassAllRuleRequest&, AddBypassAllRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddBypassAllRuleAsyncHandler;
@@ -564,6 +579,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::AddLLMSdkAccessResponse> AddLLMSdkAccessOutcome;
                 typedef std::future<AddLLMSdkAccessOutcome> AddLLMSdkAccessOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::AddLLMSdkAccessRequest&, AddLLMSdkAccessOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddLLMSdkAccessAsyncHandler;
+                typedef Outcome<Core::Error, Model::AddResponsePageResponse> AddResponsePageOutcome;
+                typedef std::future<AddResponsePageOutcome> AddResponsePageOutcomeCallable;
+                typedef std::function<void(const WafClient*, const Model::AddResponsePageRequest&, AddResponsePageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddResponsePageAsyncHandler;
                 typedef Outcome<Core::Error, Model::AddSpartaProtectionResponse> AddSpartaProtectionOutcome;
                 typedef std::future<AddSpartaProtectionOutcome> AddSpartaProtectionOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::AddSpartaProtectionRequest&, AddSpartaProtectionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> AddSpartaProtectionAsyncHandler;
@@ -633,6 +651,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteBatchIpAccessControlResponse> DeleteBatchIpAccessControlOutcome;
                 typedef std::future<DeleteBatchIpAccessControlOutcome> DeleteBatchIpAccessControlOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::DeleteBatchIpAccessControlRequest&, DeleteBatchIpAccessControlOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteBatchIpAccessControlAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteBlockPageResponse> DeleteBlockPageOutcome;
+                typedef std::future<DeleteBlockPageOutcome> DeleteBlockPageOutcomeCallable;
+                typedef std::function<void(const WafClient*, const Model::DeleteBlockPageRequest&, DeleteBlockPageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteBlockPageAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteBotSceneUCBRuleResponse> DeleteBotSceneUCBRuleOutcome;
                 typedef std::future<DeleteBotSceneUCBRuleOutcome> DeleteBotSceneUCBRuleOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::DeleteBotSceneUCBRuleRequest&, DeleteBotSceneUCBRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteBotSceneUCBRuleAsyncHandler;
@@ -684,6 +705,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteRateLimitsV2Response> DeleteRateLimitsV2Outcome;
                 typedef std::future<DeleteRateLimitsV2Outcome> DeleteRateLimitsV2OutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::DeleteRateLimitsV2Request&, DeleteRateLimitsV2Outcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteRateLimitsV2AsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteResponsePageResponse> DeleteResponsePageOutcome;
+                typedef std::future<DeleteResponsePageOutcome> DeleteResponsePageOutcomeCallable;
+                typedef std::function<void(const WafClient*, const Model::DeleteResponsePageRequest&, DeleteResponsePageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteResponsePageAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteSessionResponse> DeleteSessionOutcome;
                 typedef std::future<DeleteSessionOutcome> DeleteSessionOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::DeleteSessionRequest&, DeleteSessionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSessionAsyncHandler;
@@ -786,6 +810,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCiphersDetailResponse> DescribeCiphersDetailOutcome;
                 typedef std::future<DescribeCiphersDetailOutcome> DescribeCiphersDetailOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::DescribeCiphersDetailRequest&, DescribeCiphersDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCiphersDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomPageResponse> DescribeCustomPageOutcome;
+                typedef std::future<DescribeCustomPageOutcome> DescribeCustomPageOutcomeCallable;
+                typedef std::function<void(const WafClient*, const Model::DescribeCustomPageRequest&, DescribeCustomPageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomPageAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomPageRuleResponse> DescribeCustomPageRuleOutcome;
+                typedef std::future<DescribeCustomPageRuleOutcome> DescribeCustomPageRuleOutcomeCallable;
+                typedef std::function<void(const WafClient*, const Model::DescribeCustomPageRuleRequest&, DescribeCustomPageRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomPageRuleAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCustomRuleListResponse> DescribeCustomRuleListOutcome;
                 typedef std::future<DescribeCustomRuleListOutcome> DescribeCustomRuleListOutcomeCallable;
                 typedef std::function<void(const WafClient*, const Model::DescribeCustomRuleListRequest&, DescribeCustomRuleListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomRuleListAsyncHandler;
@@ -1330,6 +1360,15 @@ namespace TencentCloud
                 AddBatchCustomWhiteRuleOutcomeCallable AddBatchCustomWhiteRuleCallable(const Model::AddBatchCustomWhiteRuleRequest& request);
 
                 /**
+                 *添加自定义拦截页面，每个用户最多允许添加5个自定义拦截页面，添加完后需要审核通过才可以应用到域名。
+                 * @param req AddBlockPageRequest
+                 * @return AddBlockPageOutcome
+                 */
+                AddBlockPageOutcome AddBlockPage(const Model::AddBlockPageRequest &request);
+                void AddBlockPageAsync(const Model::AddBlockPageRequest& request, const AddBlockPageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                AddBlockPageOutcomeCallable AddBlockPageCallable(const Model::AddBlockPageRequest& request);
+
+                /**
                  *添加一键bypass能力支持,直接添加APPID
                  * @param req AddBypassAllRuleRequest
                  * @return AddBypassAllRuleOutcome
@@ -1373,6 +1412,15 @@ namespace TencentCloud
                 AddLLMSdkAccessOutcome AddLLMSdkAccess(const Model::AddLLMSdkAccessRequest &request);
                 void AddLLMSdkAccessAsync(const Model::AddLLMSdkAccessRequest& request, const AddLLMSdkAccessAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 AddLLMSdkAccessOutcomeCallable AddLLMSdkAccessCallable(const Model::AddLLMSdkAccessRequest& request);
+
+                /**
+                 *添加自定义响应页面，每个用户最多允许添加5个自定义响应页面，添加完后需要审核通过才可以应用到域名。
+                 * @param req AddResponsePageRequest
+                 * @return AddResponsePageOutcome
+                 */
+                AddResponsePageOutcome AddResponsePage(const Model::AddResponsePageRequest &request);
+                void AddResponsePageAsync(const Model::AddResponsePageRequest& request, const AddResponsePageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                AddResponsePageOutcomeCallable AddResponsePageCallable(const Model::AddResponsePageRequest& request);
 
                 /**
                  *添加SaaS型WAF防护域名
@@ -1582,6 +1630,15 @@ namespace TencentCloud
                 DeleteBatchIpAccessControlOutcomeCallable DeleteBatchIpAccessControlCallable(const Model::DeleteBatchIpAccessControlRequest& request);
 
                 /**
+                 *删除自定义拦截页面，所有应用了该拦截页面的域名都会自动删除该拦截页面。
+                 * @param req DeleteBlockPageRequest
+                 * @return DeleteBlockPageOutcome
+                 */
+                DeleteBlockPageOutcome DeleteBlockPage(const Model::DeleteBlockPageRequest &request);
+                void DeleteBlockPageAsync(const Model::DeleteBlockPageRequest& request, const DeleteBlockPageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteBlockPageOutcomeCallable DeleteBlockPageCallable(const Model::DeleteBlockPageRequest& request);
+
+                /**
                  *场景化后删除Bot的UCB自定义规则
                  * @param req DeleteBotSceneUCBRuleRequest
                  * @return DeleteBotSceneUCBRuleOutcome
@@ -1733,6 +1790,15 @@ namespace TencentCloud
                 DeleteRateLimitsV2Outcome DeleteRateLimitsV2(const Model::DeleteRateLimitsV2Request &request);
                 void DeleteRateLimitsV2Async(const Model::DeleteRateLimitsV2Request& request, const DeleteRateLimitsV2AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteRateLimitsV2OutcomeCallable DeleteRateLimitsV2Callable(const Model::DeleteRateLimitsV2Request& request);
+
+                /**
+                 *删除自定义响应页面，所有应用了该响应页面的域名都会自动删除该响应页面。
+                 * @param req DeleteResponsePageRequest
+                 * @return DeleteResponsePageOutcome
+                 */
+                DeleteResponsePageOutcome DeleteResponsePage(const Model::DeleteResponsePageRequest &request);
+                void DeleteResponsePageAsync(const Model::DeleteResponsePageRequest& request, const DeleteResponsePageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteResponsePageOutcomeCallable DeleteResponsePageCallable(const Model::DeleteResponsePageRequest& request);
 
                 /**
                  *删除CC攻击的session设置
@@ -2049,6 +2115,24 @@ namespace TencentCloud
                 DescribeCiphersDetailOutcome DescribeCiphersDetail(const Model::DescribeCiphersDetailRequest &request);
                 void DescribeCiphersDetailAsync(const Model::DescribeCiphersDetailRequest& request, const DescribeCiphersDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCiphersDetailOutcomeCallable DescribeCiphersDetailCallable(const Model::DescribeCiphersDetailRequest& request);
+
+                /**
+                 *展示自定义页面
+                 * @param req DescribeCustomPageRequest
+                 * @return DescribeCustomPageOutcome
+                 */
+                DescribeCustomPageOutcome DescribeCustomPage(const Model::DescribeCustomPageRequest &request);
+                void DescribeCustomPageAsync(const Model::DescribeCustomPageRequest& request, const DescribeCustomPageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomPageOutcomeCallable DescribeCustomPageCallable(const Model::DescribeCustomPageRequest& request);
+
+                /**
+                 *展示自定义页面的引用规则
+                 * @param req DescribeCustomPageRuleRequest
+                 * @return DescribeCustomPageRuleOutcome
+                 */
+                DescribeCustomPageRuleOutcome DescribeCustomPageRule(const Model::DescribeCustomPageRuleRequest &request);
+                void DescribeCustomPageRuleAsync(const Model::DescribeCustomPageRuleRequest& request, const DescribeCustomPageRuleAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomPageRuleOutcomeCallable DescribeCustomPageRuleCallable(const Model::DescribeCustomPageRuleRequest& request);
 
                 /**
                  *获取防护配置中的访问控制策略列表

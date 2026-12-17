@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取服务商，可选值：`UNICOM`。
-                     * @return ServiceProvider 服务商，可选值：`UNICOM`。
+                     * 获取<p>服务商，可选值：<code>UNICOM</code>。</p>
+                     * @return ServiceProvider <p>服务商，可选值：<code>UNICOM</code>。</p>
                      * 
                      */
                     std::string GetServiceProvider() const;
 
                     /**
-                     * 设置服务商，可选值：`UNICOM`。
-                     * @param _serviceProvider 服务商，可选值：`UNICOM`。
+                     * 设置<p>服务商，可选值：<code>UNICOM</code>。</p>
+                     * @param _serviceProvider <p>服务商，可选值：<code>UNICOM</code>。</p>
                      * 
                      */
                     void SetServiceProvider(const std::string& _serviceProvider);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ServiceProviderHasBeenSet() const;
 
                     /**
-                     * 获取合规化审批单`ID`。
-                     * @return ComplianceId 合规化审批单`ID`。
+                     * 获取<p>合规化审批单<code>ID</code>。</p>
+                     * @return ComplianceId <p>合规化审批单<code>ID</code>。</p>
                      * 
                      */
                     uint64_t GetComplianceId() const;
 
                     /**
-                     * 设置合规化审批单`ID`。
-                     * @param _complianceId 合规化审批单`ID`。
+                     * 设置<p>合规化审批单<code>ID</code>。</p>
+                     * @param _complianceId <p>合规化审批单<code>ID</code>。</p>
                      * 
                      */
                     void SetComplianceId(const uint64_t& _complianceId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ComplianceIdHasBeenSet() const;
 
                     /**
-                     * 获取公司全称。
-                     * @return Company 公司全称。
+                     * 获取<p>公司全称。</p>
+                     * @return Company <p>公司全称。</p>
                      * 
                      */
                     std::string GetCompany() const;
 
                     /**
-                     * 设置公司全称。
-                     * @param _company 公司全称。
+                     * 设置<p>公司全称。</p>
+                     * @param _company <p>公司全称。</p>
                      * 
                      */
                     void SetCompany(const std::string& _company);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool CompanyHasBeenSet() const;
 
                     /**
-                     * 获取统一社会信用代码。
-                     * @return UniformSocialCreditCode 统一社会信用代码。
+                     * 获取<p>统一社会信用代码。</p>
+                     * @return UniformSocialCreditCode <p>统一社会信用代码。</p>
                      * 
                      */
                     std::string GetUniformSocialCreditCode() const;
 
                     /**
-                     * 设置统一社会信用代码。
-                     * @param _uniformSocialCreditCode 统一社会信用代码。
+                     * 设置<p>统一社会信用代码。</p>
+                     * @param _uniformSocialCreditCode <p>统一社会信用代码。</p>
                      * 
                      */
                     void SetUniformSocialCreditCode(const std::string& _uniformSocialCreditCode);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool UniformSocialCreditCodeHasBeenSet() const;
 
                     /**
-                     * 获取法定代表人。
-                     * @return LegalPerson 法定代表人。
+                     * 获取<p>法定代表人。</p>
+                     * @return LegalPerson <p>法定代表人。</p>
                      * 
                      */
                     std::string GetLegalPerson() const;
 
                     /**
-                     * 设置法定代表人。
-                     * @param _legalPerson 法定代表人。
+                     * 设置<p>法定代表人。</p>
+                     * @param _legalPerson <p>法定代表人。</p>
                      * 
                      */
                     void SetLegalPerson(const std::string& _legalPerson);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool LegalPersonHasBeenSet() const;
 
                     /**
-                     * 获取发证机关。
-                     * @return IssuingAuthority 发证机关。
+                     * 获取<p>发证机关。</p>
+                     * @return IssuingAuthority <p>发证机关。</p>
                      * 
                      */
                     std::string GetIssuingAuthority() const;
 
                     /**
-                     * 设置发证机关。
-                     * @param _issuingAuthority 发证机关。
+                     * 设置<p>发证机关。</p>
+                     * @param _issuingAuthority <p>发证机关。</p>
                      * 
                      */
                     void SetIssuingAuthority(const std::string& _issuingAuthority);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool IssuingAuthorityHasBeenSet() const;
 
                     /**
-                     * 获取营业执照。
-                     * @return BusinessLicense 营业执照。
+                     * 获取<p>营业执照。</p>
+                     * @return BusinessLicense <p>营业执照。</p>
                      * 
                      */
                     std::string GetBusinessLicense() const;
 
                     /**
-                     * 设置营业执照。
-                     * @param _businessLicense 营业执照。
+                     * 设置<p>营业执照。</p>
+                     * @param _businessLicense <p>营业执照。</p>
                      * 
                      */
                     void SetBusinessLicense(const std::string& _businessLicense);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool BusinessLicenseHasBeenSet() const;
 
                     /**
-                     * 获取营业执照住所。
-                     * @return BusinessAddress 营业执照住所。
+                     * 获取<p>营业执照住所。</p>
+                     * @return BusinessAddress <p>营业执照住所。</p>
                      * 
                      */
                     std::string GetBusinessAddress() const;
 
                     /**
-                     * 设置营业执照住所。
-                     * @param _businessAddress 营业执照住所。
+                     * 设置<p>营业执照住所。</p>
+                     * @param _businessAddress <p>营业执照住所。</p>
                      * 
                      */
                     void SetBusinessAddress(const std::string& _businessAddress);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool BusinessAddressHasBeenSet() const;
 
                     /**
-                     * 获取邮编。
-                     * @return PostCode 邮编。
+                     * 获取<p>邮编。</p>
+                     * @return PostCode <p>邮编。</p>
                      * 
                      */
                     uint64_t GetPostCode() const;
 
                     /**
-                     * 设置邮编。
-                     * @param _postCode 邮编。
+                     * 设置<p>邮编。</p>
+                     * @param _postCode <p>邮编。</p>
                      * 
                      */
                     void SetPostCode(const uint64_t& _postCode);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool PostCodeHasBeenSet() const;
 
                     /**
-                     * 获取经办人。
-                     * @return Manager 经办人。
+                     * 获取<p>经办人。</p>
+                     * @return Manager <p>经办人。</p>
                      * 
                      */
                     std::string GetManager() const;
 
                     /**
-                     * 设置经办人。
-                     * @param _manager 经办人。
+                     * 设置<p>经办人。</p>
+                     * @param _manager <p>经办人。</p>
                      * 
                      */
                     void SetManager(const std::string& _manager);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool ManagerHasBeenSet() const;
 
                     /**
-                     * 获取经办人身份证号。
-                     * @return ManagerId 经办人身份证号。
+                     * 获取<p>经办人身份证号。</p>
+                     * @return ManagerId <p>经办人身份证号。</p>
                      * 
                      */
                     std::string GetManagerId() const;
 
                     /**
-                     * 设置经办人身份证号。
-                     * @param _managerId 经办人身份证号。
+                     * 设置<p>经办人身份证号。</p>
+                     * @param _managerId <p>经办人身份证号。</p>
                      * 
                      */
                     void SetManagerId(const std::string& _managerId);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool ManagerIdHasBeenSet() const;
 
                     /**
-                     * 获取经办人身份证。
-                     * @return ManagerIdCard 经办人身份证。
+                     * 获取<p>经办人身份证。</p>
+                     * @return ManagerIdCard <p>经办人身份证。</p>
                      * 
                      */
                     std::string GetManagerIdCard() const;
 
                     /**
-                     * 设置经办人身份证。
-                     * @param _managerIdCard 经办人身份证。
+                     * 设置<p>经办人身份证。</p>
+                     * @param _managerIdCard <p>经办人身份证。</p>
                      * 
                      */
                     void SetManagerIdCard(const std::string& _managerIdCard);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool ManagerIdCardHasBeenSet() const;
 
                     /**
-                     * 获取经办人身份证地址。
-                     * @return ManagerAddress 经办人身份证地址。
+                     * 获取<p>经办人身份证地址。</p>
+                     * @return ManagerAddress <p>经办人身份证地址。</p>
                      * 
                      */
                     std::string GetManagerAddress() const;
 
                     /**
-                     * 设置经办人身份证地址。
-                     * @param _managerAddress 经办人身份证地址。
+                     * 设置<p>经办人身份证地址。</p>
+                     * @param _managerAddress <p>经办人身份证地址。</p>
                      * 
                      */
                     void SetManagerAddress(const std::string& _managerAddress);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool ManagerAddressHasBeenSet() const;
 
                     /**
-                     * 获取经办人联系电话。
-                     * @return ManagerTelephone 经办人联系电话。
+                     * 获取<p>经办人联系电话。</p>
+                     * @return ManagerTelephone <p>经办人联系电话。</p>
                      * 
                      */
                     std::string GetManagerTelephone() const;
 
                     /**
-                     * 设置经办人联系电话。
-                     * @param _managerTelephone 经办人联系电话。
+                     * 设置<p>经办人联系电话。</p>
+                     * @param _managerTelephone <p>经办人联系电话。</p>
                      * 
                      */
                     void SetManagerTelephone(const std::string& _managerTelephone);
@@ -341,15 +341,15 @@ namespace TencentCloud
                     bool ManagerTelephoneHasBeenSet() const;
 
                     /**
-                     * 获取电子邮箱。
-                     * @return Email 电子邮箱。
+                     * 获取<p>电子邮箱。</p>
+                     * @return Email <p>电子邮箱。</p>
                      * 
                      */
                     std::string GetEmail() const;
 
                     /**
-                     * 设置电子邮箱。
-                     * @param _email 电子邮箱。
+                     * 设置<p>电子邮箱。</p>
+                     * @param _email <p>电子邮箱。</p>
                      * 
                      */
                     void SetEmail(const std::string& _email);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool EmailHasBeenSet() const;
 
                     /**
-                     * 获取服务受理单。
-                     * @return ServiceHandlingForm 服务受理单。
+                     * 获取<p>服务受理单。</p>
+                     * @return ServiceHandlingForm <p>服务受理单。</p>
                      * 
                      */
                     std::string GetServiceHandlingForm() const;
 
                     /**
-                     * 设置服务受理单。
-                     * @param _serviceHandlingForm 服务受理单。
+                     * 设置<p>服务受理单。</p>
+                     * @param _serviceHandlingForm <p>服务受理单。</p>
                      * 
                      */
                     void SetServiceHandlingForm(const std::string& _serviceHandlingForm);
@@ -383,15 +383,15 @@ namespace TencentCloud
                     bool ServiceHandlingFormHasBeenSet() const;
 
                     /**
-                     * 获取授权函。
-                     * @return AuthorizationLetter 授权函。
+                     * 获取<p>授权函。</p>
+                     * @return AuthorizationLetter <p>授权函。</p>
                      * 
                      */
                     std::string GetAuthorizationLetter() const;
 
                     /**
-                     * 设置授权函。
-                     * @param _authorizationLetter 授权函。
+                     * 设置<p>授权函。</p>
+                     * @param _authorizationLetter <p>授权函。</p>
                      * 
                      */
                     void SetAuthorizationLetter(const std::string& _authorizationLetter);
@@ -404,15 +404,15 @@ namespace TencentCloud
                     bool AuthorizationLetterHasBeenSet() const;
 
                     /**
-                     * 获取信息安全承诺书。
-                     * @return SafetyCommitment 信息安全承诺书。
+                     * 获取<p>信息安全承诺书。</p>
+                     * @return SafetyCommitment <p>信息安全承诺书。</p>
                      * 
                      */
                     std::string GetSafetyCommitment() const;
 
                     /**
-                     * 设置信息安全承诺书。
-                     * @param _safetyCommitment 信息安全承诺书。
+                     * 设置<p>信息安全承诺书。</p>
+                     * @param _safetyCommitment <p>信息安全承诺书。</p>
                      * 
                      */
                     void SetSafetyCommitment(const std::string& _safetyCommitment);
@@ -425,15 +425,15 @@ namespace TencentCloud
                     bool SafetyCommitmentHasBeenSet() const;
 
                     /**
-                     * 获取服务开始时间。
-                     * @return ServiceStartDate 服务开始时间。
+                     * 获取<p>服务开始时间。</p>
+                     * @return ServiceStartDate <p>服务开始时间。</p>
                      * 
                      */
                     std::string GetServiceStartDate() const;
 
                     /**
-                     * 设置服务开始时间。
-                     * @param _serviceStartDate 服务开始时间。
+                     * 设置<p>服务开始时间。</p>
+                     * @param _serviceStartDate <p>服务开始时间。</p>
                      * 
                      */
                     void SetServiceStartDate(const std::string& _serviceStartDate);
@@ -446,15 +446,15 @@ namespace TencentCloud
                     bool ServiceStartDateHasBeenSet() const;
 
                     /**
-                     * 获取服务截止时间。
-                     * @return ServiceEndDate 服务截止时间。
+                     * 获取<p>服务截止时间。</p>
+                     * @return ServiceEndDate <p>服务截止时间。</p>
                      * 
                      */
                     std::string GetServiceEndDate() const;
 
                     /**
-                     * 设置服务截止时间。
-                     * @param _serviceEndDate 服务截止时间。
+                     * 设置<p>服务截止时间。</p>
+                     * @param _serviceEndDate <p>服务截止时间。</p>
                      * 
                      */
                     void SetServiceEndDate(const std::string& _serviceEndDate);
@@ -467,15 +467,15 @@ namespace TencentCloud
                     bool ServiceEndDateHasBeenSet() const;
 
                     /**
-                     * 获取状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
-                     * @return State 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
+                     * 获取<p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
+                     * @return State <p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
                      * 
                      */
                     std::string GetState() const;
 
                     /**
-                     * 设置状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
-                     * @param _state 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
+                     * 设置<p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
+                     * @param _state <p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
                      * 
                      */
                     void SetState(const std::string& _state);
@@ -488,15 +488,15 @@ namespace TencentCloud
                     bool StateHasBeenSet() const;
 
                     /**
-                     * 获取审批单创建时间。
-                     * @return CreatedTime 审批单创建时间。
+                     * 获取<p>审批单创建时间。</p>
+                     * @return CreatedTime <p>审批单创建时间。</p>
                      * 
                      */
                     std::string GetCreatedTime() const;
 
                     /**
-                     * 设置审批单创建时间。
-                     * @param _createdTime 审批单创建时间。
+                     * 设置<p>审批单创建时间。</p>
+                     * @param _createdTime <p>审批单创建时间。</p>
                      * 
                      */
                     void SetCreatedTime(const std::string& _createdTime);
@@ -509,15 +509,15 @@ namespace TencentCloud
                     bool CreatedTimeHasBeenSet() const;
 
                     /**
-                     * 获取法定代表人身份证号。
-                     * @return LegalPersonId 法定代表人身份证号。
+                     * 获取<p>法定代表人身份证号。</p>
+                     * @return LegalPersonId <p>法定代表人身份证号。</p>
                      * 
                      */
                     std::string GetLegalPersonId() const;
 
                     /**
-                     * 设置法定代表人身份证号。
-                     * @param _legalPersonId 法定代表人身份证号。
+                     * 设置<p>法定代表人身份证号。</p>
+                     * @param _legalPersonId <p>法定代表人身份证号。</p>
                      * 
                      */
                     void SetLegalPersonId(const std::string& _legalPersonId);
@@ -530,15 +530,15 @@ namespace TencentCloud
                     bool LegalPersonIdHasBeenSet() const;
 
                     /**
-                     * 获取法定代表人身份证。
-                     * @return LegalPersonIdCard 法定代表人身份证。
+                     * 获取<p>法定代表人身份证。</p>
+                     * @return LegalPersonIdCard <p>法定代表人身份证。</p>
                      * 
                      */
                     std::string GetLegalPersonIdCard() const;
 
                     /**
-                     * 设置法定代表人身份证。
-                     * @param _legalPersonIdCard 法定代表人身份证。
+                     * 设置<p>法定代表人身份证。</p>
+                     * @param _legalPersonIdCard <p>法定代表人身份证。</p>
                      * 
                      */
                     void SetLegalPersonIdCard(const std::string& _legalPersonIdCard);
@@ -551,15 +551,15 @@ namespace TencentCloud
                     bool LegalPersonIdCardHasBeenSet() const;
 
                     /**
-                     * 获取白名单开关是否开启
-                     * @return WhiteListFlag 白名单开关是否开启
+                     * 获取<p>白名单开关是否开启</p>
+                     * @return WhiteListFlag <p>白名单开关是否开启</p>
                      * 
                      */
                     bool GetWhiteListFlag() const;
 
                     /**
-                     * 设置白名单开关是否开启
-                     * @param _whiteListFlag 白名单开关是否开启
+                     * 设置<p>白名单开关是否开启</p>
+                     * @param _whiteListFlag <p>白名单开关是否开启</p>
                      * 
                      */
                     void SetWhiteListFlag(const bool& _whiteListFlag);
@@ -571,157 +571,184 @@ namespace TencentCloud
                      */
                     bool WhiteListFlagHasBeenSet() const;
 
+                    /**
+                     * 获取<p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+                     * @return AccountType <p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+                     * 
+                     */
+                    std::string GetAccountType() const;
+
+                    /**
+                     * 设置<p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+                     * @param _accountType <p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+                     * 
+                     */
+                    void SetAccountType(const std::string& _accountType);
+
+                    /**
+                     * 判断参数 AccountType 是否已赋值
+                     * @return AccountType 是否已赋值
+                     * 
+                     */
+                    bool AccountTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 服务商，可选值：`UNICOM`。
+                     * <p>服务商，可选值：<code>UNICOM</code>。</p>
                      */
                     std::string m_serviceProvider;
                     bool m_serviceProviderHasBeenSet;
 
                     /**
-                     * 合规化审批单`ID`。
+                     * <p>合规化审批单<code>ID</code>。</p>
                      */
                     uint64_t m_complianceId;
                     bool m_complianceIdHasBeenSet;
 
                     /**
-                     * 公司全称。
+                     * <p>公司全称。</p>
                      */
                     std::string m_company;
                     bool m_companyHasBeenSet;
 
                     /**
-                     * 统一社会信用代码。
+                     * <p>统一社会信用代码。</p>
                      */
                     std::string m_uniformSocialCreditCode;
                     bool m_uniformSocialCreditCodeHasBeenSet;
 
                     /**
-                     * 法定代表人。
+                     * <p>法定代表人。</p>
                      */
                     std::string m_legalPerson;
                     bool m_legalPersonHasBeenSet;
 
                     /**
-                     * 发证机关。
+                     * <p>发证机关。</p>
                      */
                     std::string m_issuingAuthority;
                     bool m_issuingAuthorityHasBeenSet;
 
                     /**
-                     * 营业执照。
+                     * <p>营业执照。</p>
                      */
                     std::string m_businessLicense;
                     bool m_businessLicenseHasBeenSet;
 
                     /**
-                     * 营业执照住所。
+                     * <p>营业执照住所。</p>
                      */
                     std::string m_businessAddress;
                     bool m_businessAddressHasBeenSet;
 
                     /**
-                     * 邮编。
+                     * <p>邮编。</p>
                      */
                     uint64_t m_postCode;
                     bool m_postCodeHasBeenSet;
 
                     /**
-                     * 经办人。
+                     * <p>经办人。</p>
                      */
                     std::string m_manager;
                     bool m_managerHasBeenSet;
 
                     /**
-                     * 经办人身份证号。
+                     * <p>经办人身份证号。</p>
                      */
                     std::string m_managerId;
                     bool m_managerIdHasBeenSet;
 
                     /**
-                     * 经办人身份证。
+                     * <p>经办人身份证。</p>
                      */
                     std::string m_managerIdCard;
                     bool m_managerIdCardHasBeenSet;
 
                     /**
-                     * 经办人身份证地址。
+                     * <p>经办人身份证地址。</p>
                      */
                     std::string m_managerAddress;
                     bool m_managerAddressHasBeenSet;
 
                     /**
-                     * 经办人联系电话。
+                     * <p>经办人联系电话。</p>
                      */
                     std::string m_managerTelephone;
                     bool m_managerTelephoneHasBeenSet;
 
                     /**
-                     * 电子邮箱。
+                     * <p>电子邮箱。</p>
                      */
                     std::string m_email;
                     bool m_emailHasBeenSet;
 
                     /**
-                     * 服务受理单。
+                     * <p>服务受理单。</p>
                      */
                     std::string m_serviceHandlingForm;
                     bool m_serviceHandlingFormHasBeenSet;
 
                     /**
-                     * 授权函。
+                     * <p>授权函。</p>
                      */
                     std::string m_authorizationLetter;
                     bool m_authorizationLetterHasBeenSet;
 
                     /**
-                     * 信息安全承诺书。
+                     * <p>信息安全承诺书。</p>
                      */
                     std::string m_safetyCommitment;
                     bool m_safetyCommitmentHasBeenSet;
 
                     /**
-                     * 服务开始时间。
+                     * <p>服务开始时间。</p>
                      */
                     std::string m_serviceStartDate;
                     bool m_serviceStartDateHasBeenSet;
 
                     /**
-                     * 服务截止时间。
+                     * <p>服务截止时间。</p>
                      */
                     std::string m_serviceEndDate;
                     bool m_serviceEndDateHasBeenSet;
 
                     /**
-                     * 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
+                     * <p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
                      */
                     std::string m_state;
                     bool m_stateHasBeenSet;
 
                     /**
-                     * 审批单创建时间。
+                     * <p>审批单创建时间。</p>
                      */
                     std::string m_createdTime;
                     bool m_createdTimeHasBeenSet;
 
                     /**
-                     * 法定代表人身份证号。
+                     * <p>法定代表人身份证号。</p>
                      */
                     std::string m_legalPersonId;
                     bool m_legalPersonIdHasBeenSet;
 
                     /**
-                     * 法定代表人身份证。
+                     * <p>法定代表人身份证。</p>
                      */
                     std::string m_legalPersonIdCard;
                     bool m_legalPersonIdCardHasBeenSet;
 
                     /**
-                     * 白名单开关是否开启
+                     * <p>白名单开关是否开启</p>
                      */
                     bool m_whiteListFlag;
                     bool m_whiteListFlagHasBeenSet;
+
+                    /**
+                     * <p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+                     */
+                    std::string m_accountType;
+                    bool m_accountTypeHasBeenSet;
 
                 };
             }

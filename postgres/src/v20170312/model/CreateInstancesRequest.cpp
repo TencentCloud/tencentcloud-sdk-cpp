@@ -28,9 +28,9 @@ CreateInstancesRequest::CreateInstancesRequest() :
     m_instanceCountHasBeenSet(false),
     m_periodHasBeenSet(false),
     m_charsetHasBeenSet(false),
+    m_zoneHasBeenSet(false),
     m_adminNameHasBeenSet(false),
     m_adminPasswordHasBeenSet(false),
-    m_zoneHasBeenSet(false),
     m_dBMajorVersionHasBeenSet(false),
     m_dBVersionHasBeenSet(false),
     m_dBKernelVersionHasBeenSet(false),
@@ -106,6 +106,14 @@ string CreateInstancesRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_charset.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_zoneHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Zone";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_zone.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_adminNameHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -120,14 +128,6 @@ string CreateInstancesRequest::ToJsonString() const
         string key = "AdminPassword";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_adminPassword.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_zoneHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Zone";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_zone.c_str(), allocator).Move(), allocator);
     }
 
     if (m_dBMajorVersionHasBeenSet)
@@ -442,6 +442,22 @@ bool CreateInstancesRequest::CharsetHasBeenSet() const
     return m_charsetHasBeenSet;
 }
 
+string CreateInstancesRequest::GetZone() const
+{
+    return m_zone;
+}
+
+void CreateInstancesRequest::SetZone(const string& _zone)
+{
+    m_zone = _zone;
+    m_zoneHasBeenSet = true;
+}
+
+bool CreateInstancesRequest::ZoneHasBeenSet() const
+{
+    return m_zoneHasBeenSet;
+}
+
 string CreateInstancesRequest::GetAdminName() const
 {
     return m_adminName;
@@ -472,22 +488,6 @@ void CreateInstancesRequest::SetAdminPassword(const string& _adminPassword)
 bool CreateInstancesRequest::AdminPasswordHasBeenSet() const
 {
     return m_adminPasswordHasBeenSet;
-}
-
-string CreateInstancesRequest::GetZone() const
-{
-    return m_zone;
-}
-
-void CreateInstancesRequest::SetZone(const string& _zone)
-{
-    m_zone = _zone;
-    m_zoneHasBeenSet = true;
-}
-
-bool CreateInstancesRequest::ZoneHasBeenSet() const
-{
-    return m_zoneHasBeenSet;
 }
 
 string CreateInstancesRequest::GetDBMajorVersion() const

@@ -26,7 +26,8 @@ SSHConfig::SSHConfig() :
     m_portHasBeenSet(false),
     m_loginCommandHasBeenSet(false),
     m_isAddressChangedHasBeenSet(false),
-    m_podSSHInfoHasBeenSet(false)
+    m_podSSHInfoHasBeenSet(false),
+    m_disableSharedPublicAccessHasBeenSet(false)
 {
 }
 
@@ -102,6 +103,16 @@ CoreInternalOutcome SSHConfig::Deserialize(const rapidjson::Value &value)
         m_podSSHInfoHasBeenSet = true;
     }
 
+    if (value.HasMember("DisableSharedPublicAccess") && !value["DisableSharedPublicAccess"].IsNull())
+    {
+        if (!value["DisableSharedPublicAccess"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SSHConfig.DisableSharedPublicAccess` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_disableSharedPublicAccess = value["DisableSharedPublicAccess"].GetBool();
+        m_disableSharedPublicAccessHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -156,6 +167,14 @@ void SSHConfig::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Alloc
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_podSSHInfo.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_disableSharedPublicAccessHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "DisableSharedPublicAccess";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_disableSharedPublicAccess, allocator);
     }
 
 }
@@ -255,5 +274,21 @@ void SSHConfig::SetPodSSHInfo(const PodSSHInfo& _podSSHInfo)
 bool SSHConfig::PodSSHInfoHasBeenSet() const
 {
     return m_podSSHInfoHasBeenSet;
+}
+
+bool SSHConfig::GetDisableSharedPublicAccess() const
+{
+    return m_disableSharedPublicAccess;
+}
+
+void SSHConfig::SetDisableSharedPublicAccess(const bool& _disableSharedPublicAccess)
+{
+    m_disableSharedPublicAccess = _disableSharedPublicAccess;
+    m_disableSharedPublicAccessHasBeenSet = true;
+}
+
+bool SSHConfig::DisableSharedPublicAccessHasBeenSet() const
+{
+    return m_disableSharedPublicAccessHasBeenSet;
 }
 

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取绑定Id
-                     * @return BindId 绑定Id
+                     * 获取<p>绑定Id</p>
+                     * @return BindId <p>绑定Id</p>
                      * 
                      */
                     uint64_t GetBindId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 绑定Id
+                     * <p>绑定Id</p>
                      */
                     uint64_t m_bindId;
                     bool m_bindIdHasBeenSet;

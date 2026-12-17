@@ -60,9 +60,9 @@ namespace TencentCloud
                     bool SuccessInstanceIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+                     * 获取<p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
-                     * @return FailedInstanceIds <p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+                     * @return FailedInstanceIds <p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      * 
                      */
@@ -85,7 +85,7 @@ namespace TencentCloud
                     bool m_successInstanceIdsHasBeenSet;
 
                     /**
-                     * <p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+                     * <p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
                      */
                     std::vector<std::string> m_failedInstanceIds;

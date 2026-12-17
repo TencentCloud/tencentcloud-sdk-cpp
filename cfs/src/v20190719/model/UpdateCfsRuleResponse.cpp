@@ -29,7 +29,8 @@ UpdateCfsRuleResponse::UpdateCfsRuleResponse() :
     m_authClientIpHasBeenSet(false),
     m_rWPermissionHasBeenSet(false),
     m_userPermissionHasBeenSet(false),
-    m_priorityHasBeenSet(false)
+    m_priorityHasBeenSet(false),
+    m_ruleDescriptionHasBeenSet(false)
 {
 }
 
@@ -127,6 +128,16 @@ CoreInternalOutcome UpdateCfsRuleResponse::Deserialize(const string &payload)
         m_priorityHasBeenSet = true;
     }
 
+    if (rsp.HasMember("RuleDescription") && !rsp["RuleDescription"].IsNull())
+    {
+        if (!rsp["RuleDescription"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `RuleDescription` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_ruleDescription = string(rsp["RuleDescription"].GetString());
+        m_ruleDescriptionHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -183,6 +194,14 @@ string UpdateCfsRuleResponse::ToJsonString() const
         string key = "Priority";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_priority, allocator);
+    }
+
+    if (m_ruleDescriptionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RuleDescription";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_ruleDescription.c_str(), allocator).Move(), allocator);
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -255,6 +274,16 @@ int64_t UpdateCfsRuleResponse::GetPriority() const
 bool UpdateCfsRuleResponse::PriorityHasBeenSet() const
 {
     return m_priorityHasBeenSet;
+}
+
+string UpdateCfsRuleResponse::GetRuleDescription() const
+{
+    return m_ruleDescription;
+}
+
+bool UpdateCfsRuleResponse::RuleDescriptionHasBeenSet() const
+{
+    return m_ruleDescriptionHasBeenSet;
 }
 
 

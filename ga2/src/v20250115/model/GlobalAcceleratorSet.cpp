@@ -33,7 +33,8 @@ GlobalAcceleratorSet::GlobalAcceleratorSet() :
     m_statusHasBeenSet(false),
     m_cnameHasBeenSet(false),
     m_crossBorderTypeHasBeenSet(false),
-    m_tagSetHasBeenSet(false)
+    m_tagSetHasBeenSet(false),
+    m_wafProtectRegionTypeHasBeenSet(false)
 {
 }
 
@@ -182,6 +183,19 @@ CoreInternalOutcome GlobalAcceleratorSet::Deserialize(const rapidjson::Value &va
         m_tagSetHasBeenSet = true;
     }
 
+    if (value.HasMember("WafProtectRegionType") && !value["WafProtectRegionType"].IsNull())
+    {
+        if (!value["WafProtectRegionType"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `GlobalAcceleratorSet.WafProtectRegionType` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["WafProtectRegionType"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_wafProtectRegionType.push_back((*itr).GetUint64());
+        }
+        m_wafProtectRegionTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -297,6 +311,19 @@ void GlobalAcceleratorSet::ToJsonObject(rapidjson::Value &value, rapidjson::Docu
         {
             value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_wafProtectRegionTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WafProtectRegionType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_wafProtectRegionType.begin(); itr != m_wafProtectRegionType.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetUint64(*itr), allocator);
         }
     }
 
@@ -509,5 +536,21 @@ void GlobalAcceleratorSet::SetTagSet(const vector<Tag>& _tagSet)
 bool GlobalAcceleratorSet::TagSetHasBeenSet() const
 {
     return m_tagSetHasBeenSet;
+}
+
+vector<uint64_t> GlobalAcceleratorSet::GetWafProtectRegionType() const
+{
+    return m_wafProtectRegionType;
+}
+
+void GlobalAcceleratorSet::SetWafProtectRegionType(const vector<uint64_t>& _wafProtectRegionType)
+{
+    m_wafProtectRegionType = _wafProtectRegionType;
+    m_wafProtectRegionTypeHasBeenSet = true;
+}
+
+bool GlobalAcceleratorSet::WafProtectRegionTypeHasBeenSet() const
+{
+    return m_wafProtectRegionTypeHasBeenSet;
 }
 

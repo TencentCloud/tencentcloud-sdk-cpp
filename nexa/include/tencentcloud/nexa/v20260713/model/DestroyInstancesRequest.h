@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
-                     * @return InstanceIds <p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+                     * 获取<p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
+                     * @return InstanceIds <p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
                      * 
                      */
                     std::vector<std::string> GetInstanceIds() const;
 
                     /**
-                     * 设置<p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
-                     * @param _instanceIds <p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+                     * 设置<p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
+                     * @param _instanceIds <p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
                      * 
                      */
                     void SetInstanceIds(const std::vector<std::string>& _instanceIds);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+                     * <p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
                      */
                     std::vector<std::string> m_instanceIds;
                     bool m_instanceIdsHasBeenSet;

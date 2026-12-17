@@ -72,6 +72,7 @@ set(tokenhub_public_header_model
   include/tencentcloud/tokenhub/v20260322/model/ApiKeyDetail.h
   include/tencentcloud/tokenhub/v20260322/model/UsageDetailItem.h
   include/tencentcloud/tokenhub/v20260322/model/SubPackageBalance.h
+  include/tencentcloud/tokenhub/v20260322/model/TokenPlanDowngradeSpec.h
   include/tencentcloud/tokenhub/v20260322/model/DeleteApiKeyRequest.h
   include/tencentcloud/tokenhub/v20260322/model/UpgradeTokenPlanTeamOrderResponse.h
   include/tencentcloud/tokenhub/v20260322/model/TokenPlanPackageInfo.h
@@ -187,6 +188,7 @@ set(tokenhub_src
   src/v20260322/model/ApiKeyDetail.cpp
   src/v20260322/model/UsageDetailItem.cpp
   src/v20260322/model/SubPackageBalance.cpp
+  src/v20260322/model/TokenPlanDowngradeSpec.cpp
   src/v20260322/model/DeleteApiKeyRequest.cpp
   src/v20260322/model/UpgradeTokenPlanTeamOrderResponse.cpp
   src/v20260322/model/TokenPlanPackageInfo.cpp

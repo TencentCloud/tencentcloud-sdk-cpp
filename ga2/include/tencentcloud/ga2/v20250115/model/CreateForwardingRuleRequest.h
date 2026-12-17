@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool OriginHeadersHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
-                     * @return EnableOriginSni <p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+                     * 获取<p>是否开启回源sni。</p><p>默认值：True</p>
+                     * @return EnableOriginSni <p>是否开启回源sni。</p><p>默认值：True</p>
                      * 
                      */
                     bool GetEnableOriginSni() const;
 
                     /**
-                     * 设置<p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
-                     * @param _enableOriginSni <p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+                     * 设置<p>是否开启回源sni。</p><p>默认值：True</p>
+                     * @param _enableOriginSni <p>是否开启回源sni。</p><p>默认值：True</p>
                      * 
                      */
                     void SetEnableOriginSni(const bool& _enableOriginSni);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool EnableOriginSniHasBeenSet() const;
 
                     /**
-                     * 获取<p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
-                     * @return OriginSni <p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+                     * 获取<p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
+                     * @return OriginSni <p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
                      * 
                      */
                     std::string GetOriginSni() const;
 
                     /**
-                     * 设置<p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
-                     * @param _originSni <p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+                     * 设置<p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
+                     * @param _originSni <p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
                      * 
                      */
                     void SetOriginSni(const std::string& _originSni);
@@ -317,13 +317,13 @@ namespace TencentCloud
                     bool m_originHeadersHasBeenSet;
 
                     /**
-                     * <p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+                     * <p>是否开启回源sni。</p><p>默认值：True</p>
                      */
                     bool m_enableOriginSni;
                     bool m_enableOriginSniHasBeenSet;
 
                     /**
-                     * <p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+                     * <p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
                      */
                     std::string m_originSni;
                     bool m_originSniHasBeenSet;

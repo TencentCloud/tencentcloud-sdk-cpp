@@ -490,6 +490,56 @@ CngwClient::CreateAIGWCustomGuardrailPolicyOutcomeCallable CngwClient::CreateAIG
     return prom->get_future();
 }
 
+CngwClient::CreateAIGWMAGOutcome CngwClient::CreateAIGWMAG(const CreateAIGWMAGRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateAIGWMAG");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateAIGWMAGResponse rsp = CreateAIGWMAGResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateAIGWMAGOutcome(rsp);
+        else
+            return CreateAIGWMAGOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateAIGWMAGOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::CreateAIGWMAGAsync(const CreateAIGWMAGRequest& request, const CreateAIGWMAGAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateAIGWMAGRequest&;
+    using Resp = CreateAIGWMAGResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateAIGWMAG", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::CreateAIGWMAGOutcomeCallable CngwClient::CreateAIGWMAGCallable(const CreateAIGWMAGRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateAIGWMAGOutcome>>();
+    CreateAIGWMAGAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const CreateAIGWMAGRequest&,
+        CreateAIGWMAGOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CngwClient::CreateCloudNativeAPIGatewayAIQuotaOutcome CngwClient::CreateCloudNativeAPIGatewayAIQuota(const CreateCloudNativeAPIGatewayAIQuotaRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateCloudNativeAPIGatewayAIQuota");
@@ -732,6 +782,56 @@ CngwClient::CreateCloudNativeAPIGatewayLLMModelAPIOutcomeCallable CngwClient::Cr
         const CngwClient*,
         const CreateCloudNativeAPIGatewayLLMModelAPIRequest&,
         CreateCloudNativeAPIGatewayLLMModelAPIOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::CreateCloudNativeAPIGatewayLLMModelPriceOutcome CngwClient::CreateCloudNativeAPIGatewayLLMModelPrice(const CreateCloudNativeAPIGatewayLLMModelPriceRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateCloudNativeAPIGatewayLLMModelPrice");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateCloudNativeAPIGatewayLLMModelPriceResponse rsp = CreateCloudNativeAPIGatewayLLMModelPriceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateCloudNativeAPIGatewayLLMModelPriceOutcome(rsp);
+        else
+            return CreateCloudNativeAPIGatewayLLMModelPriceOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateCloudNativeAPIGatewayLLMModelPriceOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::CreateCloudNativeAPIGatewayLLMModelPriceAsync(const CreateCloudNativeAPIGatewayLLMModelPriceRequest& request, const CreateCloudNativeAPIGatewayLLMModelPriceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateCloudNativeAPIGatewayLLMModelPriceRequest&;
+    using Resp = CreateCloudNativeAPIGatewayLLMModelPriceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateCloudNativeAPIGatewayLLMModelPrice", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::CreateCloudNativeAPIGatewayLLMModelPriceOutcomeCallable CngwClient::CreateCloudNativeAPIGatewayLLMModelPriceCallable(const CreateCloudNativeAPIGatewayLLMModelPriceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateCloudNativeAPIGatewayLLMModelPriceOutcome>>();
+    CreateCloudNativeAPIGatewayLLMModelPriceAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const CreateCloudNativeAPIGatewayLLMModelPriceRequest&,
+        CreateCloudNativeAPIGatewayLLMModelPriceOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1090,6 +1190,56 @@ CngwClient::DeleteAIGWCustomGuardrailPolicyOutcomeCallable CngwClient::DeleteAIG
     return prom->get_future();
 }
 
+CngwClient::DeleteAIGWMAGOutcome CngwClient::DeleteAIGWMAG(const DeleteAIGWMAGRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteAIGWMAG");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteAIGWMAGResponse rsp = DeleteAIGWMAGResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteAIGWMAGOutcome(rsp);
+        else
+            return DeleteAIGWMAGOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteAIGWMAGOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DeleteAIGWMAGAsync(const DeleteAIGWMAGRequest& request, const DeleteAIGWMAGAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteAIGWMAGRequest&;
+    using Resp = DeleteAIGWMAGResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteAIGWMAG", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DeleteAIGWMAGOutcomeCallable CngwClient::DeleteAIGWMAGCallable(const DeleteAIGWMAGRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteAIGWMAGOutcome>>();
+    DeleteAIGWMAGAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DeleteAIGWMAGRequest&,
+        DeleteAIGWMAGOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CngwClient::DeleteCloudNativeAPIGatewayAIQuotaOutcome CngwClient::DeleteCloudNativeAPIGatewayAIQuota(const DeleteCloudNativeAPIGatewayAIQuotaRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteCloudNativeAPIGatewayAIQuota");
@@ -1432,6 +1582,56 @@ CngwClient::DeleteCloudNativeAPIGatewayLLMModelAPIOutcomeCallable CngwClient::De
         const CngwClient*,
         const DeleteCloudNativeAPIGatewayLLMModelAPIRequest&,
         DeleteCloudNativeAPIGatewayLLMModelAPIOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DeleteCloudNativeAPIGatewayLLMModelPriceOutcome CngwClient::DeleteCloudNativeAPIGatewayLLMModelPrice(const DeleteCloudNativeAPIGatewayLLMModelPriceRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteCloudNativeAPIGatewayLLMModelPrice");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteCloudNativeAPIGatewayLLMModelPriceResponse rsp = DeleteCloudNativeAPIGatewayLLMModelPriceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteCloudNativeAPIGatewayLLMModelPriceOutcome(rsp);
+        else
+            return DeleteCloudNativeAPIGatewayLLMModelPriceOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteCloudNativeAPIGatewayLLMModelPriceOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DeleteCloudNativeAPIGatewayLLMModelPriceAsync(const DeleteCloudNativeAPIGatewayLLMModelPriceRequest& request, const DeleteCloudNativeAPIGatewayLLMModelPriceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteCloudNativeAPIGatewayLLMModelPriceRequest&;
+    using Resp = DeleteCloudNativeAPIGatewayLLMModelPriceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteCloudNativeAPIGatewayLLMModelPrice", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DeleteCloudNativeAPIGatewayLLMModelPriceOutcomeCallable CngwClient::DeleteCloudNativeAPIGatewayLLMModelPriceCallable(const DeleteCloudNativeAPIGatewayLLMModelPriceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteCloudNativeAPIGatewayLLMModelPriceOutcome>>();
+    DeleteCloudNativeAPIGatewayLLMModelPriceAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DeleteCloudNativeAPIGatewayLLMModelPriceRequest&,
+        DeleteCloudNativeAPIGatewayLLMModelPriceOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -2140,6 +2340,156 @@ CngwClient::DescribeAIGWLLMModelAPIIPRestrictionOutcomeCallable CngwClient::Desc
     return prom->get_future();
 }
 
+CngwClient::DescribeAIGWLLMModelBillingCatalogsOutcome CngwClient::DescribeAIGWLLMModelBillingCatalogs(const DescribeAIGWLLMModelBillingCatalogsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIGWLLMModelBillingCatalogs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIGWLLMModelBillingCatalogsResponse rsp = DescribeAIGWLLMModelBillingCatalogsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIGWLLMModelBillingCatalogsOutcome(rsp);
+        else
+            return DescribeAIGWLLMModelBillingCatalogsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIGWLLMModelBillingCatalogsOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeAIGWLLMModelBillingCatalogsAsync(const DescribeAIGWLLMModelBillingCatalogsRequest& request, const DescribeAIGWLLMModelBillingCatalogsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIGWLLMModelBillingCatalogsRequest&;
+    using Resp = DescribeAIGWLLMModelBillingCatalogsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIGWLLMModelBillingCatalogs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeAIGWLLMModelBillingCatalogsOutcomeCallable CngwClient::DescribeAIGWLLMModelBillingCatalogsCallable(const DescribeAIGWLLMModelBillingCatalogsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIGWLLMModelBillingCatalogsOutcome>>();
+    DescribeAIGWLLMModelBillingCatalogsAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeAIGWLLMModelBillingCatalogsRequest&,
+        DescribeAIGWLLMModelBillingCatalogsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeAIGWMAGOutcome CngwClient::DescribeAIGWMAG(const DescribeAIGWMAGRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIGWMAG");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIGWMAGResponse rsp = DescribeAIGWMAGResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIGWMAGOutcome(rsp);
+        else
+            return DescribeAIGWMAGOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIGWMAGOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeAIGWMAGAsync(const DescribeAIGWMAGRequest& request, const DescribeAIGWMAGAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIGWMAGRequest&;
+    using Resp = DescribeAIGWMAGResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIGWMAG", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeAIGWMAGOutcomeCallable CngwClient::DescribeAIGWMAGCallable(const DescribeAIGWMAGRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIGWMAGOutcome>>();
+    DescribeAIGWMAGAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeAIGWMAGRequest&,
+        DescribeAIGWMAGOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeAIGWMAGListOutcome CngwClient::DescribeAIGWMAGList(const DescribeAIGWMAGListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAIGWMAGList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAIGWMAGListResponse rsp = DescribeAIGWMAGListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAIGWMAGListOutcome(rsp);
+        else
+            return DescribeAIGWMAGListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAIGWMAGListOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeAIGWMAGListAsync(const DescribeAIGWMAGListRequest& request, const DescribeAIGWMAGListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAIGWMAGListRequest&;
+    using Resp = DescribeAIGWMAGListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAIGWMAGList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeAIGWMAGListOutcomeCallable CngwClient::DescribeAIGWMAGListCallable(const DescribeAIGWMAGListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAIGWMAGListOutcome>>();
+    DescribeAIGWMAGListAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeAIGWMAGListRequest&,
+        DescribeAIGWMAGListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CngwClient::DescribeCNGWServicesWithRoutesOutcome CngwClient::DescribeCNGWServicesWithRoutes(const DescribeCNGWServicesWithRoutesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCNGWServicesWithRoutes");
@@ -2732,6 +3082,56 @@ CngwClient::DescribeCloudNativeAPIGatewayLLMModelAPIsOutcomeCallable CngwClient:
         const CngwClient*,
         const DescribeCloudNativeAPIGatewayLLMModelAPIsRequest&,
         DescribeCloudNativeAPIGatewayLLMModelAPIsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMModelPriceListOutcome CngwClient::DescribeCloudNativeAPIGatewayLLMModelPriceList(const DescribeCloudNativeAPIGatewayLLMModelPriceListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCloudNativeAPIGatewayLLMModelPriceList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCloudNativeAPIGatewayLLMModelPriceListResponse rsp = DescribeCloudNativeAPIGatewayLLMModelPriceListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCloudNativeAPIGatewayLLMModelPriceListOutcome(rsp);
+        else
+            return DescribeCloudNativeAPIGatewayLLMModelPriceListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCloudNativeAPIGatewayLLMModelPriceListOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::DescribeCloudNativeAPIGatewayLLMModelPriceListAsync(const DescribeCloudNativeAPIGatewayLLMModelPriceListRequest& request, const DescribeCloudNativeAPIGatewayLLMModelPriceListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCloudNativeAPIGatewayLLMModelPriceListRequest&;
+    using Resp = DescribeCloudNativeAPIGatewayLLMModelPriceListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCloudNativeAPIGatewayLLMModelPriceList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::DescribeCloudNativeAPIGatewayLLMModelPriceListOutcomeCallable CngwClient::DescribeCloudNativeAPIGatewayLLMModelPriceListCallable(const DescribeCloudNativeAPIGatewayLLMModelPriceListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCloudNativeAPIGatewayLLMModelPriceListOutcome>>();
+    DescribeCloudNativeAPIGatewayLLMModelPriceListAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const DescribeCloudNativeAPIGatewayLLMModelPriceListRequest&,
+        DescribeCloudNativeAPIGatewayLLMModelPriceListOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -3840,6 +4240,56 @@ CngwClient::ModifyAIGWLLMModelAPIIPRestrictionOutcomeCallable CngwClient::Modify
     return prom->get_future();
 }
 
+CngwClient::ModifyAIGWMAGOutcome CngwClient::ModifyAIGWMAG(const ModifyAIGWMAGRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyAIGWMAG");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyAIGWMAGResponse rsp = ModifyAIGWMAGResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyAIGWMAGOutcome(rsp);
+        else
+            return ModifyAIGWMAGOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyAIGWMAGOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::ModifyAIGWMAGAsync(const ModifyAIGWMAGRequest& request, const ModifyAIGWMAGAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyAIGWMAGRequest&;
+    using Resp = ModifyAIGWMAGResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyAIGWMAG", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::ModifyAIGWMAGOutcomeCallable CngwClient::ModifyAIGWMAGCallable(const ModifyAIGWMAGRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyAIGWMAGOutcome>>();
+    ModifyAIGWMAGAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const ModifyAIGWMAGRequest&,
+        ModifyAIGWMAGOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CngwClient::ModifyCloudNativeAPIGatewayAIQuotaOutcome CngwClient::ModifyCloudNativeAPIGatewayAIQuota(const ModifyCloudNativeAPIGatewayAIQuotaRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyCloudNativeAPIGatewayAIQuota");
@@ -4082,6 +4532,56 @@ CngwClient::ModifyCloudNativeAPIGatewayLLMModelAPIOutcomeCallable CngwClient::Mo
         const CngwClient*,
         const ModifyCloudNativeAPIGatewayLLMModelAPIRequest&,
         ModifyCloudNativeAPIGatewayLLMModelAPIOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CngwClient::ModifyCloudNativeAPIGatewayLLMModelPriceOutcome CngwClient::ModifyCloudNativeAPIGatewayLLMModelPrice(const ModifyCloudNativeAPIGatewayLLMModelPriceRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyCloudNativeAPIGatewayLLMModelPrice");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyCloudNativeAPIGatewayLLMModelPriceResponse rsp = ModifyCloudNativeAPIGatewayLLMModelPriceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyCloudNativeAPIGatewayLLMModelPriceOutcome(rsp);
+        else
+            return ModifyCloudNativeAPIGatewayLLMModelPriceOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyCloudNativeAPIGatewayLLMModelPriceOutcome(outcome.GetError());
+    }
+}
+
+void CngwClient::ModifyCloudNativeAPIGatewayLLMModelPriceAsync(const ModifyCloudNativeAPIGatewayLLMModelPriceRequest& request, const ModifyCloudNativeAPIGatewayLLMModelPriceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyCloudNativeAPIGatewayLLMModelPriceRequest&;
+    using Resp = ModifyCloudNativeAPIGatewayLLMModelPriceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyCloudNativeAPIGatewayLLMModelPrice", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CngwClient::ModifyCloudNativeAPIGatewayLLMModelPriceOutcomeCallable CngwClient::ModifyCloudNativeAPIGatewayLLMModelPriceCallable(const ModifyCloudNativeAPIGatewayLLMModelPriceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyCloudNativeAPIGatewayLLMModelPriceOutcome>>();
+    ModifyCloudNativeAPIGatewayLLMModelPriceAsync(
+    request,
+    [prom](
+        const CngwClient*,
+        const ModifyCloudNativeAPIGatewayLLMModelPriceRequest&,
+        ModifyCloudNativeAPIGatewayLLMModelPriceOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

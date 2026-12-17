@@ -340,6 +340,56 @@ WafClient::AddBatchCustomWhiteRuleOutcomeCallable WafClient::AddBatchCustomWhite
     return prom->get_future();
 }
 
+WafClient::AddBlockPageOutcome WafClient::AddBlockPage(const AddBlockPageRequest &request)
+{
+    auto outcome = MakeRequest(request, "AddBlockPage");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        AddBlockPageResponse rsp = AddBlockPageResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return AddBlockPageOutcome(rsp);
+        else
+            return AddBlockPageOutcome(o.GetError());
+    }
+    else
+    {
+        return AddBlockPageOutcome(outcome.GetError());
+    }
+}
+
+void WafClient::AddBlockPageAsync(const AddBlockPageRequest& request, const AddBlockPageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const AddBlockPageRequest&;
+    using Resp = AddBlockPageResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "AddBlockPage", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WafClient::AddBlockPageOutcomeCallable WafClient::AddBlockPageCallable(const AddBlockPageRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<AddBlockPageOutcome>>();
+    AddBlockPageAsync(
+    request,
+    [prom](
+        const WafClient*,
+        const AddBlockPageRequest&,
+        AddBlockPageOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 WafClient::AddBypassAllRuleOutcome WafClient::AddBypassAllRule(const AddBypassAllRuleRequest &request)
 {
     auto outcome = MakeRequest(request, "AddBypassAllRule");
@@ -582,6 +632,56 @@ WafClient::AddLLMSdkAccessOutcomeCallable WafClient::AddLLMSdkAccessCallable(con
         const WafClient*,
         const AddLLMSdkAccessRequest&,
         AddLLMSdkAccessOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WafClient::AddResponsePageOutcome WafClient::AddResponsePage(const AddResponsePageRequest &request)
+{
+    auto outcome = MakeRequest(request, "AddResponsePage");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        AddResponsePageResponse rsp = AddResponsePageResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return AddResponsePageOutcome(rsp);
+        else
+            return AddResponsePageOutcome(o.GetError());
+    }
+    else
+    {
+        return AddResponsePageOutcome(outcome.GetError());
+    }
+}
+
+void WafClient::AddResponsePageAsync(const AddResponsePageRequest& request, const AddResponsePageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const AddResponsePageRequest&;
+    using Resp = AddResponsePageResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "AddResponsePage", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WafClient::AddResponsePageOutcomeCallable WafClient::AddResponsePageCallable(const AddResponsePageRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<AddResponsePageOutcome>>();
+    AddResponsePageAsync(
+    request,
+    [prom](
+        const WafClient*,
+        const AddResponsePageRequest&,
+        AddResponsePageOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -1740,6 +1840,56 @@ WafClient::DeleteBatchIpAccessControlOutcomeCallable WafClient::DeleteBatchIpAcc
     return prom->get_future();
 }
 
+WafClient::DeleteBlockPageOutcome WafClient::DeleteBlockPage(const DeleteBlockPageRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteBlockPage");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteBlockPageResponse rsp = DeleteBlockPageResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteBlockPageOutcome(rsp);
+        else
+            return DeleteBlockPageOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteBlockPageOutcome(outcome.GetError());
+    }
+}
+
+void WafClient::DeleteBlockPageAsync(const DeleteBlockPageRequest& request, const DeleteBlockPageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteBlockPageRequest&;
+    using Resp = DeleteBlockPageResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteBlockPage", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WafClient::DeleteBlockPageOutcomeCallable WafClient::DeleteBlockPageCallable(const DeleteBlockPageRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteBlockPageOutcome>>();
+    DeleteBlockPageAsync(
+    request,
+    [prom](
+        const WafClient*,
+        const DeleteBlockPageRequest&,
+        DeleteBlockPageOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 WafClient::DeleteBotSceneUCBRuleOutcome WafClient::DeleteBotSceneUCBRule(const DeleteBotSceneUCBRuleRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteBotSceneUCBRule");
@@ -2582,6 +2732,56 @@ WafClient::DeleteRateLimitsV2OutcomeCallable WafClient::DeleteRateLimitsV2Callab
         const WafClient*,
         const DeleteRateLimitsV2Request&,
         DeleteRateLimitsV2Outcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WafClient::DeleteResponsePageOutcome WafClient::DeleteResponsePage(const DeleteResponsePageRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteResponsePage");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteResponsePageResponse rsp = DeleteResponsePageResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteResponsePageOutcome(rsp);
+        else
+            return DeleteResponsePageOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteResponsePageOutcome(outcome.GetError());
+    }
+}
+
+void WafClient::DeleteResponsePageAsync(const DeleteResponsePageRequest& request, const DeleteResponsePageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteResponsePageRequest&;
+    using Resp = DeleteResponsePageResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteResponsePage", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WafClient::DeleteResponsePageOutcomeCallable WafClient::DeleteResponsePageCallable(const DeleteResponsePageRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteResponsePageOutcome>>();
+    DeleteResponsePageAsync(
+    request,
+    [prom](
+        const WafClient*,
+        const DeleteResponsePageRequest&,
+        DeleteResponsePageOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4282,6 +4482,106 @@ WafClient::DescribeCiphersDetailOutcomeCallable WafClient::DescribeCiphersDetail
         const WafClient*,
         const DescribeCiphersDetailRequest&,
         DescribeCiphersDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WafClient::DescribeCustomPageOutcome WafClient::DescribeCustomPage(const DescribeCustomPageRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomPage");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomPageResponse rsp = DescribeCustomPageResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomPageOutcome(rsp);
+        else
+            return DescribeCustomPageOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomPageOutcome(outcome.GetError());
+    }
+}
+
+void WafClient::DescribeCustomPageAsync(const DescribeCustomPageRequest& request, const DescribeCustomPageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomPageRequest&;
+    using Resp = DescribeCustomPageResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomPage", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WafClient::DescribeCustomPageOutcomeCallable WafClient::DescribeCustomPageCallable(const DescribeCustomPageRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomPageOutcome>>();
+    DescribeCustomPageAsync(
+    request,
+    [prom](
+        const WafClient*,
+        const DescribeCustomPageRequest&,
+        DescribeCustomPageOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+WafClient::DescribeCustomPageRuleOutcome WafClient::DescribeCustomPageRule(const DescribeCustomPageRuleRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomPageRule");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomPageRuleResponse rsp = DescribeCustomPageRuleResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomPageRuleOutcome(rsp);
+        else
+            return DescribeCustomPageRuleOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomPageRuleOutcome(outcome.GetError());
+    }
+}
+
+void WafClient::DescribeCustomPageRuleAsync(const DescribeCustomPageRuleRequest& request, const DescribeCustomPageRuleAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomPageRuleRequest&;
+    using Resp = DescribeCustomPageRuleResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomPageRule", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+WafClient::DescribeCustomPageRuleOutcomeCallable WafClient::DescribeCustomPageRuleCallable(const DescribeCustomPageRuleRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomPageRuleOutcome>>();
+    DescribeCustomPageRuleAsync(
+    request,
+    [prom](
+        const WafClient*,
+        const DescribeCustomPageRuleRequest&,
+        DescribeCustomPageRuleOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

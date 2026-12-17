@@ -324,6 +324,27 @@ namespace TencentCloud
                      */
                     bool TagSetHasBeenSet() const;
 
+                    /**
+                     * 获取<p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+                     * @return WafProtectRegionType <p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+                     * 
+                     */
+                    std::vector<uint64_t> GetWafProtectRegionType() const;
+
+                    /**
+                     * 设置<p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+                     * @param _wafProtectRegionType <p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+                     * 
+                     */
+                    void SetWafProtectRegionType(const std::vector<uint64_t>& _wafProtectRegionType);
+
+                    /**
+                     * 判断参数 WafProtectRegionType 是否已赋值
+                     * @return WafProtectRegionType 是否已赋值
+                     * 
+                     */
+                    bool WafProtectRegionTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -404,6 +425,12 @@ namespace TencentCloud
                      */
                     std::vector<Tag> m_tagSet;
                     bool m_tagSetHasBeenSet;
+
+                    /**
+                     * <p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+                     */
+                    std::vector<uint64_t> m_wafProtectRegionType;
+                    bool m_wafProtectRegionTypeHasBeenSet;
 
                 };
             }

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取规则ID
-                     * @return RuleId 规则ID
+                     * 获取<p>规则ID</p>
+                     * @return RuleId <p>规则ID</p>
                      * 
                      */
                     std::string GetRuleId() const;
 
                     /**
-                     * 设置规则ID
-                     * @param _ruleId 规则ID
+                     * 设置<p>规则ID</p>
+                     * @param _ruleId <p>规则ID</p>
                      * 
                      */
                     void SetRuleId(const std::string& _ruleId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取允许访问的客户端IP
-                     * @return AuthClientIp 允许访问的客户端IP
+                     * 获取<p>允许访问的客户端IP</p>
+                     * @return AuthClientIp <p>允许访问的客户端IP</p>
                      * 
                      */
                     std::string GetAuthClientIp() const;
 
                     /**
-                     * 设置允许访问的客户端IP
-                     * @param _authClientIp 允许访问的客户端IP
+                     * 设置<p>允许访问的客户端IP</p>
+                     * @param _authClientIp <p>允许访问的客户端IP</p>
                      * 
                      */
                     void SetAuthClientIp(const std::string& _authClientIp);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取读写权限, ro为只读，rw为读写
-                     * @return RWPermission 读写权限, ro为只读，rw为读写
+                     * 获取<p>读写权限, ro为只读，rw为读写</p>
+                     * @return RWPermission <p>读写权限, ro为只读，rw为读写</p>
                      * 
                      */
                     std::string GetRWPermission() const;
 
                     /**
-                     * 设置读写权限, ro为只读，rw为读写
-                     * @param _rWPermission 读写权限, ro为只读，rw为读写
+                     * 设置<p>读写权限, ro为只读，rw为读写</p>
+                     * @param _rWPermission <p>读写权限, ro为只读，rw为读写</p>
                      * 
                      */
                     void SetRWPermission(const std::string& _rWPermission);
@@ -110,31 +110,15 @@ namespace TencentCloud
                     bool RWPermissionHasBeenSet() const;
 
                     /**
-                     * 获取all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
-                     * @return UserPermission all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
+                     * 获取<p>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
+                     * @return UserPermission <p>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
                      * 
                      */
                     std::string GetUserPermission() const;
 
                     /**
-                     * 设置all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
-                     * @param _userPermission all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
+                     * 设置<p>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
+                     * @param _userPermission <p>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
                      * 
                      */
                     void SetUserPermission(const std::string& _userPermission);
@@ -147,15 +131,15 @@ no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 
                     bool UserPermissionHasBeenSet() const;
 
                     /**
-                     * 获取规则优先级，1-100。 其中 1 为最高，100为最低
-                     * @return Priority 规则优先级，1-100。 其中 1 为最高，100为最低
+                     * 获取<p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
+                     * @return Priority <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
                      * 
                      */
                     int64_t GetPriority() const;
 
                     /**
-                     * 设置规则优先级，1-100。 其中 1 为最高，100为最低
-                     * @param _priority 规则优先级，1-100。 其中 1 为最高，100为最低
+                     * 设置<p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
+                     * @param _priority <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
                      * 
                      */
                     void SetPriority(const int64_t& _priority);
@@ -167,41 +151,64 @@ no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 
                      */
                     bool PriorityHasBeenSet() const;
 
+                    /**
+                     * 获取<p>权限组规则备注描述</p><p>参数格式：1-255个字符</p>
+                     * @return RuleDescription <p>权限组规则备注描述</p><p>参数格式：1-255个字符</p>
+                     * 
+                     */
+                    std::string GetRuleDescription() const;
+
+                    /**
+                     * 设置<p>权限组规则备注描述</p><p>参数格式：1-255个字符</p>
+                     * @param _ruleDescription <p>权限组规则备注描述</p><p>参数格式：1-255个字符</p>
+                     * 
+                     */
+                    void SetRuleDescription(const std::string& _ruleDescription);
+
+                    /**
+                     * 判断参数 RuleDescription 是否已赋值
+                     * @return RuleDescription 是否已赋值
+                     * 
+                     */
+                    bool RuleDescriptionHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 规则ID
+                     * <p>规则ID</p>
                      */
                     std::string m_ruleId;
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * 允许访问的客户端IP
+                     * <p>允许访问的客户端IP</p>
                      */
                     std::string m_authClientIp;
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * 读写权限, ro为只读，rw为读写
+                     * <p>读写权限, ro为只读，rw为读写</p>
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;
 
                     /**
-                     * all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
+                     * <p>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
                      */
                     std::string m_userPermission;
                     bool m_userPermissionHasBeenSet;
 
                     /**
-                     * 规则优先级，1-100。 其中 1 为最高，100为最低
+                     * <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
                      */
                     int64_t m_priority;
                     bool m_priorityHasBeenSet;
+
+                    /**
+                     * <p>权限组规则备注描述</p><p>参数格式：1-255个字符</p>
+                     */
+                    std::string m_ruleDescription;
+                    bool m_ruleDescriptionHasBeenSet;
 
                 };
             }

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * <p>SearchSpec 搜索引擎规格（searchmaster + search + searchDashboard 三类组件）。传入本结构即视为启用搜索引擎；Cpu 与 Memory 须命中 DescribeSpecs（Engine=Search）返回的售卖档位，searchmaster 的副本数由实例的 DeployMode 决定。</p>
+                * SearchSpec 搜索引擎规格（SearchMaster + Search + SearchDashboard）
                 */
                 class SearchSpec : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
-                     * @return Enable <p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+                     * 获取是否启用搜索引擎
+                     * @return Enable 是否启用搜索引擎
                      * 
                      */
                     bool GetEnable() const;
 
                     /**
-                     * 设置<p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
-                     * @param _enable <p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+                     * 设置是否启用搜索引擎
+                     * @param _enable 是否启用搜索引擎
                      * 
                      */
                     void SetEnable(const bool& _enable);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EnableHasBeenSet() const;
 
                     /**
-                     * 获取<p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
-                     * @return Cpu <p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
+                     * 获取CPU核数
+                     * @return Cpu CPU核数
                      * 
                      */
                     int64_t GetCpu() const;
 
                     /**
-                     * 设置<p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
-                     * @param _cpu <p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
+                     * 设置CPU核数
+                     * @param _cpu CPU核数
                      * 
                      */
                     void SetCpu(const int64_t& _cpu);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CpuHasBeenSet() const;
 
                     /**
-                     * 获取<p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
-                     * @return Memory <p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
+                     * 获取内存大小(GB)
+                     * @return Memory 内存大小(GB)
                      * 
                      */
                     int64_t GetMemory() const;
 
                     /**
-                     * 设置<p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
-                     * @param _memory <p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
+                     * 设置内存大小(GB)
+                     * @param _memory 内存大小(GB)
                      * 
                      */
                     void SetMemory(const int64_t& _memory);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool MemoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
-                     * @return NodeCount <p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
+                     * 获取节点数量
+                     * @return NodeCount 节点数量
                      * 
                      */
                     int64_t GetNodeCount() const;
 
                     /**
-                     * 设置<p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
-                     * @param _nodeCount <p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
+                     * 设置节点数量
+                     * @param _nodeCount 节点数量
                      * 
                      */
                     void SetNodeCount(const int64_t& _nodeCount);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool NodeCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
-                     * @return DiskSize <p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
+                     * 获取磁盘大小(GB)，不传时使用默认值
+                     * @return DiskSize 磁盘大小(GB)，不传时使用默认值
                      * 
                      */
                     int64_t GetDiskSize() const;
 
                     /**
-                     * 设置<p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
-                     * @param _diskSize <p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
+                     * 设置磁盘大小(GB)，不传时使用默认值
+                     * @param _diskSize 磁盘大小(GB)，不传时使用默认值
                      * 
                      */
                     void SetDiskSize(const int64_t& _diskSize);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool DiskSizeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
-                     * @return StorageType <p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
+                     * 获取存储类型，不传时默认云盘（CLOUD_SSD）
+                     * @return StorageType 存储类型，不传时默认云盘（CLOUD_SSD）
                      * 
                      */
                     std::string GetStorageType() const;
 
                     /**
-                     * 设置<p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
-                     * @param _storageType <p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
+                     * 设置存储类型，不传时默认云盘（CLOUD_SSD）
+                     * @param _storageType 存储类型，不传时默认云盘（CLOUD_SSD）
                      * 
                      */
                     void SetStorageType(const std::string& _storageType);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool StorageTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
-                     * @return EnableDashboard <p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
+                     * 获取是否启用 SearchDashboard 组件，默认关闭
+                     * @return EnableDashboard 是否启用 SearchDashboard 组件，默认关闭
                      * 
                      */
                     bool GetEnableDashboard() const;
 
                     /**
-                     * 设置<p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
-                     * @param _enableDashboard <p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
+                     * 设置是否启用 SearchDashboard 组件，默认关闭
+                     * @param _enableDashboard 是否启用 SearchDashboard 组件，默认关闭
                      * 
                      */
                     void SetEnableDashboard(const bool& _enableDashboard);
@@ -196,43 +196,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+                     * 是否启用搜索引擎
                      */
                     bool m_enable;
                     bool m_enableHasBeenSet;
 
                     /**
-                     * <p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
+                     * CPU核数
                      */
                     int64_t m_cpu;
                     bool m_cpuHasBeenSet;
 
                     /**
-                     * <p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
+                     * 内存大小(GB)
                      */
                     int64_t m_memory;
                     bool m_memoryHasBeenSet;
 
                     /**
-                     * <p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
+                     * 节点数量
                      */
                     int64_t m_nodeCount;
                     bool m_nodeCountHasBeenSet;
 
                     /**
-                     * <p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
+                     * 磁盘大小(GB)，不传时使用默认值
                      */
                     int64_t m_diskSize;
                     bool m_diskSizeHasBeenSet;
 
                     /**
-                     * <p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
+                     * 存储类型，不传时默认云盘（CLOUD_SSD）
                      */
                     std::string m_storageType;
                     bool m_storageTypeHasBeenSet;
 
                     /**
-                     * <p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
+                     * 是否启用 SearchDashboard 组件，默认关闭
                      */
                     bool m_enableDashboard;
                     bool m_enableDashboardHasBeenSet;

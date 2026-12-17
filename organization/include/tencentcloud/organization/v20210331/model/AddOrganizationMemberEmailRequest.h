@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取成员Uin。
-                     * @return MemberUin 成员Uin。
+                     * 获取<p>成员Uin。</p>
+                     * @return MemberUin <p>成员Uin。</p>
                      * 
                      */
                     int64_t GetMemberUin() const;
 
                     /**
-                     * 设置成员Uin。
-                     * @param _memberUin 成员Uin。
+                     * 设置<p>成员Uin。</p>
+                     * @param _memberUin <p>成员Uin。</p>
                      * 
                      */
                     void SetMemberUin(const int64_t& _memberUin);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool MemberUinHasBeenSet() const;
 
                     /**
-                     * 获取邮箱地址。
-                     * @return Email 邮箱地址。
+                     * 获取<p>邮箱地址。</p>
+                     * @return Email <p>邮箱地址。</p>
                      * 
                      */
                     std::string GetEmail() const;
 
                     /**
-                     * 设置邮箱地址。
-                     * @param _email 邮箱地址。
+                     * 设置<p>邮箱地址。</p>
+                     * @param _email <p>邮箱地址。</p>
                      * 
                      */
                     void SetEmail(const std::string& _email);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool EmailHasBeenSet() const;
 
                     /**
-                     * 获取国际区号。
-                     * @return CountryCode 国际区号。
+                     * 获取<p>国际区号。</p>
+                     * @return CountryCode <p>国际区号。</p>
                      * 
                      */
                     std::string GetCountryCode() const;
 
                     /**
-                     * 设置国际区号。
-                     * @param _countryCode 国际区号。
+                     * 设置<p>国际区号。</p>
+                     * @param _countryCode <p>国际区号。</p>
                      * 
                      */
                     void SetCountryCode(const std::string& _countryCode);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool CountryCodeHasBeenSet() const;
 
                     /**
-                     * 获取手机号。
-                     * @return Phone 手机号。
+                     * 获取<p>手机号。</p>
+                     * @return Phone <p>手机号。</p>
                      * 
                      */
                     std::string GetPhone() const;
 
                     /**
-                     * 设置手机号。
-                     * @param _phone 手机号。
+                     * 设置<p>手机号。</p>
+                     * @param _phone <p>手机号。</p>
                      * 
                      */
                     void SetPhone(const std::string& _phone);
@@ -126,31 +126,58 @@ namespace TencentCloud
                      */
                     bool PhoneHasBeenSet() const;
 
+                    /**
+                     * 获取<p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+                     * @return IsSyncReceiver <p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+                     * 
+                     */
+                    bool GetIsSyncReceiver() const;
+
+                    /**
+                     * 设置<p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+                     * @param _isSyncReceiver <p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+                     * 
+                     */
+                    void SetIsSyncReceiver(const bool& _isSyncReceiver);
+
+                    /**
+                     * 判断参数 IsSyncReceiver 是否已赋值
+                     * @return IsSyncReceiver 是否已赋值
+                     * 
+                     */
+                    bool IsSyncReceiverHasBeenSet() const;
+
                 private:
 
                     /**
-                     * 成员Uin。
+                     * <p>成员Uin。</p>
                      */
                     int64_t m_memberUin;
                     bool m_memberUinHasBeenSet;
 
                     /**
-                     * 邮箱地址。
+                     * <p>邮箱地址。</p>
                      */
                     std::string m_email;
                     bool m_emailHasBeenSet;
 
                     /**
-                     * 国际区号。
+                     * <p>国际区号。</p>
                      */
                     std::string m_countryCode;
                     bool m_countryCodeHasBeenSet;
 
                     /**
-                     * 手机号。
+                     * <p>手机号。</p>
                      */
                     std::string m_phone;
                     bool m_phoneHasBeenSet;
+
+                    /**
+                     * <p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+                     */
+                    bool m_isSyncReceiver;
+                    bool m_isSyncReceiverHasBeenSet;
 
                 };
             }

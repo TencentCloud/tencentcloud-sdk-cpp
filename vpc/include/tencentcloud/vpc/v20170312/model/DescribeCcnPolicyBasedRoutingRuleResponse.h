@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取云联网策略路由下一跳信息
-                     * @return CcnPolicyBasedRoutingRuleSet 云联网策略路由下一跳信息
+                     * 获取<p>云联网策略路由下一跳信息</p>
+                     * @return CcnPolicyBasedRoutingRuleSet <p>云联网策略路由下一跳信息</p>
                      * 
                      */
                     std::vector<CcnPolicyBasedRoutingRule> GetCcnPolicyBasedRoutingRuleSet() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool CcnPolicyBasedRoutingRuleSetHasBeenSet() const;
 
                     /**
-                     * 获取符合条件的对象数
-                     * @return TotalCount 符合条件的对象数
+                     * 获取<p>符合条件的对象数</p>
+                     * @return TotalCount <p>符合条件的对象数</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 云联网策略路由下一跳信息
+                     * <p>云联网策略路由下一跳信息</p>
                      */
                     std::vector<CcnPolicyBasedRoutingRule> m_ccnPolicyBasedRoutingRuleSet;
                     bool m_ccnPolicyBasedRoutingRuleSetHasBeenSet;
 
                     /**
-                     * 符合条件的对象数
+                     * <p>符合条件的对象数</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

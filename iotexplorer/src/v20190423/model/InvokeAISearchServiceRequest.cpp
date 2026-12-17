@@ -26,18 +26,18 @@ InvokeAISearchServiceRequest::InvokeAISearchServiceRequest() :
     m_productIdHasBeenSet(false),
     m_deviceNameHasBeenSet(false),
     m_queryHasBeenSet(false),
-    m_summaryLangHasBeenSet(false),
-    m_channelIdHasBeenSet(false),
     m_enableSummaryHasBeenSet(false),
+    m_summaryLangHasBeenSet(false),
+    m_searchModeHasBeenSet(false),
+    m_timeZoneHasBeenSet(false),
     m_startTimeMsHasBeenSet(false),
     m_endTimeMsHasBeenSet(false),
-    m_timeZoneHasBeenSet(false),
-    m_searchModeHasBeenSet(false),
-    m_limitHasBeenSet(false),
-    m_vectorSearchRadiusHasBeenSet(false),
-    m_vectorSearchTopKHasBeenSet(false),
     m_orderHasBeenSet(false),
-    m_withTaskInfoHasBeenSet(false)
+    m_limitHasBeenSet(false),
+    m_withTaskInfoHasBeenSet(false),
+    m_channelIdHasBeenSet(false),
+    m_vectorSearchRadiusHasBeenSet(false),
+    m_vectorSearchTopKHasBeenSet(false)
 {
 }
 
@@ -72,6 +72,14 @@ string InvokeAISearchServiceRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_query.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_enableSummaryHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EnableSummary";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_enableSummary, allocator);
+    }
+
     if (m_summaryLangHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -80,20 +88,20 @@ string InvokeAISearchServiceRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_summaryLang.c_str(), allocator).Move(), allocator);
     }
 
-    if (m_channelIdHasBeenSet)
+    if (m_searchModeHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "ChannelId";
+        string key = "SearchMode";
         iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_channelId, allocator);
+        d.AddMember(iKey, m_searchMode, allocator);
     }
 
-    if (m_enableSummaryHasBeenSet)
+    if (m_timeZoneHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "EnableSummary";
+        string key = "TimeZone";
         iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_enableSummary, allocator);
+        d.AddMember(iKey, rapidjson::Value(m_timeZone.c_str(), allocator).Move(), allocator);
     }
 
     if (m_startTimeMsHasBeenSet)
@@ -112,20 +120,12 @@ string InvokeAISearchServiceRequest::ToJsonString() const
         d.AddMember(iKey, m_endTimeMs, allocator);
     }
 
-    if (m_timeZoneHasBeenSet)
+    if (m_orderHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "TimeZone";
+        string key = "Order";
         iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_timeZone.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_searchModeHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "SearchMode";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_searchMode, allocator);
+        d.AddMember(iKey, rapidjson::Value(m_order.c_str(), allocator).Move(), allocator);
     }
 
     if (m_limitHasBeenSet)
@@ -134,6 +134,22 @@ string InvokeAISearchServiceRequest::ToJsonString() const
         string key = "Limit";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_limit, allocator);
+    }
+
+    if (m_withTaskInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WithTaskInfo";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_withTaskInfo, allocator);
+    }
+
+    if (m_channelIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ChannelId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_channelId, allocator);
     }
 
     if (m_vectorSearchRadiusHasBeenSet)
@@ -150,22 +166,6 @@ string InvokeAISearchServiceRequest::ToJsonString() const
         string key = "VectorSearchTopK";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_vectorSearchTopK, allocator);
-    }
-
-    if (m_orderHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "Order";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_order.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_withTaskInfoHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "WithTaskInfo";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, m_withTaskInfo, allocator);
     }
 
 
@@ -224,6 +224,22 @@ bool InvokeAISearchServiceRequest::QueryHasBeenSet() const
     return m_queryHasBeenSet;
 }
 
+bool InvokeAISearchServiceRequest::GetEnableSummary() const
+{
+    return m_enableSummary;
+}
+
+void InvokeAISearchServiceRequest::SetEnableSummary(const bool& _enableSummary)
+{
+    m_enableSummary = _enableSummary;
+    m_enableSummaryHasBeenSet = true;
+}
+
+bool InvokeAISearchServiceRequest::EnableSummaryHasBeenSet() const
+{
+    return m_enableSummaryHasBeenSet;
+}
+
 string InvokeAISearchServiceRequest::GetSummaryLang() const
 {
     return m_summaryLang;
@@ -240,36 +256,36 @@ bool InvokeAISearchServiceRequest::SummaryLangHasBeenSet() const
     return m_summaryLangHasBeenSet;
 }
 
-uint64_t InvokeAISearchServiceRequest::GetChannelId() const
+int64_t InvokeAISearchServiceRequest::GetSearchMode() const
 {
-    return m_channelId;
+    return m_searchMode;
 }
 
-void InvokeAISearchServiceRequest::SetChannelId(const uint64_t& _channelId)
+void InvokeAISearchServiceRequest::SetSearchMode(const int64_t& _searchMode)
 {
-    m_channelId = _channelId;
-    m_channelIdHasBeenSet = true;
+    m_searchMode = _searchMode;
+    m_searchModeHasBeenSet = true;
 }
 
-bool InvokeAISearchServiceRequest::ChannelIdHasBeenSet() const
+bool InvokeAISearchServiceRequest::SearchModeHasBeenSet() const
 {
-    return m_channelIdHasBeenSet;
+    return m_searchModeHasBeenSet;
 }
 
-bool InvokeAISearchServiceRequest::GetEnableSummary() const
+string InvokeAISearchServiceRequest::GetTimeZone() const
 {
-    return m_enableSummary;
+    return m_timeZone;
 }
 
-void InvokeAISearchServiceRequest::SetEnableSummary(const bool& _enableSummary)
+void InvokeAISearchServiceRequest::SetTimeZone(const string& _timeZone)
 {
-    m_enableSummary = _enableSummary;
-    m_enableSummaryHasBeenSet = true;
+    m_timeZone = _timeZone;
+    m_timeZoneHasBeenSet = true;
 }
 
-bool InvokeAISearchServiceRequest::EnableSummaryHasBeenSet() const
+bool InvokeAISearchServiceRequest::TimeZoneHasBeenSet() const
 {
-    return m_enableSummaryHasBeenSet;
+    return m_timeZoneHasBeenSet;
 }
 
 int64_t InvokeAISearchServiceRequest::GetStartTimeMs() const
@@ -304,36 +320,20 @@ bool InvokeAISearchServiceRequest::EndTimeMsHasBeenSet() const
     return m_endTimeMsHasBeenSet;
 }
 
-string InvokeAISearchServiceRequest::GetTimeZone() const
+string InvokeAISearchServiceRequest::GetOrder() const
 {
-    return m_timeZone;
+    return m_order;
 }
 
-void InvokeAISearchServiceRequest::SetTimeZone(const string& _timeZone)
+void InvokeAISearchServiceRequest::SetOrder(const string& _order)
 {
-    m_timeZone = _timeZone;
-    m_timeZoneHasBeenSet = true;
+    m_order = _order;
+    m_orderHasBeenSet = true;
 }
 
-bool InvokeAISearchServiceRequest::TimeZoneHasBeenSet() const
+bool InvokeAISearchServiceRequest::OrderHasBeenSet() const
 {
-    return m_timeZoneHasBeenSet;
-}
-
-int64_t InvokeAISearchServiceRequest::GetSearchMode() const
-{
-    return m_searchMode;
-}
-
-void InvokeAISearchServiceRequest::SetSearchMode(const int64_t& _searchMode)
-{
-    m_searchMode = _searchMode;
-    m_searchModeHasBeenSet = true;
-}
-
-bool InvokeAISearchServiceRequest::SearchModeHasBeenSet() const
-{
-    return m_searchModeHasBeenSet;
+    return m_orderHasBeenSet;
 }
 
 int64_t InvokeAISearchServiceRequest::GetLimit() const
@@ -350,6 +350,38 @@ void InvokeAISearchServiceRequest::SetLimit(const int64_t& _limit)
 bool InvokeAISearchServiceRequest::LimitHasBeenSet() const
 {
     return m_limitHasBeenSet;
+}
+
+bool InvokeAISearchServiceRequest::GetWithTaskInfo() const
+{
+    return m_withTaskInfo;
+}
+
+void InvokeAISearchServiceRequest::SetWithTaskInfo(const bool& _withTaskInfo)
+{
+    m_withTaskInfo = _withTaskInfo;
+    m_withTaskInfoHasBeenSet = true;
+}
+
+bool InvokeAISearchServiceRequest::WithTaskInfoHasBeenSet() const
+{
+    return m_withTaskInfoHasBeenSet;
+}
+
+uint64_t InvokeAISearchServiceRequest::GetChannelId() const
+{
+    return m_channelId;
+}
+
+void InvokeAISearchServiceRequest::SetChannelId(const uint64_t& _channelId)
+{
+    m_channelId = _channelId;
+    m_channelIdHasBeenSet = true;
+}
+
+bool InvokeAISearchServiceRequest::ChannelIdHasBeenSet() const
+{
+    return m_channelIdHasBeenSet;
 }
 
 double InvokeAISearchServiceRequest::GetVectorSearchRadius() const
@@ -382,38 +414,6 @@ void InvokeAISearchServiceRequest::SetVectorSearchTopK(const int64_t& _vectorSea
 bool InvokeAISearchServiceRequest::VectorSearchTopKHasBeenSet() const
 {
     return m_vectorSearchTopKHasBeenSet;
-}
-
-string InvokeAISearchServiceRequest::GetOrder() const
-{
-    return m_order;
-}
-
-void InvokeAISearchServiceRequest::SetOrder(const string& _order)
-{
-    m_order = _order;
-    m_orderHasBeenSet = true;
-}
-
-bool InvokeAISearchServiceRequest::OrderHasBeenSet() const
-{
-    return m_orderHasBeenSet;
-}
-
-bool InvokeAISearchServiceRequest::GetWithTaskInfo() const
-{
-    return m_withTaskInfo;
-}
-
-void InvokeAISearchServiceRequest::SetWithTaskInfo(const bool& _withTaskInfo)
-{
-    m_withTaskInfo = _withTaskInfo;
-    m_withTaskInfoHasBeenSet = true;
-}
-
-bool InvokeAISearchServiceRequest::WithTaskInfoHasBeenSet() const
-{
-    return m_withTaskInfoHasBeenSet;
 }
 
 

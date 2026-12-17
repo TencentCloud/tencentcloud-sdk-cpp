@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * <p>NTSSpec NTS 传输服务规格（ntsmaster + nts 组件）。传入本结构即视为启用 NTS；ntsmaster 固定 2 个节点，NodeCount 全部作为 nts 组件的节点数；Cpu 与 Memory 两个组件共用同一份规格，与 ModifyInstanceNTSSpec 口径一致。</p>
+                * NTSSpec NTS 传输服务规格（ntsmaster + nts 组件）。  ntsmaster 固定 2 个节点；NodeCount 全部作为 nts 组件的节点数。 Cpu / Memory 两个组件共用同一份规格，与 ModifyInstanceNTSSpec 口径一致。
                 */
                 class NTSSpec : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>是否启用 NTS 传输服务。注意：创建流程按 NTS 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
-                     * @return Enable <p>是否启用 NTS 传输服务。注意：创建流程按 NTS 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+                     * 获取是否启用NTS传输服务
+                     * @return Enable 是否启用NTS传输服务
                      * 
                      */
                     bool GetEnable() const;
 
                     /**
-                     * 设置<p>是否启用 NTS 传输服务。注意：创建流程按 NTS 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
-                     * @param _enable <p>是否启用 NTS 传输服务。注意：创建流程按 NTS 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+                     * 设置是否启用NTS传输服务
+                     * @param _enable 是否启用NTS传输服务
                      * 
                      */
                     void SetEnable(const bool& _enable);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EnableHasBeenSet() const;
 
                     /**
-                     * 获取<p>ntsmaster 与 nts 组件共用的 CPU 核数，单位：核。</p>
-                     * @return Cpu <p>ntsmaster 与 nts 组件共用的 CPU 核数，单位：核。</p>
+                     * 获取CPU核数（ntsmaster 与 nts 组件共用）
+                     * @return Cpu CPU核数（ntsmaster 与 nts 组件共用）
                      * 
                      */
                     int64_t GetCpu() const;
 
                     /**
-                     * 设置<p>ntsmaster 与 nts 组件共用的 CPU 核数，单位：核。</p>
-                     * @param _cpu <p>ntsmaster 与 nts 组件共用的 CPU 核数，单位：核。</p>
+                     * 设置CPU核数（ntsmaster 与 nts 组件共用）
+                     * @param _cpu CPU核数（ntsmaster 与 nts 组件共用）
                      * 
                      */
                     void SetCpu(const int64_t& _cpu);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CpuHasBeenSet() const;
 
                     /**
-                     * 获取<p>ntsmaster 与 nts 组件共用的内存大小，单位：GB。</p>
-                     * @return Memory <p>ntsmaster 与 nts 组件共用的内存大小，单位：GB。</p>
+                     * 获取内存大小(GB)（ntsmaster 与 nts 组件共用）
+                     * @return Memory 内存大小(GB)（ntsmaster 与 nts 组件共用）
                      * 
                      */
                     int64_t GetMemory() const;
 
                     /**
-                     * 设置<p>ntsmaster 与 nts 组件共用的内存大小，单位：GB。</p>
-                     * @param _memory <p>ntsmaster 与 nts 组件共用的内存大小，单位：GB。</p>
+                     * 设置内存大小(GB)（ntsmaster 与 nts 组件共用）
+                     * @param _memory 内存大小(GB)（ntsmaster 与 nts 组件共用）
                      * 
                      */
                     void SetMemory(const int64_t& _memory);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool MemoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>nts 组件的节点数，单位：个；ntsmaster 固定 2 节点，由系统分配，不占用本字段。</p>
-                     * @return NodeCount <p>nts 组件的节点数，单位：个；ntsmaster 固定 2 节点，由系统分配，不占用本字段。</p>
+                     * 获取nts 组件节点数（ntsmaster 固定 2 节点）
+                     * @return NodeCount nts 组件节点数（ntsmaster 固定 2 节点）
                      * 
                      */
                     int64_t GetNodeCount() const;
 
                     /**
-                     * 设置<p>nts 组件的节点数，单位：个；ntsmaster 固定 2 节点，由系统分配，不占用本字段。</p>
-                     * @param _nodeCount <p>nts 组件的节点数，单位：个；ntsmaster 固定 2 节点，由系统分配，不占用本字段。</p>
+                     * 设置nts 组件节点数（ntsmaster 固定 2 节点）
+                     * @param _nodeCount nts 组件节点数（ntsmaster 固定 2 节点）
                      * 
                      */
                     void SetNodeCount(const int64_t& _nodeCount);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool NodeCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>各 NTS 组件的磁盘容量，单位：GB；不传时使用默认值 20GB。NTS 挂盘只存日志，盘型固定为 CLOUD_SSD，不对外提供。</p>
-                     * @return DiskSize <p>各 NTS 组件的磁盘容量，单位：GB；不传时使用默认值 20GB。NTS 挂盘只存日志，盘型固定为 CLOUD_SSD，不对外提供。</p>
+                     * 获取磁盘大小(GB)，不传时使用默认值
+                     * @return DiskSize 磁盘大小(GB)，不传时使用默认值
                      * 
                      */
                     int64_t GetDiskSize() const;
 
                     /**
-                     * 设置<p>各 NTS 组件的磁盘容量，单位：GB；不传时使用默认值 20GB。NTS 挂盘只存日志，盘型固定为 CLOUD_SSD，不对外提供。</p>
-                     * @param _diskSize <p>各 NTS 组件的磁盘容量，单位：GB；不传时使用默认值 20GB。NTS 挂盘只存日志，盘型固定为 CLOUD_SSD，不对外提供。</p>
+                     * 设置磁盘大小(GB)，不传时使用默认值
+                     * @param _diskSize 磁盘大小(GB)，不传时使用默认值
                      * 
                      */
                     void SetDiskSize(const int64_t& _diskSize);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>是否启用 NTS 传输服务。注意：创建流程按 NTS 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+                     * 是否启用NTS传输服务
                      */
                     bool m_enable;
                     bool m_enableHasBeenSet;
 
                     /**
-                     * <p>ntsmaster 与 nts 组件共用的 CPU 核数，单位：核。</p>
+                     * CPU核数（ntsmaster 与 nts 组件共用）
                      */
                     int64_t m_cpu;
                     bool m_cpuHasBeenSet;
 
                     /**
-                     * <p>ntsmaster 与 nts 组件共用的内存大小，单位：GB。</p>
+                     * 内存大小(GB)（ntsmaster 与 nts 组件共用）
                      */
                     int64_t m_memory;
                     bool m_memoryHasBeenSet;
 
                     /**
-                     * <p>nts 组件的节点数，单位：个；ntsmaster 固定 2 节点，由系统分配，不占用本字段。</p>
+                     * nts 组件节点数（ntsmaster 固定 2 节点）
                      */
                     int64_t m_nodeCount;
                     bool m_nodeCountHasBeenSet;
 
                     /**
-                     * <p>各 NTS 组件的磁盘容量，单位：GB；不传时使用默认值 20GB。NTS 挂盘只存日志，盘型固定为 CLOUD_SSD，不对外提供。</p>
+                     * 磁盘大小(GB)，不传时使用默认值
                      */
                     int64_t m_diskSize;
                     bool m_diskSizeHasBeenSet;

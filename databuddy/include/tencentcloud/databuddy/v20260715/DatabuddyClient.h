@@ -35,6 +35,8 @@
 #include <tencentcloud/databuddy/v20260715/model/CreateAnalysisSpaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateCatalogResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateComputeRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateComputeResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateConsoleGroupRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateConsoleGroupResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateExperimentRequest.h>
@@ -115,6 +117,8 @@
 #include <tencentcloud/databuddy/v20260715/model/GetAssetTagsResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetCatalogResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/GetComputeRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/GetComputeResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetFileRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/GetFileResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/GetFileContentRequest.h>
@@ -259,6 +263,8 @@
 #include <tencentcloud/databuddy/v20260715/model/UpdateAnalysisSpaceResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateCatalogRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateCatalogResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateComputeRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateComputeResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleGroupRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleGroupResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateConsoleUsersRequest.h>
@@ -339,6 +345,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateCatalogResponse> CreateCatalogOutcome;
                 typedef std::future<CreateCatalogOutcome> CreateCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateCatalogRequest&, CreateCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateCatalogAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateComputeResponse> CreateComputeOutcome;
+                typedef std::future<CreateComputeOutcome> CreateComputeOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::CreateComputeRequest&, CreateComputeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateComputeAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateConsoleGroupResponse> CreateConsoleGroupOutcome;
                 typedef std::future<CreateConsoleGroupOutcome> CreateConsoleGroupOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateConsoleGroupRequest&, CreateConsoleGroupOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateConsoleGroupAsyncHandler;
@@ -459,6 +468,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::GetCatalogResponse> GetCatalogOutcome;
                 typedef std::future<GetCatalogOutcome> GetCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetCatalogRequest&, GetCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetCatalogAsyncHandler;
+                typedef Outcome<Core::Error, Model::GetComputeResponse> GetComputeOutcome;
+                typedef std::future<GetComputeOutcome> GetComputeOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::GetComputeRequest&, GetComputeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetComputeAsyncHandler;
                 typedef Outcome<Core::Error, Model::GetFileResponse> GetFileOutcome;
                 typedef std::future<GetFileOutcome> GetFileOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::GetFileRequest&, GetFileOutcome, const std::shared_ptr<const AsyncCallerContext>&)> GetFileAsyncHandler;
@@ -675,6 +687,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateCatalogResponse> UpdateCatalogOutcome;
                 typedef std::future<UpdateCatalogOutcome> UpdateCatalogOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateCatalogRequest&, UpdateCatalogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateCatalogAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateComputeResponse> UpdateComputeOutcome;
+                typedef std::future<UpdateComputeOutcome> UpdateComputeOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateComputeRequest&, UpdateComputeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateComputeAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateConsoleGroupResponse> UpdateConsoleGroupOutcome;
                 typedef std::future<UpdateConsoleGroupOutcome> UpdateConsoleGroupOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateConsoleGroupRequest&, UpdateConsoleGroupOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateConsoleGroupAsyncHandler;
@@ -803,6 +818,15 @@ namespace TencentCloud
                 CreateCatalogOutcome CreateCatalog(const Model::CreateCatalogRequest &request);
                 void CreateCatalogAsync(const Model::CreateCatalogRequest& request, const CreateCatalogAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateCatalogOutcomeCallable CreateCatalogCallable(const Model::CreateCatalogRequest& request);
+
+                /**
+                 *创建计算资源
+                 * @param req CreateComputeRequest
+                 * @return CreateComputeOutcome
+                 */
+                CreateComputeOutcome CreateCompute(const Model::CreateComputeRequest &request);
+                void CreateComputeAsync(const Model::CreateComputeRequest& request, const CreateComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateComputeOutcomeCallable CreateComputeCallable(const Model::CreateComputeRequest& request);
 
                 /**
                  *创建控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
@@ -1191,6 +1215,15 @@ namespace TencentCloud
                 GetCatalogOutcome GetCatalog(const Model::GetCatalogRequest &request);
                 void GetCatalogAsync(const Model::GetCatalogRequest& request, const GetCatalogAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 GetCatalogOutcomeCallable GetCatalogCallable(const Model::GetCatalogRequest& request);
+
+                /**
+                 *查询计算资源详情
+                 * @param req GetComputeRequest
+                 * @return GetComputeOutcome
+                 */
+                GetComputeOutcome GetCompute(const Model::GetComputeRequest &request);
+                void GetComputeAsync(const Model::GetComputeRequest& request, const GetComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                GetComputeOutcomeCallable GetComputeCallable(const Model::GetComputeRequest& request);
 
                 /**
                  *获取文件的元信息，可选包含文件内容，支持按版本读取历史快照。
@@ -1863,6 +1896,15 @@ namespace TencentCloud
                 UpdateCatalogOutcome UpdateCatalog(const Model::UpdateCatalogRequest &request);
                 void UpdateCatalogAsync(const Model::UpdateCatalogRequest& request, const UpdateCatalogAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UpdateCatalogOutcomeCallable UpdateCatalogCallable(const Model::UpdateCatalogRequest& request);
+
+                /**
+                 *更新计算资源
+                 * @param req UpdateComputeRequest
+                 * @return UpdateComputeOutcome
+                 */
+                UpdateComputeOutcome UpdateCompute(const Model::UpdateComputeRequest &request);
+                void UpdateComputeAsync(const Model::UpdateComputeRequest& request, const UpdateComputeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateComputeOutcomeCallable UpdateComputeCallable(const Model::UpdateComputeRequest& request);
 
                 /**
                  *修改控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。

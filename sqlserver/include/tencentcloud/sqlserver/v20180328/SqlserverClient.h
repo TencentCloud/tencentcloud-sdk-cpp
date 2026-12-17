@@ -297,6 +297,8 @@
 #include <tencentcloud/sqlserver/v20180328/model/OpenInterCommunicationResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/OpenLogRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/OpenLogResponse.h>
+#include <tencentcloud/sqlserver/v20180328/model/PauseDBInstanceRequest.h>
+#include <tencentcloud/sqlserver/v20180328/model/PauseDBInstanceResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/QueryMigrationCheckProcessRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/QueryMigrationCheckProcessResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/RecycleDBInstanceRequest.h>
@@ -321,6 +323,8 @@
 #include <tencentcloud/sqlserver/v20180328/model/RunMigrationResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartBackupMigrationRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartBackupMigrationResponse.h>
+#include <tencentcloud/sqlserver/v20180328/model/StartDBInstanceRequest.h>
+#include <tencentcloud/sqlserver/v20180328/model/StartDBInstanceResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartIncrementalMigrationRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartIncrementalMigrationResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartInstanceXEventRequest.h>
@@ -760,6 +764,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::OpenLogResponse> OpenLogOutcome;
                 typedef std::future<OpenLogOutcome> OpenLogOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::OpenLogRequest&, OpenLogOutcome, const std::shared_ptr<const AsyncCallerContext>&)> OpenLogAsyncHandler;
+                typedef Outcome<Core::Error, Model::PauseDBInstanceResponse> PauseDBInstanceOutcome;
+                typedef std::future<PauseDBInstanceOutcome> PauseDBInstanceOutcomeCallable;
+                typedef std::function<void(const SqlserverClient*, const Model::PauseDBInstanceRequest&, PauseDBInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PauseDBInstanceAsyncHandler;
                 typedef Outcome<Core::Error, Model::QueryMigrationCheckProcessResponse> QueryMigrationCheckProcessOutcome;
                 typedef std::future<QueryMigrationCheckProcessOutcome> QueryMigrationCheckProcessOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::QueryMigrationCheckProcessRequest&, QueryMigrationCheckProcessOutcome, const std::shared_ptr<const AsyncCallerContext>&)> QueryMigrationCheckProcessAsyncHandler;
@@ -796,6 +803,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::StartBackupMigrationResponse> StartBackupMigrationOutcome;
                 typedef std::future<StartBackupMigrationOutcome> StartBackupMigrationOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::StartBackupMigrationRequest&, StartBackupMigrationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StartBackupMigrationAsyncHandler;
+                typedef Outcome<Core::Error, Model::StartDBInstanceResponse> StartDBInstanceOutcome;
+                typedef std::future<StartDBInstanceOutcome> StartDBInstanceOutcomeCallable;
+                typedef std::function<void(const SqlserverClient*, const Model::StartDBInstanceRequest&, StartDBInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StartDBInstanceAsyncHandler;
                 typedef Outcome<Core::Error, Model::StartIncrementalMigrationResponse> StartIncrementalMigrationOutcome;
                 typedef std::future<StartIncrementalMigrationOutcome> StartIncrementalMigrationOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::StartIncrementalMigrationRequest&, StartIncrementalMigrationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StartIncrementalMigrationAsyncHandler;
@@ -2056,6 +2066,15 @@ namespace TencentCloud
                 OpenLogOutcomeCallable OpenLogCallable(const Model::OpenLogRequest& request);
 
                 /**
+                 *暂停实例（单/批量合一，暂停计费 + 断流 + CVM关机 + HA排除）
+                 * @param req PauseDBInstanceRequest
+                 * @return PauseDBInstanceOutcome
+                 */
+                PauseDBInstanceOutcome PauseDBInstance(const Model::PauseDBInstanceRequest &request);
+                void PauseDBInstanceAsync(const Model::PauseDBInstanceRequest& request, const PauseDBInstanceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                PauseDBInstanceOutcomeCallable PauseDBInstanceCallable(const Model::PauseDBInstanceRequest& request);
+
+                /**
                  *本接口（QueryMigrationCheckProcess）的作用是查询迁移检查任务的进度，适用于迁移源的类型为TencentDB for SQLServer 的迁移方式
                  * @param req QueryMigrationCheckProcessRequest
                  * @return QueryMigrationCheckProcessOutcome
@@ -2163,6 +2182,15 @@ namespace TencentCloud
                 StartBackupMigrationOutcome StartBackupMigration(const Model::StartBackupMigrationRequest &request);
                 void StartBackupMigrationAsync(const Model::StartBackupMigrationRequest& request, const StartBackupMigrationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 StartBackupMigrationOutcomeCallable StartBackupMigrationCallable(const Model::StartBackupMigrationRequest& request);
+
+                /**
+                 *启动实例（单实例，恢复计费 + 恢复断流 + CVM开机 + 恢复HA拨测）
+                 * @param req StartDBInstanceRequest
+                 * @return StartDBInstanceOutcome
+                 */
+                StartDBInstanceOutcome StartDBInstance(const Model::StartDBInstanceRequest &request);
+                void StartDBInstanceAsync(const Model::StartDBInstanceRequest& request, const StartDBInstanceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                StartDBInstanceOutcomeCallable StartDBInstanceCallable(const Model::StartDBInstanceRequest& request);
 
                 /**
                  *本接口（StartIncrementalMigration）用于启动增量备份导入任务。

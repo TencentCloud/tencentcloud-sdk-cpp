@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DeviceNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>自然语言查询</p>
-                     * @return Query <p>自然语言查询</p>
+                     * 获取<p>用户输入的自然语言检索文本</p>
+                     * @return Query <p>用户输入的自然语言检索文本</p>
                      * 
                      */
                     std::string GetQuery() const;
 
                     /**
-                     * 设置<p>自然语言查询</p>
-                     * @param _query <p>自然语言查询</p>
+                     * 设置<p>用户输入的自然语言检索文本</p>
+                     * @param _query <p>用户输入的自然语言检索文本</p>
                      * 
                      */
                     void SetQuery(const std::string& _query);
@@ -106,15 +106,36 @@ namespace TencentCloud
                     bool QueryHasBeenSet() const;
 
                     /**
-                     * 获取<p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
-                     * @return SummaryLang <p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
+                     * 获取<p>是否需要返回搜索结果的总结文本</p><p>枚举值：</p><ul><li>true： 返回搜索结果总结（默认）</li><li>false： 不返回搜索结果总结</li></ul><p>默认值：true</p><p>开启该功能会略微增大响应时延</p>
+                     * @return EnableSummary <p>是否需要返回搜索结果的总结文本</p><p>枚举值：</p><ul><li>true： 返回搜索结果总结（默认）</li><li>false： 不返回搜索结果总结</li></ul><p>默认值：true</p><p>开启该功能会略微增大响应时延</p>
+                     * 
+                     */
+                    bool GetEnableSummary() const;
+
+                    /**
+                     * 设置<p>是否需要返回搜索结果的总结文本</p><p>枚举值：</p><ul><li>true： 返回搜索结果总结（默认）</li><li>false： 不返回搜索结果总结</li></ul><p>默认值：true</p><p>开启该功能会略微增大响应时延</p>
+                     * @param _enableSummary <p>是否需要返回搜索结果的总结文本</p><p>枚举值：</p><ul><li>true： 返回搜索结果总结（默认）</li><li>false： 不返回搜索结果总结</li></ul><p>默认值：true</p><p>开启该功能会略微增大响应时延</p>
+                     * 
+                     */
+                    void SetEnableSummary(const bool& _enableSummary);
+
+                    /**
+                     * 判断参数 EnableSummary 是否已赋值
+                     * @return EnableSummary 是否已赋值
+                     * 
+                     */
+                    bool EnableSummaryHasBeenSet() const;
+
+                    /**
+                     * 获取<p>搜索结果总结的语言类型</p><p>枚举值：</p><ul><li>zh-CN： 简体中文</li><li>en-US： 英语</li><li>id-ID： 印度尼西亚语</li><li>th-TH： 泰语</li></ul>
+                     * @return SummaryLang <p>搜索结果总结的语言类型</p><p>枚举值：</p><ul><li>zh-CN： 简体中文</li><li>en-US： 英语</li><li>id-ID： 印度尼西亚语</li><li>th-TH： 泰语</li></ul>
                      * 
                      */
                     std::string GetSummaryLang() const;
 
                     /**
-                     * 设置<p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
-                     * @param _summaryLang <p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
+                     * 设置<p>搜索结果总结的语言类型</p><p>枚举值：</p><ul><li>zh-CN： 简体中文</li><li>en-US： 英语</li><li>id-ID： 印度尼西亚语</li><li>th-TH： 泰语</li></ul>
+                     * @param _summaryLang <p>搜索结果总结的语言类型</p><p>枚举值：</p><ul><li>zh-CN： 简体中文</li><li>en-US： 英语</li><li>id-ID： 印度尼西亚语</li><li>th-TH： 泰语</li></ul>
                      * 
                      */
                     void SetSummaryLang(const std::string& _summaryLang);
@@ -125,6 +146,153 @@ namespace TencentCloud
                      * 
                      */
                     bool SummaryLangHasBeenSet() const;
+
+                    /**
+                     * 获取<p>搜索模式</p><p>枚举值：</p><ul><li>1： 高级搜索（默认）</li><li>2： 快速搜索（响应速度更快，但精度低于高级搜索）</li></ul><p>默认值：1</p>
+                     * @return SearchMode <p>搜索模式</p><p>枚举值：</p><ul><li>1： 高级搜索（默认）</li><li>2： 快速搜索（响应速度更快，但精度低于高级搜索）</li></ul><p>默认值：1</p>
+                     * 
+                     */
+                    int64_t GetSearchMode() const;
+
+                    /**
+                     * 设置<p>搜索模式</p><p>枚举值：</p><ul><li>1： 高级搜索（默认）</li><li>2： 快速搜索（响应速度更快，但精度低于高级搜索）</li></ul><p>默认值：1</p>
+                     * @param _searchMode <p>搜索模式</p><p>枚举值：</p><ul><li>1： 高级搜索（默认）</li><li>2： 快速搜索（响应速度更快，但精度低于高级搜索）</li></ul><p>默认值：1</p>
+                     * 
+                     */
+                    void SetSearchMode(const int64_t& _searchMode);
+
+                    /**
+                     * 判断参数 SearchMode 是否已赋值
+                     * @return SearchMode 是否已赋值
+                     * 
+                     */
+                    bool SearchModeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>时区</p><p>参数格式：填写符合 IANA 标准的时区，例如：Asia/Shanghai、Asia/Bangkok</p><p>默认值：Asia/Shanghai</p>
+                     * @return TimeZone <p>时区</p><p>参数格式：填写符合 IANA 标准的时区，例如：Asia/Shanghai、Asia/Bangkok</p><p>默认值：Asia/Shanghai</p>
+                     * 
+                     */
+                    std::string GetTimeZone() const;
+
+                    /**
+                     * 设置<p>时区</p><p>参数格式：填写符合 IANA 标准的时区，例如：Asia/Shanghai、Asia/Bangkok</p><p>默认值：Asia/Shanghai</p>
+                     * @param _timeZone <p>时区</p><p>参数格式：填写符合 IANA 标准的时区，例如：Asia/Shanghai、Asia/Bangkok</p><p>默认值：Asia/Shanghai</p>
+                     * 
+                     */
+                    void SetTimeZone(const std::string& _timeZone);
+
+                    /**
+                     * 判断参数 TimeZone 是否已赋值
+                     * @return TimeZone 是否已赋值
+                     * 
+                     */
+                    bool TimeZoneHasBeenSet() const;
+
+                    /**
+                     * 获取<p>搜索范围的开始时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * @return StartTimeMs <p>搜索范围的开始时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * 
+                     */
+                    int64_t GetStartTimeMs() const;
+
+                    /**
+                     * 设置<p>搜索范围的开始时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * @param _startTimeMs <p>搜索范围的开始时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * 
+                     */
+                    void SetStartTimeMs(const int64_t& _startTimeMs);
+
+                    /**
+                     * 判断参数 StartTimeMs 是否已赋值
+                     * @return StartTimeMs 是否已赋值
+                     * 
+                     */
+                    bool StartTimeMsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>搜索范围的结束时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * @return EndTimeMs <p>搜索范围的结束时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * 
+                     */
+                    int64_t GetEndTimeMs() const;
+
+                    /**
+                     * 设置<p>搜索范围的结束时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * @param _endTimeMs <p>搜索范围的结束时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     * 
+                     */
+                    void SetEndTimeMs(const int64_t& _endTimeMs);
+
+                    /**
+                     * 判断参数 EndTimeMs 是否已赋值
+                     * @return EndTimeMs 是否已赋值
+                     * 
+                     */
+                    bool EndTimeMsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>搜索结果的排序方式</p><p>枚举值：</p><ul><li>CORRELATION： 按相关性（默认）</li><li>TIME_ASC： 按时间升序</li><li>TIME_DESC： 按时间降序</li></ul><p>默认值：CORRELATION</p>
+                     * @return Order <p>搜索结果的排序方式</p><p>枚举值：</p><ul><li>CORRELATION： 按相关性（默认）</li><li>TIME_ASC： 按时间升序</li><li>TIME_DESC： 按时间降序</li></ul><p>默认值：CORRELATION</p>
+                     * 
+                     */
+                    std::string GetOrder() const;
+
+                    /**
+                     * 设置<p>搜索结果的排序方式</p><p>枚举值：</p><ul><li>CORRELATION： 按相关性（默认）</li><li>TIME_ASC： 按时间升序</li><li>TIME_DESC： 按时间降序</li></ul><p>默认值：CORRELATION</p>
+                     * @param _order <p>搜索结果的排序方式</p><p>枚举值：</p><ul><li>CORRELATION： 按相关性（默认）</li><li>TIME_ASC： 按时间升序</li><li>TIME_DESC： 按时间降序</li></ul><p>默认值：CORRELATION</p>
+                     * 
+                     */
+                    void SetOrder(const std::string& _order);
+
+                    /**
+                     * 判断参数 Order 是否已赋值
+                     * @return Order 是否已赋值
+                     * 
+                     */
+                    bool OrderHasBeenSet() const;
+
+                    /**
+                     * 获取<p>最终输出的结果条数</p><p>非语义类型的检索意图（例如仅时间条件的 Query “昨天的视频”），最多返回 1000 条；语义类型的检索意图，最多返回 100 条。设置 Limit 不影响搜索结果总结中体现的实际检索到的结果数。</p>
+                     * @return Limit <p>最终输出的结果条数</p><p>非语义类型的检索意图（例如仅时间条件的 Query “昨天的视频”），最多返回 1000 条；语义类型的检索意图，最多返回 100 条。设置 Limit 不影响搜索结果总结中体现的实际检索到的结果数。</p>
+                     * 
+                     */
+                    int64_t GetLimit() const;
+
+                    /**
+                     * 设置<p>最终输出的结果条数</p><p>非语义类型的检索意图（例如仅时间条件的 Query “昨天的视频”），最多返回 1000 条；语义类型的检索意图，最多返回 100 条。设置 Limit 不影响搜索结果总结中体现的实际检索到的结果数。</p>
+                     * @param _limit <p>最终输出的结果条数</p><p>非语义类型的检索意图（例如仅时间条件的 Query “昨天的视频”），最多返回 1000 条；语义类型的检索意图，最多返回 100 条。设置 Limit 不影响搜索结果总结中体现的实际检索到的结果数。</p>
+                     * 
+                     */
+                    void SetLimit(const int64_t& _limit);
+
+                    /**
+                     * 判断参数 Limit 是否已赋值
+                     * @return Limit 是否已赋值
+                     * 
+                     */
+                    bool LimitHasBeenSet() const;
+
+                    /**
+                     * 获取<p>是否输出原始任务信息</p>
+                     * @return WithTaskInfo <p>是否输出原始任务信息</p>
+                     * 
+                     */
+                    bool GetWithTaskInfo() const;
+
+                    /**
+                     * 设置<p>是否输出原始任务信息</p>
+                     * @param _withTaskInfo <p>是否输出原始任务信息</p>
+                     * 
+                     */
+                    void SetWithTaskInfo(const bool& _withTaskInfo);
+
+                    /**
+                     * 判断参数 WithTaskInfo 是否已赋值
+                     * @return WithTaskInfo 是否已赋值
+                     * 
+                     */
+                    bool WithTaskInfoHasBeenSet() const;
 
                     /**
                      * 获取<p>通道ID</p>
@@ -148,141 +316,15 @@ namespace TencentCloud
                     bool ChannelIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
-                     * @return EnableSummary <p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
-                     * 
-                     */
-                    bool GetEnableSummary() const;
-
-                    /**
-                     * 设置<p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
-                     * @param _enableSummary <p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
-                     * 
-                     */
-                    void SetEnableSummary(const bool& _enableSummary);
-
-                    /**
-                     * 判断参数 EnableSummary 是否已赋值
-                     * @return EnableSummary 是否已赋值
-                     * 
-                     */
-                    bool EnableSummaryHasBeenSet() const;
-
-                    /**
-                     * 获取<p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * @return StartTimeMs <p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * 
-                     */
-                    int64_t GetStartTimeMs() const;
-
-                    /**
-                     * 设置<p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * @param _startTimeMs <p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * 
-                     */
-                    void SetStartTimeMs(const int64_t& _startTimeMs);
-
-                    /**
-                     * 判断参数 StartTimeMs 是否已赋值
-                     * @return StartTimeMs 是否已赋值
-                     * 
-                     */
-                    bool StartTimeMsHasBeenSet() const;
-
-                    /**
-                     * 获取<p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * @return EndTimeMs <p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * 
-                     */
-                    int64_t GetEndTimeMs() const;
-
-                    /**
-                     * 设置<p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * @param _endTimeMs <p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     * 
-                     */
-                    void SetEndTimeMs(const int64_t& _endTimeMs);
-
-                    /**
-                     * 判断参数 EndTimeMs 是否已赋值
-                     * @return EndTimeMs 是否已赋值
-                     * 
-                     */
-                    bool EndTimeMsHasBeenSet() const;
-
-                    /**
-                     * 获取<p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
-                     * @return TimeZone <p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
-                     * 
-                     */
-                    std::string GetTimeZone() const;
-
-                    /**
-                     * 设置<p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
-                     * @param _timeZone <p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
-                     * 
-                     */
-                    void SetTimeZone(const std::string& _timeZone);
-
-                    /**
-                     * 判断参数 TimeZone 是否已赋值
-                     * @return TimeZone 是否已赋值
-                     * 
-                     */
-                    bool TimeZoneHasBeenSet() const;
-
-                    /**
-                     * 获取<p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
-                     * @return SearchMode <p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
-                     * 
-                     */
-                    int64_t GetSearchMode() const;
-
-                    /**
-                     * 设置<p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
-                     * @param _searchMode <p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
-                     * 
-                     */
-                    void SetSearchMode(const int64_t& _searchMode);
-
-                    /**
-                     * 判断参数 SearchMode 是否已赋值
-                     * @return SearchMode 是否已赋值
-                     * 
-                     */
-                    bool SearchModeHasBeenSet() const;
-
-                    /**
-                     * 获取<p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
-                     * @return Limit <p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
-                     * 
-                     */
-                    int64_t GetLimit() const;
-
-                    /**
-                     * 设置<p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
-                     * @param _limit <p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
-                     * 
-                     */
-                    void SetLimit(const int64_t& _limit);
-
-                    /**
-                     * 判断参数 Limit 是否已赋值
-                     * @return Limit 是否已赋值
-                     * 
-                     */
-                    bool LimitHasBeenSet() const;
-
-                    /**
-                     * 获取<p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
-                     * @return VectorSearchRadius <p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
+                     * 获取<p>向量搜索的相似度搜索半径</p><p>此参数已废弃</p>
+                     * @return VectorSearchRadius <p>向量搜索的相似度搜索半径</p><p>此参数已废弃</p>
                      * 
                      */
                     double GetVectorSearchRadius() const;
 
                     /**
-                     * 设置<p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
-                     * @param _vectorSearchRadius <p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
+                     * 设置<p>向量搜索的相似度搜索半径</p><p>此参数已废弃</p>
+                     * @param _vectorSearchRadius <p>向量搜索的相似度搜索半径</p><p>此参数已废弃</p>
                      * 
                      */
                     void SetVectorSearchRadius(const double& _vectorSearchRadius);
@@ -295,15 +337,15 @@ namespace TencentCloud
                     bool VectorSearchRadiusHasBeenSet() const;
 
                     /**
-                     * 获取<p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
-                     * @return VectorSearchTopK <p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
+                     * 获取<p>指定向量搜索最相似的 Top K</p><p>此参数已废弃</p>
+                     * @return VectorSearchTopK <p>指定向量搜索最相似的 Top K</p><p>此参数已废弃</p>
                      * 
                      */
                     int64_t GetVectorSearchTopK() const;
 
                     /**
-                     * 设置<p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
-                     * @param _vectorSearchTopK <p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
+                     * 设置<p>指定向量搜索最相似的 Top K</p><p>此参数已废弃</p>
+                     * @param _vectorSearchTopK <p>指定向量搜索最相似的 Top K</p><p>此参数已废弃</p>
                      * 
                      */
                     void SetVectorSearchTopK(const int64_t& _vectorSearchTopK);
@@ -314,48 +356,6 @@ namespace TencentCloud
                      * 
                      */
                     bool VectorSearchTopKHasBeenSet() const;
-
-                    /**
-                     * 获取<p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
-                     * @return Order <p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
-                     * 
-                     */
-                    std::string GetOrder() const;
-
-                    /**
-                     * 设置<p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
-                     * @param _order <p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
-                     * 
-                     */
-                    void SetOrder(const std::string& _order);
-
-                    /**
-                     * 判断参数 Order 是否已赋值
-                     * @return Order 是否已赋值
-                     * 
-                     */
-                    bool OrderHasBeenSet() const;
-
-                    /**
-                     * 获取<p>是否输出原始任务信息</p>
-                     * @return WithTaskInfo <p>是否输出原始任务信息</p>
-                     * 
-                     */
-                    bool GetWithTaskInfo() const;
-
-                    /**
-                     * 设置<p>是否输出原始任务信息</p>
-                     * @param _withTaskInfo <p>是否输出原始任务信息</p>
-                     * 
-                     */
-                    void SetWithTaskInfo(const bool& _withTaskInfo);
-
-                    /**
-                     * 判断参数 WithTaskInfo 是否已赋值
-                     * @return WithTaskInfo 是否已赋值
-                     * 
-                     */
-                    bool WithTaskInfoHasBeenSet() const;
 
                 private:
 
@@ -372,16 +372,64 @@ namespace TencentCloud
                     bool m_deviceNameHasBeenSet;
 
                     /**
-                     * <p>自然语言查询</p>
+                     * <p>用户输入的自然语言检索文本</p>
                      */
                     std::string m_query;
                     bool m_queryHasBeenSet;
 
                     /**
-                     * <p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
+                     * <p>是否需要返回搜索结果的总结文本</p><p>枚举值：</p><ul><li>true： 返回搜索结果总结（默认）</li><li>false： 不返回搜索结果总结</li></ul><p>默认值：true</p><p>开启该功能会略微增大响应时延</p>
+                     */
+                    bool m_enableSummary;
+                    bool m_enableSummaryHasBeenSet;
+
+                    /**
+                     * <p>搜索结果总结的语言类型</p><p>枚举值：</p><ul><li>zh-CN： 简体中文</li><li>en-US： 英语</li><li>id-ID： 印度尼西亚语</li><li>th-TH： 泰语</li></ul>
                      */
                     std::string m_summaryLang;
                     bool m_summaryLangHasBeenSet;
+
+                    /**
+                     * <p>搜索模式</p><p>枚举值：</p><ul><li>1： 高级搜索（默认）</li><li>2： 快速搜索（响应速度更快，但精度低于高级搜索）</li></ul><p>默认值：1</p>
+                     */
+                    int64_t m_searchMode;
+                    bool m_searchModeHasBeenSet;
+
+                    /**
+                     * <p>时区</p><p>参数格式：填写符合 IANA 标准的时区，例如：Asia/Shanghai、Asia/Bangkok</p><p>默认值：Asia/Shanghai</p>
+                     */
+                    std::string m_timeZone;
+                    bool m_timeZoneHasBeenSet;
+
+                    /**
+                     * <p>搜索范围的开始时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     */
+                    int64_t m_startTimeMs;
+                    bool m_startTimeMsHasBeenSet;
+
+                    /**
+                     * <p>搜索范围的结束时间 UNIX 时间戳</p><p>单位：毫秒</p>
+                     */
+                    int64_t m_endTimeMs;
+                    bool m_endTimeMsHasBeenSet;
+
+                    /**
+                     * <p>搜索结果的排序方式</p><p>枚举值：</p><ul><li>CORRELATION： 按相关性（默认）</li><li>TIME_ASC： 按时间升序</li><li>TIME_DESC： 按时间降序</li></ul><p>默认值：CORRELATION</p>
+                     */
+                    std::string m_order;
+                    bool m_orderHasBeenSet;
+
+                    /**
+                     * <p>最终输出的结果条数</p><p>非语义类型的检索意图（例如仅时间条件的 Query “昨天的视频”），最多返回 1000 条；语义类型的检索意图，最多返回 100 条。设置 Limit 不影响搜索结果总结中体现的实际检索到的结果数。</p>
+                     */
+                    int64_t m_limit;
+                    bool m_limitHasBeenSet;
+
+                    /**
+                     * <p>是否输出原始任务信息</p>
+                     */
+                    bool m_withTaskInfo;
+                    bool m_withTaskInfoHasBeenSet;
 
                     /**
                      * <p>通道ID</p>
@@ -390,64 +438,16 @@ namespace TencentCloud
                     bool m_channelIdHasBeenSet;
 
                     /**
-                     * <p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
-                     */
-                    bool m_enableSummary;
-                    bool m_enableSummaryHasBeenSet;
-
-                    /**
-                     * <p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     */
-                    int64_t m_startTimeMs;
-                    bool m_startTimeMsHasBeenSet;
-
-                    /**
-                     * <p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-                     */
-                    int64_t m_endTimeMs;
-                    bool m_endTimeMsHasBeenSet;
-
-                    /**
-                     * <p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
-                     */
-                    std::string m_timeZone;
-                    bool m_timeZoneHasBeenSet;
-
-                    /**
-                     * <p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
-                     */
-                    int64_t m_searchMode;
-                    bool m_searchModeHasBeenSet;
-
-                    /**
-                     * <p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
-                     */
-                    int64_t m_limit;
-                    bool m_limitHasBeenSet;
-
-                    /**
-                     * <p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
+                     * <p>向量搜索的相似度搜索半径</p><p>此参数已废弃</p>
                      */
                     double m_vectorSearchRadius;
                     bool m_vectorSearchRadiusHasBeenSet;
 
                     /**
-                     * <p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
+                     * <p>指定向量搜索最相似的 Top K</p><p>此参数已废弃</p>
                      */
                     int64_t m_vectorSearchTopK;
                     bool m_vectorSearchTopKHasBeenSet;
-
-                    /**
-                     * <p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
-                     */
-                    std::string m_order;
-                    bool m_orderHasBeenSet;
-
-                    /**
-                     * <p>是否输出原始任务信息</p>
-                     */
-                    bool m_withTaskInfo;
-                    bool m_withTaskInfoHasBeenSet;
 
                 };
             }

@@ -236,6 +236,69 @@ namespace TencentCloud
                     bool ExternalEmailMagicLinkEnabledHasBeenSet() const;
 
                     /**
+                     * 获取<p>github OAuth client id</p>
+                     * @return ExternalGithubClientId <p>github OAuth client id</p>
+                     * 
+                     */
+                    std::string GetExternalGithubClientId() const;
+
+                    /**
+                     * 设置<p>github OAuth client id</p>
+                     * @param _externalGithubClientId <p>github OAuth client id</p>
+                     * 
+                     */
+                    void SetExternalGithubClientId(const std::string& _externalGithubClientId);
+
+                    /**
+                     * 判断参数 ExternalGithubClientId 是否已赋值
+                     * @return ExternalGithubClientId 是否已赋值
+                     * 
+                     */
+                    bool ExternalGithubClientIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>github 启用开关</p>
+                     * @return ExternalGithubEnabled <p>github 启用开关</p>
+                     * 
+                     */
+                    bool GetExternalGithubEnabled() const;
+
+                    /**
+                     * 设置<p>github 启用开关</p>
+                     * @param _externalGithubEnabled <p>github 启用开关</p>
+                     * 
+                     */
+                    void SetExternalGithubEnabled(const bool& _externalGithubEnabled);
+
+                    /**
+                     * 判断参数 ExternalGithubEnabled 是否已赋值
+                     * @return ExternalGithubEnabled 是否已赋值
+                     * 
+                     */
+                    bool ExternalGithubEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>github OAuth client secret(敏感)</p>
+                     * @return ExternalGithubSecret <p>github OAuth client secret(敏感)</p>
+                     * 
+                     */
+                    std::string GetExternalGithubSecret() const;
+
+                    /**
+                     * 设置<p>github OAuth client secret(敏感)</p>
+                     * @param _externalGithubSecret <p>github OAuth client secret(敏感)</p>
+                     * 
+                     */
+                    void SetExternalGithubSecret(const std::string& _externalGithubSecret);
+
+                    /**
+                     * 判断参数 ExternalGithubSecret 是否已赋值
+                     * @return ExternalGithubSecret 是否已赋值
+                     * 
+                     */
+                    bool ExternalGithubSecretHasBeenSet() const;
+
+                    /**
                      * 获取<p>启用手机号登录</p>
                      * @return ExternalPhoneEnabled <p>启用手机号登录</p>
                      * 
@@ -255,6 +318,48 @@ namespace TencentCloud
                      * 
                      */
                     bool ExternalPhoneEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>OAuth默认回调URL</p>
+                     * @return ExternalRedirectUrl <p>OAuth默认回调URL</p>
+                     * 
+                     */
+                    std::string GetExternalRedirectUrl() const;
+
+                    /**
+                     * 设置<p>OAuth默认回调URL</p>
+                     * @param _externalRedirectUrl <p>OAuth默认回调URL</p>
+                     * 
+                     */
+                    void SetExternalRedirectUrl(const std::string& _externalRedirectUrl);
+
+                    /**
+                     * 判断参数 ExternalRedirectUrl 是否已赋值
+                     * @return ExternalRedirectUrl 是否已赋值
+                     * 
+                     */
+                    bool ExternalRedirectUrlHasBeenSet() const;
+
+                    /**
+                     * 获取<p>JWT过期时间(秒)</p>
+                     * @return JwtExp <p>JWT过期时间(秒)</p>
+                     * 
+                     */
+                    int64_t GetJwtExp() const;
+
+                    /**
+                     * 设置<p>JWT过期时间(秒)</p>
+                     * @param _jwtExp <p>JWT过期时间(秒)</p>
+                     * 
+                     */
+                    void SetJwtExp(const int64_t& _jwtExp);
+
+                    /**
+                     * 判断参数 JwtExp 是否已赋值
+                     * @return JwtExp 是否已赋值
+                     * 
+                     */
+                    bool JwtExpHasBeenSet() const;
 
                     /**
                      * 获取<p>允许未验证邮箱登录</p>
@@ -360,6 +465,825 @@ namespace TencentCloud
                      * 
                      */
                     bool MailerSecureEmailChangeEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>确认邮件主题</p>
+                     * @return MailerSubjectsConfirmation <p>确认邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsConfirmation() const;
+
+                    /**
+                     * 设置<p>确认邮件主题</p>
+                     * @param _mailerSubjectsConfirmation <p>确认邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsConfirmation(const std::string& _mailerSubjectsConfirmation);
+
+                    /**
+                     * 判断参数 MailerSubjectsConfirmation 是否已赋值
+                     * @return MailerSubjectsConfirmation 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsConfirmationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邮箱变更邮件主题</p>
+                     * @return MailerSubjectsEmailChange <p>邮箱变更邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsEmailChange() const;
+
+                    /**
+                     * 设置<p>邮箱变更邮件主题</p>
+                     * @param _mailerSubjectsEmailChange <p>邮箱变更邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsEmailChange(const std::string& _mailerSubjectsEmailChange);
+
+                    /**
+                     * 判断参数 MailerSubjectsEmailChange 是否已赋值
+                     * @return MailerSubjectsEmailChange 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsEmailChangeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邀请邮件主题</p>
+                     * @return MailerSubjectsInvite <p>邀请邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsInvite() const;
+
+                    /**
+                     * 设置<p>邀请邮件主题</p>
+                     * @param _mailerSubjectsInvite <p>邀请邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsInvite(const std::string& _mailerSubjectsInvite);
+
+                    /**
+                     * 判断参数 MailerSubjectsInvite 是否已赋值
+                     * @return MailerSubjectsInvite 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsInviteHasBeenSet() const;
+
+                    /**
+                     * 获取<p>魔法链接邮件主题</p>
+                     * @return MailerSubjectsMagicLink <p>魔法链接邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsMagicLink() const;
+
+                    /**
+                     * 设置<p>魔法链接邮件主题</p>
+                     * @param _mailerSubjectsMagicLink <p>魔法链接邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsMagicLink(const std::string& _mailerSubjectsMagicLink);
+
+                    /**
+                     * 判断参数 MailerSubjectsMagicLink 是否已赋值
+                     * @return MailerSubjectsMagicLink 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsMagicLinkHasBeenSet() const;
+
+                    /**
+                     * 获取<p>重认证邮件主题</p>
+                     * @return MailerSubjectsREAUTHENTICATION <p>重认证邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsREAUTHENTICATION() const;
+
+                    /**
+                     * 设置<p>重认证邮件主题</p>
+                     * @param _mailerSubjectsREAUTHENTICATION <p>重认证邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsREAUTHENTICATION(const std::string& _mailerSubjectsREAUTHENTICATION);
+
+                    /**
+                     * 判断参数 MailerSubjectsREAUTHENTICATION 是否已赋值
+                     * @return MailerSubjectsREAUTHENTICATION 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsREAUTHENTICATIONHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码恢复邮件主题</p>
+                     * @return MailerSubjectsRecovery <p>密码恢复邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsRecovery() const;
+
+                    /**
+                     * 设置<p>密码恢复邮件主题</p>
+                     * @param _mailerSubjectsRecovery <p>密码恢复邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsRecovery(const std::string& _mailerSubjectsRecovery);
+
+                    /**
+                     * 判断参数 MailerSubjectsRecovery 是否已赋值
+                     * @return MailerSubjectsRecovery 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsRecoveryHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码已变更通知邮件主题</p>
+                     * @return MailerSubjectsPasswordChangedNotification <p>密码已变更通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsPasswordChangedNotification() const;
+
+                    /**
+                     * 设置<p>密码已变更通知邮件主题</p>
+                     * @param _mailerSubjectsPasswordChangedNotification <p>密码已变更通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsPasswordChangedNotification(const std::string& _mailerSubjectsPasswordChangedNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsPasswordChangedNotification 是否已赋值
+                     * @return MailerSubjectsPasswordChangedNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsPasswordChangedNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邮箱已变更通知邮件主题</p>
+                     * @return MailerSubjectsEmailChangedNotification <p>邮箱已变更通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsEmailChangedNotification() const;
+
+                    /**
+                     * 设置<p>邮箱已变更通知邮件主题</p>
+                     * @param _mailerSubjectsEmailChangedNotification <p>邮箱已变更通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsEmailChangedNotification(const std::string& _mailerSubjectsEmailChangedNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsEmailChangedNotification 是否已赋值
+                     * @return MailerSubjectsEmailChangedNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsEmailChangedNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>手机号已变更通知邮件主题</p>
+                     * @return MailerSubjectsPhoneChangedNotification <p>手机号已变更通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsPhoneChangedNotification() const;
+
+                    /**
+                     * 设置<p>手机号已变更通知邮件主题</p>
+                     * @param _mailerSubjectsPhoneChangedNotification <p>手机号已变更通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsPhoneChangedNotification(const std::string& _mailerSubjectsPhoneChangedNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsPhoneChangedNotification 是否已赋值
+                     * @return MailerSubjectsPhoneChangedNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsPhoneChangedNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>身份已绑定通知邮件主题</p>
+                     * @return MailerSubjectsIdentityLinkedNotification <p>身份已绑定通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsIdentityLinkedNotification() const;
+
+                    /**
+                     * 设置<p>身份已绑定通知邮件主题</p>
+                     * @param _mailerSubjectsIdentityLinkedNotification <p>身份已绑定通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsIdentityLinkedNotification(const std::string& _mailerSubjectsIdentityLinkedNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsIdentityLinkedNotification 是否已赋值
+                     * @return MailerSubjectsIdentityLinkedNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsIdentityLinkedNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>身份已解绑通知邮件主题</p>
+                     * @return MailerSubjectsIdentityUnLinkedNotification <p>身份已解绑通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsIdentityUnLinkedNotification() const;
+
+                    /**
+                     * 设置<p>身份已解绑通知邮件主题</p>
+                     * @param _mailerSubjectsIdentityUnLinkedNotification <p>身份已解绑通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsIdentityUnLinkedNotification(const std::string& _mailerSubjectsIdentityUnLinkedNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsIdentityUnLinkedNotification 是否已赋值
+                     * @return MailerSubjectsIdentityUnLinkedNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsIdentityUnLinkedNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>MFA因子已绑定通知邮件主题</p>
+                     * @return MailerSubjectsMfaFactorEnrolledNotification <p>MFA因子已绑定通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsMfaFactorEnrolledNotification() const;
+
+                    /**
+                     * 设置<p>MFA因子已绑定通知邮件主题</p>
+                     * @param _mailerSubjectsMfaFactorEnrolledNotification <p>MFA因子已绑定通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsMfaFactorEnrolledNotification(const std::string& _mailerSubjectsMfaFactorEnrolledNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsMfaFactorEnrolledNotification 是否已赋值
+                     * @return MailerSubjectsMfaFactorEnrolledNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsMfaFactorEnrolledNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>MFA因子已解绑通知邮件主题</p>
+                     * @return MailerSubjectsMfaFactorUnEnrolledNotification <p>MFA因子已解绑通知邮件主题</p>
+                     * 
+                     */
+                    std::string GetMailerSubjectsMfaFactorUnEnrolledNotification() const;
+
+                    /**
+                     * 设置<p>MFA因子已解绑通知邮件主题</p>
+                     * @param _mailerSubjectsMfaFactorUnEnrolledNotification <p>MFA因子已解绑通知邮件主题</p>
+                     * 
+                     */
+                    void SetMailerSubjectsMfaFactorUnEnrolledNotification(const std::string& _mailerSubjectsMfaFactorUnEnrolledNotification);
+
+                    /**
+                     * 判断参数 MailerSubjectsMfaFactorUnEnrolledNotification 是否已赋值
+                     * @return MailerSubjectsMfaFactorUnEnrolledNotification 是否已赋值
+                     * 
+                     */
+                    bool MailerSubjectsMfaFactorUnEnrolledNotificationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesConfirmationContent <p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesConfirmationContent() const;
+
+                    /**
+                     * 设置<p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesConfirmationContent <p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesConfirmationContent(const std::string& _mailerTemplatesConfirmationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesConfirmationContent 是否已赋值
+                     * @return MailerTemplatesConfirmationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesConfirmationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesEmailChangeContent <p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesEmailChangeContent() const;
+
+                    /**
+                     * 设置<p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesEmailChangeContent <p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesEmailChangeContent(const std::string& _mailerTemplatesEmailChangeContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesEmailChangeContent 是否已赋值
+                     * @return MailerTemplatesEmailChangeContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesEmailChangeContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesInviteContent <p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesInviteContent() const;
+
+                    /**
+                     * 设置<p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesInviteContent <p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesInviteContent(const std::string& _mailerTemplatesInviteContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesInviteContent 是否已赋值
+                     * @return MailerTemplatesInviteContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesInviteContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesMagicLinkContent <p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesMagicLinkContent() const;
+
+                    /**
+                     * 设置<p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesMagicLinkContent <p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesMagicLinkContent(const std::string& _mailerTemplatesMagicLinkContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesMagicLinkContent 是否已赋值
+                     * @return MailerTemplatesMagicLinkContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesMagicLinkContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesREAUTHENTICATIONContent <p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesREAUTHENTICATIONContent() const;
+
+                    /**
+                     * 设置<p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesREAUTHENTICATIONContent <p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesREAUTHENTICATIONContent(const std::string& _mailerTemplatesREAUTHENTICATIONContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesREAUTHENTICATIONContent 是否已赋值
+                     * @return MailerTemplatesREAUTHENTICATIONContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesREAUTHENTICATIONContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesRecoveryContent <p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesRecoveryContent() const;
+
+                    /**
+                     * 设置<p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesRecoveryContent <p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesRecoveryContent(const std::string& _mailerTemplatesRecoveryContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesRecoveryContent 是否已赋值
+                     * @return MailerTemplatesRecoveryContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesRecoveryContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesPasswordChangedNotificationContent <p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesPasswordChangedNotificationContent() const;
+
+                    /**
+                     * 设置<p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesPasswordChangedNotificationContent <p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesPasswordChangedNotificationContent(const std::string& _mailerTemplatesPasswordChangedNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesPasswordChangedNotificationContent 是否已赋值
+                     * @return MailerTemplatesPasswordChangedNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesPasswordChangedNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesEmailChangedNotificationContent <p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesEmailChangedNotificationContent() const;
+
+                    /**
+                     * 设置<p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesEmailChangedNotificationContent <p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesEmailChangedNotificationContent(const std::string& _mailerTemplatesEmailChangedNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesEmailChangedNotificationContent 是否已赋值
+                     * @return MailerTemplatesEmailChangedNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesEmailChangedNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesPhoneChangedNotificationContent <p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesPhoneChangedNotificationContent() const;
+
+                    /**
+                     * 设置<p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesPhoneChangedNotificationContent <p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesPhoneChangedNotificationContent(const std::string& _mailerTemplatesPhoneChangedNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesPhoneChangedNotificationContent 是否已赋值
+                     * @return MailerTemplatesPhoneChangedNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesPhoneChangedNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesIdentityLinkedNotificationContent <p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesIdentityLinkedNotificationContent() const;
+
+                    /**
+                     * 设置<p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesIdentityLinkedNotificationContent <p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesIdentityLinkedNotificationContent(const std::string& _mailerTemplatesIdentityLinkedNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesIdentityLinkedNotificationContent 是否已赋值
+                     * @return MailerTemplatesIdentityLinkedNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesIdentityLinkedNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesIdentityUnLinkedNotificationContent <p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesIdentityUnLinkedNotificationContent() const;
+
+                    /**
+                     * 设置<p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesIdentityUnLinkedNotificationContent <p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesIdentityUnLinkedNotificationContent(const std::string& _mailerTemplatesIdentityUnLinkedNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesIdentityUnLinkedNotificationContent 是否已赋值
+                     * @return MailerTemplatesIdentityUnLinkedNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesIdentityUnLinkedNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesMfaFactorEnrolledNotificationContent <p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesMfaFactorEnrolledNotificationContent() const;
+
+                    /**
+                     * 设置<p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesMfaFactorEnrolledNotificationContent <p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesMfaFactorEnrolledNotificationContent(const std::string& _mailerTemplatesMfaFactorEnrolledNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesMfaFactorEnrolledNotificationContent 是否已赋值
+                     * @return MailerTemplatesMfaFactorEnrolledNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesMfaFactorEnrolledNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @return MailerTemplatesMfaFactorUnEnrolledNotificationContent <p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    std::string GetMailerTemplatesMfaFactorUnEnrolledNotificationContent() const;
+
+                    /**
+                     * 设置<p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * @param _mailerTemplatesMfaFactorUnEnrolledNotificationContent <p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     * 
+                     */
+                    void SetMailerTemplatesMfaFactorUnEnrolledNotificationContent(const std::string& _mailerTemplatesMfaFactorUnEnrolledNotificationContent);
+
+                    /**
+                     * 判断参数 MailerTemplatesMfaFactorUnEnrolledNotificationContent 是否已赋值
+                     * @return MailerTemplatesMfaFactorUnEnrolledNotificationContent 是否已赋值
+                     * 
+                     */
+                    bool MailerTemplatesMfaFactorUnEnrolledNotificationContentHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+                     * @return MailerNotificationsPasswordChangedEnabled <p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsPasswordChangedEnabled() const;
+
+                    /**
+                     * 设置<p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+                     * @param _mailerNotificationsPasswordChangedEnabled <p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsPasswordChangedEnabled(const bool& _mailerNotificationsPasswordChangedEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsPasswordChangedEnabled 是否已赋值
+                     * @return MailerNotificationsPasswordChangedEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsPasswordChangedEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+                     * @return MailerNotificationsEmailChangedEnabled <p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsEmailChangedEnabled() const;
+
+                    /**
+                     * 设置<p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+                     * @param _mailerNotificationsEmailChangedEnabled <p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsEmailChangedEnabled(const bool& _mailerNotificationsEmailChangedEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsEmailChangedEnabled 是否已赋值
+                     * @return MailerNotificationsEmailChangedEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsEmailChangedEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+                     * @return MailerNotificationsPhoneChangedEnabled <p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsPhoneChangedEnabled() const;
+
+                    /**
+                     * 设置<p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+                     * @param _mailerNotificationsPhoneChangedEnabled <p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsPhoneChangedEnabled(const bool& _mailerNotificationsPhoneChangedEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsPhoneChangedEnabled 是否已赋值
+                     * @return MailerNotificationsPhoneChangedEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsPhoneChangedEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+                     * @return MailerNotificationsIdentityLinkedEnabled <p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsIdentityLinkedEnabled() const;
+
+                    /**
+                     * 设置<p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+                     * @param _mailerNotificationsIdentityLinkedEnabled <p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsIdentityLinkedEnabled(const bool& _mailerNotificationsIdentityLinkedEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsIdentityLinkedEnabled 是否已赋值
+                     * @return MailerNotificationsIdentityLinkedEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsIdentityLinkedEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+                     * @return MailerNotificationsIdentityUnLinkedEnabled <p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsIdentityUnLinkedEnabled() const;
+
+                    /**
+                     * 设置<p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+                     * @param _mailerNotificationsIdentityUnLinkedEnabled <p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsIdentityUnLinkedEnabled(const bool& _mailerNotificationsIdentityUnLinkedEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsIdentityUnLinkedEnabled 是否已赋值
+                     * @return MailerNotificationsIdentityUnLinkedEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsIdentityUnLinkedEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+                     * @return MailerNotificationsMfaFactorEnrolledEnabled <p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsMfaFactorEnrolledEnabled() const;
+
+                    /**
+                     * 设置<p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+                     * @param _mailerNotificationsMfaFactorEnrolledEnabled <p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsMfaFactorEnrolledEnabled(const bool& _mailerNotificationsMfaFactorEnrolledEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsMfaFactorEnrolledEnabled 是否已赋值
+                     * @return MailerNotificationsMfaFactorEnrolledEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsMfaFactorEnrolledEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+                     * @return MailerNotificationsMfaFactorUnEnrolledEnabled <p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+                     * 
+                     */
+                    bool GetMailerNotificationsMfaFactorUnEnrolledEnabled() const;
+
+                    /**
+                     * 设置<p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+                     * @param _mailerNotificationsMfaFactorUnEnrolledEnabled <p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+                     * 
+                     */
+                    void SetMailerNotificationsMfaFactorUnEnrolledEnabled(const bool& _mailerNotificationsMfaFactorUnEnrolledEnabled);
+
+                    /**
+                     * 判断参数 MailerNotificationsMfaFactorUnEnrolledEnabled 是否已赋值
+                     * @return MailerNotificationsMfaFactorUnEnrolledEnabled 是否已赋值
+                     * 
+                     */
+                    bool MailerNotificationsMfaFactorUnEnrolledEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>确认邮件回跳URL相对路径</p>
+                     * @return MailerUrlPathsConfirmation <p>确认邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    std::string GetMailerUrlPathsConfirmation() const;
+
+                    /**
+                     * 设置<p>确认邮件回跳URL相对路径</p>
+                     * @param _mailerUrlPathsConfirmation <p>确认邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    void SetMailerUrlPathsConfirmation(const std::string& _mailerUrlPathsConfirmation);
+
+                    /**
+                     * 判断参数 MailerUrlPathsConfirmation 是否已赋值
+                     * @return MailerUrlPathsConfirmation 是否已赋值
+                     * 
+                     */
+                    bool MailerUrlPathsConfirmationHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邮箱变更邮件回跳URL相对路径</p>
+                     * @return MailerUrlPathsEmailChange <p>邮箱变更邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    std::string GetMailerUrlPathsEmailChange() const;
+
+                    /**
+                     * 设置<p>邮箱变更邮件回跳URL相对路径</p>
+                     * @param _mailerUrlPathsEmailChange <p>邮箱变更邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    void SetMailerUrlPathsEmailChange(const std::string& _mailerUrlPathsEmailChange);
+
+                    /**
+                     * 判断参数 MailerUrlPathsEmailChange 是否已赋值
+                     * @return MailerUrlPathsEmailChange 是否已赋值
+                     * 
+                     */
+                    bool MailerUrlPathsEmailChangeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>邀请邮件回跳URL相对路径</p>
+                     * @return MailerUrlPathsInvite <p>邀请邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    std::string GetMailerUrlPathsInvite() const;
+
+                    /**
+                     * 设置<p>邀请邮件回跳URL相对路径</p>
+                     * @param _mailerUrlPathsInvite <p>邀请邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    void SetMailerUrlPathsInvite(const std::string& _mailerUrlPathsInvite);
+
+                    /**
+                     * 判断参数 MailerUrlPathsInvite 是否已赋值
+                     * @return MailerUrlPathsInvite 是否已赋值
+                     * 
+                     */
+                    bool MailerUrlPathsInviteHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码恢复邮件回跳URL相对路径</p>
+                     * @return MailerUrlPathsRecovery <p>密码恢复邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    std::string GetMailerUrlPathsRecovery() const;
+
+                    /**
+                     * 设置<p>密码恢复邮件回跳URL相对路径</p>
+                     * @param _mailerUrlPathsRecovery <p>密码恢复邮件回跳URL相对路径</p>
+                     * 
+                     */
+                    void SetMailerUrlPathsRecovery(const std::string& _mailerUrlPathsRecovery);
+
+                    /**
+                     * 判断参数 MailerUrlPathsRecovery 是否已赋值
+                     * @return MailerUrlPathsRecovery 是否已赋值
+                     * 
+                     */
+                    bool MailerUrlPathsRecoveryHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码最短长度</p>
+                     * @return PasswordMinLength <p>密码最短长度</p>
+                     * 
+                     */
+                    int64_t GetPasswordMinLength() const;
+
+                    /**
+                     * 设置<p>密码最短长度</p>
+                     * @param _passwordMinLength <p>密码最短长度</p>
+                     * 
+                     */
+                    void SetPasswordMinLength(const int64_t& _passwordMinLength);
+
+                    /**
+                     * 判断参数 PasswordMinLength 是否已赋值
+                     * @return PasswordMinLength 是否已赋值
+                     * 
+                     */
+                    bool PasswordMinLengthHasBeenSet() const;
+
+                    /**
+                     * 获取<p>密码必需字符类别</p>
+                     * @return PasswordRequiredCharacters <p>密码必需字符类别</p>
+                     * 
+                     */
+                    std::string GetPasswordRequiredCharacters() const;
+
+                    /**
+                     * 设置<p>密码必需字符类别</p>
+                     * @param _passwordRequiredCharacters <p>密码必需字符类别</p>
+                     * 
+                     */
+                    void SetPasswordRequiredCharacters(const std::string& _passwordRequiredCharacters);
+
+                    /**
+                     * 判断参数 PasswordRequiredCharacters 是否已赋值
+                     * @return PasswordRequiredCharacters 是否已赋值
+                     * 
+                     */
+                    bool PasswordRequiredCharactersHasBeenSet() const;
 
                     /**
                      * 获取<p>匿名用户请求上限</p>
@@ -488,6 +1412,216 @@ namespace TencentCloud
                     bool RateLimitVerifyHasBeenSet() const;
 
                     /**
+                     * 获取<p>允许加密断言</p>
+                     * @return SamlAllowEncryptedAssertions <p>允许加密断言</p>
+                     * 
+                     */
+                    bool GetSamlAllowEncryptedAssertions() const;
+
+                    /**
+                     * 设置<p>允许加密断言</p>
+                     * @param _samlAllowEncryptedAssertions <p>允许加密断言</p>
+                     * 
+                     */
+                    void SetSamlAllowEncryptedAssertions(const bool& _samlAllowEncryptedAssertions);
+
+                    /**
+                     * 判断参数 SamlAllowEncryptedAssertions 是否已赋值
+                     * @return SamlAllowEncryptedAssertions 是否已赋值
+                     * 
+                     */
+                    bool SamlAllowEncryptedAssertionsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用SAML</p>
+                     * @return SamlEnabled <p>启用SAML</p>
+                     * 
+                     */
+                    bool GetSamlEnabled() const;
+
+                    /**
+                     * 设置<p>启用SAML</p>
+                     * @param _samlEnabled <p>启用SAML</p>
+                     * 
+                     */
+                    void SetSamlEnabled(const bool& _samlEnabled);
+
+                    /**
+                     * 判断参数 SamlEnabled 是否已赋值
+                     * @return SamlEnabled 是否已赋值
+                     * 
+                     */
+                    bool SamlEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>SAML对外URL</p>
+                     * @return SamlExternalUrl <p>SAML对外URL</p>
+                     * 
+                     */
+                    std::string GetSamlExternalUrl() const;
+
+                    /**
+                     * 设置<p>SAML对外URL</p>
+                     * @param _samlExternalUrl <p>SAML对外URL</p>
+                     * 
+                     */
+                    void SetSamlExternalUrl(const std::string& _samlExternalUrl);
+
+                    /**
+                     * 判断参数 SamlExternalUrl 是否已赋值
+                     * @return SamlExternalUrl 是否已赋值
+                     * 
+                     */
+                    bool SamlExternalUrlHasBeenSet() const;
+
+                    /**
+                     * 获取<p>启用CAPTCHA</p>
+                     * @return SecurityCaptchaEnabled <p>启用CAPTCHA</p>
+                     * 
+                     */
+                    bool GetSecurityCaptchaEnabled() const;
+
+                    /**
+                     * 设置<p>启用CAPTCHA</p>
+                     * @param _securityCaptchaEnabled <p>启用CAPTCHA</p>
+                     * 
+                     */
+                    void SetSecurityCaptchaEnabled(const bool& _securityCaptchaEnabled);
+
+                    /**
+                     * 判断参数 SecurityCaptchaEnabled 是否已赋值
+                     * @return SecurityCaptchaEnabled 是否已赋值
+                     * 
+                     */
+                    bool SecurityCaptchaEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+                     * @return SecurityCaptchaProvider <p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+                     * 
+                     */
+                    std::string GetSecurityCaptchaProvider() const;
+
+                    /**
+                     * 设置<p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+                     * @param _securityCaptchaProvider <p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+                     * 
+                     */
+                    void SetSecurityCaptchaProvider(const std::string& _securityCaptchaProvider);
+
+                    /**
+                     * 判断参数 SecurityCaptchaProvider 是否已赋值
+                     * @return SecurityCaptchaProvider 是否已赋值
+                     * 
+                     */
+                    bool SecurityCaptchaProviderHasBeenSet() const;
+
+                    /**
+                     * 获取<p>CAPTCHA密钥(敏感)</p>
+                     * @return SecurityCaptchaSecret <p>CAPTCHA密钥(敏感)</p>
+                     * 
+                     */
+                    std::string GetSecurityCaptchaSecret() const;
+
+                    /**
+                     * 设置<p>CAPTCHA密钥(敏感)</p>
+                     * @param _securityCaptchaSecret <p>CAPTCHA密钥(敏感)</p>
+                     * 
+                     */
+                    void SetSecurityCaptchaSecret(const std::string& _securityCaptchaSecret);
+
+                    /**
+                     * 判断参数 SecurityCaptchaSecret 是否已赋值
+                     * @return SecurityCaptchaSecret 是否已赋值
+                     * 
+                     */
+                    bool SecurityCaptchaSecretHasBeenSet() const;
+
+                    /**
+                     * 获取<p>允许手动绑定identity</p>
+                     * @return SecurityManualLinkingEnabled <p>允许手动绑定identity</p>
+                     * 
+                     */
+                    bool GetSecurityManualLinkingEnabled() const;
+
+                    /**
+                     * 设置<p>允许手动绑定identity</p>
+                     * @param _securityManualLinkingEnabled <p>允许手动绑定identity</p>
+                     * 
+                     */
+                    void SetSecurityManualLinkingEnabled(const bool& _securityManualLinkingEnabled);
+
+                    /**
+                     * 判断参数 SecurityManualLinkingEnabled 是否已赋值
+                     * @return SecurityManualLinkingEnabled 是否已赋值
+                     * 
+                     */
+                    bool SecurityManualLinkingEnabledHasBeenSet() const;
+
+                    /**
+                     * 获取<p>refresh token复用窗口(秒)</p>
+                     * @return SecurityRefreshTokenReuseInterval <p>refresh token复用窗口(秒)</p>
+                     * 
+                     */
+                    int64_t GetSecurityRefreshTokenReuseInterval() const;
+
+                    /**
+                     * 设置<p>refresh token复用窗口(秒)</p>
+                     * @param _securityRefreshTokenReuseInterval <p>refresh token复用窗口(秒)</p>
+                     * 
+                     */
+                    void SetSecurityRefreshTokenReuseInterval(const int64_t& _securityRefreshTokenReuseInterval);
+
+                    /**
+                     * 判断参数 SecurityRefreshTokenReuseInterval 是否已赋值
+                     * @return SecurityRefreshTokenReuseInterval 是否已赋值
+                     * 
+                     */
+                    bool SecurityRefreshTokenReuseIntervalHasBeenSet() const;
+
+                    /**
+                     * 获取<p>SecurityUpdatePwdReAuth</p>
+                     * @return SecurityUpdatePwdReAuth <p>SecurityUpdatePwdReAuth</p>
+                     * 
+                     */
+                    bool GetSecurityUpdatePwdReAuth() const;
+
+                    /**
+                     * 设置<p>SecurityUpdatePwdReAuth</p>
+                     * @param _securityUpdatePwdReAuth <p>SecurityUpdatePwdReAuth</p>
+                     * 
+                     */
+                    void SetSecurityUpdatePwdReAuth(const bool& _securityUpdatePwdReAuth);
+
+                    /**
+                     * 判断参数 SecurityUpdatePwdReAuth 是否已赋值
+                     * @return SecurityUpdatePwdReAuth 是否已赋值
+                     * 
+                     */
+                    bool SecurityUpdatePwdReAuthHasBeenSet() const;
+
+                    /**
+                     * 获取<p>主站URL</p>
+                     * @return SiteUrl <p>主站URL</p>
+                     * 
+                     */
+                    std::string GetSiteUrl() const;
+
+                    /**
+                     * 设置<p>主站URL</p>
+                     * @param _siteUrl <p>主站URL</p>
+                     * 
+                     */
+                    void SetSiteUrl(const std::string& _siteUrl);
+
+                    /**
+                     * 判断参数 SiteUrl 是否已赋值
+                     * @return SiteUrl 是否已赋值
+                     * 
+                     */
+                    bool SiteUrlHasBeenSet() const;
+
+                    /**
                      * 获取<p>是否免短信验证直接确认手机号</p>
                      * @return SmsAUTOCONFIRM <p>是否免短信验证直接确认手机号</p>
                      * 
@@ -507,6 +1641,27 @@ namespace TencentCloud
                      * 
                      */
                     bool SmsAUTOCONFIRMHasBeenSet() const;
+
+                    /**
+                     * 获取<p>同一手机号最短发信间隔(秒)</p>
+                     * @return SmsMaxFrequency <p>同一手机号最短发信间隔(秒)</p>
+                     * 
+                     */
+                    int64_t GetSmsMaxFrequency() const;
+
+                    /**
+                     * 设置<p>同一手机号最短发信间隔(秒)</p>
+                     * @param _smsMaxFrequency <p>同一手机号最短发信间隔(秒)</p>
+                     * 
+                     */
+                    void SetSmsMaxFrequency(const int64_t& _smsMaxFrequency);
+
+                    /**
+                     * 判断参数 SmsMaxFrequency 是否已赋值
+                     * @return SmsMaxFrequency 是否已赋值
+                     * 
+                     */
+                    bool SmsMaxFrequencyHasBeenSet() const;
 
                     /**
                      * 获取<p>短信OTP过期时间(秒)</p>
@@ -1258,10 +2413,40 @@ namespace TencentCloud
                     bool m_externalEmailMagicLinkEnabledHasBeenSet;
 
                     /**
+                     * <p>github OAuth client id</p>
+                     */
+                    std::string m_externalGithubClientId;
+                    bool m_externalGithubClientIdHasBeenSet;
+
+                    /**
+                     * <p>github 启用开关</p>
+                     */
+                    bool m_externalGithubEnabled;
+                    bool m_externalGithubEnabledHasBeenSet;
+
+                    /**
+                     * <p>github OAuth client secret(敏感)</p>
+                     */
+                    std::string m_externalGithubSecret;
+                    bool m_externalGithubSecretHasBeenSet;
+
+                    /**
                      * <p>启用手机号登录</p>
                      */
                     bool m_externalPhoneEnabled;
                     bool m_externalPhoneEnabledHasBeenSet;
+
+                    /**
+                     * <p>OAuth默认回调URL</p>
+                     */
+                    std::string m_externalRedirectUrl;
+                    bool m_externalRedirectUrlHasBeenSet;
+
+                    /**
+                     * <p>JWT过期时间(秒)</p>
+                     */
+                    int64_t m_jwtExp;
+                    bool m_jwtExpHasBeenSet;
 
                     /**
                      * <p>允许未验证邮箱登录</p>
@@ -1292,6 +2477,240 @@ namespace TencentCloud
                      */
                     bool m_mailerSecureEmailChangeEnabled;
                     bool m_mailerSecureEmailChangeEnabledHasBeenSet;
+
+                    /**
+                     * <p>确认邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsConfirmation;
+                    bool m_mailerSubjectsConfirmationHasBeenSet;
+
+                    /**
+                     * <p>邮箱变更邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsEmailChange;
+                    bool m_mailerSubjectsEmailChangeHasBeenSet;
+
+                    /**
+                     * <p>邀请邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsInvite;
+                    bool m_mailerSubjectsInviteHasBeenSet;
+
+                    /**
+                     * <p>魔法链接邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsMagicLink;
+                    bool m_mailerSubjectsMagicLinkHasBeenSet;
+
+                    /**
+                     * <p>重认证邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsREAUTHENTICATION;
+                    bool m_mailerSubjectsREAUTHENTICATIONHasBeenSet;
+
+                    /**
+                     * <p>密码恢复邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsRecovery;
+                    bool m_mailerSubjectsRecoveryHasBeenSet;
+
+                    /**
+                     * <p>密码已变更通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsPasswordChangedNotification;
+                    bool m_mailerSubjectsPasswordChangedNotificationHasBeenSet;
+
+                    /**
+                     * <p>邮箱已变更通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsEmailChangedNotification;
+                    bool m_mailerSubjectsEmailChangedNotificationHasBeenSet;
+
+                    /**
+                     * <p>手机号已变更通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsPhoneChangedNotification;
+                    bool m_mailerSubjectsPhoneChangedNotificationHasBeenSet;
+
+                    /**
+                     * <p>身份已绑定通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsIdentityLinkedNotification;
+                    bool m_mailerSubjectsIdentityLinkedNotificationHasBeenSet;
+
+                    /**
+                     * <p>身份已解绑通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsIdentityUnLinkedNotification;
+                    bool m_mailerSubjectsIdentityUnLinkedNotificationHasBeenSet;
+
+                    /**
+                     * <p>MFA因子已绑定通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsMfaFactorEnrolledNotification;
+                    bool m_mailerSubjectsMfaFactorEnrolledNotificationHasBeenSet;
+
+                    /**
+                     * <p>MFA因子已解绑通知邮件主题</p>
+                     */
+                    std::string m_mailerSubjectsMfaFactorUnEnrolledNotification;
+                    bool m_mailerSubjectsMfaFactorUnEnrolledNotificationHasBeenSet;
+
+                    /**
+                     * <p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesConfirmationContent;
+                    bool m_mailerTemplatesConfirmationContentHasBeenSet;
+
+                    /**
+                     * <p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesEmailChangeContent;
+                    bool m_mailerTemplatesEmailChangeContentHasBeenSet;
+
+                    /**
+                     * <p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesInviteContent;
+                    bool m_mailerTemplatesInviteContentHasBeenSet;
+
+                    /**
+                     * <p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesMagicLinkContent;
+                    bool m_mailerTemplatesMagicLinkContentHasBeenSet;
+
+                    /**
+                     * <p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesREAUTHENTICATIONContent;
+                    bool m_mailerTemplatesREAUTHENTICATIONContentHasBeenSet;
+
+                    /**
+                     * <p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesRecoveryContent;
+                    bool m_mailerTemplatesRecoveryContentHasBeenSet;
+
+                    /**
+                     * <p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesPasswordChangedNotificationContent;
+                    bool m_mailerTemplatesPasswordChangedNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesEmailChangedNotificationContent;
+                    bool m_mailerTemplatesEmailChangedNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesPhoneChangedNotificationContent;
+                    bool m_mailerTemplatesPhoneChangedNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesIdentityLinkedNotificationContent;
+                    bool m_mailerTemplatesIdentityLinkedNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesIdentityUnLinkedNotificationContent;
+                    bool m_mailerTemplatesIdentityUnLinkedNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesMfaFactorEnrolledNotificationContent;
+                    bool m_mailerTemplatesMfaFactorEnrolledNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+                     */
+                    std::string m_mailerTemplatesMfaFactorUnEnrolledNotificationContent;
+                    bool m_mailerTemplatesMfaFactorUnEnrolledNotificationContentHasBeenSet;
+
+                    /**
+                     * <p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsPasswordChangedEnabled;
+                    bool m_mailerNotificationsPasswordChangedEnabledHasBeenSet;
+
+                    /**
+                     * <p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsEmailChangedEnabled;
+                    bool m_mailerNotificationsEmailChangedEnabledHasBeenSet;
+
+                    /**
+                     * <p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsPhoneChangedEnabled;
+                    bool m_mailerNotificationsPhoneChangedEnabledHasBeenSet;
+
+                    /**
+                     * <p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsIdentityLinkedEnabled;
+                    bool m_mailerNotificationsIdentityLinkedEnabledHasBeenSet;
+
+                    /**
+                     * <p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsIdentityUnLinkedEnabled;
+                    bool m_mailerNotificationsIdentityUnLinkedEnabledHasBeenSet;
+
+                    /**
+                     * <p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsMfaFactorEnrolledEnabled;
+                    bool m_mailerNotificationsMfaFactorEnrolledEnabledHasBeenSet;
+
+                    /**
+                     * <p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+                     */
+                    bool m_mailerNotificationsMfaFactorUnEnrolledEnabled;
+                    bool m_mailerNotificationsMfaFactorUnEnrolledEnabledHasBeenSet;
+
+                    /**
+                     * <p>确认邮件回跳URL相对路径</p>
+                     */
+                    std::string m_mailerUrlPathsConfirmation;
+                    bool m_mailerUrlPathsConfirmationHasBeenSet;
+
+                    /**
+                     * <p>邮箱变更邮件回跳URL相对路径</p>
+                     */
+                    std::string m_mailerUrlPathsEmailChange;
+                    bool m_mailerUrlPathsEmailChangeHasBeenSet;
+
+                    /**
+                     * <p>邀请邮件回跳URL相对路径</p>
+                     */
+                    std::string m_mailerUrlPathsInvite;
+                    bool m_mailerUrlPathsInviteHasBeenSet;
+
+                    /**
+                     * <p>密码恢复邮件回跳URL相对路径</p>
+                     */
+                    std::string m_mailerUrlPathsRecovery;
+                    bool m_mailerUrlPathsRecoveryHasBeenSet;
+
+                    /**
+                     * <p>密码最短长度</p>
+                     */
+                    int64_t m_passwordMinLength;
+                    bool m_passwordMinLengthHasBeenSet;
+
+                    /**
+                     * <p>密码必需字符类别</p>
+                     */
+                    std::string m_passwordRequiredCharacters;
+                    bool m_passwordRequiredCharactersHasBeenSet;
 
                     /**
                      * <p>匿名用户请求上限</p>
@@ -1330,10 +2749,76 @@ namespace TencentCloud
                     bool m_rateLimitVerifyHasBeenSet;
 
                     /**
+                     * <p>允许加密断言</p>
+                     */
+                    bool m_samlAllowEncryptedAssertions;
+                    bool m_samlAllowEncryptedAssertionsHasBeenSet;
+
+                    /**
+                     * <p>启用SAML</p>
+                     */
+                    bool m_samlEnabled;
+                    bool m_samlEnabledHasBeenSet;
+
+                    /**
+                     * <p>SAML对外URL</p>
+                     */
+                    std::string m_samlExternalUrl;
+                    bool m_samlExternalUrlHasBeenSet;
+
+                    /**
+                     * <p>启用CAPTCHA</p>
+                     */
+                    bool m_securityCaptchaEnabled;
+                    bool m_securityCaptchaEnabledHasBeenSet;
+
+                    /**
+                     * <p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+                     */
+                    std::string m_securityCaptchaProvider;
+                    bool m_securityCaptchaProviderHasBeenSet;
+
+                    /**
+                     * <p>CAPTCHA密钥(敏感)</p>
+                     */
+                    std::string m_securityCaptchaSecret;
+                    bool m_securityCaptchaSecretHasBeenSet;
+
+                    /**
+                     * <p>允许手动绑定identity</p>
+                     */
+                    bool m_securityManualLinkingEnabled;
+                    bool m_securityManualLinkingEnabledHasBeenSet;
+
+                    /**
+                     * <p>refresh token复用窗口(秒)</p>
+                     */
+                    int64_t m_securityRefreshTokenReuseInterval;
+                    bool m_securityRefreshTokenReuseIntervalHasBeenSet;
+
+                    /**
+                     * <p>SecurityUpdatePwdReAuth</p>
+                     */
+                    bool m_securityUpdatePwdReAuth;
+                    bool m_securityUpdatePwdReAuthHasBeenSet;
+
+                    /**
+                     * <p>主站URL</p>
+                     */
+                    std::string m_siteUrl;
+                    bool m_siteUrlHasBeenSet;
+
+                    /**
                      * <p>是否免短信验证直接确认手机号</p>
                      */
                     bool m_smsAUTOCONFIRM;
                     bool m_smsAUTOCONFIRMHasBeenSet;
+
+                    /**
+                     * <p>同一手机号最短发信间隔(秒)</p>
+                     */
+                    int64_t m_smsMaxFrequency;
+                    bool m_smsMaxFrequencyHasBeenSet;
 
                     /**
                      * <p>短信OTP过期时间(秒)</p>

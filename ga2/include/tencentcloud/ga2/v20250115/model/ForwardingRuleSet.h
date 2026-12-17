@@ -136,15 +136,15 @@ namespace TencentCloud
                     bool OriginSniHasBeenSet() const;
 
                     /**
-                     * 获取<p>回源Herder信息。</p>
-                     * @return OriginHeaders <p>回源Herder信息。</p>
+                     * 获取<p>回源Header信息。</p>
+                     * @return OriginHeaders <p>回源Header信息。</p>
                      * 
                      */
                     std::vector<OriginHeader> GetOriginHeaders() const;
 
                     /**
-                     * 设置<p>回源Herder信息。</p>
-                     * @param _originHeaders <p>回源Herder信息。</p>
+                     * 设置<p>回源Header信息。</p>
+                     * @param _originHeaders <p>回源Header信息。</p>
                      * 
                      */
                     void SetOriginHeaders(const std::vector<OriginHeader>& _originHeaders);
@@ -262,15 +262,15 @@ namespace TencentCloud
                     bool ForwardingRuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>源站响应头</p>
-                     * @return HideResponseHeaders <p>源站响应头</p>
+                     * 获取<p>删除源站响应头</p>
+                     * @return HideResponseHeaders <p>删除源站响应头</p>
                      * 
                      */
                     std::vector<HideResponseHeaders> GetHideResponseHeaders() const;
 
                     /**
-                     * 设置<p>源站响应头</p>
-                     * @param _hideResponseHeaders <p>源站响应头</p>
+                     * 设置<p>删除源站响应头</p>
+                     * @param _hideResponseHeaders <p>删除源站响应头</p>
                      * 
                      */
                     void SetHideResponseHeaders(const std::vector<HideResponseHeaders>& _hideResponseHeaders);
@@ -283,15 +283,15 @@ namespace TencentCloud
                     bool HideResponseHeadersHasBeenSet() const;
 
                     /**
-                     * 获取<p>删除源站响应头</p>
-                     * @return ResponseHeaders <p>删除源站响应头</p>
+                     * 获取<p>源站响应头</p>
+                     * @return ResponseHeaders <p>源站响应头</p>
                      * 
                      */
                     std::vector<ResponseHeaders> GetResponseHeaders() const;
 
                     /**
-                     * 设置<p>删除源站响应头</p>
-                     * @param _responseHeaders <p>删除源站响应头</p>
+                     * 设置<p>源站响应头</p>
+                     * @param _responseHeaders <p>源站响应头</p>
                      * 
                      */
                     void SetResponseHeaders(const std::vector<ResponseHeaders>& _responseHeaders);
@@ -330,7 +330,7 @@ namespace TencentCloud
                     bool m_originSniHasBeenSet;
 
                     /**
-                     * <p>回源Herder信息。</p>
+                     * <p>回源Header信息。</p>
                      */
                     std::vector<OriginHeader> m_originHeaders;
                     bool m_originHeadersHasBeenSet;
@@ -366,13 +366,13 @@ namespace TencentCloud
                     bool m_forwardingRuleIdHasBeenSet;
 
                     /**
-                     * <p>源站响应头</p>
+                     * <p>删除源站响应头</p>
                      */
                     std::vector<HideResponseHeaders> m_hideResponseHeaders;
                     bool m_hideResponseHeadersHasBeenSet;
 
                     /**
-                     * <p>删除源站响应头</p>
+                     * <p>源站响应头</p>
                      */
                     std::vector<ResponseHeaders> m_responseHeaders;
                     bool m_responseHeadersHasBeenSet;

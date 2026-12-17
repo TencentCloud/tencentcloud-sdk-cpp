@@ -28,7 +28,8 @@ UpdateCfsRuleRequest::UpdateCfsRuleRequest() :
     m_authClientIpHasBeenSet(false),
     m_rWPermissionHasBeenSet(false),
     m_userPermissionHasBeenSet(false),
-    m_priorityHasBeenSet(false)
+    m_priorityHasBeenSet(false),
+    m_ruleDescriptionHasBeenSet(false)
 {
 }
 
@@ -85,6 +86,14 @@ string UpdateCfsRuleRequest::ToJsonString() const
         string key = "Priority";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_priority, allocator);
+    }
+
+    if (m_ruleDescriptionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RuleDescription";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_ruleDescription.c_str(), allocator).Move(), allocator);
     }
 
 
@@ -189,6 +198,22 @@ void UpdateCfsRuleRequest::SetPriority(const int64_t& _priority)
 bool UpdateCfsRuleRequest::PriorityHasBeenSet() const
 {
     return m_priorityHasBeenSet;
+}
+
+string UpdateCfsRuleRequest::GetRuleDescription() const
+{
+    return m_ruleDescription;
+}
+
+void UpdateCfsRuleRequest::SetRuleDescription(const string& _ruleDescription)
+{
+    m_ruleDescription = _ruleDescription;
+    m_ruleDescriptionHasBeenSet = true;
+}
+
+bool UpdateCfsRuleRequest::RuleDescriptionHasBeenSet() const
+{
+    return m_ruleDescriptionHasBeenSet;
 }
 
 

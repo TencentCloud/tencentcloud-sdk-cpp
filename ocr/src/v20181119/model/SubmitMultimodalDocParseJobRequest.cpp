@@ -31,7 +31,8 @@ SubmitMultimodalDocParseJobRequest::SubmitMultimodalDocParseJobRequest() :
     m_fileStartPageNumberHasBeenSet(false),
     m_fileEndPageNumberHasBeenSet(false),
     m_taskTypeHasBeenSet(false),
-    m_enableTableCellCoordHasBeenSet(false)
+    m_enableTableCellCoordHasBeenSet(false),
+    m_markdownImageResponseTypeHasBeenSet(false)
 {
 }
 
@@ -112,6 +113,14 @@ string SubmitMultimodalDocParseJobRequest::ToJsonString() const
         string key = "EnableTableCellCoord";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_enableTableCellCoord, allocator);
+    }
+
+    if (m_markdownImageResponseTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MarkdownImageResponseType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_markdownImageResponseType, allocator);
     }
 
 
@@ -264,6 +273,22 @@ void SubmitMultimodalDocParseJobRequest::SetEnableTableCellCoord(const bool& _en
 bool SubmitMultimodalDocParseJobRequest::EnableTableCellCoordHasBeenSet() const
 {
     return m_enableTableCellCoordHasBeenSet;
+}
+
+int64_t SubmitMultimodalDocParseJobRequest::GetMarkdownImageResponseType() const
+{
+    return m_markdownImageResponseType;
+}
+
+void SubmitMultimodalDocParseJobRequest::SetMarkdownImageResponseType(const int64_t& _markdownImageResponseType)
+{
+    m_markdownImageResponseType = _markdownImageResponseType;
+    m_markdownImageResponseTypeHasBeenSet = true;
+}
+
+bool SubmitMultimodalDocParseJobRequest::MarkdownImageResponseTypeHasBeenSet() const
+{
+    return m_markdownImageResponseTypeHasBeenSet;
 }
 
 

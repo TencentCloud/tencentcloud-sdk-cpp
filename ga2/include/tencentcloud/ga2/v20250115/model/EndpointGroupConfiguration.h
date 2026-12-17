@@ -24,7 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
-#include <tencentcloud/ga2/v20250115/model/EndpointConfigurations.h>
+#include <tencentcloud/ga2/v20250115/model/EndpointConfigurationInfo.h>
 #include <tencentcloud/ga2/v20250115/model/PortOverride.h>
 
 
@@ -95,14 +95,14 @@ namespace TencentCloud
                      * @return EndpointConfigurations <p>终端节点配置。</p>
                      * 
                      */
-                    std::vector<EndpointConfigurations> GetEndpointConfigurations() const;
+                    std::vector<EndpointConfigurationInfo> GetEndpointConfigurations() const;
 
                     /**
                      * 设置<p>终端节点配置。</p>
                      * @param _endpointConfigurations <p>终端节点配置。</p>
                      * 
                      */
-                    void SetEndpointConfigurations(const std::vector<EndpointConfigurations>& _endpointConfigurations);
+                    void SetEndpointConfigurations(const std::vector<EndpointConfigurationInfo>& _endpointConfigurations);
 
                     /**
                      * 判断参数 EndpointConfigurations 是否已赋值
@@ -548,7 +548,7 @@ namespace TencentCloud
                     /**
                      * <p>终端节点配置。</p>
                      */
-                    std::vector<EndpointConfigurations> m_endpointConfigurations;
+                    std::vector<EndpointConfigurationInfo> m_endpointConfigurations;
                     bool m_endpointConfigurationsHasBeenSet;
 
                     /**

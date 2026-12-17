@@ -23,6 +23,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailPolicyBinding.h
   include/tencentcloud/cngw/v20230418/model/AIGWRedisConfig.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailBindableResource.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWLLMModelBillingCatalogsResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWIntentRoute.h
   include/tencentcloud/cngw/v20230418/model/AIGWTimeWindowConfig.h
   include/tencentcloud/cngw/v20230418/model/AIGWBasicCredentialConfig.h
@@ -35,7 +36,6 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/KeyValue.h
   include/tencentcloud/cngw/v20230418/model/AIGWLLMCacheConfig.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwAIServiceSourceList.h
-  include/tencentcloud/cngw/v20230418/model/AIGWAllowedModel.h
   include/tencentcloud/cngw/v20230418/model/AIGWACLSubject.h
   include/tencentcloud/cngw/v20230418/model/AIGWDBMappingConfig.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayMCPRouteRequest.h
@@ -43,8 +43,10 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWMCPServerList.h
   include/tencentcloud/cngw/v20230418/model/AIGWJWTCredentialConfig.h
+  include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelPriceListRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWOIDCAuthPluginConfig.h
+  include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolRequest.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailPolicyFilter.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayLLMModelAPIRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesResponse.h
@@ -66,6 +68,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/AIGWCreateMCPRouteResult.h
   include/tencentcloud/cngw/v20230418/model/KVMapping.h
   include/tencentcloud/cngw/v20230418/model/ApplyCloudNativeAPIGatewayLLMCacheRequest.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWMAGListRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWTokenLengthRoute.h
   include/tencentcloud/cngw/v20230418/model/ExportAIGWCustomGuardrailHitsRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolVersionListRequest.h
@@ -74,9 +77,10 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/RollbackCloudNativeAPIGatewayMCPToolVersionRequest.h
   include/tencentcloud/cngw/v20230418/model/CreateAIGWCustomGuardrailPolicyRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewaySecretKeyResponse.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelPriceCreationResult.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWQuotaDetail.h
-  include/tencentcloud/cngw/v20230418/model/ListFilter.h
+  include/tencentcloud/cngw/v20230418/model/AIGWCacheAwareRouteConfig.h
   include/tencentcloud/cngw/v20230418/model/AIGWModifyAIServiceSourceResult.h
   include/tencentcloud/cngw/v20230418/model/AIGWConsumerGroupAIQuotaAllocationResult.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerStatusRequest.h
@@ -87,6 +91,8 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailPolicyResult.h
   include/tencentcloud/cngw/v20230418/model/AIGWSimpleSecretKey.h
   include/tencentcloud/cngw/v20230418/model/ModifyAIGWLLMModelAPIIPRestrictionRequest.h
+  include/tencentcloud/cngw/v20230418/model/AIGWOfficialModelPriceItem.h
+  include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelPriceListResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesRequest.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolImportResult.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailHitsRequest.h
@@ -100,7 +106,9 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/KongServiceRoute.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolList.h
   include/tencentcloud/cngw/v20230418/model/AIGWOAuthCredentialConfig.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelBillingItemDefinition.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaListResponse.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWLLMModelBillingCatalogsRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWExactCacheConfig.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolVersionListResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerListRequest.h
@@ -116,18 +124,19 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/ModifyAIGWLLMModelAPIIPRestrictionResponse.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMCacheResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailPolicyListRequest.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailPolicyResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWGatewayVerifyConfig.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayMCPToolRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelServicesResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewaySecretKeyListResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWLLMTokenUsageItem.h
   include/tencentcloud/cngw/v20230418/model/AIGWRouteSessionAffinityConfig.h
-  include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWFallbackServiceItem.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayIPRestrictionRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayConsumerResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWKVMatch.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerAuthResponse.h
+  include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayLLMModelPriceRequest.h
   include/tencentcloud/cngw/v20230418/model/RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest.h
   include/tencentcloud/cngw/v20230418/model/CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy.h
   include/tencentcloud/cngw/v20230418/model/AddCloudNativeAPIGatewayConsumerInGroupResponse.h
@@ -138,13 +147,15 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/CNAPIGwSecretKey.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayLLMModelAPIResponse.h
   include/tencentcloud/cngw/v20230418/model/KongServicePreview.h
+  include/tencentcloud/cngw/v20230418/model/AIGWMAGList.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayLLMModelServiceResponse.h
   include/tencentcloud/cngw/v20230418/model/UpdateCloudNativeAPIGatewayMCPToolsRequest.h
   include/tencentcloud/cngw/v20230418/model/RemoveCloudNativeAPIGatewayConsumerInGroupRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWHeaderRule.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelPriceBillingItem.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWCustomHeaderCredentialConfig.h
-  include/tencentcloud/cngw/v20230418/model/AIGWAISourceProbeInfo.h
+  include/tencentcloud/cngw/v20230418/model/KongUpstreamInfo.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerACLRequest.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailPolicy.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPRouteResponse.h
@@ -159,6 +170,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/AIGWMCPUpstreamInfoDetail.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailAuthConfigPatch.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailFilterConfig.h
+  include/tencentcloud/cngw/v20230418/model/AIGWModelPriceDefaultPrice.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaAllocationResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWMCPToolVersion.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailResourceRef.h
@@ -173,6 +185,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolACLRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWHealthCheckSetting.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPRouteRequest.h
+  include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelPriceRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWModifyAIQuotaResult.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolVersionResponse.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaRequest.h
@@ -187,6 +200,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/ExportAIGWCustomGuardrailHitsResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWAuthModelScopeItem.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailDecisionConfigInput.h
+  include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayLLMModelPriceResponse.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIQuotaRequest.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailAuthConfigInput.h
   include/tencentcloud/cngw/v20230418/model/AIGWTokenLengthRouteRule.h
@@ -197,8 +211,9 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerAuthRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWConsumerGroupAIQuotaListRequest.h
   include/tencentcloud/cngw/v20230418/model/AddCloudNativeAPIGatewayConsumerGroupAuthRequest.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelPriceProvider.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayMCPToolResponse.h
-  include/tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolPreview.h
+  include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaResponse.h
   include/tencentcloud/cngw/v20230418/model/DeleteAIGWCustomGuardrailPolicyResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWLLMModelAPIIPRestrictionResponse.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayIPRestrictionResponse.h
@@ -207,6 +222,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/CompareCloudNativeAPIGatewayMCPToolVersionResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWMCPUpstreamInfo.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolRequest.h
+  include/tencentcloud/cngw/v20230418/model/CreateAIGWMAGRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesResult.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewaySecretKeyValueRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWLatencyPriorityRouteRule.h
@@ -214,8 +230,9 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWLLMModelAPIIPRestrictionRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewaySecretKeyResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWLLMCacheConfigList.h
+  include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayMCPServerRequest.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewaySecretKeyResponse.h
-  include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailPolicyResponse.h
+  include/tencentcloud/cngw/v20230418/model/AIGWAllowedModel.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayConsumerGroupRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWMCPToolDBParam.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailBindableResourcesResponse.h
@@ -239,6 +256,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailCapabilityLimits.h
   include/tencentcloud/cngw/v20230418/model/CheckCloudNativeAPIGatewayAIQuotaConflictRequest.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIServiceSourceResponse.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelPriceTier.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPRouteStatusResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWSmartBalanceConfig.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolACLListRequest.h
@@ -271,6 +289,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayAIQuotaRequest.h
   include/tencentcloud/cngw/v20230418/model/ModifyAIGWCustomGuardrailPolicyResponse.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewaySecretKeyRequest.h
+  include/tencentcloud/cngw/v20230418/model/DeleteAIGWMAGRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWMCPToolACLItem.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMTokenUsageStatisticsResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayAIQuotaListRequest.h
@@ -282,6 +301,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPServerRequest.h
   include/tencentcloud/cngw/v20230418/model/CloudNativeAPIGatewayLLMModelFallbackRule.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayMCPRouteResponse.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWMAGRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIServiceSourceResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelAPIRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMCacheRequest.h
@@ -291,25 +311,30 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/AIGWPriorityScheduleConfig.h
   include/tencentcloud/cngw/v20230418/model/AIGWMCPServerParamRewriteConfig.h
   include/tencentcloud/cngw/v20230418/model/AIGWLatencyPriorityConfig.h
-  include/tencentcloud/cngw/v20230418/model/KongUpstreamInfo.h
+  include/tencentcloud/cngw/v20230418/model/AIGWAISourceProbeInfo.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolStatusRequest.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayConsumerResponse.h
   include/tencentcloud/cngw/v20230418/model/CloudNativeAPIGatewayLLMModelParamCheckInfo.h
   include/tencentcloud/cngw/v20230418/model/AIGWAKSKCredentialConfig.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayAIServiceSourceRequest.h
+  include/tencentcloud/cngw/v20230418/model/ModifyAIGWMAGResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerAuthRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelServiceRequest.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelBillingCatalog.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolImportTaskRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayConsumerGroupResponse.h
+  include/tencentcloud/cngw/v20230418/model/AIGWMAGInfo.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolVersionRequest.h
   include/tencentcloud/cngw/v20230418/model/BindCloudNativeAPIGatewaySecretKeyResponse.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwSecretKeyList.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailHitsResult.h
-  include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayMCPServerRequest.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelBillingCatalogsResult.h
+  include/tencentcloud/cngw/v20230418/model/ModifyAIGWMAGRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWOAuthAuthPluginConfig.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolResponse.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailBehaviorConfigInput.h
+  include/tencentcloud/cngw/v20230418/model/Filter.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayIPRestrictionRequest.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailDecisionConfigPatch.h
   include/tencentcloud/cngw/v20230418/model/AIGWLengthLimitConfig.h
@@ -319,17 +344,21 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/AIGWMCPServerParamRewriteRule.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerAuthResponse.h
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewaySecretKeyRequest.h
+  include/tencentcloud/cngw/v20230418/model/CreateAIGWMAGResponse.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwConsumer.h
+  include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayLLMModelPriceRequest.h
+  include/tencentcloud/cngw/v20230418/model/AIGWModelPriceTimePeriodItem.h
   include/tencentcloud/cngw/v20230418/model/DescribeAIGWCustomGuardrailBindableResourcesRequest.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayLLMModelServiceRequest.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayAIQuotaResponse.h
-  include/tencentcloud/cngw/v20230418/model/AIGWCacheAwareRouteConfig.h
+  include/tencentcloud/cngw/v20230418/model/ListFilter.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolParam.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerACLResponse.h
   include/tencentcloud/cngw/v20230418/model/CreateOrModifyCloudNativeAPIGatewayIPRestrictionResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWJWTAuthPluginConfig.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolImportTaskResult.h
   include/tencentcloud/cngw/v20230418/model/AIGWModelRewriteRule.h
+  include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayLLMModelPriceResponse.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailServiceConfigInput.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIQuotaResponse.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayConsumerRequest.h
@@ -339,7 +368,7 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayMCPServerResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWModelScope.h
   include/tencentcloud/cngw/v20230418/model/CNAPIGwParseMCPToolsResult.h
-  include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolRequest.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWMAGListResponse.h
   include/tencentcloud/cngw/v20230418/model/ListCloudNativeAPIGatewayLLMModelAPI.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPRouteListResponse.h
   include/tencentcloud/cngw/v20230418/model/AutoSecretKey.h
@@ -353,12 +382,15 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/DescribeKongIpRestrictionResult.h
   include/tencentcloud/cngw/v20230418/model/AIGWVDBConfig.h
   include/tencentcloud/cngw/v20230418/model/AIGWCommonResult.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelPrice.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolACLListResponse.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailFieldMapping.h
   include/tencentcloud/cngw/v20230418/model/AIGWLLMTokenUsageStatisticsResult.h
   include/tencentcloud/cngw/v20230418/model/CustomGuardrailServiceConfigPatch.h
+  include/tencentcloud/cngw/v20230418/model/DescribeAIGWMAGResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWAutoRouteRule.h
   include/tencentcloud/cngw/v20230418/model/AIGWModelTimeWindow.h
+  include/tencentcloud/cngw/v20230418/model/DeleteAIGWMAGResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheRequest.h
   include/tencentcloud/cngw/v20230418/model/CompareCloudNativeAPIGatewayMCPToolVersionRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWESConfig.h
@@ -369,7 +401,8 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelAPIResponse.h
   include/tencentcloud/cngw/v20230418/model/UnbindCloudNativeAPIGatewaySecretKeyResponse.h
   include/tencentcloud/cngw/v20230418/model/AIGWLLMTokenUsageListResult.h
-  include/tencentcloud/cngw/v20230418/model/Filter.h
+  include/tencentcloud/cngw/v20230418/model/CNAPIGwMCPToolPreview.h
+  include/tencentcloud/cngw/v20230418/model/AIGWLLMModelPriceListResult.h
   include/tencentcloud/cngw/v20230418/model/ModifyCloudNativeAPIGatewayConsumerGroupResponse.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheListRequest.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayAIQuotaRequest.h
@@ -384,9 +417,11 @@ set(cngw_public_header_model
   include/tencentcloud/cngw/v20230418/model/AIGWAutoRouteConfig.h
   include/tencentcloud/cngw/v20230418/model/CreateCloudNativeAPIGatewayAIServiceSourceRequest.h
   include/tencentcloud/cngw/v20230418/model/DeleteAIGWCustomGuardrailPolicyResult.h
+  include/tencentcloud/cngw/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelPriceResponse.h
   include/tencentcloud/cngw/v20230418/model/UnbindCloudNativeAPIGatewaySecretKeyRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWTimeWindowRule.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolListResponse.h
+  include/tencentcloud/cngw/v20230418/model/AIGWMAGDetail.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayConsumerRequest.h
   include/tencentcloud/cngw/v20230418/model/AIGWTopConsumersItem.h
   include/tencentcloud/cngw/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerRequest.h
@@ -408,6 +443,7 @@ set(cngw_src
   src/v20230418/model/CustomGuardrailPolicyBinding.cpp
   src/v20230418/model/AIGWRedisConfig.cpp
   src/v20230418/model/CustomGuardrailBindableResource.cpp
+  src/v20230418/model/DescribeAIGWLLMModelBillingCatalogsResponse.cpp
   src/v20230418/model/AIGWIntentRoute.cpp
   src/v20230418/model/AIGWTimeWindowConfig.cpp
   src/v20230418/model/AIGWBasicCredentialConfig.cpp
@@ -420,7 +456,6 @@ set(cngw_src
   src/v20230418/model/KeyValue.cpp
   src/v20230418/model/AIGWLLMCacheConfig.cpp
   src/v20230418/model/CNAPIGwAIServiceSourceList.cpp
-  src/v20230418/model/AIGWAllowedModel.cpp
   src/v20230418/model/AIGWACLSubject.cpp
   src/v20230418/model/AIGWDBMappingConfig.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayMCPRouteRequest.cpp
@@ -428,8 +463,10 @@ set(cngw_src
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerRequest.cpp
   src/v20230418/model/AIGWMCPServerList.cpp
   src/v20230418/model/AIGWJWTCredentialConfig.cpp
+  src/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelPriceListRequest.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest.cpp
   src/v20230418/model/AIGWOIDCAuthPluginConfig.cpp
+  src/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolRequest.cpp
   src/v20230418/model/CustomGuardrailPolicyFilter.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayLLMModelAPIRequest.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesResponse.cpp
@@ -451,6 +488,7 @@ set(cngw_src
   src/v20230418/model/AIGWCreateMCPRouteResult.cpp
   src/v20230418/model/KVMapping.cpp
   src/v20230418/model/ApplyCloudNativeAPIGatewayLLMCacheRequest.cpp
+  src/v20230418/model/DescribeAIGWMAGListRequest.cpp
   src/v20230418/model/AIGWTokenLengthRoute.cpp
   src/v20230418/model/ExportAIGWCustomGuardrailHitsRequest.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolVersionListRequest.cpp
@@ -459,9 +497,10 @@ set(cngw_src
   src/v20230418/model/RollbackCloudNativeAPIGatewayMCPToolVersionRequest.cpp
   src/v20230418/model/CreateAIGWCustomGuardrailPolicyRequest.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewaySecretKeyResponse.cpp
+  src/v20230418/model/AIGWLLMModelPriceCreationResult.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolRequest.cpp
   src/v20230418/model/AIGWQuotaDetail.cpp
-  src/v20230418/model/ListFilter.cpp
+  src/v20230418/model/AIGWCacheAwareRouteConfig.cpp
   src/v20230418/model/AIGWModifyAIServiceSourceResult.cpp
   src/v20230418/model/AIGWConsumerGroupAIQuotaAllocationResult.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerStatusRequest.cpp
@@ -472,6 +511,8 @@ set(cngw_src
   src/v20230418/model/DescribeAIGWCustomGuardrailPolicyResult.cpp
   src/v20230418/model/AIGWSimpleSecretKey.cpp
   src/v20230418/model/ModifyAIGWLLMModelAPIIPRestrictionRequest.cpp
+  src/v20230418/model/AIGWOfficialModelPriceItem.cpp
+  src/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelPriceListResponse.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesRequest.cpp
   src/v20230418/model/CNAPIGwMCPToolImportResult.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailHitsRequest.cpp
@@ -485,7 +526,9 @@ set(cngw_src
   src/v20230418/model/KongServiceRoute.cpp
   src/v20230418/model/CNAPIGwMCPToolList.cpp
   src/v20230418/model/AIGWOAuthCredentialConfig.cpp
+  src/v20230418/model/AIGWLLMModelBillingItemDefinition.cpp
   src/v20230418/model/DescribeAIGWConsumerGroupAIQuotaListResponse.cpp
+  src/v20230418/model/DescribeAIGWLLMModelBillingCatalogsRequest.cpp
   src/v20230418/model/AIGWExactCacheConfig.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolVersionListResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerListRequest.cpp
@@ -501,18 +544,19 @@ set(cngw_src
   src/v20230418/model/ModifyAIGWLLMModelAPIIPRestrictionResponse.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayLLMCacheResponse.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailPolicyListRequest.cpp
+  src/v20230418/model/DescribeAIGWCustomGuardrailPolicyResponse.cpp
   src/v20230418/model/AIGWGatewayVerifyConfig.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayMCPToolRequest.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelServicesResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewaySecretKeyListResponse.cpp
   src/v20230418/model/AIGWLLMTokenUsageItem.cpp
   src/v20230418/model/AIGWRouteSessionAffinityConfig.cpp
-  src/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaResponse.cpp
   src/v20230418/model/AIGWFallbackServiceItem.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayIPRestrictionRequest.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayConsumerResponse.cpp
   src/v20230418/model/AIGWKVMatch.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerAuthResponse.cpp
+  src/v20230418/model/ModifyCloudNativeAPIGatewayLLMModelPriceRequest.cpp
   src/v20230418/model/RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest.cpp
   src/v20230418/model/CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy.cpp
   src/v20230418/model/AddCloudNativeAPIGatewayConsumerInGroupResponse.cpp
@@ -523,13 +567,15 @@ set(cngw_src
   src/v20230418/model/CNAPIGwSecretKey.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayLLMModelAPIResponse.cpp
   src/v20230418/model/KongServicePreview.cpp
+  src/v20230418/model/AIGWMAGList.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayLLMModelServiceResponse.cpp
   src/v20230418/model/UpdateCloudNativeAPIGatewayMCPToolsRequest.cpp
   src/v20230418/model/RemoveCloudNativeAPIGatewayConsumerInGroupRequest.cpp
   src/v20230418/model/AIGWHeaderRule.cpp
+  src/v20230418/model/AIGWLLMModelPriceBillingItem.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse.cpp
   src/v20230418/model/AIGWCustomHeaderCredentialConfig.cpp
-  src/v20230418/model/AIGWAISourceProbeInfo.cpp
+  src/v20230418/model/KongUpstreamInfo.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerACLRequest.cpp
   src/v20230418/model/CustomGuardrailPolicy.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPRouteResponse.cpp
@@ -544,6 +590,7 @@ set(cngw_src
   src/v20230418/model/AIGWMCPUpstreamInfoDetail.cpp
   src/v20230418/model/CustomGuardrailAuthConfigPatch.cpp
   src/v20230418/model/CustomGuardrailFilterConfig.cpp
+  src/v20230418/model/AIGWModelPriceDefaultPrice.cpp
   src/v20230418/model/DescribeAIGWConsumerGroupAIQuotaAllocationResponse.cpp
   src/v20230418/model/AIGWMCPToolVersion.cpp
   src/v20230418/model/CustomGuardrailResourceRef.cpp
@@ -558,6 +605,7 @@ set(cngw_src
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolACLRequest.cpp
   src/v20230418/model/AIGWHealthCheckSetting.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPRouteRequest.cpp
+  src/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelPriceRequest.cpp
   src/v20230418/model/AIGWModifyAIQuotaResult.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolVersionResponse.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaRequest.cpp
@@ -572,6 +620,7 @@ set(cngw_src
   src/v20230418/model/ExportAIGWCustomGuardrailHitsResponse.cpp
   src/v20230418/model/AIGWAuthModelScopeItem.cpp
   src/v20230418/model/CustomGuardrailDecisionConfigInput.cpp
+  src/v20230418/model/CreateCloudNativeAPIGatewayLLMModelPriceResponse.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayAIQuotaRequest.cpp
   src/v20230418/model/CustomGuardrailAuthConfigInput.cpp
   src/v20230418/model/AIGWTokenLengthRouteRule.cpp
@@ -582,8 +631,9 @@ set(cngw_src
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerAuthRequest.cpp
   src/v20230418/model/DescribeAIGWConsumerGroupAIQuotaListRequest.cpp
   src/v20230418/model/AddCloudNativeAPIGatewayConsumerGroupAuthRequest.cpp
+  src/v20230418/model/AIGWLLMModelPriceProvider.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayMCPToolResponse.cpp
-  src/v20230418/model/CNAPIGwMCPToolPreview.cpp
+  src/v20230418/model/DeleteCloudNativeAPIGatewayAIQuotaResponse.cpp
   src/v20230418/model/DeleteAIGWCustomGuardrailPolicyResponse.cpp
   src/v20230418/model/DescribeAIGWLLMModelAPIIPRestrictionResponse.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayIPRestrictionResponse.cpp
@@ -592,6 +642,7 @@ set(cngw_src
   src/v20230418/model/CompareCloudNativeAPIGatewayMCPToolVersionResponse.cpp
   src/v20230418/model/AIGWMCPUpstreamInfo.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolRequest.cpp
+  src/v20230418/model/CreateAIGWMAGRequest.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailCapabilitiesResult.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewaySecretKeyValueRequest.cpp
   src/v20230418/model/AIGWLatencyPriorityRouteRule.cpp
@@ -599,8 +650,9 @@ set(cngw_src
   src/v20230418/model/DescribeAIGWLLMModelAPIIPRestrictionRequest.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewaySecretKeyResponse.cpp
   src/v20230418/model/AIGWLLMCacheConfigList.cpp
+  src/v20230418/model/CreateCloudNativeAPIGatewayMCPServerRequest.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewaySecretKeyResponse.cpp
-  src/v20230418/model/DescribeAIGWCustomGuardrailPolicyResponse.cpp
+  src/v20230418/model/AIGWAllowedModel.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayConsumerGroupRequest.cpp
   src/v20230418/model/AIGWMCPToolDBParam.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailBindableResourcesResponse.cpp
@@ -624,6 +676,7 @@ set(cngw_src
   src/v20230418/model/CustomGuardrailCapabilityLimits.cpp
   src/v20230418/model/CheckCloudNativeAPIGatewayAIQuotaConflictRequest.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayAIServiceSourceResponse.cpp
+  src/v20230418/model/AIGWLLMModelPriceTier.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPRouteStatusResponse.cpp
   src/v20230418/model/AIGWSmartBalanceConfig.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolACLListRequest.cpp
@@ -656,6 +709,7 @@ set(cngw_src
   src/v20230418/model/ModifyCloudNativeAPIGatewayAIQuotaRequest.cpp
   src/v20230418/model/ModifyAIGWCustomGuardrailPolicyResponse.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewaySecretKeyRequest.cpp
+  src/v20230418/model/DeleteAIGWMAGRequest.cpp
   src/v20230418/model/AIGWMCPToolACLItem.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMTokenUsageStatisticsResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayAIQuotaListRequest.cpp
@@ -667,6 +721,7 @@ set(cngw_src
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPServerRequest.cpp
   src/v20230418/model/CloudNativeAPIGatewayLLMModelFallbackRule.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayMCPRouteResponse.cpp
+  src/v20230418/model/DescribeAIGWMAGRequest.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayAIServiceSourceResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMModelAPIRequest.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayLLMCacheRequest.cpp
@@ -676,25 +731,30 @@ set(cngw_src
   src/v20230418/model/AIGWPriorityScheduleConfig.cpp
   src/v20230418/model/AIGWMCPServerParamRewriteConfig.cpp
   src/v20230418/model/AIGWLatencyPriorityConfig.cpp
-  src/v20230418/model/KongUpstreamInfo.cpp
+  src/v20230418/model/AIGWAISourceProbeInfo.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolStatusRequest.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayConsumerResponse.cpp
   src/v20230418/model/CloudNativeAPIGatewayLLMModelParamCheckInfo.cpp
   src/v20230418/model/AIGWAKSKCredentialConfig.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayAIServiceSourceRequest.cpp
+  src/v20230418/model/ModifyAIGWMAGResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerAuthRequest.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelServiceRequest.cpp
+  src/v20230418/model/AIGWLLMModelBillingCatalog.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolImportTaskRequest.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayConsumerGroupResponse.cpp
+  src/v20230418/model/AIGWMAGInfo.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolVersionRequest.cpp
   src/v20230418/model/BindCloudNativeAPIGatewaySecretKeyResponse.cpp
   src/v20230418/model/CNAPIGwSecretKeyList.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPToolResponse.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailHitsResult.cpp
-  src/v20230418/model/CreateCloudNativeAPIGatewayMCPServerRequest.cpp
+  src/v20230418/model/AIGWLLMModelBillingCatalogsResult.cpp
+  src/v20230418/model/ModifyAIGWMAGRequest.cpp
   src/v20230418/model/AIGWOAuthAuthPluginConfig.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolResponse.cpp
   src/v20230418/model/CustomGuardrailBehaviorConfigInput.cpp
+  src/v20230418/model/Filter.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewayIPRestrictionRequest.cpp
   src/v20230418/model/CustomGuardrailDecisionConfigPatch.cpp
   src/v20230418/model/AIGWLengthLimitConfig.cpp
@@ -704,17 +764,21 @@ set(cngw_src
   src/v20230418/model/AIGWMCPServerParamRewriteRule.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerAuthResponse.cpp
   src/v20230418/model/DeleteCloudNativeAPIGatewaySecretKeyRequest.cpp
+  src/v20230418/model/CreateAIGWMAGResponse.cpp
   src/v20230418/model/CNAPIGwConsumer.cpp
+  src/v20230418/model/CreateCloudNativeAPIGatewayLLMModelPriceRequest.cpp
+  src/v20230418/model/AIGWModelPriceTimePeriodItem.cpp
   src/v20230418/model/DescribeAIGWCustomGuardrailBindableResourcesRequest.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayLLMModelServiceRequest.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayAIQuotaResponse.cpp
-  src/v20230418/model/AIGWCacheAwareRouteConfig.cpp
+  src/v20230418/model/ListFilter.cpp
   src/v20230418/model/CNAPIGwMCPToolParam.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayMCPServerACLResponse.cpp
   src/v20230418/model/CreateOrModifyCloudNativeAPIGatewayIPRestrictionResponse.cpp
   src/v20230418/model/AIGWJWTAuthPluginConfig.cpp
   src/v20230418/model/CNAPIGwMCPToolImportTaskResult.cpp
   src/v20230418/model/AIGWModelRewriteRule.cpp
+  src/v20230418/model/ModifyCloudNativeAPIGatewayLLMModelPriceResponse.cpp
   src/v20230418/model/CustomGuardrailServiceConfigInput.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayAIQuotaResponse.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayConsumerRequest.cpp
@@ -724,7 +788,7 @@ set(cngw_src
   src/v20230418/model/DeleteCloudNativeAPIGatewayMCPServerResponse.cpp
   src/v20230418/model/AIGWModelScope.cpp
   src/v20230418/model/CNAPIGwParseMCPToolsResult.cpp
-  src/v20230418/model/ModifyCloudNativeAPIGatewayMCPToolRequest.cpp
+  src/v20230418/model/DescribeAIGWMAGListResponse.cpp
   src/v20230418/model/ListCloudNativeAPIGatewayLLMModelAPI.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPRouteListResponse.cpp
   src/v20230418/model/AutoSecretKey.cpp
@@ -738,12 +802,15 @@ set(cngw_src
   src/v20230418/model/DescribeKongIpRestrictionResult.cpp
   src/v20230418/model/AIGWVDBConfig.cpp
   src/v20230418/model/AIGWCommonResult.cpp
+  src/v20230418/model/AIGWLLMModelPrice.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolACLListResponse.cpp
   src/v20230418/model/CustomGuardrailFieldMapping.cpp
   src/v20230418/model/AIGWLLMTokenUsageStatisticsResult.cpp
   src/v20230418/model/CustomGuardrailServiceConfigPatch.cpp
+  src/v20230418/model/DescribeAIGWMAGResponse.cpp
   src/v20230418/model/AIGWAutoRouteRule.cpp
   src/v20230418/model/AIGWModelTimeWindow.cpp
+  src/v20230418/model/DeleteAIGWMAGResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheRequest.cpp
   src/v20230418/model/CompareCloudNativeAPIGatewayMCPToolVersionRequest.cpp
   src/v20230418/model/AIGWESConfig.cpp
@@ -754,7 +821,8 @@ set(cngw_src
   src/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelAPIResponse.cpp
   src/v20230418/model/UnbindCloudNativeAPIGatewaySecretKeyResponse.cpp
   src/v20230418/model/AIGWLLMTokenUsageListResult.cpp
-  src/v20230418/model/Filter.cpp
+  src/v20230418/model/CNAPIGwMCPToolPreview.cpp
+  src/v20230418/model/AIGWLLMModelPriceListResult.cpp
   src/v20230418/model/ModifyCloudNativeAPIGatewayConsumerGroupResponse.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayLLMCacheListRequest.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayAIQuotaRequest.cpp
@@ -769,9 +837,11 @@ set(cngw_src
   src/v20230418/model/AIGWAutoRouteConfig.cpp
   src/v20230418/model/CreateCloudNativeAPIGatewayAIServiceSourceRequest.cpp
   src/v20230418/model/DeleteAIGWCustomGuardrailPolicyResult.cpp
+  src/v20230418/model/DeleteCloudNativeAPIGatewayLLMModelPriceResponse.cpp
   src/v20230418/model/UnbindCloudNativeAPIGatewaySecretKeyRequest.cpp
   src/v20230418/model/AIGWTimeWindowRule.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPToolListResponse.cpp
+  src/v20230418/model/AIGWMAGDetail.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayConsumerRequest.cpp
   src/v20230418/model/AIGWTopConsumersItem.cpp
   src/v20230418/model/DescribeCloudNativeAPIGatewayMCPServerRequest.cpp
